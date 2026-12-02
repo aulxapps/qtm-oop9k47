@@ -144,10 +144,57 @@ struct ParentSettingsView: View {
     @AppStorage(AppSettings.Keys.musicEnabled) private var musicEnabled = true
     @AppStorage(AppSettings.Keys.voiceEnabled) private var voiceEnabled = true
     @State private var guidedAccessOn = UIAccessibility.isGuidedAccessEnabled
+    @ObservedObject private var store = Store.shared
+
+    private var priceText: String { store.unlockProduct?.displayPrice ?? "A$11.99" }
+
+    private var statusText: String {
+        if store.purchased { return "Unlocked forever" }
+        if store.trialActive { return "Free trial: \(store.trialDaysLeft) day\(store.trialDaysLeft == 1 ? "" : "s") left" }
+        if store.trialUsed { return "Free trial ended" }
+        return "Free version (3 games)"
+    }
 
     var body: some View {
         NavigationStack {
             Form {
+                Section {
+                    HStack {
+                        Label("All 21 games", systemImage: store.purchased ? "checkmark.seal.fill" : "gift.fill")
+                        Spacer()
+                        Text(statusText)
+                            .foregroundStyle(store.purchased || store.trialActive ? Color.green : Color.secondary)
+                    }
+                    if !store.purchased && !store.trialUsed {
+                        Button {
+                            if let p = store.trialProduct { Task { await store.buy(p) } }
+                        } label: {
+                            Label("Start 7-day free trial", systemImage: "sparkles")
+                                .fontWeight(.semibold)
+                        }
+                        .disabled(store.trialProduct == nil || store.busy)
+                    }
+                    if !store.purchased {
+                        Button {
+                            if let p = store.unlockProduct { Task { await store.buy(p) } }
+                        } label: {
+                            Label("Unlock all games forever: \(priceText)", systemImage: "lock.open.fill")
+                                .fontWeight(.semibold)
+                        }
+                        .disabled(store.unlockProduct == nil || store.busy)
+                    }
+                    Button {
+                        Task { await store.restore() }
+                    } label: {
+                        Label("Restore purchase", systemImage: "arrow.clockwise")
+                    }
+                    .disabled(store.busy)
+                } header: {
+                    Text("Unlock everything")
+                } footer: {
+                    Text("Try all 21 games free for 7 days. After 7 days the extra games lock again unless you unlock them with a one-time purchase of \(priceText). No subscription, and nothing is charged automatically. Bubble Pop, ABC and Flush the Toilet stay free forever.")
+                }
+
                 Section {
                     Toggle(isOn: $soundEnabled) { Label("Sounds", systemImage: "speaker.wave.2.fill") }
                     if soundEnabled {
@@ -204,6 +251,10 @@ struct ParentSettingsView: View {
                 }
             }
             .onChange(of: volume) { SoundEngine.shared.applySettings() }
+            .alert(store.message ?? "", isPresented: Binding(get: { store.message != nil }, set: { if !$0 { store.message = nil } })) {
+                Button("OK", role: .cancel) {}
+            }
+            .task { await store.refresh(); if store.unlockProduct == nil { await store.loadProducts() } }
             .onReceive(NotificationCenter.default.publisher(for: UIAccessibility.guidedAccessStatusDidChangeNotification)) { _ in
                 guidedAccessOn = UIAccessibility.isGuidedAccessEnabled
             }

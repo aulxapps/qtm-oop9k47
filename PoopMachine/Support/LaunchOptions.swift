@@ -17,5 +17,6 @@ enum LaunchOptions {
 
     static var skipWelcome: Bool { d.bool(forKey: "skipWelcome") }
     static var demo: Bool { d.bool(forKey: "demo") }
+    static var unlockAll: Bool { d.bool(forKey: "unlockAll") }
     static var openScreen: String? { d.string(forKey: "openScreen") }
 }

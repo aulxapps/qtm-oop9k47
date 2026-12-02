@@ -78,6 +78,17 @@ Every card also has the "juice" layer: in-key notes wherever a finger lands, par
 comic words spoken in a silly voice, 3-finger "Whoa!", party mode for fast tapping, background music,
 and floating balloon buddies.
 
+## Pricing (one-time purchase, no subscription)
+
+| Product (App Store Connect → In-App Purchases, type **Non-Consumable**) | Product ID | Price |
+|---|---|---|
+| `7-day Trial` (reference name must follow Apple's "XX-day Trial" convention) | `<bundle id>.trial7` | Free (A$0) |
+| `Unlock All Games` | `<bundle id>.fullunlock` | A$11.99 |
+
+- Free forever: Bubble Pop, ABC, Flush the Toilet (plus an occasional "More games!" card).
+- The trial and the unlock are bought only in Parent Settings, behind the parental gate.
+- Code: `PoopMachine/Support/Store.swift` (StoreKit 2).
+
 ## Extending
 
 - **New template:** subclass `MiniGame`, override `layout/update/draw/touch*`, add a case to `GameTemplate`, and add it to `ProceduralGameEngine.makeGame`.

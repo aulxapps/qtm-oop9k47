@@ -52,6 +52,17 @@ struct GuidedAccessGuideView: View {
                 .font(.footnote)
                 .foregroundStyle(.secondary)
 
+                if onDone != nil {
+                    HStack(alignment: .top, spacing: 12) {
+                        Image(systemName: "gift.fill").font(.title2).foregroundStyle(Color.pink)
+                        Text("Try all 21 games free for 7 days: press and hold the 🔒 in the top corner for 3 seconds, solve the sum, then tap **Start 7-day free trial**. No subscription; unlock forever later with one payment if you love it.")
+                            .font(.subheadline)
+                    }
+                    .padding(14)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Color.pink.opacity(0.1), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                }
+
                 if let onDone {
                     Button(action: onDone) {
                         Text("Got it, let's play!")

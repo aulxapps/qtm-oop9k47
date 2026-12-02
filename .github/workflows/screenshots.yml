@@ -53,8 +53,9 @@ jobs:
           shot 00-welcome
           names=(bubble-pop piano peekaboo finger-paint balloon soundboard shape-catcher spinning-wheel fireworks flush-toilet monster jelly kaleidoscope bath abc counting colors-shapes chain-pop space-zoom dino-stomp animal-safari)
           for i in $(seq 0 20); do
-            shot "$(printf '%02d' $((i+1)))-game-${names[$i]}" -skipWelcome YES -forceTemplate $i -demo YES
+            shot "$(printf '%02d' $((i+1)))-game-${names[$i]}" -skipWelcome YES -forceTemplate $i -demo YES -unlockAll YES
           done
+          shot 22-locked-teaser -skipWelcome YES -forceTemplate 21
           shot 30-parent-gate -skipWelcome YES -openScreen gate
           shot 31-parent-settings -skipWelcome YES -openScreen settings
           shot 32-guided-access-guide -skipWelcome YES -openScreen guide

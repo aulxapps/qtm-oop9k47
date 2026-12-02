@@ -10,6 +10,8 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         AppSettings.registerDefaults()
         SoundEngine.shared.start()
+        AccessState.fullAccess = LaunchOptions.unlockAll
+        Store.shared.start()
         return true
     }
 
@@ -40,6 +42,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     func sceneDidBecomeActive(_ scene: UIScene) {
         SoundEngine.shared.startEngineIfNeeded()
+        Store.shared.publishAccess()
     }
 }
 

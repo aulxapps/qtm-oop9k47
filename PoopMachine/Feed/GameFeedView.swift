@@ -18,6 +18,19 @@ final class FeedModel: ObservableObject {
 
     private var cache: [Int: MiniGame] = [:]
     private var touches: [Int: Tracked] = [:]
+    private var accessObserver: NSObjectProtocol?
+
+    init() {
+        accessObserver = NotificationCenter.default.addObserver(forName: AccessState.changed, object: nil, queue: .main) { [weak self] _ in
+            MainActor.assumeIsolated {
+                guard let self else { return }
+                self.cache.removeAll()
+                self.touches.removeAll()
+                self.navTouch = nil
+                self.objectWillChange.send()
+            }
+        }
+    }
     private var navTouch: Int?
 
     private struct Tracked {

@@ -37,6 +37,10 @@ enum GameTemplate: Int, CaseIterable {
     case fireworks, flush, monster, jelly, kaleidoscope, bath
     case abc, counting, colorsShapes
     case chainPop, spaceZoom, dinoStomp, animalSafari
+    case lockedTeaser
+
+    /// Templates that appear in the normal shuffled feed.
+    static var playable: [GameTemplate] { allCases.filter { $0 != .lockedTeaser } }
 }
 
 struct Swatch {
@@ -162,6 +166,7 @@ enum ProceduralGameEngine {
         case .spaceZoom: return SpaceZoomGame(config: c)
         case .dinoStomp: return DinoStompGame(config: c)
         case .animalSafari: return AnimalSafariGame(config: c)
+        case .lockedTeaser: return LockedTeaserGame(config: c)
         }
     }
 
@@ -188,7 +193,14 @@ enum ProceduralGameEngine {
     /// Each block of cards contains every template once (shuffled), and two neighbouring
     /// cards never share a template, even across block boundaries.
     static func template(for index: Int, sessionSeed: UInt64) -> GameTemplate {
-        let n = GameTemplate.allCases.count
+        if !AccessState.fullAccess {
+            // Free version: the three free games in rotation, plus a "more games" card now and then.
+            let m = ((index % 5) + 5) % 5
+            if m == 4 { return .lockedTeaser }
+            let free = AccessState.freeTemplates
+            return free[((index % free.count) + free.count) % free.count]
+        }
+        let n = GameTemplate.playable.count
         let block = Int(floor(Double(index) / Double(n)))
         let pos = index - block * n
         var perm = permutation(block: block, sessionSeed: sessionSeed)
@@ -199,7 +211,7 @@ enum ProceduralGameEngine {
 
     private static func permutation(block: Int, sessionSeed: UInt64) -> [GameTemplate] {
         var rng = SeededRandom(seed: SeededRandom.mix(sessionSeed ^ 0x5EED_B10C, UInt64(bitPattern: Int64(block))))
-        return GameTemplate.allCases.shuffled(using: &rng)
+        return GameTemplate.playable.shuffled(using: &rng)
     }
 
     /// The sound a character makes when tapped.
