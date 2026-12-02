@@ -8,7 +8,7 @@ final class SpinningWheelGame: MiniGame {
     private var omega: Double = 0
     private var grabID: Int?
     private var lastTouchAngle: Double = 0
-    private var lastTouchTime: CFTimeInterval = 0
+    private var grabMoveTime: CFTimeInterval = 0
     private var grabTravel: Double = 0
     private var lastSegment = -1
     private var pointerKick: Double = 0
@@ -55,7 +55,7 @@ final class SpinningWheelGame: MiniGame {
         }
         grabID = id
         lastTouchAngle = touchAngle(p)
-        lastTouchTime = CACurrentMediaTime()
+        grabMoveTime = CACurrentMediaTime()
         grabTravel = 0
         omega = 0
         spinning = false
@@ -72,16 +72,16 @@ final class SpinningWheelGame: MiniGame {
         angle += d
         grabTravel += abs(d)
         let now = CACurrentMediaTime()
-        let dt = max(now - lastTouchTime, 1.0 / 240)
+        let dt = max(now - grabMoveTime, 1.0 / 240)
         omega = 0.6 * omega + 0.4 * (d / dt)
-        lastTouchTime = now
+        grabMoveTime = now
         lastTouchAngle = a
     }
 
     override func touchEnded(id: Int, at p: CGPoint) {
         guard id == grabID else { return }
         grabID = nil
-        let stale = CACurrentMediaTime() - lastTouchTime > 0.15
+        let stale = CACurrentMediaTime() - grabMoveTime > 0.15
         if grabTravel < 0.15 || (stale && abs(omega) < 2) {
             // A simple tap (or a slow push) still gives a satisfying spin.
             omega = (rng.chance(0.5) ? 1 : -1) * rng.range(9, 15)
