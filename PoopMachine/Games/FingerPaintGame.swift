@@ -20,6 +20,11 @@ final class FingerPaintGame: MiniGame {
         super.init(config: config)
     }
 
+    override var wantsTapNotes: Bool { false }
+    override var wantsTrail: Bool { false }
+    override var wantsTrailNotes: Bool { false }
+    override var funnyWords: [String] { ["Pretty!", "Swirly!", "Rainbow!", "Wiggle wiggle!", "Ooh, sparkly!"] }
+
     private var strip: CGFloat { max(30, width * 0.085) }
 
     override func allowsNavigationSwipe(from p: CGPoint) -> Bool {

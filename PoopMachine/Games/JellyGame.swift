@@ -1,0 +1,241 @@
+import SwiftUI
+
+/// Squishy jelly friends with real soft-body wobble. Poke one and it dents and jiggles with a boing
+/// (big jellies sing low, small ones high), tap to make it jump, grab to carry it, fling it to bounce
+/// off the walls and squish into its friends. Their eyes follow your finger.
+final class JellyGame: MiniGame {
+    private static let n = 28
+
+    private struct Blob {
+        var c: CGPoint
+        var v: CGVector
+        var r: CGFloat
+        var offs: [CGFloat]
+        var vel: [CGFloat]
+        var swatch: Int
+        var heldBy: Int?
+        var grabOffset: CGVector = .zero
+        var pokedAt: Double = -10
+        var touchStart: (p: CGPoint, t: Double) = (.zero, 0)
+        var lastHeld: (p: CGPoint, t: Double) = (.zero, 0)
+        var fingerV: CGVector = .zero
+    }
+
+    private var blobs: [Blob] = []
+
+    override var wantsTapNotes: Bool { false }
+    override var funnyWords: [String] { ["Squishy!", "Jiggle jiggle!", "Wobble!", "Boing!", "Bouncy!"] }
+    override var idleHintPoint: CGPoint { blobs.first?.c ?? CGPoint(x: width / 2, y: height * 0.7) }
+
+    private var floorY: CGFloat { height - 60 }
+
+    override func layout(first: Bool) {
+        let count = 3 + config.variant % 3
+        blobs = (0..<count).map { k in
+            let r = rng.cg(58, 96)
+            let x = width * (CGFloat(k) + 0.5) / CGFloat(count)
+            return Blob(c: CGPoint(x: x, y: floorY - r - rng.cg(0, 200)), v: .zero, r: r,
+                        offs: Array(repeating: 0, count: Self.n), vel: Array(repeating: 0, count: Self.n), swatch: k)
+        }
+    }
+
+    private func pitch(_ b: Blob) -> Int { max(0, 6 - Int((b.r - 50) / 9)) }
+
+    private func dent(_ i: Int, angle phi: Double, amount: CGFloat) {
+        for k in 0..<Self.n {
+            let theta = Double(k) / Double(Self.n) * 2 * .pi
+            let d = cos(theta - phi)
+            if d > 0 { blobs[i].vel[k] -= amount * CGFloat(pow(d, 3)) * 14 }
+            else { blobs[i].vel[k] += amount * CGFloat(-d) * 3 }
+        }
+    }
+
+    // MARK: Touch
+
+    override func touchBegan(id: Int, at p: CGPoint) {
+        if let i = blobs.lastIndex(where: { distance($0.c, p) < $0.r * 1.15 && $0.heldBy == nil }) {
+            blobs[i].heldBy = id
+            blobs[i].grabOffset = CGVector(dx: p.x - blobs[i].c.x, dy: p.y - blobs[i].c.y)
+            blobs[i].pokedAt = time
+            blobs[i].touchStart = (p, time)
+            blobs[i].lastHeld = (p, time)
+            blobs[i].fingerV = .zero
+            dent(i, angle: atan2(Double(p.y - blobs[i].c.y), Double(p.x - blobs[i].c.x)), amount: blobs[i].r * 0.3)
+            play(.wobble(pitch(blobs[i])))
+            maybeShout(funnyWords, at: p, chance: 0.25)
+            Haptics.tap()
+        } else if let i = blobs.indices.min(by: { distance(blobs[$0].c, p) < distance(blobs[$1].c, p) }) {
+            // Tap empty space: the nearest jelly hops toward your finger.
+            let dx = p.x - blobs[i].c.x
+            blobs[i].v = CGVector(dx: max(-500, min(500, dx * 1.5)), dy: -650)
+            blobs[i].pokedAt = time
+            dent(i, angle: .pi / 2, amount: blobs[i].r * 0.25)
+            play(.wobble(pitch(blobs[i])), volume: 0.7)
+        }
+    }
+
+    override func touchMoved(id: Int, to p: CGPoint) {
+        guard let i = blobs.firstIndex(where: { $0.heldBy == id }) else { return }
+        let dt = max(time - blobs[i].lastHeld.t, 1.0 / 120)
+        let fv = CGVector(dx: (p.x - blobs[i].lastHeld.p.x) / CGFloat(dt), dy: (p.y - blobs[i].lastHeld.p.y) / CGFloat(dt))
+        blobs[i].fingerV = CGVector(dx: blobs[i].fingerV.dx * 0.5 + fv.dx * 0.5, dy: blobs[i].fingerV.dy * 0.5 + fv.dy * 0.5)
+        blobs[i].lastHeld = (p, time)
+    }
+
+    override func touchEnded(id: Int, at p: CGPoint) {
+        guard let i = blobs.firstIndex(where: { $0.heldBy == id }) else { return }
+        blobs[i].heldBy = nil
+        let moved = distance(p, blobs[i].touchStart.p)
+        if moved < 20 {
+            blobs[i].v = CGVector(dx: rng.cg(-160, 160), dy: -780)
+            dent(i, angle: .pi / 2, amount: blobs[i].r * 0.35)
+            play(.wobble(pitch(blobs[i]) + 1))
+        } else {
+            blobs[i].v = CGVector(dx: max(-1600, min(1600, blobs[i].fingerV.dx)), dy: max(-1600, min(1600, blobs[i].fingerV.dy)))
+        }
+    }
+
+    override func touchCancelled(id: Int) {
+        if let i = blobs.firstIndex(where: { $0.heldBy == id }) { blobs[i].heldBy = nil }
+    }
+
+    // MARK: Physics
+
+    override func update(_ dt: Double) {
+        let steps = 2
+        let h = dt / Double(steps)
+        let fh = CGFloat(h)
+        for _ in 0..<steps {
+            for i in blobs.indices {
+                var b = blobs[i]
+                if b.heldBy != nil {
+                    let target = CGPoint(x: b.lastHeld.p.x - b.grabOffset.dx, y: b.lastHeld.p.y - b.grabOffset.dy)
+                    b.v = CGVector(dx: (target.x - b.c.x) * 14, dy: (target.y - b.c.y) * 14)
+                } else {
+                    b.v.dy += 1400 * fh
+                }
+                b.c.x += b.v.dx * fh
+                b.c.y += b.v.dy * fh
+
+                var impacts: [(Double, CGFloat)] = []
+                if b.c.x - b.r < 0 { b.c.x = b.r; impacts.append((.pi, abs(b.v.dx))); b.v.dx = abs(b.v.dx) * 0.55 }
+                if b.c.x + b.r > width { b.c.x = width - b.r; impacts.append((0, abs(b.v.dx))); b.v.dx = -abs(b.v.dx) * 0.55 }
+                if b.c.y - b.r < playRect.minY { b.c.y = playRect.minY + b.r; impacts.append((-.pi / 2, abs(b.v.dy))); b.v.dy = abs(b.v.dy) * 0.5 }
+                if b.c.y + b.r > floorY {
+                    b.c.y = floorY - b.r
+                    if b.v.dy > 60 { impacts.append((.pi / 2, b.v.dy)) }
+                    b.v.dy = -abs(b.v.dy) * 0.42
+                    b.v.dx *= 0.9
+                }
+                blobs[i] = b
+                for (angle, speed) in impacts where speed > 120 {
+                    dent(i, angle: angle, amount: min(b.r * 0.35, speed * 0.02))
+                    play(.wobble(pitch(b)), volume: Float(min(1, speed / 1200)), minInterval: 0.08)
+                }
+
+                // Soft-body ring: springs back to round, neighbours smooth each other.
+                let n = Self.n
+                for k in 0..<n {
+                    let l = blobs[i].offs[(k + n - 1) % n]
+                    let r = blobs[i].offs[(k + 1) % n]
+                    let o = blobs[i].offs[k]
+                    let acc = -170 * o + 90 * (l + r - 2 * o) - 7 * blobs[i].vel[k]
+                    blobs[i].vel[k] += acc * fh
+                }
+                for k in 0..<n {
+                    blobs[i].offs[k] = max(-blobs[i].r * 0.5, min(blobs[i].r * 0.5, blobs[i].offs[k] + blobs[i].vel[k] * fh))
+                }
+            }
+
+            // Jelly vs jelly
+            for i in blobs.indices {
+                for j in blobs.indices where j > i {
+                    let dx = blobs[j].c.x - blobs[i].c.x
+                    let dy = blobs[j].c.y - blobs[i].c.y
+                    let d = max(0.001, hypot(dx, dy))
+                    let overlap = blobs[i].r + blobs[j].r - d
+                    guard overlap > 0 else { continue }
+                    let nx = dx / d, ny = dy / d
+                    if blobs[i].heldBy == nil { blobs[i].c.x -= nx * overlap * 0.5; blobs[i].c.y -= ny * overlap * 0.5 }
+                    if blobs[j].heldBy == nil { blobs[j].c.x += nx * overlap * 0.5; blobs[j].c.y += ny * overlap * 0.5 }
+                    let rel = (blobs[j].v.dx - blobs[i].v.dx) * nx + (blobs[j].v.dy - blobs[i].v.dy) * ny
+                    if rel < 0 {
+                        let imp = -rel * 0.8
+                        blobs[i].v.dx -= nx * imp * 0.5; blobs[i].v.dy -= ny * imp * 0.5
+                        blobs[j].v.dx += nx * imp * 0.5; blobs[j].v.dy += ny * imp * 0.5
+                        let a = atan2(Double(ny), Double(nx))
+                        dent(i, angle: a, amount: min(20, imp * 0.03))
+                        dent(j, angle: a + .pi, amount: min(20, imp * 0.03))
+                        if imp > 200 { play(.wobble(pitch(blobs[j])), volume: 0.5, minInterval: 0.1) }
+                    }
+                }
+            }
+        }
+    }
+
+    // MARK: Draw
+
+    private func outline(_ b: Blob) -> Path {
+        let n = Self.n
+        let pts: [CGPoint] = (0..<n).map { k in
+            let theta = Double(k) / Double(n) * 2 * .pi
+            let rr = b.r + b.offs[k]
+            return CGPoint(x: b.c.x + CGFloat(cos(theta)) * rr, y: b.c.y + CGFloat(sin(theta)) * rr)
+        }
+        var path = Path()
+        func mid(_ a: CGPoint, _ c: CGPoint) -> CGPoint { CGPoint(x: (a.x + c.x) / 2, y: (a.y + c.y) / 2) }
+        path.move(to: mid(pts[n - 1], pts[0]))
+        for k in 0..<n {
+            path.addQuadCurve(to: mid(pts[k], pts[(k + 1) % n]), control: pts[k])
+        }
+        path.closeSubpath()
+        return path
+    }
+
+    override func draw(_ ctx: GraphicsContext) {
+        ctx.fill(Path(CGRect(x: 0, y: floorY, width: width, height: height - floorY)), with: .color(palette.foreground.opacity(0.12)))
+        ctx.stroke(Path { $0.move(to: CGPoint(x: 0, y: floorY)); $0.addLine(to: CGPoint(x: width, y: floorY)) },
+                   with: .color(palette.foreground.opacity(0.3)), lineWidth: 3)
+
+        for b in blobs {
+            let sw = palette.swatch(b.swatch)
+            let heightAbove = max(0, floorY - (b.c.y + b.r))
+            let sh = max(0.3, 1 - heightAbove / 400)
+            ctx.fill(Path(ellipseIn: CGRect(x: b.c.x - b.r * sh, y: floorY - 8, width: 2 * b.r * sh, height: 16)), with: .color(.black.opacity(0.18 * Double(sh))))
+
+            let shape = outline(b)
+            ctx.fill(shape, with: .radialGradient(Gradient(colors: [sw.lighter(0.35), sw.color, sw.darker(0.15)]),
+                                                  center: CGPoint(x: b.c.x - b.r * 0.35, y: b.c.y - b.r * 0.4), startRadius: 0, endRadius: b.r * 1.6))
+            ctx.stroke(shape, with: .color(sw.darker(0.25)), lineWidth: 3)
+            ctx.fill(Path(ellipseIn: CGRect(x: b.c.x - b.r * 0.55, y: b.c.y - b.r * 0.7, width: b.r * 0.45, height: b.r * 0.25)), with: .color(.white.opacity(0.55)))
+
+            // Eyes look at the finger
+            let look = lastTouchPoint ?? CGPoint(x: width / 2, y: height / 2)
+            let laughing = time - b.pokedAt < 0.9
+            for side in [-1.0, 1.0] {
+                let e = CGPoint(x: b.c.x + CGFloat(side) * b.r * 0.3, y: b.c.y - b.r * 0.12)
+                let er = b.r * 0.17
+                if laughing {
+                    var arc = Path()
+                    arc.move(to: CGPoint(x: e.x - er, y: e.y + er * 0.2))
+                    arc.addQuadCurve(to: CGPoint(x: e.x + er, y: e.y + er * 0.2), control: CGPoint(x: e.x, y: e.y - er * 1.1))
+                    ctx.stroke(arc, with: .color(Color(white: 0.1)), style: StrokeStyle(lineWidth: 4, lineCap: .round))
+                } else {
+                    ctx.fill(Paths.circle(e, er), with: .color(.white))
+                    let a = atan2(Double(look.y - e.y), Double(look.x - e.x))
+                    let pp = CGPoint(x: e.x + CGFloat(cos(a)) * er * 0.45, y: e.y + CGFloat(sin(a)) * er * 0.45)
+                    ctx.fill(Paths.circle(pp, er * 0.5), with: .color(Color(white: 0.08)))
+                }
+            }
+            var mouth = Path()
+            mouth.move(to: CGPoint(x: b.c.x - b.r * 0.22, y: b.c.y + b.r * 0.2))
+            mouth.addQuadCurve(to: CGPoint(x: b.c.x + b.r * 0.22, y: b.c.y + b.r * 0.2), control: CGPoint(x: b.c.x, y: b.c.y + b.r * (laughing ? 0.62 : 0.45)))
+            if laughing {
+                mouth.closeSubpath()
+                ctx.fill(mouth, with: .color(Color(white: 0.1)))
+            } else {
+                ctx.stroke(mouth, with: .color(Color(white: 0.1)), style: StrokeStyle(lineWidth: 4, lineCap: .round))
+            }
+        }
+    }
+}

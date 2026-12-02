@@ -1,0 +1,351 @@
+import SwiftUI
+
+// MARK: - ABC: "A is for Apple!"
+
+/// A giant bouncy letter with its picture word. The voice says "A! A is for Apple!".
+/// Tap the letter to hear its name, tap the picture to hear the word, tap the arrows (or the
+/// bottom half of the screen) to go to the next or previous letter. Covers A–Z.
+final class ABCGame: MiniGame {
+    private static let alphabet: [(letter: String, word: String, emoji: String)] = [
+        ("A", "Apple", "🍎"), ("B", "Ball", "⚽️"), ("C", "Cow", "🐮"), ("D", "Dog", "🐶"), ("E", "Elephant", "🐘"),
+        ("F", "Fish", "🐟"), ("G", "Grapes", "🍇"), ("H", "Horse", "🐴"), ("I", "Ice cream", "🍦"), ("J", "Jellyfish", "🪼"),
+        ("K", "Kite", "🪁"), ("L", "Lion", "🦁"), ("M", "Monkey", "🐵"), ("N", "Nest", "🪺"), ("O", "Octopus", "🐙"),
+        ("P", "Pig", "🐷"), ("Q", "Queen", "👸"), ("R", "Rainbow", "🌈"), ("S", "Sun", "☀️"), ("T", "Tiger", "🐯"),
+        ("U", "Umbrella", "☂️"), ("V", "Violin", "🎻"), ("W", "Whale", "🐳"), ("X", "Fox", "🦊"), ("Y", "Yo-yo", "🪀"),
+        ("Z", "Zebra", "🦓"),
+    ]
+
+    private var index: Int
+    private var shownAt = 0.0
+    private var letterPokedAt = -10.0
+    private var picturePokedAt = -10.0
+    private var introduced = false
+
+    override init(config: GameConfig) {
+        index = (config.variant * 5) % Self.alphabet.count
+        super.init(config: config)
+    }
+
+    override var wantsTapNotes: Bool { false }
+    override var wantsMusic: Bool { false }
+    override var funnyWords: [String] { [] }
+    override var idleHintPoint: CGPoint { nextButton }
+
+    private var entry: (letter: String, word: String, emoji: String) { Self.alphabet[index] }
+    private var letterCenter: CGPoint { CGPoint(x: width / 2, y: height * 0.3) }
+    private var pictureCenter: CGPoint { CGPoint(x: width / 2, y: height * 0.6) }
+    private var nextButton: CGPoint { CGPoint(x: width - 64, y: height - 110) }
+    private var prevButton: CGPoint { CGPoint(x: 64, y: height - 110) }
+
+    private func sentence() -> String {
+        entry.letter == "X" ? "X! Fox ends with X!" : "\(entry.letter)! \(entry.letter) is for \(entry.word)!"
+    }
+
+    private func go(_ step: Int) {
+        index = (index + step + Self.alphabet.count) % Self.alphabet.count
+        shownAt = time
+        play(.whoosh)
+        play(.note(config.scale.midi(index % 8), .xylophone), volume: 0.6)
+        FunnyVoice.shared.teach(sentence())
+        if index == 0, step > 0 {
+            confetti(at: CGPoint(x: width / 2, y: height * 0.3), count: 50, power: 1.3)
+        }
+    }
+
+    override func update(_ dt: Double) {
+        if !introduced, time > 0.6 {
+            introduced = true
+            shownAt = time
+            FunnyVoice.shared.teach(sentence())
+        }
+    }
+
+    override func touchBegan(id: Int, at p: CGPoint) {
+        if distance(p, nextButton) < 70 { go(1); return }
+        if distance(p, prevButton) < 70 { go(-1); return }
+        if distance(p, letterCenter) < min(width, height) * 0.25 {
+            letterPokedAt = time
+            FunnyVoice.shared.teach(entry.letter == "A" || entry.letter == "E" || entry.letter == "I" || entry.letter == "O" ? "\(entry.letter)!" : "\(entry.letter)! \(entry.letter)!")
+            sparkles(at: letterCenter, count: 14, color: palette.swatch(index).lighter(0.3), spread: 260)
+            return
+        }
+        if distance(p, pictureCenter) < 120 {
+            picturePokedAt = time
+            FunnyVoice.shared.teach(entry.word + "!")
+            play(voice(for: entry.emoji, salt: index), volume: 0.6)
+            confetti(at: pictureCenter, count: 18)
+            return
+        }
+        if p.y > height * 0.5 { go(1) }
+    }
+
+    override func draw(_ ctx: GraphicsContext) {
+        let sw = palette.swatch(index)
+        let appear = CGFloat(max(0, Anim.spring(time - shownAt, freq: 11, damping: 5)))
+        let poke = CGFloat(Anim.bounce(time - letterPokedAt, freq: 16, damping: 5))
+        let letterSize = min(width * 0.42, 190)
+        let lc = letterCenter
+        ctx.fill(Paths.circle(lc, letterSize * 0.78 * appear), with: .color(.white.opacity(0.85)))
+        ctx.stroke(Paths.circle(lc, letterSize * 0.78 * appear), with: .color(sw.color), lineWidth: 8)
+        ctx.bubbleText(entry.letter, at: CGPoint(x: lc.x - letterSize * 0.18, y: lc.y), size: letterSize, color: sw.color,
+                       rotation: sin(time * 2) * 0.05 + Double(poke) * 0.2, scale: appear * (1 + poke * 0.25))
+        ctx.bubbleText(entry.letter.lowercased(), at: CGPoint(x: lc.x + letterSize * 0.36, y: lc.y + letterSize * 0.12),
+                       size: letterSize * 0.55, color: palette.swatch(index + 3).color, rotation: -0.08, scale: appear)
+
+        let pp = pictureCenter
+        let ppoke = CGFloat(Anim.bounce(time - picturePokedAt, freq: 14, damping: 5))
+        let bob = CGFloat(sin(time * 2.4)) * 8
+        ctx.emoji(entry.emoji, at: CGPoint(x: pp.x, y: pp.y + bob - ppoke * 30), size: 140 * appear,
+                  rotation: Double(ppoke) * 0.3, scaleX: 1 + ppoke * 0.2, scaleY: 1 + ppoke * 0.2)
+
+        // The word, with its first letter highlighted
+        let wordY = height * 0.77
+        let first = String(entry.word.prefix(1))
+        let rest = String(entry.word.dropFirst())
+        let font = Font.system(size: 52, weight: .heavy, design: .rounded)
+        let word = Text(first).foregroundColor(sw.color) + Text(rest).foregroundColor(palette.foreground)
+        var wc = ctx
+        wc.opacity = Double(min(1, appear))
+        wc.draw(word.font(font), at: CGPoint(x: width / 2, y: wordY))
+
+        for (p, arrow) in [(prevButton, "◀︎"), (nextButton, "▶︎")] {
+            let pulse = 1 + 0.06 * CGFloat(sin(time * 4))
+            ctx.fill(Paths.circle(p, 42 * pulse), with: .color(Color(hue: 0.33, saturation: 0.7, brightness: 0.85)))
+            ctx.stroke(Paths.circle(p, 42 * pulse), with: .color(.white), lineWidth: 4)
+            ctx.draw(Text(arrow).font(.system(size: 34, weight: .black)).foregroundColor(.white), at: p)
+        }
+    }
+}
+
+// MARK: - Counting 1–10
+
+/// "How many?" Each round shows 1–10 things. Tap them one by one and the voice counts out loud
+/// while each one jumps and gets its number. Finish and it says "Five ducks!" with a celebration,
+/// then the next round has one more.
+final class CountingGame: MiniGame {
+    private static let things: [(emoji: String, plural: String)] = [
+        ("🍎", "apples"), ("🦆", "ducks"), ("⭐️", "stars"), ("🐶", "puppies"), ("🍓", "strawberries"), ("🚗", "cars"),
+        ("🐸", "frogs"), ("🎈", "balloons"), ("🍌", "bananas"), ("🐱", "kitties"), ("💩", "poops"), ("🐟", "fish"),
+    ]
+    private static let words = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"]
+
+    private struct Thing { var p: CGPoint; var number: Int?; var countedAt: Double; var phase: Double }
+
+    private var target: Int
+    private var thingIndex: Int
+    private var things: [Thing] = []
+    private var counted = 0
+    private var roundStart = 0.0
+    private var doneAt: Double?
+    private var introduced = false
+
+    override init(config: GameConfig) {
+        target = 1 + config.variant % 5
+        thingIndex = config.variant % Self.things.count
+        super.init(config: config)
+    }
+
+    override var wantsTapNotes: Bool { false }
+    override var wantsMusic: Bool { false }
+    override var funnyWords: [String] { [] }
+    override var idleHintPoint: CGPoint { things.first(where: { $0.number == nil })?.p ?? CGPoint(x: width / 2, y: height / 2) }
+
+    private var thing: (emoji: String, plural: String) { Self.things[thingIndex] }
+
+    override func layout(first: Bool) { newRound(announce: false) }
+
+    private func newRound(announce: Bool) {
+        counted = 0
+        doneAt = nil
+        roundStart = time
+        let area = CGRect(x: 40, y: height * 0.3, width: width - 80, height: height * 0.55)
+        let cols = target <= 4 ? 2 : (target <= 9 ? 3 : 4)
+        let rows = Int(ceil(Double(target) / Double(cols)))
+        things = (0..<target).map { k in
+            let r = k / cols, c = k % cols
+            let inRow = min(cols, target - r * cols)
+            let cw = area.width / CGFloat(cols)
+            let x = area.midX + (CGFloat(c) - CGFloat(inRow - 1) / 2) * cw
+            let y = area.minY + area.height * (CGFloat(r) + 0.5) / CGFloat(rows)
+            return Thing(p: CGPoint(x: x + rng.cg(-12, 12), y: y + rng.cg(-12, 12)), number: nil, countedAt: -10, phase: rng.range(0, 6))
+        }
+        if announce { FunnyVoice.shared.teach("Let's count the \(thing.plural)!") }
+    }
+
+    override func update(_ dt: Double) {
+        if !introduced, time > 0.6 {
+            introduced = true
+            FunnyVoice.shared.teach("Let's count the \(thing.plural)!")
+        }
+        if let d = doneAt, time - d > 3.2 {
+            target = target % 10 + 1
+            thingIndex = (thingIndex + 1) % Self.things.count
+            newRound(announce: true)
+        }
+    }
+
+    override func touchBegan(id: Int, at p: CGPoint) {
+        guard doneAt == nil else { return }
+        let size = thingSize
+        guard let i = things.indices.min(by: { distance(things[$0].p, p) < distance(things[$1].p, p) }),
+              distance(things[i].p, p) < size * 0.9 else { return }
+        if let n = things[i].number {
+            things[i].countedAt = time
+            FunnyVoice.shared.teach(Self.words[n] + "!")
+            return
+        }
+        counted += 1
+        things[i].number = counted
+        things[i].countedAt = time
+        play(.note(config.scale.midi(counted - 1), .xylophone), volume: 0.7)
+        sparkles(at: things[i].p, count: 10, color: palette.swatch(counted).lighter(0.3))
+        if counted == target {
+            doneAt = time
+            FunnyVoice.shared.teach("\(Self.words[target])! \(Self.words[target]) \(target == 1 ? singular : thing.plural)! Well done!")
+            play(.tada)
+            for k in 0..<5 { confetti(at: CGPoint(x: width * CGFloat(k + 1) / 6, y: height * 0.25), count: 16) }
+            Haptics.success()
+        } else {
+            FunnyVoice.shared.teach(Self.words[counted] + "!")
+        }
+    }
+
+    private var singular: String {
+        let p = thing.plural
+        if p == "puppies" { return "puppy" }
+        if p == "kitties" { return "kitty" }
+        if p == "strawberries" { return "strawberry" }
+        if p == "fish" { return "fish" }
+        return String(p.dropLast())
+    }
+
+    private var thingSize: CGFloat { target <= 4 ? 120 : (target <= 6 ? 96 : 78) }
+
+    override func draw(_ ctx: GraphicsContext) {
+        // Big running number at the top
+        let shown = counted
+        let pop = CGFloat(max(0, Anim.spring(time - (things.map(\.countedAt).max() ?? 0), freq: 14, damping: 6)))
+        if shown > 0 {
+            ctx.bubbleText("\(shown)", at: CGPoint(x: width / 2, y: height * 0.17), size: 110, color: palette.swatch(shown).color,
+                           scale: 0.7 + 0.3 * pop)
+        } else {
+            ctx.bubbleText("?", at: CGPoint(x: width / 2, y: height * 0.17), size: 100, color: palette.swatch(0).color,
+                           rotation: sin(time * 3) * 0.15)
+        }
+
+        for (k, t) in things.enumerated() {
+            let appear = CGFloat(max(0, Anim.spring(time - roundStart - Double(k) * 0.08, freq: 12, damping: 6)))
+            let jump = CGFloat(max(0, Anim.bounce(time - t.countedAt, freq: 10, damping: 4))) * 40
+            let celebrate = doneAt.map { CGFloat(abs(sin((time - $0) * 8 + Double(k)))) * 18 } ?? 0
+            let bob = t.number == nil ? CGFloat(sin(time * 2 + t.phase)) * 5 : 0
+            let p = CGPoint(x: t.p.x, y: t.p.y - jump - celebrate + bob)
+            if t.number != nil {
+                ctx.fill(Paths.circle(t.p, thingSize * 0.6), with: .color(.white.opacity(0.35)))
+            }
+            ctx.emoji(thing.emoji, at: p, size: thingSize * appear, rotation: Double(jump) * 0.005)
+            if let n = t.number {
+                let badge = CGPoint(x: t.p.x + thingSize * 0.38, y: t.p.y - thingSize * 0.38)
+                ctx.fill(Paths.circle(badge, 24), with: .color(palette.swatch(n).color))
+                ctx.stroke(Paths.circle(badge, 24), with: .color(.white), lineWidth: 3)
+                ctx.draw(Text("\(n)").font(.system(size: 26, weight: .black, design: .rounded)).foregroundColor(.white), at: badge)
+            }
+        }
+    }
+}
+
+// MARK: - Colors & Shapes
+
+/// Big friendly shapes in bright colors. Tapping one says its name ("Blue star!"). Every few
+/// seconds the voice asks "Can you find the red heart?". Finding it earns cheers; any other tap
+/// just names that shape, so there are no "wrong" answers.
+final class ColorsShapesGame: MiniGame {
+    private static let colors: [(name: String, hue: Double, sat: Double, bri: Double)] = [
+        ("red", 0.0, 0.85, 0.95), ("orange", 0.08, 0.9, 1), ("yellow", 0.15, 0.85, 1), ("green", 0.33, 0.75, 0.8),
+        ("blue", 0.6, 0.8, 0.95), ("purple", 0.78, 0.6, 0.85), ("pink", 0.92, 0.5, 1),
+    ]
+
+    private struct Item { var shape: FunShape; var color: Int; var p: CGPoint; var r: CGFloat; var pokedAt: Double; var phase: Double }
+
+    private var items: [Item] = []
+    private var askIndex: Int?
+    private var nextAsk = 2.5
+    private var foundAt = -10.0
+
+    override var wantsTapNotes: Bool { false }
+    override var wantsMusic: Bool { false }
+    override var funnyWords: [String] { [] }
+    override var idleHintPoint: CGPoint { askIndex.map { items[$0].p } ?? CGPoint(x: width / 2, y: height / 2) }
+
+    override func layout(first: Bool) { reshuffle() }
+
+    private func name(_ it: Item) -> String { "\(Self.colors[it.color].name) \(it.shape.name)" }
+
+    private func reshuffle() {
+        let count = 4 + config.variant % 3
+        let shapes = FunShape.allCases.shuffled(using: &rng)
+        let colors = Array(0..<Self.colors.count).shuffled(using: &rng)
+        let area = CGRect(x: 20, y: height * 0.22, width: width - 40, height: height * 0.66)
+        let cols = 2
+        let rows = Int(ceil(Double(count) / Double(cols)))
+        items = (0..<count).map { k in
+            let r = k / cols, c = k % cols
+            let cw = area.width / CGFloat(cols), ch = area.height / CGFloat(rows)
+            let p = CGPoint(x: area.minX + cw * (CGFloat(c) + 0.5), y: area.minY + ch * (CGFloat(r) + 0.5))
+            return Item(shape: shapes[k % shapes.count], color: colors[k % colors.count], p: p,
+                        r: min(cw, ch) * 0.34, pokedAt: -10, phase: rng.range(0, 6))
+        }
+        askIndex = nil
+        nextAsk = time + 2.5
+    }
+
+    override func update(_ dt: Double) {
+        if askIndex == nil, time >= nextAsk, !items.isEmpty {
+            let i = rng.int(0..<items.count)
+            askIndex = i
+            FunnyVoice.shared.teach("Can you find the \(name(items[i]))?")
+        }
+        if foundAt > 0, time - foundAt > 2.6 {
+            foundAt = -10
+            reshuffle()
+        }
+    }
+
+    override func touchBegan(id: Int, at p: CGPoint) {
+        guard let i = items.indices.min(by: { distance(items[$0].p, p) < distance(items[$1].p, p) }),
+              distance(items[i].p, p) < items[i].r * 1.3 else { return }
+        items[i].pokedAt = time
+        play(.note(config.scale.midi(items[i].color), .bell), volume: 0.6)
+        if let ask = askIndex, ask == i, foundAt < 0 {
+            foundAt = time
+            askIndex = nil
+            FunnyVoice.shared.teach("Yes! \(name(items[i]).capitalized)! Well done!")
+            play(.tada)
+            confetti(at: items[i].p, count: 40, power: 1.2)
+            Haptics.success()
+        } else {
+            FunnyVoice.shared.teach(name(items[i]).capitalized + "!")
+            sparkles(at: items[i].p, count: 10, color: .white)
+            if askIndex == nil, foundAt < 0 { nextAsk = max(nextAsk, time + 3) }
+        }
+    }
+
+    override func draw(_ ctx: GraphicsContext) {
+        for (k, it) in items.enumerated() {
+            let c = Self.colors[it.color]
+            let col = Color(hue: c.hue, saturation: c.sat, brightness: c.bri)
+            let poke = CGFloat(Anim.bounce(time - it.pokedAt, freq: 16, damping: 5))
+            let hinted = askIndex == k && time - nextAsk > 6
+            let pulse = hinted ? 1 + 0.08 * CGFloat(sin(time * 8)) : 1
+            let bob = CGFloat(sin(time * 2 + it.phase)) * 5
+            let center = CGPoint(x: it.p.x, y: it.p.y + bob - poke * 20)
+            var g = ctx
+            g.translateBy(x: center.x, y: center.y)
+            g.scaleBy(x: (1 + poke * 0.15) * pulse, y: (1 - poke * 0.1) * pulse)
+            let path = it.shape.path(.zero, it.r)
+            g.fill(path, with: .radialGradient(Gradient(colors: [col.opacity(0.75), col]), center: CGPoint(x: -it.r * 0.3, y: -it.r * 0.3), startRadius: 0, endRadius: it.r * 1.4))
+            g.stroke(path, with: .color(.white), lineWidth: 5)
+            let faceY: CGFloat = it.shape == .triangle ? it.r * 0.2 : 0
+            g.cuteFace(at: CGPoint(x: 0, y: faceY), radius: it.r * 0.5, laughing: time - it.pokedAt < 0.8 || (foundAt > 0 && time - foundAt < 2.5))
+        }
+    }
+}

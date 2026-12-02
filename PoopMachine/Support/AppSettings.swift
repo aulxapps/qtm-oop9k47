@@ -7,6 +7,8 @@ enum AppSettings {
         static let volume = "volume"
         static let hapticsEnabled = "hapticsEnabled"
         static let keepAwake = "keepAwake"
+        static let musicEnabled = "musicEnabled"
+        static let voiceEnabled = "voiceEnabled"
         static let hasSeenGuidedAccessGuide = "hasSeenGuidedAccessGuide"
     }
 
@@ -16,12 +18,16 @@ enum AppSettings {
             Keys.volume: 0.8,
             Keys.hapticsEnabled: true,
             Keys.keepAwake: true,
+            Keys.musicEnabled: true,
+            Keys.voiceEnabled: true,
             Keys.hasSeenGuidedAccessGuide: false,
         ])
     }
 
     static var soundEnabled: Bool { UserDefaults.standard.bool(forKey: Keys.soundEnabled) }
     static var volume: Double { UserDefaults.standard.double(forKey: Keys.volume) }
+    static var musicEnabled: Bool { UserDefaults.standard.bool(forKey: Keys.musicEnabled) }
+    static var voiceEnabled: Bool { UserDefaults.standard.bool(forKey: Keys.voiceEnabled) }
     static var hapticsEnabled: Bool { UserDefaults.standard.bool(forKey: Keys.hapticsEnabled) }
 }
 

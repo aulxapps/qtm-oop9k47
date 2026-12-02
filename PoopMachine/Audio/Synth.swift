@@ -23,6 +23,14 @@ enum Sound: Hashable {
     case tada
     case sparkle
     case voice(AnimalVoice)
+    case boom(Int)
+    case whistle(Int)
+    case flush
+    case splash(Int)
+    case chomp
+    case burp
+    case wobble(Int)
+    case plop(Int)
 }
 
 enum Synth {
@@ -223,6 +231,62 @@ enum Synth {
 
         case .voice(let v):
             return normalize(voice(v), peak: 0.6)
+
+        case .boom(let v):
+            let d = 1.3
+            let rumble = render(Tone(duration: d, freq: { _ in 0 }, env: ad(0.004, 3.2),
+                                     cutoff: { t in 1400 * exp(-t * 3) + 90 }, noise: 1))
+            let thump = render(Tone(duration: 0.4, freq: { t in 70 - 30 * t + Double(abs(v) % 3) * 8 }, env: ad(0.002, 9)))
+            var out = mix(rumble, thump, at: 0)
+            for k in 0..<7 {   // crackle
+                let pop = render(Tone(duration: 0.03, freq: { _ in 2500 }, env: ad(0.0005, 160), noise: 0.9))
+                out = mix(out, pop, at: 0.3 + Double((k * 37 + abs(v) * 11) % 60) / 100, gain: 0.5)
+            }
+            return normalize(out, peak: 0.75)
+
+        case .whistle(let v):
+            let d = 0.65
+            let f0 = 700.0 + Double(abs(v) % 5) * 70
+            return normalize(render(Tone(duration: d, freq: { t in f0 * (1 + 1.2 * t / d) }, env: hump(d, attack: 0.03, release: 0.1),
+                                         noise: 0.12)), peak: 0.25)
+
+        case .flush:
+            let d = 2.2
+            let swirl = render(Tone(duration: d, freq: { _ in 0 }, env: hump(d, attack: 0.08, release: 0.7),
+                                    cutoff: { t in 500 + 450 * sin(2 * Double.pi * 2.5 * t) + 300 * (1 - t / d) }, noise: 1,
+                                    am: { t in 0.6 + 0.4 * sin(2 * Double.pi * 9 * t) }))
+            let glug = render(Tone(duration: 0.5, freq: { t in 260 - 300 * t }, wave: .triangle, env: hump(0.5, attack: 0.02, release: 0.2),
+                                   am: { t in 0.5 + 0.5 * sin(2 * Double.pi * 18 * t) }))
+            return normalize(mix(swirl, glug, at: 1.5, gain: 0.8), peak: 0.6)
+
+        case .splash(let v):
+            let d = 0.55
+            let water = render(Tone(duration: d, freq: { _ in 0 }, env: ad(0.003, 7),
+                                    cutoff: { t in 3200 * exp(-t * 6) + 300 + Double(abs(v) % 4) * 100 }, noise: 1))
+            let bloop = render(Tone(duration: 0.2, freq: { t in 300 + 700 * t / 0.2 }, env: ad(0.004, 14)))
+            return normalize(mix(water, bloop, at: 0.02, gain: 0.6), peak: 0.55)
+
+        case .chomp:
+            let one = mix(render(Tone(duration: 0.09, freq: { _ in 0 }, env: ad(0.002, 40), cutoff: { _ in 1600 }, noise: 1)),
+                          render(Tone(duration: 0.09, freq: { t in 160 - 400 * t }, env: ad(0.002, 30))), at: 0)
+            return normalize(concat([one, one, one], gap: 0.08), peak: 0.6)
+
+        case .burp:
+            let d = 1.1
+            return normalize(render(Tone(duration: d, freq: { t in 78 + 14 * sin(2 * Double.pi * 4 * t) - 10 * t }, wave: .buzz,
+                                         env: hump(d, attack: 0.04, release: 0.3), cutoff: { _ in 750 }, noise: 0.08,
+                                         am: { t in 0.6 + 0.4 * sin(2 * Double.pi * 23 * t) })), peak: 0.65)
+
+        case .wobble(let v):
+            let d = 0.6
+            let base = 200.0 + Double(abs(v) % 6) * 45
+            return normalize(render(Tone(duration: d, freq: { t in base * (1 + 0.28 * sin(2 * Double.pi * 13 * t) * exp(-4 * t)) },
+                                         wave: .triangle, env: ad(0.004, 5), cutoff: { _ in 1800 })), peak: 0.5)
+
+        case .plop(let v):
+            let d = 0.2
+            let base = 170.0 + Double(abs(v) % 5) * 30
+            return normalize(render(Tone(duration: d, freq: { t in 900 * exp(-t * 14) + base }, env: ad(0.002, 20))), peak: 0.5)
         }
     }
 

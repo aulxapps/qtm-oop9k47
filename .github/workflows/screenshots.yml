@@ -51,13 +51,13 @@ jobs:
             xcrun simctl io "$UDID" screenshot "shots/$name.png"
           }
           shot 00-welcome
-          names=(bubble-pop piano peekaboo finger-paint balloon soundboard shape-catcher spinning-wheel)
-          for i in 0 1 2 3 4 5 6 7; do
-            shot "0$((i+1))-game-${names[$i]}" -skipWelcome YES -forceTemplate $i -demo YES
+          names=(bubble-pop piano peekaboo finger-paint balloon soundboard shape-catcher spinning-wheel fireworks flush-toilet monster jelly kaleidoscope bath abc counting colors-shapes)
+          for i in $(seq 0 16); do
+            shot "$(printf '%02d' $((i+1)))-game-${names[$i]}" -skipWelcome YES -forceTemplate $i -demo YES
           done
-          shot 10-parent-gate -skipWelcome YES -openScreen gate
-          shot 11-parent-settings -skipWelcome YES -openScreen settings
-          shot 12-guided-access-guide -skipWelcome YES -openScreen guide
+          shot 30-parent-gate -skipWelcome YES -openScreen gate
+          shot 31-parent-settings -skipWelcome YES -openScreen settings
+          shot 32-guided-access-guide -skipWelcome YES -openScreen guide
           ls -la shots
       - uses: actions/upload-artifact@v4
         with:

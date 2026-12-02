@@ -32,6 +32,8 @@ final class ShapeCatcherGame: MiniGame {
         super.init(config: config)
     }
 
+    override var funnyWords: [String] { ["Catch it!", "In the basket!", "Yay!", "Got one!"] }
+
     private var basket: CGRect {
         let w = min(width * 0.58, 330)
         let h = min(120, height * 0.14)

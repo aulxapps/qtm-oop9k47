@@ -26,6 +26,9 @@ final class BalloonGame: MiniGame {
         super.init(config: config)
     }
 
+    override var funnyWords: [String] { ["Bigger!", "Puff puff!", "Squeak!", "Uh-oh!"] }
+    override var idleHintPoint: CGPoint { anchor }
+
     private var anchor: CGPoint { CGPoint(x: width / 2, y: height * 0.55) }
     private var minR: CGFloat { min(width, height) * 0.09 }
     private var maxR: CGFloat { min(width * 0.36, height * 0.26) }

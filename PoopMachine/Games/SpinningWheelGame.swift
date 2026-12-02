@@ -22,6 +22,9 @@ final class SpinningWheelGame: MiniGame {
         super.init(config: config)
     }
 
+    override var wantsTrailNotes: Bool { false }
+    override var funnyWords: [String] { ["Spin spin!", "Round and round!", "Wheee!", "Dizzy!"] }
+
     private var center: CGPoint { CGPoint(x: width / 2, y: height * 0.53) }
     private var radius: CGFloat { min(width * 0.43, height * 0.3) }
     private var segmentAngle: Double { 2 * .pi / Double(segments) }

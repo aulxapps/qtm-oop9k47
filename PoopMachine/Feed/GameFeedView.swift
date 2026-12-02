@@ -50,7 +50,7 @@ final class FeedModel: ObservableObject {
         let g = currentGame
         let eligible = navTouch == nil && g.allowsNavigationSwipe(from: local(p))
         touches[id] = Tracked(start: p, last: p, lastTime: t, navEligible: eligible, gameIndex: index)
-        g.touchBegan(id: id, at: local(p))
+        g.handleTouchBegan(id: id, at: local(p))
     }
 
     func touchMoved(id: Int, to p: CGPoint, time t: TimeInterval) {
@@ -66,14 +66,14 @@ final class FeedModel: ObservableObject {
             let dy = p.y - tr.start.y
             if abs(dx) > 26, abs(dx) > abs(dy) * 1.3 {
                 navTouch = id
-                currentGame.touchCancelled(id: id)
+                currentGame.handleTouchCancelled(id: id)
             }
         }
 
         if navTouch == id {
             dragX = p.x - tr.start.x
         } else if tr.gameIndex == index {
-            currentGame.touchMoved(id: id, to: local(p))
+            currentGame.handleTouchMoved(id: id, to: local(p))
         }
     }
 
@@ -92,7 +92,7 @@ final class FeedModel: ObservableObject {
                 withAnimation(.spring(response: 0.35, dampingFraction: 0.72)) { dragX = 0 }
             }
         } else if tr.gameIndex == index {
-            if cancelled { currentGame.touchCancelled(id: id) } else { currentGame.touchEnded(id: id, at: local(p)) }
+            if cancelled { currentGame.handleTouchCancelled(id: id) } else { currentGame.handleTouchEnded(id: id, at: local(p)) }
         }
     }
 
@@ -100,7 +100,7 @@ final class FeedModel: ObservableObject {
     private func commit(direction: Int) {
         isFlying = true
         let old = currentGame
-        for (id, tr) in touches where tr.gameIndex == index { old.touchCancelled(id: id) }
+        for (id, tr) in touches where tr.gameIndex == index { old.handleTouchCancelled(id: id) }
         SoundEngine.shared.play(.whoosh)
         Haptics.tap()
         let w = max(containerSize.width, 1)

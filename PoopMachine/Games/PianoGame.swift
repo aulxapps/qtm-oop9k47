@@ -24,6 +24,11 @@ final class PianoGame: MiniGame {
         super.init(config: config)
     }
 
+    override var wantsTapNotes: Bool { false }
+    override var wantsTrailNotes: Bool { false }
+    override var wantsMusic: Bool { false }
+    override var funnyWords: [String] { ["La la la!", "Ding dong!", "Music!", "Toot toot!", "Sing along!"] }
+
     private var rowHeight: CGFloat { playRect.height / CGFloat(keyCount) }
 
     override func layout(first: Bool) {

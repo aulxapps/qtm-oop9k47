@@ -24,6 +24,9 @@ final class SoundboardGame: MiniGame {
         super.init(config: config)
     }
 
+    override var wantsTapNotes: Bool { false }
+    override var funnyWords: [String] { ["Moo!", "Again!", "Silly!", "Hee hee!", "Beep beep!"] }
+
     override func layout(first: Bool) {
         let area = playRect
         let cw = area.width / CGFloat(cols)

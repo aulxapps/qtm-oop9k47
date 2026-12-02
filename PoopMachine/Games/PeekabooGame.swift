@@ -29,6 +29,8 @@ final class PeekabooGame: MiniGame {
         super.init(config: config)
     }
 
+    override var funnyWords: [String] { ["Peekaboo!", "Where is it?", "Boo!", "Found you!", "Hello!"] }
+
     override func layout(first: Bool) {
         let area = playRect
         let gap: CGFloat = 14

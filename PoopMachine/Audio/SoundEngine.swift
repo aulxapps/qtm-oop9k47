@@ -29,7 +29,7 @@ final class SoundEngine: NSObject {
         try? session.setCategory(.playback, mode: .default, options: [.mixWithOthers])
         try? session.setActive(true)
 
-        for _ in 0..<16 {
+        for _ in 0..<24 {
             let p = AVAudioPlayerNode()
             engine.attach(p)
             engine.connect(p, to: engine.mainMixerNode, format: format)
@@ -57,7 +57,7 @@ final class SoundEngine: NSObject {
         engine.mainMixerNode.outputVolume = Float(max(0, min(1, AppSettings.volume))) * 0.85
     }
 
-    func play(_ sound: Sound, minInterval: CFTimeInterval = 0.03) {
+    func play(_ sound: Sound, volume: Float = 1, minInterval: CFTimeInterval = 0.03) {
         guard AppSettings.soundEnabled else { return }
         let now = CACurrentMediaTime()
         if let last = lastPlayed[sound], now - last < minInterval { return }
@@ -67,6 +67,7 @@ final class SoundEngine: NSObject {
         guard engine.isRunning, let buffer = buffer(for: sound) else { return }
         let player = players[nextPlayer]
         nextPlayer = (nextPlayer + 1) % players.count
+        player.volume = volume
         player.scheduleBuffer(buffer, at: nil, options: .interrupts, completionHandler: nil)
         if !player.isPlaying { player.play() }
     }

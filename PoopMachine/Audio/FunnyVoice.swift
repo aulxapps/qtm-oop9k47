@@ -1,0 +1,41 @@
+import AVFoundation
+import QuartzCore
+
+/// Says the funny words out loud in a high, silly voice, using the on-device speech synthesizer
+/// (works offline; nothing leaves the phone). Rate-limited so it never chatters non-stop.
+final class FunnyVoice {
+    static let shared = FunnyVoice()
+    private let synth = AVSpeechSynthesizer()
+    private var lastSpoke: CFTimeInterval = 0
+    private lazy var voice: AVSpeechSynthesisVoice? = {
+        AVSpeechSynthesisVoice(language: "en-AU") ?? AVSpeechSynthesisVoice(language: "en-US")
+    }()
+
+    /// Silly exclamations. Skipped if anything was said very recently (never interrupts teaching).
+    func say(_ text: String, minGap: CFTimeInterval = 1.6) {
+        guard AppSettings.soundEnabled, AppSettings.voiceEnabled else { return }
+        let now = CACurrentMediaTime()
+        guard now - lastSpoke > minGap, now > teachingUntil else { return }
+        speak(text, pitch: 1.75, rate: 0.5)
+    }
+
+    /// Clear, friendly teaching voice ("B is for Ball!"). Always speaks, interrupting chatter.
+    func teach(_ text: String) {
+        guard AppSettings.soundEnabled else { return }
+        speak(text, pitch: 1.2, rate: 0.42)
+        teachingUntil = CACurrentMediaTime() + 1.2 + Double(text.count) * 0.06
+    }
+
+    private var teachingUntil: CFTimeInterval = 0
+
+    private func speak(_ text: String, pitch: Float, rate: Float) {
+        lastSpoke = CACurrentMediaTime()
+        if synth.isSpeaking { synth.stopSpeaking(at: .immediate) }
+        let u = AVSpeechUtterance(string: text)
+        u.voice = voice
+        u.pitchMultiplier = pitch
+        u.rate = rate
+        u.volume = Float(max(0.3, min(1, AppSettings.volume)))
+        synth.speak(u)
+    }
+}

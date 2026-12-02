@@ -24,6 +24,8 @@ final class BubblePopGame: MiniGame {
         super.init(config: config)
     }
 
+    override var funnyWords: [String] { ["Pop!", "Pop pop pop!", "Bubbles!", "Boop!", "Got it!"] }
+
     override func layout(first: Bool) {
         bubbles.removeAll()
         for _ in 0..<targetCount { spawn(initial: true) }

@@ -31,6 +31,9 @@ final class WelcomeScene: MiniGame {
     private var lastPuff = 0.0
     private let popInterval = 1.8
 
+    override var wantsMusic: Bool { false }
+    override var idleHintPoint: CGPoint { CGPoint(x: width / 2 + 10, y: height * 0.86) }
+
     private var machineCenter: CGPoint { CGPoint(x: width * 0.47, y: height * 0.58) }
     private var unit: CGFloat { min(width, height * 0.6) }
 
@@ -200,7 +203,5 @@ final class WelcomeScene: MiniGame {
         tri.addLine(to: CGPoint(x: center.x - r * 0.28, y: center.y + r * 0.42))
         tri.closeSubpath()
         ctx.fill(tri, with: .color(.white))
-        let bob = CGFloat(sin(time * 5)) * 8
-        ctx.emoji("👆", at: CGPoint(x: center.x + r + 34, y: center.y + r * 0.6 + bob), size: 46)
     }
 }

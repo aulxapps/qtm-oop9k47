@@ -141,6 +141,8 @@ struct ParentSettingsView: View {
     @AppStorage(AppSettings.Keys.volume) private var volume = 0.8
     @AppStorage(AppSettings.Keys.hapticsEnabled) private var hapticsEnabled = true
     @AppStorage(AppSettings.Keys.keepAwake) private var keepAwake = true
+    @AppStorage(AppSettings.Keys.musicEnabled) private var musicEnabled = true
+    @AppStorage(AppSettings.Keys.voiceEnabled) private var voiceEnabled = true
     @State private var guidedAccessOn = UIAccessibility.isGuidedAccessEnabled
 
     var body: some View {
@@ -156,6 +158,8 @@ struct ParentSettingsView: View {
                         }
                         .foregroundStyle(.secondary)
                     }
+                    Toggle(isOn: $musicEnabled) { Label("Background music", systemImage: "music.note") }
+                    Toggle(isOn: $voiceEnabled) { Label("Funny talking voice", systemImage: "face.smiling") }
                     Toggle(isOn: $hapticsEnabled) { Label("Vibration", systemImage: "iphone.radiowaves.left.and.right") }
                 } header: {
                     Text("Sound & feel")

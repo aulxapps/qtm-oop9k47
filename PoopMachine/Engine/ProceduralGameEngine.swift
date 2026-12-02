@@ -34,6 +34,8 @@ struct SeededRandom: RandomNumberGenerator {
 
 enum GameTemplate: Int, CaseIterable {
     case bubblePop, piano, peekaboo, fingerPaint, balloon, soundboard, shapeCatcher, spinningWheel
+    case fireworks, flush, monster, jelly, kaleidoscope, bath
+    case abc, counting, colorsShapes
 }
 
 struct Swatch {
@@ -146,6 +148,15 @@ enum ProceduralGameEngine {
         case .soundboard: return SoundboardGame(config: c)
         case .shapeCatcher: return ShapeCatcherGame(config: c)
         case .spinningWheel: return SpinningWheelGame(config: c)
+        case .fireworks: return FireworksGame(config: c)
+        case .flush: return FlushGame(config: c)
+        case .monster: return MonsterGame(config: c)
+        case .jelly: return JellyGame(config: c)
+        case .kaleidoscope: return KaleidoscopeGame(config: c)
+        case .bath: return BathGame(config: c)
+        case .abc: return ABCGame(config: c)
+        case .counting: return CountingGame(config: c)
+        case .colorsShapes: return ColorsShapesGame(config: c)
         }
     }
 
@@ -169,7 +180,7 @@ enum ProceduralGameEngine {
                           variant: rng.int(0..<12), speed: rng.range(0.75, 1.25), silliness: silliness)
     }
 
-    /// Each block of 8 cards contains every template once (shuffled), and two neighbouring
+    /// Each block of cards contains every template once (shuffled), and two neighbouring
     /// cards never share a template, even across block boundaries.
     static func template(for index: Int, sessionSeed: UInt64) -> GameTemplate {
         let n = GameTemplate.allCases.count

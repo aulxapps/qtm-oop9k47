@@ -3,6 +3,15 @@ import SwiftUI
 /// Base class for every mini-game. A game is a plain object that is stepped and drawn every frame
 /// by a SwiftUI `Canvas` inside a `TimelineView(.animation)` (60/120 fps), and receives raw
 /// multi-touch events (every finger independently) from `GameFeedView`.
+///
+/// On top of each game's own rules, the base class runs the "juice" layer, so a toddler touching
+/// ANYWHERE always gets a response:
+///  • a musical note chosen by where the finger lands (left→right = up the scale, high = higher octave)
+///  • a ripple + burst of themed particles, and a sparkle trail with arpeggio notes when dragging
+///  • big comic words ("BOING!", "WHEEE!") that a silly voice also says out loud
+///  • 3+ fingers at once → "Whoa!" rainbow shockwave
+///  • mashing fast fills an excitement meter → PARTY MODE (shake, rainbow flash, fanfare, double-time music)
+///  • gentle generative background music in the card's key, and an idle "touch me" hand
 class MiniGame {
     let config: GameConfig
     var rng: SeededRandom
@@ -13,11 +22,36 @@ class MiniGame {
     private var lastTimestamp: Double?
     private var bokeh: [Bokeh] = []
 
+    // Juice state
+    private(set) var lastTouchTime: Double = -100
+    private(set) var lastTouchPoint: CGPoint?
+    private(set) var activeTouchCount = 0
+    private var touchTrails: [Int: (last: CGPoint, sinceSpark: CGFloat, sinceNote: CGFloat)] = [:]
+    private var comicWords: [ComicWord] = []
+    private var excitement: Double = 0
+    private var partyUntil: Double = -10
+    private var partyCooldownUntil: Double = 0
+    private var shakeUntil: Double = -10
+    private var whoaCooldownUntil: Double = 0
+    private var tapCount = 0
+    private var nextBeat: Double = 0.8
+    private var beatIndex = 0
+    private var melody: [Int?] = []
+    private var idleSpoken = false
+
     private struct Bokeh { var p: CGPoint; var r: CGFloat; var v: CGVector; var swatch: Int }
+    private struct ComicWord { var text: String; var p: CGPoint; var born: Double; var color: Color; var rot: Double }
 
     init(config: GameConfig) {
         self.config = config
         self.rng = SeededRandom(seed: config.seed)
+        var mrng = SeededRandom(seed: config.seed ^ 0xB0B0)
+        var degree = 4
+        melody = (0..<16).map { i in
+            if i % 4 != 0 && mrng.chance(0.35) { return nil }
+            degree = max(0, min(9, degree + mrng.pick([-2, -1, -1, 0, 1, 1, 2])))
+            return degree
+        }
     }
 
     // MARK: Convenience
@@ -28,11 +62,33 @@ class MiniGame {
     var characters: [String] { config.characters }
     func character(_ i: Int) -> String { characters[((i % characters.count) + characters.count) % characters.count] }
     func randomCharacter() -> String { character(rng.int(0..<characters.count)) }
+    var isPartying: Bool { time < partyUntil }
 
     /// Area that avoids the Dynamic Island / parent button at the top and the home indicator at the bottom.
     var playRect: CGRect {
         CGRect(x: 16, y: 92, width: max(1, width - 32), height: max(1, height - 92 - 44))
     }
+
+    // MARK: Overridables
+
+    func layout(first: Bool) {}
+    func update(_ dt: Double) {}
+    func draw(_ ctx: GraphicsContext) {}
+    func touchBegan(id: Int, at p: CGPoint) {}
+    func touchMoved(id: Int, to p: CGPoint) {}
+    func touchEnded(id: Int, at p: CGPoint) {}
+    func touchCancelled(id: Int) {}
+    /// Whether a horizontal swipe starting at `p` may switch cards. Drag-heavy games restrict this.
+    func allowsNavigationSwipe(from p: CGPoint) -> Bool { true }
+
+    /// Juice options a game can switch off when it already makes its own sound/visual for that.
+    var wantsTapNotes: Bool { true }
+    var wantsTrail: Bool { true }
+    var wantsTrailNotes: Bool { true }
+    var wantsMusic: Bool { true }
+    var funnyWords: [String] { FunnyWords.general }
+    /// Where the idle "touch me" hand points.
+    var idleHintPoint: CGPoint { CGPoint(x: width * 0.5, y: height * 0.55) }
 
     // MARK: Frame loop (called by GameCanvasView)
 
@@ -51,30 +107,202 @@ class MiniGame {
         time += dt
         updateBokeh(dt)
         update(dt)
+        updateJuice(dt)
         particles.update(dt)
     }
 
     final func render(in ctx: GraphicsContext) {
-        drawBackground(ctx)
-        draw(ctx)
-        particles.draw(ctx)
+        var c = ctx
+        if time < shakeUntil {
+            let k = CGFloat((shakeUntil - time) * 14)
+            c.translateBy(x: CGFloat(sin(time * 71)) * k, y: CGFloat(cos(time * 63)) * k)
+        }
+        drawBackground(c)
+        if isPartying {
+            let k = min(1, (partyUntil - time) / 0.6)
+            c.fill(Path(CGRect(origin: .zero, size: size)),
+                   with: .color(Color(hue: (time * 0.9).truncatingRemainder(dividingBy: 1), saturation: 0.8, brightness: 1).opacity(0.2 * k)))
+        }
+        draw(c)
+        particles.draw(c)
+        drawJuiceOverlay(c)
     }
 
-    // MARK: Overridables
+    // MARK: Touch entry points (called by the feed); juice first, then the game's own rules
 
-    func layout(first: Bool) {}
-    func update(_ dt: Double) {}
-    func draw(_ ctx: GraphicsContext) {}
-    func touchBegan(id: Int, at p: CGPoint) {}
-    func touchMoved(id: Int, to p: CGPoint) {}
-    func touchEnded(id: Int, at p: CGPoint) {}
-    func touchCancelled(id: Int) {}
-    /// Whether a horizontal swipe starting at `p` may switch cards. Drag-heavy games restrict this.
-    func allowsNavigationSwipe(from p: CGPoint) -> Bool { true }
+    final func handleTouchBegan(id: Int, at p: CGPoint) {
+        lastTouchTime = time
+        lastTouchPoint = p
+        activeTouchCount += 1
+        tapCount += 1
+        excitement += 1
+        touchTrails[id] = (p, 0, 0)
+
+        ring(at: p, color: palette.foreground, size: 26)
+        let themed = palette.swatch(tapCount)
+        for _ in 0..<7 {
+            let a = Double.random(in: 0..<(2 * .pi))
+            let s = CGFloat.random(in: 120...300)
+            particles.add(Particle(kind: Bool.random() ? .spark : .glow, p: p,
+                                   v: CGVector(dx: CGFloat(cos(a)) * s, dy: CGFloat(sin(a)) * s),
+                                   life: .random(in: 0.4...0.8), size: .random(in: 6...11),
+                                   color: Bool.random() ? themed.lighter(0.25) : .white,
+                                   rotation: 0, spin: .random(in: -6...6), gravity: 200))
+        }
+        if wantsTapNotes { play(.note(noteFor(p), .bell), volume: 0.45, minInterval: 0.02) }
+        Haptics.tap()
+
+        if activeTouchCount >= 3, time > whoaCooldownUntil {
+            whoaCooldownUntil = time + 3
+            let center = CGPoint(x: width / 2, y: height / 2)
+            for k in 0..<6 { ring(at: center, color: Color(hue: Double(k) / 6, saturation: 0.8, brightness: 1), size: 30 + CGFloat(k) * 26) }
+            play(.sparkle)
+            shout(["Whoa!", "So many fingers!", "Wow wow wow!"], at: center)
+        } else if tapCount % 7 == 0 || rng.chance(0.12) {
+            shout(funnyWords, at: p)
+        }
+
+        touchBegan(id: id, at: p)
+    }
+
+    final func handleTouchMoved(id: Int, to p: CGPoint) {
+        lastTouchTime = time
+        lastTouchPoint = p
+        if var trail = touchTrails[id] {
+            let d = distance(trail.last, p)
+            trail.sinceSpark += d
+            trail.sinceNote += d
+            excitement += Double(d) / 900
+            if wantsTrail, trail.sinceSpark > 18 {
+                trail.sinceSpark = 0
+                particles.add(Particle(kind: .glow, p: p, v: CGVector(dx: .random(in: -30...30), dy: .random(in: -60...0)),
+                                       life: 0.7, size: .random(in: 5...9),
+                                       color: Color(hue: (time * 0.5).truncatingRemainder(dividingBy: 1), saturation: 0.7, brightness: 1),
+                                       rotation: 0, spin: 0, gravity: -40))
+            }
+            if wantsTrailNotes, trail.sinceNote > 70 {
+                trail.sinceNote = 0
+                play(.note(noteFor(p) + 12, .xylophone), volume: 0.3, minInterval: 0.05)
+            }
+            trail.last = p
+            touchTrails[id] = trail
+        }
+        touchMoved(id: id, to: p)
+    }
+
+    final func handleTouchEnded(id: Int, at p: CGPoint) {
+        endTrail(id)
+        touchEnded(id: id, at: p)
+    }
+
+    final func handleTouchCancelled(id: Int) {
+        endTrail(id)
+        touchCancelled(id: id)
+    }
+
+    private func endTrail(_ id: Int) {
+        if touchTrails.removeValue(forKey: id) != nil { activeTouchCount = max(0, activeTouchCount - 1) }
+    }
+
+    /// Left→right walks up the scale; higher on screen = higher octave. Always in key.
+    func noteFor(_ p: CGPoint) -> Int {
+        let degree = Int((p.x / max(width, 1)) * 7)
+        let octave = p.y < height * 0.4 ? 12 : (p.y > height * 0.75 ? -12 : 0)
+        return config.scale.midi(degree) + octave
+    }
+
+    // MARK: Funny words
+
+    /// Show a big comic word (and say it in a silly voice).
+    func shout(_ options: [String], at p: CGPoint? = nil, speak: Bool = true) {
+        guard let word = options.randomElement() else { return }
+        let at = p ?? CGPoint(x: width / 2, y: height * 0.3)
+        let x = min(max(at.x, 110), width - 110)
+        let y = min(max(at.y - 70, 140), height - 90)
+        comicWords.append(ComicWord(text: word, p: CGPoint(x: x, y: y), born: time,
+                                    color: Color(hue: Double.random(in: 0...1), saturation: 0.75, brightness: 1),
+                                    rot: Double.random(in: -0.18...0.18)))
+        if comicWords.count > 4 { comicWords.removeFirst() }
+        if speak { FunnyVoice.shared.say(word) }
+    }
+
+    func maybeShout(_ options: [String], at p: CGPoint?, chance: Double = 0.35) {
+        if rng.chance(chance) { shout(options, at: p) }
+    }
+
+    func shake(_ seconds: Double = 0.35) { shakeUntil = max(shakeUntil, time + seconds) }
+
+    // MARK: Juice update & overlay
+
+    private func updateJuice(_ dt: Double) {
+        excitement *= exp(-0.45 * dt)
+        if excitement > 11, time > partyCooldownUntil {
+            excitement = 0
+            partyUntil = time + 3.2
+            partyCooldownUntil = time + 10
+            shake(0.6)
+            play(.tada)
+            shout(["Party time!", "Woo-hoo!", "Yippee!"], at: CGPoint(x: width / 2, y: height * 0.35))
+            for k in 0..<7 {
+                confetti(at: CGPoint(x: width * CGFloat(k + 1) / 8, y: playRect.minY), count: 16, power: 1.2)
+            }
+            Haptics.success()
+        }
+
+        // Generative background music, in the card's key.
+        if wantsMusic, AppSettings.musicEnabled, time >= nextBeat {
+            let beat = (isPartying ? 0.17 : 0.34) / config.speed
+            nextBeat = time + beat
+            if let degree = melody[beatIndex % melody.count] {
+                play(.note(config.scale.midi(degree), config.instrument == .bell ? .bell : .xylophone),
+                     volume: isPartying ? 0.32 : 0.18, minInterval: 0)
+            }
+            if beatIndex % 4 == 0 {
+                play(.note(config.scale.midi(beatIndex % 8 == 0 ? 0 : 4) - 12, .bell), volume: 0.16, minInterval: 0)
+            }
+            beatIndex += 1
+        }
+
+        // Idle: say hello once if nobody touches for a while.
+        if !idleSpoken, time > 7, time - lastTouchTime > 7 {
+            idleSpoken = true
+            shout(["Touch me!", "Hello!", "Tap tap tap!"], at: idleHintPoint)
+        }
+
+        comicWords.removeAll { time - $0.born > 1.5 }
+    }
+
+    private func drawJuiceOverlay(_ ctx: GraphicsContext) {
+        // Idle pointing hand
+        if time > 4, time - lastTouchTime > 4 {
+            let hp = idleHintPoint
+            let bob = CGFloat(sin(time * 5)) * 12
+            let fade = min(1, (time - lastTouchTime - 4) / 0.5)
+            ctx.emoji("👆", at: CGPoint(x: hp.x + 30, y: hp.y + 40 + bob), size: 56, rotation: -0.3, opacity: 0.9 * fade)
+        }
+        // Comic words
+        for w in comicWords {
+            let age = time - w.born
+            let s = CGFloat(max(0, Anim.spring(age, freq: 14, damping: 6)))
+            var c = ctx
+            c.opacity = age < 1.1 ? 1 : max(0, (1.5 - age) / 0.4)
+            c.translateBy(x: w.p.x, y: w.p.y - CGFloat(age) * 30)
+            c.rotate(by: .radians(w.rot))
+            c.scaleBy(x: s, y: s)
+            let font = Font.system(size: 44, weight: .black, design: .rounded)
+            for (dx, dy) in [(-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2), (0, 6)] {
+                c.draw(Text(w.text).font(font).foregroundColor(Color(white: 0.1)), at: CGPoint(x: dx, y: dy))
+            }
+            c.draw(Text(w.text).font(font).foregroundColor(.white), at: CGPoint(x: 0, y: -2))
+            c.draw(Text(w.text).font(font).foregroundColor(w.color), at: .zero)
+        }
+    }
 
     // MARK: Feedback helpers
 
-    func play(_ sound: Sound, minInterval: Double = 0.03) { SoundEngine.shared.play(sound, minInterval: minInterval) }
+    func play(_ sound: Sound, volume: Float = 1, minInterval: Double = 0.03) {
+        SoundEngine.shared.play(sound, volume: volume, minInterval: minInterval)
+    }
     func voice(for emoji: String, salt: Int = 0) -> Sound { ProceduralGameEngine.voice(for: emoji, variant: config.variant + salt) }
 
     func confetti(at p: CGPoint, count: Int = 24, colors: [Color]? = nil, power: CGFloat = 1) {
@@ -112,12 +340,9 @@ class MiniGame {
                                spin: .random(in: -2...2), gravity: 0))
     }
 
-    /// Something always happens where a little finger lands, even on "empty" space.
+    /// Extra feedback for a touch that hit "nothing" in a game (the juice layer already rang a note).
     func tapFeedback(at p: CGPoint) {
-        ring(at: p, color: palette.foreground)
         sparkles(at: p, count: 5, color: palette.color(rng.int(0..<8)), spread: 120)
-        play(.chime(config.scale.midi(rng.int(0..<7)) + 12), minInterval: 0.06)
-        Haptics.tap()
     }
 
     // MARK: Background
@@ -152,195 +377,8 @@ class MiniGame {
     }
 }
 
-// MARK: - Particles
-
-struct Particle {
-    enum Kind { case confetti, spark, dot, ring, emoji(String) }
-    var kind: Kind
-    var p: CGPoint
-    var v: CGVector
-    var life: Double
-    let maxLife: Double
-    var size: CGFloat
-    var color: Color
-    var rotation: Double
-    var spin: Double
-    var gravity: CGFloat
-    var drag: Double
-
-    init(kind: Kind, p: CGPoint, v: CGVector, life: Double, size: CGFloat, color: Color,
-         rotation: Double, spin: Double, gravity: CGFloat, drag: Double = 0.6) {
-        self.kind = kind; self.p = p; self.v = v; self.life = life; self.maxLife = life
-        self.size = size; self.color = color; self.rotation = rotation; self.spin = spin
-        self.gravity = gravity; self.drag = drag
-    }
-}
-
-struct ParticleSystem {
-    private(set) var items: [Particle] = []
-    var limit = 700
-
-    mutating func add(_ p: Particle) {
-        items.append(p)
-        if items.count > limit { items.removeFirst(items.count - limit) }
-    }
-
-    mutating func update(_ dt: Double) {
-        guard !items.isEmpty else { return }
-        let fdt = CGFloat(dt)
-        for i in items.indices {
-            items[i].life -= dt
-            items[i].v.dy += items[i].gravity * fdt
-            let k = CGFloat(exp(-items[i].drag * dt))
-            items[i].v.dx *= k
-            items[i].v.dy *= k
-            items[i].p.x += items[i].v.dx * fdt
-            items[i].p.y += items[i].v.dy * fdt
-            items[i].rotation += items[i].spin * dt
-        }
-        items.removeAll { $0.life <= 0 }
-    }
-
-    func draw(_ ctx: GraphicsContext) {
-        for p in items {
-            let f = max(0, p.life / p.maxLife)
-            var c = ctx
-            c.opacity = min(1, f * 2.2)
-            switch p.kind {
-            case .confetti:
-                c.translateBy(x: p.p.x, y: p.p.y)
-                c.rotate(by: .radians(p.rotation))
-                c.fill(Path(CGRect(x: -p.size / 2, y: -p.size * 0.3, width: p.size, height: p.size * 0.6)), with: .color(p.color))
-            case .spark:
-                c.fill(Paths.star(p.p, p.size, points: 4, inner: 0.35, rotation: p.rotation), with: .color(p.color))
-            case .dot:
-                c.fill(Paths.circle(p.p, p.size * CGFloat(0.4 + 0.6 * f) / 2), with: .color(p.color))
-            case .ring:
-                let r = p.size * CGFloat(1 + 2.2 * (1 - f))
-                c.stroke(Paths.circle(p.p, r), with: .color(p.color), lineWidth: CGFloat(4 * f + 1))
-            case .emoji(let e):
-                c.emoji(e, at: p.p, size: p.size, rotation: p.rotation)
-            }
-        }
-    }
-}
-
-// MARK: - Animation curves
-
-enum Anim {
-    /// 0 → 1 with a springy overshoot.
-    static func spring(_ t: Double, freq: Double = 12, damping: Double = 6) -> Double {
-        t <= 0 ? 0 : 1 - exp(-damping * t) * cos(freq * t)
-    }
-    /// 0 → bump → 0 (squash / jump impulse).
-    static func bounce(_ t: Double, freq: Double = 14, damping: Double = 7) -> Double {
-        t <= 0 ? 0 : exp(-damping * t) * sin(freq * t)
-    }
-    static func easeOut(_ u: Double) -> Double { 1 - pow(1 - min(max(u, 0), 1), 3) }
-}
-
-func distance(_ a: CGPoint, _ b: CGPoint) -> CGFloat { hypot(a.x - b.x, a.y - b.y) }
-
-// MARK: - Drawing helpers
-
-enum Paths {
-    static func circle(_ c: CGPoint, _ r: CGFloat) -> Path {
-        Path(ellipseIn: CGRect(x: c.x - r, y: c.y - r, width: 2 * r, height: 2 * r))
-    }
-
-    static func polygon(_ c: CGPoint, _ r: CGFloat, sides: Int, rotation: Double = -.pi / 2) -> Path {
-        var p = Path()
-        for i in 0..<sides {
-            let a = rotation + Double(i) * 2 * .pi / Double(sides)
-            let pt = CGPoint(x: c.x + r * CGFloat(cos(a)), y: c.y + r * CGFloat(sin(a)))
-            if i == 0 { p.move(to: pt) } else { p.addLine(to: pt) }
-        }
-        p.closeSubpath()
-        return p
-    }
-
-    static func star(_ c: CGPoint, _ r: CGFloat, points: Int = 5, inner: CGFloat = 0.45, rotation: Double = -.pi / 2) -> Path {
-        var p = Path()
-        for i in 0..<(points * 2) {
-            let a = rotation + Double(i) * .pi / Double(points)
-            let rr = i % 2 == 0 ? r : r * inner
-            let pt = CGPoint(x: c.x + rr * CGFloat(cos(a)), y: c.y + rr * CGFloat(sin(a)))
-            if i == 0 { p.move(to: pt) } else { p.addLine(to: pt) }
-        }
-        p.closeSubpath()
-        return p
-    }
-
-    static func heart(_ c: CGPoint, _ s: CGFloat) -> Path {
-        var p = Path()
-        p.move(to: CGPoint(x: c.x, y: c.y + 0.9 * s))
-        p.addCurve(to: CGPoint(x: c.x - s, y: c.y - 0.25 * s),
-                   control1: CGPoint(x: c.x - 0.35 * s, y: c.y + 0.55 * s), control2: CGPoint(x: c.x - s, y: c.y + 0.25 * s))
-        p.addCurve(to: CGPoint(x: c.x, y: c.y - 0.45 * s),
-                   control1: CGPoint(x: c.x - s, y: c.y - 0.95 * s), control2: CGPoint(x: c.x - 0.05 * s, y: c.y - 0.95 * s))
-        p.addCurve(to: CGPoint(x: c.x + s, y: c.y - 0.25 * s),
-                   control1: CGPoint(x: c.x + 0.05 * s, y: c.y - 0.95 * s), control2: CGPoint(x: c.x + s, y: c.y - 0.95 * s))
-        p.addCurve(to: CGPoint(x: c.x, y: c.y + 0.9 * s),
-                   control1: CGPoint(x: c.x + s, y: c.y + 0.25 * s), control2: CGPoint(x: c.x + 0.35 * s, y: c.y + 0.55 * s))
-        p.closeSubpath()
-        return p
-    }
-
-    static func roundedSquare(_ c: CGPoint, _ r: CGFloat) -> Path {
-        Path(roundedRect: CGRect(x: c.x - r * 0.85, y: c.y - r * 0.85, width: r * 1.7, height: r * 1.7), cornerRadius: r * 0.35)
-    }
-
-    /// Pie slice built from line segments (no arc-direction ambiguity).
-    static func wedge(_ c: CGPoint, _ r: CGFloat, from a0: Double, to a1: Double) -> Path {
-        var p = Path()
-        p.move(to: c)
-        let steps = 24
-        for i in 0...steps {
-            let a = a0 + (a1 - a0) * Double(i) / Double(steps)
-            p.addLine(to: CGPoint(x: c.x + r * CGFloat(cos(a)), y: c.y + r * CGFloat(sin(a))))
-        }
-        p.closeSubpath()
-        return p
-    }
-}
-
-extension GraphicsContext {
-    func emoji(_ s: String, at p: CGPoint, size: CGFloat, rotation: Double = 0,
-               scaleX: CGFloat = 1, scaleY: CGFloat = 1, opacity: Double = 1) {
-        guard size > 1 else { return }
-        var c = self
-        c.opacity *= opacity
-        c.translateBy(x: p.x, y: p.y)
-        if rotation != 0 { c.rotate(by: .radians(rotation)) }
-        if scaleX != 1 || scaleY != 1 { c.scaleBy(x: scaleX, y: scaleY) }
-        c.draw(Text(s).font(.system(size: size)), at: .zero, anchor: .center)
-    }
-
-    /// Simple smiling face (eyes, rosy cheeks, smile or open laugh).
-    func cuteFace(at c: CGPoint, radius r: CGFloat, laughing: Bool = false, blink: Bool = false) {
-        let ink = Color(white: 0.12)
-        for side in [-1.0, 1.0] {
-            let e = CGPoint(x: c.x + CGFloat(side) * 0.34 * r, y: c.y - 0.12 * r)
-            if blink || laughing {
-                var arc = Path()
-                arc.move(to: CGPoint(x: e.x - 0.12 * r, y: e.y + 0.02 * r))
-                arc.addQuadCurve(to: CGPoint(x: e.x + 0.12 * r, y: e.y + 0.02 * r), control: CGPoint(x: e.x, y: e.y - 0.14 * r))
-                stroke(arc, with: .color(ink), style: StrokeStyle(lineWidth: 0.07 * r, lineCap: .round))
-            } else {
-                fill(Paths.circle(e, 0.11 * r), with: .color(ink))
-                fill(Paths.circle(CGPoint(x: e.x + 0.04 * r, y: e.y - 0.04 * r), 0.035 * r), with: .color(.white))
-            }
-            fill(Paths.circle(CGPoint(x: c.x + CGFloat(side) * 0.55 * r, y: c.y + 0.12 * r), 0.11 * r),
-                 with: .color(Color.pink.opacity(0.45)))
-        }
-        var mouth = Path()
-        mouth.move(to: CGPoint(x: c.x - 0.3 * r, y: c.y + 0.15 * r))
-        mouth.addQuadCurve(to: CGPoint(x: c.x + 0.3 * r, y: c.y + 0.15 * r), control: CGPoint(x: c.x, y: c.y + (laughing ? 0.75 : 0.55) * r))
-        if laughing {
-            mouth.closeSubpath()
-            fill(mouth, with: .color(ink))
-        } else {
-            stroke(mouth, with: .color(ink), style: StrokeStyle(lineWidth: 0.08 * r, lineCap: .round))
-        }
-    }
+enum FunnyWords {
+    static let general = ["Boing!", "Pop!", "Wheee!", "Yay!", "Woo-hoo!", "Uh-oh!", "Oopsie!", "Toot toot!",
+                          "Poopy!", "Yippee!", "Ka-boom!", "Hee hee!", "Silly!", "Bonk!", "Splat!", "Wow!",
+                          "Zoom!", "Boop!", "Tickle tickle!", "Again!"]
 }
