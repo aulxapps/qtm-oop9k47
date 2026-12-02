@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import StoreKit
 
 /// Grown-ups only: an addition problem a toddler can't solve, then the parent settings.
 struct ParentalGateView: View {
@@ -145,6 +146,7 @@ struct ParentSettingsView: View {
     @AppStorage(AppSettings.Keys.voiceEnabled) private var voiceEnabled = true
     @State private var guidedAccessOn = UIAccessibility.isGuidedAccessEnabled
     @ObservedObject private var store = Store.shared
+    @State private var showRedeem = false
 
     private var priceText: String { store.unlockProduct?.displayPrice ?? "A$11.99" }
 
@@ -237,6 +239,18 @@ struct ParentSettingsView: View {
                 }
 
                 Section {
+                    Button {
+                        showRedeem = true
+                    } label: {
+                        Label("Redeem a code", systemImage: "giftcard.fill")
+                    }
+                } header: {
+                    Text("Gift code")
+                } footer: {
+                    Text("Got a code from a friend or family member? Redeem it here to unlock all games.")
+                }
+
+                Section {
                     Label("No ads, no tracking, no accounts, no links.", systemImage: "checkmark.shield")
                         .font(.footnote)
                 } header: {
@@ -255,6 +269,9 @@ struct ParentSettingsView: View {
                 Button("OK", role: .cancel) {}
             }
             .task { await store.refresh(); if store.unlockProduct == nil { await store.loadProducts() } }
+            .offerCodeRedemption(isPresented: $showRedeem) { _ in
+                Task { await store.refresh() }
+            }
             .onReceive(NotificationCenter.default.publisher(for: UIAccessibility.guidedAccessStatusDidChangeNotification)) { _ in
                 guidedAccessOn = UIAccessibility.isGuidedAccessEnabled
             }
