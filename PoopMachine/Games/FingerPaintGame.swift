@@ -1,0 +1,126 @@
+import SwiftUI
+
+/// Every finger leaves a glowing trail that slowly fades away (so the screen never fills up), with
+/// gentle chimes that rise in pitch toward the top. Brushes: rainbow, neon, sparkle, emoji stamps.
+/// Because painting is all dragging, card swipes only start from the edge strips (shown as chevrons).
+final class FingerPaintGame: MiniGame {
+    private struct Segment { var a: CGPoint; var b: CGPoint; var color: Color; var width: CGFloat; var born: Double }
+    private struct Stamp { var p: CGPoint; var emoji: String; var born: Double; var rot: Double }
+    private struct Stroke { var last: CGPoint; var hue: Double; var swatch: Int; var travelled: CGFloat = 0; var sinceStamp: CGFloat = 0 }
+
+    private var segments: [Segment] = []
+    private var stamps: [Stamp] = []
+    private var strokes: [Int: Stroke] = [:]
+    private let brush: Int
+    private let lifetime = 5.5
+    private let maxSegments = 1000
+
+    override init(config: GameConfig) {
+        brush = config.variant % 4
+        super.init(config: config)
+    }
+
+    private var strip: CGFloat { max(30, width * 0.085) }
+
+    override func allowsNavigationSwipe(from p: CGPoint) -> Bool {
+        p.x < strip || p.x > width - strip
+    }
+
+    override func touchBegan(id: Int, at p: CGPoint) {
+        guard !allowsNavigationSwipe(from: p) else { return }
+        let s = Stroke(last: p, hue: rng.double(), swatch: rng.int(0..<8))
+        strokes[id] = s
+        segments.append(Segment(a: p, b: p, color: color(for: s), width: brushWidth, born: time))
+        ring(at: p, color: color(for: s))
+        chime(at: p)
+        Haptics.tap()
+    }
+
+    override func touchMoved(id: Int, to p: CGPoint) {
+        guard var s = strokes[id] else { return }
+        let d = distance(s.last, p)
+        guard d >= 3 else { return }
+        if brush == 0 { s.hue = (s.hue + Double(d) / 900).truncatingRemainder(dividingBy: 1) }
+        segments.append(Segment(a: s.last, b: p, color: color(for: s), width: brushWidth, born: time))
+        if segments.count > maxSegments { segments.removeFirst(segments.count - maxSegments) }
+
+        s.travelled += d
+        if s.travelled > 85 { s.travelled = 0; chime(at: p) }
+
+        if brush == 2, rng.chance(0.5) {
+            sparkles(at: p, count: 1, color: rng.chance(0.5) ? .white : palette.swatch(s.swatch).lighter(0.3), spread: 60)
+        }
+        if brush == 3 {
+            s.sinceStamp += d
+            if s.sinceStamp > 70 {
+                s.sinceStamp = 0
+                stamps.append(Stamp(p: p, emoji: randomCharacter(), born: time, rot: rng.range(-0.4, 0.4)))
+                if stamps.count > 80 { stamps.removeFirst() }
+            }
+        }
+        s.last = p
+        strokes[id] = s
+    }
+
+    override func touchEnded(id: Int, at p: CGPoint) { strokes[id] = nil }
+    override func touchCancelled(id: Int) { strokes[id] = nil }
+
+    private var brushWidth: CGFloat { brush == 3 ? 10 : 22 }
+
+    private func color(for s: Stroke) -> Color {
+        switch brush {
+        case 0: return Color(hue: s.hue, saturation: 0.9, brightness: 1)
+        case 2: return palette.swatch(s.swatch).lighter(0.2)
+        default: return palette.color(s.swatch)
+        }
+    }
+
+    private func chime(at p: CGPoint) {
+        let degree = Int((1 - p.y / max(height, 1)) * 10)
+        play(.chime(config.scale.midi(degree) + 12), minInterval: 0.05)
+    }
+
+    override func update(_ dt: Double) {
+        if let firstAlive = segments.firstIndex(where: { time - $0.born < lifetime }) {
+            if firstAlive > 0 { segments.removeFirst(firstAlive) }
+        } else {
+            segments.removeAll()
+        }
+        stamps.removeAll { time - $0.born > lifetime }
+    }
+
+    override func draw(_ ctx: GraphicsContext) {
+        // Edge hints: swipe from here to change game.
+        for left in [true, false] {
+            let x = left ? strip / 2 : width - strip / 2
+            let pill = CGRect(x: x - strip * 0.32, y: height / 2 - 60, width: strip * 0.64, height: 120)
+            ctx.fill(Path(roundedRect: pill, cornerRadius: strip * 0.32), with: .color(palette.foreground.opacity(0.08)))
+            var chevron = Path()
+            let dir: CGFloat = left ? -1 : 1
+            chevron.move(to: CGPoint(x: x - dir * 5, y: height / 2 - 12))
+            chevron.addLine(to: CGPoint(x: x + dir * 5, y: height / 2))
+            chevron.addLine(to: CGPoint(x: x - dir * 5, y: height / 2 + 12))
+            ctx.stroke(chevron, with: .color(palette.foreground.opacity(0.35)), style: StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round))
+        }
+
+        for seg in segments {
+            let age = time - seg.born
+            let alpha = age < lifetime - 2 ? 1 : max(0, (lifetime - age) / 2)
+            var path = Path()
+            path.move(to: seg.a)
+            path.addLine(to: seg.b)
+            ctx.stroke(path, with: .color(seg.color.opacity(0.22 * alpha)), style: StrokeStyle(lineWidth: seg.width * 2.4, lineCap: .round))
+            ctx.stroke(path, with: .color(seg.color.opacity(alpha)), style: StrokeStyle(lineWidth: seg.width, lineCap: .round))
+            if brush == 1 {
+                ctx.stroke(path, with: .color(.white.opacity(0.7 * alpha)), style: StrokeStyle(lineWidth: seg.width * 0.35, lineCap: .round))
+            }
+        }
+
+        for s in stamps {
+            let age = time - s.born
+            let alpha = age < lifetime - 1.5 ? 1 : max(0, (lifetime - age) / 1.5)
+            let scale = CGFloat(max(0, Anim.spring(age, freq: 14, damping: 6)))
+            ctx.emoji(s.emoji, at: s.p, size: 46, rotation: s.rot, scaleX: scale, scaleY: scale, opacity: alpha)
+        }
+    }
+}
