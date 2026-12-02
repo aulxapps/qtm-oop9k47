@@ -27,7 +27,7 @@ final class BabyProofHostingController<Content: View>: UIHostingController<Conte
 // MARK: - SwiftUI container
 
 enum ParentSheet: Identifiable {
-    case gate, firstRunGuide
+    case gate, firstRunGuide, settings
     var id: Self { self }
 }
 
@@ -60,6 +60,8 @@ struct BabyProofContainerView<Content: View>: View {
                 switch which {
                 case .gate:
                     ParentalGateView { sheet = nil }
+                case .settings:
+                    ParentSettingsView { sheet = nil }
                 case .firstRunGuide:
                     NavigationStack {
                         GuidedAccessGuideView(onDone: {
@@ -70,6 +72,12 @@ struct BabyProofContainerView<Content: View>: View {
                 }
             }
             .onAppear {
+                switch LaunchOptions.openScreen ?? "" {
+                case "gate": sheet = .gate; return
+                case "settings": sheet = .settings; return
+                case "guide": sheet = .firstRunGuide; return
+                default: break
+                }
                 if !hasSeenGuide {
                     Task { @MainActor in
                         try? await Task.sleep(for: .milliseconds(600))

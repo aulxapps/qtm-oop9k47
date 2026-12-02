@@ -30,7 +30,13 @@ final class BalloonGame: MiniGame {
     private var minR: CGFloat { min(width, height) * 0.09 }
     private var maxR: CGFloat { min(width * 0.36, height * 0.26) }
 
-    override func layout(first: Bool) { newBalloon(sound: false) }
+    override func layout(first: Bool) {
+        newBalloon(sound: false)
+        if LaunchOptions.demo {
+            pumps = min(3, pumpsNeeded - 1)
+            targetRadius = minR + (maxR - minR) * CGFloat(pumps) / CGFloat(pumpsNeeded)
+        }
+    }
 
     private func newBalloon(sound: Bool = true) {
         pumps = 0

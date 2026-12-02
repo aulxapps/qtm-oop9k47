@@ -1,0 +1,62 @@
+name: Screenshots
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  screenshots:
+    name: Run in iPhone simulator & capture every screen
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+      - name: Build for simulator
+        run: |
+          xcodebuild build \
+            -project PoopMachine.xcodeproj -scheme PoopMachine -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+      - name: Capture screenshots
+        run: |
+          set -e
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devs = json.load(sys.stdin)["devices"]
+          phones = [d for rt, ds in devs.items() if "iOS" in rt for d in ds if d["name"].startswith("iPhone")]
+          pro = [d for d in phones if "Pro" in d["name"] and "Max" not in d["name"]]
+          print((pro or phones)[-1]["udid"])')
+          echo "Simulator: $UDID"
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          APP=build/Build/Products/Debug-iphonesimulator/PoopMachine.app
+          BID=$(/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" "$APP/Info.plist")
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p shots
+          shot() {
+            name=$1; shift
+            xcrun simctl terminate "$UDID" "$BID" 2>/dev/null || true
+            xcrun simctl launch "$UDID" "$BID" -screenshotSeed 42 -hasSeenGuidedAccessGuide YES "$@"
+            sleep 4
+            xcrun simctl io "$UDID" screenshot "shots/$name.png"
+          }
+          shot 00-welcome
+          names=(bubble-pop piano peekaboo finger-paint balloon soundboard shape-catcher spinning-wheel)
+          for i in 0 1 2 3 4 5 6 7; do
+            shot "0$((i+1))-game-${names[$i]}" -skipWelcome YES -forceTemplate $i -demo YES
+          done
+          shot 10-parent-gate -skipWelcome YES -openScreen gate
+          shot 11-parent-settings -skipWelcome YES -openScreen settings
+          shot 12-guided-access-guide -skipWelcome YES -openScreen guide
+          ls -la shots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: shots

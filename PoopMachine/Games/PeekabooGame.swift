@@ -41,6 +41,10 @@ final class PeekabooGame: MiniGame {
                 cells.append(Cell(rect: rect, hider: randomCharacter(), swatch: r * cols + c, openedAt: nil, coveredAt: time))
             }
         }
+        if LaunchOptions.demo, cells.count > 1 {
+            cells[0].openedAt = time + 1.5
+            cells[cells.count - 1].openedAt = time + 1.5
+        }
     }
 
     override func update(_ dt: Double) {

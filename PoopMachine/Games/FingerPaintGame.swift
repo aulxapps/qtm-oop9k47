@@ -80,6 +80,23 @@ final class FingerPaintGame: MiniGame {
         play(.chime(config.scale.midi(degree) + 12), minInterval: 0.05)
     }
 
+    override func layout(first: Bool) {
+        guard first, LaunchOptions.demo else { return }
+        // Pre-drawn squiggles for screenshots.
+        for k in 0..<4 {
+            var s = Stroke(last: .zero, hue: Double(k) * 0.25, swatch: k)
+            var prev: CGPoint?
+            for i in 0...60 {
+                let u = CGFloat(i) / 60
+                let p = CGPoint(x: width * (0.15 + 0.7 * u), y: height * (0.25 + 0.17 * CGFloat(k)) + sin(u * 9 + CGFloat(k)) * 50)
+                if let a = prev { segments.append(Segment(a: a, b: p, color: color(for: s), width: brushWidth, born: time + 3)) }
+                s.hue = (s.hue + 0.012).truncatingRemainder(dividingBy: 1)
+                prev = p
+                if brush == 3, i % 10 == 0 { stamps.append(Stamp(p: p, emoji: character(i / 10 + k), born: time + 3, rot: 0.2)) }
+            }
+        }
+    }
+
     override func update(_ dt: Double) {
         if let firstAlive = segments.firstIndex(where: { time - $0.born < lifetime }) {
             if firstAlive > 0 { segments.removeFirst(firstAlive) }

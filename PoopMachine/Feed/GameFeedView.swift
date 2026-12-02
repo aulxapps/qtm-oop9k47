@@ -14,7 +14,7 @@ final class FeedModel: ObservableObject {
     @Published private(set) var isFlying = false
 
     var containerSize: CGSize = .zero
-    let sessionSeed = UInt64.random(in: 1...UInt64.max)
+    let sessionSeed = LaunchOptions.fixedSeed ?? UInt64.random(in: 1...UInt64.max)
 
     private var cache: [Int: MiniGame] = [:]
     private var touches: [Int: Tracked] = [:]

@@ -33,12 +33,28 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = scene as? UIWindowScene else { return }
         let window = UIWindow(windowScene: windowScene)
-        window.rootViewController = BabyProofHostingController(rootView: BabyProofContainerView { GameFeedView() })
+        window.rootViewController = BabyProofHostingController(rootView: BabyProofContainerView { AppRootView() })
         window.makeKeyAndVisible()
         self.window = window
     }
 
     func sceneDidBecomeActive(_ scene: UIScene) {
         SoundEngine.shared.startEngineIfNeeded()
+    }
+}
+
+/// Welcome screen first, then the endless game feed.
+struct AppRootView: View {
+    @State private var showWelcome = !LaunchOptions.skipWelcome
+
+    var body: some View {
+        ZStack {
+            GameFeedView()
+            if showWelcome {
+                WelcomeView { withAnimation(.easeInOut(duration: 0.45)) { showWelcome = false } }
+                    .transition(.asymmetric(insertion: .identity, removal: .scale(scale: 1.4).combined(with: .opacity)))
+                    .zIndex(1)
+            }
+        }
     }
 }

@@ -151,7 +151,7 @@ enum ProceduralGameEngine {
 
     static func config(index: Int, sessionSeed: UInt64) -> GameConfig {
         var rng = SeededRandom(seed: SeededRandom.mix(sessionSeed, UInt64(bitPattern: Int64(index))))
-        let template = Self.template(for: index, sessionSeed: sessionSeed)
+        let template = LaunchOptions.forcedTemplate ?? Self.template(for: index, sessionSeed: sessionSeed)
         let palette = Palette.generate(&rng)
         let theme = rng.pick(CharacterTheme.allCases)
         var characters = theme.emojis.shuffled(using: &rng)
