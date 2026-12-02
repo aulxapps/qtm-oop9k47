@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   screenshots:
     name: Run in iPhone simulator & capture every screen
@@ -60,3 +63,15 @@ jobs:
         with:
           name: screenshots
           path: shots
+      - name: Publish to the screenshots branch
+        run: |
+          cp -r shots "$RUNNER_TEMP/shots"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan screenshots
+          git rm -rf --quiet . || true
+          git clean -fdx --quiet
+          cp "$RUNNER_TEMP"/shots/*.png .
+          git add *.png
+          git commit -q -m "Screenshots for ${GITHUB_SHA::7}"
+          git push -f origin screenshots
