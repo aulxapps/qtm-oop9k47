@@ -23,6 +23,7 @@ final class FlushGame: MiniGame {
     private var fullWarned = false
     private var heldHistory: [Int: (p: CGPoint, t: Double)] = [:]
 
+    override var wantsBuddies: Bool { false }
     override var funnyWords: [String] { ["Plop!", "Poopy!", "Uh-oh!", "Stinky!", "Eww!", "Toot toot!", "Splat!"] }
     override var idleHintPoint: CGPoint { handle }
 

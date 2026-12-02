@@ -28,6 +28,7 @@ final class BathGame: MiniGame {
     private var wakes: [Int: CGFloat] = [:]
     private let toyBox = ["🦆", "🦆", "🐳", "🐙", "⛵️", "🐢", "🐠", "🦆", "💩"]
 
+    override var wantsBuddies: Bool { false }
     override var wantsTapNotes: Bool { false }
     override var funnyWords: [String] { ["Splish splash!", "Splashy!", "Quack quack!", "Bubbles!", "Wheee!"] }
     override var idleHintPoint: CGPoint { CGPoint(x: width * 0.5, y: waterY + 80) }

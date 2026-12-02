@@ -17,6 +17,7 @@ final class FireworksGame: MiniGame {
     private var flashHue = 0.0
     private var burstCount = 0
 
+    override var wantsBuddies: Bool { false }
     override var wantsTapNotes: Bool { false }
     override var wantsTrailNotes: Bool { false }
     override var funnyWords: [String] { ["Ka-boom!", "Ooooh!", "Aaaah!", "Wow!", "Bang!", "Sparkly!", "Pretty!"] }

@@ -31,6 +31,7 @@ final class WelcomeScene: MiniGame {
     private var lastPuff = 0.0
     private let popInterval = 1.8
 
+    override var wantsBuddies: Bool { false }
     override var wantsMusic: Bool { false }
     override var idleHintPoint: CGPoint { CGPoint(x: width / 2 + 10, y: height * 0.86) }
 

@@ -20,6 +20,7 @@ final class ABCGame: MiniGame {
     private var letterPokedAt = -10.0
     private var picturePokedAt = -10.0
     private var introduced = false
+    private var soup: [(ch: String, p: CGPoint, v: CGVector, rot: Double, spin: Double, hue: Double)] = []
 
     override init(config: GameConfig) {
         index = (config.variant * 5) % Self.alphabet.count
@@ -58,6 +59,20 @@ final class ABCGame: MiniGame {
             shownAt = time
             FunnyVoice.shared.teach(sentence())
         }
+        if soup.isEmpty, width > 0 {
+            soup = (0..<14).map { _ in
+                (Self.alphabet[rng.int(0..<26)].letter, CGPoint(x: rng.cg(0, width), y: rng.cg(0, height)),
+                 CGVector(dx: rng.cg(-25, 25), dy: rng.cg(-35, -10)), rng.range(0, 6), rng.range(-1, 1), rng.double())
+            }
+        }
+        for i in soup.indices {
+            soup[i].p.x += soup[i].v.dx * CGFloat(dt)
+            soup[i].p.y += soup[i].v.dy * CGFloat(dt)
+            soup[i].rot += soup[i].spin * dt
+            if soup[i].p.y < -40 { soup[i].p.y = height + 40; soup[i].p.x = rng.cg(0, width) }
+            if soup[i].p.x < -40 { soup[i].p.x = width + 40 }
+            if soup[i].p.x > width + 40 { soup[i].p.x = -40 }
+        }
     }
 
     override func touchBegan(id: Int, at p: CGPoint) {
@@ -80,6 +95,13 @@ final class ABCGame: MiniGame {
     }
 
     override func draw(_ ctx: GraphicsContext) {
+        for s in soup {
+            var c = ctx
+            c.opacity = 0.35
+            c.translateBy(x: s.p.x, y: s.p.y)
+            c.rotate(by: .radians(s.rot))
+            c.draw(Text(s.ch).font(.system(size: 44, weight: .black, design: .rounded)).foregroundColor(Color(hue: s.hue, saturation: 0.7, brightness: 1)), at: .zero)
+        }
         let sw = palette.swatch(index)
         let appear = CGFloat(max(0, Anim.spring(time - shownAt, freq: 11, damping: 5)))
         let poke = CGFloat(Anim.bounce(time - letterPokedAt, freq: 16, damping: 5))
@@ -187,8 +209,9 @@ final class CountingGame: MiniGame {
     override func touchBegan(id: Int, at p: CGPoint) {
         guard doneAt == nil else { return }
         let size = thingSize
-        guard let i = things.indices.min(by: { distance(things[$0].p, p) < distance(things[$1].p, p) }),
-              distance(things[i].p, p) < size * 0.9 else { return }
+        guard let i = things.indices.min(by: { distance(displayPos(things[$0]), p) < distance(displayPos(things[$1]), p) }),
+              distance(displayPos(things[i]), p) < size * 0.9 else { return }
+        things[i].p = displayPos(things[i])
         if let n = things[i].number {
             things[i].countedAt = time
             FunnyVoice.shared.teach(Self.words[n] + "!")
@@ -208,6 +231,12 @@ final class CountingGame: MiniGame {
         } else {
             FunnyVoice.shared.teach(Self.words[counted] + "!")
         }
+    }
+
+    /// Uncounted things wander around so the child has to follow them.
+    private func displayPos(_ t: Thing) -> CGPoint {
+        guard t.number == nil, doneAt == nil else { return t.p }
+        return CGPoint(x: t.p.x + CGFloat(sin(time * 0.9 + t.phase)) * 28, y: t.p.y + CGFloat(cos(time * 0.7 + t.phase * 1.3)) * 20)
     }
 
     private var singular: String {
@@ -238,7 +267,8 @@ final class CountingGame: MiniGame {
             let jump = CGFloat(max(0, Anim.bounce(time - t.countedAt, freq: 10, damping: 4))) * 40
             let celebrate = doneAt.map { CGFloat(abs(sin((time - $0) * 8 + Double(k)))) * 18 } ?? 0
             let bob = t.number == nil ? CGFloat(sin(time * 2 + t.phase)) * 5 : 0
-            let p = CGPoint(x: t.p.x, y: t.p.y - jump - celebrate + bob)
+            let base = displayPos(t)
+            let p = CGPoint(x: base.x, y: base.y - jump - celebrate + bob)
             if t.number != nil {
                 ctx.fill(Paths.circle(t.p, thingSize * 0.6), with: .color(.white.opacity(0.35)))
             }
@@ -264,7 +294,7 @@ final class ColorsShapesGame: MiniGame {
         ("blue", 0.6, 0.8, 0.95), ("purple", 0.78, 0.6, 0.85), ("pink", 0.92, 0.5, 1),
     ]
 
-    private struct Item { var shape: FunShape; var color: Int; var p: CGPoint; var r: CGFloat; var pokedAt: Double; var phase: Double }
+    private struct Item { var shape: FunShape; var color: Int; var p: CGPoint; var r: CGFloat; var pokedAt: Double; var phase: Double; var v: CGVector = .zero; var spin: Double = 0 }
 
     private var items: [Item] = []
     private var askIndex: Int?
@@ -291,8 +321,10 @@ final class ColorsShapesGame: MiniGame {
             let r = k / cols, c = k % cols
             let cw = area.width / CGFloat(cols), ch = area.height / CGFloat(rows)
             let p = CGPoint(x: area.minX + cw * (CGFloat(c) + 0.5), y: area.minY + ch * (CGFloat(r) + 0.5))
+            let a = rng.range(0, 2 * .pi)
             return Item(shape: shapes[k % shapes.count], color: colors[k % colors.count], p: p,
-                        r: min(cw, ch) * 0.34, pokedAt: -10, phase: rng.range(0, 6))
+                        r: min(cw, ch) * 0.34, pokedAt: -10, phase: rng.range(0, 6),
+                        v: CGVector(dx: CGFloat(cos(a)) * 55, dy: CGFloat(sin(a)) * 55))
         }
         askIndex = nil
         nextAsk = time + 2.5
@@ -303,6 +335,30 @@ final class ColorsShapesGame: MiniGame {
             let i = rng.int(0..<items.count)
             askIndex = i
             FunnyVoice.shared.teach("Can you find the \(name(items[i]))?")
+        }
+        let fdt = CGFloat(dt)
+        for i in items.indices {
+            items[i].p.x += items[i].v.dx * fdt
+            items[i].p.y += items[i].v.dy * fdt
+            items[i].spin = sin(time * 0.8 + items[i].phase) * 0.25
+            let r = items[i].r
+            if items[i].p.x < r { items[i].v.dx = abs(items[i].v.dx) }
+            if items[i].p.x > width - r { items[i].v.dx = -abs(items[i].v.dx) }
+            if items[i].p.y < playRect.minY + r { items[i].v.dy = abs(items[i].v.dy) }
+            if items[i].p.y > height - 50 - r { items[i].v.dy = -abs(items[i].v.dy) }
+        }
+        for i in items.indices {
+            for j in items.indices where j > i {
+                let dx = items[j].p.x - items[i].p.x, dy = items[j].p.y - items[i].p.y
+                let d = max(0.001, hypot(dx, dy))
+                let overlap = items[i].r + items[j].r - d
+                if overlap > 0 {
+                    let nx = dx / d, ny = dy / d
+                    items[i].p.x -= nx * overlap / 2; items[i].p.y -= ny * overlap / 2
+                    items[j].p.x += nx * overlap / 2; items[j].p.y += ny * overlap / 2
+                    let tv = items[i].v; items[i].v = items[j].v; items[j].v = tv
+                }
+            }
         }
         if foundAt > 0, time - foundAt > 2.6 {
             foundAt = -10
@@ -340,6 +396,7 @@ final class ColorsShapesGame: MiniGame {
             let center = CGPoint(x: it.p.x, y: it.p.y + bob - poke * 20)
             var g = ctx
             g.translateBy(x: center.x, y: center.y)
+            g.rotate(by: .radians(it.spin))
             g.scaleBy(x: (1 + poke * 0.15) * pulse, y: (1 - poke * 0.1) * pulse)
             let path = it.shape.path(.zero, it.r)
             g.fill(path, with: .radialGradient(Gradient(colors: [col.opacity(0.75), col]), center: CGPoint(x: -it.r * 0.3, y: -it.r * 0.3), startRadius: 0, endRadius: it.r * 1.4))

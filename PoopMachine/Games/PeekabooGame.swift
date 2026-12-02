@@ -18,6 +18,12 @@ final class PeekabooGame: MiniGame {
     private let cover: String
     private let stayOpen = 3.2
     private var celebratedAt = -10.0
+    private var peek: (cell: Int, at: Double)?
+    private var nextPeek = 2.0
+
+    private func sway(_ i: Int) -> CGVector {
+        CGVector(dx: CGFloat(sin(time * 1.3 + Double(i) * 1.7)) * 9, dy: CGFloat(cos(time * 1.7 + Double(i))) * 7)
+    }
 
     override init(config: GameConfig) {
         let grids = [(2, 2), (2, 3), (3, 3), (2, 4)]
@@ -58,6 +64,15 @@ final class PeekabooGame: MiniGame {
                 play(.boing, minInterval: 0.15)
             }
         }
+        if time > nextPeek {
+            nextPeek = time + rng.range(2.2, 3.6)
+            let covered = cells.indices.filter { cells[$0].openedAt == nil }
+            if let i = covered.randomElement() {
+                peek = (i, time)
+                play(.giggle(i), volume: 0.45, minInterval: 0.5)
+            }
+        }
+        if let pk = peek, time - pk.at > 1.0 { peek = nil }
         if !cells.isEmpty, cells.allSatisfy({ $0.openedAt != nil }), time - celebratedAt > 4 {
             celebratedAt = time
             play(.tada)
@@ -87,7 +102,15 @@ final class PeekabooGame: MiniGame {
     override func draw(_ ctx: GraphicsContext) {
         for (i, c) in cells.enumerated() {
             let sw = palette.swatch(c.swatch)
-            let rect = c.rect
+            let sv = sway(i)
+            let rect = c.rect.offsetBy(dx: sv.dx, dy: sv.dy)
+            // Sneaky peek: the hidden friend pops its head up over the cover
+            if let pk = peek, pk.cell == i, c.openedAt == nil {
+                let u = (time - pk.at) / 1.0
+                let rise = CGFloat(sin(u * .pi)) * rect.height * 0.32
+                ctx.emoji(c.hider, at: CGPoint(x: rect.midX + CGFloat(sin(time * 12)) * 4, y: rect.minY + rect.height * 0.12 - rise),
+                          size: min(rect.width, rect.height) * 0.42)
+            }
             let corner = min(rect.width, rect.height) * 0.18
             let center = CGPoint(x: rect.midX, y: rect.midY)
             let side = min(rect.width, rect.height)

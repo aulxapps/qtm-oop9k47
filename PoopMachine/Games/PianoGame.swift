@@ -12,7 +12,10 @@ final class PianoGame: MiniGame {
         var pressedAt: Double = -10
     }
 
+    private struct Flyer { var emoji: String; var from: CGPoint; var born: Double; var drift: CGFloat; var swatch: Int }
     private var keys: [Key] = []
+    private var flyers: [Flyer] = []
+    private var waves: [(key: Int, at: Double)] = []
     private var touchKey: [Int: Int] = [:]
     private let keyCount: Int
     private let sillyKey: Int?
@@ -59,6 +62,11 @@ final class PianoGame: MiniGame {
             play(.note(k.midi, config.instrument), minInterval: 0.04)
         }
         floatEmoji(Bool.random() ? "🎵" : "🎶", at: CGPoint(x: k.rect.maxX - 30, y: k.rect.midY), size: 30, rise: 140)
+        flyers.append(Flyer(emoji: k.emoji, from: CGPoint(x: k.rect.minX + 70, y: k.rect.midY), born: time,
+                            drift: rng.cg(-1, 1), swatch: k.swatch))
+        if flyers.count > 14 { flyers.removeFirst() }
+        waves.append((i, time))
+        if waves.count > 12 { waves.removeFirst() }
         sparkles(at: CGPoint(x: k.rect.midX, y: k.rect.midY), count: 6, color: palette.swatch(k.swatch).lighter(0.3))
         Haptics.tap()
     }
@@ -80,10 +88,25 @@ final class PianoGame: MiniGame {
     override func touchEnded(id: Int, at p: CGPoint) { touchKey[id] = nil }
     override func touchCancelled(id: Int) { touchKey[id] = nil }
 
+    override func update(_ dt: Double) {
+        flyers.removeAll { time - $0.born > 1.6 }
+        waves.removeAll { time - $0.at > 1.2 }
+    }
+
+    private func waveGlow(_ index: Int) -> Double {
+        var g = 0.0
+        for w in waves {
+            let delay = Double(abs(w.key - index)) * 0.07
+            let t = time - w.at - delay
+            if t > 0 { g = max(g, exp(-t * 6) * (1 - Double(abs(w.key - index)) * 0.18)) }
+        }
+        return max(0, g)
+    }
+
     override func draw(_ ctx: GraphicsContext) {
-        for k in keys {
+        for (index, k) in keys.enumerated() {
             let t = time - k.pressedAt
-            let press = max(0, exp(-t * 7))
+            let press = max(0, exp(-t * 7), waveGlow(index) * 0.6)
             let sw = palette.swatch(k.swatch)
             let r = k.rect.insetBy(dx: k.rect.width * 0.015 * CGFloat(press), dy: k.rect.height * 0.06 * CGFloat(press))
             let corner = min(22, r.height * 0.35)
@@ -100,9 +123,19 @@ final class PianoGame: MiniGame {
             }
             let emojiSize = min(r.height * 0.7, 64)
             let jump = CGFloat(max(0, Anim.bounce(t, freq: 12, damping: 5))) * 14
-            ctx.emoji(k.emoji, at: CGPoint(x: r.minX + 40 + emojiSize / 2, y: r.midY - jump),
-                      size: emojiSize, rotation: sin(time * 2 + Double(k.swatch)) * 0.08,
+            let dance = CGFloat(sin(time * 4 + Double(index) * 0.8)) * 6
+            ctx.emoji(k.emoji, at: CGPoint(x: r.minX + 40 + emojiSize / 2, y: r.midY - jump + dance),
+                      size: emojiSize, rotation: sin(time * 3 + Double(k.swatch)) * 0.15,
                       scaleX: CGFloat(1 + 0.35 * press), scaleY: CGFloat(1 + 0.35 * press))
+        }
+        // Each note sends its character flying up in a wiggly arc
+        for f in flyers {
+            let u = (time - f.born) / 1.6
+            let x = f.from.x + CGFloat(u) * width * 0.5 * (0.6 + f.drift * 0.3) + CGFloat(sin(u * 12)) * 20
+            let y = f.from.y - CGFloat(u) * (f.from.y - playRect.minY + 40)
+            let s = CGFloat(1 - u * 0.4)
+            ctx.fill(Paths.circle(CGPoint(x: x, y: y), 30 * s), with: .color(palette.swatch(f.swatch).lighter(0.3).opacity(0.5 * (1 - u))))
+            ctx.emoji(f.emoji, at: CGPoint(x: x, y: y), size: 44 * s, rotation: u * 8, opacity: 1 - u * 0.7)
         }
     }
 }

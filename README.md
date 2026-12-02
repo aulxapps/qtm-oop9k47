@@ -66,6 +66,25 @@ Then go to **Actions → iOS → Run workflow**, tick **Upload to TestFlight**, 
 - If you list it in the **Kids category**, Apple requires no third-party analytics or ads and a parental gate before any links, purchases or settings. This app already meets that (it has no network code at all). In App Store Connect, the privacy label is "Data Not Collected".
 - Apple's upload rules change over time: from April 2027, uploads must be built with the iOS 27 SDK (Xcode 27). Bump `xcode-version` in the workflow if `latest-stable` ever lags.
 
+## Games (21)
+
+| Kind | Games |
+|---|---|
+| Sensory | Bubble Pop, Piano/Xylophone (flying notes), Peekaboo (sneaky peeks), Finger Paint, Balloon, Bouncy Band soundboard, Shape Catcher, Spinning Wheel |
+| Physics & action | Fireworks, Flush the Toilet, Feed the Monster, Jelly Friends, Kaleidoscope, Bath Time, Space Zoom (counting), Dino Stomp (spelling), Chain Reaction Pop (letters & numbers) |
+| Learning | ABC (A–Z, "A is for Apple"), Counting 1–10, Colors & Shapes quiz, Animal Safari (learn + quiz) |
+
+Every card also has the "juice" layer: in-key notes wherever a finger lands, particle bursts and trails,
+comic words spoken in a silly voice, 3-finger "Whoa!", party mode for fast tapping, background music,
+and floating balloon buddies.
+
+### Adding real photos to Animal Safari
+
+Drop licensed photos into `PoopMachine/Assets.xcassets` as image sets named `photo-<animal>`:
+`photo-cow, photo-dog, photo-cat, photo-duck, photo-pig, photo-sheep, photo-lion, photo-frog, photo-horse,
+photo-chicken, photo-elephant, photo-bee, photo-bird, photo-monkey`. They replace the illustrated cards
+automatically. Only use photos you have the rights to use commercially.
+
 ## Extending
 
 - **New template:** subclass `MiniGame`, override `layout/update/draw/touch*`, add a case to `GameTemplate`, and add it to `ProceduralGameEngine.makeGame`.

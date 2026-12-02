@@ -20,6 +20,7 @@ final class FingerPaintGame: MiniGame {
         super.init(config: config)
     }
 
+    override var wantsBuddies: Bool { false }
     override var wantsTapNotes: Bool { false }
     override var wantsTrail: Bool { false }
     override var wantsTrailNotes: Bool { false }

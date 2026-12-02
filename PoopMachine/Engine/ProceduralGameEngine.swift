@@ -36,6 +36,7 @@ enum GameTemplate: Int, CaseIterable {
     case bubblePop, piano, peekaboo, fingerPaint, balloon, soundboard, shapeCatcher, spinningWheel
     case fireworks, flush, monster, jelly, kaleidoscope, bath
     case abc, counting, colorsShapes
+    case chainPop, spaceZoom, dinoStomp, animalSafari
 }
 
 struct Swatch {
@@ -157,6 +158,10 @@ enum ProceduralGameEngine {
         case .abc: return ABCGame(config: c)
         case .counting: return CountingGame(config: c)
         case .colorsShapes: return ColorsShapesGame(config: c)
+        case .chainPop: return ChainPopGame(config: c)
+        case .spaceZoom: return SpaceZoomGame(config: c)
+        case .dinoStomp: return DinoStompGame(config: c)
+        case .animalSafari: return AnimalSafariGame(config: c)
         }
     }
 

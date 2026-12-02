@@ -40,6 +40,10 @@ class MiniGame {
     private var idleSpoken = false
 
     private struct Bokeh { var p: CGPoint; var r: CGFloat; var v: CGVector; var swatch: Int }
+    private struct Buddy { var emoji: String; var p: CGPoint; var v: CGVector; var phase: Double; var swatch: Int; var spinUntil: Double = -10 }
+    private struct Cloud { var p: CGPoint; var scale: CGFloat; var speed: CGFloat }
+    private var buddies: [Buddy] = []
+    private var clouds: [Cloud] = []
     private struct ComicWord { var text: String; var p: CGPoint; var born: Double; var color: Color; var rot: Double }
 
     init(config: GameConfig) {
@@ -87,6 +91,8 @@ class MiniGame {
     var wantsTrailNotes: Bool { true }
     var wantsMusic: Bool { true }
     var funnyWords: [String] { FunnyWords.general }
+    /// Floating balloon buddies that drift behind the game and react to touch.
+    var wantsBuddies: Bool { true }
     /// Where the idle "touch me" hand points.
     var idleHintPoint: CGPoint { CGPoint(x: width * 0.5, y: height * 0.55) }
 
@@ -98,6 +104,7 @@ class MiniGame {
             let first = size == .zero
             size = newSize
             if bokeh.isEmpty { makeBokeh() }
+            if buddies.isEmpty { makeBuddies() }
             layout(first: first)
         }
         var dt = 1.0 / 60
@@ -106,6 +113,7 @@ class MiniGame {
         guard dt > 0 else { return }
         time += dt
         updateBokeh(dt)
+        updateBuddies(dt)
         update(dt)
         updateJuice(dt)
         particles.update(dt)
@@ -118,6 +126,7 @@ class MiniGame {
             c.translateBy(x: CGFloat(sin(time * 71)) * k, y: CGFloat(cos(time * 63)) * k)
         }
         drawBackground(c)
+        if wantsBuddies { drawBuddies(c) }
         if isPartying {
             let k = min(1, (partyUntil - time) / 0.6)
             c.fill(Path(CGRect(origin: .zero, size: size)),
@@ -137,6 +146,7 @@ class MiniGame {
         tapCount += 1
         excitement += 1
         touchTrails[id] = (p, 0, 0)
+        if wantsBuddies { pokeBuddies(near: p) }
 
         ring(at: p, color: palette.foreground, size: 26)
         let themed = palette.swatch(tapCount)
@@ -354,6 +364,66 @@ class MiniGame {
         }
     }
 
+    private func makeBuddies() {
+        buddies = (0..<3).map { k in
+            Buddy(emoji: character(k + 2), p: CGPoint(x: rng.cg(40, width - 40), y: rng.cg(height * 0.2, height * 0.8)),
+                  v: CGVector(dx: rng.cg(-28, 28), dy: rng.cg(-16, 16)), phase: rng.range(0, 6.28), swatch: k + 3)
+        }
+        clouds = (0..<4).map { _ in Cloud(p: CGPoint(x: rng.cg(0, width), y: rng.cg(height * 0.12, height * 0.55)),
+                                          scale: rng.cg(0.6, 1.3), speed: rng.cg(8, 22)) }
+    }
+
+    private func updateBuddies(_ dt: Double) {
+        let fdt = CGFloat(dt)
+        for i in buddies.indices {
+            var b = buddies[i]
+            let spinning = time < b.spinUntil
+            if !spinning {
+                b.v.dx += CGFloat(sin(time * 0.6 + b.phase)) * 6 * fdt
+                let speed = hypot(b.v.dx, b.v.dy)
+                if speed > 40 { b.v.dx *= 0.97; b.v.dy *= 0.97 }
+            }
+            b.p.x += b.v.dx * fdt
+            b.p.y += (b.v.dy + CGFloat(sin(time * 1.3 + b.phase)) * 10) * fdt
+            if b.p.x < 30 { b.v.dx = abs(b.v.dx) }
+            if b.p.x > width - 30 { b.v.dx = -abs(b.v.dx) }
+            if b.p.y < 120 { b.v.dy = abs(b.v.dy) }
+            if b.p.y > height - 80 { b.v.dy = -abs(b.v.dy) }
+            buddies[i] = b
+        }
+        for i in clouds.indices {
+            clouds[i].p.x += clouds[i].speed * fdt
+            if clouds[i].p.x > width + 120 { clouds[i].p.x = -120 }
+        }
+    }
+
+    private func pokeBuddies(near p: CGPoint) {
+        for i in buddies.indices where distance(buddies[i].p, CGPoint(x: p.x, y: p.y + 30)) < 60 {
+            let away = CGVector(dx: buddies[i].p.x - p.x, dy: buddies[i].p.y - p.y)
+            let len = max(1, hypot(away.dx, away.dy))
+            buddies[i].v = CGVector(dx: away.dx / len * 320, dy: away.dy / len * 320 - 80)
+            buddies[i].spinUntil = time + 1.0
+            play(.giggle(i + tapCount), volume: 0.7, minInterval: 0.3)
+            sparkles(at: buddies[i].p, count: 8, color: palette.swatch(buddies[i].swatch).lighter(0.3))
+        }
+    }
+
+    private func drawBuddies(_ ctx: GraphicsContext) {
+        for b in buddies {
+            let spinning = time < b.spinUntil
+            let sw = palette.swatch(b.swatch)
+            let balloon = CGPoint(x: b.p.x + CGFloat(sin(time * 1.7 + b.phase)) * 6, y: b.p.y - 58)
+            var string = Path()
+            string.move(to: CGPoint(x: b.p.x, y: b.p.y - 18))
+            string.addQuadCurve(to: CGPoint(x: balloon.x, y: balloon.y + 22), control: CGPoint(x: b.p.x + 10, y: b.p.y - 36))
+            ctx.stroke(string, with: .color(palette.foreground.opacity(0.4)), lineWidth: 1.5)
+            ctx.fill(Path(ellipseIn: CGRect(x: balloon.x - 18, y: balloon.y - 22, width: 36, height: 44)),
+                     with: .radialGradient(Gradient(colors: [sw.lighter(0.35), sw.color]), center: CGPoint(x: balloon.x - 6, y: balloon.y - 10), startRadius: 0, endRadius: 34))
+            ctx.emoji(b.emoji, at: b.p, size: 40,
+                      rotation: spinning ? (b.spinUntil - time) * 14 : sin(time * 2 + b.phase) * 0.2, opacity: 0.95)
+        }
+    }
+
     private func updateBokeh(_ dt: Double) {
         for i in bokeh.indices {
             bokeh[i].p.x += bokeh[i].v.dx * CGFloat(dt)
@@ -370,9 +440,25 @@ class MiniGame {
         let rect = CGRect(origin: .zero, size: size)
         ctx.fill(Path(rect), with: .linearGradient(Gradient(colors: palette.background),
                                                     startPoint: .zero, endPoint: CGPoint(x: width, y: height)))
+        // Slowly turning sunburst
+        let center = CGPoint(x: width / 2, y: height * 0.42)
+        let rays = 14
+        for i in 0..<rays where i % 2 == 0 {
+            let a0 = time * 0.08 + Double(i) * 2 * .pi / Double(rays)
+            ctx.fill(Paths.wedge(center, max(width, height), from: a0, to: a0 + 2 * .pi / Double(rays)),
+                     with: .color(.white.opacity(palette.isDark ? 0.035 : 0.12)))
+        }
         for b in bokeh {
             let c = palette.isDark ? Color.white.opacity(0.06) : palette.color(b.swatch).opacity(0.10)
             ctx.fill(Paths.circle(b.p, b.r), with: .color(c))
+        }
+        // Drifting puffy clouds
+        for cl in clouds {
+            let s = 40 * cl.scale
+            let col = Color.white.opacity(palette.isDark ? 0.07 : 0.55)
+            for (dx, dy, r) in [(-1.0, 0.2, 0.7), (0.0, -0.2, 1.0), (1.0, 0.2, 0.75), (0.4, 0.35, 0.7), (-0.5, 0.4, 0.6)] {
+                ctx.fill(Paths.circle(CGPoint(x: cl.p.x + CGFloat(dx) * s, y: cl.p.y + CGFloat(dy) * s), CGFloat(r) * s), with: .color(col))
+            }
         }
     }
 }
