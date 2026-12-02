@@ -78,13 +78,6 @@ Every card also has the "juice" layer: in-key notes wherever a finger lands, par
 comic words spoken in a silly voice, 3-finger "Whoa!", party mode for fast tapping, background music,
 and floating balloon buddies.
 
-### Adding real photos to Animal Safari
-
-Drop licensed photos into `PoopMachine/Assets.xcassets` as image sets named `photo-<animal>`:
-`photo-cow, photo-dog, photo-cat, photo-duck, photo-pig, photo-sheep, photo-lion, photo-frog, photo-horse,
-photo-chicken, photo-elephant, photo-bee, photo-bird, photo-monkey`. They replace the illustrated cards
-automatically. Only use photos you have the rights to use commercially.
-
 ## Extending
 
 - **New template:** subclass `MiniGame`, override `layout/update/draw/touch*`, add a case to `GameTemplate`, and add it to `ProceduralGameEngine.makeGame`.
