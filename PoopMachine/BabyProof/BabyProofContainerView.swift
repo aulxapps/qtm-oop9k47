@@ -38,7 +38,8 @@ struct BabyProofContainerView<Content: View>: View {
     @State private var sheet: ParentSheet?
     @AppStorage(AppSettings.Keys.hasSeenGuidedAccessGuide) private var hasSeenGuide = false
     @AppStorage(AppSettings.Keys.keepAwake) private var keepAwake = true
-    @Environment(\.scenePhase) private var scenePhase
+    // scenePhase isn't delivered to SwiftUI hosted in a UIKit scene, so track activity directly.
+    @State private var appActive = true
 
     init(@ViewBuilder content: () -> Content) {
         self.content = content()
@@ -46,7 +47,7 @@ struct BabyProofContainerView<Content: View>: View {
 
     var body: some View {
         content
-            .environment(\.gamesPaused, sheet != nil || scenePhase != .active)
+            .environment(\.gamesPaused, sheet != nil || !appActive)
             .ignoresSafeArea()
             .overlay(alignment: .topTrailing) {
                 ParentModeButton { sheet = .gate }
@@ -88,8 +89,12 @@ struct BabyProofContainerView<Content: View>: View {
             .onChange(of: keepAwake, initial: true) { _, awake in
                 UIApplication.shared.isIdleTimerDisabled = awake
             }
-            .onChange(of: scenePhase) { _, phase in
-                if phase == .active { SoundEngine.shared.startEngineIfNeeded() }
+            .onReceive(NotificationCenter.default.publisher(for: UIApplication.didBecomeActiveNotification)) { _ in
+                appActive = true
+                SoundEngine.shared.startEngineIfNeeded()
+            }
+            .onReceive(NotificationCenter.default.publisher(for: UIApplication.willResignActiveNotification)) { _ in
+                appActive = false
             }
     }
 }
