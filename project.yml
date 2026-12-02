@@ -28,10 +28,6 @@ targets:
         SUPPORTS_MACCATALYST: NO
         SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
         SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
-      configs:
-        Release:
-          # App Store / TestFlight builds use distribution signing (no registered devices needed).
-          CODE_SIGN_IDENTITY: "Apple Distribution"
     info:
       path: PoopMachine/Info.plist
       properties:
