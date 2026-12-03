@@ -126,7 +126,7 @@ final class SpaceZoomGame: MiniGame {
 
     override func drawBackground(_ ctx: GraphicsContext) {
         let rect = CGRect(origin: .zero, size: size)
-        ctx.fill(Path(rect), with: .radialGradient(Gradient(colors: [Color(red: 0.12, green: 0.05, blue: 0.3), Color(red: 0.01, green: 0.01, blue: 0.05)]),
+        ctx.fill(Path(rect), with: .radialGradient(Gradient(colors: [Color(hue: 0.78, saturation: 0.38, brightness: 0.78), Color(hue: 0.72, saturation: 0.5, brightness: 0.55)]),
                                                    center: center, startRadius: 0, endRadius: max(width, height)))
         if time < warpUntil {
             let k = min(1, (warpUntil - time) / 0.5)

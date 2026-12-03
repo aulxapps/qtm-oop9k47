@@ -61,35 +61,52 @@ struct Palette {
     func color(_ i: Int) -> Color { swatch(i).color }
     var foreground: Color { isDark ? .white : Color(white: 0.15) }
 
-    static func generate(_ rng: inout SeededRandom) -> Palette {
+    /// Every game has its own soft background colour (no reds, blacks or dark blues), so swiping
+    /// always feels like stepping into a new room. A small per-card hue wobble keeps repeats fresh.
+    /// (top hue, top saturation, bottom hue, bottom saturation, brightness, dark?) by template raw value.
+    private static let roomColors: [(Double, Double, Double, Double, Double, Bool)] = [
+        (0.55, 0.22, 0.52, 0.34, 1.00, false), // bubblePop: sky blue
+        (0.42, 0.22, 0.45, 0.34, 0.97, false), // piano: mint
+        (0.15, 0.30, 0.12, 0.38, 1.00, false), // peekaboo: lemon
+        (0.11, 0.10, 0.09, 0.20, 1.00, false), // fingerPaint: cream
+        (0.58, 0.16, 0.60, 0.28, 1.00, false), // balloon: baby blue
+        (0.78, 0.16, 0.75, 0.28, 1.00, false), // soundboard: lilac
+        (0.07, 0.22, 0.06, 0.32, 1.00, false), // shapeCatcher: peach
+        (0.48, 0.28, 0.50, 0.38, 0.97, false), // spinningWheel: aqua
+        (0.74, 0.40, 0.84, 0.36, 0.78, true),  // fireworks: dusk lavender
+        (0.47, 0.20, 0.44, 0.30, 1.00, false), // flush: seafoam
+        (0.25, 0.28, 0.28, 0.38, 0.97, false), // monster: pistachio
+        (0.92, 0.14, 0.90, 0.24, 1.00, false), // jelly: bubblegum
+        (0.65, 0.18, 0.68, 0.28, 1.00, false), // kaleidoscope: periwinkle
+        (0.52, 0.22, 0.55, 0.36, 1.00, false), // bath: light aqua
+        (0.13, 0.18, 0.16, 0.28, 1.00, false), // abc: buttercream
+        (0.33, 0.18, 0.36, 0.28, 0.98, false), // counting: light green
+        (0.09, 0.20, 0.10, 0.30, 1.00, false), // colorsShapes: apricot
+        (0.73, 0.14, 0.70, 0.24, 1.00, false), // chainPop: lavender
+        (0.70, 0.40, 0.78, 0.44, 0.74, true),  // spaceZoom: dusk violet
+        (0.30, 0.20, 0.27, 0.30, 0.97, false), // dinoStomp: sage
+        (0.12, 0.20, 0.14, 0.32, 1.00, false), // animalSafari: honey sand
+        (0.60, 0.04, 0.58, 0.09, 0.97, false), // lockedTeaser: silver
+        (0.53, 0.12, 0.55, 0.22, 1.00, false), // traceLetters: ice blue
+        (0.38, 0.14, 0.40, 0.24, 1.00, false), // shadowMatch: mint cream
+        (0.12, 0.06, 0.10, 0.12, 1.00, false), // colorSort: soft cream
+        (0.56, 0.14, 0.50, 0.24, 1.00, false), // bodyParts: light sky
+        (0.85, 0.11, 0.80, 0.20, 1.00, false), // feelings: soft lilac pink
+    ]
+
+    /// Base hue of this card's room colour (games with their own scenery tint it with this).
+    let roomHue: Double
+
+    static func generate(_ rng: inout SeededRandom, template: GameTemplate) -> Palette {
         func frac(_ x: Double) -> Double { x - floor(x) }
-        let base = rng.double()
+        let room = roomColors[min(template.rawValue, roomColors.count - 1)]
+        let wobble = rng.range(-0.015, 0.015)
+        let bg = [Color(hue: frac(room.0 + wobble), saturation: room.1, brightness: room.4),
+                  Color(hue: frac(room.2 + wobble), saturation: room.3, brightness: room.4 * 0.97)]
         let start = rng.double()
-        let randomStyle = rng.int(0..<4)
-        let style = LaunchOptions.paletteStyle ?? randomStyle
-        let bg: [Color]
-        let dark: Bool
-        var sat = 0.85, bri = 1.0
-        var hueStart = start, hueSpan = 1.0
-        switch style {
-        case 0: // night sky: rainbow toys on deep color
-            bg = [Color(hue: base, saturation: 0.75, brightness: 0.22), Color(hue: frac(base + 0.12), saturation: 0.8, brightness: 0.38)]
-            dark = true
-        case 1: // pastel day
-            bg = [Color(hue: base, saturation: 0.22, brightness: 1.0), Color(hue: frac(base + 0.1), saturation: 0.35, brightness: 0.96)]
-            dark = false
-            sat = 0.9; bri = 0.92
-        case 2: // bold: accents from the opposite side of the color wheel for contrast
-            bg = [Color(hue: base, saturation: 0.85, brightness: 0.75), Color(hue: frac(base + 0.08), saturation: 0.95, brightness: 0.5)]
-            dark = true
-            sat = 0.7; hueStart = base + 0.25; hueSpan = 0.5
-        default: // deep sea / sunset
-            bg = [Color(hue: base, saturation: 0.6, brightness: 0.12), Color(hue: frac(base - 0.08), saturation: 0.7, brightness: 0.28)]
-            dark = true
-        }
-        var swatches = (0..<8).map { i in Swatch(h: frac(hueStart + hueSpan * Double(i) / 8), s: sat, b: bri) }
+        var swatches = (0..<8).map { i in Swatch(h: frac(start + Double(i) / 8), s: room.5 ? 0.7 : 0.85, b: room.5 ? 1.0 : 0.95) }
         swatches.shuffle(using: &rng)
-        return Palette(background: bg, swatches: swatches, isDark: dark)
+        return Palette(background: bg, swatches: swatches, isDark: room.5, roomHue: frac(room.0 + wobble))
     }
 }
 
@@ -181,7 +198,7 @@ enum ProceduralGameEngine {
     static func config(index: Int, sessionSeed: UInt64) -> GameConfig {
         var rng = SeededRandom(seed: SeededRandom.mix(sessionSeed, UInt64(bitPattern: Int64(index))))
         let template = LaunchOptions.forcedTemplate ?? Self.template(for: index, sessionSeed: sessionSeed)
-        let palette = Palette.generate(&rng)
+        let palette = Palette.generate(&rng, template: template)
         let theme = rng.pick(CharacterTheme.allCases)
         var characters = theme.emojis.shuffled(using: &rng)
         // It's the Poop Machine: the star of the show is always in the cast.

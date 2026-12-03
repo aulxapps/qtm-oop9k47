@@ -199,9 +199,9 @@ final class BathGame: MiniGame {
     // MARK: Draw
 
     override func drawBackground(_ ctx: GraphicsContext) {
-        let sw = palette.swatch(2)
+        let h = palette.roomHue
         ctx.fill(Path(CGRect(origin: .zero, size: size)),
-                 with: .linearGradient(Gradient(colors: [Color(hue: sw.h, saturation: 0.15, brightness: 1), Color(hue: sw.h, saturation: 0.25, brightness: 0.95)]),
+                 with: .linearGradient(Gradient(colors: [Color(hue: h, saturation: 0.15, brightness: 1), Color(hue: h, saturation: 0.25, brightness: 0.95)]),
                                        startPoint: .zero, endPoint: CGPoint(x: 0, y: waterY)))
         let tile: CGFloat = 52
         var grid = Path()

@@ -164,7 +164,7 @@ final class FireworksGame: MiniGame {
     override func drawBackground(_ ctx: GraphicsContext) {
         let rect = CGRect(origin: .zero, size: size)
         ctx.fill(Path(rect), with: .linearGradient(
-            Gradient(colors: [Color(red: 0.04, green: 0.03, blue: 0.16), Color(red: 0.16, green: 0.06, blue: 0.3), Color(red: 0.3, green: 0.1, blue: 0.35)]),
+            Gradient(colors: [Color(hue: 0.73, saturation: 0.42, brightness: 0.66), Color(hue: 0.8, saturation: 0.38, brightness: 0.76), Color(hue: 0.88, saturation: 0.3, brightness: 0.86)]),
             startPoint: .zero, endPoint: CGPoint(x: 0, y: height)))
         if time < flashUntil {
             ctx.fill(Path(rect), with: .color(Color(hue: flashHue, saturation: 0.5, brightness: 1).opacity(0.18 * (flashUntil - time) / 0.18)))

@@ -218,8 +218,8 @@ final class FlushGame: MiniGame {
 
     override func drawBackground(_ ctx: GraphicsContext) {
         let wall = CGRect(x: 0, y: 0, width: width, height: floorY)
-        let sw = palette.swatch(0)
-        ctx.fill(Path(wall), with: .linearGradient(Gradient(colors: [Color(hue: sw.h, saturation: 0.18, brightness: 1), Color(hue: sw.h, saturation: 0.28, brightness: 0.95)]),
+        let h = palette.roomHue
+        ctx.fill(Path(wall), with: .linearGradient(Gradient(colors: [Color(hue: h, saturation: 0.18, brightness: 1), Color(hue: h, saturation: 0.28, brightness: 0.95)]),
                                                     startPoint: .zero, endPoint: CGPoint(x: 0, y: floorY)))
         let tile: CGFloat = 46
         var grid = Path()
@@ -229,7 +229,7 @@ final class FlushGame: MiniGame {
         while y < floorY { grid.move(to: CGPoint(x: 0, y: y)); grid.addLine(to: CGPoint(x: width, y: y)); y += tile }
         ctx.stroke(grid, with: .color(.white.opacity(0.6)), lineWidth: 2)
         ctx.fill(Path(CGRect(x: 0, y: floorY, width: width, height: height - floorY)),
-                 with: .color(Color(hue: sw.h, saturation: 0.35, brightness: 0.75)))
+                 with: .color(Color(hue: h, saturation: 0.3, brightness: 0.85)))
     }
 
     override func draw(_ ctx: GraphicsContext) {

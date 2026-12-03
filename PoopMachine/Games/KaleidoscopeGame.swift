@@ -95,7 +95,7 @@ final class KaleidoscopeGame: MiniGame {
 
     override func drawBackground(_ ctx: GraphicsContext) {
         ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .radialGradient(
-            Gradient(colors: [Color(hue: palette.swatch(0).h, saturation: 0.6, brightness: 0.25), Color(red: 0.02, green: 0.02, blue: 0.08)]),
+            Gradient(colors: [Color(hue: palette.roomHue, saturation: 0.22, brightness: 1), Color(hue: palette.roomHue, saturation: 0.4, brightness: 0.9)]),
             center: center, startRadius: 0, endRadius: max(width, height) * 0.7))
         // faint mirror guide lines
         for k in 0..<folds {
