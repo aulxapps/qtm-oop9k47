@@ -185,11 +185,11 @@ final class FireworksGame: MiniGame {
         }
         // City skyline in front of the sparks' fall.
         for b in buildings {
-            ctx.fill(Path(roundedRect: b.rect, cornerRadius: 4), with: .color(Color(red: 0.07, green: 0.05, blue: 0.15)))
+            ctx.fill(Path(roundedRect: b.rect, cornerRadius: 4), with: .color(Color(hue: 0.62 + Double(b.rect.minX.truncatingRemainder(dividingBy: 3)) * 0.04, saturation: 0.25, brightness: 0.95)))
             for w in b.windows {
                 let lit = sin(time * 0.7 + Double(w.x * 0.13 + w.y * 0.07)) > -0.6
                 ctx.fill(Path(CGRect(x: w.x, y: w.y, width: 7, height: 9)),
-                         with: .color(lit ? Color(hue: 0.13, saturation: 0.6, brightness: 1).opacity(0.85) : Color.white.opacity(0.08)))
+                         with: .color(lit ? Color(hue: 0.13, saturation: 0.6, brightness: 1).opacity(0.85) : Color.white.opacity(0.6)))
             }
         }
     }
