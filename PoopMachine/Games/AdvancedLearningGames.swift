@@ -398,8 +398,12 @@ final class ShadowMatchGame: MiniGame {
                        style: StrokeStyle(lineWidth: 4, dash: [10, 8]))
             if !pc.placed {
                 var c = ctx
-                c.addFilter(.colorMultiply(.black))
-                c.emoji(pc.emoji, at: s, size: pieceSize, opacity: 0.32 + 0.08 * sin(time * 3 + Double(i)))
+                c.opacity = 0.3 + 0.08 * sin(time * 3 + Double(i))
+                let sz = pieceSize
+                c.drawLayer { layer in
+                    layer.addFilter(.colorMultiply(Color(red: 0.25, green: 0.2, blue: 0.32)))
+                    layer.emoji(pc.emoji, at: s, size: sz)
+                }
             }
         }
         // Drag lanes: placed pieces first, held pieces on top.

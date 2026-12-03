@@ -744,14 +744,15 @@ extension Cartoon {
 
     static func banana(_ p: Pen) {
         var b = Path()
-        b.move(to: pt(-40, -18))
-        b.addQuadCurve(to: pt(40, -24), control: pt(4, 56))
-        b.addQuadCurve(to: pt(-40, -18), control: pt(0, 20))
+        b.move(to: pt(-42, -26))
+        b.addQuadCurve(to: pt(42, -30), control: pt(2, 70))
+        b.addQuadCurve(to: pt(-42, -26), control: pt(0, -4))
         b.closeSubpath()
         p.shape(b, hx(0xFFE066))
-        p.circ(-40, -18, 3.5, hx(0x9A6A4A), line: 0)
-        p.circ(40, -24, 3.5, hx(0x9A6A4A), line: 0)
-        p.face(12, spread: 9, r: 4.2)
+        p.line(p.curve((-30, -6), (0, 30), (30, -10)), width: 2, color: hx(0xF2C230))
+        p.circ(-42, -26, 4, hx(0x9A6A4A), line: 0)
+        p.circ(42, -30, 4, hx(0x9A6A4A), line: 0)
+        p.face(4, spread: 10, r: 4.6)
     }
 
     static func strawberry(_ p: Pen) {
