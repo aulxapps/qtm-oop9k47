@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFE6FF"/>
+      <stop offset="1" stop-color="#C9F2D9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="poop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B57A"/>
+      <stop offset="1" stop-color="#C98A4E"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F7FA"/>
+      <stop offset="0.5" stop-color="#C9D3DC"/>
+      <stop offset="1" stop-color="#E6ECF1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- sunburst -->
+  <g transform="translate(512 560)" fill="#FFFFFF" opacity="0.45">
+    <path d="M0 0 L-60 -720 L60 -720 Z"/><path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(30)"/>
+    <path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(60)"/><path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(90)"/>
+    <path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(120)"/><path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(150)"/>
+    <path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(180)"/><path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(210)"/>
+    <path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(240)"/><path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(270)"/>
+    <path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(300)"/><path d="M0 0 L-60 -720 L60 -720 Z" transform="rotate(330)"/>
+  </g>
+  <circle cx="512" cy="560" r="420" fill="url(#glow)"/>
+  <!-- silver machine gear behind -->
+  <g transform="translate(512 600)">
+    <g fill="url(#silver)" stroke="#AEB9C4" stroke-width="10">
+      <circle r="330"/>
+    </g>
+    <g fill="url(#silver)" stroke="#AEB9C4" stroke-width="10">
+      <rect x="-48" y="-392" width="96" height="90" rx="22"/>
+      <rect x="-48" y="-392" width="96" height="90" rx="22" transform="rotate(45)"/>
+      <rect x="-48" y="-392" width="96" height="90" rx="22" transform="rotate(-45)"/>
+      <rect x="-48" y="-392" width="96" height="90" rx="22" transform="rotate(90)"/>
+      <rect x="-48" y="-392" width="96" height="90" rx="22" transform="rotate(-90)"/>
+      <rect x="-48" y="-392" width="96" height="90" rx="22" transform="rotate(135)"/>
+      <rect x="-48" y="-392" width="96" height="90" rx="22" transform="rotate(-135)"/>
+    </g>
+    <circle r="300" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+  <!-- poop character -->
+  <g stroke="#B5763C" stroke-width="12" stroke-linejoin="round">
+    <path d="M512 175 C560 190 600 230 585 285 C640 290 690 330 680 390 L344 390 C334 330 384 290 439 285 C430 240 470 200 512 175 Z" fill="url(#poop)"/>
+    <ellipse cx="512" cy="455" rx="235" ry="105" fill="url(#poop)"/>
+    <ellipse cx="512" cy="640" rx="318" ry="140" fill="url(#poop)"/>
+  </g>
+  <!-- swirl tip -->
+  <path d="M512 175 C540 150 575 150 590 120" fill="none" stroke="#C98A4E" stroke-width="30" stroke-linecap="round"/>
+  <!-- shines -->
+  <ellipse cx="420" cy="420" rx="70" ry="26" fill="#FFFFFF" opacity="0.55" transform="rotate(-12 420 420)"/>
+  <ellipse cx="350" cy="600" rx="80" ry="28" fill="#FFFFFF" opacity="0.5" transform="rotate(-10 350 600)"/>
+  <ellipse cx="470" cy="245" rx="34" ry="16" fill="#FFFFFF" opacity="0.6" transform="rotate(-30 470 245)"/>
+  <!-- googly eyes -->
+  <g stroke="#B5763C" stroke-width="10">
+    <circle cx="420" cy="430" r="74" fill="#FFFFFF"/>
+    <circle cx="610" cy="430" r="74" fill="#FFFFFF"/>
+  </g>
+  <circle cx="440" cy="448" r="36" fill="#1E8C7E"/>
+  <circle cx="590" cy="448" r="36" fill="#1E8C7E"/>
+  <circle cx="452" cy="434" r="13" fill="#FFFFFF"/>
+  <circle cx="602" cy="434" r="13" fill="#FFFFFF"/>
+  <!-- cheeks -->
+  <ellipse cx="335" cy="575" rx="46" ry="28" fill="#F7A8B8" opacity="0.85"/>
+  <ellipse cx="690" cy="575" rx="46" ry="28" fill="#F7A8B8" opacity="0.85"/>
+  <!-- big laughing mouth -->
+  <path d="M400 560 Q512 600 624 560 Q610 700 512 712 Q414 700 400 560 Z" fill="#9C4F5E" stroke="#B5763C" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M430 572 Q512 598 594 572 L590 600 Q512 620 434 600 Z" fill="#FFFFFF"/>
+  <ellipse cx="512" cy="675" rx="62" ry="28" fill="#F48FA6"/>
+  <!-- sparkles and toot puffs -->
+  <g fill="#FFFFFF">
+    <path d="M190 250 l16 40 40 16 -40 16 -16 40 -16 -40 -40 -16 40 -16z"/>
+    <path d="M840 210 l12 30 30 12 -30 12 -12 30 -12 -30 -30 -12 30 -12z"/>
+    <path d="M860 470 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.95">
+    <circle cx="862" cy="800" r="52"/><circle cx="912" cy="768" r="40"/><circle cx="930" cy="828" r="36"/><circle cx="820" cy="840" r="34"/>
+  </g>
+</svg>

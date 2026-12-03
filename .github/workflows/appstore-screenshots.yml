@@ -1,0 +1,76 @@
+name: App Store Screenshots
+
+# Manual only. Captures App Store-size screenshots on the largest iPhone (6.9") and iPad (13").
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  capture:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Generate & build for simulator
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild build -project PoopMachine.xcodeproj -scheme PoopMachine -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+      - name: Capture
+        run: |
+          set -e
+          APP=build/Build/Products/Debug-iphonesimulator/PoopMachine.app
+          BID=$(/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" "$APP/Info.plist")
+          pick() {
+            xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          kind = sys.argv[1]
+          devs = json.load(sys.stdin)["devices"]
+          ds = [d for rt, l in devs.items() if "iOS" in rt for d in l]
+          if kind == "phone":
+              c = [d for d in ds if d["name"].startswith("iPhone") and "Pro Max" in d["name"]]
+          else:
+              c = [d for d in ds if d["name"].startswith("iPad Pro") and "13" in d["name"]]
+          print(c[-1]["udid"] + "|" + c[-1]["name"])' "$1"
+          }
+          mkdir -p store
+          for KIND in phone pad; do
+            R=$(pick $KIND); UDID=${R%%|*}; echo "Using ${R#*|}"
+            xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl install "$UDID" "$APP"
+            shot() {
+              name=$1; seed=$2; shift 2
+              xcrun simctl terminate "$UDID" "$BID" 2>/dev/null || true
+              xcrun simctl launch "$UDID" "$BID" -screenshotSeed $seed -hasSeenGuidedAccessGuide YES -unlockAll YES -demo YES "$@"
+              sleep 5
+              xcrun simctl io "$UDID" screenshot "store/$KIND-$name.png"
+            }
+            shot 1-welcome 11
+            shot 2-flush 12 -skipWelcome YES -forceTemplate 9
+            shot 3-chainpop 13 -skipWelcome YES -forceTemplate 17
+            shot 4-monster 14 -skipWelcome YES -forceTemplate 10
+            shot 5-dino 15 -skipWelcome YES -forceTemplate 19
+            shot 6-abc 16 -skipWelcome YES -forceTemplate 14
+            shot 7-safari 17 -skipWelcome YES -forceTemplate 20
+            shot 8-fireworks 18 -skipWelcome YES -forceTemplate 8
+            xcrun simctl shutdown "$UDID"
+          done
+          ls -la store
+      - name: Publish to the store-screenshots branch
+        run: |
+          cp -r store "$RUNNER_TEMP/store"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan store-screenshots
+          git rm -rf --quiet . || true
+          git clean -fdx --quiet
+          cp "$RUNNER_TEMP"/store/*.png .
+          git add *.png
+          git commit -q -m "Store screenshots for ${GITHUB_SHA::7}"
+          git push -f origin store-screenshots
