@@ -18,5 +18,10 @@ enum LaunchOptions {
     static var skipWelcome: Bool { d.bool(forKey: "skipWelcome") }
     static var demo: Bool { d.bool(forKey: "demo") }
     static var unlockAll: Bool { d.bool(forKey: "unlockAll") }
+    /// 0 night, 1 pastel, 2 bold, 3 deep (screenshots use pastel for a light, consistent look).
+    static var paletteStyle: Int? {
+        guard let s = d.string(forKey: "paletteStyle"), let v = Int(s), (0..<4).contains(v) else { return nil }
+        return v
+    }
     static var openScreen: String? { d.string(forKey: "openScreen") }
 }

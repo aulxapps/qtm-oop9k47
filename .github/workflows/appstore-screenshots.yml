@@ -47,7 +47,7 @@ jobs:
             shot() {
               name=$1; seed=$2; shift 2
               xcrun simctl terminate "$UDID" "$BID" 2>/dev/null || true
-              xcrun simctl launch "$UDID" "$BID" -screenshotSeed $seed -hasSeenGuidedAccessGuide YES -unlockAll YES -demo YES "$@"
+              xcrun simctl launch "$UDID" "$BID" -screenshotSeed $seed -hasSeenGuidedAccessGuide YES -unlockAll YES -demo YES -paletteStyle 1 "$@"
               sleep 5
               xcrun simctl io "$UDID" screenshot "store/$KIND-$name.png"
             }
@@ -58,7 +58,7 @@ jobs:
             shot 5-dino 15 -skipWelcome YES -forceTemplate 19
             shot 6-abc 16 -skipWelcome YES -forceTemplate 14
             shot 7-safari 17 -skipWelcome YES -forceTemplate 20
-            shot 8-fireworks 18 -skipWelcome YES -forceTemplate 8
+            shot 8-bath 18 -skipWelcome YES -forceTemplate 13
             xcrun simctl shutdown "$UDID"
           done
           ls -la store

@@ -63,7 +63,8 @@ struct Palette {
         func frac(_ x: Double) -> Double { x - floor(x) }
         let base = rng.double()
         let start = rng.double()
-        let style = rng.int(0..<4)
+        let randomStyle = rng.int(0..<4)
+        let style = LaunchOptions.paletteStyle ?? randomStyle
         let bg: [Color]
         let dark: Bool
         var sat = 0.85, bri = 1.0
