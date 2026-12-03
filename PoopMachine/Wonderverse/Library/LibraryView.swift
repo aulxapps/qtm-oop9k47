@@ -1,0 +1,297 @@
+import SwiftUI
+import UIKit
+
+/// One world's game-selection library. LEARN shows only educational games, FUN only
+/// entertainment & sensory games. Big covers, spoken names, direct selection.
+struct LibraryView: View {
+    let world: World
+    @State private var appeared = false
+    @State private var tapped: String?
+    @State private var shake: String?
+
+    private var entries: [CatalogEntry] { GameCatalog.entries(for: world) }
+
+    var body: some View {
+        GeometryReader { geo in
+            let wide = geo.size.width > 600
+            let cols = Array(repeating: GridItem(.flexible(), spacing: wide ? 26 : 16), count: wide ? 3 : 2)
+            ZStack(alignment: .top) {
+                LibraryBackdrop(world: world)
+
+                ScrollView(.vertical, showsIndicators: false) {
+                    VStack(spacing: wide ? 26 : 18) {
+                        Color.clear.frame(height: wide ? 150 : 122)
+                        LazyVGrid(columns: cols, spacing: wide ? 28 : 18) {
+                            ForEach(Array(entries.enumerated()), id: \.element.id) { i, e in
+                                GameCoverCard(entry: e, index: i, pressed: tapped == e.id, shaking: shake == e.id)
+                                    .onTapGesture { select(e) }
+                                    .opacity(appeared ? 1 : 0)
+                                    .offset(y: appeared ? 0 : 40)
+                                    .animation(.spring(response: 0.55, dampingFraction: 0.75).delay(Double(i) * 0.05), value: appeared)
+                            }
+                        }
+                        .padding(.horizontal, wide ? 40 : 16)
+                        Color.clear.frame(height: 110)
+                    }
+                }
+
+                LibraryHeader(world: world)
+                    .padding(.top, geo.safeAreaInsets.top + 6)
+            }
+            .overlay(alignment: .bottomTrailing) {
+                WorldSwitchButton(target: world.other)
+                    .padding(.trailing, 18)
+                    .padding(.bottom, geo.safeAreaInsets.bottom + 14)
+            }
+        }
+        .ignoresSafeArea()
+        .onAppear {
+            appeared = true
+            Sfx.chime(world == .learn ? 79 : 84)
+        }
+    }
+
+    private func select(_ e: CatalogEntry) {
+        guard tapped == nil else { return }
+        Haptics.tap()
+        guard e.isUnlocked else {
+            Sfx.squeak()
+            FunnyVoice.shared.teach("This one is locked. Ask a grown-up!")
+            withAnimation(.default) { shake = e.id }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { shake = nil }
+            return
+        }
+        Sfx.boing()
+        FunnyVoice.shared.teach(e.spokenName)
+        withAnimation(.spring(response: 0.3, dampingFraction: 0.5)) { tapped = e.id }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) {
+            AppNav.shared.play(e)
+            tapped = nil
+        }
+    }
+}
+
+// MARK: - Header
+
+struct LibraryHeader: View {
+    let world: World
+
+    var body: some View {
+        HStack(alignment: .center, spacing: 14) {
+            Button {
+                Sfx.whoosh(); Haptics.tap()
+                AppNav.shared.home()
+            } label: {
+                ZStack {
+                    Circle().fill(.white).shadow(color: world.deep.opacity(0.25), radius: 8, y: 4)
+                    Image(systemName: "house.fill")
+                        .font(.system(size: 30, weight: .black))
+                        .foregroundStyle(world.deep)
+                }
+                .frame(width: 74, height: 74)
+            }
+            .buttonStyle(SquishButtonStyle())
+            .accessibilityLabel("Home")
+
+            VStack(alignment: .leading, spacing: 0) {
+                Text(world.title)
+                    .font(.system(size: 40, weight: .black, design: .rounded))
+                    .foregroundStyle(world.deep)
+                Text(world.subtitle)
+                    .font(.system(size: 17, weight: .heavy, design: .rounded))
+                    .foregroundStyle(world.deep.opacity(0.75))
+            }
+            .padding(.horizontal, 18).padding(.vertical, 6)
+            .background(Capsule().fill(.white.opacity(0.88)).shadow(color: world.deep.opacity(0.18), radius: 10, y: 4))
+            Spacer(minLength: 70)          // room for the parent lock in the corner
+        }
+        .padding(.horizontal, 16)
+    }
+}
+
+/// Little portal to the other world (LEARN ↔ FUN) without going through the homepage.
+struct WorldSwitchButton: View {
+    let target: World
+    var body: some View {
+        Button {
+            Sfx.whoosh(); Haptics.tap()
+            FunnyVoice.shared.teach(target.spoken)
+            AppNav.shared.open(target)
+        } label: {
+            HStack(spacing: 8) {
+                Image(systemName: target == .learn ? "book.fill" : "balloon.2.fill")
+                    .font(.system(size: 22, weight: .black))
+                Text(target.title)
+                    .font(.system(size: 24, weight: .black, design: .rounded))
+            }
+            .foregroundStyle(target.deep)
+            .padding(.horizontal, 22).padding(.vertical, 16)
+            .background(Capsule().fill(target.tint).shadow(color: target.deep.opacity(0.3), radius: 10, y: 5))
+            .overlay(Capsule().stroke(.white, lineWidth: 4))
+        }
+        .buttonStyle(SquishButtonStyle())
+        .accessibilityLabel("Go to \(target.title)")
+    }
+}
+
+struct SquishButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed ? 0.88 : 1)
+            .animation(.spring(response: 0.25, dampingFraction: 0.55), value: configuration.isPressed)
+    }
+}
+
+// MARK: - Backdrop
+
+/// The inside of the doorway the child just flew through (from the approved homepage art),
+/// softened, with drifting sparkles. Replaced by dedicated library artwork when supplied.
+struct LibraryBackdrop: View {
+    let world: World
+
+    var body: some View {
+        ZStack {
+            if let img = ArtLoader.image("library_\(world.rawValue)") {
+                Image(uiImage: img).resizable().scaledToFill()
+            } else {
+                LinearGradient(colors: [world.tint, .white], startPoint: .top, endPoint: .bottom)
+            }
+            LinearGradient(colors: [.white.opacity(0.25), .white.opacity(0.05), .white.opacity(0.35)], startPoint: .top, endPoint: .bottom)
+            TimelineView(.animation) { tl in
+                Canvas { ctx, size in
+                    let t = tl.date.timeIntervalSinceReferenceDate
+                    for i in 0..<36 {
+                        let fx = Double((i * 7919) % 1000) / 1000, fy = Double((i * 104729) % 1000) / 1000
+                        let x = (fx * size.width + sin(t * 0.4 + Double(i)) * 30)
+                        var y = (fy - t * 0.012 * (0.5 + fx)).truncatingRemainder(dividingBy: 1)
+                        if y < 0 { y += 1 }
+                        let r = 2.5 + 2.5 * fx
+                        let a = 0.25 + 0.3 * (sin(t * 2 + Double(i)) + 1) / 2
+                        ctx.fill(Path(ellipseIn: CGRect(x: x - r, y: y * size.height - r, width: r * 2, height: r * 2)),
+                                 with: .color(.white.opacity(a)))
+                    }
+                }
+            }
+            .allowsHitTesting(false)
+        }
+        .ignoresSafeArea()
+    }
+}
+
+// MARK: - Cover card
+
+struct GameCoverCard: View {
+    let entry: CatalogEntry
+    let index: Int
+    let pressed: Bool
+    let shaking: Bool
+    @State private var cover: UIImage?
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: 1.0 / 30)) { tl in
+            let t = tl.date.timeIntervalSinceReferenceDate
+            let bob = sin(t * 1.6 + Double(index) * 0.9) * 4
+            card
+                .offset(y: bob)
+                .rotationEffect(.degrees(shaking ? sin(t * 60) * 5 : 0))
+        }
+        .scaleEffect(pressed ? 1.08 : 1)
+        .onAppear {
+            guard cover == nil else { return }
+            DispatchQueue.main.async { cover = CoverFactory.cover(for: entry) }
+        }
+        .accessibilityElement()
+        .accessibilityLabel(entry.title)
+        .accessibilityAddTraits(.isButton)
+    }
+
+    private var card: some View {
+        VStack(spacing: 0) {
+            ZStack {
+                if let cover {
+                    Image(uiImage: cover).resizable().scaledToFill()
+                } else {
+                    entry.world.tint
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .aspectRatio(0.9, contentMode: .fit)
+            .clipped()
+            .overlay(alignment: .topTrailing) {
+                if !entry.isUnlocked {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 18, weight: .black))
+                        .foregroundStyle(.white)
+                        .padding(10)
+                        .background(Circle().fill(entry.world.deep.opacity(0.8)))
+                        .padding(8)
+                }
+            }
+            Text(entry.title)
+                .font(.system(size: 17, weight: .black, design: .rounded))
+                .foregroundStyle(entry.world.deep)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(0.7)
+                .frame(maxWidth: .infinity, minHeight: 50)
+                .padding(.horizontal, 8)
+                .background(Color(red: 1, green: 0.98, blue: 0.94))
+        }
+        .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(.white, lineWidth: 5))
+        .shadow(color: entry.world.deep.opacity(0.28), radius: 12, y: 6)
+        .saturation(entry.isUnlocked ? 1 : 0.55)
+    }
+}
+
+/// Builds covers: supplied illustrated cover if bundled (cover_<id>), otherwise a live snapshot of
+/// the real game with its hero character, so every cover shows the actual game environment.
+enum CoverFactory {
+    private static var cache: [String: UIImage] = [:]
+
+    static func cover(for e: CatalogEntry) -> UIImage? {
+        if let c = cache[e.id] { return c }
+        let img: UIImage? = MainActor.assumeIsolated { render(e) }
+        if let img { cache[e.id] = img }
+        return img
+    }
+
+    @MainActor private static func render(_ e: CatalogEntry) -> UIImage? {
+        if let art = ArtLoader.image(e.coverAsset) { return art }
+        let size = CGSize(width: 360, height: 400)
+        let content: AnyView
+        switch e.kind {
+        case .classic(let tmpl):
+            let seed = e.id.utf8.reduce(UInt64(7)) { $0 &* 31 &+ UInt64($1) }
+            let game = ProceduralGameEngine.makeGame(template: tmpl, seed: seed)
+            // Warm the game up silently so the snapshot shows it in motion.
+            SoundEngine.suppressed = true; FunnyVoice.suppressed = true
+            for i in 0..<100 { game.step(to: Double(i) / 60, size: size) }
+            SoundEngine.suppressed = false; FunnyVoice.suppressed = false
+            content = AnyView(Canvas(opaque: true) { ctx, _ in game.render(in: ctx) }.frame(width: size.width, height: size.height))
+        case .premium:
+            content = AnyView(LinearGradient(colors: [e.world.tint, .white], startPoint: .top, endPoint: .bottom).frame(width: size.width, height: size.height))
+        }
+        let view = ZStack(alignment: .bottomTrailing) {
+            content
+            Canvas { ctx, sz in
+                var c = ctx
+                c.translateBy(x: sz.width / 2, y: sz.height / 2)
+                if !Cartoon.draw(e.hero, in: c, size: sz.width * 0.9) {
+                    c.draw(Text(e.hero).font(.system(size: sz.width * 0.75)), at: .zero, anchor: .center)
+                }
+            }
+            .frame(width: e.isPremiumHero ? 230 : 150, height: e.isPremiumHero ? 230 : 150)
+            .shadow(color: .black.opacity(0.18), radius: 6, y: 4)
+            .padding(e.isPremiumHero ? 65 : 8)
+        }
+        .frame(width: size.width, height: size.height)
+        let r = ImageRenderer(content: view)
+        r.scale = 2
+        return r.uiImage
+    }
+}
+
+private extension CatalogEntry {
+    var isPremiumHero: Bool { if case .premium = kind { return true }; return false }
+}

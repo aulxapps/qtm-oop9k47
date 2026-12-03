@@ -40,6 +40,7 @@ struct BabyProofContainerView<Content: View>: View {
     @AppStorage(AppSettings.Keys.keepAwake) private var keepAwake = true
     // scenePhase isn't delivered to SwiftUI hosted in a UIKit scene, so track activity directly.
     @State private var appActive = true
+    @ObservedObject private var nav = AppNav.shared
 
     init(@ViewBuilder content: () -> Content) {
         self.content = content()
@@ -50,9 +51,16 @@ struct BabyProofContainerView<Content: View>: View {
             .environment(\.gamesPaused, sheet != nil || !appActive)
             .ignoresSafeArea()
             .overlay(alignment: .topTrailing) {
-                ParentModeButton { sheet = .gate }
-                    .padding(.top, 4)
-                    .padding(.trailing, 10)
+                // The homepage artwork has its own "Grown-ups" cloud (same 3-second hold), so the
+                // generic lock is only shown on the other screens.
+                if nav.screen != .home || LaunchOptions.forcedTemplate != nil {
+                    ParentModeButton { sheet = .gate }
+                        .padding(.top, 4)
+                        .padding(.trailing, 10)
+                }
+            }
+            .onReceive(NotificationCenter.default.publisher(for: .wonderOpenParentGate)) { _ in
+                sheet = .gate
             }
             .statusBarHidden(true)
             .persistentSystemOverlays(.hidden)

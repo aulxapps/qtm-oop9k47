@@ -24,4 +24,6 @@ enum LaunchOptions {
         return v
     }
     static var openScreen: String? { d.string(forKey: "openScreen") }
+    /// Wonderverse start screen for screenshots: "home", "learn", "fun" or "game:<catalogID>".
+    static var startScreen: String? { d.string(forKey: "startScreen") }
 }

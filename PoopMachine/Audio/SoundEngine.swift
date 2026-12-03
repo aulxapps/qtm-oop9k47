@@ -6,6 +6,8 @@ import QuartzCore
 /// All calls come from the main thread.
 final class SoundEngine: NSObject {
     static let shared = SoundEngine()
+    /// Set while a game is being run off-screen (e.g. to snapshot a library cover).
+    static var suppressed = false
 
     private let engine = AVAudioEngine()
     private let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!
@@ -58,7 +60,7 @@ final class SoundEngine: NSObject {
     }
 
     func play(_ sound: Sound, volume: Float = 1, minInterval: CFTimeInterval = 0.03) {
-        guard AppSettings.soundEnabled else { return }
+        guard AppSettings.soundEnabled, !Self.suppressed else { return }
         let now = CACurrentMediaTime()
         if let last = lastPlayed[sound], now - last < minInterval { return }
         lastPlayed[sound] = now

@@ -163,7 +163,15 @@ struct GameConfig {
 enum ProceduralGameEngine {
 
     static func makeGame(index: Int, sessionSeed: UInt64) -> MiniGame {
-        let c = config(index: index, sessionSeed: sessionSeed)
+        make(config(index: index, sessionSeed: sessionSeed))
+    }
+
+    /// Library entry point: a specific game, chosen directly by the child (fresh variation each visit).
+    static func makeGame(template: GameTemplate, seed: UInt64 = UInt64.random(in: 1...UInt64.max)) -> MiniGame {
+        make(config(index: 0, sessionSeed: seed, forcedTemplate: template))
+    }
+
+    private static func make(_ c: GameConfig) -> MiniGame {
         switch c.template {
         case .bubblePop: return BubblePopGame(config: c)
         case .piano: return PianoGame(config: c)
@@ -195,9 +203,9 @@ enum ProceduralGameEngine {
         }
     }
 
-    static func config(index: Int, sessionSeed: UInt64) -> GameConfig {
+    static func config(index: Int, sessionSeed: UInt64, forcedTemplate: GameTemplate? = nil) -> GameConfig {
         var rng = SeededRandom(seed: SeededRandom.mix(sessionSeed, UInt64(bitPattern: Int64(index))))
-        let template = LaunchOptions.forcedTemplate ?? Self.template(for: index, sessionSeed: sessionSeed)
+        let template = forcedTemplate ?? LaunchOptions.forcedTemplate ?? Self.template(for: index, sessionSeed: sessionSeed)
         let palette = Palette.generate(&rng, template: template)
         let theme = rng.pick(CharacterTheme.allCases)
         var characters = theme.emojis.shuffled(using: &rng)

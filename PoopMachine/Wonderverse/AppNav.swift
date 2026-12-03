@@ -1,0 +1,79 @@
+import SwiftUI
+
+extension Notification.Name {
+    /// Posted by the homepage "Grown-ups" cloud after its 3-second hold.
+    static let wonderOpenParentGate = Notification.Name("WonderverseOpenParentGate")
+}
+
+/// Navigation for the Wonderverse: Home → LEARN or FUN library → a game → back to that same library.
+/// Only ever touched from the main thread (UI and SpriteKit callbacks).
+final class AppNav: ObservableObject {
+    static let shared = AppNav()
+
+    enum Screen: Equatable {
+        case home
+        case library(World)
+        case game(String)          // CatalogEntry.id
+    }
+
+    @Published private(set) var screen: Screen = .home
+    /// Which world the child came from (used when a game exits).
+    private(set) var lastWorld: World = .learn
+
+    init() {
+        switch LaunchOptions.startScreen ?? "" {
+        case "learn": screen = .library(.learn); lastWorld = .learn
+        case "fun": screen = .library(.fun); lastWorld = .fun
+        case let s where s.hasPrefix("game:"):
+            let id = String(s.dropFirst(5))
+            if let e = GameCatalog.entry(id: id) { screen = .game(id); lastWorld = e.world }
+        default: break
+        }
+    }
+
+    func open(_ world: World) {
+        lastWorld = world
+        withAnimation(.easeInOut(duration: 0.45)) { screen = .library(world) }
+    }
+
+    func play(_ entry: CatalogEntry) {
+        lastWorld = entry.world
+        withAnimation(.easeInOut(duration: 0.4)) { screen = .game(entry.id) }
+    }
+
+    /// Exiting a game always lands in that game's own library, never the other world.
+    func exitGame() {
+        if case .game(let id) = screen, let e = GameCatalog.entry(id: id) { lastWorld = e.world }
+        withAnimation(.easeInOut(duration: 0.4)) { screen = .library(lastWorld) }
+    }
+
+    func home() {
+        withAnimation(.easeInOut(duration: 0.45)) { screen = .home }
+    }
+}
+
+/// Root of the new experience. (The old endless feed is still used only by the screenshot pipeline.)
+struct WonderverseRootView: View {
+    @ObservedObject private var nav = AppNav.shared
+
+    var body: some View {
+        ZStack {
+            switch nav.screen {
+            case .home:
+                HomeView()
+                    .transition(.opacity)
+            case .library(let world):
+                LibraryView(world: world)
+                    .id(world)
+                    .transition(.asymmetric(insertion: .scale(scale: 1.08).combined(with: .opacity), removal: .opacity))
+            case .game(let id):
+                if let entry = GameCatalog.entry(id: id) {
+                    GamePlayerView(entry: entry)
+                        .transition(.asymmetric(insertion: .scale(scale: 0.9).combined(with: .opacity), removal: .opacity))
+                }
+            }
+        }
+        .background(Color(red: 0.98, green: 0.95, blue: 0.92))
+        .onAppear { GameCatalog.validate() }
+    }
+}

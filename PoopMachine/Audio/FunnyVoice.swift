@@ -5,6 +5,8 @@ import QuartzCore
 /// (works offline; nothing leaves the phone). Rate-limited so it never chatters non-stop.
 final class FunnyVoice {
     static let shared = FunnyVoice()
+    /// Set while a game is being run off-screen (e.g. to snapshot a library cover).
+    static var suppressed = false
     private let synth = AVSpeechSynthesizer()
     private var lastSpoke: CFTimeInterval = 0
     private lazy var voice: AVSpeechSynthesisVoice? = {
@@ -29,6 +31,7 @@ final class FunnyVoice {
     private var teachingUntil: CFTimeInterval = 0
 
     private func speak(_ text: String, pitch: Float, rate: Float) {
+        guard !Self.suppressed else { return }
         lastSpoke = CACurrentMediaTime()
         if synth.isSpeaking { synth.stopSpeaking(at: .immediate) }
         let u = AVSpeechUtterance(string: text)

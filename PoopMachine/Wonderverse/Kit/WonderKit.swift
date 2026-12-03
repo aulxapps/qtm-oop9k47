@@ -1,0 +1,295 @@
+import SpriteKit
+import SwiftUI
+import UIKit
+
+// Shared building blocks for every Wonderverse scene (homepage, libraries' live art, premium games).
+// One implementation of each effect, reused everywhere: art loading, jelly squash & stretch,
+// reaction envelopes, alpha-accurate hit tests, glows, particle bursts and sound shortcuts.
+
+// MARK: - Art loading
+
+enum ArtLoader {
+    private static var textures: [String: SKTexture] = [:]
+    private static var masks: [String: AlphaMask] = [:]
+
+    /// Loads a loose bundle image ("home_panda" → home_panda.png / .jpg). Cached.
+    static func texture(_ name: String) -> SKTexture? {
+        if let t = textures[name] { return t }
+        guard let img = image(name) else { return nil }
+        let t = SKTexture(image: img)
+        t.filteringMode = .linear
+        textures[name] = t
+        return t
+    }
+
+    static func image(_ name: String) -> UIImage? {
+        for ext in ["png", "jpg"] {
+            if let p = Bundle.main.path(forResource: name, ofType: ext), let i = UIImage(contentsOfFile: p) { return i }
+        }
+        return UIImage(named: name)
+    }
+
+    static func exists(_ name: String) -> Bool {
+        Bundle.main.path(forResource: name, ofType: "png") != nil || Bundle.main.path(forResource: name, ofType: "jpg") != nil
+    }
+
+    static func mask(_ name: String) -> AlphaMask? {
+        if let m = masks[name] { return m }
+        guard let img = image(name), let m = AlphaMask(image: img) else { return nil }
+        masks[name] = m
+        return m
+    }
+}
+
+/// Low-resolution alpha map so taps only count on the visible part of a cut-out sprite.
+struct AlphaMask {
+    let w: Int, h: Int
+    private let data: [UInt8]
+
+    init?(image: UIImage, step: Int = 6) {
+        guard let cg = image.cgImage else { return nil }
+        w = max(1, cg.width / step); h = max(1, cg.height / step)
+        var buf = [UInt8](repeating: 0, count: w * h)
+        let ok: Bool = buf.withUnsafeMutableBytes { raw in
+            guard let ctx = CGContext(data: raw.baseAddress, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w,
+                                      space: CGColorSpaceCreateDeviceGray(), bitmapInfo: CGImageAlphaInfo.alphaOnly.rawValue) else { return false }
+            ctx.draw(cg, in: CGRect(x: 0, y: 0, width: w, height: h))
+            return true
+        }
+        guard ok else { return nil }
+        data = buf
+    }
+
+    /// u, v in 0...1 with v = 0 at the TOP of the image.
+    func isOpaque(u: CGFloat, v: CGFloat, threshold: UInt8 = 40) -> Bool {
+        guard u >= 0, u < 1, v >= 0, v < 1 else { return false }
+        // Bitmap memory is stored top row first, so v (0 = top) maps straight to the row.
+        let x = Int(u * CGFloat(w)), y = Int(v * CGFloat(h))
+        return data[min(h - 1, max(0, y)) * w + min(w - 1, x)] > threshold
+    }
+}
+
+// MARK: - Jelly squash & stretch (SKWarpGeometryGrid)
+
+enum JellyWarp {
+    static let rows = 10
+    private static let source: [SIMD2<Float>] = {
+        var s: [SIMD2<Float>] = []
+        for r in 0...rows { for c in 0...1 { s.append(SIMD2(Float(c), Float(r) / Float(rows))) } }
+        return s
+    }()
+
+    /// squash: + taller / − flatter. sway: sideways lean of the top (fraction of width).
+    /// anchorFromTop: the row that stays fixed (1 = feet, 0.64 = Plop's waist inside his cloud).
+    static func apply(to node: SKSpriteNode, squash: CGFloat, sway: CGFloat, anchorFromTop: CGFloat = 1) {
+        let anchor = Float(1 - anchorFromTop)
+        let sy = 1 + Float(squash)
+        var dst: [SIMD2<Float>] = []
+        dst.reserveCapacity(source.count)
+        for p in source {
+            let u = p.x, vs = p.y
+            if vs <= anchor { dst.append(p); continue }
+            let k = vs - anchor
+            let sx = 1 - Float(squash) * 0.55 * (1 - (1 - vs) * 0.4)
+            dst.append(SIMD2(0.5 + (u - 0.5) * sx + Float(sway) * k * k, anchor + k * sy))
+        }
+        node.warpGeometry = SKWarpGeometryGrid(columns: 1, rows: rows, sourcePositions: source, destinationPositions: dst)
+    }
+}
+
+/// Anticipation squash → jump & stretch → landing wobble. p = seconds since tap / duration.
+struct Reaction {
+    var jump: CGFloat = 0     // 0...1 of jump height
+    var squash: CGFloat = 0
+
+    static func at(_ p: Double) -> Reaction {
+        guard p >= 0, p <= 1.6 else { return Reaction() }
+        if p < 0.14 { return Reaction(jump: 0, squash: -0.13 * sin(p / 0.14 * .pi / 2)) }
+        if p < 0.62 { let q = (p - 0.14) / 0.48; return Reaction(jump: sin(q * .pi), squash: 0.09 * cos(q * .pi)) }
+        let q = p - 0.62
+        return Reaction(jump: 0, squash: -0.12 * exp(-q * 5) * cos(q * 26))
+    }
+}
+
+// MARK: - Procedural textures (glows, particles)
+
+enum FXTexture {
+    private static var cache: [String: SKTexture] = [:]
+
+    private static func make(_ key: String, size: CGSize, draw: (CGContext, CGSize) -> Void) -> SKTexture {
+        if let t = cache[key] { return t }
+        let r = UIGraphicsImageRenderer(size: size)
+        let img = r.image { draw($0.cgContext, size) }
+        let t = SKTexture(image: img)
+        cache[key] = t
+        return t
+    }
+
+    static var glow: SKTexture {
+        make("glow", size: CGSize(width: 128, height: 128)) { c, s in
+            let colors = [UIColor.white.withAlphaComponent(1).cgColor, UIColor.white.withAlphaComponent(0.35).cgColor, UIColor.white.withAlphaComponent(0).cgColor] as CFArray
+            let g = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: colors, locations: [0, 0.35, 1])!
+            c.drawRadialGradient(g, startCenter: CGPoint(x: s.width / 2, y: s.height / 2), startRadius: 0,
+                                 endCenter: CGPoint(x: s.width / 2, y: s.height / 2), endRadius: s.width / 2, options: [])
+        }
+    }
+
+    static var beam: SKTexture {
+        make("beam", size: CGSize(width: 32, height: 256)) { c, s in
+            let colors = [UIColor.white.cgColor, UIColor.white.withAlphaComponent(0).cgColor] as CFArray
+            let g = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: colors, locations: [0, 1])!
+            c.drawLinearGradient(g, start: CGPoint(x: 0, y: 0), end: CGPoint(x: 0, y: s.height), options: [])
+        }
+    }
+
+    static func symbol(_ name: String) -> SKTexture {
+        make("sym-\(name)", size: CGSize(width: 64, height: 64)) { _, s in
+            let cfg = UIImage.SymbolConfiguration(pointSize: 48, weight: .black)
+            if let img = UIImage(systemName: name, withConfiguration: cfg)?.withTintColor(.white, renderingMode: .alwaysOriginal) {
+                img.draw(in: CGRect(origin: .zero, size: s).insetBy(dx: 4, dy: 4))
+            }
+        }
+    }
+
+    static var bubble: SKTexture {
+        make("bubble", size: CGSize(width: 96, height: 96)) { c, s in
+            let r = CGRect(origin: .zero, size: s).insetBy(dx: 4, dy: 4)
+            c.setFillColor(UIColor.white.withAlphaComponent(0.18).cgColor); c.fillEllipse(in: r)
+            c.setStrokeColor(UIColor.white.withAlphaComponent(0.95).cgColor); c.setLineWidth(4); c.strokeEllipse(in: r)
+            c.setFillColor(UIColor.white.withAlphaComponent(0.9).cgColor)
+            c.fillEllipse(in: CGRect(x: s.width * 0.26, y: s.height * 0.22, width: s.width * 0.18, height: s.height * 0.12))
+        }
+    }
+
+    /// Renders one of the 44 CartoonKit characters into a texture (used until supplied artwork replaces it).
+    static func cartoon(_ key: String, size: CGFloat = 220) -> SKTexture {
+        if let t = cache["cartoon-\(key)-\(size)"] { return t }
+        let img: UIImage = MainActor.assumeIsolated { renderCartoon(key, size: size) }
+        let t = SKTexture(image: img)
+        cache["cartoon-\(key)-\(size)"] = t
+        return t
+    }
+
+    @MainActor static func renderCartoon(_ key: String, size: CGFloat) -> UIImage {
+        let view = Canvas { ctx, sz in
+            var c = ctx
+            c.translateBy(x: sz.width / 2, y: sz.height / 2)       // CartoonKit draws centred on the origin
+            if !Cartoon.draw(key, in: c, size: sz.width * 0.92) {
+                c.draw(Text(key).font(.system(size: sz.width * 0.8)), at: .zero, anchor: .center)
+            }
+        }.frame(width: size, height: size)
+        let r = ImageRenderer(content: view)
+        r.scale = 2
+        return r.uiImage ?? UIImage()
+    }
+}
+
+// MARK: - Particle bursts
+
+enum Burst {
+    enum Kind { case stars, hearts, notes, bubbles, sparkles, foam, droplets }
+
+    static let pastel: [UIColor] = [
+        UIColor(red: 1.0, green: 0.85, blue: 0.29, alpha: 1), UIColor(red: 1.0, green: 0.62, blue: 0.77, alpha: 1),
+        UIColor(red: 0.62, green: 0.86, blue: 1.0, alpha: 1), UIColor(red: 0.72, green: 0.94, blue: 0.77, alpha: 1),
+        UIColor(red: 0.79, green: 0.66, blue: 1.0, alpha: 1),
+    ]
+
+    @discardableResult
+    static func emit(_ kind: Kind, at p: CGPoint, in parent: SKNode, count: Int = 14, scale: CGFloat = 1, z: CGFloat = 500) -> SKNode {
+        let holder = SKNode()
+        holder.position = p
+        holder.zPosition = z
+        parent.addChild(holder)
+        let colors: [UIColor]
+        let tex: SKTexture
+        switch kind {
+        case .stars: tex = FXTexture.symbol("star.fill"); colors = pastel
+        case .hearts: tex = FXTexture.symbol("heart.fill"); colors = [pastel[1], UIColor(red: 1, green: 0.75, blue: 0.85, alpha: 1)]
+        case .notes: tex = FXTexture.symbol("music.note"); colors = [UIColor(red: 0.56, green: 0.42, blue: 0.85, alpha: 1), pastel[2]]
+        case .bubbles, .foam: tex = FXTexture.bubble; colors = [.white]
+        case .sparkles: tex = FXTexture.symbol("sparkle"); colors = [pastel[0], .white]
+        case .droplets: tex = FXTexture.glow; colors = [UIColor(red: 0.62, green: 0.86, blue: 1.0, alpha: 1)]
+        }
+        let per = max(1, count / colors.count)
+        for c in colors {
+            let e = SKEmitterNode()
+            e.particleTexture = tex
+            e.particleColor = c
+            e.particleColorBlendFactor = 1
+            e.numParticlesToEmit = per
+            e.particleBirthRate = 4000
+            e.particleLifetime = kind == .foam ? 1.8 : 1.1
+            e.particleLifetimeRange = 0.4
+            e.emissionAngleRange = .pi * 2
+            e.particleSpeed = (kind == .foam ? 90 : 420) * scale
+            e.particleSpeedRange = 260 * scale
+            e.yAcceleration = (kind == .bubbles || kind == .foam) ? 160 * scale : -900 * scale
+            e.particleAlphaSpeed = -0.8
+            e.particleScale = (kind == .bubbles || kind == .foam ? 0.55 : 0.45) * scale
+            e.particleScaleRange = 0.25 * scale
+            e.particleRotationRange = .pi
+            e.particleRotationSpeed = kind == .bubbles ? 0 : 3
+            e.particleBlendMode = kind == .sparkles ? .add : .alpha
+            holder.addChild(e)
+        }
+        holder.run(.sequence([.wait(forDuration: 2.6), .removeFromParent()]))
+        return holder
+    }
+}
+
+// MARK: - Glow sprites
+
+extension SKSpriteNode {
+    static func glow(color: UIColor, radius: CGFloat) -> SKSpriteNode {
+        let n = SKSpriteNode(texture: FXTexture.glow)
+        n.size = CGSize(width: radius * 2, height: radius * 2)
+        n.color = color
+        n.colorBlendFactor = 1
+        n.blendMode = .add
+        return n
+    }
+}
+
+// MARK: - Sound & voice shortcuts
+
+enum Sfx {
+    static func boing() { SoundEngine.shared.play(.boing) }
+    static func giggle() { SoundEngine.shared.play(.giggle(Int.random(in: 0...2))) }
+    static func pop() { SoundEngine.shared.play(.pop(Int.random(in: 0...4))) }
+    static func chime(_ n: Int = 84) { SoundEngine.shared.play(.chime(n)) }
+    static func whoosh() { SoundEngine.shared.play(.whoosh) }
+    static func toot() { SoundEngine.shared.play(.toot(Int.random(in: 0...2))) }
+    static func drum() { SoundEngine.shared.play(.plop(0), volume: 1); SoundEngine.shared.play(.boom(0), volume: 0.35) }
+    static func sparkle() { SoundEngine.shared.play(.sparkle) }
+    static func tada() { SoundEngine.shared.play(.tada) }
+    static func splash() { SoundEngine.shared.play(.splash(Int.random(in: 0...2)), minInterval: 0.08) }
+    static func squeak() { SoundEngine.shared.play(.squeak(Int.random(in: 0...3)), minInterval: 0.09) }
+    static func click() { SoundEngine.shared.play(.click) }
+    static func say(_ s: String) { FunnyVoice.shared.teach(s) }
+}
+
+// MARK: - Base scene
+
+/// Common scene behaviour: multi-touch, a running clock, and an exit hook.
+class WonderScene: SKScene {
+    var onExit: (() -> Void)?
+    private(set) var t: TimeInterval = 0
+    private var last: TimeInterval = 0
+    var dt: TimeInterval = 0
+
+    override func didMove(to view: SKView) {
+        view.isMultipleTouchEnabled = true
+        view.ignoresSiblingOrder = true
+    }
+
+    override func update(_ currentTime: TimeInterval) {
+        dt = last == 0 ? 1.0 / 60 : min(1.0 / 20, currentTime - last)
+        last = currentTime
+        t += dt
+        tick(dt)
+    }
+
+    /// Override for per-frame logic.
+    func tick(_ dt: TimeInterval) {}
+}

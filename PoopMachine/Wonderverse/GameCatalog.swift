@@ -1,0 +1,98 @@
+import SwiftUI
+
+/// The two completely separate worlds. A game belongs to exactly one of them, and exiting a game
+/// always returns to its own world's library.
+enum World: String, CaseIterable, Identifiable {
+    case learn, fun
+    var id: String { rawValue }
+
+    var title: String { self == .learn ? "LEARN" : "FUN" }
+    var subtitle: String { self == .learn ? "Discover & Explore" : "Play & Giggle" }
+    var spoken: String { self == .learn ? "Learn! Discover and explore!" : "Fun! Play and giggle!" }
+    var other: World { self == .learn ? .fun : .learn }
+
+    /// Soft palette taken from the approved homepage (no red / black / dark blue).
+    var tint: Color { self == .learn ? Color(red: 0.62, green: 0.84, blue: 0.70) : Color(red: 1.0, green: 0.80, blue: 0.62) }
+    var deep: Color { self == .learn ? Color(red: 0.45, green: 0.33, blue: 0.70) : Color(red: 0.86, green: 0.44, blue: 0.30) }
+}
+
+/// Premium games built as SpriteKit scenes.
+enum PremiumGame: String {
+    case alphabetVillage, carWash
+}
+
+/// How a catalogue entry is played.
+enum GameKind {
+    case classic(GameTemplate)     // existing Canvas mini-game, launched directly (no feed)
+    case premium(PremiumGame)      // new SpriteKit game
+}
+
+struct CatalogEntry: Identifiable {
+    let id: String
+    let title: String
+    let spokenName: String
+    let world: World
+    let kind: GameKind
+    /// Hero character drawn on the generated cover (Cartoon table key).
+    let hero: String
+    /// Bundle image used as the illustrated cover once ChatGPT artwork is supplied ("cover_<id>.jpg").
+    var coverAsset: String { "cover_\(id)" }
+
+    var isFree: Bool {
+        switch kind {
+        case .classic(let t): return AccessState.freeTemplates.contains(t)
+        case .premium: return false     // premium games are part of the one-time unlock (pricing unchanged)
+        }
+    }
+    var isUnlocked: Bool { AccessState.fullAccess || isFree }
+}
+
+enum GameCatalog {
+    static let all: [CatalogEntry] = learn + fun
+
+    static func entries(for world: World) -> [CatalogEntry] { world == .learn ? learn : fun }
+    static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } }
+
+    // MARK: LEARN — Discover & Explore (educational only)
+    static let learn: [CatalogEntry] = [
+        .init(id: "alphabetVillage", title: "Magical Alphabet Village", spokenName: "Magical Alphabet Village!", world: .learn, kind: .premium(.alphabetVillage), hero: "🐵"),
+        .init(id: "abc", title: "ABC Party", spokenName: "A B C Party!", world: .learn, kind: .classic(.abc), hero: "🍎"),
+        .init(id: "traceLetters", title: "Letter Tracing", spokenName: "Letter tracing!", world: .learn, kind: .classic(.traceLetters), hero: "🐛"),
+        .init(id: "counting", title: "Counting Fun", spokenName: "Counting fun! One, two, three!", world: .learn, kind: .classic(.counting), hero: "🍓"),
+        .init(id: "colorsShapes", title: "Colours & Shapes", spokenName: "Colours and shapes!", world: .learn, kind: .classic(.colorsShapes), hero: "🦋"),
+        .init(id: "colorSort", title: "Colour Sort", spokenName: "Colour sort!", world: .learn, kind: .classic(.colorSort), hero: "🍇"),
+        .init(id: "shadowMatch", title: "Shadow Match", spokenName: "Shadow match!", world: .learn, kind: .classic(.shadowMatch), hero: "🐘"),
+        .init(id: "bodyParts", title: "My Body", spokenName: "My body! Head, shoulders, knees and toes!", world: .learn, kind: .classic(.bodyParts), hero: "🦒"),
+        .init(id: "feelings", title: "Feelings Faces", spokenName: "Feelings faces!", world: .learn, kind: .classic(.feelings), hero: "🐱"),
+        .init(id: "animalSafari", title: "Animal Safari", spokenName: "Animal safari!", world: .learn, kind: .classic(.animalSafari), hero: "🦁"),
+    ]
+
+    // MARK: FUN — Play & Giggle (entertainment & sensory only)
+    static let fun: [CatalogEntry] = [
+        .init(id: "carWash", title: "Ultimate Car Wash", spokenName: "Ultimate car wash!", world: .fun, kind: .premium(.carWash), hero: "🐶"),
+        .init(id: "bubblePop", title: "Bubble Pop", spokenName: "Bubble pop!", world: .fun, kind: .classic(.bubblePop), hero: "🐙"),
+        .init(id: "flush", title: "Flush!", spokenName: "Flush!", world: .fun, kind: .classic(.flush), hero: "💩"),
+        .init(id: "bath", title: "Bath Time", spokenName: "Bath time!", world: .fun, kind: .classic(.bath), hero: "🦆"),
+        .init(id: "dinoStomp", title: "Dino Stomp", spokenName: "Dino stomp!", world: .fun, kind: .classic(.dinoStomp), hero: "🐸"),
+        .init(id: "piano", title: "Silly Piano", spokenName: "Silly piano!", world: .fun, kind: .classic(.piano), hero: "🐦"),
+        .init(id: "soundboard", title: "Silly Sounds", spokenName: "Silly sounds!", world: .fun, kind: .classic(.soundboard), hero: "🐷"),
+        .init(id: "fingerPaint", title: "Finger Paint", spokenName: "Finger paint!", world: .fun, kind: .classic(.fingerPaint), hero: "🐞"),
+        .init(id: "balloon", title: "Balloon Blast", spokenName: "Balloon blast!", world: .fun, kind: .classic(.balloon), hero: "🐰"),
+        .init(id: "fireworks", title: "Fireworks", spokenName: "Fireworks!", world: .fun, kind: .classic(.fireworks), hero: "🦊"),
+        .init(id: "monster", title: "Monster Munch", spokenName: "Monster munch!", world: .fun, kind: .classic(.monster), hero: "🍉"),
+        .init(id: "jelly", title: "Wobbly Jelly", spokenName: "Wobbly jelly!", world: .fun, kind: .classic(.jelly), hero: "🍒"),
+        .init(id: "peekaboo", title: "Peekaboo", spokenName: "Peekaboo!", world: .fun, kind: .classic(.peekaboo), hero: "🐹"),
+        .init(id: "chainPop", title: "Chain Pop", spokenName: "Chain pop!", world: .fun, kind: .classic(.chainPop), hero: "🐝"),
+        .init(id: "spaceZoom", title: "Space Zoom", spokenName: "Space zoom!", world: .fun, kind: .classic(.spaceZoom), hero: "🐳"),
+        .init(id: "shapeCatcher", title: "Shape Catcher", spokenName: "Shape catcher!", world: .fun, kind: .classic(.shapeCatcher), hero: "🐢"),
+        .init(id: "spinningWheel", title: "Spin the Wheel", spokenName: "Spin the wheel!", world: .fun, kind: .classic(.spinningWheel), hero: "🦜"),
+        .init(id: "kaleidoscope", title: "Kaleidoscope", spokenName: "Kaleidoscope!", world: .fun, kind: .classic(.kaleidoscope), hero: "🦋"),
+    ]
+
+    /// Every playable classic template must live in exactly one world.
+    static func validate() {
+        let placed = all.compactMap { e -> GameTemplate? in if case .classic(let t) = e.kind { return t }; return nil }
+        assert(Set(placed).count == placed.count, "A game appears in both worlds")
+        assert(Set(placed) == Set(GameTemplate.playable), "A classic game is missing from the libraries")
+    }
+}

@@ -1,0 +1,160 @@
+import SwiftUI
+import SpriteKit
+import UIKit
+
+/// Plays one chosen game full-screen. The back button returns to that game's own library.
+struct GamePlayerView: View {
+    let entry: CatalogEntry
+    @Environment(\.gamesPaused) private var paused
+
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            switch entry.kind {
+            case .classic(let template):
+                ClassicGameHost(template: template, paused: paused)
+            case .premium(let game):
+                PremiumGameHost(game: game)
+            }
+            BackToLibraryButton(world: entry.world)
+                .padding(.leading, 14)
+                .padding(.top, 10)
+        }
+        .ignoresSafeArea()
+        .onAppear { FunnyVoice.shared.teach(entry.spokenName) }
+    }
+}
+
+// MARK: - Back button
+
+/// Big, clear and toddler-safe: a short 0.6 s hold (a ring fills) so a stray tap doesn't end the game.
+struct BackToLibraryButton: View {
+    let world: World
+    @State private var progress: CGFloat = 0
+    @State private var pressing = false
+    @State private var nudge = false
+
+    var body: some View {
+        ZStack {
+            Circle().fill(.white.opacity(0.92)).shadow(color: world.deep.opacity(0.3), radius: 8, y: 4)
+            Image(systemName: "arrow.uturn.backward")
+                .font(.system(size: 28, weight: .black))
+                .foregroundStyle(world.deep)
+            Circle()
+                .trim(from: 0, to: progress)
+                .stroke(world.deep, style: StrokeStyle(lineWidth: 7, lineCap: .round))
+                .rotationEffect(.degrees(-90))
+                .padding(4)
+        }
+        .frame(width: 72, height: 72)
+        .scaleEffect(pressing ? 0.9 : (nudge ? 1.12 : 1))
+        .contentShape(Circle())
+        .onTapGesture {
+            // A single tap just wiggles and explains; holding goes back.
+            withAnimation(.spring(response: 0.2, dampingFraction: 0.4)) { nudge = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) { withAnimation { nudge = false } }
+            Sfx.click()
+        }
+        .onLongPressGesture(minimumDuration: 0.6, maximumDistance: 40) {
+            progress = 0
+            Haptics.success()
+            Sfx.whoosh()
+            AppNav.shared.exitGame()
+        } onPressingChanged: { isPressing in
+            pressing = isPressing
+            withAnimation(isPressing ? .linear(duration: 0.6) : .easeOut(duration: 0.2)) { progress = isPressing ? 1 : 0 }
+        }
+        .accessibilityLabel("Back to \(world.title)")
+        .accessibilityHint("Press and hold.")
+    }
+}
+
+// MARK: - Classic (Canvas) games, launched directly — no feed, no swiping between worlds
+
+final class ClassicGameModel: ObservableObject {
+    let game: MiniGame
+    init(template: GameTemplate) { game = ProceduralGameEngine.makeGame(template: template) }
+}
+
+struct ClassicGameHost: View {
+    @StateObject private var model: ClassicGameModel
+    let paused: Bool
+
+    init(template: GameTemplate, paused: Bool) {
+        _model = StateObject(wrappedValue: ClassicGameModel(template: template))
+        self.paused = paused
+    }
+
+    var body: some View {
+        ZStack {
+            GameCanvasView(game: model.game, paused: paused)
+            DirectTouchView(game: model.game)
+        }
+    }
+}
+
+/// Forwards every finger straight to one game (multi-touch, coalesced samples for smooth painting).
+final class DirectTouchUIView: UIView {
+    weak var game: MiniGame?
+    private var ids: [ObjectIdentifier: Int] = [:]
+    private var nextID = 1
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        isMultipleTouchEnabled = true
+        backgroundColor = .clear
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
+
+    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for t in touches {
+            let id = nextID; nextID += 1
+            ids[ObjectIdentifier(t)] = id
+            game?.handleTouchBegan(id: id, at: t.location(in: self))
+        }
+    }
+    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for t in touches {
+            guard let id = ids[ObjectIdentifier(t)] else { continue }
+            for s in event?.coalescedTouches(for: t) ?? [t] { game?.handleTouchMoved(id: id, to: s.location(in: self)) }
+        }
+    }
+    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for t in touches { if let id = ids.removeValue(forKey: ObjectIdentifier(t)) { game?.handleTouchEnded(id: id, at: t.location(in: self)) } }
+    }
+    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for t in touches { if let id = ids.removeValue(forKey: ObjectIdentifier(t)) { game?.handleTouchCancelled(id: id) } }
+    }
+}
+
+struct DirectTouchView: UIViewRepresentable {
+    let game: MiniGame
+    func makeUIView(context: Context) -> DirectTouchUIView { let v = DirectTouchUIView(frame: .zero); v.game = game; return v }
+    func updateUIView(_ v: DirectTouchUIView, context: Context) { v.game = game }
+}
+
+// MARK: - Premium SpriteKit games
+
+struct PremiumGameHost: View {
+    let game: PremiumGame
+    @State private var scene: WonderScene?
+
+    var body: some View {
+        ZStack {
+            if let scene {
+                SpriteView(scene: scene, preferredFramesPerSecond: 60, options: [.ignoresSiblingOrder])
+            } else {
+                Color(red: 0.98, green: 0.95, blue: 0.92)
+            }
+        }
+        .onAppear {
+            guard scene == nil else { return }
+            let s: WonderScene
+            switch game {
+            case .alphabetVillage: s = AlphabetVillageScene(size: CGSize(width: 390, height: 844))
+            case .carWash: s = CarWashScene(size: CGSize(width: 390, height: 844))
+            }
+            s.scaleMode = .resizeFill
+            scene = s
+        }
+    }
+}

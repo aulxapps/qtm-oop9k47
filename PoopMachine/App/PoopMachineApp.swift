@@ -46,13 +46,18 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 }
 
-/// Welcome screen first, then the endless game feed.
+/// Welcome screen first, then the Wonderverse (homepage → LEARN / FUN libraries → games).
+/// The screenshot pipeline (`-forceTemplate`) still uses the classic feed so existing captures keep working.
 struct AppRootView: View {
     @State private var showWelcome = !LaunchOptions.skipWelcome
 
     var body: some View {
         ZStack {
-            GameFeedView()
+            if LaunchOptions.forcedTemplate != nil {
+                GameFeedView()
+            } else {
+                WonderverseRootView()
+            }
             if UserDefaults.standard.bool(forKey: "cartoonGallery") {
                 CartoonGalleryView().zIndex(2)
             }
