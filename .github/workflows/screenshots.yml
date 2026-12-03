@@ -57,6 +57,10 @@ jobs:
             shot "$(printf '%02d' $((i+1)))-game-${names[$i]}" -skipWelcome YES -forceTemplate $i -demo YES -unlockAll YES
           done
           shot 22-locked-teaser -skipWelcome YES -forceTemplate 21
+          names2=(trace shadow-match color-sort body-parts feelings)
+          for i in 0 1 2 3 4; do
+            shot "$((23+i))-game-${names2[$i]}" -skipWelcome YES -forceTemplate $((22+i)) -demo YES -unlockAll YES
+          done
           shot 30-parent-gate -skipWelcome YES -openScreen gate
           shot 31-parent-settings -skipWelcome YES -openScreen settings
           shot 32-guided-access-guide -skipWelcome YES -openScreen guide

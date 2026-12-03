@@ -38,6 +38,8 @@ enum GameTemplate: Int, CaseIterable {
     case abc, counting, colorsShapes
     case chainPop, spaceZoom, dinoStomp, animalSafari
     case lockedTeaser
+    // Added after lockedTeaser so existing raw values (used by the screenshot workflows) stay put.
+    case traceLetters, shadowMatch, colorSort, bodyParts, feelings
 
     /// Templates that appear in the normal shuffled feed.
     static var playable: [GameTemplate] { allCases.filter { $0 != .lockedTeaser } }
@@ -168,6 +170,11 @@ enum ProceduralGameEngine {
         case .dinoStomp: return DinoStompGame(config: c)
         case .animalSafari: return AnimalSafariGame(config: c)
         case .lockedTeaser: return LockedTeaserGame(config: c)
+        case .traceLetters: return TraceGame(config: c)
+        case .shadowMatch: return ShadowMatchGame(config: c)
+        case .colorSort: return ColorSortGame(config: c)
+        case .bodyParts: return BodyPartsGame(config: c)
+        case .feelings: return FeelingsGame(config: c)
         }
     }
 

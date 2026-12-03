@@ -162,7 +162,7 @@ struct ParentSettingsView: View {
             Form {
                 Section {
                     HStack {
-                        Label("All 21 games", systemImage: store.purchased ? "checkmark.seal.fill" : "gift.fill")
+                        Label("All 26 games", systemImage: store.purchased ? "checkmark.seal.fill" : "gift.fill")
                         Spacer()
                         Text(statusText)
                             .foregroundStyle(store.purchased || store.trialActive ? Color.green : Color.secondary)
@@ -194,7 +194,7 @@ struct ParentSettingsView: View {
                 } header: {
                     Text("Unlock everything")
                 } footer: {
-                    Text("Try all 21 games free for 7 days. After 7 days the extra games lock again unless you unlock them with a one-time purchase of \(priceText). No subscription, and nothing is charged automatically. Bubble Pop, ABC and Flush the Toilet stay free forever.")
+                    Text("Try all 26 games free for 7 days. After 7 days the extra games lock again unless you unlock them with a one-time purchase of \(priceText). No subscription, and nothing is charged automatically. Bubble Pop, ABC and Flush the Toilet stay free forever.")
                 }
 
                 Section {

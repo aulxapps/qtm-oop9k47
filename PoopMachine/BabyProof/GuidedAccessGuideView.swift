@@ -55,7 +55,7 @@ struct GuidedAccessGuideView: View {
                 if onDone != nil {
                     HStack(alignment: .top, spacing: 12) {
                         Image(systemName: "gift.fill").font(.title2).foregroundStyle(Color.pink)
-                        Text("Try all 21 games free for 7 days: press and hold the 🔒 in the top corner for 3 seconds, solve the sum, then tap **Start 7-day free trial**. No subscription; unlock forever later with one payment if you love it.")
+                        Text("Try all 26 games free for 7 days: press and hold the 🔒 in the top corner for 3 seconds, solve the sum, then tap **Start 7-day free trial**. No subscription; unlock forever later with one payment if you love it.")
                             .font(.subheadline)
                     }
                     .padding(14)
