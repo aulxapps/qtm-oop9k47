@@ -401,7 +401,11 @@ final class ShadowMatchGame: MiniGame {
                 c.opacity = 0.3 + 0.08 * sin(time * 3 + Double(i))
                 let sz = pieceSize
                 c.drawLayer { layer in
-                    layer.addFilter(.colorMultiply(Color(red: 0.25, green: 0.2, blue: 0.32)))
+                    var m = ColorMatrix()
+                    m.r1 = 0; m.r2 = 0; m.r3 = 0; m.r5 = 0.32
+                    m.g1 = 0; m.g2 = 0; m.g3 = 0; m.g5 = 0.27
+                    m.b1 = 0; m.b2 = 0; m.b3 = 0; m.b5 = 0.42
+                    layer.addFilter(.colorMatrix(m))
                     layer.emoji(pc.emoji, at: s, size: sz)
                 }
             }
