@@ -53,6 +53,9 @@ struct AppRootView: View {
     var body: some View {
         ZStack {
             GameFeedView()
+            if UserDefaults.standard.bool(forKey: "cartoonGallery") {
+                CartoonGalleryView().zIndex(2)
+            }
             if showWelcome {
                 WelcomeView { withAnimation(.easeInOut(duration: 0.45)) { showWelcome = false } }
                     .transition(.asymmetric(insertion: .identity, removal: .scale(scale: 1.4).combined(with: .opacity)))

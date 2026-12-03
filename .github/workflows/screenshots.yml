@@ -61,6 +61,7 @@ jobs:
           for i in 0 1 2 3 4; do
             shot "$((23+i))-game-${names2[$i]}" -skipWelcome YES -forceTemplate $((22+i)) -demo YES -unlockAll YES
           done
+          shot 29-cartoon-gallery -skipWelcome YES -cartoonGallery YES
           shot 30-parent-gate -skipWelcome YES -openScreen gate
           shot 31-parent-settings -skipWelcome YES -openScreen settings
           shot 32-guided-access-guide -skipWelcome YES -openScreen guide
