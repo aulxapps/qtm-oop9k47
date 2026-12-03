@@ -3,6 +3,7 @@ name: Screenshots
 on:
   push:
     branches: [main]
+    paths-ignore: ['appstore/**', 'scripts/**', 'brand/**', '*.md', '.github/workflows/appstore-*.yml']
   workflow_dispatch:
 
 permissions:

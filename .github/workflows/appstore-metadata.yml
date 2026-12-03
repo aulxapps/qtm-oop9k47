@@ -1,0 +1,36 @@
+name: App Store metadata
+
+on:
+  workflow_dispatch:
+    inputs:
+      attach_build:
+        description: Attach the newest processed build to the version
+        type: boolean
+        default: true
+      skip_screenshots:
+        description: Keep existing screenshots
+        type: boolean
+        default: false
+      support_url:
+        description: Support URL (optional)
+        required: false
+      privacy_url:
+        description: Privacy policy URL (optional)
+        required: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyjwt cryptography requests
+      - name: Upload to App Store Connect
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ATTACH_BUILD: ${{ inputs.attach_build && '1' || '' }}
+          SKIP_SCREENSHOTS: ${{ inputs.skip_screenshots && '1' || '' }}
+          SUPPORT_URL: ${{ inputs.support_url }}
+          PRIVACY_URL: ${{ inputs.privacy_url }}
+        run: python3 scripts/asc_upload.py
