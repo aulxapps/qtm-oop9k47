@@ -61,7 +61,7 @@ final class FeedModel: ObservableObject {
             return
         }
         let g = currentGame
-        let eligible = navTouch == nil && g.allowsNavigationSwipe(from: local(p))
+        let eligible = navTouch == nil && g.allowsNavigationSwipe(fromScreen: local(p))
         touches[id] = Tracked(start: p, last: p, lastTime: t, navEligible: eligible, gameIndex: index)
         g.handleTouchBegan(id: id, at: local(p))
     }

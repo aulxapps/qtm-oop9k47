@@ -18,6 +18,14 @@ class MiniGame {
     var particles = ParticleSystem()
 
     private(set) var size: CGSize = .zero
+    /// Points-per-game-unit. Games are laid out on a phone-sized canvas; bigger screens (iPad, large
+    /// windows) magnify everything, so characters, text and buttons grow with the device automatically.
+    private(set) var uiScale: CGFloat = 1
+
+    static func scale(for screen: CGSize) -> CGFloat {
+        let s = min(screen.width, screen.height) / 430
+        return min(max(s, 1), 1.9)
+    }
     private(set) var time: Double = 0
     private var lastTimestamp: Double?
     private var bokeh: [Bokeh] = []
@@ -98,9 +106,12 @@ class MiniGame {
 
     // MARK: Frame loop (called by GameCanvasView)
 
-    final func step(to timestamp: Double, size newSize: CGSize) {
-        guard newSize.width > 1, newSize.height > 1 else { return }
+    final func step(to timestamp: Double, size screenSize: CGSize) {
+        guard screenSize.width > 1, screenSize.height > 1 else { return }
+        let k = Self.scale(for: screenSize)
+        let newSize = CGSize(width: screenSize.width / k, height: screenSize.height / k)
         if newSize != size {
+            uiScale = k
             let first = size == .zero
             size = newSize
             if bokeh.isEmpty { makeBokeh() }
@@ -121,6 +132,7 @@ class MiniGame {
 
     final func render(in ctx: GraphicsContext) {
         var c = ctx
+        if uiScale != 1 { c.scaleBy(x: uiScale, y: uiScale) }
         if time < shakeUntil {
             let k = CGFloat((shakeUntil - time) * 14)
             c.translateBy(x: CGFloat(sin(time * 71)) * k, y: CGFloat(cos(time * 63)) * k)
@@ -139,7 +151,13 @@ class MiniGame {
 
     // MARK: Touch entry points (called by the feed); juice first, then the game's own rules
 
-    final func handleTouchBegan(id: Int, at p: CGPoint) {
+    /// Screen-space check used by the feed before it lets a swipe change cards.
+    final func allowsNavigationSwipe(fromScreen p: CGPoint) -> Bool { allowsNavigationSwipe(from: toGame(p)) }
+
+    private func toGame(_ p: CGPoint) -> CGPoint { CGPoint(x: p.x / uiScale, y: p.y / uiScale) }
+
+    final func handleTouchBegan(id: Int, at screenP: CGPoint) {
+        let p = toGame(screenP)
         lastTouchTime = time
         lastTouchPoint = p
         activeTouchCount += 1
@@ -175,7 +193,8 @@ class MiniGame {
         touchBegan(id: id, at: p)
     }
 
-    final func handleTouchMoved(id: Int, to p: CGPoint) {
+    final func handleTouchMoved(id: Int, to screenP: CGPoint) {
+        let p = toGame(screenP)
         lastTouchTime = time
         lastTouchPoint = p
         if var trail = touchTrails[id] {
@@ -200,7 +219,8 @@ class MiniGame {
         touchMoved(id: id, to: p)
     }
 
-    final func handleTouchEnded(id: Int, at p: CGPoint) {
+    final func handleTouchEnded(id: Int, at screenP: CGPoint) {
+        let p = toGame(screenP)
         endTrail(id)
         touchEnded(id: id, at: p)
     }
