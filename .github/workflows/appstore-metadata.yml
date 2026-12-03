@@ -17,6 +17,14 @@ on:
       privacy_url:
         description: Privacy policy URL (optional)
         required: false
+      review_details:
+        description: Copy App Review contact from TestFlight details and add review notes
+        type: boolean
+        default: false
+      age_rating:
+        description: Answer the age rating questionnaire (all None, parental controls yes)
+        type: boolean
+        default: false
 
 jobs:
   push:
@@ -33,4 +41,6 @@ jobs:
           SKIP_SCREENSHOTS: ${{ inputs.skip_screenshots && '1' || '' }}
           SUPPORT_URL: ${{ inputs.support_url }}
           PRIVACY_URL: ${{ inputs.privacy_url }}
+          REVIEW_DETAILS: ${{ inputs.review_details && '1' || '' }}
+          AGE_RATING: ${{ inputs.age_rating && '1' || '' }}
         run: python3 scripts/asc_upload.py

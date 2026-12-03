@@ -124,11 +124,46 @@ if os.environ.get("ATTACH_BUILD"):
         warnings.append("no VALID build yet: " + ", ".join(
             f"{x['attributes']['version']}={x['attributes']['processingState']}" for x in builds))
 
-# ---- report what still needs a human ---------------------------------------
-rev = call("GET", f"/appStoreVersions/{VID}/appStoreReviewDetail", soft=True)
-if rev is not None and not rev.get("data"):
-    warnings.append("App Review contact details are empty")
+# ---- App Review contact (copied from the TestFlight beta review details) ---
+REVIEW_NOTES = ("Poop Machine is a toddler game app with no accounts, ads, tracking or network use. "
+                "Parent-only areas (settings, purchases, gift-code redemption) sit behind a parental gate: "
+                "press and hold the small lock button in the top corner for 3 seconds, then answer the maths question. "
+                "In-app purchases: 'Free Trial (7 days)' is a free non-consumable that unlocks every game for 7 days; "
+                "'Unlock All Games' is a one-time non-consumable purchase. Three games stay free forever. "
+                "Swipe left/right to move between games.")
+if os.environ.get("REVIEW_DETAILS"):
+    beta = call("GET", f"/apps/{APP}/betaAppReviewDetail", soft=True)
+    battrs = (beta or {}).get("data", {}).get("attributes", {})
+    rattrs = {k: battrs.get(k) for k in ("contactFirstName", "contactLastName", "contactPhone", "contactEmail")}
+    rattrs.update({"demoAccountRequired": False, "notes": REVIEW_NOTES})
+    print("review contact from beta details:", {k: ("set" if v else "missing") for k, v in rattrs.items()})
+    rev = call("GET", f"/appStoreVersions/{VID}/appStoreReviewDetail", soft=True)
+    if rev and rev.get("data"):
+        call("PATCH", f"/appStoreReviewDetails/{rev['data']['id']}", {"data": {"type": "appStoreReviewDetails",
+             "id": rev["data"]["id"], "attributes": rattrs}}, soft=True)
+    else:
+        call("POST", "/appStoreReviewDetails", {"data": {"type": "appStoreReviewDetails", "attributes": rattrs,
+             "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": VID}}}}}, soft=True)
+    log("App Review contact + notes saved")
+
+# ---- age rating (owner asked us to answer it): nothing objectionable in the app --
 age = call("GET", f"/appInfos/{IID}/ageRatingDeclaration", soft=True)
+if os.environ.get("AGE_RATING") and age and age.get("data"):
+    AID = age["data"]["id"]
+    skip = {"ageRatingOverride", "ageRatingOverrideV2", "koreaAgeRatingOverride", "kidsAgeBand",
+            "gracRatingClassificationNumber", "developerAgeRatingInfoUrl"}
+    for k in age["data"]["attributes"]:
+        if k in skip:
+            continue
+        options = [True] if k == "parentalControls" else ["NONE", False]
+        for val in options:
+            r = requests.patch(f"{API}/ageRatingDeclarations/{AID}", headers={"Authorization": "Bearer " + token()},
+                               json={"data": {"type": "ageRatingDeclarations", "id": AID, "attributes": {k: val}}})
+            if r.status_code < 300:
+                break
+        else:
+            warnings.append(f"age rating {k}: {r.status_code} {r.text[:300]}")
+    age = call("GET", f"/appInfos/{IID}/ageRatingDeclaration", soft=True)
 if age:
     print("age rating:", json.dumps(age.get("data", {}).get("attributes", {})))
 
