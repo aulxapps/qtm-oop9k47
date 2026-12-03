@@ -80,9 +80,8 @@ log("subtitle saved")
 call("PATCH", f"/appInfos/{IID}", {"data": {"type": "appInfos", "id": IID, "relationships": {
     "primaryCategory": {"data": {"type": "appCategories", "id": "GAMES"}},
     "primarySubcategoryOne": {"data": {"type": "appCategories", "id": "GAMES_FAMILY"}},
-    "primarySubcategoryTwo": {"data": {"type": "appCategories", "id": "GAMES_EDUCATIONAL"}},
     "secondaryCategory": {"data": {"type": "appCategories", "id": "EDUCATION"}}}}}, soft=True)
-log("categories: Games (Family, Educational) + Education")
+log("categories: Games (Family) + Education")
 
 # ---- screenshots ------------------------------------------------------------
 SETS = {"APP_IPHONE_67": "iphone", "APP_IPAD_PRO_3GEN_129": "ipad"}
