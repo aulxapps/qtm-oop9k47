@@ -441,7 +441,11 @@
     "obj_violin",
     "obj_cat",
     "obj_frog",
-    "obj_koala"
+    "obj_koala",
+    "obj_grapes",
+    "obj_honey",
+    "obj_orange",
+    "obj_tomato"
    ]
   },
   "numberIsland": {
@@ -3062,7 +3066,18 @@
     "obj_cup",
     "obj_blanket",
     "obj_toothbrush",
-    "obj_toothpaste"
+    "obj_toothpaste",
+    "obj_orange",
+    "obj_grapes",
+    "obj_tomato",
+    "obj_corn",
+    "obj_bread",
+    "obj_cheese",
+    "obj_milk",
+    "obj_honey",
+    "obj_hat",
+    "obj_scarf",
+    "obj_lantern"
    ]
   },
   "livingStorybooks": {
@@ -3168,7 +3183,19 @@
    "pendingApproval": [
     "obj_egg",
     "obj_banana",
-    "obj_carrot"
+    "obj_carrot",
+    "cover_littleSupermarket",
+    "market_bg",
+    "market_basket",
+    "market_till",
+    "obj_orange",
+    "obj_grapes",
+    "obj_bread",
+    "obj_milk",
+    "obj_honey",
+    "obj_tomato",
+    "obj_corn",
+    "obj_cheese"
    ]
   },
   "patternRailway": {
@@ -4723,7 +4750,9 @@
    ],
    "pendingApproval": [
     "obj_egg",
-    "obj_strawberry"
+    "obj_strawberry",
+    "obj_milk",
+    "obj_honey"
    ]
   },
   "myLittleDragon": {
@@ -4799,7 +4828,12 @@
     "obj_teddy",
     "obj_banana",
     "obj_ball",
-    "obj_carrot"
+    "obj_carrot",
+    "cover_myLittleDragon",
+    "dragon_bg",
+    "dragon_box",
+    "dragon_moon",
+    "obj_block"
    ]
   },
   "constructionParadise": {
@@ -4876,7 +4910,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_flag"
+    "obj_flag",
+    "obj_block"
    ]
   },
   "themePark": {
@@ -5215,7 +5250,8 @@
    ],
    "pendingApproval": [
     "obj_ball",
-    "obj_star"
+    "obj_star",
+    "obj_hat"
    ]
   },
   "snowWonderland": {
@@ -5291,7 +5327,19 @@
     "obj_teddy",
     "obj_bunny",
     "obj_flag",
-    "obj_carrot"
+    "obj_carrot",
+    "cover_snowWonderland",
+    "snow_bg",
+    "snow_snowman",
+    "snow_sledge",
+    "snow_igloo",
+    "snow_snowball",
+    "snow_cloud",
+    "snow_push",
+    "snow_block",
+    "obj_hat",
+    "obj_scarf",
+    "obj_lantern"
    ]
   },
   "surpriseEggKingdom": {
@@ -5434,7 +5482,9 @@
     "obj_banana",
     "obj_paper",
     "obj_soap",
-    "obj_carrot"
+    "obj_carrot",
+    "obj_corn",
+    "obj_cheese"
    ]
   },
   "miniatureAirport": {
@@ -5828,7 +5878,9 @@
     ]
    ],
    "pendingApproval": [
-    "obj_bow"
+    "obj_bow",
+    "obj_hat",
+    "obj_scarf"
    ]
   },
   "robotWorkshop": {
@@ -6167,7 +6219,8 @@
    "pendingApproval": [
     "obj_flower",
     "obj_key",
-    "obj_flag"
+    "obj_flag",
+    "obj_lantern"
    ]
   },
   "happyFarm": {
@@ -6246,7 +6299,8 @@
    "pendingApproval": [
     "obj_bucket",
     "obj_egg",
-    "obj_carrot"
+    "obj_carrot",
+    "obj_corn"
    ]
   },
   "musicalWaterPark": {
@@ -6387,7 +6441,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_bow"
+    "obj_bow",
+    "obj_block"
    ]
   },
   "paintStudio": {

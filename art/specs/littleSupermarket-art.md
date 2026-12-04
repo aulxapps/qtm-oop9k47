@@ -19,3 +19,5 @@ also Little Bakery's. One file serves all of those games.
 
 Each thing: one subject, centred, about 80% of the frame, friendly face optional but consistent with `obj_apple`.
 The list cards and the picture list are built in the app from these same pictures, so they need no extra art.
+
+**Batch 22 candidates (5 Dec 2026):** all twelve missing pictures are bundled as locally drawn candidates awaiting approval (`art/review/batch22/`); banana, egg and carrot are earlier candidates and the apple is approved. File gap: none. Approval gap: 15 files. The cover places the approved Panda pose `panda_wave` behind the counter (read only). `market_basket` and `market_till` were drawn at 1024×1024. The foods have no faces. The floor is mint with cream lines; the wall was deepened so white cards show on it.

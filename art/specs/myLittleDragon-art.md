@@ -30,3 +30,5 @@ the app can swap them without the dragon jumping.
 | `obj_ball.png`, `obj_block.png`, `obj_teddy.png` | 1024×1024 on mint | Toys: a soft striped ball, one wooden building block (no letter on it), a small teddy. The ball is also the play button. Shared with My First 500 Words where listed. |
 
 Hearts, the star, the wish bubble and the button discs are drawn by the app.
+
+**Batch 22 candidates (5 Dec 2026):** the cover, den scenery, toy box, moon and block are bundled as locally drawn candidates awaiting approval (`art/review/batch22/`); carrot, banana, ball and teddy are earlier candidates and the apple is approved. **Still missing:** the six dragon poses `dragon_front`, `dragon_laugh`, `dragon_surprised`, `dragon_sleepy`, `dragon_wave`, `dragon_shy` (the game's character; they must share one canvas, scale and foot line as described above). The cover shows the den with the toy box, ball, apple and heart; the dragon is left out. `dragon_box` and `dragon_moon` were drawn at 1024×1024.

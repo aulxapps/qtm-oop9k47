@@ -1,0 +1,143 @@
+{
+ "batch": "batch22",
+ "script": "scripts/compose_art_batch22.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_myLittleDragon": {
+   "game": "myLittleDragon",
+   "source_sha256": "757ba01913a96f4e50101c7828bb08d3fc3271fd0807ebfaa1f66e85be98c68b",
+   "bundled": "PoopMachine/Art/Covers/cover_myLittleDragon.jpg",
+   "bundled_sha256": "8bc5bd68a569ac2fca0b36b44ef12190f19b88f9edc15ae321e1a462cbaded2b",
+   "bundled_bytes": 55779,
+   "made_from": "drawn in the script (den, rug, open toy box, ball, heart) plus the approved cut-out obj_apple; the dragon is left out"
+  },
+  "dragon_bg": {
+   "game": "myLittleDragon",
+   "source_sha256": "3102d809e02949f3b82ba3e92f7eef87f296370fe2e4bb8cd3fe63f489b15466",
+   "bundled": "PoopMachine/Art/Scenes/dragon_bg.jpg",
+   "bundled_sha256": "6a95f93e64c98dfeed37afda6191ce190703522a427fdbc14b6581cbb2426164",
+   "bundled_bytes": 26423,
+   "made_from": "drawn entirely in the script (wall, round window, plain rug, plain floor)"
+  },
+  "cover_littleSupermarket": {
+   "game": "littleSupermarket",
+   "source_sha256": "499d0cc8aba5474207489097678dd5393d2ab44ed6df5e91e3b32ce282a4de15",
+   "bundled": "PoopMachine/Art/Covers/cover_littleSupermarket.jpg",
+   "bundled_sha256": "4e56a8c07dde091046009545692bd61badfdb9e978fae80b22a0fa00da67877c",
+   "bundled_bytes": 73903,
+   "made_from": "drawn in the script (awning, counter, basket of fruit and bread) plus the approved Panda pose panda_wave"
+  },
+  "market_bg": {
+   "game": "littleSupermarket",
+   "source_sha256": "627e26d14ed8f435c392f34676429a8c594c6053cfa3c7914d7b42a5c8bae74d",
+   "bundled": "PoopMachine/Art/Scenes/market_bg.jpg",
+   "bundled_sha256": "658edd32c5179aad4c698a61dc239bc9e314c77857768e771a2643221968dcff",
+   "bundled_bytes": 43375,
+   "made_from": "drawn entirely in the script (cream wall, empty shelf unit, mint floor)"
+  },
+  "dragon_box": {
+   "game": "myLittleDragon",
+   "source_sha256": "0ab520cefd6da896eb52d03c85fe1bfb60b85ffee01ccbb61ec1b726546522f4",
+   "bundled": "PoopMachine/Art/Sprites/dragon_box.png",
+   "bundled_sha256": "01aa6de117ffe7c2c178cee6c05e8f847495db603a535ad110ca0713a57a3fd6",
+   "bundled_bytes": 75342,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source: the pipeline needs 1024)"
+  },
+  "dragon_moon": {
+   "game": "myLittleDragon",
+   "source_sha256": "9a3ce23a4d9f0f09d6ae368b1ed02e5e4646b007a582330f43614b30ca865956",
+   "bundled": "PoopMachine/Art/Sprites/dragon_moon.png",
+   "bundled_sha256": "02cebe85afe06bd2caf39116a89e7ea3fee0667a2f52db0285d56e8bee9004b6",
+   "bundled_bytes": 89441,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source: the pipeline needs 1024)"
+  },
+  "obj_block": {
+   "game": "myLittleDragon",
+   "source_sha256": "d8b9a43a8e52d2edc4cc72e3d8a440ee4e793e73b22c62ea3662800c1f194b93",
+   "bundled": "PoopMachine/Art/Objects/obj_block.png",
+   "bundled_sha256": "3339f259bccea58fff004b9f153723563db6d403788b012ea7e72ef77d90cbb4",
+   "bundled_bytes": 43118,
+   "made_from": "drawn entirely in the script"
+  },
+  "market_basket": {
+   "game": "littleSupermarket",
+   "source_sha256": "8a143161c1636997bc690625bd8c49c84a29589891cd405bc3b12e59d4c8fbc8",
+   "bundled": "PoopMachine/Art/Sprites/market_basket.png",
+   "bundled_sha256": "0b24d025843cd3c24c26876dc677cfa9485dec86bd0705ad8d67d25e4b71c304",
+   "bundled_bytes": 102239,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source: the pipeline needs 1024)"
+  },
+  "market_till": {
+   "game": "littleSupermarket",
+   "source_sha256": "3b04d1d9da23c2ebdee99a0a146d9f0ca0b233637298e980c508fd3082af20d1",
+   "bundled": "PoopMachine/Art/Sprites/market_till.png",
+   "bundled_sha256": "204a11ed38206b2fdf107dc070e54b38cc75b15b196bdde5005a7513beda8c75",
+   "bundled_bytes": 76597,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source: the pipeline needs 1024)"
+  },
+  "obj_orange": {
+   "game": "littleSupermarket",
+   "source_sha256": "bb67fba1e490284611afc02eea1a3c9fd17aab9a1f42c96ca77df4d72cf08144",
+   "bundled": "PoopMachine/Art/Objects/obj_orange.png",
+   "bundled_sha256": "674f9469daa3f04cb71569ae6df7553d7fbe9f97ea52c1bb6ffa224de516a1e8",
+   "bundled_bytes": 96726,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_grapes": {
+   "game": "littleSupermarket",
+   "source_sha256": "6f2e21efc0153f119ec92dfcf21f672a8c7ac44c3903bdda814d5a343f22807d",
+   "bundled": "PoopMachine/Art/Objects/obj_grapes.png",
+   "bundled_sha256": "452bc541adb4672e860ae2983e8e1dc32121ff0fc4e1bf6c86352a9a24a1812d",
+   "bundled_bytes": 189048,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bread": {
+   "game": "littleSupermarket",
+   "source_sha256": "2124f7ee0a8ba50effb35d3a18e267a3a9a73ff66911ba12acb073143659537d",
+   "bundled": "PoopMachine/Art/Objects/obj_bread.png",
+   "bundled_sha256": "4430d4a87c297149b117b0819f52af2cfd2f65d402635fc87081a8ba3af267cd",
+   "bundled_bytes": 72263,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_milk": {
+   "game": "littleSupermarket",
+   "source_sha256": "e93c5beaa31fdc0faed1f189f426889f639ccfe969240307f1c5938939cca9de",
+   "bundled": "PoopMachine/Art/Objects/obj_milk.png",
+   "bundled_sha256": "f402d4f9e3b0ed1d3543891f80ad0f5c84ef1b2292590104dd12da33fa723d51",
+   "bundled_bytes": 51492,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_honey": {
+   "game": "littleSupermarket",
+   "source_sha256": "d6e89e6af43a27f58ecb2515ed7b7111268496d9b732c21a6d510849cf33b2d8",
+   "bundled": "PoopMachine/Art/Objects/obj_honey.png",
+   "bundled_sha256": "ebcac2de57076daea58cfc548f0ffbd258aaa36698a00b7c109d97fb971c2856",
+   "bundled_bytes": 125965,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_tomato": {
+   "game": "littleSupermarket",
+   "source_sha256": "51018848b12629983a76730fd36b78f3db7b44bb579d834133f04c6be9d81f4f",
+   "bundled": "PoopMachine/Art/Objects/obj_tomato.png",
+   "bundled_sha256": "87a4985c759f9136307b947346952b5b7992f5974984533a61140edd95cc7d02",
+   "bundled_bytes": 141987,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_corn": {
+   "game": "littleSupermarket",
+   "source_sha256": "4827311da73a9ef05412c5ba06d6cb77e6a4c0e45c338375ba18e75d479a20db",
+   "bundled": "PoopMachine/Art/Objects/obj_corn.png",
+   "bundled_sha256": "cd34cb25b2ba2555a24d14aba3b6afed2b3c3fe4e1fb89ead4233eb8a1b182f1",
+   "bundled_bytes": 159063,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_cheese": {
+   "game": "littleSupermarket",
+   "source_sha256": "b3031fa877e22235c1626cab1d36138c2741442064d6315190f17aaa4d3bc680",
+   "bundled": "PoopMachine/Art/Objects/obj_cheese.png",
+   "bundled_sha256": "affc751806ffc7d6dc165db799931d8aa8818210fa7d9a5d31a9237bf1418010",
+   "bundled_bytes": 64042,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "batch": "batch23",
+ "script": "scripts/compose_art_batch23.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_snowWonderland": {
+   "game": "snowWonderland",
+   "source_sha256": "063d8e8ae5dacf1711e2d64295dae2383f6e6ff19d41fee85ca5fb303d63b3fb",
+   "bundled": "PoopMachine/Art/Covers/cover_snowWonderland.jpg",
+   "bundled_sha256": "94eb90d8e935875d448b79f83362b8f2afebf8c09ff60e0239234825fcddf90d",
+   "bundled_bytes": 39658,
+   "made_from": "drawn entirely in the script (snowman with a carrot nose, sledge, snowy trees, falling snow)"
+  },
+  "snow_bg": {
+   "game": "snowWonderland",
+   "source_sha256": "266f4fb253a8320c015c637e220be2eb0bcfb9e7867011a218cd5ca62208bccc",
+   "bundled": "PoopMachine/Art/Scenes/snow_bg.jpg",
+   "bundled_sha256": "0a90436906afff03e0cfae0303a9b3ea3d94eb02367208524617ac3513344549",
+   "bundled_bytes": 21852,
+   "made_from": "drawn entirely in the script (pale sky, far hills, rounded snowy trees, plain snowfield, plain strip)"
+  },
+  "snow_snowman": {
+   "game": "snowWonderland",
+   "source_sha256": "01e586e043eecf8e4e7e77f90a38429a00b18d14cd78098a10617a1f20359a85",
+   "bundled": "PoopMachine/Art/Sprites/snow_snowman.png",
+   "bundled_sha256": "86a96a8282c3afba3675cc68226bc2f7a14961546d74cc631fb049598e121561",
+   "bundled_bytes": 65082,
+   "made_from": "drawn entirely in the script"
+  },
+  "snow_sledge": {
+   "game": "snowWonderland",
+   "source_sha256": "9323e538fa241120f064c30838680fd703c251a7dbb8e39ace69d7fde8391051",
+   "bundled": "PoopMachine/Art/Sprites/snow_sledge.png",
+   "bundled_sha256": "31e407c6ac346e0cfabe5eeef316d655813112f0142ff605e0cb06c64620540b",
+   "bundled_bytes": 92409,
+   "made_from": "drawn entirely in the script"
+  },
+  "snow_igloo": {
+   "game": "snowWonderland",
+   "source_sha256": "89129ce2455f72dc79ac5d50dc75b200eba07785cece712f26a6e1c3d045e20d",
+   "bundled": "PoopMachine/Art/Sprites/snow_igloo.png",
+   "bundled_sha256": "9a281a9881fcdddf1bcd1d54d35ede7e9a33dc7dd0dcf947c5d20fc617dd0f62",
+   "bundled_bytes": 73274,
+   "made_from": "drawn entirely in the script"
+  },
+  "snow_snowball": {
+   "game": "snowWonderland",
+   "source_sha256": "3cb25ac05179936b60c69474fc600bb62f020d32577dcff99ac93fdc6c1b954f",
+   "bundled": "PoopMachine/Art/Sprites/snow_snowball.png",
+   "bundled_sha256": "3acab7748fee89dc30a7cb709a191a3df4e7bebc521c10a03b1dd73d40ddc304",
+   "bundled_bytes": 92287,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "snow_cloud": {
+   "game": "snowWonderland",
+   "source_sha256": "fb4085202baadbf32348554f687f040cdc2d27b99a91d89c295bb86b9e186e3d",
+   "bundled": "PoopMachine/Art/Sprites/snow_cloud.png",
+   "bundled_sha256": "67f115594677afa39b8b0ba58752f3b1d08e80d73f62a36ac4085a0e58f7c85a",
+   "bundled_bytes": 74819,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "snow_push": {
+   "game": "snowWonderland",
+   "source_sha256": "37131dccf9bc5760177dca66e2d3b4974b544d8864aa791cd36eb45522d0268b",
+   "bundled": "PoopMachine/Art/Sprites/snow_push.png",
+   "bundled_sha256": "8ab9306c6cc3be06998789276f64a826c254c06fd6a335a8a47a19f5d8d1dcda",
+   "bundled_bytes": 95105,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "snow_block": {
+   "game": "snowWonderland",
+   "source_sha256": "39026f723e8ec8ec3342690a909288815a055c914e182bc330fa4a48262ceace",
+   "bundled": "PoopMachine/Art/Sprites/snow_block.png",
+   "bundled_sha256": "e22cdc58c1c0d7a0f58e1fdfaf5708a39126742af956cf39e87ec58390168cd2",
+   "bundled_bytes": 28648,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_hat": {
+   "game": "snowWonderland",
+   "source_sha256": "35b9066d9c9e8c86d7ecf2c21e559c2538065708cec220c1a536c7b0d9faa3c3",
+   "bundled": "PoopMachine/Art/Objects/obj_hat.png",
+   "bundled_sha256": "9cbd398f0fd8a9d04134b43c83909c0efe5ae88a0534178f70395b53143fce97",
+   "bundled_bytes": 85815,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_scarf": {
+   "game": "snowWonderland",
+   "source_sha256": "d115fccb29df92584fe336d2c01247dea3ad1a91eb5d4f2e39117aa51fbd3e7a",
+   "bundled": "PoopMachine/Art/Objects/obj_scarf.png",
+   "bundled_sha256": "adc4c60aeeaa27a4cf92d34ab599db7bb807ed9911d7efc75d1d547750062dc7",
+   "bundled_bytes": 75494,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_lantern": {
+   "game": "snowWonderland",
+   "source_sha256": "e6be870fde6c1f9165c2f01685980abb2213de755bb550e79de23d86b5a94d55",
+   "bundled": "PoopMachine/Art/Objects/obj_lantern.png",
+   "bundled_sha256": "156c648cf9f107559abc5dc8e757cc9e8471f2db479b424a9678dbecaf021431",
+   "bundled_bytes": 55135,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

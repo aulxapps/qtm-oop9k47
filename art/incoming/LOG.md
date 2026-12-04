@@ -1156,3 +1156,102 @@
 
 - ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_frog` (sha256 1b6d79cee190a786…), `obj_cat` (91a176e312bedf59…, sent as obj_cat_v2.png) and `obj_koala` (172fb8edbfa8caee…), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, subjects recognisable, passed `--inspect` and every cut-out check unchanged (cut-outs fill 72%, 81% and 70% of their boxes). Pending approval under every game that lists them, developer-only. `numberIsland` now has every file as a candidate.
 - ℹ️ **Artwork batch 21** (2026-12-05): eight pictures of `surpriseEggKingdom` (`cover_surpriseEggKingdom`, `eggs_bg`, `eggs_golden`, `eggs_spotted`, `eggs_striped`, `eggs_knock`, `eggs_crack`, `obj_blanket`) and twelve of `healthyHabits` (`cover_healthyHabits`, `habits_bg`, `habits_teeth`, `habits_hands`, `habits_plate`, `habits_brush`, `habits_bubbles`, `habits_munch`, `obj_toothbrush`, `obj_toothpaste`, `obj_cup`, `obj_carrot`) were **drawn locally** by `scripts/compose_art_batch21.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn slightly smaller after failing the unchanged 40 px margin check: `eggs_knock`, `habits_brush`, `habits_munch`, `obj_toothpaste`, `obj_carrot`. Pending approval, developer-only. Not drawn: `eggs_toy0`, `eggs_toy1`, `eggs_toy2` (little characters).
+
+**cover_littleSupermarket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 250,098 bytes, sha256 `499d0cc8aba5474207489097678dd5393d2ab44ed6df5e91e3b32ce282a4de15`
+- ✅ `cover_littleSupermarket` → Art/Covers/cover_littleSupermarket.jpg 1024×1024
+
+**cover_myLittleDragon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 179,172 bytes, sha256 `757ba01913a96f4e50101c7828bb08d3fc3271fd0807ebfaa1f66e85be98c68b`
+- ✅ `cover_myLittleDragon` → Art/Covers/cover_myLittleDragon.jpg 1024×1024
+
+**dragon_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 44,905 bytes, sha256 `3102d809e02949f3b82ba3e92f7eef87f296370fe2e4bb8cd3fe63f489b15466`
+- ✅ `dragon_bg` → Art/Scenes/dragon_bg.jpg 1024×1536
+
+**dragon_box.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,731 bytes, sha256 `0ab520cefd6da896eb52d03c85fe1bfb60b85ffee01ccbb61ec1b726546522f4`
+- ✅ `dragon_box` → Art/Sprites/dragon_box.png 855×751 RGBA (subject fills 88% of its box)
+
+**dragon_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 81,194 bytes, sha256 `9a3ce23a4d9f0f09d6ae368b1ed02e5e4646b007a582330f43614b30ca865956`
+- ✅ `dragon_moon` → Art/Sprites/dragon_moon.png 843×811 RGBA (subject fills 49% of its box)
+
+**market_basket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,934 bytes, sha256 `8a143161c1636997bc690625bd8c49c84a29589891cd405bc3b12e59d4c8fbc8`
+- ✅ `market_basket` → Art/Sprites/market_basket.png 900×552 RGBA (subject fills 83% of its box)
+
+**market_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 24,503 bytes, sha256 `5a2b5932fc313c48100c98b1c42bcfe2b1538b84daf480b9d87e4a782e9f1668`
+- ✅ `market_bg` → Art/Scenes/market_bg.jpg 1024×1536
+
+**market_till.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,786 bytes, sha256 `3b04d1d9da23c2ebdee99a0a146d9f0ca0b233637298e980c508fd3082af20d1`
+- ✅ `market_till` → Art/Sprites/market_till.png 775×741 RGBA (subject fills 85% of its box)
+
+**obj_block.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,331 bytes, sha256 `d8b9a43a8e52d2edc4cc72e3d8a440ee4e793e73b22c62ea3662800c1f194b93`
+- ✅ `obj_block` → Art/Objects/obj_block.png 771×771 RGBA (subject fills 95% of its box)
+
+**obj_bread.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 68,476 bytes, sha256 `2124f7ee0a8ba50effb35d3a18e267a3a9a73ff66911ba12acb073143659537d`
+- ✅ `obj_bread` → Art/Objects/obj_bread.png 855×671 RGBA (subject fills 86% of its box)
+
+**obj_cheese.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,346 bytes, sha256 `b3031fa877e22235c1626cab1d36138c2741442064d6315190f17aaa4d3bc680`
+- ✅ `obj_cheese` → Art/Objects/obj_cheese.png 815×661 RGBA (subject fills 69% of its box)
+
+**obj_corn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,639 bytes, sha256 `4827311da73a9ef05412c5ba06d6cb77e6a4c0e45c338375ba18e75d479a20db`
+- ✅ `obj_corn` → Art/Objects/obj_corn.png 604×900 RGBA (subject fills 69% of its box)
+
+**obj_grapes.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 169,829 bytes, sha256 `6f2e21efc0153f119ec92dfcf21f672a8c7ac44c3903bdda814d5a343f22807d`
+- ✅ `obj_grapes` → Art/Objects/obj_grapes.png 740×867 RGBA (subject fills 58% of its box)
+
+**obj_honey.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 99,524 bytes, sha256 `d6e89e6af43a27f58ecb2515ed7b7111268496d9b732c21a6d510849cf33b2d8`
+- ✅ `obj_honey` → Art/Objects/obj_honey.png 738×900 RGBA (subject fills 57% of its box)
+
+**obj_milk.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,891 bytes, sha256 `e93c5beaa31fdc0faed1f189f426889f639ccfe969240307f1c5938939cca9de`
+- ✅ `obj_milk` → Art/Objects/obj_milk.png 435×900 RGBA (subject fills 83% of its box)
+
+**obj_orange.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 91,287 bytes, sha256 `bb67fba1e490284611afc02eea1a3c9fd17aab9a1f42c96ca77df4d72cf08144`
+- ✅ `obj_orange` → Art/Objects/obj_orange.png 811×863 RGBA (subject fills 73% of its box)
+
+**obj_tomato.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 129,773 bytes, sha256 `51018848b12629983a76730fd36b78f3db7b44bb579d834133f04c6be9d81f4f`
+- ✅ `obj_tomato` → Art/Objects/obj_tomato.png 851×874 RGBA (subject fills 69% of its box)
+
+**market_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 23,639 bytes, sha256 `627e26d14ed8f435c392f34676429a8c594c6053cfa3c7914d7b42a5c8bae74d`
+- ✅ `market_bg` → Art/Scenes/market_bg.jpg 1024×1536
+
+**cover_snowWonderland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 129,088 bytes, sha256 `76601b9fb821227fd7b37309e9865aa75430a8b90741e332756698f02b70d5a1`
+- ✅ `cover_snowWonderland` → Art/Covers/cover_snowWonderland.jpg 1024×1024
+
+**obj_hat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,481 bytes, sha256 `35b9066d9c9e8c86d7ecf2c21e559c2538065708cec220c1a536c7b0d9faa3c3`
+- ✅ `obj_hat` → Art/Objects/obj_hat.png 900×808 RGBA (subject fills 65% of its box)
+
+**obj_lantern.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,385 bytes, sha256 `e6be870fde6c1f9165c2f01685980abb2213de755bb550e79de23d86b5a94d55`
+- ✅ `obj_lantern` → Art/Objects/obj_lantern.png 509×900 RGBA (subject fills 72% of its box)
+
+**obj_scarf.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,270 bytes, sha256 `d115fccb29df92584fe336d2c01247dea3ad1a91eb5d4f2e39117aa51fbd3e7a`
+- ✅ `obj_scarf` → Art/Objects/obj_scarf.png 775×815 RGBA (subject fills 61% of its box)
+
+**snow_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 31,292 bytes, sha256 `266f4fb253a8320c015c637e220be2eb0bcfb9e7867011a218cd5ca62208bccc`
+- ✅ `snow_bg` → Art/Scenes/snow_bg.jpg 1024×1536
+
+**snow_block.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,890 bytes, sha256 `39026f723e8ec8ec3342690a909288815a055c914e182bc330fa4a48262ceace`
+- ✅ `snow_block` → Art/Sprites/snow_block.png 815×631 RGBA (subject fills 93% of its box)
+
+**snow_cloud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,482 bytes, sha256 `fb4085202baadbf32348554f687f040cdc2d27b99a91d89c295bb86b9e186e3d`
+- ✅ `snow_cloud` → Art/Sprites/snow_cloud.png 881×791 RGBA (subject fills 59% of its box)
+
+**snow_igloo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,002 bytes, sha256 `89129ce2455f72dc79ac5d50dc75b200eba07785cece712f26a6e1c3d045e20d`
+- ✅ `snow_igloo` → Art/Sprites/snow_igloo.png 900×758 RGBA (subject fills 75% of its box)
+
+**snow_push.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 88,016 bytes, sha256 `64ccd44a574341a9aa5251299e4323f6cbad2ab02969af9fb7c1d641ac0331fc`
+- ✅ `snow_push` → Art/Sprites/snow_push.png 895×651 RGBA (subject fills 71% of its box)
+
+**snow_sledge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,653 bytes, sha256 `9323e538fa241120f064c30838680fd703c251a7dbb8e39ace69d7fde8391051`
+- ✅ `snow_sledge` → Art/Sprites/snow_sledge.png 900×609 RGBA (subject fills 60% of its box)
+
+**snow_snowball.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,155 bytes, sha256 `3cb25ac05179936b60c69474fc600bb62f020d32577dcff99ac93fdc6c1b954f`
+- ✅ `snow_snowball` → Art/Sprites/snow_snowball.png 900×783 RGBA (subject fills 70% of its box)
+
+**snow_snowman.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,555 bytes, sha256 `01e586e043eecf8e4e7e77f90a38429a00b18d14cd78098a10617a1f20359a85`
+- ✅ `snow_snowman` → Art/Sprites/snow_snowman.png 501×841 RGBA (subject fills 68% of its box)
+
+**snow_push.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 88,613 bytes, sha256 `37131dccf9bc5760177dca66e2d3b4974b544d8864aa791cd36eb45522d0268b`
+- ✅ `snow_push` → Art/Sprites/snow_push.png 835×651 RGBA (subject fills 75% of its box)
+
+**cover_snowWonderland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 129,058 bytes, sha256 `063d8e8ae5dacf1711e2d64295dae2383f6e6ff19d41fee85ca5fb303d63b3fb`
+- ✅ `cover_snowWonderland` → Art/Covers/cover_snowWonderland.jpg 1024×1024
+
+- ℹ️ **Artwork batch 22** (2026-12-05): five pictures of `myLittleDragon` (`cover_myLittleDragon`, `dragon_bg`, `dragon_box`, `dragon_moon`, `obj_block`) and twelve of `littleSupermarket` (`cover_littleSupermarket`, `market_bg`, `market_basket`, `market_till`, `obj_orange`, `obj_grapes`, `obj_bread`, `obj_milk`, `obj_honey`, `obj_tomato`, `obj_corn`, `obj_cheese`) were **drawn locally** by `scripts/compose_art_batch22.py` (the covers also place the approved `obj_apple` and the approved Panda pose `panda_wave`, read only); where a name appears more than once above, the last entry is the bundled one. `market_bg` was redrawn with a deeper wall after failing the unchanged white-card check. Pending approval, developer-only. Not drawn: the six `dragon_*` poses (the game's character).
+- ℹ️ **Artwork batch 23** (2026-12-05): twelve pictures of `snowWonderland` (`cover_snowWonderland`, `snow_bg`, `snow_snowman`, `snow_sledge`, `snow_igloo`, `snow_snowball`, `snow_cloud`, `snow_push`, `snow_block`, `obj_hat`, `obj_scarf`, `obj_lantern`) were **drawn locally** by `scripts/compose_art_batch23.py`. Pending approval, developer-only.

@@ -17,3 +17,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_carrot.png`, `obj_hat.png`, `obj_scarf.png`, `obj_teddy.png`, `obj_bunny.png`, `obj_flag.png`, `obj_lantern.png` | 1024×1024 on mint | Snow things: a carrot (shared), a top hat, a striped scarf, teddy and bunny (shared), a flag, a little lantern. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 23 candidates (5 Dec 2026):** all twelve missing pictures are bundled as locally drawn candidates awaiting approval (`art/review/batch23/`); carrot, teddy, bunny and flag are earlier candidates. File gap: none. Approval gap: all 16 files. The four button pictures were drawn at 1024×1024, not 512. The top hat is deep plum, not black. `snow_push` is a pair of mittens with no arms.
