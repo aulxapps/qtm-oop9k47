@@ -20,7 +20,7 @@ struct LibraryView: View {
 
                 ScrollView(.vertical, showsIndicators: false) {
                     VStack(spacing: wide ? 26 : 18) {
-                        Color.clear.frame(height: wide ? 150 : 122)
+                        Color.clear.frame(height: (wide ? 120 : 100) + SafeArea.top)
                         LazyVGrid(columns: cols, spacing: wide ? 28 : 18) {
                             ForEach(Array(entries.enumerated()), id: \.element.id) { i, e in
                                 GameCoverCard(entry: e, index: i, pressed: tapped == e.id, shaking: shake == e.id)
@@ -36,12 +36,12 @@ struct LibraryView: View {
                 }
 
                 LibraryHeader(world: world)
-                    .padding(.top, geo.safeAreaInsets.top + 6)
+                    .padding(.top, SafeArea.top + 6)
             }
             .overlay(alignment: .bottomTrailing) {
                 WorldSwitchButton(target: world.other)
                     .padding(.trailing, 18)
-                    .padding(.bottom, geo.safeAreaInsets.bottom + 14)
+                    .padding(.bottom, SafeArea.bottom + 14)
             }
         }
         .ignoresSafeArea()
@@ -207,16 +207,18 @@ struct GameCoverCard: View {
 
     private var card: some View {
         VStack(spacing: 0) {
-            ZStack {
-                if let cover {
-                    Image(uiImage: cover).resizable().scaledToFill()
-                } else {
-                    entry.world.tint
+            // Fixed-shape box first, image laid over it, so a cover can never widen its grid column.
+            Color.clear
+                .aspectRatio(0.9, contentMode: .fit)
+                .frame(maxWidth: .infinity)
+                .overlay {
+                    if let cover {
+                        Image(uiImage: cover).resizable().scaledToFill()
+                    } else {
+                        entry.world.tint
+                    }
                 }
-            }
-            .frame(maxWidth: .infinity)
-            .aspectRatio(0.9, contentMode: .fit)
-            .clipped()
+                .clipped()
             .overlay(alignment: .topTrailing) {
                 if !entry.isUnlocked {
                     Image(systemName: "lock.fill")
@@ -294,4 +296,13 @@ enum CoverFactory {
 
 private extension CatalogEntry {
     var isPremiumHero: Bool { if case .premium = kind { return true }; return false }
+}
+
+/// The device's real safe-area insets (the library ignores the safe area for its full-bleed backdrop).
+enum SafeArea {
+    private static var window: UIWindow? {
+        UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.flatMap(\.windows).first { $0.isKeyWindow }
+    }
+    static var top: CGFloat { window?.safeAreaInsets.top ?? 44 }
+    static var bottom: CGFloat { window?.safeAreaInsets.bottom ?? 20 }
 }

@@ -209,7 +209,7 @@ final class CarWashScene: WonderScene {
         body.size = CGSize(width: carW, height: carW * tex.size().height / tex.size().width)
         body.anchorPoint = CGPoint(x: 0.5, y: 0)
         body.color = Self.bodyColors[vehicleIndex % Self.bodyColors.count]
-        body.colorBlendFactor = ArtLoader.exists("vehicle_\(vehicleIndex % 4)") ? 0 : 0.55
+        body.colorBlendFactor = ArtLoader.exists("vehicle_\(vehicleIndex % 4)") ? 0 : 0.85
         car.addChild(body)
         if !ArtLoader.exists("vehicle_\(vehicleIndex % 4)") {
             for x in [-0.3, 0.3] as [CGFloat] {
@@ -389,7 +389,7 @@ final class CarWashScene: WonderScene {
             }
             if driveButton.xScale > 0.5, driveButton.contains(p) { driveAway(); continue }
             if tool == .paint, let k = paintPots.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < 44 }) {
-                body.color = Self.bodyColors[k]; body.colorBlendFactor = 0.55
+                body.color = Self.bodyColors[k]; body.colorBlendFactor = 0.85
                 bounceAt = t; Sfx.pop(); Sfx.say("Ooh, pretty!")
                 Burst.emit(.sparkles, at: CGPoint(x: car.position.x, y: car.position.y + body.size.height * 0.5), in: self, count: 14)
                 continue

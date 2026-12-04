@@ -72,7 +72,7 @@ final class PlayObject: SKSpriteNode {
         case .ball: b.restitution = 0.78; b.linearDamping = 0.15
         case .creature, .eater: b.allowsRotation = false; b.restitution = 0.15
         case .flyer, .floater, .swimmer: b.affectedByGravity = false; b.allowsRotation = false; b.linearDamping = 1.5
-        case .fixed: b.isDynamic = false
+        case .fixed, .egg: b.isDynamic = false          // eggs stay in the nest until they hatch
         default: break
         }
         physicsBody = b
