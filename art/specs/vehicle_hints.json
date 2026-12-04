@@ -27,5 +27,35 @@
   ],
   "baseline": 925,
   "note": "Delivery van. Hub/baseline estimates from the coordinator; measured tyre rings (407.5,790)/(1053,790) r134, bottom 924."
+ },
+ "vehicle_2": {
+  "hubs": [
+   [
+    420,
+    780
+   ],
+   [
+    1100,
+    780
+   ]
+  ],
+  "baseline": 910,
+  "note": "Little ute, locally drawn candidate (scripts/compose_art_batch14.py). Hub centres and tyre baseline are the drawn values (source pixels, 1536x1024).",
+  "light_bezel_px": 12
+ },
+ "vehicle_3": {
+  "hubs": [
+   [
+    420,
+    780
+   ],
+   [
+    1100,
+    780
+   ]
+  ],
+  "baseline": 910,
+  "note": "Little bus, locally drawn candidate (scripts/compose_art_batch14.py). Hub centres and tyre baseline are the drawn values (source pixels, 1536x1024).",
+  "light_bezel_px": 12
  }
 }

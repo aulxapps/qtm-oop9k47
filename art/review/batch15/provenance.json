@@ -1,0 +1,87 @@
+{
+ "batch": "batch15",
+ "script": "scripts/compose_art_batch15.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_trainJourney": {
+   "game": "trainJourney",
+   "source_sha256": "a03547283731d1e0c4ce043cddca85a91584f2fe12c592f5ddee793790793388",
+   "bundled": "PoopMachine/Art/Covers/cover_trainJourney.jpg",
+   "bundled_sha256": "b5e5505a468644c71248ec3ebe96742c5d8effd857281641f4b674665aaa8678",
+   "bundled_bytes": 56911,
+   "made_from": "drawn entirely in the script (engine, one coach, track, blank station sign, mountains; the riders are left out)"
+  },
+  "train_bg": {
+   "game": "trainJourney",
+   "source_sha256": "a08e6492751e669221ebbba364092c799e613052972c3efa80055025aa41691a",
+   "bundled": "PoopMachine/Art/Scenes/train_bg.jpg",
+   "bundled_sha256": "bee15327966f2d0e9f8f0c470dade19e2529b7d095a43e468cdd146ce6089f2f",
+   "bundled_bytes": 21826,
+   "made_from": "drawn entirely in the script (sky, far-off mountains, plain meadow)"
+  },
+  "obj_station_sign": {
+   "game": "trainJourney",
+   "source_sha256": "2996ecf384a3c292767f00195b6169ead01cb030071c6681ea6abea114d85d98",
+   "bundled": "PoopMachine/Art/Objects/obj_station_sign.png",
+   "bundled_sha256": "921417a453822ed6a693266894aa873a28e697b9f7a6b1268cdfc93b5e2fe1a0",
+   "bundled_bytes": 69891,
+   "made_from": "drawn entirely in the script (blank board, no words)"
+  },
+  "obj_lever": {
+   "game": "trainJourney",
+   "source_sha256": "dd90148578ab3f5f9243c6654dd78a7bf8e967e4c5451e612d999623fff1d15d",
+   "bundled": "PoopMachine/Art/Objects/obj_lever.png",
+   "bundled_sha256": "12858bbd1406177511c73285852d08cfc849c3625e27aeeb3009f21caf1a0b0b",
+   "bundled_bytes": 107136,
+   "made_from": "drawn entirely in the script"
+  },
+  "cover_dinoNursery": {
+   "game": "dinoNursery",
+   "source_sha256": "06dddf4e820ce4007876e786e43f5bff41e20d05be959cd96f33fcd9c021c8db",
+   "bundled": "PoopMachine/Art/Covers/cover_dinoNursery.jpg",
+   "bundled_sha256": "04432b7d8ad3396fe2b48e7017f22bbfdbb0d7820917e1311f9ddf9462caef9a",
+   "bundled_bytes": 50639,
+   "made_from": "drawn entirely in the script (nest, whole egg, cracked egg, melon, sleepy volcano; the baby dinosaurs are left out)"
+  },
+  "dinonursery_bg": {
+   "game": "dinoNursery",
+   "source_sha256": "4e54b96c998d6b8de1cf288409b6f2f6975447d7eb828a1d58aa02dd6f563337",
+   "bundled": "PoopMachine/Art/Scenes/dinonursery_bg.jpg",
+   "bundled_sha256": "e3778bef769e81b69f8dcc6f693c2ddf01c4b36b596667f256d4687e557344a5",
+   "bundled_bytes": 20757,
+   "made_from": "drawn entirely in the script (warm sky, sleepy volcano, leaf fronds, plain ground)"
+  },
+  "obj_egg": {
+   "game": "dinoNursery",
+   "source_sha256": "293dd05b14aabc17700aca1437f0edcbeda4c5b23aa4d9951808ccaadd8206e2",
+   "bundled": "PoopMachine/Art/Objects/obj_egg.png",
+   "bundled_sha256": "c25ed583c005ddb2377ad1c6599ceee88a7a0beb6e06aecbc2b175723af4da47",
+   "bundled_bytes": 94035,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_egg_cracked": {
+   "game": "dinoNursery",
+   "source_sha256": "95e37b6ddb3968b5abd8f22261c21a744120e7d02d7edab3351b0ae3ab8edc84",
+   "bundled": "PoopMachine/Art/Objects/obj_egg_cracked.png",
+   "bundled_sha256": "1be3b53afc04f2a3aa173960ba9bbd500abf9d1f74ba3cc2d0453c0fe3deadb4",
+   "bundled_bytes": 134130,
+   "made_from": "drawn entirely in the script (the same egg on the same base)"
+  },
+  "obj_melon": {
+   "game": "dinoNursery",
+   "source_sha256": "8fae78cf6c6aaa66cf23795a77377f5701ba72a078740183cbe1bb0b546e71a4",
+   "bundled": "PoopMachine/Art/Objects/obj_melon.png",
+   "bundled_sha256": "079751966d565fe5b609b27aec1b5dec20011ab6f862665f20d4eb0f798909f6",
+   "bundled_bytes": 107734,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bubble_tub": {
+   "game": "dinoNursery",
+   "source_sha256": "0a679ba63b0a4b21fd0486c52519f69b83b05cdf396bf8dceb9a24dba881fdb2",
+   "bundled": "PoopMachine/Art/Objects/obj_bubble_tub.png",
+   "bundled_sha256": "942067c2ee378a82c47b78b35e1a828ee337303403cbe667d0ce6d61155e623a",
+   "bundled_bytes": 120931,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

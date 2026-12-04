@@ -426,7 +426,8 @@
     "obj_teddy",
     "obj_umbrella",
     "obj_whale",
-    "obj_box"
+    "obj_box",
+    "obj_egg"
    ]
   },
   "numberIsland": {
@@ -674,6 +675,16 @@
      "obj_paint_bucket",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_soap_bottle",
+    "obj_sponge",
+    "obj_hose_nozzle",
+    "obj_blower",
+    "obj_polish_cloth",
+    "obj_paint_bucket",
+    "vehicle_2",
+    "vehicle_3"
    ]
   },
   "wonderMachine": {
@@ -831,7 +842,13 @@
     ]
    ],
    "pendingApproval": [
-    "obj_leaves"
+    "obj_leaves",
+    "cover_dinoNursery",
+    "dinonursery_bg",
+    "obj_egg",
+    "obj_egg_cracked",
+    "obj_melon",
+    "obj_bubble_tub"
    ]
   },
   "oceanParadise": {
@@ -928,7 +945,11 @@
    ],
    "pendingApproval": [
     "obj_locomotive",
-    "obj_carriage"
+    "obj_carriage",
+    "cover_trainJourney",
+    "train_bg",
+    "obj_station_sign",
+    "obj_lever"
    ]
   },
   "first500Words": {
@@ -2967,7 +2988,9 @@
     "obj_flower",
     "obj_umbrella",
     "obj_bell",
-    "obj_paintbrush"
+    "obj_paintbrush",
+    "obj_egg",
+    "obj_sponge"
    ]
   },
   "livingStorybooks": {
@@ -3069,6 +3092,9 @@
      "obj_cheese",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_egg"
    ]
   },
   "patternRailway": {
@@ -4563,6 +4589,9 @@
      "obj_cherry",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_egg"
    ]
   },
   "myLittleDragon": {
@@ -4896,6 +4925,9 @@
      "obj_sponge",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_sponge"
    ]
   },
   "bubbleUniverse": {
@@ -5995,7 +6027,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_bucket"
+    "obj_bucket",
+    "obj_egg"
    ]
   },
   "musicalWaterPark": {

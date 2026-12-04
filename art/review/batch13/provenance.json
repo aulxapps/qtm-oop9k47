@@ -1,0 +1,55 @@
+{
+ "batch": "batch13",
+ "script": "scripts/compose_art_batch13.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "obj_soap_bottle": {
+   "game": "carWash",
+   "source_sha256": "48433d82fbf73edd95b5f8c705a6ef60d28cd0d44407664721a598905646d28c",
+   "bundled": "PoopMachine/Art/Objects/obj_soap_bottle.png",
+   "bundled_sha256": "ec3df6d2100e1c7b2bbeff3e5aef978a6bbfa20e6126b1b84ae3248ef467c28e",
+   "bundled_bytes": 151117,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_sponge": {
+   "game": "carWash",
+   "source_sha256": "3d4872db2fac21fd6d678afeef1c8fb404558a87cebd294dccb780c0bd25a5d2",
+   "bundled": "PoopMachine/Art/Objects/obj_sponge.png",
+   "bundled_sha256": "26bbf44773e7f215d1f4cae0e96c1bac713ce5adbeaab9dfbc39c78b86fa8aff",
+   "bundled_bytes": 48776,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_hose_nozzle": {
+   "game": "carWash",
+   "source_sha256": "98c5f8353c0a20a9e0ce6ff4b0728fa2ac2ce547f70a27e136d3daeb6cbc6031",
+   "bundled": "PoopMachine/Art/Objects/obj_hose_nozzle.png",
+   "bundled_sha256": "718ea9a59975e6795ce08838ed6781fa4eeb1a65457fea739bed4d4096cf8ede",
+   "bundled_bytes": 90019,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_blower": {
+   "game": "carWash",
+   "source_sha256": "1e613ff8a92b13c0b18bc398fc1f28afcdc9bd030159fd3b43aba9530611cc60",
+   "bundled": "PoopMachine/Art/Objects/obj_blower.png",
+   "bundled_sha256": "5ad7c68db59f0ba9cdbccb268c8369f8d89cce5257ec2e6c9b4b77bfd78717f4",
+   "bundled_bytes": 101986,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_polish_cloth": {
+   "game": "carWash",
+   "source_sha256": "dacacce73b51db6e24ae626b2593e8bf99c33aa91020b52e2d2ad31fc631fb2f",
+   "bundled": "PoopMachine/Art/Objects/obj_polish_cloth.png",
+   "bundled_sha256": "32fff795c96efff8a8a25fc1b35f4fa42d0eecaeab93191bac9e7f8b2d88c041",
+   "bundled_bytes": 127038,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_paint_bucket": {
+   "game": "carWash",
+   "source_sha256": "8f53af24b86ceb8bb028cdf205220340e11f3c3622897119e464a8e7b3954d58",
+   "bundled": "PoopMachine/Art/Objects/obj_paint_bucket.png",
+   "bundled_sha256": "1a591c035b45d55ebe1d1c0ca296e0110f688e0f0a33307a143a16433ad799d2",
+   "bundled_bytes": 89909,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

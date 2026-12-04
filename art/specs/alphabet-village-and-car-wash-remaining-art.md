@@ -87,3 +87,5 @@ about 78% of the frame, slight three-quarter tilt.
 - `obj_paint_bucket` — small bucket with a brush resting in it (cream paint, so no colour is implied).
 
 Not needed any more: `obj_brush_roller` and `garage_door` (both are painted into the approved workshop backplate).
+
+**Batches 13 and 14 candidates (5 Dec 2026), Car Wash:** the six tools (`art/review/batch13/`) and `vehicle_2` (a little ute, lavender) and `vehicle_3` (a little bus, butter yellow) (`art/review/batch14/`) are bundled as locally drawn candidates awaiting approval. `vehicle_0` and `vehicle_1` are approved and were not touched. Car Wash file gap: none. Approval gap: those 8 pictures. Hub centres (420, 780) and (1100, 780), tyre-bottom row 910, for both. The flat drawn style is simpler than the two painted vehicles. Body colours for future vehicles: the layer tool only finds body colours of moderate strength (a strong yellow is out of its range) and treats cream trim on a yellow body as body.

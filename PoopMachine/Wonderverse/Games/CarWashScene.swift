@@ -98,7 +98,7 @@ final class CarWashScene: WonderScene {
         let clean = Int((surface.cleanFraction * 100).rounded())
         return "Car wash. A muddy \(vehicleName) is in the bay, \(clean) percent clean. Tool: \(tool.spoken.trimmingCharacters(in: .punctuationCharacters))."
     }
-    private var vehicleName: String { ["car", "van", "car", "van"][vehicleIndex % 4] }
+    private var vehicleName: String { ["car", "van", "ute", "bus"][vehicleIndex % 4] }
     override var accessibilityActionNames: [String] {
         Tool.allCases.map { "Use \($0.spoken.trimmingCharacters(in: .punctuationCharacters))" } + ["Wash the whole car", "Beep beep, drive away"]
     }

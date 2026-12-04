@@ -69,3 +69,20 @@ Same technical rules as above for each.
 - `obj_polarbear`: sitting, facing the viewer; white-cream fur with soft lavender-blue shading so it stands out from pale backgrounds; small round ears, short muzzle, dark-brown nose, chubby body, paws in front.
 - `obj_turtle`: three-quarter view from the front left, standing on four stubby legs; round domed shell in turquoise-green with golden-tan patches (keep the greens deeper or bluer than the mint backdrop), cream-yellow head raised and smiling, short tail.
 - `obj_bee`: round body facing the viewer, three-quarter; golden-yellow with two or three soft plum-purple stripes (not black), two rounded pale-blue wings touching the body, two short antennae with ball tips, smiling face, no sting or a tiny rounded one.
+
+## Train Journey riders and Dino Nursery babies (not yet supplied)
+
+Technical rules for every picture: square, 1024 px or larger, plain flat mint `#8ED5A8` to every edge, 40 px clear margin, one soft plush toy, no black (dark brown for eyes and noses), no text, no shadow on the backdrop, no loose pieces, and the toy covering at least half of the rectangle around it (compact, chubby poses). Keep any green deeper or bluer than the backdrop. Intake: `python3 scripts/ingest_generated.py --inspect <file>`, then `python3 scripts/ingest_generated.py <file> <name> <game>` (game `trainJourney` or `dinoNursery`).
+
+The riders sit small in open train cars, so each must read from its outline and colour alone.
+
+- `obj_rabbit`: sitting upright, facing the viewer; warm caramel-brown fur with a cream tummy and muzzle (so it differs from the cream `obj_bunny`); two tall upright ears with pink insides; small pink nose; front paws together on the chest; round cream tail just visible at one side, touching the body.
+- `obj_pig`: sitting, facing the viewer; soft pink all over; round flat snout in a deeper pink with two nostrils; two small triangular ears folded forward; chubby body, cream-pink trotters in front; short curly tail at one side, touching the body.
+- `obj_cow`: sitting, facing the viewer; cream-white with warm brown patches (not black); wide pink muzzle; two small rounded cream horns; ears out to the sides, close to the head; a small golden bell on a coral collar; hooves in warm brown.
+- `obj_hen`: standing, three-quarter view facing right; plump round body in warm golden-buff; small coral-red comb and wattle; golden-orange beak and feet; one folded wing; short rounded tail feathers close to the body.
+
+The babies have just hatched: big heads, round bodies, friendly closed or small open smiles, **no sharp teeth, claws or spikes**. None may be green (too close to the backdrop).
+
+- `obj_baby_longneck`: sitting, facing the viewer in three-quarter view; lavender-blue with a cream tummy; a **short, thick** neck curving gently up to a small round head (not a long thin neck); four stubby legs; thick tail curled forward around the feet.
+- `obj_baby_trex`: sitting upright, facing the viewer; coral-orange with a cream tummy; big rounded head with a closed smile; two tiny arms held against the chest; big rounded feet; thick tail curled forward beside the feet.
+- `obj_baby_triceratops`: sitting, facing the viewer in three-quarter view; golden-yellow with a cream tummy; a rounded frill in soft lavender behind the head; three short, blunt, rounded cream horns; stubby legs; tail tucked beside the body.

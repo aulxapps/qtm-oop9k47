@@ -1,0 +1,35 @@
+{
+ "batch": "batch14",
+ "script": "scripts/compose_art_batch14.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "vehicle_2": {
+   "game": "carWash",
+   "source_sha256": "5a5f282623b33aceef6cc8f246c35a52d1f4340b6fe86f29d5060913e26b9c18",
+   "bundled": "PoopMachine/Art/Vehicles/vehicle_2_body.png",
+   "bundled_sha256": "11abee2e69deb693fcc3d61d500d7bbb251a4b3d34ede11fa9c25adb14d6f811",
+   "bundled_bytes": 101167,
+   "layers": {
+    "PoopMachine/Art/Vehicles/vehicle_2_body.png": "11abee2e69deb693fcc3d61d500d7bbb251a4b3d34ede11fa9c25adb14d6f811",
+    "PoopMachine/Art/Vehicles/vehicle_2_wheel.png": "0bf4d6a0888208bb2895b1e99ac8bb182161e2303f315ddfa7a030f48222f6dd",
+    "PoopMachine/Art/Vehicles/vehicle_2_paint.png": "80601ac4377cd12b7e63638989cc37001bbd64e7b99f9ad1518e3e875b8e35ac",
+    "PoopMachine/Art/Vehicles/vehicle_2.json": "e8140a4c9abc6ef09247c26a5e6e987b69165d33e3b8726098c5396496d2a915"
+   },
+   "made_from": "drawn entirely in the script (a little ute, lavender body); layers cut by art/tools/process_incoming.py with the hubs and baseline in art/specs/vehicle_hints.json"
+  },
+  "vehicle_3": {
+   "game": "carWash",
+   "source_sha256": "1ea3939ff6b340a341b93c28acda9d4233e8388a65be03f6ebb0e24c789af6da",
+   "bundled": "PoopMachine/Art/Vehicles/vehicle_3_body.png",
+   "bundled_sha256": "c0be0c6ced17e63bde75a7719e5ca664f0a1e0fafc471a79c18912931872220d",
+   "bundled_bytes": 92054,
+   "layers": {
+    "PoopMachine/Art/Vehicles/vehicle_3_body.png": "c0be0c6ced17e63bde75a7719e5ca664f0a1e0fafc471a79c18912931872220d",
+    "PoopMachine/Art/Vehicles/vehicle_3_wheel.png": "ff99e8c0834c6960649c117d27a4f843635399cf8e65b6a4c7b7c1ba7b5facbf",
+    "PoopMachine/Art/Vehicles/vehicle_3_paint.png": "0cd6857eec900e26d550bada2075f332ea80eefc811542cb96b2818ddffbd494",
+    "PoopMachine/Art/Vehicles/vehicle_3.json": "94320487847591db52ebc317da113e979608ee6a64f2c236e3cf7657e5bcf8f1"
+   },
+   "made_from": "drawn entirely in the script (a little bus, butter-yellow body); layers cut by art/tools/process_incoming.py with the hubs and baseline in art/specs/vehicle_hints.json"
+  }
+ }
+}

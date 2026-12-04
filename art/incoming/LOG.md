@@ -659,3 +659,67 @@
 - ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_kangaroo` third picture (sha256 ebbb2861d1eaaa66…), `obj_polarbear` (sha256 a0f6b49cfd4d0507…) and `obj_turtle` (sha256 ec52d3d51c5a934e…), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, subjects recognisable, passed `--inspect` and every cut-out check unchanged (cut-outs fill 59%, 78% and 72% of their boxes). Pending approval, developer-only. `aroundTheWorld` now has every file as a candidate.
 - ℹ️ **Artwork batch 12** (2026-12-05): seven pictures of `themePark` and ten of `wonderMachine` were **drawn locally** by `scripts/compose_art_batch12.py`; `themepark_carousel` and `obj_ramp` were redrawn as solid shapes after failing the unchanged outline check. Pending approval, developer-only. `art/review/batch12/PROVENANCE.md`.
 - ℹ️ **Pending marks completed** (2026-12-05): every recorded candidate is now marked `pendingApproval` under each game that lists it, not only the game it was recorded for (56 marks added, e.g. `machine_bg` under `ultimatePoopMachine`). No file changed.
+
+**obj_blower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 98,879 bytes, sha256 `1e613ff8a92b13c0b18bc398fc1f28afcdc9bd030159fd3b43aba9530611cc60`
+- ✅ `obj_blower` → Art/Objects/obj_blower.png 811×831 RGBA (subject fills 57% of its box)
+
+**obj_hose_nozzle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,212 bytes, sha256 `98c5f8353c0a20a9e0ce6ff4b0728fa2ac2ce547f70a27e136d3daeb6cbc6031`
+- ✅ `obj_hose_nozzle` → Art/Objects/obj_hose_nozzle.png 755×721 RGBA (subject fills 52% of its box)
+
+**obj_paint_bucket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 82,964 bytes, sha256 `8f53af24b86ceb8bb028cdf205220340e11f3c3622897119e464a8e7b3954d58`
+- ✅ `obj_paint_bucket` → Art/Objects/obj_paint_bucket.png 755×890 RGBA (subject fills 59% of its box)
+
+**obj_polish_cloth.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 115,406 bytes, sha256 `dacacce73b51db6e24ae626b2593e8bf99c33aa91020b52e2d2ad31fc631fb2f`
+- ✅ `obj_polish_cloth` → Art/Objects/obj_polish_cloth.png 808×788 RGBA (subject fills 79% of its box)
+
+**obj_soap_bottle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 142,698 bytes, sha256 `48433d82fbf73edd95b5f8c705a6ef60d28cd0d44407664721a598905646d28c`
+- ✅ `obj_soap_bottle` → Art/Objects/obj_soap_bottle.png 541×831 RGBA (subject fills 70% of its box)
+
+**obj_sponge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 47,757 bytes, sha256 `3d4872db2fac21fd6d678afeef1c8fb404558a87cebd294dccb780c0bd25a5d2`
+- ✅ `obj_sponge` → Art/Objects/obj_sponge.png 811×571 RGBA (subject fills 94% of its box)
+
+**vehicle_2.png** (2026-12-05): PNG 1536×1024 RGB no alpha, 104,694 bytes, sha256 `5a5f282623b33aceef6cc8f246c35a52d1f4340b6fe86f29d5060913e26b9c18`
+- ✅ `vehicle_2` → Vehicles/vehicle_2_body.png 1297×649, _wheel.png 264×264, _paint.png (paintable 22%), vehicle_2.json; wheels from hinted hubs (measured tyre ring) at source (420,780) r130, (1100,780) r130, ground y 910
+
+**vehicle_3.png** (2026-12-05): PNG 1536×1024 RGB no alpha, 98,382 bytes, sha256 `76caeaa74d6e95b541387001fea378f0e3d382971ac9fb8eb3d4a6247c7e10b3`
+- ✅ `vehicle_3` → Vehicles/vehicle_3_body.png 1297×709, _wheel.png 264×264, _paint.png (paintable 10%), vehicle_3.json; wheels from hinted hubs (measured tyre ring) at source (420,780) r130, (1100,780) r130, ground y 910
+
+**vehicle_2.png** (2026-12-05): PNG 1536×1024 RGB no alpha, 104,694 bytes, sha256 `5a5f282623b33aceef6cc8f246c35a52d1f4340b6fe86f29d5060913e26b9c18`
+- ✅ `vehicle_2` → Vehicles/vehicle_2_body.png 1297×649, _wheel.png 264×264, _paint.png (paintable 22%), vehicle_2.json; wheels from hinted hubs (measured tyre ring) at source (420,780) r130, (1100,780) r130, ground y 910
+
+**vehicle_3.png** (2026-12-05): PNG 1536×1024 RGB no alpha, 96,205 bytes, sha256 `1ea3939ff6b340a341b93c28acda9d4233e8388a65be03f6ebb0e24c789af6da`
+- ✅ `vehicle_3` → Vehicles/vehicle_3_body.png 1297×709, _wheel.png 264×264, _paint.png (paintable 28%), vehicle_3.json; wheels from hinted hubs (measured tyre ring) at source (420,780) r130, (1100,780) r130, ground y 910
+
+**cover_dinoNursery.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 182,971 bytes, sha256 `06dddf4e820ce4007876e786e43f5bff41e20d05be959cd96f33fcd9c021c8db`
+- ✅ `cover_dinoNursery` → Art/Covers/cover_dinoNursery.jpg 1024×1024
+
+**cover_trainJourney.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,814 bytes, sha256 `a03547283731d1e0c4ce043cddca85a91584f2fe12c592f5ddee793790793388`
+- ✅ `cover_trainJourney` → Art/Covers/cover_trainJourney.jpg 1024×1024
+
+**dinonursery_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 47,367 bytes, sha256 `4e54b96c998d6b8de1cf288409b6f2f6975447d7eb828a1d58aa02dd6f563337`
+- ✅ `dinonursery_bg` → Art/Scenes/dinonursery_bg.jpg 1024×1536
+
+**obj_bubble_tub.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 93,933 bytes, sha256 `0a679ba63b0a4b21fd0486c52519f69b83b05cdf396bf8dceb9a24dba881fdb2`
+- ✅ `obj_bubble_tub` → Art/Objects/obj_bubble_tub.png 900×758 RGBA (subject fills 71% of its box)
+
+**obj_egg.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,663 bytes, sha256 `293dd05b14aabc17700aca1437f0edcbeda4c5b23aa4d9951808ccaadd8206e2`
+- ✅ `obj_egg` → Art/Objects/obj_egg.png 639×810 RGBA (subject fills 75% of its box)
+
+**obj_egg_cracked.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 125,549 bytes, sha256 `95e37b6ddb3968b5abd8f22261c21a744120e7d02d7edab3351b0ae3ab8edc84`
+- ✅ `obj_egg_cracked` → Art/Objects/obj_egg_cracked.png 639×854 RGBA (subject fills 76% of its box)
+
+**obj_lever.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,784 bytes, sha256 `dd90148578ab3f5f9243c6654dd78a7bf8e967e4c5451e612d999623fff1d15d`
+- ✅ `obj_lever` → Art/Objects/obj_lever.png 695×850 RGBA (subject fills 41% of its box)
+
+**obj_melon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 75,892 bytes, sha256 `8fae78cf6c6aaa66cf23795a77377f5701ba72a078740183cbe1bb0b546e71a4`
+- ✅ `obj_melon` → Art/Objects/obj_melon.png 900×455 RGBA (subject fills 76% of its box)
+
+**obj_station_sign.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,355 bytes, sha256 `2996ecf384a3c292767f00195b6169ead01cb030071c6681ea6abea114d85d98`
+- ✅ `obj_station_sign` → Art/Objects/obj_station_sign.png 873×883 RGBA (subject fills 68% of its box)
+
+**train_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 31,591 bytes, sha256 `a08e6492751e669221ebbba364092c799e613052972c3efa80055025aa41691a`
+- ✅ `train_bg` → Art/Scenes/train_bg.jpg 1024×1536
+
+- ℹ️ **Artwork batch 13** (2026-12-05): the six Car Wash tools (`obj_soap_bottle`, `obj_sponge`, `obj_hose_nozzle`, `obj_blower`, `obj_polish_cloth`, `obj_paint_bucket`) were **drawn locally** by `scripts/compose_art_batch13.py`. Pending approval, developer-only.
+- ℹ️ **Artwork batch 14** (2026-12-05): `vehicle_2` (ute) and `vehicle_3` (bus) were **drawn locally** by `scripts/compose_art_batch14.py`; where they appear more than once above, the last entry is the bundled one (the bus was redrawn in a softer yellow with lavender trim after the unchanged pipeline could not find a strong yellow body and would have repainted cream trim). Hubs and baseline added to `art/specs/vehicle_hints.json`. `vehicle_0` and `vehicle_1` are approved and untouched. Pending approval, developer-only.
+- ℹ️ **Artwork batch 15** (2026-12-05): `cover_trainJourney`, `train_bg`, `obj_station_sign`, `obj_lever` and `cover_dinoNursery`, `dinonursery_bg`, `obj_egg`, `obj_egg_cracked`, `obj_melon`, `obj_bubble_tub` were **drawn locally** by `scripts/compose_art_batch15.py`. Pending approval, developer-only. Characters still missing for both games.

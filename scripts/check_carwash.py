@@ -154,7 +154,7 @@ def surface_for(n):
     return Surface(96, rows, so), json.load(open(os.path.join(ROOT, f'PoopMachine/Art/Vehicles/vehicle_{n}.json')))
 def clean_frac(s, u, v, r):
     cs = s.cells(u, v, r); return 1 if not cs else sum(1 for i, _ in cs if s.mud[i] < .08) / len(cs)
-for n in (0, 1):
+for n in (0, 1, 2, 3):
     if not os.path.exists(os.path.join(ROOT, f'PoopMachine/Art/Vehicles/vehicle_{n}.json')): continue
     s, m = surface_for(n); s.make_muddy(9)
     sw, sh = m['size']
