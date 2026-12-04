@@ -185,6 +185,7 @@ struct PremiumGameHost: View {
             case .oceanParadise: s = OceanParadiseScene(size: sz)
             case .trainJourney: s = TrainJourneyScene(size: sz)
             case .littleBakery: s = LittleBakeryScene(size: sz)
+            case .myLittleDragon: s = MyLittleDragonScene(size: sz)
             }
             s.isPaused = paused
             s.scaleMode = .resizeFill

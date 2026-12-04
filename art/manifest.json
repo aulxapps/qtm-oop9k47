@@ -3342,12 +3342,71 @@
   },
   "myLittleDragon": {
    "world": "fun",
-   "status": "planned",
    "title": "My Little Dragon",
    "assets": [
     [
      "cover_myLittleDragon",
      "cover"
+    ],
+    [
+     "dragon_bg",
+     "background"
+    ],
+    [
+     "dragon_front",
+     "sprite"
+    ],
+    [
+     "dragon_laugh",
+     "sprite"
+    ],
+    [
+     "dragon_surprised",
+     "sprite"
+    ],
+    [
+     "dragon_sleepy",
+     "sprite"
+    ],
+    [
+     "dragon_wave",
+     "sprite"
+    ],
+    [
+     "dragon_shy",
+     "sprite"
+    ],
+    [
+     "dragon_box",
+     "sprite"
+    ],
+    [
+     "dragon_moon",
+     "sprite"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_carrot",
+     "sprite"
+    ],
+    [
+     "obj_banana",
+     "sprite"
+    ],
+    [
+     "obj_ball",
+     "sprite"
+    ],
+    [
+     "obj_block",
+     "sprite"
+    ],
+    [
+     "obj_teddy",
+     "sprite"
     ]
    ]
   },
