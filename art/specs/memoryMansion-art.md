@@ -11,3 +11,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_apple.png`, `obj_ant.png`, `obj_aeroplane.png`, `obj_alligator.png` | 1024×1024 on mint | One subject each, centred, about 80% of the frame: apple, ant, aeroplane, alligator. |
 
 The second trip has four choices instead of three. After two wrong choices the right card glows, so nobody gets stuck. More pictures later need only more approved `obj_*` files.
+
+**Batch 1 candidates (5 Dec 2026):** `cover_memoryMansion`, `memory_bg`, `memory_door` are now bundled as locally drawn candidates awaiting owner approval (`art/review/batch1/`). File gap for this game: none. Approval gap: all of them.

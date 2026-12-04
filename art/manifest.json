@@ -3041,6 +3041,10 @@
      "obj_alligator",
      "object"
     ]
+   ],
+   "pendingApproval": [
+    "cover_bigSmallWorld",
+    "bigsmall_bg"
    ]
   },
   "numberConstruction": {
@@ -3093,6 +3097,10 @@
      "obj_alligator",
      "object"
     ]
+   ],
+   "pendingApproval": [
+    "cover_puzzleKingdom",
+    "puzzle_bg"
    ]
   },
   "weatherScientist": {
@@ -3829,6 +3837,11 @@
      "obj_alligator",
      "object"
     ]
+   ],
+   "pendingApproval": [
+    "cover_memoryMansion",
+    "memory_bg",
+    "memory_door"
    ]
   },
   "shadowTheatre": {
@@ -3859,6 +3872,10 @@
      "obj_alligator",
      "object"
     ]
+   ],
+   "pendingApproval": [
+    "cover_shadowTheatre",
+    "shadow_bg"
    ]
   },
   "animalOrchestra": {
@@ -3923,6 +3940,10 @@
      "rainbow_bg",
      "background"
     ]
+   ],
+   "pendingApproval": [
+    "cover_musicalRainbow",
+    "rainbow_bg"
    ]
   },
   "buildARobot": {

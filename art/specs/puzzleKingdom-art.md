@@ -11,3 +11,5 @@ and scenery only. Style and palette: see `alphabet-village-and-car-wash-remainin
 
 More puzzles later need only more approved `obj_*` pictures (square-ish subjects cut best). The board, the gold gap,
 the piece cards and the hint glow are drawn by the app.
+
+**Batch 1 candidates (5 Dec 2026):** `cover_puzzleKingdom`, `puzzle_bg` are now bundled as locally drawn candidates awaiting owner approval (`art/review/batch1/`). File gap for this game: none. Approval gap: all of them.

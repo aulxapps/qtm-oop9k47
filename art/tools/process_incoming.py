@@ -242,6 +242,15 @@ def process_vehicle(src, name, im):
         f'_paint.png (paintable {meta["paint_fraction"]:.0%}), {name}.json; wheels {how} at source ' +
         ', '.join(f'({wx:.0f},{wy:.0f}) r{wr:.0f}' for wx, wy, wr in wheels) + f', ground y {ground}')
 
+MINT_RGB = np.array([0x8E, 0xD5, 0xA8])
+
+def process_sprite(src, name, im):
+    """Any other single cut-out on the flat mint backdrop (a door, a prop): cut out, trimmed → Art/Sprites/<name>.png."""
+    fg, a = key_out(np.asarray(im.convert('RGB')))
+    rgba, _ = trim(np.dstack([fg, (a * 255).astype(np.uint8)]))
+    size = save_png(rgba, os.path.join(ART, 'Sprites', name + '.png'))
+    log(f'- ✅ `{name}` → Art/Sprites/{name}.png {size[0]}×{size[1]} RGBA (subject fills {float((rgba[..., 3] > 128).mean()):.0%} of its box)')
+
 def process_jpg(src, name, im, folder, sizes):
     if not expect(im, sizes, name): return
     dst = os.path.join(ART, folder, name + '.jpg'); os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -264,6 +273,7 @@ def handle(src):
     elif name.startswith('obj_'): process_object(src, name, im)
     elif re.fullmatch(r'vehicle_\d+', name): process_vehicle(src, name, im)
     elif name.endswith('_bg') or 'interior' in name: process_jpg(src, name, im, 'Scenes', [(1024, 1536), (1536, 1024)])
+    elif im.size == (1024, 1024) and np.abs(np.asarray(im.convert('RGB'))[:6].reshape(-1, 3).astype(int) - MINT_RGB).max() <= 6: process_sprite(src, name, im)
     else: log(f'- ⚠️ `{name}`: unrecognised name, kept in art/incoming only')
 
 if __name__ == '__main__':

@@ -1,0 +1,95 @@
+{
+ "batch": "batch1",
+ "script": "scripts/compose_art_batch1.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_bigSmallWorld": {
+   "game": "bigSmallWorld",
+   "source_sha256": "dbd16d3a1185b2ef0e6b853c888791dca1de65adc9d601b514899493d8776805",
+   "bundled": "PoopMachine/Art/Covers/cover_bigSmallWorld.jpg",
+   "bundled_sha256": "14af375c62d0f69ed06a8307a8bcad18c6321bed0478315014139c8bded5b07f",
+   "bundled_bytes": 95738,
+   "made_from": "approved `panda_wave` and `obj_apple` (twice, two sizes) on a meadow drawn in the script"
+  },
+  "bigsmall_bg": {
+   "game": "bigSmallWorld",
+   "source_sha256": "cd5a005f3d3beb6c1e1c436835fd65550f43ffcc265f0709e78f3b0e83ecfeb4",
+   "bundled": "PoopMachine/Art/Scenes/bigsmall_bg.jpg",
+   "bundled_sha256": "735f49a1d54884842f89fe5fd3a8b5ac4bf11586cb3b0027f7769740291f5ac5",
+   "bundled_bytes": 23701,
+   "made_from": "drawn entirely in the script (sky, soft hills)"
+  },
+  "cover_puzzleKingdom": {
+   "game": "puzzleKingdom",
+   "source_sha256": "afe25709a0f6ca5db0da52fc153c51227444ee1de8bd7392718caba5c8eb01b2",
+   "bundled": "PoopMachine/Art/Covers/cover_puzzleKingdom.jpg",
+   "bundled_sha256": "6cb07818bb0a29f6e3cb18eaf9a3b81c19556f33a0dee007a8361605c3708ac7",
+   "bundled_bytes": 50252,
+   "made_from": "drawn entirely in the script (four toy squares, crown, wall)"
+  },
+  "puzzle_bg": {
+   "game": "puzzleKingdom",
+   "source_sha256": "ab159bc276fba6cfcb12a7ba2eb941b88acfadd7119b9f4152173928dc31d577",
+   "bundled": "PoopMachine/Art/Scenes/puzzle_bg.jpg",
+   "bundled_sha256": "57fb201ce310c141627dfa5f060a8da0b9f2cff7e17e241ec32dd23f65cae216",
+   "bundled_bytes": 36049,
+   "made_from": "drawn entirely in the script (wall, arched window, rail, floor)"
+  },
+  "cover_shadowTheatre": {
+   "game": "shadowTheatre",
+   "source_sha256": "667a8477a673c1f8f730e6b0675f3c0fd5198de883594b59632619ac235d1fda",
+   "bundled": "PoopMachine/Art/Covers/cover_shadowTheatre.jpg",
+   "bundled_sha256": "db0f23b6bf86743792c5259c0b3d8068910d3af97c7d39e7aa6557feb954834d",
+   "bundled_bytes": 53756,
+   "made_from": "theatre drawn in the script; the shadow is the outline of the approved `obj_apple`"
+  },
+  "shadow_bg": {
+   "game": "shadowTheatre",
+   "source_sha256": "b7f8fbc6d9165a92e5dd085bf81baab442d36ff23101697f5453982e39d99776",
+   "bundled": "PoopMachine/Art/Scenes/shadow_bg.jpg",
+   "bundled_sha256": "6a60acca0ca2e3fc8a287602ddc750c10aa14eef15d14b99ea4e45e4c9325431",
+   "bundled_bytes": 59138,
+   "made_from": "drawn entirely in the script (curtains, valance, wooden front)"
+  },
+  "cover_memoryMansion": {
+   "game": "memoryMansion",
+   "source_sha256": "ba4d49ec62156c02cac9ed75f333e556bbbb1a2caa6b2f13f86fa8ab4f7b7dcd",
+   "bundled": "PoopMachine/Art/Covers/cover_memoryMansion.jpg",
+   "bundled_sha256": "7d29b213cb5abb2c11c3197772702764e79a965ae815a5f15ed601ff0e61adbf",
+   "bundled_bytes": 84809,
+   "made_from": "mansion drawn in the script; the four window pictures are the approved `obj_apple`, `obj_ant`, `obj_aeroplane`, `obj_alligator`"
+  },
+  "memory_bg": {
+   "game": "memoryMansion",
+   "source_sha256": "8bd05dcc33da1d98f4f80977d2d870cd0877f243b4c9211286b07e64ebbba4bc",
+   "bundled": "PoopMachine/Art/Scenes/memory_bg.jpg",
+   "bundled_sha256": "daed99bf5d92c8f5d22502210400b4a1dd2a9b7a0fd68eba0133050602663731",
+   "bundled_bytes": 85131,
+   "made_from": "drawn entirely in the script (wallpaper, chandelier, alcove, chequered floor)"
+  },
+  "memory_door": {
+   "game": "memoryMansion",
+   "source_sha256": "99666fd83a5b2be95bd7df07bdf3ef5869415a7d10b5a416bfdbd551fde6caa2",
+   "bundled": "PoopMachine/Art/Sprites/memory_door.png",
+   "bundled_sha256": "bd15de10777ccc6cb3e9c90810afd3048801362cedc53eeddfa9e8a77c57f7e7",
+   "bundled_bytes": 74016,
+   "made_from": "drawn entirely in the script on flat mint #8ED5A8"
+  },
+  "cover_musicalRainbow": {
+   "game": "musicalRainbow",
+   "source_sha256": "98f0a3927bffea9cccf07c2496ddc215fe2f4fd722036fe270cc8d33dbf2d1e6",
+   "bundled": "PoopMachine/Art/Covers/cover_musicalRainbow.jpg",
+   "bundled_sha256": "a5287823f0d733ab11e0ba5ce88752a169cde1c4be0112bc02435df6ca5a8806",
+   "bundled_bytes": 59136,
+   "made_from": "drawn entirely in the script; the six bands are the game's own colours"
+  },
+  "rainbow_bg": {
+   "game": "musicalRainbow",
+   "source_sha256": "c30f85804fd9b8c72f9a6374dd8ba4210da4002c822b4f98b4b881a82100a93f",
+   "bundled": "PoopMachine/Art/Scenes/rainbow_bg.jpg",
+   "bundled_sha256": "a9823dd37d2e38a3eeade96f82d1e6abfc4e6c48629c42a296f4cb7c7a0bc60e",
+   "bundled_bytes": 23557,
+   "made_from": "drawn entirely in the script (sky, clouds, hill)"
+  }
+ }
+}
