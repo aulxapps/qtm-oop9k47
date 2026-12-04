@@ -427,7 +427,10 @@
     "obj_umbrella",
     "obj_whale",
     "obj_box",
-    "obj_egg"
+    "obj_egg",
+    "obj_banana",
+    "obj_strawberry",
+    "obj_watermelon"
    ]
   },
   "numberIsland": {
@@ -483,7 +486,13 @@
     ]
    ],
    "pendingApproval": [
-    "obj_duck"
+    "obj_duck",
+    "cover_numberIsland",
+    "island_bg",
+    "obj_boat",
+    "obj_banana",
+    "obj_strawberry",
+    "obj_watermelon"
    ]
   },
   "colourLab": {
@@ -794,7 +803,10 @@
    ],
    "pendingApproval": [
     "obj_giraffe",
-    "obj_monkey"
+    "obj_monkey",
+    "cover_animalKingdom",
+    "kingdom_bg",
+    "obj_bush"
    ]
   },
   "dinoNursery": {
@@ -896,7 +908,12 @@
     ]
    ],
    "pendingApproval": [
-    "obj_turtle"
+    "obj_turtle",
+    "cover_oceanParadise",
+    "ocean_bg",
+    "obj_treasure_chest",
+    "obj_treasure_chest_open",
+    "obj_fish_food"
    ]
   },
   "trainJourney": {
@@ -2990,7 +3007,11 @@
     "obj_bell",
     "obj_paintbrush",
     "obj_egg",
-    "obj_sponge"
+    "obj_sponge",
+    "obj_banana",
+    "obj_strawberry",
+    "obj_watermelon",
+    "obj_boat"
    ]
   },
   "livingStorybooks": {
@@ -3094,7 +3115,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_egg"
+    "obj_egg",
+    "obj_banana"
    ]
   },
   "patternRailway": {
@@ -3570,7 +3592,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_duck"
+    "obj_duck",
+    "obj_boat"
    ]
   },
   "feelingsVillage": {
@@ -4591,7 +4614,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_egg"
+    "obj_egg",
+    "obj_strawberry"
    ]
   },
   "myLittleDragon": {
@@ -4664,7 +4688,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_teddy"
+    "obj_teddy",
+    "obj_banana"
    ]
   },
   "constructionParadise": {
@@ -4867,6 +4892,10 @@
      "obj_wafer",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_strawberry",
+    "obj_banana"
    ]
   },
   "animalSpa": {
@@ -5248,7 +5277,8 @@
     ]
    ],
    "pendingApproval": [
-    "machine_bg"
+    "machine_bg",
+    "obj_banana"
    ]
   },
   "miniatureAirport": {
@@ -5486,7 +5516,8 @@
    ],
    "pendingApproval": [
     "obj_bucket",
-    "obj_duck"
+    "obj_duck",
+    "obj_boat"
    ]
   },
   "puppetTheatre": {
@@ -6085,7 +6116,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_duck"
+    "obj_duck",
+    "obj_boat"
    ]
   },
   "toyWorkshop": {

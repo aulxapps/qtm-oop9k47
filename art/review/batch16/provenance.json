@@ -1,0 +1,119 @@
+{
+ "batch": "batch16",
+ "script": "scripts/compose_art_batch16.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_animalKingdom": {
+   "game": "animalKingdom",
+   "source_sha256": "19e157fa45a2e87e767bf6ce6b21e588ce1bb1b6ca6c8559ec06c2fc3f26043c",
+   "bundled": "PoopMachine/Art/Covers/cover_animalKingdom.jpg",
+   "bundled_sha256": "ac62d4be2bf70f7bed471666d55efcbd611f76d2e716c550e5d10589f4756cb4",
+   "bundled_bytes": 46865,
+   "made_from": "drawn entirely in the script (cliff, waterfall, pool, two bushes, sun; the animals are left out)"
+  },
+  "kingdom_bg": {
+   "game": "animalKingdom",
+   "source_sha256": "d44c08d23694e3039dad33f4251405497f61d1724b7d3ee071138bfae5c3ee73",
+   "bundled": "PoopMachine/Art/Scenes/kingdom_bg.jpg",
+   "bundled_sha256": "8f609e4b56eaaa79669d492b2c8b05b97495fcfc2ea4cdc34b259003a295dfe3",
+   "bundled_bytes": 25778,
+   "made_from": "drawn entirely in the script (sky, plain meadow, a plain cliff for the waterfall, leaf fronds)"
+  },
+  "cover_oceanParadise": {
+   "game": "oceanParadise",
+   "source_sha256": "64f058b4998c3b44ae377363104ce37217459a571945d11d4a168b0a3bbe3942",
+   "bundled": "PoopMachine/Art/Covers/cover_oceanParadise.jpg",
+   "bundled_sha256": "d682d4bb54bddd1690b019bd543584be059c1b8430c33786a6c69835f276ba5e",
+   "bundled_bytes": 55317,
+   "made_from": "drawn entirely in the script (open treasure chest, corals, seaweed, bubbles, fish food; the sea animals are left out)"
+  },
+  "ocean_bg": {
+   "game": "oceanParadise",
+   "source_sha256": "8f2c41daafc255ce81680aefd7ff4c4e3f22df9025cfded11e6dc604d9f4ea82",
+   "bundled": "PoopMachine/Art/Scenes/ocean_bg.jpg",
+   "bundled_sha256": "b39cba05810f9cfeff36a18efb47001ad17ecc90a13e511fd281d10803b42731",
+   "bundled_bytes": 24817,
+   "made_from": "drawn entirely in the script (light rays, one calm blue, corals in the bottom corners)"
+  },
+  "cover_numberIsland": {
+   "game": "numberIsland",
+   "source_sha256": "e8eac0831f131ad443caf21535c9e97d55e77c4d812914b0fa7053f0dee623ca",
+   "bundled": "PoopMachine/Art/Covers/cover_numberIsland.jpg",
+   "bundled_sha256": "2392d9f5904cb036c12ef9ebff38647ee2f584de4d01dc92558fa7b872cd27c4",
+   "bundled_bytes": 50632,
+   "made_from": "drawn entirely in the script (island, palm, boat, three fruits to count; no numerals; the animals are left out)"
+  },
+  "island_bg": {
+   "game": "numberIsland",
+   "source_sha256": "a24161c9cd2a0fc488355f7314b6b11eb7eb7358607fb7999c5efe9e12ccc067",
+   "bundled": "PoopMachine/Art/Scenes/island_bg.jpg",
+   "bundled_sha256": "5b041855cfedc55d20f3434016fee329fdb62310e760264c2347d5624667a41c",
+   "bundled_bytes": 23516,
+   "made_from": "drawn entirely in the script (sky, far-off islet, one calm sea)"
+  },
+  "obj_bush": {
+   "game": "animalKingdom",
+   "source_sha256": "fa90d56eecb48698f665f31702917e75c955acb5b68859aa776c230f64c71eef",
+   "bundled": "PoopMachine/Art/Objects/obj_bush.png",
+   "bundled_sha256": "4a4f0159ef531230f41a02da76f35c9b9cb79fafb7c205b5cc404d9da4486540",
+   "bundled_bytes": 107490,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_treasure_chest": {
+   "game": "oceanParadise",
+   "source_sha256": "755fb477c00fc1db5e06c0797d9e2d35d1168175e6f25b5bdc6f4f70a14de710",
+   "bundled": "PoopMachine/Art/Objects/obj_treasure_chest.png",
+   "bundled_sha256": "cad90600b7b5a0882985987098713417f15ead28d47910980bda48f457a2fe1b",
+   "bundled_bytes": 68803,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_treasure_chest_open": {
+   "game": "oceanParadise",
+   "source_sha256": "da7276d4ec69bd4ae42b40e4e464f5435b9f721da36619b4354f6cb1825cf69f",
+   "bundled": "PoopMachine/Art/Objects/obj_treasure_chest_open.png",
+   "bundled_sha256": "0d2f55c3197867a5348ae071c50a98acb539df87cc1c9b4f67d4749b94a6534e",
+   "bundled_bytes": 76569,
+   "made_from": "drawn entirely in the script (the same chest on the same base)"
+  },
+  "obj_fish_food": {
+   "game": "oceanParadise",
+   "source_sha256": "664cd4fd2a3a92d6d153ec27b1677111d0d5ed2099d54ae4cc72154365f69af3",
+   "bundled": "PoopMachine/Art/Objects/obj_fish_food.png",
+   "bundled_sha256": "5af9107b96b3b7f87ba161fdc070465940187af42fca854a5fe23469ab40ed89",
+   "bundled_bytes": 93563,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_boat": {
+   "game": "numberIsland",
+   "source_sha256": "fe24102e90a0d6d1c654683788bff85ca7a729cdf9eca1baa0c6940f7931e816",
+   "bundled": "PoopMachine/Art/Objects/obj_boat.png",
+   "bundled_sha256": "cb4808bdeec3498b21b22f8a5c2d732a5f41cfcf3cc443256060c0796b02fbc3",
+   "bundled_bytes": 74888,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_banana": {
+   "game": "numberIsland",
+   "source_sha256": "6b3a53ce8f773de02f97879d5475faa2f54bd8f1a751a69420fc218a6d7be523",
+   "bundled": "PoopMachine/Art/Objects/obj_banana.png",
+   "bundled_sha256": "d6a99fbe2a8a38fc4f02996f23436362805ef3be23a3d43d0c458e5ef04207d2",
+   "bundled_bytes": 86974,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_strawberry": {
+   "game": "numberIsland",
+   "source_sha256": "907fdc596875da3f7d89ec17fd92375d004772c726820dacee37c11a2d1c6f32",
+   "bundled": "PoopMachine/Art/Objects/obj_strawberry.png",
+   "bundled_sha256": "827a2f467932bbda47308a6ba51c0d159470bad2da8b55837ff167a965bf6709",
+   "bundled_bytes": 148878,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_watermelon": {
+   "game": "numberIsland",
+   "source_sha256": "66faee1926d1b0477b789ba3d258a1ee80edf48983bd29b26a4b25561e176426",
+   "bundled": "PoopMachine/Art/Objects/obj_watermelon.png",
+   "bundled_sha256": "797f430a7c09ee11adf3f3f9f47109d54e0a5074d150fbe5c591f109fc5a38eb",
+   "bundled_bytes": 132743,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

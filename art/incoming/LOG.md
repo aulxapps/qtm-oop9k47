@@ -723,3 +723,69 @@
 - ℹ️ **Artwork batch 13** (2026-12-05): the six Car Wash tools (`obj_soap_bottle`, `obj_sponge`, `obj_hose_nozzle`, `obj_blower`, `obj_polish_cloth`, `obj_paint_bucket`) were **drawn locally** by `scripts/compose_art_batch13.py`. Pending approval, developer-only.
 - ℹ️ **Artwork batch 14** (2026-12-05): `vehicle_2` (ute) and `vehicle_3` (bus) were **drawn locally** by `scripts/compose_art_batch14.py`; where they appear more than once above, the last entry is the bundled one (the bus was redrawn in a softer yellow with lavender trim after the unchanged pipeline could not find a strong yellow body and would have repainted cream trim). Hubs and baseline added to `art/specs/vehicle_hints.json`. `vehicle_0` and `vehicle_1` are approved and untouched. Pending approval, developer-only.
 - ℹ️ **Artwork batch 15** (2026-12-05): `cover_trainJourney`, `train_bg`, `obj_station_sign`, `obj_lever` and `cover_dinoNursery`, `dinonursery_bg`, `obj_egg`, `obj_egg_cracked`, `obj_melon`, `obj_bubble_tub` were **drawn locally** by `scripts/compose_art_batch15.py`. Pending approval, developer-only. Characters still missing for both games.
+
+**cover_animalKingdom.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 184,528 bytes, sha256 `4734a413ef3a60b532cb58ba3ecb719907eabc7574598fbc0995f1d21c2aab64`
+- ✅ `cover_animalKingdom` → Art/Covers/cover_animalKingdom.jpg 1024×1024
+
+**cover_numberIsland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 172,701 bytes, sha256 `c53594bd3af23bd0f7141644a466a416d49c8d690d261152201fbfd0d8208cf2`
+- ✅ `cover_numberIsland` → Art/Covers/cover_numberIsland.jpg 1024×1024
+
+**cover_oceanParadise.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 178,364 bytes, sha256 `ff71c6a547836b84d97933e3c91b592095d919a391a279d05cdc52152906840f`
+- ✅ `cover_oceanParadise` → Art/Covers/cover_oceanParadise.jpg 1024×1024
+
+**island_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 38,520 bytes, sha256 `a24161c9cd2a0fc488355f7314b6b11eb7eb7358607fb7999c5efe9e12ccc067`
+- ✅ `island_bg` → Art/Scenes/island_bg.jpg 1024×1536
+
+**kingdom_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 56,142 bytes, sha256 `d44c08d23694e3039dad33f4251405497f61d1724b7d3ee071138bfae5c3ee73`
+- ✅ `kingdom_bg` → Art/Scenes/kingdom_bg.jpg 1024×1536
+
+**obj_banana.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,163 bytes, sha256 `6b3a53ce8f773de02f97879d5475faa2f54bd8f1a751a69420fc218a6d7be523`
+- ✅ `obj_banana` → Art/Objects/obj_banana.png 900×519 RGBA (subject fills 46% of its box)
+
+**obj_boat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,825 bytes, sha256 `fe24102e90a0d6d1c654683788bff85ca7a729cdf9eca1baa0c6940f7931e816`
+- ✅ `obj_boat` → Art/Objects/obj_boat.png 895×821 RGBA (subject fills 51% of its box)
+
+**obj_bush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 144,335 bytes, sha256 `16a4d8d63c039a3a9571024ba9578df878a16210c0599c3c193f44068b19a14c`
+- ✅ `obj_bush` → Art/Objects/obj_bush.png 900×736 RGBA (subject fills 63% of its box)
+
+**obj_fish_food.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 78,475 bytes, sha256 `664cd4fd2a3a92d6d153ec27b1677111d0d5ed2099d54ae4cc72154365f69af3`
+- ✅ `obj_fish_food` → Art/Objects/obj_fish_food.png 595×801 RGBA (subject fills 88% of its box)
+
+**obj_strawberry.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 141,918 bytes, sha256 `1b3287583ba666d0f581447ba610323d6f2fd077d03285884f7b608805dfdbb4`
+- ✅ `obj_strawberry` → Art/Objects/obj_strawberry.png 748×900 RGBA (subject fills 63% of its box)
+
+**obj_treasure_chest.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,919 bytes, sha256 `755fb477c00fc1db5e06c0797d9e2d35d1168175e6f25b5bdc6f4f70a14de710`
+- ✅ `obj_treasure_chest` → Art/Objects/obj_treasure_chest.png 835×691 RGBA (subject fills 85% of its box)
+
+**obj_treasure_chest_open.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 149,451 bytes, sha256 `ccb3ab2317905ef9ce52124fc1e5473d37c90f2de9ce8b5d46dd6a6814a73372`
+- ⚠️ `obj_treasure_chest_open`: 82201 px of the pose fall outside the base image's box and were cut off (the pose must stay inside the base outline)
+- ✅ `obj_treasure_chest_open` → Art/Objects/obj_treasure_chest_open.png 835×691 RGBA (subject fills 86% of its box; cut with the box of `obj_treasure_chest` (835×691), silhouette differs by 10.7%)
+
+**obj_watermelon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,453 bytes, sha256 `66faee1926d1b0477b789ba3d258a1ee80edf48983bd29b26a4b25561e176426`
+- ✅ `obj_watermelon` → Art/Objects/obj_watermelon.png 900×734 RGBA (subject fills 53% of its box)
+
+**ocean_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 53,721 bytes, sha256 `8f2c41daafc255ce81680aefd7ff4c4e3f22df9025cfded11e6dc604d9f4ea82`
+- ✅ `ocean_bg` → Art/Scenes/ocean_bg.jpg 1024×1536
+
+**obj_bush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 97,647 bytes, sha256 `fa90d56eecb48698f665f31702917e75c955acb5b68859aa776c230f64c71eef`
+- ✅ `obj_bush` → Art/Objects/obj_bush.png 875×758 RGBA (subject fills 72% of its box)
+
+**obj_treasure_chest.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,919 bytes, sha256 `755fb477c00fc1db5e06c0797d9e2d35d1168175e6f25b5bdc6f4f70a14de710`
+- ✅ `obj_treasure_chest` → Art/Objects/obj_treasure_chest.png 835×691 RGBA (subject fills 85% of its box)
+
+**obj_treasure_chest_open.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,259 bytes, sha256 `da7276d4ec69bd4ae42b40e4e464f5435b9f721da36619b4354f6cb1825cf69f`
+- ✅ `obj_treasure_chest_open` → Art/Objects/obj_treasure_chest_open.png 835×691 RGBA (subject fills 83% of its box; cut with the box of `obj_treasure_chest` (835×691), silhouette differs by 2.5%)
+
+**obj_strawberry.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 131,046 bytes, sha256 `907fdc596875da3f7d89ec17fd92375d004772c726820dacee37c11a2d1c6f32`
+- ✅ `obj_strawberry` → Art/Objects/obj_strawberry.png 795×881 RGBA (subject fills 64% of its box)
+
+**cover_animalKingdom.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 166,240 bytes, sha256 `19e157fa45a2e87e767bf6ce6b21e588ce1bb1b6ca6c8559ec06c2fc3f26043c`
+- ✅ `cover_animalKingdom` → Art/Covers/cover_animalKingdom.jpg 1024×1024
+
+**cover_oceanParadise.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 160,878 bytes, sha256 `64f058b4998c3b44ae377363104ce37217459a571945d11d4a168b0a3bbe3942`
+- ✅ `cover_oceanParadise` → Art/Covers/cover_oceanParadise.jpg 1024×1024
+
+**cover_numberIsland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 171,473 bytes, sha256 `e8eac0831f131ad443caf21535c9e97d55e77c4d812914b0fa7053f0dee623ca`
+- ✅ `cover_numberIsland` → Art/Covers/cover_numberIsland.jpg 1024×1024
+
+- ℹ️ **Artwork batch 16** (2026-12-05): the non-character pictures of `animalKingdom` (`cover_animalKingdom`, `kingdom_bg`, `obj_bush`), `oceanParadise` (`cover_oceanParadise`, `ocean_bg`, `obj_treasure_chest`, `obj_treasure_chest_open`, `obj_fish_food`) and `numberIsland` (`cover_numberIsland`, `island_bg`, `obj_boat`, `obj_banana`, `obj_strawberry`, `obj_watermelon`) were **drawn locally** by `scripts/compose_art_batch16.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn after failing unchanged checks: `obj_bush` (pale greens were cut away with the backdrop), `obj_treasure_chest_open` (the pipeline cuts `_open` pictures with the closed picture's box, so the lid may not rise above it), `obj_strawberry` (margin). Pending approval, developer-only. Characters still missing for all three games.
