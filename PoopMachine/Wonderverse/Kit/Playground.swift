@@ -44,7 +44,7 @@ final class PlayObject: SKSpriteNode {
 
     init(word: String, art: String, behaviour: PlayBehaviour, size: CGFloat, tags: Set<String> = []) {
         self.word = word; self.art = art; self.behaviour = behaviour; self.tags = tags; baseSize = size
-        let tex = PlayObject.texture(for: art)
+        let tex = PlayObject.texture(word: word, art: art)
         let ar = tex.size().width / max(1, tex.size().height)
         super.init(texture: tex, color: .clear, size: CGSize(width: size * min(1.4, ar), height: size / max(1, ar)))
         configurePhysics()
@@ -58,11 +58,15 @@ final class PlayObject: SKSpriteNode {
 
     required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
 
-    /// Supplied artwork "obj_<art>" if bundled, otherwise the interim cartoon/emoji texture.
-    static func texture(for art: String) -> SKTexture {
-        let slug = "obj_" + art.lowercased().replacingOccurrences(of: " ", with: "_")
-        return ArtLoader.texture(slug) ?? FXTexture.cartoon(art, size: 220)
+    /// Supplied artwork is looked up by WORD: "obj_apple", "obj_ice_cream" (spaces → "_", apostrophes and
+    /// hyphens removed). Falls back to the interim cartoon/emoji texture (development only).
+    static func slug(_ word: String) -> String {
+        "obj_" + word.lowercased().replacingOccurrences(of: " ", with: "_").replacingOccurrences(of: "'", with: "").replacingOccurrences(of: "-", with: "")
     }
+    static func texture(word: String, art: String) -> SKTexture {
+        ArtLoader.texture(slug(word)) ?? FXTexture.cartoon(art, size: 220)
+    }
+    static func texture(for art: String) -> SKTexture { FXTexture.cartoon(art, size: 220) }
 
     func configurePhysics() {
         let b = SKPhysicsBody(circleOfRadius: min(size.width, size.height) * 0.42)

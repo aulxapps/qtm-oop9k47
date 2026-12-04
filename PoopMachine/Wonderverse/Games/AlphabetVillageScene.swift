@@ -204,7 +204,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         l.position = CGPoint(x: houseW * 0.21, y: houseW * 0.26); l.zPosition = 3
         door.addChild(l)
         // a peek of the first thing in the window
-        let peek = SKSpriteNode(texture: PlayObject.texture(for: L.things[0].art))
+        let peek = SKSpriteNode(texture: PlayObject.texture(word: L.things[0].word, art: L.things[0].art))
         peek.size = CGSize(width: houseW * 0.16, height: houseW * 0.16)
         peek.position = CGPoint(x: -houseW * 0.25, y: houseW * 0.78); peek.zPosition = 3
         peek.run(.repeatForever(.sequence([.moveBy(x: 0, y: 6, duration: 0.9), .moveBy(x: 0, y: -6, duration: 0.9)])))
@@ -254,7 +254,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         pg.letter = L.letter
         pg.delegate = self
         r.addChild(pg)
-        let sz = min(W, H) * 0.22
+        let sz = min(W, H) * 0.3              // big, toddler-sized objects (was 0.22)
         for (k, th) in L.things.enumerated() {
             let fx = (CGFloat(k) + 0.5) / CGFloat(L.things.count)
             let p = CGPoint(x: panelRect.minX + panelRect.width * fx, y: panelRect.midY + CGFloat.random(in: -40...60))
