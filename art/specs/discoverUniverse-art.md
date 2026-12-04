@@ -18,3 +18,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `universe_telescope.png` | 512×512 on mint | A toy telescope on a tripod, side view, pointing up to the right, turquoise with gold bands. |
 
 The telescope lens, the shape shown in it (the wanted picture tinted in one colour), cards, dots and hint glow are drawn by the app. Each space picture must have a clear, different outline, because it is also shown as a shape.
+
+**Batch 7 candidates (5 Dec 2026):** `cover_discoverUniverse` and `universe_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch7/`). **Still missing:** the nine space pictures (`universe_sun` … `universe_telescope`); `universe_astronaut` is a character.

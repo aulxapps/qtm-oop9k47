@@ -19,3 +19,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `seed_bee.png` | 1024×1024 on mint | A friendly round bee. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 7 candidates (5 Dec 2026):** `cover_seedToFlower` and `seed_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch7/`). The cover has the four pots but **no bee** (a character; recorded as a gap). **Still missing:** the ten plant pictures (`seed_seed` … `seed_water`) and `seed_bee`.

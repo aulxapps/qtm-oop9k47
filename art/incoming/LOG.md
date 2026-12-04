@@ -380,3 +380,21 @@
 
 - ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_penguin` (sha256 52cf821169f5466b…) and `obj_whale` (sha256 8f4859c4db5c8fba…), ChatGPT-generated and attached by the owner, hashes verified against his message, passed `scripts/ingest_generated.py --inspect` and the cut-out checks unchanged; originals in `art/review/batch4/source/`. Pending approval, developer-only.
 - ℹ️ **Artwork batch 6** (2026-12-05): the ten things to sort for `recyclingCentre` (`obj_newspaper`, `obj_bottle`, `obj_peel`, `obj_box`, `obj_jar`, `obj_core`, `obj_envelope`, `obj_can`, `obj_leaves`, `obj_eggshell`) were **drawn locally** by `scripts/compose_art_batch6.py`. Pending approval, developer-only. `art/review/batch6/PROVENANCE.md`.
+
+**cover_discoverUniverse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 247,820 bytes, sha256 `9894bca85d1d664ecd2d3264b225f9314d9893474fb2157fd9a92ac761b95592`
+- ✅ `cover_discoverUniverse` → Art/Covers/cover_discoverUniverse.jpg 1024×1024
+
+**universe_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 52,309 bytes, sha256 `64e621ac40a5bb5258d9760cfe238210b324a2d9c1641562d642008539741cc5`
+- ✅ `universe_bg` → Art/Scenes/universe_bg.jpg 1024×1536
+
+**cover_seedToFlower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 115,269 bytes, sha256 `3bff04aa4d880c4e8f5b6eaeb63db2f9426e0902fc47f99af4c7f960bc5373d9`
+- ✅ `cover_seedToFlower` → Art/Covers/cover_seedToFlower.jpg 1024×1024
+
+**seed_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 41,823 bytes, sha256 `51528b9cca0faf470ea435555d4eeb556d74b848c2e135655cb874b833946a2d`
+- ✅ `seed_bg` → Art/Scenes/seed_bg.jpg 1024×1536
+
+**universe_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 51,349 bytes, sha256 `d9f15765fa37b1eae1eef47756c405bb24cba355951f2c925c1742ffedfcfb34`
+- ✅ `universe_bg` → Art/Scenes/universe_bg.jpg 1024×1536
+
+- ❌ **Rejected, owner-supplied** (2026-12-05): `obj_giraffe` (sha256 a97971ecafe60527…, 1254×1254) and `obj_kangaroo` (sha256 72e9eb9cb4b3f5d6…, 1254×1254), ChatGPT-generated and attached by the owner. Hashes matched his message, subjects were right and `--inspect` passed, but the mandatory cut-out check failed for both: the cut-out fills 49.5% (giraffe) and 49.6% (kangaroo) of its box, under the unchanged 50% minimum. Nothing was kept or bundled; the rule was not changed. `scripts/ingest_generated.py` now undoes its own changes and exits 1 when a cut-out check fails. New briefs: `art/specs/character-gaps.md`.
+- ℹ️ **Artwork batch 7** (2026-12-05): `cover_discoverUniverse`, `universe_bg`, `cover_seedToFlower`, `seed_bg` were **drawn locally** by `scripts/compose_art_batch7.py` (an earlier `universe_bg` entry above was replaced by the calmer one). Pending approval, developer-only. `art/review/batch7/PROVENANCE.md`.

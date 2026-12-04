@@ -5,7 +5,8 @@
 It refuses the file, changing nothing, unless it is a square picture of at least 1024 px on a plain mint backdrop
 (#8ED5A8, a small drift is allowed) with one subject of sensible size and no near-black subject areas.
 Accepted files are kept untouched in art/review/batch4/source/, normalised (1024×1024, exact mint, 40 px clear
-margin), cut out by art/tools/process_incoming.py, listed under pendingApproval (developer-only) and re-checked."""
+margin), cut out by art/tools/process_incoming.py, listed under pendingApproval (developer-only) and re-checked. If a cut-out check then fails, every change is undone
+and the picture is rejected (exit 1)."""
 import os, sys, json, shutil, subprocess, runpy, io, contextlib
 import numpy as np
 from PIL import Image
@@ -35,11 +36,21 @@ if __name__ == '__main__':
     bad, facts = inspect(src); print('inspected', os.path.basename(src), facts)
     if bad:
         print('REFUSED, nothing changed:'); [print(' -', b) for b in bad]; sys.exit(1)
+    # everything below is undone if a cut-out check fails afterwards: the picture is then rejected, not kept
+    made = [os.path.join(B, 'source', name + '.png'), os.path.join(B, name + '.png'), os.path.join(ROOT, 'art/incoming', name + '.png'), os.path.join(ROOT, 'PoopMachine/Art/Objects', name + '.png')]
+    assert not any(os.path.exists(m) for m in made), f'{name} already exists; remove the earlier candidate first'
+    kept = {f: open(f, 'rb').read() for f in [os.path.join(ROOT, 'art/incoming/LOG.md'), os.path.join(ROOT, 'art/manifest.json')] + [os.path.join(B, x) for x in ('files.json', 'PROVENANCE.md', 'provenance.json', 'contact_sheet.png')]}
     shutil.copy(src, os.path.join(B, 'source', name + '.png')); fj = os.path.join(B, 'files.json'); files = json.load(open(fj)); files[name] = game; json.dump(files, open(fj, 'w'), indent=1)
     run = lambda *c: subprocess.run([sys.executable, *c], cwd=ROOT, check=True)
     run('scripts/compose_art_batch4.py'); shutil.copy(os.path.join(B, name + '.png'), os.path.join(ROOT, 'art/incoming', name + '.png'))
     run('art/tools/process_incoming.py', os.path.join('art/incoming', name + '.png')); run('scripts/art_record.py', 'batch4')
+    failed = []
     for chk in ('check_art_batch4.py', 'check_art_isolation.py'):
         with contextlib.redirect_stdout(io.StringIO()): fails = runpy.run_path(os.path.join(ROOT, 'scripts', chk))['FAILS']
-        print(chk, 'failures:', fails or 'none')
+        print(chk, 'failures:', fails or 'none'); failed += fails
+    if failed:
+        for m in made:
+            if os.path.exists(m): os.remove(m)
+        for f, data in kept.items(): open(f, 'wb').write(data)
+        print(f'REJECTED {name}: a mandatory cut-out check failed, every change was undone'); sys.exit(1)
     print(f'accepted {name} as a pending candidate for {game}; now run: python3 scripts/check_logic.py && python3 art/tools/check_assets.py')

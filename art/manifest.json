@@ -3215,6 +3215,10 @@
      "universe_telescope",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_discoverUniverse",
+    "universe_bg"
    ]
   },
   "seedToFlower": {
@@ -3269,6 +3273,10 @@
      "seed_bee",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_seedToFlower",
+    "seed_bg"
    ]
   },
   "wildlifeDiscovery": {

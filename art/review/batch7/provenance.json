@@ -1,0 +1,39 @@
+{
+ "batch": "batch7",
+ "script": "scripts/compose_art_batch7.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_discoverUniverse": {
+   "game": "discoverUniverse",
+   "source_sha256": "9894bca85d1d664ecd2d3264b225f9314d9893474fb2157fd9a92ac761b95592",
+   "bundled": "PoopMachine/Art/Covers/cover_discoverUniverse.jpg",
+   "bundled_sha256": "807ff7842392d004555210fb7d749980838e534ebdf4d423036f88e2ca20a0af",
+   "bundled_bytes": 55988,
+   "made_from": "drawn entirely in the script (telescope, moon, ringed planet, rocket, stars, hill)"
+  },
+  "universe_bg": {
+   "game": "discoverUniverse",
+   "source_sha256": "d9f15765fa37b1eae1eef47756c405bb24cba355951f2c925c1742ffedfcfb34",
+   "bundled": "PoopMachine/Art/Scenes/universe_bg.jpg",
+   "bundled_sha256": "f93df0a05e06b61aa35b1cae666790e0524ad24d660d108fc2ff70f9e03350c6",
+   "bundled_bytes": 23729,
+   "made_from": "drawn entirely in the script (lavender night sky, six stars, grassy hill)"
+  },
+  "cover_seedToFlower": {
+   "game": "seedToFlower",
+   "source_sha256": "3bff04aa4d880c4e8f5b6eaeb63db2f9426e0902fc47f99af4c7f960bc5373d9",
+   "bundled": "PoopMachine/Art/Covers/cover_seedToFlower.jpg",
+   "bundled_sha256": "4893fc9e8e11e621d0db65409375d139d15894b655912925bf4eaccb9542b066",
+   "bundled_bytes": 54500,
+   "made_from": "drawn entirely in the script (four pots: seed, sprout, bud, flower; the bee in the brief is a character and is left out)"
+  },
+  "seed_bg": {
+   "game": "seedToFlower",
+   "source_sha256": "51528b9cca0faf470ea435555d4eeb556d74b848c2e135655cb874b833946a2d",
+   "bundled": "PoopMachine/Art/Scenes/seed_bg.jpg",
+   "bundled_sha256": "3a294513086391da133059e5ab4bb2e98e48132b90fc85ea9d50a0cf97e5a994",
+   "bundled_bytes": 49193,
+   "made_from": "drawn entirely in the script (shed window with garden, sill, wooden bench front)"
+  }
+ }
+}
