@@ -12,7 +12,8 @@ for needle in ('guard !solved, now >= readyAt else { return .ignored }', 'guard 
                'min(cellW * 0.86, cellH * 0.86, 170)', 'F.band = F.backButton.minY - 10'): check(needle in pf, f'PlayFrame changed without its mirror: {needle}')
 for needle in ('pacing.choose(isRight: isRight(k), at: t)', 'guard !moving, pacing.next(at: t) else { return }', 'case .ignored:', 'CalmMotion.enabled', 'override var accessibilityActionNames',
                '"Hear it again"', 'i.object.holder == nil', 'playground?.cancelAllTouches()', 'count: choiceCount, promptShare: promptShare'): check(needle in kit, f'kit missing: {needle}')
-check('.wait(forDuration' not in kit, 'pacing must come from the scene clock')
+choice_kit = kit[kit.index('class ChoiceGameScene'):kit.index('class StepsGameScene')]
+check(choice_kit.count('.wait(forDuration') == 1 and '.wait(forDuration: choicesDelay)' in choice_kit, 'pacing must come from the scene clock (only the choices delay may wait)')
 p = G.Pacing(); state = {'n': 0}
 trips = G.play_choice_rounds(check, 30, lambda: 0, lambda: [1, 2], lambda: state.__setitem__('n', state['n'] + 1) or state['n'] % 5 == 0)
 check(trips == 6, 'five rounds make a trip')

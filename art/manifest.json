@@ -3247,34 +3247,215 @@
   },
   "wildlifeDiscovery": {
    "world": "learn",
-   "status": "planned",
    "title": "Australian Wildlife Discovery",
    "assets": [
     [
      "cover_wildlifeDiscovery",
      "cover"
+    ],
+    [
+     "wildlife_bg",
+     "background"
+    ],
+    [
+     "wildlife_koala",
+     "sprite"
+    ],
+    [
+     "wildlife_wombat",
+     "sprite"
+    ],
+    [
+     "wildlife_platypus",
+     "sprite"
+    ],
+    [
+     "wildlife_kangaroo",
+     "sprite"
+    ],
+    [
+     "wildlife_kookaburra",
+     "sprite"
+    ],
+    [
+     "wildlife_emu",
+     "sprite"
+    ],
+    [
+     "wildlife_echidna",
+     "sprite"
+    ],
+    [
+     "wildlife_possum",
+     "sprite"
+    ],
+    [
+     "wildlife_frog",
+     "sprite"
+    ],
+    [
+     "wildlife_cockatoo",
+     "sprite"
+    ],
+    [
+     "wildlife_gumtree",
+     "sprite"
+    ],
+    [
+     "wildlife_burrow",
+     "sprite"
+    ],
+    [
+     "wildlife_creek",
+     "sprite"
+    ],
+    [
+     "wildlife_grassland",
+     "sprite"
+    ],
+    [
+     "wildlife_branch",
+     "sprite"
+    ],
+    [
+     "wildlife_log",
+     "sprite"
+    ],
+    [
+     "wildlife_hollow",
+     "sprite"
     ]
    ]
   },
   "oceanLab": {
    "world": "learn",
-   "status": "planned",
    "title": "Ocean Discovery Laboratory",
    "assets": [
     [
      "cover_oceanLab",
      "cover"
+    ],
+    [
+     "oceanlab_bg",
+     "background"
+    ],
+    [
+     "oceanlab_float",
+     "sprite"
+    ],
+    [
+     "oceanlab_sink",
+     "sprite"
+    ],
+    [
+     "obj_duck",
+     "sprite"
+    ],
+    [
+     "obj_rock",
+     "sprite"
+    ],
+    [
+     "obj_leaf",
+     "sprite"
+    ],
+    [
+     "obj_key",
+     "sprite"
+    ],
+    [
+     "obj_boat",
+     "sprite"
+    ],
+    [
+     "obj_coin",
+     "sprite"
+    ],
+    [
+     "obj_ball",
+     "sprite"
+    ],
+    [
+     "obj_spoon",
+     "sprite"
+    ],
+    [
+     "obj_feather",
+     "sprite"
+    ],
+    [
+     "obj_anchor",
+     "sprite"
     ]
    ]
   },
   "feelingsVillage": {
    "world": "learn",
-   "status": "planned",
    "title": "Feelings Village",
    "assets": [
     [
      "cover_feelingsVillage",
      "cover"
+    ],
+    [
+     "feelings_bg",
+     "background"
+    ],
+    [
+     "feelings_happy",
+     "sprite"
+    ],
+    [
+     "feelings_sad",
+     "sprite"
+    ],
+    [
+     "feelings_sleepy",
+     "sprite"
+    ],
+    [
+     "feelings_surprised",
+     "sprite"
+    ],
+    [
+     "feelings_gift",
+     "sprite"
+    ],
+    [
+     "feelings_broken",
+     "sprite"
+    ],
+    [
+     "feelings_bedtime",
+     "sprite"
+    ],
+    [
+     "feelings_jackbox",
+     "sprite"
+    ],
+    [
+     "feelings_hug",
+     "sprite"
+    ],
+    [
+     "feelings_birthday",
+     "sprite"
+    ],
+    [
+     "feelings_rainpicnic",
+     "sprite"
+    ],
+    [
+     "feelings_yawn",
+     "sprite"
+    ],
+    [
+     "feelings_balloon",
+     "sprite"
+    ],
+    [
+     "feelings_lost",
+     "sprite"
     ]
    ]
   },
@@ -3324,12 +3505,67 @@
   },
   "recyclingCentre": {
    "world": "learn",
-   "status": "planned",
    "title": "Little Recycling Centre",
    "assets": [
     [
      "cover_recyclingCentre",
      "cover"
+    ],
+    [
+     "recycling_bg",
+     "background"
+    ],
+    [
+     "recycling_paper",
+     "sprite"
+    ],
+    [
+     "recycling_bottles",
+     "sprite"
+    ],
+    [
+     "recycling_food",
+     "sprite"
+    ],
+    [
+     "obj_newspaper",
+     "sprite"
+    ],
+    [
+     "obj_bottle",
+     "sprite"
+    ],
+    [
+     "obj_peel",
+     "sprite"
+    ],
+    [
+     "obj_box",
+     "sprite"
+    ],
+    [
+     "obj_jar",
+     "sprite"
+    ],
+    [
+     "obj_core",
+     "sprite"
+    ],
+    [
+     "obj_envelope",
+     "sprite"
+    ],
+    [
+     "obj_can",
+     "sprite"
+    ],
+    [
+     "obj_leaves",
+     "sprite"
+    ],
+    [
+     "obj_eggshell",
+     "sprite"
     ]
    ]
   },
@@ -3346,12 +3582,31 @@
   },
   "shadowTheatre": {
    "world": "learn",
-   "status": "planned",
    "title": "Shadow Theatre",
    "assets": [
     [
      "cover_shadowTheatre",
      "cover"
+    ],
+    [
+     "shadow_bg",
+     "background"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_ant",
+     "object"
+    ],
+    [
+     "obj_aeroplane",
+     "object"
+    ],
+    [
+     "obj_alligator",
+     "object"
     ]
    ]
   },
@@ -3390,34 +3645,283 @@
   },
   "whatHappensNext": {
    "world": "learn",
-   "status": "planned",
    "title": "What Happens Next?",
    "assets": [
     [
      "cover_whatHappensNext",
      "cover"
+    ],
+    [
+     "next_bg",
+     "background"
+    ],
+    [
+     "next_egg",
+     "sprite"
+    ],
+    [
+     "next_raincloud",
+     "sprite"
+    ],
+    [
+     "next_icecube",
+     "sprite"
+    ],
+    [
+     "next_caterpillar",
+     "sprite"
+    ],
+    [
+     "next_dough",
+     "sprite"
+    ],
+    [
+     "next_tadpole",
+     "sprite"
+    ],
+    [
+     "next_snowman",
+     "sprite"
+    ],
+    [
+     "next_candles",
+     "sprite"
+    ],
+    [
+     "next_muddy",
+     "sprite"
+    ],
+    [
+     "next_sunset",
+     "sprite"
+    ],
+    [
+     "next_chick",
+     "sprite"
+    ],
+    [
+     "next_puddle",
+     "sprite"
+    ],
+    [
+     "next_water",
+     "sprite"
+    ],
+    [
+     "next_butterfly",
+     "sprite"
+    ],
+    [
+     "next_bread",
+     "sprite"
+    ],
+    [
+     "next_frog",
+     "sprite"
+    ],
+    [
+     "next_melted",
+     "sprite"
+    ],
+    [
+     "next_blownout",
+     "sprite"
+    ],
+    [
+     "next_clean",
+     "sprite"
+    ],
+    [
+     "next_night",
+     "sprite"
     ]
    ]
   },
   "oppositesAdventure": {
    "world": "learn",
-   "status": "planned",
    "title": "Opposites Adventure",
    "assets": [
     [
      "cover_oppositesAdventure",
      "cover"
+    ],
+    [
+     "opposites_bg",
+     "background"
+    ],
+    [
+     "opposites_hot",
+     "sprite"
+    ],
+    [
+     "opposites_cold",
+     "sprite"
+    ],
+    [
+     "opposites_big",
+     "sprite"
+    ],
+    [
+     "opposites_small",
+     "sprite"
+    ],
+    [
+     "opposites_up",
+     "sprite"
+    ],
+    [
+     "opposites_down",
+     "sprite"
+    ],
+    [
+     "opposites_day",
+     "sprite"
+    ],
+    [
+     "opposites_night",
+     "sprite"
+    ],
+    [
+     "opposites_open",
+     "sprite"
+    ],
+    [
+     "opposites_closed",
+     "sprite"
+    ],
+    [
+     "opposites_full",
+     "sprite"
+    ],
+    [
+     "opposites_empty",
+     "sprite"
+    ],
+    [
+     "opposites_wet",
+     "sprite"
+    ],
+    [
+     "opposites_dry",
+     "sprite"
+    ],
+    [
+     "opposites_fast",
+     "sprite"
+    ],
+    [
+     "opposites_slow",
+     "sprite"
+    ],
+    [
+     "opposites_long",
+     "sprite"
+    ],
+    [
+     "opposites_short",
+     "sprite"
+    ],
+    [
+     "opposites_awake",
+     "sprite"
+    ],
+    [
+     "opposites_asleep",
+     "sprite"
     ]
    ]
   },
   "aroundTheWorld": {
    "world": "learn",
-   "status": "planned",
    "title": "Around the World",
    "assets": [
     [
      "cover_aroundTheWorld",
      "cover"
+    ],
+    [
+     "world_bg",
+     "background"
+    ],
+    [
+     "world_snow",
+     "sprite"
+    ],
+    [
+     "world_desert",
+     "sprite"
+    ],
+    [
+     "world_jungle",
+     "sprite"
+    ],
+    [
+     "world_ocean",
+     "sprite"
+    ],
+    [
+     "world_savanna",
+     "sprite"
+    ],
+    [
+     "world_bamboo",
+     "sprite"
+    ],
+    [
+     "world_river",
+     "sprite"
+    ],
+    [
+     "world_outback",
+     "sprite"
+    ],
+    [
+     "world_arctic",
+     "sprite"
+    ],
+    [
+     "world_reef",
+     "sprite"
+    ],
+    [
+     "obj_penguin",
+     "sprite"
+    ],
+    [
+     "obj_camel",
+     "sprite"
+    ],
+    [
+     "obj_monkey",
+     "sprite"
+    ],
+    [
+     "obj_whale",
+     "sprite"
+    ],
+    [
+     "obj_giraffe",
+     "sprite"
+    ],
+    [
+     "obj_panda",
+     "sprite"
+    ],
+    [
+     "obj_alligator",
+     "object"
+    ],
+    [
+     "obj_kangaroo",
+     "sprite"
+    ],
+    [
+     "obj_polarbear",
+     "sprite"
+    ],
+    [
+     "obj_turtle",
+     "sprite"
     ]
    ]
   },

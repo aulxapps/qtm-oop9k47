@@ -99,6 +99,8 @@ class ChoiceGameScene: PlaygroundScene {
     func celebrate(_ k: Int) {}
     /// Moves the rules on to the next round; true when that finished a trip.
     func advanceRound() -> Bool { false }
+    /// Seconds before the choices appear (for games where the prompt is shown first, then hidden).
+    var choicesDelay: TimeInterval { 0 }
 
     private(set) var CL = ChoiceLayout()
     private(set) var pacing = ChoicePacing()
@@ -144,7 +146,10 @@ class ChoiceGameScene: PlaygroundScene {
             self.say(self.prefix.isEmpty ? self.promptLine : self.prefix + " " + self.promptLine); self.prefix = ""
         }
         moving = true
-        if CalmMotion.enabled { cards.alpha = 1; promptNode.alpha = 1; ready() }
+        if choicesDelay > 0 {                                       // prompt first; the choices follow (a presentation delay, not pacing)
+            cards.alpha = 0; promptNode.alpha = 1
+            cards.run(.sequence([.wait(forDuration: choicesDelay), .fadeIn(withDuration: CalmMotion.enabled ? 0 : 0.25)]), completion: ready)
+        } else if CalmMotion.enabled { cards.alpha = 1; promptNode.alpha = 1; ready() }
         else { cards.alpha = 0; promptNode.alpha = 0; promptNode.run(.fadeIn(withDuration: 0.25)); cards.run(.fadeIn(withDuration: 0.25), completion: ready) }
     }
 

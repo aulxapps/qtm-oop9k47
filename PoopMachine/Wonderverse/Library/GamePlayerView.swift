@@ -197,6 +197,14 @@ struct PremiumGameHost: View {
             case .animalSpa: s = AnimalSpaScene(size: sz)
             case .seedToFlower: s = SeedToFlowerScene(size: sz)
             case .bubbleUniverse: s = BubbleUniverseScene(size: sz)
+            case .wildlifeDiscovery: s = WildlifeDiscoveryScene(size: sz)
+            case .oceanLab: s = OceanLabScene(size: sz)
+            case .feelingsVillage: s = FeelingsVillageScene(size: sz)
+            case .recyclingCentre: s = RecyclingCentreScene(size: sz)
+            case .shadowTheatre: s = ShadowTheatreScene(size: sz)
+            case .whatHappensNext: s = WhatHappensNextScene(size: sz)
+            case .oppositesAdventure: s = OppositesAdventureScene(size: sz)
+            case .aroundTheWorld: s = AroundTheWorldScene(size: sz)
             }
             s.isPaused = paused
             s.scaleMode = .resizeFill
