@@ -98,6 +98,37 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     override var ambience: AmbientLoop? { .birdsong }     // outdoor village, very quiet
 
+    // MARK: VoiceOver
+    private var centredHouse: Int {
+        guard !houses.isEmpty else { return 0 }
+        return houses.indices.min { abs(houses[$0].node.position.x - cam.position.x) < abs(houses[$1].node.position.x - cam.position.x) }!
+    }
+    override var accessibilitySummary: String {
+        if let l = currentLetter {
+            let words = Self.letters.first { $0.letter == l }?.things.map(\.word).joined(separator: ", ") ?? ""
+            return "Inside the \(String(l).uppercased()) house: \(words)."
+        }
+        return "Alphabet Village street. The \(String(Self.letters[centredHouse].letter).uppercased()) house is in front of you. Mode: \(guided ? "Sounds" : "Explore")."
+    }
+    override var accessibilityActionNames: [String] {
+        room != nil ? ["Say the words again", "Leave the house"] : ["Next house", "Previous house", "Open this house", guided ? "Switch to Explore" : "Switch to Sounds"]
+    }
+    override func performAccessibilityAction(_ name: String) {
+        switch name {
+        case "Next house", "Previous house":
+            let i = max(0, min(houses.count - 1, centredHouse + (name == "Next house" ? 1 : -1)))
+            velocity = 0; cam.run(.moveTo(x: houses[i].node.position.x, duration: CalmMotion.enabled ? 0 : 0.35))
+            Phonics.shared.say("The \(String(Self.letters[i].letter).uppercased()) house")
+        case "Open this house": openRoom(houses[centredHouse])
+        case "Leave the house": closeRoom()
+        case "Say the words again":
+            if let l = currentLetter, let L = Self.letters.first(where: { $0.letter == l }) {
+                Phonics.shared.speak(AlphabetLoop.roomGreeting(letter: l, words: L.things.map(\.word), mode: mode, firstVisit: true))
+            }
+        default: toggleMode()
+        }
+    }
+
     override func didMove(to view: SKView) {
         super.didMove(to: view)
         backgroundColor = UIColor(red: 0.86, green: 0.94, blue: 1.0, alpha: 1)
@@ -107,7 +138,26 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     override func didChangeSize(_ oldSize: CGSize) {
         // Keep the open room, quest and camera position; the village camera re-fits the laid-out area.
-        if built { refitForWindowChange() }
+        if built { refitForWindowChange(); layoutControls() }
+    }
+
+    /// Window size the open room was built for (rooms are built in screen points when opened).
+    private var roomBuiltSize: CGSize = .zero
+
+    /// Child controls in SCREEN space: inside the safe area, clear of the back button, and at full size through any
+    /// camera refit (cam children render at 1/cam.scale, so positions and scales are multiplied back by it).
+    private func layoutControls() {
+        let W = size.width, H = size.height, k = cam.xScale
+        let L = VillageControlsLayout.compute(width: W, height: H,
+                                              insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing))
+        modeButton.setScale(k); modeButton.position = CGPoint(x: L.mode.x * k, y: L.mode.y * k)
+        hud.setScale(k); hud.position = CGPoint(x: L.hud.x * k, y: L.hud.y * k)
+        if let r = room {
+            // the open room keeps its content and physics; it is fitted to the new window as a whole
+            let fit = roomBuiltSize.width > 0 ? min(W / roomBuiltSize.width, H / roomBuiltSize.height) : 1
+            r.setScale(k * fit)
+            if let ex = roomExit { ex.setScale(L.exitScale / fit); ex.position = CGPoint(x: L.exit.x / fit, y: L.exit.y / fit) }
+        }
     }
 
     // MARK: Build
@@ -168,11 +218,11 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         let ml = SKLabelNode(fontNamed: "AvenirNext-Heavy"); ml.fontSize = 24; ml.fontColor = Self.ink
         ml.verticalAlignmentMode = .center; ml.name = "label"
         modeButton.addChild(ml)
-        modeButton.position = CGPoint(x: W / 2 - 95, y: -H / 2 + 70); modeButton.zPosition = 300
+        modeButton.zPosition = 300
         cam.addChild(modeButton)
         updateModeButton()
 
-        hud.position = CGPoint(x: 0, y: H * 0.5 - 70); hud.zPosition = 300
+        hud.zPosition = 300
         cam.addChild(hud)
         for k in 0..<5 {
             let s = SKSpriteNode(texture: FXTexture.symbol("star.fill"))
@@ -182,6 +232,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         }
         hud.alpha = 0
         cam.position = CGPoint(x: houses[0].node.position.x + spacing * 0.6, y: 0)
+        layoutControls()
         if let l = LaunchOptions.openRoom, let i = Self.letters.firstIndex(where: { $0.letter == l }) {
             run(.wait(forDuration: 0.3)) { [weak self] in guard let self else { return }; self.openRoom(self.houses[i]) }
         } else {
@@ -224,10 +275,13 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         Sfx.whoosh()
         let W = size.width, H = size.height
         let r = SKNode(); r.zPosition = 500
-        let dim = SKSpriteNode(color: UIColor(red: 1, green: 0.97, blue: 0.92, alpha: 1), size: CGSize(width: W, height: H))
+        // oversized so it still covers the whole window after a live resize scales the open room down
+        let dim = SKSpriteNode(color: UIColor(red: 1, green: 0.97, blue: 0.92, alpha: 1), size: CGSize(width: 6000, height: 6000))
         dim.alpha = 0; dim.run(.fadeAlpha(to: 0.97, duration: 0.25))
         r.addChild(dim)
-        let panelRect = CGRect(x: -W / 2 + 14, y: -H / 2 + 120, width: W - 28, height: H - 260)
+        let VL = VillageControlsLayout.compute(width: W, height: H,
+                                               insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing))
+        let panelRect = VL.panel
         if let art = ArtLoader.texture("village_interior_\(h.index % 6)") ?? ArtLoader.texture("village_interior") {
             // Aspect-fill (no stretching), cropped to the rounded room panel; floor kept at the bottom.
             let k = max(panelRect.width / art.size().width, panelRect.height / art.size().height)
@@ -251,7 +305,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         let title = SKLabelNode(fontNamed: "AvenirNext-Heavy")
         title.text = String(L.letter).uppercased() + " " + String(L.letter)
         title.fontSize = 76; title.fontColor = Self.ink; title.verticalAlignmentMode = .center
-        title.position = CGPoint(x: 0, y: H / 2 - 80)
+        title.position = VL.roomTitle; title.setScale(VL.roomTitleScale)
         r.addChild(title)
         // exit (back to the street)
         let ex = SKNode()
@@ -259,7 +313,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         ex.addChild(disc)
         let ic = SKSpriteNode(texture: FXTexture.symbol("door.left.hand.open")); ic.size = CGSize(width: 44, height: 44); ic.color = Self.ink; ic.colorBlendFactor = 1
         ex.addChild(ic)
-        ex.position = CGPoint(x: 0, y: -H / 2 + 66)
+        ex.position = VL.exit; ex.setScale(VL.exitScale)
         r.addChild(ex)
         roomExit = ex
 
@@ -271,15 +325,16 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         pg.speaksWords = false                // speech comes from AlphabetLoop (mode-aware, true first sounds)
         pg.delegate = self
         r.addChild(pg)
-        let sz = min(W, H) * 0.3              // big, toddler-sized objects (was 0.22)
+        let sz = VL.objectSize                // big, toddler-sized objects, capped by the room height
         for (k, th) in L.things.enumerated() {
             let fx = (CGFloat(k) + 0.5) / CGFloat(L.things.count)
             let p = CGPoint(x: panelRect.minX + panelRect.width * fx, y: panelRect.midY + (LaunchOptions.uiTestLayout ? 0 : CGFloat.random(in: -40...60)))
             let o = PlayObject(word: th.word, art: th.art, behaviour: th.behaviour, size: sz)
             r.run(.wait(forDuration: 0.25 + Double(k) * 0.15)) { pg.add(o, at: p) }
         }
+        r.setScale(cam.xScale)                     // built in screen points; shown at screen size under a refitted camera
         cam.addChild(r)
-        room = r; roomPlay = pg
+        room = r; roomPlay = pg; roomBuiltSize = size
         let first = !visitedRooms.contains(h.index); visitedRooms.insert(h.index)
         Phonics.shared.speak(AlphabetLoop.roomGreeting(letter: L.letter, words: L.things.map(\.word), mode: mode, firstVisit: first))
         guide?.noteAttention()
@@ -397,11 +452,12 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     override func tick(_ dt: TimeInterval) {
         guard built, !houses.isEmpty else { return }
         roomPlay?.update(dt)
+        if CalmMotion.enabled { velocity = 0 }          // Reduce Motion: the street stops where the finger lets go
         if room == nil, panTouch == nil, abs(velocity) > 1 { cam.position.x -= velocity * CGFloat(dt); velocity *= 0.92 }
         cam.position.x = max(houses.first!.node.position.x, min(houses.last!.node.position.x, cam.position.x))
         for h in houses {
             let k = t - h.wiggleAt
-            h.node.zRotation = k < 0.6 ? CGFloat(sin(k * 40) * exp(-k * 5)) * 0.05 : 0
+            h.node.zRotation = k < 0.6 ? CGFloat(sin(k * 40) * exp(-k * 5)) * (CalmMotion.enabled ? 0.015 : 0.05) : 0
             let isTarget = guided && target == h.index && t - lastHint > 8
             h.body.color = .white
             h.body.colorBlendFactor = isTarget ? CGFloat(0.25 + 0.25 * sin(t * 5)) : 0
@@ -418,12 +474,15 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         for touch in touches {
             if let r = room, let pg = roomPlay {
-                if let ex = roomExit, hypot(touch.location(in: r).x - ex.position.x, touch.location(in: r).y - ex.position.y) < 50 { closeRoom(); return }
+                // hit radius measured on screen (50 pt) whatever the room / camera scale
+                // ex.xScale already compensates the room's fit scale, so this is a constant radius on screen
+                if let ex = roomExit, hypot(touch.location(in: r).x - ex.position.x, touch.location(in: r).y - ex.position.y)
+                    < VillageControlsLayout.exitHitRadius * ex.xScale { closeRoom(); return }
                 roomTouches[touch] = pg.touchBegan(touch, at: touch.location(in: pg))
                 continue
             }
             let cp = touch.location(in: cam)
-            if hypot(cp.x - modeButton.position.x, cp.y - modeButton.position.y) < 70 { toggleMode(); continue }
+            if hypot(cp.x - modeButton.position.x, cp.y - modeButton.position.y) / cam.xScale < VillageControlsLayout.modeHitRadius { toggleMode(); continue }
             guard panTouch == nil else { continue }
             panTouch = touch; panStart = touch.location(in: view); camStart = cam.position.x; velocity = 0; moved = false
         }

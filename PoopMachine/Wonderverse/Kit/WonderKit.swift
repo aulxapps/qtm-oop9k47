@@ -306,6 +306,11 @@ class WonderScene: SKScene {
     /// Quiet room tone for this game (synthesised, see AmbientLoops.swift). nil = silence.
     var ambience: AmbientLoop? { nil }
 
+    /// VoiceOver: what this scene is, and named actions that do what a finger would (override per game).
+    var accessibilitySummary: String { "Play area" }
+    var accessibilityActionNames: [String] { [] }
+    func performAccessibilityAction(_ name: String) {}
+
     override func didMove(to view: SKView) {
         view.isMultipleTouchEnabled = true
         view.ignoresSiblingOrder = true
@@ -417,5 +422,15 @@ extension UIFont {
     func rounded() -> UIFont {
         guard let d = fontDescriptor.withDesign(.rounded) else { return self }
         return UIFont(descriptor: d, size: pointSize)
+    }
+}
+
+/// System "Reduce Motion": games keep their feedback but drop sweeping, spinning and drifting movement.
+enum CalmMotion {
+    static var enabled: Bool { UIAccessibility.isReduceMotionEnabled || UserDefaults.standard.bool(forKey: "reduceMotion") }
+    /// Reaction motions under Reduce Motion: rotations and flips become a gentle hop.
+    static func adjust(_ m: AlphabetLoop.Motion) -> AlphabetLoop.Motion {
+        guard enabled else { return m }
+        switch m { case .spin, .flip, .shake, .wiggle: return .hop; default: return m }
     }
 }

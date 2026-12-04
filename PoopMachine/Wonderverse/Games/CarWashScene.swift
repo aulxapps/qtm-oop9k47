@@ -12,6 +12,8 @@ final class CarWashScene: WonderScene {
     enum Tool: Int, CaseIterable { case soap, brush, water, dryer, polish, paint
         var icon: String { ["bubbles.and.sparkles.fill", "paintbrush.pointed.fill", "drop.fill", "wind", "sparkles", "paintpalette.fill"][rawValue] }
         var spoken: String { ["Soap!", "Scrub scrub!", "Water!", "Dry it!", "Polish!", "Paint!"][rawValue] }
+        /// Supplied tool sprite (art/manifest.json → carWash).
+        var artName: String { ["obj_soap_bottle", "obj_sponge", "obj_hose_nozzle", "obj_blower", "obj_polish_cloth", "obj_paint_bucket"][rawValue] }
     }
 
     private let car = SKNode()
@@ -90,6 +92,27 @@ final class CarWashScene: WonderScene {
     ]
 
     override var ambience: AmbientLoop? { .garageTone }
+
+    // MARK: VoiceOver
+    override var accessibilitySummary: String {
+        let clean = Int((surface.cleanFraction * 100).rounded())
+        return "Car wash. A muddy \(vehicleName) is in the bay, \(clean) percent clean. Tool: \(tool.spoken.trimmingCharacters(in: .punctuationCharacters))."
+    }
+    private var vehicleName: String { ["car", "van", "car", "van"][vehicleIndex % 4] }
+    override var accessibilityActionNames: [String] {
+        Tool.allCases.map { "Use \($0.spoken.trimmingCharacters(in: .punctuationCharacters))" } + ["Wash the whole car", "Beep beep, drive away"]
+    }
+    override func performAccessibilityAction(_ name: String) {
+        if let t = Tool.allCases.first(where: { name == "Use \($0.spoken.trimmingCharacters(in: .punctuationCharacters))" }) { selectTool(t); return }
+        if name == "Wash the whole car", state == .washing, let st = Self.surfaceTool(tool) {
+            for v in stride(from: Float(0.05), through: 0.95, by: 0.075) { for u in stride(from: Float(0.02), through: 0.98, by: 0.04) {
+                surface.apply(st, u: u, v: v, radius: 0.13, dt: 1.0 / 15)
+            } }
+            surfaceDirty = true; drawSurface(force: true); bounceAt = t; Sfx.squeak()
+            return
+        }
+        if name.hasPrefix("Beep"), driveButton.xScale > 0.5 { driveAway() }
+    }
 
     /// Tool sound that lasts exactly as long as a finger is working on the car.
     private var toolLoop: AmbientLoop?
@@ -183,8 +206,15 @@ final class CarWashScene: WonderScene {
             disc.fillColor = .white; disc.strokeColor = UIColor(red: 0.62, green: 0.82, blue: 1, alpha: 1); disc.lineWidth = 6
             disc.name = "disc"
             b.addChild(disc)
-            let ic = SKSpriteNode(texture: FXTexture.symbol(t.icon))
-            ic.size = CGSize(width: 46, height: 46); ic.color = UIColor(red: 0.42, green: 0.55, blue: 0.85, alpha: 1); ic.colorBlendFactor = 1
+            // supplied tool art (obj_soap_bottle, obj_sponge, …) when bundled; interim symbol otherwise (dev only)
+            let art = ArtLoader.texture(t.artName)
+            let ic = SKSpriteNode(texture: art ?? FXTexture.symbol(t.icon))
+            if let a = art {
+                let k = 66 / max(a.size().width, a.size().height)
+                ic.size = CGSize(width: a.size().width * k, height: a.size().height * k)
+            } else {
+                ic.size = CGSize(width: 46, height: 46); ic.color = UIColor(red: 0.42, green: 0.55, blue: 0.85, alpha: 1); ic.colorBlendFactor = 1
+            }
             b.addChild(ic)
             addChild(b); toolButtons.append(b)
         }
@@ -200,7 +230,7 @@ final class CarWashScene: WonderScene {
             addChild(p); paintPots.append(p)
         }
         // Brush (follows the finger and spins)
-        brush.texture = Self.brushTexture()
+        brush.texture = ArtLoader.texture("obj_sponge") ?? Self.brushTexture()      // the scrubber that follows the finger
         brush.size = CGSize(width: 150, height: 150); brush.zPosition = 50; brush.alpha = 0
         addChild(brush)
         // Water spray
@@ -552,7 +582,7 @@ final class CarWashScene: WonderScene {
         drips.removeAll { $0.alpha <= 0.02 }
         // wet / polished reflection sweeps across the body
         let wet = CGFloat(surface.averageWet), pol = CGFloat(surface.averageShine)
-        shine.alpha = min(0.75, wet * 0.6 + pol * 0.7)
+        shine.alpha = CalmMotion.enabled ? min(0.35, pol * 0.4) : min(0.75, wet * 0.6 + pol * 0.7)   // no sweeping glint
         shine.position.x = -carW * 0.45 + CGFloat((t * 0.35).truncatingRemainder(dividingBy: 1)) * carW * 0.9
         // side brushes spin while scrubbing
         for (i, r) in rollers.enumerated() {
@@ -562,14 +592,17 @@ final class CarWashScene: WonderScene {
         }
         // suspension bounce + jelly on the body
         let rx = Reaction.at((t - bounceAt) / 0.7)
-        JellyWarp.apply(to: body, squash: rx.squash * 0.6 + 0.008 * CGFloat(sin(t * 3)), sway: 0)
+        let calm = CalmMotion.enabled
+        JellyWarp.apply(to: body, squash: rx.squash * (calm ? 0.25 : 0.6) + (calm ? 0 : 0.008 * CGFloat(sin(t * 3))), sway: 0)
         // wheels roll while driving
         if state != .washing { for w in wheels { w.zRotation -= d * 9 } }
         // brush & water follow the finger
         if let p = fingers.values.first {
             brush.position = p
             brush.alpha = tool == .brush ? 1 : 0
-            brush.zRotation += d * 14
+            // the interim round brush spins; a supplied sponge scrubs back and forth instead
+            if CalmMotion.enabled { brush.zRotation = 0 }
+            else if ArtLoader.exists("obj_sponge") { brush.zRotation = 0.18 * CGFloat(sin(t * 18)) } else { brush.zRotation += d * 14 }
             nozzle.position = CGPoint(x: p.x, y: p.y + 160)
             nozzle.particleBirthRate = tool == .water ? 260 : 0
         } else {

@@ -148,12 +148,20 @@ struct PremiumGameHost: View {
 
     var body: some View {
         ZStack {
+            Color(red: 0.98, green: 0.95, blue: 0.92)            // shown for the instant before the scene is ready
             if let scene {
                 SpriteView(scene: scene, isPaused: paused, preferredFramesPerSecond: 60, options: [.ignoresSiblingOrder])
-            } else {
-                Color(red: 0.98, green: 0.95, blue: 0.92)
+                    .transition(.opacity)
+                    .accessibilityElement()
+                    .accessibilityLabel(scene.accessibilitySummary)
+                    .accessibilityActions {
+                        ForEach(scene.accessibilityActionNames, id: \.self) { name in
+                            Button(name) { scene.performAccessibilityAction(name) }
+                        }
+                    }
             }
         }
+        .animation(.easeOut(duration: 0.3), value: scene != nil)
         .onChange(of: paused) { _, now in scene?.isPaused = now }   // scene-level: stops speech and loops too
         .onAppear {
             guard scene == nil else { return }

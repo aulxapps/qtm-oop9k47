@@ -1,0 +1,66 @@
+import CoreGraphics
+
+/// Screen-space layout of Alphabet Village's own controls (origin at the window centre, y up), from the window size
+/// and safe-area insets only. Checked by scripts/check_village_layout.py and VillageControlsLayoutTests.
+/// • mode button (Explore ⇄ Sounds, 150×70): bottom-right, inside the safe area
+/// • room exit (84 pt disc): bottom centre, above the home indicator
+/// • star counter (5 × 44 pt, 250 wide) and room title (≈160 wide): top centre, never under the back button
+struct VillageControlsLayout {
+    struct Insets { var top: CGFloat, bottom: CGFloat, left: CGFloat, right: CGFloat }
+    static let modeSize = CGSize(width: 150, height: 70)
+    static let modeHitRadius: CGFloat = 70
+    static let exitRadius: CGFloat = 42
+    static let exitHitRadius: CGFloat = 50
+    static let hudSize = CGSize(width: 250, height: 44)
+    static let titleSize = CGSize(width: 170, height: 90)
+
+    var mode = CGPoint.zero, exit = CGPoint.zero, hud = CGPoint.zero, roomTitle = CGPoint.zero
+    var roomTitleScale: CGFloat = 1        // shrinks only when even the free space beside the back button is tight
+    var panel = CGRect.zero                // the room (art + play area)
+    var short = false
+    var exitScale: CGFloat = 1
+    var objectSize: CGFloat = 100
+    var backButton = CGRect.zero
+
+    static func compute(width W: CGFloat, height H: CGFloat, insets ins: Insets) -> VillageControlsLayout {
+        var L = VillageControlsLayout()
+        L.backButton = CGRect(x: -W / 2 + ins.left + 14, y: H / 2 - ins.top - 10 - 72, width: 72, height: 72)
+        L.mode = CGPoint(x: W / 2 - ins.right - 12 - modeSize.width / 2, y: -H / 2 + ins.bottom + 12 + modeSize.height / 2)
+        // top-centre items drop below the back button when the window is too narrow to keep them beside it
+        func clearOfBack(_ w: CGFloat, _ h: CGFloat, preferredTop: CGFloat) -> CGFloat {
+            let rect = CGRect(x: -w / 2, y: H / 2 - preferredTop - h / 2, width: w, height: h)
+            return rect.intersects(L.backButton.insetBy(dx: -8, dy: -8)) ? L.backButton.minY - 12 - h / 2 : H / 2 - preferredTop
+        }
+        L.hud = CGPoint(x: 0, y: clearOfBack(hudSize.width, hudSize.height, preferredTop: max(70, ins.top + 40)))
+        // Room panel and its own controls. Everything derives from the safe area, so the title, the back button and
+        // the exit never sit on the room art. Short windows (landscape phones, short Stage Manager windows) move the
+        // title beside the back button and the exit to the top-right corner, which more than doubles the room height.
+        L.short = H < 560
+        let sideL = max(14, ins.left + 6), sideR = max(14, ins.right + 6)
+        if L.short {
+            let topInset = ins.top + 90, bottomInset = max(12, ins.bottom + 8)
+            L.panel = CGRect(x: -W / 2 + sideL, y: -H / 2 + bottomInset, width: W - sideL - sideR, height: H - topInset - bottomInset)
+            L.roomTitleScale = 0.72
+            L.roomTitle = CGPoint(x: L.backButton.maxX + 10 + titleSize.width * 0.72 / 2, y: L.backButton.midY)
+            L.exitScale = 36 / exitRadius
+            L.exit = CGPoint(x: W / 2 - ins.right - 14 - 36, y: H / 2 - ins.top - 10 - 36)
+        } else {
+            let topInset = max(140, ins.top + 94), bottomInset = max(120, ins.bottom + 106)
+            L.panel = CGRect(x: -W / 2 + sideL, y: -H / 2 + bottomInset, width: W - sideL - sideR, height: H - topInset - bottomInset)
+            L.exit = CGPoint(x: 0, y: -H / 2 + bottomInset - 6 - exitRadius)
+            let titleY = H / 2 - (topInset - 4 - titleSize.height / 2)
+            let centred = CGRect(x: -titleSize.width / 2, y: titleY - titleSize.height / 2, width: titleSize.width, height: titleSize.height)
+            if centred.intersects(L.backButton.insetBy(dx: -8, dy: -8)) {
+                // narrow windows: slide into the free space right of the back button
+                let left = L.backButton.maxX + 8, right = W / 2 - ins.right - 4
+                L.roomTitleScale = min(1, (right - left) / titleSize.width)
+                L.roomTitle = CGPoint(x: (left + right) / 2, y: titleY)
+            } else {
+                L.roomTitle = CGPoint(x: 0, y: titleY)
+            }
+        }
+        // big toddler-sized objects, but never taller than the room allows
+        L.objectSize = min(min(W, H) * 0.3, L.panel.height * 0.42)
+        return L
+    }
+}

@@ -19,7 +19,12 @@ final class AlphabetRoomUITests: XCTestCase {
     /// Normalised screen point of the k-th A object (apple, aeroplane, ant, alligator) once settled.
     private func object(_ k: Int, lift: CGFloat = 0.06) -> XCUICoordinate {
         let f = app.frame, W = f.width, H = f.height
-        let panel = CGRect(x: 14, y: 140, width: W - 28, height: H - 260)            // top-left origin
+        // Mirror of VillageControlsLayout (portrait/tall windows): insets estimated from the back button's frame.
+        let back = app.descendants(matching: .any)["back"].frame
+        let top = max(0, back.minY - 10), left = max(0, back.minX - 14)
+        let bottom: CGFloat = top > 40 ? 34 : (top > 0 ? 20 : 0)
+        let topInset = max(140, top + 94), bottomInset = max(120, bottom + 106), side = max(14, left + 6)
+        let panel = CGRect(x: side, y: topInset, width: W - 2 * side, height: H - topInset - bottomInset)   // top-left origin
         let x = (panel.minX + panel.width * (CGFloat(k) + 0.5) / 4) / W
         let y = (panel.maxY - panel.height * 0.12) / H - lift
         return app.coordinate(withNormalizedOffset: CGVector(dx: x, dy: k == 1 ? 0.5 : y))   // aeroplane hovers mid-room

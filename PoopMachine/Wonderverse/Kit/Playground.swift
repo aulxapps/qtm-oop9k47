@@ -280,7 +280,8 @@ final class Playground: SKNode {
     }
 
     /// Starts an object-specific reaction (see AlphabetLoop.reactions).
-    func react(_ o: PlayObject, _ m: AlphabetLoop.Motion) {
+    func react(_ o: PlayObject, _ requested: AlphabetLoop.Motion) {
+        let m = CalmMotion.adjust(requested)
         o.motionBaseRotation = PlayRules.restRotation(activeMotion: o.motion, motionActive: o.motion != .none && t - o.motionAt < 0.6,
                                                      currentRotation: o.zRotation, previousRest: o.motionBaseRotation)
         o.motion = m; o.motionAt = t
@@ -308,11 +309,13 @@ final class Playground: SKNode {
         }
     }
 
+    static let hatchWords: [String: String] = ["🐥": "chick"]
     private func hatch(_ o: PlayObject, into art: String) {
         Sfx.tada()
         Burst.emit(.stars, at: o.position, in: self, count: 20)
         o.art = art
-        o.texture = PlayObject.texture(for: art)
+        // supplied baby art by name (the E-room egg hatches into "obj_chick"); interim cartoon only in development
+        o.texture = ArtLoader.texture(PlayObject.slug(Self.hatchWords[art] ?? art)) ?? PlayObject.texture(for: art)
         o.baseTexture = o.texture; o.blinkTexture = nil; o.openTexture = nil
         o.behaviour = .eater          // babies are hungry!
         o.configurePhysics()
