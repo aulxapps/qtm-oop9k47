@@ -490,6 +490,13 @@
      "obj_paintbrush",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_colourLab",
+    "colourlab_bg",
+    "obj_flask",
+    "obj_mixing_bowl",
+    "obj_paintbrush"
    ]
   },
   "phonicsExpress": {
@@ -583,6 +590,12 @@
      "obj_butterfly",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_writingGarden",
+    "garden_bg",
+    "obj_flower",
+    "obj_butterfly"
    ]
   },
   "carWash": {

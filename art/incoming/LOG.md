@@ -524,3 +524,32 @@
 - ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_giraffe` second picture (sha256 9d8c0001d5d488d6…, 1254×1254), ChatGPT-generated and attached by the owner, hash verified, subject recognisable (spots, two horns), passed `--inspect` and every cut-out check unchanged (cut-out 754×900). Pending approval, developer-only.
 - ❌ **Rejected, owner-supplied** (2026-12-05): `obj_kangaroo` second picture (sha256 e5db0a5539c52373…). Hash verified and `--inspect` passed, but it was rejected on identity before intake: round ears and a round bear-like face. Kept only in `art/review/rejected/`. New brief in `art/specs/character-gaps.md`.
 - ℹ️ **Artwork batch 9** (2026-12-05): all eight pictures of `shapeFactory` (`cover_shapeFactory`, `factory_bg`, six `obj_shape_*`) were **drawn locally** by `scripts/compose_art_batch9.py`. Pending approval, developer-only. `art/review/batch9/PROVENANCE.md`.
+
+**colourlab_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 14,156 bytes, sha256 `b83e9ac5af2fadb2541514f945f081bec520edba3ac2d35dcfdc0bdd04ff2ae8`
+- ✅ `colourlab_bg` → Art/Scenes/colourlab_bg.jpg 1024×1536
+
+**cover_colourLab.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 143,921 bytes, sha256 `8364b051da6f88b197bc88afdd55c55169852e470a189c36ed0d9458c4a53683`
+- ✅ `cover_colourLab` → Art/Covers/cover_colourLab.jpg 1024×1024
+
+**cover_writingGarden.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 180,254 bytes, sha256 `431a7c5f2e2c41c26a32fca4ebd1f5e5fbb732c1f80463b1a111b2738ff596ee`
+- ✅ `cover_writingGarden` → Art/Covers/cover_writingGarden.jpg 1024×1024
+
+**garden_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 68,314 bytes, sha256 `ca956369d200bf15844c944a64f42fe634a8f9976cf2ea8e33ca967570495aac`
+- ✅ `garden_bg` → Art/Scenes/garden_bg.jpg 1024×1536
+
+**obj_butterfly.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 110,400 bytes, sha256 `8a5303749879796040cdf1d0ccbc2e4da52ab80e41e5ca4b111a5e4c767249e5`
+- ✅ `obj_butterfly` → Art/Objects/obj_butterfly.png 900×789 RGBA (subject fills 73% of its box)
+
+**obj_flask.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 87,851 bytes, sha256 `d59fbf3472cf8dedf69c0b6590a8805ba8f6bccf7a877bfcf9913f0ea97519c7`
+- ✅ `obj_flask` → Art/Objects/obj_flask.png 643×900 RGBA (subject fills 62% of its box)
+
+**obj_flower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 126,171 bytes, sha256 `08c80bc64ecbaf52957dc0153004feffe62f8d75be43b25dbf9007704a2cffe4`
+- ✅ `obj_flower` → Art/Objects/obj_flower.png 665×899 RGBA (subject fills 64% of its box)
+
+**obj_mixing_bowl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 87,804 bytes, sha256 `c7421ffbc022fa17480540104147218f5b4dffa74c344692cc8d28cf2e4f5423`
+- ✅ `obj_mixing_bowl` → Art/Objects/obj_mixing_bowl.png 891×607 RGBA (subject fills 74% of its box)
+
+**obj_paintbrush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,626 bytes, sha256 `73e844a4738fef15063e2fd7826b0a762e8b5ca6e300202611449396db83e03e`
+- ✅ `obj_paintbrush` → Art/Objects/obj_paintbrush.png 720×570 RGBA (subject fills 38% of its box)
+
+- ℹ️ **Artwork batch 10** (2026-12-05): all four pictures of `writingGarden` and all five of `colourLab` were **drawn locally** by `scripts/compose_art_batch10.py`. Pending approval, developer-only. `art/review/batch10/PROVENANCE.md`.

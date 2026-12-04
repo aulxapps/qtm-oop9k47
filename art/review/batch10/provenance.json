@@ -1,0 +1,79 @@
+{
+ "batch": "batch10",
+ "script": "scripts/compose_art_batch10.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_writingGarden": {
+   "game": "writingGarden",
+   "source_sha256": "431a7c5f2e2c41c26a32fca4ebd1f5e5fbb732c1f80463b1a111b2738ff596ee",
+   "bundled": "PoopMachine/Art/Covers/cover_writingGarden.jpg",
+   "bundled_sha256": "feff4b27c12208818276eed951c23232cf77fb59d139fcaa672204c7346b2e4b",
+   "bundled_bytes": 48116,
+   "made_from": "drawn entirely in the script (a traced wavy line with flowers, a toy pencil, a butterfly; no letters)"
+  },
+  "garden_bg": {
+   "game": "writingGarden",
+   "source_sha256": "ca956369d200bf15844c944a64f42fe634a8f9976cf2ea8e33ca967570495aac",
+   "bundled": "PoopMachine/Art/Scenes/garden_bg.jpg",
+   "bundled_sha256": "c3b8150502f688e3704a61be3f89045d3a1ee565fea5dcd119771d746323ed47",
+   "bundled_bytes": 27420,
+   "made_from": "drawn entirely in the script (sky, one calm meadow, flowers at the edges)"
+  },
+  "obj_flower": {
+   "game": "writingGarden",
+   "source_sha256": "08c80bc64ecbaf52957dc0153004feffe62f8d75be43b25dbf9007704a2cffe4",
+   "bundled": "PoopMachine/Art/Objects/obj_flower.png",
+   "bundled_sha256": "633b03a837f34538a3ebaeba8acde33e57990ea2f09d74f7c64442e5c36e0117",
+   "bundled_bytes": 137466,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_butterfly": {
+   "game": "writingGarden",
+   "source_sha256": "8a5303749879796040cdf1d0ccbc2e4da52ab80e41e5ca4b111a5e4c767249e5",
+   "bundled": "PoopMachine/Art/Objects/obj_butterfly.png",
+   "bundled_sha256": "09e04c77eb56f5155642711595fd1e848c03027cf746937e84c263de116a4ee6",
+   "bundled_bytes": 166148,
+   "made_from": "drawn entirely in the script"
+  },
+  "cover_colourLab": {
+   "game": "colourLab",
+   "source_sha256": "8364b051da6f88b197bc88afdd55c55169852e470a189c36ed0d9458c4a53683",
+   "bundled": "PoopMachine/Art/Covers/cover_colourLab.jpg",
+   "bundled_sha256": "815f3b0af0e55791f614af640ec9fd15e98f956bfe9424417c970f97abbd2f44",
+   "bundled_bytes": 52291,
+   "made_from": "drawn entirely in the script (three flasks on a shelf, mixing bowl, paintbrush, bench)"
+  },
+  "colourlab_bg": {
+   "game": "colourLab",
+   "source_sha256": "b83e9ac5af2fadb2541514f945f081bec520edba3ac2d35dcfdc0bdd04ff2ae8",
+   "bundled": "PoopMachine/Art/Scenes/colourlab_bg.jpg",
+   "bundled_sha256": "83c99042c2e3706380c13e2a3b0fb3faa8316a4ac5aba77cda97bbed9f6a8c84",
+   "bundled_bytes": 32970,
+   "made_from": "drawn entirely in the script (lab wall, shelf, wooden bench)"
+  },
+  "obj_flask": {
+   "game": "colourLab",
+   "source_sha256": "d59fbf3472cf8dedf69c0b6590a8805ba8f6bccf7a877bfcf9913f0ea97519c7",
+   "bundled": "PoopMachine/Art/Objects/obj_flask.png",
+   "bundled_sha256": "a6d62ab0480f7fd7df94859b2c1e7656d76b6dae6e96284c54be383437492357",
+   "bundled_bytes": 107636,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_mixing_bowl": {
+   "game": "colourLab",
+   "source_sha256": "c7421ffbc022fa17480540104147218f5b4dffa74c344692cc8d28cf2e4f5423",
+   "bundled": "PoopMachine/Art/Objects/obj_mixing_bowl.png",
+   "bundled_sha256": "af3685fc5f4fbdabf01de74664c53ffb7deb57a3c1d0980fab232aef3e071e24",
+   "bundled_bytes": 97946,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_paintbrush": {
+   "game": "colourLab",
+   "source_sha256": "73e844a4738fef15063e2fd7826b0a762e8b5ca6e300202611449396db83e03e",
+   "bundled": "PoopMachine/Art/Objects/obj_paintbrush.png",
+   "bundled_sha256": "c04214aeb92cf3583c8606cf637ad7bbe2730bb27cbe1a1250ea4bf90e358388",
+   "bundled_bytes": 85638,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}
