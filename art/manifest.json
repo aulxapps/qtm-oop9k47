@@ -434,7 +434,8 @@
     "obj_ball",
     "obj_cow",
     "obj_pig",
-    "obj_rabbit"
+    "obj_rabbit",
+    "obj_leaf"
    ]
   },
   "numberIsland": {
@@ -3026,7 +3027,13 @@
     "obj_pig",
     "obj_hen",
     "obj_rabbit",
-    "obj_ball"
+    "obj_ball",
+    "obj_key",
+    "obj_spoon",
+    "obj_towel",
+    "obj_soap",
+    "obj_leaf",
+    "obj_rock"
    ]
   },
   "livingStorybooks": {
@@ -3609,7 +3616,18 @@
    "pendingApproval": [
     "obj_duck",
     "obj_boat",
-    "obj_ball"
+    "obj_ball",
+    "cover_oceanLab",
+    "oceanlab_bg",
+    "oceanlab_float",
+    "oceanlab_sink",
+    "obj_rock",
+    "obj_leaf",
+    "obj_key",
+    "obj_coin",
+    "obj_spoon",
+    "obj_feather",
+    "obj_anchor"
    ]
   },
   "feelingsVillage": {
@@ -3792,6 +3810,18 @@
      "obj_stool",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_pottyAdventure",
+    "potty_bg",
+    "potty_little",
+    "potty_big",
+    "potty_wait",
+    "potty_flush",
+    "obj_paper",
+    "obj_soap",
+    "obj_towel",
+    "obj_stool"
    ]
   },
   "healthyHabits": {
@@ -3862,6 +3892,10 @@
      "obj_water",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_soap",
+    "obj_towel"
    ]
   },
   "roadSafetyTown": {
@@ -4973,7 +5007,9 @@
     ]
    ],
    "pendingApproval": [
-    "obj_sponge"
+    "obj_sponge",
+    "obj_towel",
+    "obj_soap"
    ]
   },
   "bubbleUniverse": {
@@ -5028,6 +5064,9 @@
      "obj_fish",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_soap"
    ]
   },
   "squishyMonsterLand": {
@@ -5298,7 +5337,9 @@
    ],
    "pendingApproval": [
     "machine_bg",
-    "obj_banana"
+    "obj_banana",
+    "obj_paper",
+    "obj_soap"
    ]
   },
   "miniatureAirport": {
@@ -5466,7 +5507,10 @@
    ],
    "pendingApproval": [
     "obj_teddy",
-    "obj_duck"
+    "obj_duck",
+    "obj_spoon",
+    "obj_soap",
+    "obj_towel"
    ]
   },
   "magicalBeach": {
@@ -5797,6 +5841,9 @@
      "obj_gem",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_coin"
    ]
   },
   "kineticSand": {
@@ -6001,7 +6048,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_flower"
+    "obj_flower",
+    "obj_key"
    ]
   },
   "happyFarm": {

@@ -1,0 +1,175 @@
+{
+ "batch": "batch18",
+ "script": "scripts/compose_art_batch18.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_oceanLab": {
+   "game": "oceanLab",
+   "source_sha256": "4ce51d544f7925ec01ab4a65137cb4c43e683fee7dd33670fb8d898a3a698bed",
+   "bundled": "PoopMachine/Art/Covers/cover_oceanLab.jpg",
+   "bundled_sha256": "e7899991e85a7cacd21595812909cc0654da14f926158919458a0b1d50cb5a6f",
+   "bundled_bytes": 40413,
+   "made_from": "drawn entirely in the script (tank with a floating boat and a sunken pebble, shell, star; the duck and crab are left out)"
+  },
+  "oceanlab_bg": {
+   "game": "oceanLab",
+   "source_sha256": "c045f427e1e17ac2d294813b79a7f5dfc6d3fb508bdeb6382a928fbaff6574cd",
+   "bundled": "PoopMachine/Art/Scenes/oceanlab_bg.jpg",
+   "bundled_sha256": "e10c699402566dc85c84890d841ea1ed16799ee5d00fc79b74a5d69780a392b9",
+   "bundled_bytes": 38108,
+   "made_from": "drawn entirely in the script (porthole, shelf of shells, plain wall, wooden bench)"
+  },
+  "cover_pottyAdventure": {
+   "game": "pottyAdventure",
+   "source_sha256": "816c26e3a223b2267638e6c9b00b1f9187cbf068b3caded549e86bed29f555e0",
+   "bundled": "PoopMachine/Art/Covers/cover_pottyAdventure.jpg",
+   "bundled_sha256": "d44a8379a4d9d0a088a896de3636843600f67759443074877ae2b90e3dd2d771",
+   "bundled_bytes": 48784,
+   "made_from": "drawn entirely in the script (little potty, gold star, paper roll, tiles, mat)"
+  },
+  "potty_bg": {
+   "game": "pottyAdventure",
+   "source_sha256": "323d389f2656837a4a0eccd54e05841c06acbda84f40b18f33e80749eadda3df",
+   "bundled": "PoopMachine/Art/Scenes/potty_bg.jpg",
+   "bundled_sha256": "79bf4085873d88cc9726344ccb5917ffc0557cbea3ca0cf875ec3ea34a2df0d6",
+   "bundled_bytes": 42568,
+   "made_from": "drawn entirely in the script (wall tiles, small window, plain bath mat, cabinet front)"
+  },
+  "oceanlab_float": {
+   "game": "oceanLab",
+   "source_sha256": "c075afc30d085300f6e23876dff7f2b53339680601215a073b0cdfc57bc3a678",
+   "bundled": "PoopMachine/Art/Sprites/oceanlab_float.png",
+   "bundled_sha256": "2cc068c956ba9adf65954853402bd48f92e18cdfca71777f727dcdf91486659d",
+   "bundled_bytes": 54437,
+   "made_from": "drawn entirely in the script"
+  },
+  "oceanlab_sink": {
+   "game": "oceanLab",
+   "source_sha256": "218439cb38e8dc065e609df1da0ffdcc21cd74708a5e6125ddc13cb3a1e2f534",
+   "bundled": "PoopMachine/Art/Sprites/oceanlab_sink.png",
+   "bundled_sha256": "266cf5aa88803ddbe9459faebfb5a5068b83595b845a4b4f0adcd9175c345f7b",
+   "bundled_bytes": 62832,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_rock": {
+   "game": "oceanLab",
+   "source_sha256": "2a3160101f8f33dc51a278f57af30e3865444e7ac5cd035c49215fbffd14f4e3",
+   "bundled": "PoopMachine/Art/Objects/obj_rock.png",
+   "bundled_sha256": "8232d26c2f06906af30e82aa9ec1d6bd5ee7e1a862e9f40db10cc6c7773f86b3",
+   "bundled_bytes": 78021,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_leaf": {
+   "game": "oceanLab",
+   "source_sha256": "3c5325df14e97b3a13252794e48c031cdaecf9de74d54fef94cfa2a2aee4bcb8",
+   "bundled": "PoopMachine/Art/Objects/obj_leaf.png",
+   "bundled_sha256": "3114674645d68e0ba1f3fe0a4072bbe526c8c61e93ebf8c64c4cfe5f346fd749",
+   "bundled_bytes": 158085,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_key": {
+   "game": "oceanLab",
+   "source_sha256": "e1c4aa1ced8f22e407d823feb40bc1e8655e21a6619b8bf2df09f0f8b383263b",
+   "bundled": "PoopMachine/Art/Objects/obj_key.png",
+   "bundled_sha256": "958dcf4516b28579000cce40b62a29667204d4a93ff61a9ae99c4fa36f543417",
+   "bundled_bytes": 116361,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_coin": {
+   "game": "oceanLab",
+   "source_sha256": "50f29dbf4de8dba05a2b3e4292ecdeb11f1092148e043765e7af36f3a848458d",
+   "bundled": "PoopMachine/Art/Objects/obj_coin.png",
+   "bundled_sha256": "d78b2b51712b4dcdecebfc8102c4dd60ce44e41a732ec03980df962fcf9c11c8",
+   "bundled_bytes": 124543,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_spoon": {
+   "game": "oceanLab",
+   "source_sha256": "71fe0efbea9892a03bbb8044c1d651a6b1111e2d10844061b5ed81a19faeee1a",
+   "bundled": "PoopMachine/Art/Objects/obj_spoon.png",
+   "bundled_sha256": "811ecf10d38950971d08f1c7552afe882170c9c70b8460a0f6c58389a04378a4",
+   "bundled_bytes": 104427,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_feather": {
+   "game": "oceanLab",
+   "source_sha256": "76ad18a1ac2bccf87a5a544ffbccbb1e13108bab38f77741e29e2cd01163f1f3",
+   "bundled": "PoopMachine/Art/Objects/obj_feather.png",
+   "bundled_sha256": "bc483051fc840e4f1d4063c89c21d2f42126b4b1a93c082f0b709a3c37c5c934",
+   "bundled_bytes": 152816,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_anchor": {
+   "game": "oceanLab",
+   "source_sha256": "7b9f6d1e35c0abcf943ad25c24cf78607292896dcdc84b94e93bb62e7d7773eb",
+   "bundled": "PoopMachine/Art/Objects/obj_anchor.png",
+   "bundled_sha256": "2c429fc71afc2361826b956f7deb9d1ad69de1122aa86befbd06ca90b5eb8906",
+   "bundled_bytes": 124658,
+   "made_from": "drawn entirely in the script"
+  },
+  "potty_little": {
+   "game": "pottyAdventure",
+   "source_sha256": "f929070c2492a4ad0355f0feaa49b0553770fa6016843a44c6d5b3a596dba187",
+   "bundled": "PoopMachine/Art/Sprites/potty_little.png",
+   "bundled_sha256": "e76ee8abe2c23350723a07f82f7303ed8cbe9e5cafc671b356577751b1186039",
+   "bundled_bytes": 135913,
+   "made_from": "drawn entirely in the script"
+  },
+  "potty_big": {
+   "game": "pottyAdventure",
+   "source_sha256": "6c069565b6421bcabfa81f9ca29233a80b99b7bfb6e4074dc4d70fcfec8b260c",
+   "bundled": "PoopMachine/Art/Sprites/potty_big.png",
+   "bundled_sha256": "359d7f286a6655255afc3de5420fda45979f2f4ec019c1e6cd4fa75e76268037",
+   "bundled_bytes": 101641,
+   "made_from": "drawn entirely in the script"
+  },
+  "potty_wait": {
+   "game": "pottyAdventure",
+   "source_sha256": "f644166f4b254f58008a905a7dd74f08dd7c34fcfb1e91b0dbeeaa6de60d6ecf",
+   "bundled": "PoopMachine/Art/Sprites/potty_wait.png",
+   "bundled_sha256": "f32ba4a2fe821b70f1aa0c3354b1a939143122ed84338523d2015109cc42a6c2",
+   "bundled_bytes": 51431,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "potty_flush": {
+   "game": "pottyAdventure",
+   "source_sha256": "25c2040a138d48de97e59f4bfd37cbc4da7930761c3b7ea0b06b8200a4cb443d",
+   "bundled": "PoopMachine/Art/Sprites/potty_flush.png",
+   "bundled_sha256": "1556b4b48516f02afd2e99765927f405af6640229b8dfd9533a67cbb9a323487",
+   "bundled_bytes": 195246,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_paper": {
+   "game": "pottyAdventure",
+   "source_sha256": "e6d9d2a160282c69d8e7086954aa1c0bfb3289cc2e78efcb2cc8458f0a50033f",
+   "bundled": "PoopMachine/Art/Objects/obj_paper.png",
+   "bundled_sha256": "d9c2f9b9e1d4829156bfd5c21368dc19d1a2baa8f940bfde9a1d78761f2ca89c",
+   "bundled_bytes": 68476,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_soap": {
+   "game": "pottyAdventure",
+   "source_sha256": "97a6089d6a83961b8c1bde560ec45aa5f01275d97d076893d9c71fe5effb4994",
+   "bundled": "PoopMachine/Art/Objects/obj_soap.png",
+   "bundled_sha256": "4cb00e5d55da05bcb65abb4271ed2d4038fa523dd4a17e7e33e3060eaa49e0d2",
+   "bundled_bytes": 135365,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_towel": {
+   "game": "pottyAdventure",
+   "source_sha256": "b52db5eb8695ec9555bd659677ed2dedd472337d902611fa50971788a49676c7",
+   "bundled": "PoopMachine/Art/Objects/obj_towel.png",
+   "bundled_sha256": "0903aa7a0c2c55a2fa7568ffc792bfaaec08c3670caa578f5193bf0640b13517",
+   "bundled_bytes": 29188,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_stool": {
+   "game": "pottyAdventure",
+   "source_sha256": "6ce2b8b2bedb2745d10801fac9bb95c0f4f8e0d95f7853116a831ff68a5e255d",
+   "bundled": "PoopMachine/Art/Objects/obj_stool.png",
+   "bundled_sha256": "60988821bd8c6754a48eecea45eff18a5e6c964baad4fb16c8689273d06054ed",
+   "bundled_bytes": 46270,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

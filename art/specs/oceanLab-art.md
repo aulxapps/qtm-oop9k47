@@ -12,3 +12,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_duck.png`, `obj_rock.png`, `obj_leaf.png`, `obj_key.png`, `obj_boat.png`, `obj_coin.png`, `obj_ball.png`, `obj_spoon.png`, `obj_feather.png`, `obj_anchor.png` | 1024×1024 on mint | Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 18 candidates (5 Dec 2026):** the cover, scenery, both answer tanks and the seven things are bundled as locally drawn candidates awaiting approval (`art/review/batch18/`). With the duck (batch 4), boat (batch 16) and ball (batch 17) candidates the file gap is none; approval gap: all 14 files. The cover shows a boat floating and a pebble sunk; the duck and crab of the brief are characters and were left out. The two tanks are the same tank; only the ring moves (checked).

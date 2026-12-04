@@ -834,3 +834,68 @@
 
 - ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_rabbit` (sha256 06bf0528dfbf02e2…), `obj_pig` (ac3efbcbd0f9d804…), `obj_cow` (14c297cfb5f30fe4…) and `obj_hen` (b091619aec03e1c5…), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, subjects recognisable, passed `--inspect` and every cut-out check unchanged (cut-outs fill 69%, 82%, 73% and 62% of their boxes). Pending approval under every game that lists them (14 marks added), developer-only. `trainJourney` now has every file as a candidate.
 - ℹ️ **Artwork batch 17** (2026-12-05): ten pictures of `musicalWaterPark` (`cover_musicalWaterPark`, `waterpark_bg`, `waterpark_fountain`, `waterpark_slide`, `waterpark_pool`, `waterpark_drop`, `waterpark_go`, `waterpark_jet`, `obj_ball`, `obj_floatring`) were **drawn locally** by `scripts/compose_art_batch17.py`. Pending approval, developer-only. `musicalWaterPark` now has every file as a candidate.
+
+**cover_oceanLab.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,915 bytes, sha256 `4ce51d544f7925ec01ab4a65137cb4c43e683fee7dd33670fb8d898a3a698bed`
+- ✅ `cover_oceanLab` → Art/Covers/cover_oceanLab.jpg 1024×1024
+
+**cover_pottyAdventure.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 133,289 bytes, sha256 `816c26e3a223b2267638e6c9b00b1f9187cbf068b3caded549e86bed29f555e0`
+- ✅ `cover_pottyAdventure` → Art/Covers/cover_pottyAdventure.jpg 1024×1024
+
+**obj_anchor.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 110,880 bytes, sha256 `7b9f6d1e35c0abcf943ad25c24cf78607292896dcdc84b94e93bb62e7d7773eb`
+- ✅ `obj_anchor` → Art/Objects/obj_anchor.png 815×881 RGBA (subject fills 37% of its box)
+
+**obj_coin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 117,059 bytes, sha256 `50f29dbf4de8dba05a2b3e4292ecdeb11f1092148e043765e7af36f3a848458d`
+- ✅ `obj_coin` → Art/Objects/obj_coin.png 891×891 RGBA (subject fills 77% of its box)
+
+**obj_feather.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 143,418 bytes, sha256 `76ad18a1ac2bccf87a5a544ffbccbb1e13108bab38f77741e29e2cd01163f1f3`
+- ✅ `obj_feather` → Art/Objects/obj_feather.png 590×844 RGBA (subject fills 64% of its box)
+
+**obj_key.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 106,092 bytes, sha256 `e1c4aa1ced8f22e407d823feb40bc1e8655e21a6619b8bf2df09f0f8b383263b`
+- ✅ `obj_key` → Art/Objects/obj_key.png 842×585 RGBA (subject fills 48% of its box)
+
+**obj_leaf.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 143,206 bytes, sha256 `3c5325df14e97b3a13252794e48c031cdaecf9de74d54fef94cfa2a2aee4bcb8`
+- ✅ `obj_leaf` → Art/Objects/obj_leaf.png 701×813 RGBA (subject fills 73% of its box)
+
+**obj_paper.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,106 bytes, sha256 `e6d9d2a160282c69d8e7086954aa1c0bfb3289cc2e78efcb2cc8458f0a50033f`
+- ✅ `obj_paper` → Art/Objects/obj_paper.png 781×831 RGBA (subject fills 75% of its box)
+
+**obj_rock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 72,068 bytes, sha256 `2a3160101f8f33dc51a278f57af30e3865444e7ac5cd035c49215fbffd14f4e3`
+- ✅ `obj_rock` → Art/Objects/obj_rock.png 851×631 RGBA (subject fills 76% of its box)
+
+**obj_soap.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,814 bytes, sha256 `97a6089d6a83961b8c1bde560ec45aa5f01275d97d076893d9c71fe5effb4994`
+- ✅ `obj_soap` → Art/Objects/obj_soap.png 797×685 RGBA (subject fills 73% of its box)
+
+**obj_spoon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 96,306 bytes, sha256 `71fe0efbea9892a03bbb8044c1d651a6b1111e2d10844061b5ed81a19faeee1a`
+- ✅ `obj_spoon` → Art/Objects/obj_spoon.png 620×830 RGBA (subject fills 41% of its box)
+
+**obj_stool.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 44,149 bytes, sha256 `6ce2b8b2bedb2745d10801fac9bb95c0f4f8e0d95f7853116a831ff68a5e255d`
+- ✅ `obj_stool` → Art/Objects/obj_stool.png 875×691 RGBA (subject fills 76% of its box)
+
+**obj_towel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 28,133 bytes, sha256 `b52db5eb8695ec9555bd659677ed2dedd472337d902611fa50971788a49676c7`
+- ✅ `obj_towel` → Art/Objects/obj_towel.png 655×881 RGBA (subject fills 93% of its box)
+
+**oceanlab_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 51,687 bytes, sha256 `c045f427e1e17ac2d294813b79a7f5dfc6d3fb508bdeb6382a928fbaff6574cd`
+- ✅ `oceanlab_bg` → Art/Scenes/oceanlab_bg.jpg 1024×1536
+
+**oceanlab_float.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,491 bytes, sha256 `c075afc30d085300f6e23876dff7f2b53339680601215a073b0cdfc57bc3a678`
+- ✅ `oceanlab_float` → Art/Sprites/oceanlab_float.png 843×795 RGBA (subject fills 93% of its box)
+
+**oceanlab_sink.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,546 bytes, sha256 `218439cb38e8dc065e609df1da0ffdcc21cd74708a5e6125ddc13cb3a1e2f534`
+- ✅ `oceanlab_sink` → Art/Sprites/oceanlab_sink.png 843×795 RGBA (subject fills 93% of its box)
+
+**potty_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 23,204 bytes, sha256 `323d389f2656837a4a0eccd54e05841c06acbda84f40b18f33e80749eadda3df`
+- ✅ `potty_bg` → Art/Scenes/potty_bg.jpg 1024×1536
+
+**potty_big.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 97,122 bytes, sha256 `6c069565b6421bcabfa81f9ca29233a80b99b7bfb6e4074dc4d70fcfec8b260c`
+- ✅ `potty_big` → Art/Sprites/potty_big.png 671×891 RGBA (subject fills 74% of its box)
+
+**potty_flush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 147,795 bytes, sha256 `25c2040a138d48de97e59f4bfd37cbc4da7930761c3b7ea0b06b8200a4cb443d`
+- ✅ `potty_flush` → Art/Sprites/potty_flush.png 900×900 RGBA (subject fills 77% of its box)
+
+**potty_little.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 105,009 bytes, sha256 `f929070c2492a4ad0355f0feaa49b0553770fa6016843a44c6d5b3a596dba187`
+- ✅ `potty_little` → Art/Sprites/potty_little.png 755×801 RGBA (subject fills 76% of its box)
+
+**potty_wait.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,047 bytes, sha256 `f644166f4b254f58008a905a7dd74f08dd7c34fcfb1e91b0dbeeaa6de60d6ecf`
+- ✅ `potty_wait` → Art/Sprites/potty_wait.png 851×591 RGBA (subject fills 74% of its box)
+
+- ℹ️ **Artwork batch 18** (2026-12-05): eleven pictures of `oceanLab` (`cover_oceanLab`, `oceanlab_bg`, `oceanlab_float`, `oceanlab_sink`, `obj_rock`, `obj_leaf`, `obj_key`, `obj_coin`, `obj_spoon`, `obj_feather`, `obj_anchor`) and ten of `pottyAdventure` (`cover_pottyAdventure`, `potty_bg`, `potty_little`, `potty_big`, `potty_wait`, `potty_flush`, `obj_paper`, `obj_soap`, `obj_towel`, `obj_stool`) were **drawn locally** by `scripts/compose_art_batch18.py`. Pending approval, developer-only. Not drawn: `potty_sit` (the brief asks for a child figure and also says no child is shown; owner to decide).

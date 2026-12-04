@@ -15,3 +15,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_paper.png`, `obj_soap.png`, `obj_towel.png`, `obj_stool.png` | 1024×1024 on mint | Bathroom things: a roll of toilet paper, a bar of soap, a hand towel, a small step stool. `obj_soap` and `obj_towel` are shared with other games. |
 
 No child, body or mess is shown: only the potty, the things and the buttons. The tone is proud and calm, never rushed. Tray, big button and progress dots are drawn by the app.
+
+**Batch 18 candidates (5 Dec 2026):** the cover, scenery, little potty, big toilet, the wait and flush button pictures (drawn at 1024×1024, not 512) and the four bathroom things are bundled as locally drawn candidates awaiting approval (`art/review/batch18/`). **Still missing: `potty_sit`.** The table above asks for "a simple child figure sitting down" while the note under it says no child or body is shown. It was not drawn. Owner to choose: (a) a figure supplied as original art, or (b) a picture with no figure, for example the little potty with a soft downward bounce mark, which can be drawn locally.
