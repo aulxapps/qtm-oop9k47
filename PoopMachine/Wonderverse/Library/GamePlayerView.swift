@@ -175,6 +175,7 @@ struct PremiumGameHost: View {
             case .shapeFactory: s = ShapeFactoryScene(size: sz)
             case .writingGarden: s = WritingGardenScene(size: sz)
             case .first500Words: s = FirstWordsScene(size: sz)
+            case .livingStorybooks: s = LivingStorybooksScene(size: sz)
             case .carWash: s = CarWashScene(size: sz)
             case .wonderMachine: s = WonderMachineScene(size: sz)
             case .animalKingdom: s = AnimalKingdomScene(size: sz)

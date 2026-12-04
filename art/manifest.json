@@ -2876,12 +2876,30 @@
   },
   "livingStorybooks": {
    "world": "learn",
-   "status": "planned",
-   "title": "Living Storybooks",
    "assets": [
     [
      "cover_livingStorybooks",
      "cover"
+    ],
+    [
+     "village_interior",
+     "background"
+    ],
+    [
+     "obj_ant",
+     "sprite"
+    ],
+    [
+     "obj_apple",
+     "sprite"
+    ],
+    [
+     "obj_aeroplane",
+     "sprite"
+    ],
+    [
+     "obj_alligator",
+     "sprite"
     ]
    ]
   },
