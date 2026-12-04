@@ -1,5 +1,5 @@
 {
- "_doc": "Premium asset manifest. kind: cover(1024x1024 RGB) | background(RGB) | sprite(RGBA cut-out) | vehicle(layered set). Generated Swift: PoopMachine/Wonderverse/AssetManifest.swift (run art/tools/check_assets.py). 4 Dec 2026: carWash drops obj_brush_roller and garage_door (painted in the approved workshop backplate); alphabetVillage adds obj_chick (the E-room egg hatches into it).",
+ "_doc": "Premium asset manifest. kind: cover(1024x1024 RGB) | background(RGB) | sprite(RGBA cut-out) | vehicle(layered set). Generated Swift: PoopMachine/Wonderverse/AssetManifest.swift (run art/tools/check_assets.py). 4 Dec 2026: carWash drops obj_brush_roller and garage_door (painted in the approved workshop backplate); alphabetVillage adds obj_chick (the E-room egg hatches into it). Planned tracker titles (status: planned) list only their cover until each game's spec adds its backgrounds and sprites.",
  "games": {
   "alphabetVillage": {
    "world": "learn",
@@ -38,6 +38,10 @@
     ],
     [
      "village_house_5",
+     "sprite"
+    ],
+    [
+     "village_door",
      "sprite"
     ],
     [
@@ -850,6 +854,567 @@
     [
      "obj_lever",
      "sprite"
+    ]
+   ]
+  },
+  "first500Words": {
+   "world": "learn",
+   "status": "planned",
+   "title": "My First 500 Words",
+   "assets": [
+    [
+     "cover_first500Words",
+     "cover"
+    ]
+   ]
+  },
+  "livingStorybooks": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Living Storybooks",
+   "assets": [
+    [
+     "cover_livingStorybooks",
+     "cover"
+    ]
+   ]
+  },
+  "littleSupermarket": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Little Supermarket",
+   "assets": [
+    [
+     "cover_littleSupermarket",
+     "cover"
+    ]
+   ]
+  },
+  "patternRailway": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Pattern Railway",
+   "assets": [
+    [
+     "cover_patternRailway",
+     "cover"
+    ]
+   ]
+  },
+  "bigSmallWorld": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Big and Small World",
+   "assets": [
+    [
+     "cover_bigSmallWorld",
+     "cover"
+    ]
+   ]
+  },
+  "numberConstruction": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Number Construction Site",
+   "assets": [
+    [
+     "cover_numberConstruction",
+     "cover"
+    ]
+   ]
+  },
+  "puzzleKingdom": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Puzzle Kingdom",
+   "assets": [
+    [
+     "cover_puzzleKingdom",
+     "cover"
+    ]
+   ]
+  },
+  "weatherScientist": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Little Weather Scientist",
+   "assets": [
+    [
+     "cover_weatherScientist",
+     "cover"
+    ]
+   ]
+  },
+  "discoverUniverse": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Discover the Universe",
+   "assets": [
+    [
+     "cover_discoverUniverse",
+     "cover"
+    ]
+   ]
+  },
+  "seedToFlower": {
+   "world": "learn",
+   "status": "planned",
+   "title": "From Seed to Flower",
+   "assets": [
+    [
+     "cover_seedToFlower",
+     "cover"
+    ]
+   ]
+  },
+  "wildlifeDiscovery": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Australian Wildlife Discovery",
+   "assets": [
+    [
+     "cover_wildlifeDiscovery",
+     "cover"
+    ]
+   ]
+  },
+  "oceanLab": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Ocean Discovery Laboratory",
+   "assets": [
+    [
+     "cover_oceanLab",
+     "cover"
+    ]
+   ]
+  },
+  "feelingsVillage": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Feelings Village",
+   "assets": [
+    [
+     "cover_feelingsVillage",
+     "cover"
+    ]
+   ]
+  },
+  "animalDoctor": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Little Animal Doctor",
+   "assets": [
+    [
+     "cover_animalDoctor",
+     "cover"
+    ]
+   ]
+  },
+  "pottyAdventure": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Potty Training Adventure",
+   "assets": [
+    [
+     "cover_pottyAdventure",
+     "cover"
+    ]
+   ]
+  },
+  "healthyHabits": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Happy Healthy Habits",
+   "assets": [
+    [
+     "cover_healthyHabits",
+     "cover"
+    ]
+   ]
+  },
+  "roadSafetyTown": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Little Road Safety Town",
+   "assets": [
+    [
+     "cover_roadSafetyTown",
+     "cover"
+    ]
+   ]
+  },
+  "recyclingCentre": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Little Recycling Centre",
+   "assets": [
+    [
+     "cover_recyclingCentre",
+     "cover"
+    ]
+   ]
+  },
+  "memoryMansion": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Memory Mansion",
+   "assets": [
+    [
+     "cover_memoryMansion",
+     "cover"
+    ]
+   ]
+  },
+  "shadowTheatre": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Shadow Theatre",
+   "assets": [
+    [
+     "cover_shadowTheatre",
+     "cover"
+    ]
+   ]
+  },
+  "animalOrchestra": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Animal Orchestra",
+   "assets": [
+    [
+     "cover_animalOrchestra",
+     "cover"
+    ]
+   ]
+  },
+  "musicalRainbow": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Musical Rainbow",
+   "assets": [
+    [
+     "cover_musicalRainbow",
+     "cover"
+    ]
+   ]
+  },
+  "buildARobot": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Build a Robot",
+   "assets": [
+    [
+     "cover_buildARobot",
+     "cover"
+    ]
+   ]
+  },
+  "whatHappensNext": {
+   "world": "learn",
+   "status": "planned",
+   "title": "What Happens Next?",
+   "assets": [
+    [
+     "cover_whatHappensNext",
+     "cover"
+    ]
+   ]
+  },
+  "oppositesAdventure": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Opposites Adventure",
+   "assets": [
+    [
+     "cover_oppositesAdventure",
+     "cover"
+    ]
+   ]
+  },
+  "aroundTheWorld": {
+   "world": "learn",
+   "status": "planned",
+   "title": "Around the World",
+   "assets": [
+    [
+     "cover_aroundTheWorld",
+     "cover"
+    ]
+   ]
+  },
+  "littleBakery": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Little Bakery",
+   "assets": [
+    [
+     "cover_littleBakery",
+     "cover"
+    ]
+   ]
+  },
+  "myLittleDragon": {
+   "world": "fun",
+   "status": "planned",
+   "title": "My Little Dragon",
+   "assets": [
+    [
+     "cover_myLittleDragon",
+     "cover"
+    ]
+   ]
+  },
+  "constructionParadise": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Construction Paradise",
+   "assets": [
+    [
+     "cover_constructionParadise",
+     "cover"
+    ]
+   ]
+  },
+  "themePark": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Magical Theme Park",
+   "assets": [
+    [
+     "cover_themePark",
+     "cover"
+    ]
+   ]
+  },
+  "iceCreamFactory": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Ice Cream Factory",
+   "assets": [
+    [
+     "cover_iceCreamFactory",
+     "cover"
+    ]
+   ]
+  },
+  "animalSpa": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Animal Spa",
+   "assets": [
+    [
+     "cover_animalSpa",
+     "cover"
+    ]
+   ]
+  },
+  "bubbleUniverse": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Bubble Universe",
+   "assets": [
+    [
+     "cover_bubbleUniverse",
+     "cover"
+    ]
+   ]
+  },
+  "squishyMonsterLand": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Squishy Monster Land",
+   "assets": [
+    [
+     "cover_squishyMonsterLand",
+     "cover"
+    ]
+   ]
+  },
+  "snowWonderland": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Snow Wonderland",
+   "assets": [
+    [
+     "cover_snowWonderland",
+     "cover"
+    ]
+   ]
+  },
+  "surpriseEggKingdom": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Surprise Egg Kingdom",
+   "assets": [
+    [
+     "cover_surpriseEggKingdom",
+     "cover"
+    ]
+   ]
+  },
+  "ultimatePoopMachine": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Ultimate Poop Machine",
+   "assets": [
+    [
+     "cover_ultimatePoopMachine",
+     "cover"
+    ]
+   ]
+  },
+  "miniatureAirport": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Miniature Airport",
+   "assets": [
+    [
+     "cover_miniatureAirport",
+     "cover"
+    ]
+   ]
+  },
+  "interactiveDollhouse": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Interactive Dollhouse",
+   "assets": [
+    [
+     "cover_interactiveDollhouse",
+     "cover"
+    ]
+   ]
+  },
+  "magicalBeach": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Magical Beach",
+   "assets": [
+    [
+     "cover_magicalBeach",
+     "cover"
+    ]
+   ]
+  },
+  "puppetTheatre": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Puppet Theatre",
+   "assets": [
+    [
+     "cover_puppetTheatre",
+     "cover"
+    ]
+   ]
+  },
+  "animalFashionStudio": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Animal Fashion Studio",
+   "assets": [
+    [
+     "cover_animalFashionStudio",
+     "cover"
+    ]
+   ]
+  },
+  "robotWorkshop": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Robot Workshop",
+   "assets": [
+    [
+     "cover_robotWorkshop",
+     "cover"
+    ]
+   ]
+  },
+  "pirateIsland": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Pirate Discovery Island",
+   "assets": [
+    [
+     "cover_pirateIsland",
+     "cover"
+    ]
+   ]
+  },
+  "kineticSand": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Kinetic Sand Playground",
+   "assets": [
+    [
+     "cover_kineticSand",
+     "cover"
+    ]
+   ]
+  },
+  "spaceStation": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Space Station",
+   "assets": [
+    [
+     "cover_spaceStation",
+     "cover"
+    ]
+   ]
+  },
+  "fantasyCastle": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Fantasy Castle",
+   "assets": [
+    [
+     "cover_fantasyCastle",
+     "cover"
+    ]
+   ]
+  },
+  "happyFarm": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Happy Little Farm",
+   "assets": [
+    [
+     "cover_happyFarm",
+     "cover"
+    ]
+   ]
+  },
+  "musicalWaterPark": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Musical Water Park",
+   "assets": [
+    [
+     "cover_musicalWaterPark",
+     "cover"
+    ]
+   ]
+  },
+  "toyWorkshop": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Interactive Toy Workshop",
+   "assets": [
+    [
+     "cover_toyWorkshop",
+     "cover"
+    ]
+   ]
+  },
+  "paintStudio": {
+   "world": "fun",
+   "status": "planned",
+   "title": "Magical Paint Studio",
+   "assets": [
+    [
+     "cover_paintStudio",
+     "cover"
     ]
    ]
   }

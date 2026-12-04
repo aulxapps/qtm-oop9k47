@@ -35,6 +35,53 @@ final class CatalogAndAssetTests: XCTestCase {
         for o in originals { XCTAssertFalse(planned.contains(o.title), "\(o.title) duplicates a new title") }
     }
 
+    // MARK: Approved tracker (stable ids)
+
+    func testApprovedTrackerHas63UniqueStableIds() {
+        XCTAssertEqual(GameCatalog.approvedLearn.count, 32); XCTAssertEqual(GameCatalog.approvedFun.count, 31)
+        let ids = GameCatalog.approved.map(\.id)
+        XCTAssertEqual(Set(ids).count, 63)
+        XCTAssertEqual(Set(GameCatalog.approved.map(\.title)).count, 63)
+        let legacy = Set(GameCatalog.all.compactMap { e -> String? in if case .classic = e.kind { return e.id }; return nil })
+        XCTAssertTrue(legacy.isDisjoint(with: ids), "a tracker id collides with an original game id")
+        for id in ids { XCTAssertNotNil(id.range(of: "^[a-z][A-Za-z0-9]+$", options: .regularExpression), id) }
+        for g in GameCatalog.approvedLearn { XCTAssertEqual(g.world, .learn) }
+        for g in GameCatalog.approvedFun { XCTAssertEqual(g.world, .fun) }
+    }
+
+    func testBuiltPremiumGamesMatchTheTrackerById() {
+        var built = 0
+        for e in GameCatalog.all {
+            guard case .premium = e.kind else { continue }
+            built += 1
+            let g = GameCatalog.approvedGame(id: e.id)
+            XCTAssertEqual(g?.title, e.title, e.id); XCTAssertEqual(g?.world, e.world, e.id)
+            XCTAssertNotEqual(g?.status, .planned, e.id)
+        }
+        XCTAssertEqual(built + GameCatalog.approved.filter { $0.entry == nil }.count, 63)
+    }
+
+    func testPlannedTitlesHaveNoRouteAndAreNeverShownToChildren() {
+        let planned = GameCatalog.approved.filter { $0.entry == nil }
+        for g in planned {
+            XCTAssertEqual(g.status, .planned)
+            XCTAssertNil(PremiumGame(rawValue: g.id), "\(g.id) has a scene case but no catalogue entry")
+            XCTAssertFalse(GameCatalog.entries(for: g.world).contains { $0.id == g.id })
+        }
+        UserDefaults.standard.set(false, forKey: "devGames")
+        XCTAssertTrue(GameCatalog.roadmap(for: .learn).isEmpty && GameCatalog.roadmap(for: .fun).isEmpty, "roadmap tiles without the developer switch")
+        UserDefaults.standard.set(true, forKey: "devGames")
+        XCTAssertEqual(GameCatalog.roadmap(for: .learn).count + GameCatalog.roadmap(for: .fun).count, planned.count)
+        UserDefaults.standard.removeObject(forKey: "devGames")
+    }
+
+    func testEveryApprovedIdHasAManifestEntryWithItsCover() {
+        for g in GameCatalog.approved {
+            XCTAssertTrue(AssetManifest.required[g.id]?.contains("cover_\(g.id)") == true, g.id)
+        }
+        XCTAssertFalse(AssetManifest.isComplete("notAGame"), "an unknown id must never count as asset-complete")
+    }
+
     func testPricingFreeGamesUnchanged() {
         let free = Set(GameCatalog.all.filter(\.isFree).map(\.id))
         XCTAssertEqual(free, ["bubblePop", "abc", "flush"])

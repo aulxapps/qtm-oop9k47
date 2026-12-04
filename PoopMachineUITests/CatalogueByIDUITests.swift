@@ -1,0 +1,124 @@
+import XCTest
+
+/// Navigation by STABLE ID for the consolidated native review. The id lists below are checked against
+/// GameCatalog.swift / ApprovedCatalogue.swift by `python3 scripts/inventory.py` (they cannot drift silently).
+final class CatalogueByIDUITests: XCTestCase {
+    /// Built premium games (real route + scene), hidden from children until art is approved.
+    static let builtPremium: [(id: String, world: String)] = [
+        ("alphabetVillage", "learn"), ("numberIsland", "learn"), ("colourLab", "learn"), ("phonicsExpress", "learn"), ("shapeFactory", "learn"),
+        ("writingGarden", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
+        ("oceanParadise", "fun"), ("trainJourney", "fun"),
+    ]
+    /// The original 26 games. They stay until an approved replacement is ready.
+    static let legacy: [(id: String, world: String)] = [
+        ("abc", "learn"), ("traceLetters", "learn"), ("counting", "learn"), ("colorsShapes", "learn"), ("colorSort", "learn"),
+        ("shadowMatch", "learn"), ("bodyParts", "learn"), ("feelings", "learn"), ("animalSafari", "learn"), ("bubblePop", "fun"),
+        ("flush", "fun"), ("bath", "fun"), ("dinoStomp", "fun"), ("piano", "fun"), ("soundboard", "fun"),
+        ("fingerPaint", "fun"), ("balloon", "fun"), ("fireworks", "fun"), ("monster", "fun"), ("jelly", "fun"),
+        ("peekaboo", "fun"), ("chainPop", "fun"), ("spaceZoom", "fun"), ("shapeCatcher", "fun"), ("spinningWheel", "fun"),
+        ("kaleidoscope", "fun"),
+    ]
+    /// Approved tracker titles with no route yet (developer-only "In production" tiles, never playable).
+    static let planned: [(id: String, world: String)] = [
+        ("first500Words", "learn"), ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("bigSmallWorld", "learn"),
+        ("numberConstruction", "learn"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("discoverUniverse", "learn"), ("seedToFlower", "learn"),
+        ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"),
+        ("healthyHabits", "learn"), ("roadSafetyTown", "learn"), ("recyclingCentre", "learn"), ("memoryMansion", "learn"), ("shadowTheatre", "learn"),
+        ("animalOrchestra", "learn"), ("musicalRainbow", "learn"), ("buildARobot", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"),
+        ("aroundTheWorld", "learn"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("constructionParadise", "fun"), ("themePark", "fun"),
+        ("iceCreamFactory", "fun"), ("animalSpa", "fun"), ("bubbleUniverse", "fun"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"),
+        ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"),
+        ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"),
+        ("spaceStation", "fun"), ("fantasyCastle", "fun"), ("happyFarm", "fun"), ("musicalWaterPark", "fun"), ("toyWorkshop", "fun"),
+        ("paintStudio", "fun"),
+    ]
+
+    override func setUp() { continueAfterFailure = true }
+
+    private func launch(_ args: [String]) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-skipWelcome", "YES"] + args
+        app.launch()
+        return app
+    }
+    private func el(_ app: XCUIApplication, _ id: String) -> XCUIElement { app.descendants(matching: .any)[id] }
+    private func snap(_ app: XCUIApplication, _ name: String) {
+        let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a)
+    }
+    /// Library grids are lazy: scroll until the tile exists (or give up after a few screens).
+    private func find(_ app: XCUIApplication, _ id: String, swipes: Int = 14) -> Bool {
+        for _ in 0..<swipes { if el(app, id).exists { return true }; app.swipeUp() }
+        return el(app, id).exists
+    }
+
+    /// Open each game by id, play a touch, hold Back, and land in ITS OWN library.
+    private func openPlayAndReturn(_ games: [(id: String, world: String)], extra: [String]) {
+        for g in games {
+            let app = launch(extra + ["-unlockAll", "YES", "-startScreen", "game:\(g.id)"])
+            let back = el(app, "back")
+            XCTAssertTrue(back.waitForExistence(timeout: 10), "\(g.id): game did not open")
+            sleep(1)
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6)).tap()
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.35, dy: 0.55))
+                .press(forDuration: 0.1, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.65, dy: 0.6)))
+            XCTAssertEqual(app.state, .runningForeground, "\(g.id): crashed on touch")
+            snap(app, "game-\(g.id)")
+            back.press(forDuration: 1.2)
+            // own library: its free anchor game is there, the other world's is not
+            let own = g.world == "learn" ? "game.abc" : "game.bubblePop", other = g.world == "learn" ? "game.bubblePop" : "game.abc"
+            XCTAssertTrue(find(app, own, swipes: 4), "\(g.id): did not return to the \(g.world) library")
+            XCTAssertFalse(el(app, other).exists, "\(g.id): returned to the wrong library")
+            app.terminate()
+        }
+    }
+
+    func testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary() {
+        openPlayAndReturn(Self.builtPremium, extra: ["-devGames", "YES"])
+    }
+
+    func testEveryLegacyGameStillOpensPlaysAndReturns() {
+        openPlayAndReturn(Self.legacy, extra: [])
+    }
+
+    func testEveryLegacyGameIsListedForChildren() {
+        for world in ["learn", "fun"] {
+            let app = launch(["-startScreen", world])
+            for g in Self.legacy where g.world == world { XCTAssertTrue(find(app, "game.\(g.id)"), "\(g.id) missing from the \(world) library") }
+            app.terminate()
+        }
+    }
+
+    /// Children never see unfinished premium games or roadmap tiles.
+    func testChildLibrariesShowNoUnfinishedOrPlannedTiles() {
+        for world in ["learn", "fun"] {
+            let app = launch(["-startScreen", world])
+            XCTAssertTrue(el(app, world == "learn" ? "game.abc" : "game.bubblePop").waitForExistence(timeout: 10))
+            let roadmap = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'planned.'"))
+            for _ in 0..<8 {
+                XCTAssertEqual(roadmap.count, 0, "roadmap tile visible to a child in \(world)")
+                for g in Self.builtPremium where g.world == world { XCTAssertFalse(el(app, "game.\(g.id)").exists, "\(g.id) visible to a child") }
+                app.swipeUp()
+            }
+            app.terminate()
+        }
+    }
+
+    /// Developer switch: every planned title is listed, and none of them can be opened.
+    func testPlannedTitlesAreListedForReviewButNeverPlayable() {
+        for world in ["learn", "fun"] {
+            let app = launch(["-devGames", "YES", "-startScreen", world])
+            for g in Self.planned where g.world == world {
+                XCTAssertTrue(find(app, "planned.\(g.id)"), "\(g.id) missing from the developer roadmap")
+                let tile = el(app, "planned.\(g.id)")
+                if tile.isHittable { tile.tap() }
+                XCTAssertFalse(el(app, "back").waitForExistence(timeout: 1.2), "\(g.id): a planned tile opened a game")
+            }
+            snap(app, "roadmap-\(world)")
+            app.terminate()
+        }
+        // a planned id is not a route: asking for it lands on the homepage
+        let app = launch(["-devGames", "YES", "-startScreen", "game:\(Self.planned[0].id)"])
+        XCTAssertTrue(el(app, "home").waitForExistence(timeout: 10))
+        XCTAssertFalse(el(app, "back").exists)
+    }
+}

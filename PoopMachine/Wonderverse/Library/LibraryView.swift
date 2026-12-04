@@ -35,6 +35,10 @@ struct LibraryView: View {
                                     .offset(y: appeared ? 0 : 40)
                                     .animation(.spring(response: 0.55, dampingFraction: 0.75).delay(Double(i) * 0.05), value: appeared)
                             }
+                            // Developer switch only: tracker titles that are not built yet, as non-playable tiles.
+                            ForEach(GameCatalog.roadmap(for: world)) { g in
+                                PlannedGameTile(game: g).opacity(appeared ? 1 : 0)
+                            }
                         }
                         .padding(.leading, sidePad + SafeArea.leading)
                         .padding(.trailing, sidePad + SafeArea.trailing)
@@ -77,6 +81,47 @@ struct LibraryView: View {
             AppNav.shared.play(e)
             tapped = nil
         }
+    }
+}
+
+// MARK: - Roadmap tile (developer switch only; never shown to children, never playable)
+
+struct PlannedGameTile: View {
+    let game: ApprovedGame
+    @ScaledMetric(relativeTo: .headline) private var titleSize: CGFloat = 17
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Color.clear
+                .aspectRatio(0.9, contentMode: .fit)
+                .frame(maxWidth: .infinity)
+                .overlay {
+                    VStack(spacing: 10) {
+                        Image(systemName: "paintbrush.pointed.fill")
+                            .font(.system(size: 34, weight: .bold))
+                        Text("In production")
+                            .font(.system(size: 14, weight: .heavy, design: .rounded))
+                    }
+                    .foregroundStyle(game.world.deep.opacity(0.55))
+                }
+                .background(game.world.tint.opacity(0.22))
+            Text(game.title)
+                .font(.system(size: titleSize, weight: .black, design: .rounded))
+                .foregroundStyle(game.world.deep.opacity(0.6))
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(0.7)
+                .frame(maxWidth: .infinity, minHeight: 50)
+                .padding(.horizontal, 8)
+                .background(Color(red: 1, green: 0.98, blue: 0.94).opacity(0.7))
+        }
+        .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
+            .strokeBorder(game.world.deep.opacity(0.45), style: StrokeStyle(lineWidth: 3, dash: [9, 7])))
+        .allowsHitTesting(false)                       // not a button: nothing to open yet
+        .accessibilityElement()
+        .accessibilityLabel("\(game.title). In production, not playable yet.")
+        .accessibilityIdentifier("planned.\(game.id)")
     }
 }
 

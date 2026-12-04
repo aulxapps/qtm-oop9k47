@@ -7,6 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this batch) | Stable IDs for all 63 approved titles (`ApprovedCatalogue.swift`), developer-only non-playable roadmap tiles, generated `docs/INVENTORY.md` (12 built+routed+playable, 51 planned, 26 originals kept), cross-world replacement `animalSafari→animalKingdom` removed, unknown IDs can never count as asset-complete; safe-area room panel + short-window mode, ground-locked street backdrop, door/tool/chick art hooks, pose cut-outs share the base box, Reduce Motion, VoiceOver actions; art spec `art/specs/alphabet-village-and-car-wash-remaining-art.md`. `python3 scripts/check_logic.py` passes (23 result lines) | Build `first500Words` (LEARN) and `littleBakery` (FUN): need per-game design spec; art per the spec |
 | e0a09fa | Car Wash QA (van + family car + workshop): fixed interrupted rinse (spray/brush/water sound now stop on cancel, not next frame), new car keeps paint tool (now soap), still finger acting at stale pre-resize spot (now refreshed per frame); 6-car repeat wash, 5 live-resize mapping pairs. `python3 scripts/check_logic.py` passes | Native Car Wash + A-room UI cases in final review |
 | 8cda349 | A-room QA on supplied art (apple, aeroplane, ant, alligator): fixed cancelled-touch cleanup, tilt after rapid taps (old rule left up to 2.79 rad), objects flung out of the room, ambience not resuming after interruptions, feed-speech repetition; PlayRules + 5 native A-room UI cases prepared. `python3 scripts/check_logic.py` passes | Native A-room cases in final review; next art obj_alligator_open/blink |
 | 71bd68f | vehicle_1 van integrated (measured hubs (407.5,790)/(1053,790) r134, baseline 925 vs estimate (409,794)/(1056,794)/925); paint mask now body-colour based (glass, parcels, awning, face, cheeks, lights protected); Car Wash layout from window+safe areas (14 shapes: no overlaps, hit radius ≥26.7 pt); per-wheel progress; back button in safe area; rest time now pauses premium games and silences speech; Alphabet repeat-tap and revisit rules; emoji label removed. `python3 scripts/check_logic.py` passes | Next art: obj_alligator_open / obj_alligator_blink, then village_bg |
@@ -20,7 +21,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 |---|---|---|---|
 | No macOS/Xcode host | Compiling, tests, native review, TestFlight | Final stage only: a Mac with Xcode 27.1, or (b) below | Only connected device is Windows `aulakhz` (win32 x64) |
 | Hosted macOS minutes can't be verified as free | Same as above, if a Mac isn't available | Owner checks GitHub → Settings → Billing → Actions minutes left for the month | Session's GitHub token is repo-scoped (billing API returns 403); private macOS minutes count 10× |
-| Missing artwork | Child visibility of each premium game | Supply files per `art/manifest.json` (queue below) | `check_assets.py`: alphabetVillage 6/100, carWash 4/14, others 0 |
+| Missing artwork | Child visibility of each premium game | Supply files per `art/manifest.json` (queue below) | `check_assets.py`: alphabetVillage 6/102, carWash 8/20 files, others 0 |
 
 ## Art queue (priority)
 1. `obj_alligator_open`, `obj_alligator_blink`, `obj_ant_blink` · 3. `village_bg`,

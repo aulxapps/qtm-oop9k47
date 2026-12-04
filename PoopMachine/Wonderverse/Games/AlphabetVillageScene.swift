@@ -143,6 +143,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     /// Window size the open room was built for (rooms are built in screen points when opened).
     private var roomBuiltSize: CGSize = .zero
+    private var backdrop: SKSpriteNode?
 
     /// Child controls in SCREEN space: inside the safe area, clear of the back button, and at full size through any
     /// camera refit (cam children render at 1/cam.scale, so positions and scales are multiplied back by it).
@@ -152,6 +153,11 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
                                               insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing))
         modeButton.setScale(k); modeButton.position = CGPoint(x: L.mode.x * k, y: L.mode.y * k)
         hud.setScale(k); hud.position = CGPoint(x: L.hud.x * k, y: L.hud.y * k)
+        if let bg = backdrop, let tex = bg.texture {
+            // the street ground (world y = groundY, camera at y 0) appears at groundY / k on screen
+            let fit = VillageControlsLayout.backdropFit(width: W, height: H, groundScreenY: groundY / k, textureSize: tex.size())
+            bg.setScale(fit.scale * k); bg.position = CGPoint(x: 0, y: fit.centreY * k)
+        }
         if let r = room {
             // the open room keeps its content and physics; it is fitted to the new window as a whole
             let fit = roomBuiltSize.width > 0 ? min(W / roomBuiltSize.width, H / roomBuiltSize.height) : 1
@@ -172,27 +178,30 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         addChild(street)
 
         if let bg = ArtLoader.texture("village_bg") {
-            let n = SKSpriteNode(texture: bg); n.size = CGSize(width: H * bg.size().width / bg.size().height, height: H); n.zPosition = -100
-            cam.addChild(n)
+            let n = SKSpriteNode(texture: bg); n.size = bg.size(); n.zPosition = -100
+            cam.addChild(n); backdrop = n            // fitted (cover + ground-locked) in layoutControls()
         } else {
             let sky = SKSpriteNode(texture: Self.gradient([UIColor(red: 0.74, green: 0.88, blue: 1, alpha: 1), UIColor(red: 1, green: 0.96, blue: 0.9, alpha: 1)], size: CGSize(width: 8, height: 256)))
             sky.size = CGSize(width: W * 1.2, height: H * 1.2); sky.zPosition = -100
             cam.addChild(sky)
         }
-        for i in 0..<5 {
-            let c = SKSpriteNode.glow(color: .white, radius: W * CGFloat.random(in: 0.12...0.2))
-            c.blendMode = .alpha; c.alpha = 0.85; c.yScale = 0.45
-            c.position = CGPoint(x: -W / 2 + CGFloat(i) * W * 0.3, y: H * CGFloat.random(in: 0.18...0.36))
-            c.zPosition = -90; c.name = "cloud"
-            cam.addChild(c)
+        // Drawn clouds, hills and road are development stand-ins only: the supplied backdrop paints them.
+        if backdrop == nil {
+            for i in 0..<5 {
+                let c = SKSpriteNode.glow(color: .white, radius: W * CGFloat.random(in: 0.12...0.2))
+                c.blendMode = .alpha; c.alpha = 0.85; c.yScale = 0.45
+                c.position = CGPoint(x: -W / 2 + CGFloat(i) * W * 0.3, y: H * CGFloat.random(in: 0.18...0.36))
+                c.zPosition = -90; c.name = "cloud"
+                cam.addChild(c)
+            }
+            let hills = SKShapeNode(path: Self.hillsPath(width: CGFloat(Self.letters.count + 4) * spacing, height: H * 0.18))
+            hills.fillColor = UIColor(red: 0.72, green: 0.90, blue: 0.74, alpha: 1); hills.strokeColor = .clear
+            hills.position = CGPoint(x: -spacing * 2, y: groundY + houseW * 0.25); hills.zPosition = -50
+            street.addChild(hills)
+            let road = SKSpriteNode(color: UIColor(red: 0.98, green: 0.91, blue: 0.80, alpha: 1), size: CGSize(width: CGFloat(Self.letters.count + 6) * spacing, height: H * 0.5))
+            road.anchorPoint = CGPoint(x: 0, y: 1); road.position = CGPoint(x: -spacing * 3, y: groundY); road.zPosition = -40
+            street.addChild(road)
         }
-        let hills = SKShapeNode(path: Self.hillsPath(width: CGFloat(Self.letters.count + 4) * spacing, height: H * 0.18))
-        hills.fillColor = UIColor(red: 0.72, green: 0.90, blue: 0.74, alpha: 1); hills.strokeColor = .clear
-        hills.position = CGPoint(x: -spacing * 2, y: groundY + houseW * 0.25); hills.zPosition = -50
-        street.addChild(hills)
-        let road = SKSpriteNode(color: UIColor(red: 0.98, green: 0.91, blue: 0.80, alpha: 1), size: CGSize(width: CGFloat(Self.letters.count + 6) * spacing, height: H * 0.5))
-        road.anchorPoint = CGPoint(x: 0, y: 1); road.position = CGPoint(x: -spacing * 3, y: groundY); road.zPosition = -40
-        street.addChild(road)
 
         for i in 0..<Self.letters.count { houses.append(makeHouse(i)) }
 
@@ -249,7 +258,8 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         let body = SKSpriteNode(texture: tex)
         body.size = CGSize(width: houseW, height: houseW * 1.25); body.anchorPoint = CGPoint(x: 0.5, y: 0)
         n.addChild(body)
-        let door = SKSpriteNode(texture: Self.doorTexture())
+        // supplied door art ("village_door") swings on its left edge; the drawn door is the development stand-in
+        let door = SKSpriteNode(texture: ArtLoader.texture("village_door") ?? Self.doorTexture())
         door.size = CGSize(width: houseW * 0.42, height: houseW * 0.5); door.anchorPoint = .zero
         door.position = CGPoint(x: -houseW * 0.21, y: houseW * 0.02); door.zPosition = 2
         n.addChild(door)

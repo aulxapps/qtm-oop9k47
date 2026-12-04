@@ -58,10 +58,26 @@ for name, (Wd, Hd, ins) in W.items():
     # before the fix: mode at (W/2-95, -H/2+70) and HUD at H/2-70 regardless of insets
     old_mode = rect((Wd / 2 - 95, -Hd / 2 + 70), 150, 70)
     if r > 20: check(not inside(old_mode), f'{name}: expected the old mode button to break here (test sanity)')
+# street backdrop: covers every window and stays ground-locked, at first layout and after a live resize
+def backdrop_fit(Wd, Hd, g, tw=1024, th=1536):
+    gy = th * 1044 / 1536; sc = max(Wd / tw, (Hd / 2 - g) / gy, (g + Hd / 2) / (th - gy)) * 1.004
+    return sc, g + (gy - th / 2) * sc
+names = list(W)
+for name in names:
+    Wd, Hd, _ = W[name]
+    for other in [name] + [n for n in names if n != name][:4]:            # built in `other`, shown in `name`
+        Wo, Ho, _ = W[other]; k = max(Wo / Wd, Ho / Hd) if other != name else 1
+        g = (-Ho * .18) / k                                                 # street ground on screen
+        sc, cy = backdrop_fit(Wd, Hd, g); tw, th = 1024 * sc, 1536 * sc
+        check(tw >= Wd and cy + th / 2 >= Hd / 2 - .5 and cy - th / 2 <= -Hd / 2 + .5, f'{name} (built {other}): street backdrop does not cover the window')
+        ground_on_art = cy + th / 2 - 1044 * sc
+        check(abs(ground_on_art - g) < .01, f'{name} (built {other}): backdrop ground row off the house line')
+    old_w = Hd * 1024 / 1536
+    if Wd > Hd: check(old_w < Wd, f'{name}: expected the old height-only fit to leave gaps here (test sanity)')
 village = open(os.path.join(ROOT, 'PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift')).read()
 tb = village[village.index('override func touchesBegan'):]
 check(tb.index('if let r = room, let pg = roomPlay') < tb.index('VillageControlsLayout.modeHitRadius'), 'room must take touches before the street mode button')
 check('r.zPosition = 500' in village or 'let r = SKNode(); r.zPosition = 500' in village, 'room must cover the street controls')
 smallest = min(ROOMS, key=lambda r: r[2])
-print(f'Village controls + room: {len(W)} window shapes — mode, exit, stars, title, room panel inside the safe area; nothing '
+print(f'Village controls + room + street backdrop: {len(W)} window shapes (+56 live-resize pairs for the backdrop) — mode, exit, stars, title, room panel inside the safe area; backdrop always covers and stays on the house line; nothing '
       f'on the room art or under the back button; smallest room {smallest[1]}×{smallest[2]} pt ({smallest[0]}), objects ≥ {min(r[3] for r in ROOMS)} pt')

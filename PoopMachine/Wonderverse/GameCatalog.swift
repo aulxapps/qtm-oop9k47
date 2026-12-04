@@ -69,7 +69,9 @@ enum GameCatalog {
     /// The three free games (Bubble Pop, ABC, Flush) are deliberately not replaced (pricing unchanged).
     static let replacedBy: [String: String] = [
         "traceLetters": "writingGarden", "counting": "numberIsland", "colorSort": "colourLab",
-        "colorsShapes": "shapeFactory", "animalSafari": "animalKingdom",
+        "colorsShapes": "shapeFactory",
+        // Animal Safari (LEARN) is NOT replaced by Enchanted Animal Kingdom: the approved tracker puts that in FUN,
+        // and a game is only ever replaced inside its own world. Animal Safari stays.
     ]
 
     /// What a child sees in a library (the developer switch shows everything, for testing).
@@ -127,25 +129,9 @@ enum GameCatalog {
     // MARK: Authoritative catalogue (owner list of 4 Dec 2026): 32 LEARN + 31 FUN = 63 new experiences, each fixed
     // to ONE world. They are in addition to the original 26 games, which stay until an approved replacement is ready.
     // Planned titles are never shown to children until playable, approved and asset-complete.
-    static let plannedLearn: [String] = [
-        "Magical Alphabet Village", "Phonics Express", "My First 500 Words", "Magic Writing Garden",
-        "Living Storybooks", "Number Adventure Island", "Little Supermarket", "Shape Engineering Factory",
-        "Pattern Railway", "Big and Small World", "Number Construction Site", "Puzzle Kingdom",
-        "Magical Colour Laboratory", "Little Weather Scientist", "Discover the Universe", "From Seed to Flower",
-        "Australian Wildlife Discovery", "Ocean Discovery Laboratory", "Feelings Village", "Little Animal Doctor",
-        "Potty Training Adventure", "Happy Healthy Habits", "Little Road Safety Town", "Little Recycling Centre",
-        "Memory Mansion", "Shadow Theatre", "Animal Orchestra", "Musical Rainbow", "Build a Robot",
-        "What Happens Next?", "Opposites Adventure", "Around the World",
-    ]
-    static let plannedFun: [String] = [
-        "Ultimate Car Wash", "The Wonder Machine", "Ocean Paradise", "Dinosaur Nursery", "Magical Train Journey",
-        "Little Bakery", "My Little Dragon", "Construction Paradise", "Magical Theme Park", "Ice Cream Factory",
-        "Animal Spa", "Bubble Universe", "Squishy Monster Land", "Snow Wonderland", "Surprise Egg Kingdom",
-        "Ultimate Poop Machine", "Miniature Airport", "Interactive Dollhouse", "Magical Beach", "Puppet Theatre",
-        "Animal Fashion Studio", "Robot Workshop", "Pirate Discovery Island", "Kinetic Sand Playground",
-        "Space Station", "Fantasy Castle", "Happy Little Farm", "Musical Water Park", "Enchanted Animal Kingdom",
-        "Interactive Toy Workshop", "Magical Paint Studio",
-    ]
+    // The stable-ID table lives in ApprovedCatalogue.swift; these title lists are derived from it.
+    static var plannedLearn: [String] { approvedLearn.map(\.title) }
+    static var plannedFun: [String] { approvedFun.map(\.title) }
 
     /// Every playable classic template must live in exactly one world, and no planned title in both.
     static func validate() {
@@ -155,6 +141,11 @@ enum GameCatalog {
         assert(Set(plannedLearn).isDisjoint(with: plannedFun), "A planned game is listed in both worlds")
         for e in all where plannedLearn.contains(e.title) || plannedFun.contains(e.title) {
             assert(plannedLearn.contains(e.title) == (e.world == .learn), "\(e.title) is in the wrong world")
+        }
+        assert(Set(approved.map(\.id)).count == 63, "The approved tracker must hold 63 unique stable ids")
+        for e in all {
+            guard case .premium = e.kind else { continue }
+            assert(approvedGame(id: e.id)?.title == e.title && approvedGame(id: e.id)?.world == e.world, "\(e.id) does not match the approved tracker")
         }
     }
 }

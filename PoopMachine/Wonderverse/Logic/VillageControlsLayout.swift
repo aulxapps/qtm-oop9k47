@@ -63,4 +63,15 @@ struct VillageControlsLayout {
         L.objectSize = min(min(W, H) * 0.3, L.panel.height * 0.42)
         return L
     }
+
+    /// Row of the street backdrop art (`village_bg`, 1024×1536) where the houses stand, measured from the top.
+    static let backdropGroundRow: CGFloat = 1044, backdropHeight: CGFloat = 1536
+
+    /// Street backdrop fit in SCREEN space: always covers the window, and its ground row always sits exactly on the
+    /// line the houses stand on (`groundScreenY`, y up from the window centre). Returns the scale and centre y.
+    static func backdropFit(width W: CGFloat, height H: CGFloat, groundScreenY g: CGFloat, textureSize t: CGSize) -> (scale: CGFloat, centreY: CGFloat) {
+        let gy = t.height * backdropGroundRow / backdropHeight
+        let s = max(W / t.width, (H / 2 - g) / gy, (g + H / 2) / (t.height - gy)) * 1.004
+        return (s, g + (gy - t.height / 2) * s)
+    }
 }

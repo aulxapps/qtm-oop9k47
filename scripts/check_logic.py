@@ -93,7 +93,7 @@ print(f"Libraries: child LEARN {len(lib['learn'])} / FUN {len(lib['fun'])} origi
       f"{len(dev['learn'])} / {len(dev['fun'])}; free games unchanged; {len(veh)} layered vehicles complete; covers ≥150 pt")
 
 import runpy
-for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py', 'scripts/check_village_layout.py'):
+for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py', 'scripts/check_village_layout.py', 'scripts/inventory.py', 'scripts/check_pose_pipeline.py'):
     if os.path.exists(os.path.join(ROOT, extra)): fails += runpy.run_path(os.path.join(ROOT, extra)).get('FAILS', [])
 
 if fails:

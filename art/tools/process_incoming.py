@@ -83,13 +83,46 @@ def expect(im, sizes, name):
         log(f'- ❌ `{name}` is {im.size[0]}×{im.size[1]}; expected ' + ' or '.join(f'{a}×{b}' for a, b in sizes) + ' — NOT integrated'); return False
     return True
 
+OBJ_HINTS = os.path.join(os.path.dirname(__file__), '..', 'specs', 'object_hints.json')
+
 def process_object(src, name, im):
     if not expect(im, [(1024, 1024)], name): return
     fg, a = key_out(np.asarray(im.convert('RGB')))
-    rgba, _ = trim(np.dstack([fg, (a * 255).astype(np.uint8)]))
+    full = np.dstack([fg, (a * 255).astype(np.uint8)])
+    pose = re.match(r'^(obj_.+)_(blink|open)$', name)
+    base_raw = pose and next((os.path.join(d, pose.group(1) + e) for d in (os.path.dirname(src), INCOMING) for e in ('.png', '.jpg')
+                              if os.path.exists(os.path.join(d, pose.group(1) + e))), None)
+    note = ''
+    if pose and base_raw:
+        # Poses are swapped in place in the game, so they are cut with the BASE image's box (same size, same
+        # position). A pose trimmed on its own would jump or resize when it is shown.
+        bfg, ba = key_out(np.asarray(Image.open(base_raw).convert('RGB')))
+        base_rgba, (x0, y0) = trim(np.dstack([bfg, (ba * 255).astype(np.uint8)]))
+        h, w = base_rgba.shape[:2]
+        rgba = full[y0:y0 + h, x0:x0 + w]
+        outside = full[..., 3].copy(); outside[y0:y0 + h, x0:x0 + w] = 0
+        spill = int((outside > 128).sum())
+        drift = float(np.abs((rgba[..., 3] > 128).astype(int) - (base_rgba[..., 3] > 128).astype(int)).mean())
+        note = f'; cut with the box of `{pose.group(1)}` ({w}×{h}), silhouette differs by {drift:.1%}'
+        if spill > 400: log(f'- ⚠️ `{name}`: {spill} px of the pose fall outside the base image\'s box and were cut off (the pose must stay inside the base outline)')
+        if drift > 0.12: log(f'- ⚠️ `{name}`: silhouette differs a lot from `{pose.group(1)}` ({drift:.0%}); the subject may have moved or been redrawn')
+    elif pose:
+        log(f'- ❌ `{name}`: base file `{pose.group(1)}.png` was not found next to it or in art/incoming; poses need their base image to be cut the same way'); return
+    else:
+        rgba, (x0, y0) = trim(full)
+        # optional mouth position sent in source pixels → unit anchor in the trimmed art (art/specs/object_hints.json)
+        word = name[4:]
+        hint = (json.load(open(OBJ_HINTS)) if os.path.exists(OBJ_HINTS) else {}).get(word, {})
+        if 'mouth_px' in hint:
+            os.makedirs(os.path.join(ART, 'Objects'), exist_ok=True)
+            ap = os.path.join(ART, 'Objects', 'object_anchors.json'); anchors = json.load(open(ap)) if os.path.exists(ap) else {}
+            mx, my = hint['mouth_px']; e = anchors.get(word, {})
+            e['mouth'] = [round((mx - x0) / rgba.shape[1], 3), round((my - y0) / rgba.shape[0], 3)]; e.setdefault('feedRadius', 0.4)
+            anchors[word] = e; json.dump(anchors, open(ap, 'w'), indent=1)
+            note = f'; mouth anchor {e["mouth"]} from source pixel ({mx}, {my})'
     size = save_png(rgba, os.path.join(ART, 'Objects', name + '.png'))
     cover = float((rgba[..., 3] > 128).mean())
-    log(f'- ✅ `{name}` → Art/Objects/{name}.png {size[0]}×{size[1]} RGBA (subject fills {cover:.0%} of its trimmed box)')
+    log(f'- ✅ `{name}` → Art/Objects/{name}.png {size[0]}×{size[1]} RGBA (subject fills {cover:.0%} of its box{note})')
 
 HINTS = os.path.join(os.path.dirname(__file__), '..', 'specs', 'vehicle_hints.json')
 

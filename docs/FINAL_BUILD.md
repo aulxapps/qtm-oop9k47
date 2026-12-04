@@ -33,6 +33,10 @@ xcodebuild test -project PoopMachine.xcodeproj -scheme PoopMachine \
 ```
 Screenshots are attached to each `.xcresult` and saved with `keepAlways`.
 
+`CatalogueByIDUITests` opens every built premium game and all 26 original games by stable ID, touches them, and
+checks each returns to its own library; it also checks children see no unfinished or planned tiles. The id lists are
+kept in sync with the catalogue by `python3 scripts/inventory.py` (see `docs/INVENTORY.md`).
+
 ## 2. Consolidated native review (single pass, the only review given to Prabhdeep)
 Run with the release catalogue (no `-devGames`). Then repeat once with `-devGames YES` for internal checks only.
 
