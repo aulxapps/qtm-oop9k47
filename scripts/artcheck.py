@@ -9,7 +9,7 @@ lum = lambda a: 0.2126 * a[..., 0] + 0.7152 * a[..., 1] + 0.0722 * a[..., 2]
 def rel(a):                                               # WCAG relative luminance of sRGB 0…255
     c = a / 255.0; c = np.where(c <= 0.03928, c / 12.92, ((c + 0.055) / 1.055) ** 2.4); return 0.2126 * c[..., 0] + 0.7152 * c[..., 1] + 0.0722 * c[..., 2]
 SIZES = {'cover': (1024, 1024), 'bg': (1024, 1536)}; MINT = np.array([0x8E, 0xD5, 0xA8])
-def run(batch, calm, complete_games=(), min_fill=0.7):
+def run(batch, calm, complete_games=(), min_fill=0.7, min_overlap=0.95):
     """Returns (FAILS, evidence line). calm: {scenery name: [((x0, y0, x1, y1), largest lightness spread)]}."""
     FAILS = []
     def check(c, m):
@@ -52,7 +52,7 @@ def run(batch, calm, complete_games=(), min_fill=0.7):
             rgb = np.asarray(im)[..., :3][al > 200].astype(int); check((np.abs(rgb - MINT).max(axis=1) < 10).mean() < 0.004, f'{name}: mint-coloured parts on the subject ({(np.abs(rgb - MINT).max(axis=1) < 10).mean():.1%})')
             # the cut-out must be the drawn subject, not a holed one: its outline is compared with the non-mint part of the source
             want = Image.fromarray((non[ys.min():ys.max() + 1, xs.min():xs.max() + 1] * 255).astype(np.uint8)).resize(im.size, Image.LANCZOS); wa = np.asarray(want) > 128; got = al > 128
-            iou = (wa & got).sum() / max(1, (wa | got).sum()); check(iou >= 0.95, f'{name}: cut-out differs from the drawn subject (overlap {iou:.0%})')
+            iou = (wa & got).sum() / max(1, (wa | got).sum()); check(iou >= min_overlap, f'{name}: cut-out differs from the drawn subject (overlap {iou:.0%})')
     core = [0, 0, 1024, 1536]
     for wname, (Wd, Hd, ins) in G.windows().items():
         k = max(Wd / 1024, Hd / 1536); vw, vh = Wd / k, Hd / k; core = [max(core[0], 512 - vw / 2), max(core[1], 768 - vh / 2), min(core[2], 512 + vw / 2), min(core[3], 768 + vh / 2)]

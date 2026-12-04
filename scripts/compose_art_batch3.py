@@ -76,7 +76,7 @@ def umbrella(img, cx, cy, r, tilt=0):
     shadow(img, layer.getchannel('A'), 6, 10, 10, 0.2); img.alpha_composite(layer)
 def kite(img, cx, cy, s):
     m, d = new_mask(img.size[0] // S, img.size[1] // S); pts = [(cx, cy + s * 1.2), (cx - 40, cy + s * 1.8), (cx + 30, cy + s * 2.4), (cx - 20, cy + s * 3.0)]
-    d.line([P(*p) for p in pts], fill=255, width=5 * S, joint='curve'); img.alpha_composite(solid(m, PAL['wood'], 0.9))
+    d.line([P(*p) for p in pts], fill=255, width=max(5, round(s / 20)) * S, joint='curve'); img.alpha_composite(solid(m, PAL['wood'], 1.0 if s > 120 else 0.9))
     for (px, py), c in zip(pts[1:], [PAL['coral'], PAL['turquoise'], PAL['golden']]): shape(img, c, lambda d: poly(d, [(px - 26, py - 12), (px, py), (px - 26, py + 12), (px + 26, py - 12), (px, py), (px + 26, py + 12)]), depth=3)
     shape(img, PAL['lavender'], lambda d: poly(d, [(cx, cy - s), (cx + s * 0.75, cy), (cx, cy + s * 1.2), (cx - s * 0.75, cy)]), shadow_at=(6, 10, 10, 0.2), depth=8)
     shape(img, PAL['golden'], lambda d: poly(d, [(cx, cy - s), (cx + s * 0.75, cy), (cx, cy)]), depth=5, shade=0.15); shape(img, PAL['peach'], lambda d: poly(d, [(cx, cy), (cx, cy + s * 1.2), (cx - s * 0.75, cy)]), depth=5, shade=0.15)

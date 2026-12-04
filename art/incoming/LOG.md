@@ -288,3 +288,56 @@
 
 **obj_monkey.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 890,916 bytes, sha256 `7fdb18eebf8554eb9f31ff4e644c35cb68f75e42b82af84032696dc5a87683d7`
 - ✅ `obj_monkey` → Art/Objects/obj_monkey.png 860×900 RGBA (subject fills 64% of its box)
+
+**numcon_block.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 39,179 bytes, sha256 `989a79f5922eb3fa6328d893f7aea14ebabb403c56052c5377141c52abde9cff`
+- ✅ `numcon_block` → Art/Sprites/numcon_block.png 811×811 RGBA (subject fills 96% of its box)
+
+**numcon_digger.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,198 bytes, sha256 `1821e5ea6140b3f1344382b115a57f11f91a814ff6d01e53a4b3f682bdb52459`
+- ✅ `numcon_digger` → Art/Sprites/numcon_digger.png 734×436 RGBA (subject fills 46% of its box)
+
+**obj_kite.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,151 bytes, sha256 `0d42c46068a7b52a872c2be8ee98921e3398a958ad2d9f1ebb28956be49449ed`
+- ✅ `obj_kite` → Art/Objects/obj_kite.png 295×772 RGBA (subject fills 27% of its box)
+
+**obj_mittens.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 72,674 bytes, sha256 `ca070af87f3859e8decba9577935dfb833e93e861d8d1eb1d9e0049a6c869c75`
+- ✅ `obj_mittens` → Art/Objects/obj_mittens.png 695×661 RGBA (subject fills 69% of its box)
+
+**obj_sunhat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 78,525 bytes, sha256 `bc7b19e70d7483b529432b9edee856ec51ce2ee68641a154f22759691cbf850c`
+- ✅ `obj_sunhat` → Art/Objects/obj_sunhat.png 871×601 RGBA (subject fills 66% of its box)
+
+**obj_umbrella.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,546 bytes, sha256 `e1c6ff179db7d03eacdf556fbc0835ee3ff98fda20986bae1e94b6cc2e693dc4`
+- ✅ `obj_umbrella` → Art/Objects/obj_umbrella.png 793×900 RGBA (subject fills 34% of its box)
+
+**recycling_bottles.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 69,067 bytes, sha256 `9090efb0f157184843c33c68743afadf805be6cb61b0c5a78eeb432eda58dd13`
+- ✅ `recycling_bottles` → Art/Sprites/recycling_bottles.png 610×827 RGBA (subject fills 77% of its box)
+
+**recycling_food.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 72,250 bytes, sha256 `b862788ed6b659f68f9e1e9818fbfcef14072c572627d073ed2bad58b3d5b9f3`
+- ✅ `recycling_food` → Art/Sprites/recycling_food.png 609×825 RGBA (subject fills 42% of its box)
+
+**recycling_paper.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,363 bytes, sha256 `f2ec53ec43347abe1cc570df2a6d098ed87bed50108a7bcb5f46575db9105fda`
+- ✅ `recycling_paper` → Art/Sprites/recycling_paper.png 610×827 RGBA (subject fills 77% of its box)
+
+**weather_rainy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 131,876 bytes, sha256 `4a7ac1a2a9726a2738b5fc32f9108eaa3ce7a466fbb4c5be29e2292a692b92e5`
+- ✅ `weather_rainy` → Art/Sprites/weather_rainy.png 900×900 RGBA (subject fills 97% of its box)
+
+**weather_snowy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 87,839 bytes, sha256 `ea4d1e149a1bd51d8424453b21fddbc96cbe621f900ffa2fa57818c60d8f4585`
+- ✅ `weather_snowy` → Art/Sprites/weather_snowy.png 900×900 RGBA (subject fills 97% of its box)
+
+**weather_sunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 139,344 bytes, sha256 `0cc1c0081fb12d44befbd8dba217e1dd295294fcc1bb1c1d5995f1010a2b0f04`
+- ✅ `weather_sunny` → Art/Sprites/weather_sunny.png 900×900 RGBA (subject fills 97% of its box)
+
+**weather_windy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 131,215 bytes, sha256 `b8f8233f8e900df00a36d16cab6f921fa9936e99df5972baa89608ce2fb5a9cf`
+- ✅ `weather_windy` → Art/Sprites/weather_windy.png 900×900 RGBA (subject fills 97% of its box)
+
+**numcon_digger.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,198 bytes, sha256 `1821e5ea6140b3f1344382b115a57f11f91a814ff6d01e53a4b3f682bdb52459`
+- ✅ `numcon_digger` → Art/Sprites/numcon_digger.png 734×436 RGBA (subject fills 46% of its box)
+
+**obj_umbrella.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,770 bytes, sha256 `a694e3b2bdfc083556f7bb56a259b2c46257e29ae5e9f40b8de0db665a11ded9`
+- ✅ `obj_umbrella` → Art/Objects/obj_umbrella.png 731×833 RGBA (subject fills 34% of its box)
+
+**obj_kite.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,435 bytes, sha256 `64c442db02dbb58c7e70e25853cb811949e6e279aff2c8309ccb942bca57fb19`
+- ✅ `obj_kite` → Art/Objects/obj_kite.png 295×773 RGBA (subject fills 28% of its box)
+
+**recycling_food.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 74,969 bytes, sha256 `a05b850c66fd353771fa26e2cbb33c2de0fb02f2364262f865601261396f4110`
+- ✅ `recycling_food` → Art/Sprites/recycling_food.png 610×827 RGBA (subject fills 77% of its box)
+
+- ℹ️ **Artwork batch 5** (2026-12-05): `numcon_digger`, `numcon_block`, `weather_sunny/rainy/snowy/windy`, `obj_sunhat`, `obj_umbrella`, `obj_mittens`, `obj_kite`, `recycling_paper/bottles/food` were **drawn locally** by `scripts/compose_art_batch5.py`. **Not owner-approved**: `pendingApproval`, games stay developer-only. Number Construction Site and Little Weather Scientist now have every listed file as a candidate. `art/review/batch5/PROVENANCE.md`.

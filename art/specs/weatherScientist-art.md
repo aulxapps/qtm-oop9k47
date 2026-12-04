@@ -16,3 +16,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 Cards, buttons, progress dots and the hint glow are drawn by the app.
 
 **Batch 3 candidates (5 Dec 2026):** `cover_weatherScientist` and `weather_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch3/`). **Still missing:** `weather_sunny`, `weather_rainy`, `weather_snowy`, `weather_windy`, `obj_sunhat`, `obj_umbrella`, `obj_mittens`, `obj_kite` (round pictures; no characters needed).
+
+**Batch 5 candidates (5 Dec 2026):** the four weather pictures and `obj_sunhat`, `obj_umbrella`, `obj_mittens`, `obj_kite` added. File gap: none. Approval gap: all ten files.

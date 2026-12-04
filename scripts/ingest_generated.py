@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Safe intake of ONE generated character picture supplied by the owner (art/specs/character-gaps.md):
+    python3 scripts/ingest_generated.py <received file> <target name, e.g. obj_penguin> <game id for the pending list>
+    python3 scripts/ingest_generated.py --inspect <received file>      (look only, change nothing)
+It refuses the file, changing nothing, unless it is a square picture of at least 1024 px on a plain mint backdrop
+(#8ED5A8, a small drift is allowed) with one subject of sensible size and no near-black subject areas.
+Accepted files are kept untouched in art/review/batch4/source/, normalised (1024×1024, exact mint, 40 px clear
+margin), cut out by art/tools/process_incoming.py, listed under pendingApproval (developer-only) and re-checked."""
+import os, sys, json, shutil, subprocess, runpy, io, contextlib
+import numpy as np
+from PIL import Image
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = os.path.join(ROOT, 'art/review/batch4'); MINT = np.array([0x8E, 0xD5, 0xA8], np.float32)
+
+def inspect(path):
+    """Returns (problems, facts) without changing anything."""
+    im = Image.open(path); w, h = im.size; a = np.asarray(im.convert('RGB').resize((512, 512), Image.LANCZOS)).astype(np.float32); bad = []
+    if w != h: bad.append(f'not square ({w}×{h})')
+    if min(w, h) < 1024: bad.append(f'smaller than 1024 px ({w}×{h})')
+    edge = np.concatenate([a[:6].reshape(-1, 3), a[-6:].reshape(-1, 3), a[:, :6].reshape(-1, 3), a[:, -6:].reshape(-1, 3)]); bg = np.median(edge, axis=0)
+    if np.abs(bg - MINT).max() > 40: bad.append(f'backdrop is {bg.round().astype(int).tolist()}, not mint [142, 213, 168]')
+    if np.abs(edge - bg).max(axis=1).mean() > 10: bad.append('backdrop is not plain at the edges (texture, gradient, or the subject touches the edge)')
+    subj = np.abs(a - bg).max(axis=2) >= 26; fill = float(subj.mean())
+    if not 0.15 <= fill <= 0.80: bad.append(f'subject covers {fill:.0%} of the picture (expected 15–80%)')
+    lum = 0.2126 * a[..., 0] + 0.7152 * a[..., 1] + 0.0722 * a[..., 2]; dark = float((lum[subj] < 45).mean()) if subj.any() else 0.0
+    if dark > 0.06: bad.append(f'{dark:.0%} of the subject is near-black (the style has no black)')
+    return bad, dict(size=f'{w}×{h}', backdrop=bg.round().astype(int).tolist(), subject=f'{fill:.0%}', near_black=f'{dark:.1%}')
+
+if __name__ == '__main__':
+    if sys.argv[1] == '--inspect':
+        bad, facts = inspect(sys.argv[2]); print(os.path.basename(sys.argv[2]), facts, 'WOULD BE REFUSED: ' + '; '.join(bad) if bad else 'would be accepted'); sys.exit(1 if bad else 0)
+    src, name, game = sys.argv[1:4]
+    manifest = json.load(open(os.path.join(ROOT, 'art/manifest.json')))['games']
+    assert name.startswith('obj_') and name.replace('_', '').isalnum(), 'target name must be obj_<word>'
+    assert game in manifest and name in [x[0] for x in manifest[game]['assets']], f'{name} is not on the art list of {game}'
+    bad, facts = inspect(src); print('inspected', os.path.basename(src), facts)
+    if bad:
+        print('REFUSED, nothing changed:'); [print(' -', b) for b in bad]; sys.exit(1)
+    shutil.copy(src, os.path.join(B, 'source', name + '.png')); fj = os.path.join(B, 'files.json'); files = json.load(open(fj)); files[name] = game; json.dump(files, open(fj, 'w'), indent=1)
+    run = lambda *c: subprocess.run([sys.executable, *c], cwd=ROOT, check=True)
+    run('scripts/compose_art_batch4.py'); shutil.copy(os.path.join(B, name + '.png'), os.path.join(ROOT, 'art/incoming', name + '.png'))
+    run('art/tools/process_incoming.py', os.path.join('art/incoming', name + '.png')); run('scripts/art_record.py', 'batch4')
+    for chk in ('check_art_batch4.py', 'check_art_isolation.py'):
+        with contextlib.redirect_stdout(io.StringIO()): fails = runpy.run_path(os.path.join(ROOT, 'scripts', chk))['FAILS']
+        print(chk, 'failures:', fails or 'none')
+    print(f'accepted {name} as a pending candidate for {game}; now run: python3 scripts/check_logic.py && python3 art/tools/check_assets.py')

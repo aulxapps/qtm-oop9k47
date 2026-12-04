@@ -3070,7 +3070,9 @@
    ],
    "pendingApproval": [
     "cover_numberConstruction",
-    "numcon_bg"
+    "numcon_bg",
+    "numcon_digger",
+    "numcon_block"
    ]
   },
   "puzzleKingdom": {
@@ -3154,7 +3156,15 @@
    ],
    "pendingApproval": [
     "cover_weatherScientist",
-    "weather_bg"
+    "weather_bg",
+    "weather_sunny",
+    "weather_rainy",
+    "weather_snowy",
+    "weather_windy",
+    "obj_sunhat",
+    "obj_umbrella",
+    "obj_mittens",
+    "obj_kite"
    ]
   },
   "discoverUniverse": {
@@ -3814,7 +3824,10 @@
    ],
    "pendingApproval": [
     "cover_recyclingCentre",
-    "recycling_bg"
+    "recycling_bg",
+    "recycling_paper",
+    "recycling_bottles",
+    "recycling_food"
    ]
   },
   "memoryMansion": {

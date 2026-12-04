@@ -24,3 +24,21 @@ These pictures need the painted toy style of the approved `obj_apple` / `obj_all
 | `universe_astronaut` | `discoverUniverse` |
 
 Question games skipped by the local artwork batches because their rounds need one of these: `discoverUniverse` (astronaut), `seedToFlower` (bee), `wildlifeDiscovery`, `oceanLab` (duck), `feelingsVillage`, `roadSafetyTown`, `whatHappensNext`, `oppositesAdventure` (animals or children in most pictures).
+
+## Next two to supply: exact briefs
+
+Both files: **PNG, square, 1024×1024 or larger** (larger is resized), RGB, one image per file. Backdrop: **flat mint #8ED5A8 (RGB 142, 213, 168) edge to edge**, no gradient, texture, floor or shadow on it; a small colour drift is corrected at intake. One subject only, centred, filling about 75–80% of the frame, with **at least 40 px of clear mint on every side** (nothing touching or cropped by the edge). No mint or green on the subject. No text, letters, numbers, logos or watermark. No black, dark grey, dark blue or dark brown anywhere. Style: the approved toy look of `obj_apple` / `obj_alligator` and the pending teddy, bunny and duck: soft 3D plush render, warm light, rounded forms, big glossy brown eyes with one highlight, pink cheeks, gentle open smile.
+
+| Target filename | Subject and pose | Colours |
+|---|---|---|
+| `obj_penguin.png` | A friendly toy penguin **standing upright, facing us**, little wings slightly out, feet visible. | Soft lavender-blue back and head, white-cream tummy and face, golden-orange beak and feet. **No black.** |
+| `obj_whale.png` | A friendly toy whale, **side view facing left, body level, tail up at the right**, one small flipper; a little heart-shaped or two-drop spout is fine if it touches the head (loose pieces are dropped by the cut-out). No water, waves or bubbles. | Soft sky-blue body, cream tummy, pink cheeks. |
+
+Intake (changes nothing if the file is unsuitable):
+
+```
+python3 scripts/ingest_generated.py --inspect <file>                       # look only
+python3 scripts/ingest_generated.py <file> obj_penguin aroundTheWorld      # accept as a pending candidate
+python3 scripts/ingest_generated.py <file> obj_whale aroundTheWorld
+python3 scripts/check_logic.py && python3 art/tools/check_assets.py        # full local regression
+```

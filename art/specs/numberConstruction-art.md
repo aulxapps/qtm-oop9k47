@@ -12,3 +12,5 @@ app draws the numbers and their dots.
 | `numcon_block.png` | 512×512 on mint | One building block, front view, square with soft corners, golden yellow, plain (no letter, number or dots). Up to six are shown in a row, touching, so the sides must be straight. |
 
 **Batch 3 candidates (5 Dec 2026):** `cover_numberConstruction` and `numcon_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch3/`). **Still missing:** `numcon_digger`, `numcon_block` (props shown in the rounds; drawable, not yet done).
+
+**Batch 5 candidates (5 Dec 2026):** `numcon_digger`, `numcon_block` added. File gap: none. Approval gap: all four files.

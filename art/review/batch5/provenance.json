@@ -1,0 +1,111 @@
+{
+ "batch": "batch5",
+ "script": "scripts/compose_art_batch5.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "numcon_digger": {
+   "game": "numberConstruction",
+   "source_sha256": "1821e5ea6140b3f1344382b115a57f11f91a814ff6d01e53a4b3f682bdb52459",
+   "bundled": "PoopMachine/Art/Sprites/numcon_digger.png",
+   "bundled_sha256": "2a1c9b54f8cf0d815ebdf929ea62fe3220ff31b01d8c628890b5f30fbdf74d01",
+   "bundled_bytes": 68144,
+   "made_from": "drawn entirely in the script on flat mint (the digger of the batch 3 cover)"
+  },
+  "numcon_block": {
+   "game": "numberConstruction",
+   "source_sha256": "989a79f5922eb3fa6328d893f7aea14ebabb403c56052c5377141c52abde9cff",
+   "bundled": "PoopMachine/Art/Sprites/numcon_block.png",
+   "bundled_sha256": "dd72a8306612dd40e0003081963453bdd3d27ee76f8bf66abea805c79265bc1a",
+   "bundled_bytes": 40723,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "weather_sunny": {
+   "game": "weatherScientist",
+   "source_sha256": "0cc1c0081fb12d44befbd8dba217e1dd295294fcc1bb1c1d5995f1010a2b0f04",
+   "bundled": "PoopMachine/Art/Sprites/weather_sunny.png",
+   "bundled_sha256": "1164a6e6975623de79e561344a00b0454f4d05871c6b0a99c6375d5a50f2c210",
+   "bundled_bytes": 171369,
+   "made_from": "drawn entirely in the script as a framed picture on flat mint"
+  },
+  "weather_rainy": {
+   "game": "weatherScientist",
+   "source_sha256": "4a7ac1a2a9726a2738b5fc32f9108eaa3ce7a466fbb4c5be29e2292a692b92e5",
+   "bundled": "PoopMachine/Art/Sprites/weather_rainy.png",
+   "bundled_sha256": "1f450955a2489b1d6493f02adb944e9f2f17c80f8072ccc68cda237eb36043e8",
+   "bundled_bytes": 162801,
+   "made_from": "drawn entirely in the script as a framed picture on flat mint"
+  },
+  "weather_snowy": {
+   "game": "weatherScientist",
+   "source_sha256": "ea4d1e149a1bd51d8424453b21fddbc96cbe621f900ffa2fa57818c60d8f4585",
+   "bundled": "PoopMachine/Art/Sprites/weather_snowy.png",
+   "bundled_sha256": "fdc0ed9c32df50a5287192aab9fa95e31f57c4790564ec7d90970d64a4c2b6e8",
+   "bundled_bytes": 103964,
+   "made_from": "drawn entirely in the script as a framed picture on flat mint"
+  },
+  "weather_windy": {
+   "game": "weatherScientist",
+   "source_sha256": "b8f8233f8e900df00a36d16cab6f921fa9936e99df5972baa89608ce2fb5a9cf",
+   "bundled": "PoopMachine/Art/Sprites/weather_windy.png",
+   "bundled_sha256": "d34a8495c8b2b07029d302365f4b3a5b1cd57059605d284a3a726e485f36c522",
+   "bundled_bytes": 163245,
+   "made_from": "drawn entirely in the script as a framed picture on flat mint"
+  },
+  "obj_sunhat": {
+   "game": "weatherScientist",
+   "source_sha256": "bc7b19e70d7483b529432b9edee856ec51ce2ee68641a154f22759691cbf850c",
+   "bundled": "PoopMachine/Art/Objects/obj_sunhat.png",
+   "bundled_sha256": "7394298d688b23e7b1b69943047423cb080f8c3a7b12416d72c44b35a82b40f8",
+   "bundled_bytes": 82636,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "obj_umbrella": {
+   "game": "weatherScientist",
+   "source_sha256": "a694e3b2bdfc083556f7bb56a259b2c46257e29ae5e9f40b8de0db665a11ded9",
+   "bundled": "PoopMachine/Art/Objects/obj_umbrella.png",
+   "bundled_sha256": "5f6f7765ea1599c4a70f26300f507428dce7f3d83139f1429cebd78090f884c8",
+   "bundled_bytes": 73625,
+   "made_from": "drawn entirely in the script on flat mint (the umbrella of the batch 3 cover)"
+  },
+  "obj_mittens": {
+   "game": "weatherScientist",
+   "source_sha256": "ca070af87f3859e8decba9577935dfb833e93e861d8d1eb1d9e0049a6c869c75",
+   "bundled": "PoopMachine/Art/Objects/obj_mittens.png",
+   "bundled_sha256": "06798e69bfea86f1c04832f55e74801a1bce350681a179b7117ad8f5f2024d67",
+   "bundled_bytes": 77797,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "obj_kite": {
+   "game": "weatherScientist",
+   "source_sha256": "64c442db02dbb58c7e70e25853cb811949e6e279aff2c8309ccb942bca57fb19",
+   "bundled": "PoopMachine/Art/Objects/obj_kite.png",
+   "bundled_sha256": "f03284942b0c814a9a6e998910b2b28918b1e46925780d8dfdfaa618ceaaf27b",
+   "bundled_bytes": 17681,
+   "made_from": "drawn entirely in the script on flat mint (the kite of the batch 3 cover)"
+  },
+  "recycling_paper": {
+   "game": "recyclingCentre",
+   "source_sha256": "f2ec53ec43347abe1cc570df2a6d098ed87bed50108a7bcb5f46575db9105fda",
+   "bundled": "PoopMachine/Art/Sprites/recycling_paper.png",
+   "bundled_sha256": "1d4aeb325e23663cf2ec3993e6c58f892d452475e2a52ab133c6631990a00bfa",
+   "bundled_bytes": 63933,
+   "made_from": "drawn entirely in the script on flat mint (a bin of the batch 3 cover)"
+  },
+  "recycling_bottles": {
+   "game": "recyclingCentre",
+   "source_sha256": "9090efb0f157184843c33c68743afadf805be6cb61b0c5a78eeb432eda58dd13",
+   "bundled": "PoopMachine/Art/Sprites/recycling_bottles.png",
+   "bundled_sha256": "3e39cd1e31df9ef707cbddf65f9933107464151a5ccb941b09a28dd98f2aed12",
+   "bundled_bytes": 71905,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "recycling_food": {
+   "game": "recyclingCentre",
+   "source_sha256": "a05b850c66fd353771fa26e2cbb33c2de0fb02f2364262f865601261396f4110",
+   "bundled": "PoopMachine/Art/Sprites/recycling_food.png",
+   "bundled_sha256": "868d3c67b9f8afe518a15b8daee0024475bc389a5244754f39647bf90a0c731a",
+   "bundled_bytes": 91624,
+   "made_from": "drawn entirely in the script on flat mint"
+  }
+ }
+}
