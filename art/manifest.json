@@ -3045,23 +3045,53 @@
   },
   "numberConstruction": {
    "world": "learn",
-   "status": "planned",
    "title": "Number Construction Site",
    "assets": [
     [
      "cover_numberConstruction",
      "cover"
+    ],
+    [
+     "numcon_bg",
+     "background"
+    ],
+    [
+     "numcon_digger",
+     "sprite"
+    ],
+    [
+     "numcon_block",
+     "sprite"
     ]
    ]
   },
   "puzzleKingdom": {
    "world": "learn",
-   "status": "planned",
    "title": "Puzzle Kingdom",
    "assets": [
     [
      "cover_puzzleKingdom",
      "cover"
+    ],
+    [
+     "puzzle_bg",
+     "background"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_ant",
+     "object"
+    ],
+    [
+     "obj_aeroplane",
+     "object"
+    ],
+    [
+     "obj_alligator",
+     "object"
     ]
    ]
   },
@@ -3431,23 +3461,121 @@
   },
   "constructionParadise": {
    "world": "fun",
-   "status": "planned",
    "title": "Construction Paradise",
    "assets": [
     [
      "cover_constructionParadise",
      "cover"
+    ],
+    [
+     "construction_bg",
+     "background"
+    ],
+    [
+     "construction_house",
+     "sprite"
+    ],
+    [
+     "construction_tower",
+     "sprite"
+    ],
+    [
+     "construction_bridge",
+     "sprite"
+    ],
+    [
+     "construction_crane",
+     "sprite"
+    ],
+    [
+     "construction_brush",
+     "sprite"
+    ],
+    [
+     "construction_digger",
+     "sprite"
+    ],
+    [
+     "construction_hammer",
+     "sprite"
+    ],
+    [
+     "obj_brick",
+     "sprite"
+    ],
+    [
+     "obj_plank",
+     "sprite"
+    ],
+    [
+     "obj_window",
+     "sprite"
+    ],
+    [
+     "obj_roof",
+     "sprite"
+    ],
+    [
+     "obj_door",
+     "sprite"
+    ],
+    [
+     "obj_block",
+     "sprite"
+    ],
+    [
+     "obj_flag",
+     "sprite"
+    ],
+    [
+     "obj_rope",
+     "sprite"
     ]
    ]
   },
   "themePark": {
    "world": "fun",
-   "status": "planned",
    "title": "Magical Theme Park",
    "assets": [
     [
      "cover_themePark",
      "cover"
+    ],
+    [
+     "themepark_bg",
+     "background"
+    ],
+    [
+     "themepark_carousel",
+     "sprite"
+    ],
+    [
+     "themepark_train",
+     "sprite"
+    ],
+    [
+     "themepark_slide",
+     "sprite"
+    ],
+    [
+     "themepark_go",
+     "sprite"
+    ],
+    [
+     "obj_teddy",
+     "sprite"
+    ],
+    [
+     "obj_bunny",
+     "sprite"
+    ],
+    [
+     "obj_duck",
+     "sprite"
+    ],
+    [
+     "obj_balloon",
+     "sprite"
     ]
    ]
   },

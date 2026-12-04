@@ -47,6 +47,35 @@ class GameUITestCase: XCTestCase {
         XCTAssertEqual(app.state, .runningForeground)
     }
 
+    /// Where a StepsGameScene keeps its tray (same arithmetic as StepsLayout, with the usual insets): `count` things
+    /// centred in the tray; the big button is `trayPoints(1)[0]`.
+    func trayPoints(_ count: Int) -> [XCUICoordinate] {
+        let f = app.windows.firstMatch.frame, W = f.width, H = f.height, portrait = H > W
+        let top: CGFloat = portrait ? (H >= 800 ? 59 : 20) : 0, bottom: CGFloat = portrait ? (H >= 800 ? 34 : 0) : 21, side: CGFloat = portrait || W > 1000 ? 0 : 59
+        let bodyTop = top + 10 + 72 + 10, bodyBottom = H - bottom - 12, bodyW = W - 2 * side - 20, trayH = min((bodyBottom - bodyTop) * 0.36, 150)
+        let cell = bodyW / 3, item = min(cell * 0.82, trayH * 0.86, 120), pitch = min(cell, item * 1.5)
+        return (0..<count).map { k in
+            app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: W / 2 + (CGFloat(k) - CGFloat(count - 1) / 2) * pitch, dy: bodyBottom - trayH / 2))
+        }
+    }
+
+    /// Plays one round of a steps game. Each number is a step: positive = that many things to bring (the first is
+    /// carried up to the stage, the rest are tapped), negative = that many presses of the big button.
+    func playSteps(_ steps: [Int]) {
+        for (n, s) in steps.enumerated() {
+            if s > 0 {
+                let pts = trayPoints(s)
+                pts[0].press(forDuration: 0.12, thenDragTo: at(0.5, 0.35)); sleep(1)
+                for p in pts.dropFirst() { p.tap(); sleep(1) }
+            } else {
+                for _ in 0..<(-s + 1) { trayPoints(1)[0].tap(); sleep(1) }           // one extra press: must be ignored
+            }
+            snap("step-\(n + 1)-done")
+        }
+        sleep(4)                                                                    // finished round is enjoyed, next plan begins
+        snap("next-round"); XCTAssertEqual(app.state, .runningForeground)
+    }
+
     /// Home button and back, rotation, then the back button: must land in the game's own library.
     func interruptRotateAndReturn() {
         XCUIDevice.shared.press(.home); sleep(2); app.activate()

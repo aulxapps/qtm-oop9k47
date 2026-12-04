@@ -212,3 +212,199 @@ class ChoiceGameScene: PlaygroundScene {
         if let k = (0..<choiceCount).first(where: { "Choose \(choiceName($0))" == name }) { choose(k) }
     }
 }
+
+/// Base scene for "make it / care for it" games (StepsGame): the stage shows what is being made, the tray holds the
+/// things to carry (tap them or carry them up) or one big button to press. Subclasses supply the plans, the words
+/// and how the stage looks after each step.
+class StepsGameScene: PlaygroundScene {
+    // What a subclass provides
+    var plans: [[MakeStep]] { [] }
+    var standIns: [String: String] { [:] }
+    var tripsKey: String { "" }
+    var backdropArt: String { "" }
+    var skyTop: UIColor { UIColor(red: 0.93, green: 0.92, blue: 1, alpha: 1) }
+    var skyBottom: UIColor { UIColor(red: 0.90, green: 0.97, blue: 0.93, alpha: 1) }
+    var welcomeLine: String { "" }
+    var doneLine: String { "All done!" }
+    /// What is said when a step begins.
+    func line(for step: MakeStep) -> String { "" }
+    /// The picture on the big button for a press step.
+    func actionIcon(for step: MakeStep, side: CGFloat) -> SKNode { PlayArt.symbol("hand.tap.fill", side: side) }
+    /// One picture per plan for the default stage (art name, development stand-in).
+    var heroArt: [(art: String, standIn: String)] { [] }
+    /// Draws the stage for the game's present state (called after every change). By default: this plan's picture
+    /// with everything carried so far laid out in front of it.
+    func buildHero(_ node: SKNode, in rect: CGRect) {
+        guard !heroArt.isEmpty else { return }
+        let a = heroArt[game.round % heroArt.count], side = min(rect.height * 0.9, rect.width * 0.7, 420)
+        let main = PlayArt.sprite(a.art, standIn: a.standIn, side: side); main.position = CGPoint(x: rect.midX, y: rect.midY); main.name = "main"; node.addChild(main)
+        layOutPlaced(in: node, rect: rect, side: min(side * 0.32, SL.itemSize * 0.8))
+    }
+    /// Extra effect when something arrives on the stage or the button is pressed. By default a press makes the
+    /// stage picture wobble (not under Reduce Motion).
+    func reacted(to step: MakeStep, item: String?) {
+        guard item == nil, !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }
+        main.run(.sequence([.rotate(toAngle: 0.07, duration: 0.09), .rotate(toAngle: -0.07, duration: 0.16), .rotate(toAngle: 0, duration: 0.09)]))
+    }
+
+    private(set) var game = StepsGame(plans: [[.tap("wait", 1)]])
+    private(set) var SL = StepsLayout()
+    let heroNode = SKNode()
+    private let items = HomingItems()
+    private let actionNode = SKNode(), dots = SKNode()
+    private var heroTarget: PlayTarget!
+    private var lastLine: TimeInterval = -9
+    private var prefix = ""
+
+    /// Lays the things carried so far along the bottom of `rect` (a simple, readable default for the stage).
+    func layOutPlaced(in node: SKNode, rect: CGRect, side: CGFloat) {
+        let things = game.placed; guard !things.isEmpty else { return }
+        let perRow = max(1, Int(rect.width / (side * 1.05))), rows = (things.count + perRow - 1) / perRow
+        for (k, w) in things.enumerated() {
+            let r = k / perRow, inRow = min(perRow, things.count - r * perRow)
+            let pic = PlayArt.picture(w, standIn: standIns[w] ?? "🎁", side: side)
+            pic.position = CGPoint(x: rect.midX + (CGFloat(k % perRow) - CGFloat(inRow - 1) / 2) * side * 1.05, y: rect.minY + side * 0.55 + CGFloat(rows - 1 - r) * side * 0.9)
+            pic.zPosition = 2; node.addChild(pic)
+        }
+    }
+    func say(_ line: String) { Phonics.shared.say(line); lastLine = t }
+    private var roundsSaved: Int { tripsKey.isEmpty ? 0 : UserDefaults.standard.integer(forKey: tripsKey) }
+    var heroCentre: CGPoint { CGPoint(x: SL.hero.midX, y: SL.hero.midY) }
+
+    override func setUp() {
+        backdrop(backdropArt, top: skyTop, bottom: skyBottom)
+        playground.speaksWords = false; playground.respawnFood = false
+        physicsWorld.gravity = .zero
+        game = StepsGame(plans: plans)
+        SL = StepsLayout.compute(width: size.width, height: size.height,
+                                 insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing))
+        heroNode.zPosition = 4; addChild(heroNode)
+        heroTarget = PlayTarget(rect: SL.hero, capacity: 6) { $0.tags.contains("item") }
+        playground.addTarget(heroTarget)
+        actionNode.position = SL.action; actionNode.zPosition = 60; addChild(actionNode)
+        dots.position = SL.frame.progress; dots.setScale(SL.frame.progressScale); dots.zPosition = 60; addChild(dots)
+        prefix = welcomeLine
+        showStep()
+    }
+
+    private func redraw() {
+        heroNode.removeAllChildren(); buildHero(heroNode, in: SL.hero)
+        PlayArt.dots(into: dots, count: game.plan.count, current: game.finished ? game.plan.count : game.step, star: roundsSaved > 0)
+    }
+
+    /// Brings the tray in line with the current step and says what to do.
+    private func showStep() {
+        items.clear(in: playground); heroTarget?.clear()
+        actionNode.removeAllActions(); actionNode.removeAllChildren(); actionNode.setScale(1)
+        redraw()
+        guard let step = game.current else { return }
+        switch step.kind {
+        case .carry(let things):
+            for (k, w) in things.enumerated() { items.put(w, standIn: standIns[w] ?? "🎁", size: SL.itemSize * 0.9, tag: "item", at: SL.places(things.count)[k], in: playground) }
+        case .tap:
+            actionNode.addChild(PlayArt.disc(radius: SL.actionRadius, icon: actionIcon(for: step, side: SL.actionRadius * 1.2)))
+            if !CalmMotion.enabled { actionNode.run(.repeatForever(.sequence([.scale(to: 1.08, duration: 0.55), .scale(to: 1, duration: 0.55)]))) }
+        }
+        let l = line(for: step); say(prefix.isEmpty ? l : prefix + " " + l); prefix = ""
+    }
+
+    private func after(_ r: StepsGame.Result, step: MakeStep, item: String?) {
+        switch r {
+        case .more: redraw()
+        case .stepDone: Sfx.chime(79 + game.step * 2); showStep()
+        case .allDone:
+            items.clear(in: playground); actionNode.removeAllActions(); actionNode.removeAllChildren(); redraw()
+            Sfx.chime(91); Burst.emit(.stars, at: heroCentre, in: self, count: 14)
+            say(doneLine)
+        case .ignored: return
+        }
+        reacted(to: step, item: item)
+    }
+
+    /// Something was tapped in the tray or carried onto the stage: the same rule either way.
+    private func give(_ o: PlayObject) {
+        guard let step = game.current else { return }
+        let word = o.word, from = o.position, r = game.carry(word, at: t)
+        guard r != .ignored else { return }
+        items.take(o, from: playground); Sfx.pop()
+        let pic = PlayArt.picture(word, standIn: standIns[word] ?? "🎁", side: SL.itemSize * 0.9); pic.position = from; pic.zPosition = 20; addChild(pic)
+        let go: SKAction = CalmMotion.enabled ? .fadeOut(withDuration: 0.2) : .group([.move(to: heroCentre, duration: 0.22), .fadeOut(withDuration: 0.22)])
+        pic.run(.sequence([go, .removeFromParent()]))
+        if r == .more, t - lastLine > 0.8 { say(word) }
+        after(r, step: step, item: word)
+    }
+
+    private func press() {
+        guard let step = game.current else { return }
+        let r = game.tap(at: t)
+        guard r != .ignored else { return }                            // still reacting to the last press
+        Sfx.boing(); Burst.emit(.sparkles, at: heroCentre, in: self, count: 6)
+        after(r, step: step, item: nil)
+    }
+
+    override func playgroundTapped(_ o: PlayObject) { give(o) }
+    override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) { target.clear(); if target === heroTarget { give(o) } }
+
+    override func handleTap(at p: CGPoint) -> Bool {
+        guard let step = game.current else { return SL.hero.contains(p) || SL.tray.contains(p) }
+        if case .tap = step.kind, hypot(p.x - SL.action.x, p.y - SL.action.y) <= SL.actionRadius + 6 { press(); return true }
+        if SL.hero.contains(p), !items.isNear(p, within: SL.itemSize * 0.6) {                               // hear it again
+            if t - lastLine > 0.8 { say(line(for: step)) }
+            return true
+        }
+        return false
+    }
+
+    override func step(_ dt: TimeInterval) {
+        items.glideHome()
+        // a finished round is enjoyed for StepsGame.finishPause on the scene's clock, then the next plan begins
+        guard game.next(at: t) else { return }
+        if !tripsKey.isEmpty { let d = UserDefaults.standard; d.set(d.integer(forKey: tripsKey) + 1, forKey: tripsKey) }
+        showStep()
+    }
+
+    // MARK: VoiceOver
+
+    override var accessibilitySummary: String {
+        guard let step = game.current else { return doneLine }
+        return line(for: step) + " Step \(game.step + 1) of \(game.plan.count)." + (game.remaining.isEmpty ? "" : " Still to bring: " + game.remaining.joined(separator: ", ") + ".")
+    }
+    override var accessibilityActionNames: [String] {
+        guard let step = game.current else { return [] }
+        if case .tap = step.kind { return ["Hear it again", "Press the button"] }
+        return ["Hear it again"] + game.remaining.map { "Bring \($0)" }
+    }
+    override func performAccessibilityAction(_ name: String) {
+        guard let step = game.current else { return }
+        if name == "Hear it again" { say(line(for: step)) }
+        else if name == "Press the button" { press() }
+        else if let o = items.object(String(name.dropFirst("Bring ".count))) { give(o) }
+    }
+}
+
+/// Base scene for table-driven question games (QuizGame on ChoiceGameScene). Subclasses supply the table, the words
+/// and the pictures.
+class QuizGameScene: ChoiceGameScene {
+    var table: [QuizRound] { [] }
+    var perTrip: Int { 5 }
+    /// The spoken question for a prompt.
+    func question(_ prompt: String) -> String { "" }
+    /// How a choice is spoken (VoiceOver, praise).
+    func spoken(_ choice: String) -> String { choice }
+    func drawPrompt(_ prompt: String, in node: SKNode, rect: CGRect) {}
+    func drawChoice(_ choice: String, side: CGFloat) -> SKNode { SKNode() }
+
+    private(set) lazy var quiz: QuizGame = QuizGame(rounds: table, perTrip: perTrip)
+    var shown: QuizGame.Shown { quiz.shown }
+
+    override var choiceCount: Int { shown.choices.count }
+    override var roundsPerTrip: Int { perTrip }
+    override var roundIndex: Int { quiz.index }
+    override var promptLine: String { question(shown.prompt) }
+    override func buildPrompt(_ node: SKNode, in rect: CGRect) { drawPrompt(shown.prompt, in: node, rect: rect) }
+    override func choiceNode(_ k: Int, side: CGFloat) -> SKNode { drawChoice(shown.choices[k], side: side) }
+    override func choiceName(_ k: Int) -> String { spoken(shown.choices[k]) }
+    override func isRight(_ k: Int) -> Bool { k == shown.answer }
+    override func praise(_ k: Int) -> String { "Yes! " + spoken(shown.choices[k]) + "!" }
+    override func advanceRound() -> Bool { quiz.advance() }
+}

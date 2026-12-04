@@ -18,8 +18,8 @@ enum World: String, CaseIterable, Identifiable {
 
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
-    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld
-    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon
+    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld, numberConstruction, puzzleKingdom
+    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon, constructionParadise, themePark
 }
 
 /// How a catalogue entry is played.
@@ -93,6 +93,8 @@ enum GameCatalog {
         .init(id: "littleSupermarket", title: "Little Supermarket", spokenName: "Little Supermarket!", world: .learn, kind: .premium(.littleSupermarket), hero: "🐱", inDevelopment: true),
         .init(id: "patternRailway", title: "Pattern Railway", spokenName: "Pattern Railway!", world: .learn, kind: .premium(.patternRailway), hero: "🐱", inDevelopment: true),
         .init(id: "bigSmallWorld", title: "Big and Small World", spokenName: "Big and Small World!", world: .learn, kind: .premium(.bigSmallWorld), hero: "🐱", inDevelopment: true),
+        .init(id: "numberConstruction", title: "Number Construction Site", spokenName: "Number Construction Site!", world: .learn, kind: .premium(.numberConstruction), hero: "🐱", inDevelopment: true),
+        .init(id: "puzzleKingdom", title: "Puzzle Kingdom", spokenName: "Puzzle Kingdom!", world: .learn, kind: .premium(.puzzleKingdom), hero: "🐱", inDevelopment: true),
         .init(id: "abc", title: "ABC Party", spokenName: "A B C Party!", world: .learn, kind: .classic(.abc), hero: "🍎"),
         .init(id: "traceLetters", title: "Letter Tracing", spokenName: "Letter tracing!", world: .learn, kind: .classic(.traceLetters), hero: "🐛"),
         .init(id: "counting", title: "Counting Fun", spokenName: "Counting fun! One, two, three!", world: .learn, kind: .classic(.counting), hero: "🍓"),
@@ -114,6 +116,8 @@ enum GameCatalog {
         .init(id: "trainJourney", title: "Magical Train Journey", spokenName: "Magical Train Journey! Choo choo!", world: .fun, kind: .premium(.trainJourney), hero: "🐷", inDevelopment: true),
         .init(id: "littleBakery", title: "Little Bakery", spokenName: "Little Bakery!", world: .fun, kind: .premium(.littleBakery), hero: "🐷", inDevelopment: true),
         .init(id: "myLittleDragon", title: "My Little Dragon", spokenName: "My Little Dragon!", world: .fun, kind: .premium(.myLittleDragon), hero: "🐷", inDevelopment: true),
+        .init(id: "constructionParadise", title: "Construction Paradise", spokenName: "Construction Paradise!", world: .fun, kind: .premium(.constructionParadise), hero: "🐷", inDevelopment: true),
+        .init(id: "themePark", title: "Magical Theme Park", spokenName: "Magical Theme Park!", world: .fun, kind: .premium(.themePark), hero: "🐷", inDevelopment: true),
         .init(id: "bubblePop", title: "Bubble Pop", spokenName: "Bubble pop!", world: .fun, kind: .classic(.bubblePop), hero: "🐙"),
         .init(id: "flush", title: "Flush!", spokenName: "Flush!", world: .fun, kind: .classic(.flush), hero: "💩"),
         .init(id: "bath", title: "Bath Time", spokenName: "Bath time!", world: .fun, kind: .classic(.bath), hero: "🦆"),

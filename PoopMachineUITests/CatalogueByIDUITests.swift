@@ -7,7 +7,7 @@ final class CatalogueByIDUITests: XCTestCase {
     static let builtPremium: [(id: String, world: String)] = [
         ("alphabetVillage", "learn"), ("numberIsland", "learn"), ("colourLab", "learn"), ("phonicsExpress", "learn"), ("shapeFactory", "learn"),
         ("writingGarden", "learn"), ("first500Words", "learn"), ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
-        ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("bigSmallWorld", "learn"),
+        ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("bigSmallWorld", "learn"), ("numberConstruction", "learn"), ("constructionParadise", "fun"), ("themePark", "fun"), ("puzzleKingdom", "learn"),
     ]
     /// The original 26 games. They stay until an approved replacement is ready.
     static let legacy: [(id: String, world: String)] = [
@@ -21,11 +21,11 @@ final class CatalogueByIDUITests: XCTestCase {
     /// Approved tracker titles with no route yet (developer-only "In production" tiles, never playable).
     static let planned: [(id: String, world: String)] = [
         
-        ("numberConstruction", "learn"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("discoverUniverse", "learn"), ("seedToFlower", "learn"),
+        ("weatherScientist", "learn"), ("discoverUniverse", "learn"), ("seedToFlower", "learn"),
         ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"),
         ("healthyHabits", "learn"), ("roadSafetyTown", "learn"), ("recyclingCentre", "learn"), ("memoryMansion", "learn"), ("shadowTheatre", "learn"),
         ("animalOrchestra", "learn"), ("musicalRainbow", "learn"), ("buildARobot", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"),
-        ("aroundTheWorld", "learn"), ("constructionParadise", "fun"), ("themePark", "fun"),
+        ("aroundTheWorld", "learn"), 
         ("iceCreamFactory", "fun"), ("animalSpa", "fun"), ("bubbleUniverse", "fun"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"),
         ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"),
         ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"),
