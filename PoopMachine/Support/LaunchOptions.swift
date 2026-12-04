@@ -26,4 +26,7 @@ enum LaunchOptions {
     static var openScreen: String? { d.string(forKey: "openScreen") }
     /// Wonderverse start screen for screenshots: "home", "learn", "fun" or "game:<catalogID>".
     static var startScreen: String? { d.string(forKey: "startScreen") }
+    /// UI tests only: open an Alphabet Village room directly ("a"…"z") and place room objects deterministically.
+    static var openRoom: Character? { d.string(forKey: "openRoom")?.lowercased().first }
+    static var uiTestLayout: Bool { d.bool(forKey: "uiTestLayout") }
 }

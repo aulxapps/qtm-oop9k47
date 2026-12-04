@@ -1,4 +1,5 @@
 import AVFoundation
+import UIKit
 
 /// Continuous, seamless sound beds synthesised in code (no third-party audio, no licences):
 /// tool sounds that last as long as a finger is down, plus a quiet room tone per game.
@@ -86,6 +87,35 @@ final class LoopChannel {
     private var buffers: [AmbientLoop: AVAudioPCMBuffer] = [:]
     private var fader: Timer?
 
+    private init() {
+        let nc = NotificationCenter.default
+        // A phone call / Siri / alarm stops the engine; so can a route change (headphones out) or the background.
+        // Bring back whatever loops were playing once audio is ours again. Nothing restarts while paused at 0.
+        nc.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] n in
+            guard let raw = n.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+                  AVAudioSession.InterruptionType(rawValue: raw) == .ended else { return }
+            self?.resume()
+        }
+        nc.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main) { [weak self] _ in self?.resume() }
+        nc.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in self?.resume() }
+    }
+
+    /// Restarts the engine and every loop whose target level is above zero (the rest stay silent).
+    func resume() {
+        let active = targets.filter { $0.value > 0 }.map(\.key)
+        guard !active.isEmpty, AppSettings.soundEnabled, !SoundEngine.suppressed else { return }
+        if !engine.isRunning { engine.prepare(); try? engine.start() }
+        guard engine.isRunning else { return }
+        for l in active {
+            guard let p = players[l], let b = buffer(l) else { continue }
+            p.stop()
+            p.volume = 0
+            p.scheduleBuffer(b, at: nil, options: .loops, completionHandler: nil)
+            p.play()
+        }
+        runFader()
+    }
+
     private func buffer(_ l: AmbientLoop) -> AVAudioPCMBuffer? {
         if let b = buffers[l] { return b }
         let s = Synth.loopSamples(l)
@@ -110,9 +140,9 @@ final class LoopChannel {
             p.volume = 0
             p.scheduleBuffer(b, at: nil, options: .loops, completionHandler: nil)
             p.play()
-        } else if let p = players[l], !p.isPlaying, let b = buffer(l) {
-            if !engine.isRunning { try? engine.start() }
-            p.scheduleBuffer(b, at: nil, options: [.loops, .interrupts], completionHandler: nil); p.play()
+        } else if let p = players[l], !p.isPlaying || !engine.isRunning, let b = buffer(l) {
+            if !engine.isRunning { engine.prepare(); try? engine.start() }
+            p.stop(); p.scheduleBuffer(b, at: nil, options: .loops, completionHandler: nil); p.play()
         }
         engine.mainMixerNode.outputVolume = Float(max(0, min(1, AppSettings.volume))) * 0.85
         runFader()

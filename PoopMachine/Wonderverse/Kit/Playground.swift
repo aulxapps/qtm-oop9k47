@@ -101,11 +101,7 @@ final class PlayObject: SKSpriteNode {
 
     var isCreature: Bool { switch behaviour { case .creature, .eater, .swimmer: return true; default: return false } }
     var isFood: Bool { if case .food = behaviour { return true }; return false }
-    var mouth: CGPoint {
-        let w = abs(size.width), h = abs(size.height)
-        let a = mouthAnchor ?? CGPoint(x: 0.82, y: 0.42)
-        return CGPoint(x: position.x + facing * (a.x - 0.5) * w, y: position.y + (0.5 - a.y) * h)
-    }
+    var mouth: CGPoint { PlayRules.mouth(position: position, size: size, anchor: mouthAnchor, facing: facing) }
     var feedDistance: CGFloat { abs(size.width) * feedRadius }
 }
 
@@ -190,7 +186,7 @@ final class Playground: SKNode {
         }) else { return false }
         o.holder = touch; o.holdStart = t; o.moved = 0
         o.zPosition = 100
-        if case .fixed = o.behaviour {} else { o.run(.scale(to: 1.12, duration: 0.1)) }
+        if case .fixed = o.behaviour {} else { o.run(.scale(to: 1.12, duration: 0.1), withKey: "grab") }
         Haptics.tap()
         return true
     }
@@ -209,12 +205,12 @@ final class Playground: SKNode {
         o.holder = nil
         o.run(.scale(to: 1, duration: 0.12))
         o.zPosition = 10
-        let wasTap = o.moved < 4 && t - o.holdStart < 0.45
+        let wasTap = PlayRules.isTap(moves: o.moved, heldFor: t - o.holdStart)
         if wasTap { tap(o); return }
         o.hover = o.position
         if case .flyer = o.behaviour { o.flightStart = t; SoundEngine.shared.play(.whoosh) }
         // dropped on a food-eater?
-        if o.isFood, let eater = objects.first(where: { if case .eater = $0.behaviour { return hypot($0.mouth.x - o.position.x, $0.mouth.y - o.position.y) < $0.feedDistance }; return false }) {
+        if o.isFood, let eater = objects.first(where: { if case .eater = $0.behaviour { return PlayRules.canFeed(food: o.position, mouth: $0.mouth, feedDistance: $0.feedDistance) }; return false }) {
             feed(o, to: eater); return
         }
         // dropped into / out of a target?
@@ -230,7 +226,20 @@ final class Playground: SKNode {
         }
     }
 
-    func touchCancelled(_ touch: UITouch) { objects.first { $0.holder === touch }?.holder = nil }
+    /// A cancelled touch (incoming call, Control Centre, notification, system gesture) releases the object exactly
+    /// like a normal let-go, minus the tap/feed/drop: back to normal size and layer, resting where it is.
+    func touchCancelled(_ touch: UITouch) {
+        guard let o = objects.first(where: { $0.holder === touch }) else { return }
+        o.holder = nil
+        o.removeAction(forKey: "grab")
+        o.run(.scale(to: 1, duration: 0.12))
+        o.zPosition = 10
+        o.hover = o.position
+        o.physicsBody?.velocity = .zero
+    }
+
+    /// Releases everything (room closing, app going to the background).
+    func cancelAllTouches() { for o in objects where o.holder != nil { if let h = o.holder { touchCancelled(h) } } }
 
     // MARK: Behaviours
 
@@ -272,7 +281,9 @@ final class Playground: SKNode {
 
     /// Starts an object-specific reaction (see AlphabetLoop.reactions).
     func react(_ o: PlayObject, _ m: AlphabetLoop.Motion) {
-        o.motion = m; o.motionAt = t; o.motionBaseRotation = o.zRotation
+        o.motionBaseRotation = PlayRules.restRotation(activeMotion: o.motion, motionActive: o.motion != .none && t - o.motionAt < 0.6,
+                                                     currentRotation: o.zRotation, previousRest: o.motionBaseRotation)
+        o.motion = m; o.motionAt = t
     }
 
     func feed(_ food: PlayObject, to eater: PlayObject) {
@@ -316,7 +327,7 @@ final class Playground: SKNode {
         let foods = objects.filter(\.isFood)
         for o in objects {
             if let open = o.openTexture, case .eater = o.behaviour {
-                let near = foods.contains { hypot($0.position.x - o.mouth.x, $0.position.y - o.mouth.y) < o.feedDistance * 2.2 && $0.holder != nil }
+                let near = foods.contains { $0.holder != nil && PlayRules.canFeed(food: $0.position, mouth: o.mouth, feedDistance: o.feedDistance * PlayRules.openMouthFactor) }
                 o.texture = near ? open : o.baseTexture
             }
             if let blink = o.blinkTexture, o.texture === o.baseTexture, t > o.nextBlink {
@@ -327,6 +338,10 @@ final class Playground: SKNode {
         }
         for o in objects where o.holder == nil {
             guard let b = o.physicsBody else { continue }
+            if let back = PlayRules.rescue(position: o.position, area: area, halfSize: min(abs(o.size.width), abs(o.size.height)) / 2) {
+                o.position = back; o.hover = back; b.velocity = .zero; b.angularVelocity = 0
+                o.run(.sequence([.scale(to: 1.15, duration: 0.1), .scale(to: 1, duration: 0.12)]))
+            }
             switch o.behaviour {
             case .creature, .eater:
                 if t > o.nextHop, b.isDynamic {

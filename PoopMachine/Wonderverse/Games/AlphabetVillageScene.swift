@@ -182,7 +182,11 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         }
         hud.alpha = 0
         cam.position = CGPoint(x: houses[0].node.position.x + spacing * 0.6, y: 0)
-        run(.sequence([.wait(forDuration: 0.8), .run { Phonics.shared.say("Welcome to Alphabet Village! Open any door!") }]))
+        if let l = LaunchOptions.openRoom, let i = Self.letters.firstIndex(where: { $0.letter == l }) {
+            run(.wait(forDuration: 0.3)) { [weak self] in guard let self else { return }; self.openRoom(self.houses[i]) }
+        } else {
+            run(.sequence([.wait(forDuration: 0.8), .run { Phonics.shared.say("Welcome to Alphabet Village! Open any door!") }]))
+        }
     }
 
     private func makeHouse(_ i: Int) -> House {
@@ -270,7 +274,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         let sz = min(W, H) * 0.3              // big, toddler-sized objects (was 0.22)
         for (k, th) in L.things.enumerated() {
             let fx = (CGFloat(k) + 0.5) / CGFloat(L.things.count)
-            let p = CGPoint(x: panelRect.minX + panelRect.width * fx, y: panelRect.midY + CGFloat.random(in: -40...60))
+            let p = CGPoint(x: panelRect.minX + panelRect.width * fx, y: panelRect.midY + (LaunchOptions.uiTestLayout ? 0 : CGFloat.random(in: -40...60)))
             let o = PlayObject(word: th.word, art: th.art, behaviour: th.behaviour, size: sz)
             r.run(.wait(forDuration: 0.25 + Double(k) * 0.15)) { pg.add(o, at: p) }
         }
@@ -285,6 +289,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private func closeRoom() {
         guard let r = room else { return }
         Sfx.whoosh(); Phonics.shared.stop()
+        roomPlay?.cancelAllTouches()
         room = nil; roomPlay = nil; roomTouches = [:]; lastSpoken = [:]
         r.run(.sequence([.fadeOut(withDuration: 0.2), .removeFromParent()]))
         if guided, target == nil { run(.sequence([.wait(forDuration: 0.8), .run { [weak self] in self?.newQuest() }])) }
@@ -315,8 +320,13 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     }
 
     func playgroundFed(_ food: PlayObject, to eater: PlayObject) {
-        Phonics.shared.say("Yum! The \(eater.word) ate the \(food.word)!")
+        if let line = PlayRules.feedLine(eater: eater.word, food: food.word, count: feedCount, now: t, lastSpoken: lastFeedLine) {
+            Phonics.shared.say(line); lastFeedLine = t
+        }
+        feedCount += 1
     }
+    private var feedCount = 0
+    private var lastFeedLine: TimeInterval?
     func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {}
     func playgroundRemoved(_ o: PlayObject, from target: PlayTarget) {}
     func playgroundHatched(_ o: PlayObject) { Phonics.shared.say("A baby chick!") }
