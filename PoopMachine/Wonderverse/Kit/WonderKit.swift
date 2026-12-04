@@ -48,15 +48,16 @@ struct AlphaMask {
 
     init?(image: UIImage, step: Int = 6) {
         guard let cg = image.cgImage else { return nil }
-        w = max(1, cg.width / step); h = max(1, cg.height / step)
-        var buf = [UInt8](repeating: 0, count: w * h)
+        let mw = max(1, cg.width / step), mh = max(1, cg.height / step)
+        var buf = [UInt8](repeating: 0, count: mw * mh)
         let ok: Bool = buf.withUnsafeMutableBytes { raw in
-            guard let ctx = CGContext(data: raw.baseAddress, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w,
+            guard let ctx = CGContext(data: raw.baseAddress, width: mw, height: mh, bitsPerComponent: 8, bytesPerRow: mw,
                                       space: CGColorSpaceCreateDeviceGray(), bitmapInfo: CGImageAlphaInfo.alphaOnly.rawValue) else { return false }
-            ctx.draw(cg, in: CGRect(x: 0, y: 0, width: w, height: h))
+            ctx.draw(cg, in: CGRect(x: 0, y: 0, width: mw, height: mh))
             return true
         }
         guard ok else { return nil }
+        w = mw; h = mh
         data = buf
     }
 
