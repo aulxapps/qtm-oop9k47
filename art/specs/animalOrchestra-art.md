@@ -14,3 +14,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_drum.png`, `obj_trumpet.png`, `obj_guitar.png`, `obj_violin.png`, `obj_flute.png` | 1024×1024 on mint | Instruments: toy drum with sticks, toy trumpet, small guitar, small violin with bow, a flute or recorder. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 19 candidates (5 Dec 2026):** the cover, scenery, baton picture (drawn at 1024×1024, not 512) and the five instruments are bundled as locally drawn candidates awaiting approval (`art/review/batch19/`). **Still missing:** `orchestra_cats`, `orchestra_frogs`, `orchestra_bears` (characters). The cover shows the instruments waiting on the bandstand; the players are left out.

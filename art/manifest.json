@@ -435,7 +435,10 @@
     "obj_cow",
     "obj_pig",
     "obj_rabbit",
-    "obj_leaf"
+    "obj_leaf",
+    "obj_drum",
+    "obj_guitar",
+    "obj_violin"
    ]
   },
   "numberIsland": {
@@ -867,7 +870,10 @@
     "obj_egg",
     "obj_egg_cracked",
     "obj_melon",
-    "obj_bubble_tub"
+    "obj_bubble_tub",
+    "obj_baby_longneck",
+    "obj_baby_trex",
+    "obj_baby_triceratops"
    ]
   },
   "oceanParadise": {
@@ -3033,7 +3039,14 @@
     "obj_towel",
     "obj_soap",
     "obj_leaf",
-    "obj_rock"
+    "obj_rock",
+    "obj_drum",
+    "obj_star",
+    "obj_guitar",
+    "obj_violin",
+    "obj_trumpet",
+    "obj_flute",
+    "obj_wand"
    ]
   },
   "livingStorybooks": {
@@ -3760,6 +3773,9 @@
      "obj_carrot",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_water"
    ]
   },
   "pottyAdventure": {
@@ -3821,7 +3837,8 @@
     "obj_paper",
     "obj_soap",
     "obj_towel",
-    "obj_stool"
+    "obj_stool",
+    "potty_sit"
    ]
   },
   "healthyHabits": {
@@ -3895,7 +3912,8 @@
    ],
    "pendingApproval": [
     "obj_soap",
-    "obj_towel"
+    "obj_towel",
+    "obj_water"
    ]
   },
   "roadSafetyTown": {
@@ -4192,6 +4210,16 @@
      "obj_flute",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_animalOrchestra",
+    "orchestra_bg",
+    "orchestra_baton",
+    "obj_drum",
+    "obj_trumpet",
+    "obj_guitar",
+    "obj_violin",
+    "obj_flute"
    ]
   },
   "musicalRainbow": {
@@ -5066,7 +5094,17 @@
     ]
    ],
    "pendingApproval": [
-    "obj_soap"
+    "obj_soap",
+    "cover_bubbleUniverse",
+    "bubbles_bg",
+    "bubbles_bowl",
+    "bubbles_giant",
+    "bubbles_machine",
+    "bubbles_blow",
+    "bubbles_pop",
+    "obj_water",
+    "obj_wand",
+    "obj_star"
    ]
   },
   "squishyMonsterLand": {
@@ -5135,7 +5173,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_ball"
+    "obj_ball",
+    "obj_star"
    ]
   },
   "snowWonderland": {
@@ -5268,6 +5307,9 @@
      "obj_bow",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_star"
    ]
   },
   "ultimatePoopMachine": {
@@ -5581,7 +5623,8 @@
    "pendingApproval": [
     "obj_bucket",
     "obj_duck",
-    "obj_boat"
+    "obj_boat",
+    "obj_star"
    ]
   },
   "puppetTheatre": {
@@ -5976,6 +6019,9 @@
      "obj_flag",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_star"
    ]
   },
   "fantasyCastle": {

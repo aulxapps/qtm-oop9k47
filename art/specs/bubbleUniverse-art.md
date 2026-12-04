@@ -15,3 +15,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_soap.png`, `obj_water.png`, `obj_wand.png`, `obj_star.png`, `obj_fish.png` | 1024×1024 on mint | Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 19 candidates (5 Dec 2026):** the cover, scenery, bowl, giant bubble, machine, the blow and pop button pictures (drawn at 1024×1024, not 512), water drop, wand and star are bundled as locally drawn candidates awaiting approval (`art/review/batch19/`); `obj_soap` is a batch 18 candidate. **Still missing: `obj_fish`**, which is a character in Ocean Paradise and is reserved for supplied art. Bubbles are drawn as a pale film, not see-through, so that they survive the cut-out.

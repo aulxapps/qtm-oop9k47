@@ -10,3 +10,5 @@ Status: gameplay built, developer-only. The list is `art/manifest.json`; there w
 | `obj_baby_longneck`, `obj_baby_trex`, `obj_baby_triceratops` | 1024×1024 on mint | The babies: characters, briefs in `character-gaps.md`. |
 
 **Batch 15 candidates (5 Dec 2026):** cover, scenery and the four things are bundled as locally drawn candidates awaiting approval (`art/review/batch15/`). **Still missing:** `obj_baby_longneck`, `obj_baby_trex`, `obj_baby_triceratops`. The cover leaves the babies out; only the left leaf fronds show on the scenery.
+
+**5 Dec 2026, later:** `obj_baby_longneck`, `obj_baby_trex` and `obj_baby_triceratops` were supplied by the owner and accepted as candidates (`art/review/batch4/`). File gap: none. Approval gap: all 9 files.

@@ -899,3 +899,105 @@
 - ✅ `potty_wait` → Art/Sprites/potty_wait.png 851×591 RGBA (subject fills 74% of its box)
 
 - ℹ️ **Artwork batch 18** (2026-12-05): eleven pictures of `oceanLab` (`cover_oceanLab`, `oceanlab_bg`, `oceanlab_float`, `oceanlab_sink`, `obj_rock`, `obj_leaf`, `obj_key`, `obj_coin`, `obj_spoon`, `obj_feather`, `obj_anchor`) and ten of `pottyAdventure` (`cover_pottyAdventure`, `potty_bg`, `potty_little`, `potty_big`, `potty_wait`, `potty_flush`, `obj_paper`, `obj_soap`, `obj_towel`, `obj_stool`) were **drawn locally** by `scripts/compose_art_batch18.py`. Pending approval, developer-only. Not drawn: `potty_sit` (the brief asks for a child figure and also says no child is shown; owner to decide).
+
+**obj_baby_longneck.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 821,413 bytes, sha256 `88d116326d5fc3f79c6f99b43c62887296ed36663ee6f31b09e941640ec8a93f`
+- ✅ `obj_baby_longneck` → Art/Objects/obj_baby_longneck.png 764×900 RGBA (subject fills 59% of its box)
+
+**obj_baby_trex.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 791,188 bytes, sha256 `1772ea6e4f4823127bbd403f1b54b9fa9a2d9aa4ac456e54a21f011255bf4fe1`
+- ✅ `obj_baby_trex` → Art/Objects/obj_baby_trex.png 610×884 RGBA (subject fills 77% of its box)
+
+**obj_baby_triceratops.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 751,241 bytes, sha256 `a1fca48be4c45da0e188ed9cf1191563c0884cd9658780d1415568d6e8fc161d`
+- ✅ `obj_baby_triceratops` → Art/Objects/obj_baby_triceratops.png 689×848 RGBA (subject fills 73% of its box)
+
+**bubbles_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 26,663 bytes, sha256 `ed0ce5f43c63825a4d7a809e181b623a04c8a335f7a7d35778aa7efdb7e479c8`
+- ✅ `bubbles_bg` → Art/Scenes/bubbles_bg.jpg 1024×1536
+
+**bubbles_blow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 113,162 bytes, sha256 `99706897b95c1f98883547a05c41ca927fae6dd78c52025a12bb91d17acabf57`
+- ✅ `bubbles_blow` → Art/Sprites/bubbles_blow.png 732×854 RGBA (subject fills 47% of its box)
+
+**bubbles_bowl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 104,123 bytes, sha256 `2b1d406222ddf0dc67d77ac5056abb6a61abd39053e20bee62bb0d5e528fb9c2`
+- ✅ `bubbles_bowl` → Art/Sprites/bubbles_bowl.png 891×687 RGBA (subject fills 69% of its box)
+
+**bubbles_giant.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 93,354 bytes, sha256 `942d87b03400cfd03132ced67e1efcabcf5cfd2ffdd7dc55cdf868c996908062`
+- ✅ `bubbles_giant` → Art/Sprites/bubbles_giant.png 891×891 RGBA (subject fills 77% of its box)
+
+**bubbles_machine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 134,323 bytes, sha256 `9ef53786424c3b4ace50240d523e98d069494eb46e5832c5c00a69c8e4db6c1e`
+- ✅ `bubbles_machine` → Art/Sprites/bubbles_machine.png 735×871 RGBA (subject fills 80% of its box)
+
+**bubbles_pop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 105,797 bytes, sha256 `96bdcc70c9a52c873050a0f45a5b0c139a0890cf04836808355016ceb5bcbbb9`
+- ✅ `bubbles_pop` → Art/Sprites/bubbles_pop.png 890×890 RGBA (subject fills 32% of its box)
+
+**cover_animalOrchestra.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 222,389 bytes, sha256 `309de390499f660fcb20fedd8deec57196aa8c3480100ae25ef18b569511d21f`
+- ✅ `cover_animalOrchestra` → Art/Covers/cover_animalOrchestra.jpg 1024×1024
+
+**cover_bubbleUniverse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 161,961 bytes, sha256 `d7d8c0140abe95ab40dbbaa4043b53a2cfecdff7bfadbdd83737b2d36bccccaa`
+- ✅ `cover_bubbleUniverse` → Art/Covers/cover_bubbleUniverse.jpg 1024×1024
+
+**obj_drum.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 125,226 bytes, sha256 `37346cd3fd5a0b43b59f99ee78a06db6ef2cf6809489b03ab65ebd8743dc7a80`
+- ✅ `obj_drum` → Art/Objects/obj_drum.png 795×859 RGBA (subject fills 64% of its box)
+
+**obj_flute.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 104,647 bytes, sha256 `720c20c596e8946c3ed3469a8790adfb9f6920302af3f488bb72a32de927ee25`
+- ✅ `obj_flute` → Art/Objects/obj_flute.png 871×620 RGBA (subject fills 30% of its box)
+
+**obj_guitar.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 172,659 bytes, sha256 `c83f5997339a5e657908515bdf284a398b3900bc702da29060b2443f10f905bc`
+- ✅ `obj_guitar` → Art/Objects/obj_guitar.png 637×900 RGBA (subject fills 59% of its box)
+
+**obj_star.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 66,689 bytes, sha256 `1ff145124fb20f463cf1a62c84c2fee890b888628b711b88dda7056433acdac9`
+- ✅ `obj_star` → Art/Objects/obj_star.png 867×825 RGBA (subject fills 42% of its box)
+
+**obj_trumpet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 141,006 bytes, sha256 `08f8140e8f251a81f16efb0b89dd256e0a4fabeafde435f935e2e41633af7477`
+- ✅ `obj_trumpet` → Art/Objects/obj_trumpet.png 900×627 RGBA (subject fills 39% of its box)
+
+**obj_violin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 233,451 bytes, sha256 `0d4fb2945cacc51c4611c00ab227bcbf1dbd9a5e05dbbdf70d1002a290ab7f86`
+- ✅ `obj_violin` → Art/Objects/obj_violin.png 669×900 RGBA (subject fills 46% of its box)
+
+**obj_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,680 bytes, sha256 `b60e1bc09ed91e5b35f09c73b6a20e3958a60403f436edb8bdc0cfb48e0362b3`
+- ✅ `obj_wand` → Art/Objects/obj_wand.png 518×900 RGBA (subject fills 49% of its box)
+
+**obj_water.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 66,549 bytes, sha256 `d59d34d95b30adddccdc8d07301e5b1f2ff066f0b1e590f53488a655822e6bc2`
+- ✅ `obj_water` → Art/Objects/obj_water.png 671×881 RGBA (subject fills 65% of its box)
+
+**orchestra_baton.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,403 bytes, sha256 `c4f78aeeaf4cad8a780061350132b6cc5d80a08bcd6010a801296b66ba3d3a5f`
+- ✅ `orchestra_baton` → Art/Sprites/orchestra_baton.png 579×750 RGBA (subject fills 26% of its box)
+
+**orchestra_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 78,589 bytes, sha256 `168b109f78eef57ab7ee11c1f98031a8f274779f25438c8cb2b887005a943c41`
+- ✅ `orchestra_bg` → Art/Scenes/orchestra_bg.jpg 1024×1536
+
+**potty_sit.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 112,085 bytes, sha256 `a127b4435669cdb9922f0d1f78c89a7f8ec6d8795eac5fd69d34e1ce8eb8075f`
+- ✅ `potty_sit` → Art/Sprites/potty_sit.png 562×899 RGBA (subject fills 57% of its box)
+
+**obj_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,680 bytes, sha256 `b60e1bc09ed91e5b35f09c73b6a20e3958a60403f436edb8bdc0cfb48e0362b3`
+- ✅ `obj_wand` → Art/Objects/obj_wand.png 518×900 RGBA (subject fills 49% of its box)
+
+**orchestra_baton.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,403 bytes, sha256 `c4f78aeeaf4cad8a780061350132b6cc5d80a08bcd6010a801296b66ba3d3a5f`
+- ✅ `orchestra_baton` → Art/Sprites/orchestra_baton.png 579×750 RGBA (subject fills 26% of its box)
+
+**obj_trumpet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 141,006 bytes, sha256 `08f8140e8f251a81f16efb0b89dd256e0a4fabeafde435f935e2e41633af7477`
+- ✅ `obj_trumpet` → Art/Objects/obj_trumpet.png 900×627 RGBA (subject fills 39% of its box)
+
+**bubbles_blow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 113,162 bytes, sha256 `99706897b95c1f98883547a05c41ca927fae6dd78c52025a12bb91d17acabf57`
+- ✅ `bubbles_blow` → Art/Sprites/bubbles_blow.png 732×854 RGBA (subject fills 47% of its box)
+
+**cover_animalOrchestra.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 222,389 bytes, sha256 `309de390499f660fcb20fedd8deec57196aa8c3480100ae25ef18b569511d21f`
+- ✅ `cover_animalOrchestra` → Art/Covers/cover_animalOrchestra.jpg 1024×1024
+
+**obj_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,823 bytes, sha256 `7d81b27513636abb5cb9e5e9f5bea352bb8372c37c4267557c896db9773bc5bb`
+- ✅ `obj_wand` → Art/Objects/obj_wand.png 552×865 RGBA (subject fills 53% of its box)
+
+**orchestra_baton.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 93,138 bytes, sha256 `678950972da8f7276d875be0ac02e86de1da9748bf9544c9522042d7fc236d18`
+- ✅ `orchestra_baton` → Art/Sprites/orchestra_baton.png 628×900 RGBA (subject fills 28% of its box)
+
+**obj_trumpet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 131,990 bytes, sha256 `cf3a0648f04c7e22bc336895704d51cb68854e7ec49cb699af5b52525ce440b6`
+- ✅ `obj_trumpet` → Art/Objects/obj_trumpet.png 845×589 RGBA (subject fills 39% of its box)
+
+**bubbles_blow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 108,894 bytes, sha256 `4056475ba56f5fc2f1fefdb1db81f9f986ce854e3dc3d581aeaf85731a37eda6`
+- ✅ `bubbles_blow` → Art/Sprites/bubbles_blow.png 695×772 RGBA (subject fills 53% of its box)
+
+**cover_animalOrchestra.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 219,379 bytes, sha256 `e0e05a41d1ab174a1601599599b1497c8d45acfb27b6706576437d60b9253263`
+- ✅ `cover_animalOrchestra` → Art/Covers/cover_animalOrchestra.jpg 1024×1024
+
+**orchestra_baton.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,000 bytes, sha256 `66e3861d2b2ce6af4cbf7401cd1f60fe2b6719db2e3f1a61722cb986e26c34fa`
+- ✅ `orchestra_baton` → Art/Sprites/orchestra_baton.png 604×862 RGBA (subject fills 28% of its box)
+
+- ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_baby_longneck` (sha256 34188816e15fc8c4…), `obj_baby_trex` (d138811603b3c840…, sent as obj_baby_trex_v2.png) and `obj_baby_triceratops` (6ee6c2889bdb68d3…, sent as obj_baby_triceratops_v2.png), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, recognisable and friendly (no teeth, claws or spikes), passed `--inspect` and every cut-out check unchanged (cut-outs fill 59%, 77% and 74% of their boxes). Pending approval, developer-only. `dinoNursery` now has every file as a candidate.
+- ℹ️ **Artwork batch 19** (2026-12-05): `potty_sit` (the owner chose the picture with no child and no body), ten pictures of `bubbleUniverse` and eight of `animalOrchestra` were **drawn locally** by `scripts/compose_art_batch19.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn after failing unchanged checks: `orchestra_baton` (a loose note and the margin), `obj_wand` and `obj_trumpet` (margin). Pending approval, developer-only. Not drawn: `obj_fish` (a character in Ocean Paradise), `orchestra_cats`, `orchestra_frogs`, `orchestra_bears` (characters).

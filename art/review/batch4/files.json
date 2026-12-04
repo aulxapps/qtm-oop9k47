@@ -13,5 +13,8 @@
  "obj_rabbit": "trainJourney",
  "obj_pig": "trainJourney",
  "obj_cow": "trainJourney",
- "obj_hen": "trainJourney"
+ "obj_hen": "trainJourney",
+ "obj_baby_longneck": "dinoNursery",
+ "obj_baby_trex": "dinoNursery",
+ "obj_baby_triceratops": "dinoNursery"
 }

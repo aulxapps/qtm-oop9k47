@@ -1,0 +1,159 @@
+{
+ "batch": "batch19",
+ "script": "scripts/compose_art_batch19.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_bubbleUniverse": {
+   "game": "bubbleUniverse",
+   "source_sha256": "d7d8c0140abe95ab40dbbaa4043b53a2cfecdff7bfadbdd83737b2d36bccccaa",
+   "bundled": "PoopMachine/Art/Covers/cover_bubbleUniverse.jpg",
+   "bundled_sha256": "e5e8865837a841b24c9b56a9f9c1dbeeef811be6e452dc92f7f8e447cdcdb7e4",
+   "bundled_bytes": 40172,
+   "made_from": "drawn entirely in the script (bowl of foam, bubbles of many sizes, a tiny star in the biggest)"
+  },
+  "bubbles_bg": {
+   "game": "bubbleUniverse",
+   "source_sha256": "ed0ce5f43c63825a4d7a809e181b623a04c8a335f7a7d35778aa7efdb7e479c8",
+   "bundled": "PoopMachine/Art/Scenes/bubbles_bg.jpg",
+   "bundled_sha256": "65f28a79e34b22f3df55f9cba117510e749bfc24f5b7aef035ac8bfaf0907a8c",
+   "bundled_bytes": 18800,
+   "made_from": "drawn entirely in the script (pastel clouds, one plain lawn)"
+  },
+  "cover_animalOrchestra": {
+   "game": "animalOrchestra",
+   "source_sha256": "e0e05a41d1ab174a1601599599b1497c8d45acfb27b6706576437d60b9253263",
+   "bundled": "PoopMachine/Art/Covers/cover_animalOrchestra.jpg",
+   "bundled_sha256": "f66257350dd7fa375ee0a2a918f9fb6613320ea36e63b187f91e44ae0a385ac7",
+   "bundled_bytes": 66950,
+   "made_from": "drawn entirely in the script (tiny bandstand, drum, violin, trumpet, notes, bunting; the players are left out)"
+  },
+  "orchestra_bg": {
+   "game": "animalOrchestra",
+   "source_sha256": "168b109f78eef57ab7ee11c1f98031a8f274779f25438c8cb2b887005a943c41",
+   "bundled": "PoopMachine/Art/Scenes/orchestra_bg.jpg",
+   "bundled_sha256": "04a02ed57c50cbc11ed01102dead6a9f36526afdfab650a90b8f244d96405b8c",
+   "bundled_bytes": 46631,
+   "made_from": "drawn entirely in the script (golden-hour sky, trees, bunting, back rail, plain bandstand floor, lawn)"
+  },
+  "potty_sit": {
+   "game": "pottyAdventure",
+   "source_sha256": "a127b4435669cdb9922f0d1f78c89a7f8ec6d8795eac5fd69d34e1ce8eb8075f",
+   "bundled": "PoopMachine/Art/Sprites/potty_sit.png",
+   "bundled_sha256": "a35f793375fc08768f91d2ca17b9e25f1452d997804738d0ef0991d332467008",
+   "bundled_bytes": 134600,
+   "made_from": "drawn entirely in the script (no child and no body, as the owner chose: the little potty with a downward bounce mark) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "bubbles_bowl": {
+   "game": "bubbleUniverse",
+   "source_sha256": "2b1d406222ddf0dc67d77ac5056abb6a61abd39053e20bee62bb0d5e528fb9c2",
+   "bundled": "PoopMachine/Art/Sprites/bubbles_bowl.png",
+   "bundled_sha256": "4162a3a5173c72fd588d187350f25f60d392655ac7bb1825802c3934a3b35afe",
+   "bundled_bytes": 114843,
+   "made_from": "drawn entirely in the script"
+  },
+  "bubbles_giant": {
+   "game": "bubbleUniverse",
+   "source_sha256": "942d87b03400cfd03132ced67e1efcabcf5cfd2ffdd7dc55cdf868c996908062",
+   "bundled": "PoopMachine/Art/Sprites/bubbles_giant.png",
+   "bundled_sha256": "d8d7d1e90f72bde98cf7eeafd8424580afd22a1bce498a0b778b1ddfb371fa59",
+   "bundled_bytes": 101982,
+   "made_from": "drawn entirely in the script"
+  },
+  "bubbles_machine": {
+   "game": "bubbleUniverse",
+   "source_sha256": "9ef53786424c3b4ace50240d523e98d069494eb46e5832c5c00a69c8e4db6c1e",
+   "bundled": "PoopMachine/Art/Sprites/bubbles_machine.png",
+   "bundled_sha256": "5f1da391fbf77da849ff67ec92625f8cb0527146ea542b6a448322e13803ca6e",
+   "bundled_bytes": 150295,
+   "made_from": "drawn entirely in the script"
+  },
+  "bubbles_blow": {
+   "game": "bubbleUniverse",
+   "source_sha256": "4056475ba56f5fc2f1fefdb1db81f9f986ce854e3dc3d581aeaf85731a37eda6",
+   "bundled": "PoopMachine/Art/Sprites/bubbles_blow.png",
+   "bundled_sha256": "3ef5aa2edf63df26c84df02f5e4662065c64e3cc93656ebff9c4d9200543d69c",
+   "bundled_bytes": 118567,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "bubbles_pop": {
+   "game": "bubbleUniverse",
+   "source_sha256": "96bdcc70c9a52c873050a0f45a5b0c139a0890cf04836808355016ceb5bcbbb9",
+   "bundled": "PoopMachine/Art/Sprites/bubbles_pop.png",
+   "bundled_sha256": "b32ee975b91b80e67f844729d463571cbcc571be4ebf91561426e52790ccea06",
+   "bundled_bytes": 122102,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_water": {
+   "game": "bubbleUniverse",
+   "source_sha256": "d59d34d95b30adddccdc8d07301e5b1f2ff066f0b1e590f53488a655822e6bc2",
+   "bundled": "PoopMachine/Art/Objects/obj_water.png",
+   "bundled_sha256": "8fd4d0745a04a18f674b217bd211787c54e9dff672c7928f4a7d8979a0a6ba52",
+   "bundled_bytes": 71176,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_wand": {
+   "game": "bubbleUniverse",
+   "source_sha256": "7d81b27513636abb5cb9e5e9f5bea352bb8372c37c4267557c896db9773bc5bb",
+   "bundled": "PoopMachine/Art/Objects/obj_wand.png",
+   "bundled_sha256": "a012aa4b372df4894407199f07356f09c7d2e01e73953ad7f3c8f3dae204c373",
+   "bundled_bytes": 64363,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_star": {
+   "game": "bubbleUniverse",
+   "source_sha256": "1ff145124fb20f463cf1a62c84c2fee890b888628b711b88dda7056433acdac9",
+   "bundled": "PoopMachine/Art/Objects/obj_star.png",
+   "bundled_sha256": "e5ce2a80a29c354ec3b16f3cff3c532b1ed7212050a99dd50fd4a7d2ee3cec52",
+   "bundled_bytes": 71756,
+   "made_from": "drawn entirely in the script"
+  },
+  "orchestra_baton": {
+   "game": "animalOrchestra",
+   "source_sha256": "66e3861d2b2ce6af4cbf7401cd1f60fe2b6719db2e3f1a61722cb986e26c34fa",
+   "bundled": "PoopMachine/Art/Sprites/orchestra_baton.png",
+   "bundled_sha256": "f900552a937b36f7816ab553f4d5bbd67bcc2984997d499c7bfde415c4f048d0",
+   "bundled_bytes": 88301,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_drum": {
+   "game": "animalOrchestra",
+   "source_sha256": "37346cd3fd5a0b43b59f99ee78a06db6ef2cf6809489b03ab65ebd8743dc7a80",
+   "bundled": "PoopMachine/Art/Objects/obj_drum.png",
+   "bundled_sha256": "b2b947a61b68b63a17413c5f0a41b5095a4e950cb41285392580e5b88d30c81c",
+   "bundled_bytes": 139184,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_trumpet": {
+   "game": "animalOrchestra",
+   "source_sha256": "cf3a0648f04c7e22bc336895704d51cb68854e7ec49cb699af5b52525ce440b6",
+   "bundled": "PoopMachine/Art/Objects/obj_trumpet.png",
+   "bundled_sha256": "07b9a8f4cf261056cbb22e3c31a39bb8e09e9a2855f490683231655dfc4fb4db",
+   "bundled_bytes": 151471,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_guitar": {
+   "game": "animalOrchestra",
+   "source_sha256": "c83f5997339a5e657908515bdf284a398b3900bc702da29060b2443f10f905bc",
+   "bundled": "PoopMachine/Art/Objects/obj_guitar.png",
+   "bundled_sha256": "9cc368976efd63432c8630b8f21bf0db34db2106326769f0ac0f9a2d1968e965",
+   "bundled_bytes": 207489,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_violin": {
+   "game": "animalOrchestra",
+   "source_sha256": "0d4fb2945cacc51c4611c00ab227bcbf1dbd9a5e05dbbdf70d1002a290ab7f86",
+   "bundled": "PoopMachine/Art/Objects/obj_violin.png",
+   "bundled_sha256": "6ae9616ea272ee13e48976552081efaa255c2e81ea7ed5041949c3b600fae256",
+   "bundled_bytes": 279428,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_flute": {
+   "game": "animalOrchestra",
+   "source_sha256": "720c20c596e8946c3ed3469a8790adfb9f6920302af3f488bb72a32de927ee25",
+   "bundled": "PoopMachine/Art/Objects/obj_flute.png",
+   "bundled_sha256": "a8811fe01040134db70ea5db424a50d56df40165dae6f35054fc4a57e26e0056",
+   "bundled_bytes": 119521,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}
