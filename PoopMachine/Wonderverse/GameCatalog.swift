@@ -89,10 +89,30 @@ enum GameCatalog {
         .init(id: "kaleidoscope", title: "Kaleidoscope", spokenName: "Kaleidoscope!", world: .fun, kind: .classic(.kaleidoscope), hero: "🦋"),
     ]
 
-    /// Every playable classic template must live in exactly one world.
+    // MARK: Planned catalogue (63 experiences). Each title is fixed to ONE world now, so the
+    // separation holds as games are built. Planned titles are not shown to children until playable.
+    static let plannedLearn: [String] = [
+        "Magical Alphabet Village", "Number Adventure Island", "Magical Colour Laboratory", "Phonics Express",
+        "Magic Writing Garden", "Shape Engineering Factory", "My First 500 Words", "Living Storybooks",
+        "Little Supermarket", "Pattern Railway", "Big and Small World", "Australian Wildlife Discovery",
+        "Little Weather Scientist", "Discover the Universe", "Memory Mansion", "Puzzle Kingdom",
+        "The Feelings Village", "Potty Training Adventure", "Happy Healthy Habits",
+    ]
+    static let plannedFun: [String] = [
+        "Ultimate Car Wash", "The Wonder Machine", "Enchanted Animal Kingdom", "Dinosaur Nursery",
+        "Ocean Paradise", "Magical Train Journey", "Little Bakery", "My Little Dragon", "Construction Paradise",
+        "Magical Theme Park", "Ice Cream Factory", "Animal Spa", "Bubble Universe", "Squishy Monster Land",
+        "Snow Wonderland", "Ultimate Poop Machine", "Surprise Egg Kingdom", "Magical Beach", "Happy Little Farm",
+    ]
+
+    /// Every playable classic template must live in exactly one world, and no planned title in both.
     static func validate() {
         let placed = all.compactMap { e -> GameTemplate? in if case .classic(let t) = e.kind { return t }; return nil }
         assert(Set(placed).count == placed.count, "A game appears in both worlds")
         assert(Set(placed) == Set(GameTemplate.playable), "A classic game is missing from the libraries")
+        assert(Set(plannedLearn).isDisjoint(with: plannedFun), "A planned game is listed in both worlds")
+        for e in all where plannedLearn.contains(e.title) || plannedFun.contains(e.title) {
+            assert(plannedLearn.contains(e.title) == (e.world == .learn), "\(e.title) is in the wrong world")
+        }
     }
 }
