@@ -8,13 +8,12 @@ import UIKit
 /// • hide the home indicator
 /// • defer ALL system edge gestures, so an accidental swipe from the top or bottom edge only
 ///   shows a grabber; a second, deliberate swipe is needed to leave the app
-/// • lock to portrait
+/// • follows the window size (no orientation lock; Info.plist lists the supported orientations)
 final class BabyProofHostingController<Content: View>: UIHostingController<Content> {
     override var prefersStatusBarHidden: Bool { true }
     override var prefersHomeIndicatorAutoHidden: Bool { true }
     override var preferredScreenEdgesDeferringSystemGestures: UIRectEdge { .all }
-    override var supportedInterfaceOrientations: UIInterfaceOrientationMask { .portrait }
-    override var preferredInterfaceOrientationForPresentation: UIInterfaceOrientation { .portrait }
+    override var supportedInterfaceOrientations: UIInterfaceOrientationMask { .all }   // intersected with Info.plist
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)

@@ -272,9 +272,33 @@ enum Sfx {
 
 // MARK: - Base scene
 
-/// Common scene behaviour: multi-touch, a running clock, and an exit hook.
+/// Common scene behaviour: multi-touch, a running clock, an exit hook, and state-preserving resizing.
 class WonderScene: SKScene {
     var onExit: (() -> Void)?
+
+    /// Window size the scene was laid out for. Live window changes (iPad Split View / Slide Over / Stage
+    /// Manager, iPhone Duo fold/unfold and Split View, rotation) never rebuild the scene — that would lose
+    /// the child's game. Instead a camera re-fits the laid-out design area into the new window (whole play
+    /// area stays visible and reachable); the next time the game opens it is laid out natively for that size.
+    private(set) var designSize: CGSize = .zero
+    private let fitCamera = SKCameraNode()
+
+    func markLaidOut() { designSize = size }
+
+    /// Call from didChangeSize. Returns true when the scene has not been laid out yet (caller should build).
+    @discardableResult
+    func refitForWindowChange() -> Bool {
+        guard designSize.width > 1, size.width > 1, size.height > 1 else { return true }
+        let cam: SKCameraNode
+        if let c = camera { cam = c } else {
+            cam = fitCamera
+            if cam.parent == nil { addChild(cam) }
+            cam.position = CGPoint(x: designSize.width * (0.5 - anchorPoint.x), y: designSize.height * (0.5 - anchorPoint.y))
+            camera = cam
+        }
+        cam.setScale(max(designSize.width / size.width, designSize.height / size.height))
+        return false
+    }
     private(set) var t: TimeInterval = 0
     private var last: TimeInterval = 0
     var dt: TimeInterval = 0

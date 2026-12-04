@@ -68,11 +68,11 @@ final class CarWashScene: WonderScene {
     override func didMove(to view: SKView) {
         super.didMove(to: view)
         backgroundColor = UIColor(red: 0.88, green: 0.95, blue: 1.0, alpha: 1)
-        if !built { build(); built = true }
+        if !built { build(); built = true; markLaidOut() }
     }
 
     override func didChangeSize(_ oldSize: CGSize) {
-        if built { removeAllChildren(); garage.removeAllChildren(); toolButtons = []; paintPots = []; spots = []; stickers = []; wheels = []; rollers = []; drips = []; build() }
+        if built { refitForWindowChange() }          // keep the car, mud and tools exactly as they are
     }
 
     // MARK: Build
@@ -211,6 +211,8 @@ final class CarWashScene: WonderScene {
         let wheels: [Wheel]
     }
     private var paintLayer: SKSpriteNode?
+    private var layeredBody: String?                 // art name of the current layered body (for its alpha mask)
+    private var mudClip: SKCropNode?                 // keeps mud and water sheen inside the car silhouette
     private var layeredCount: Int {
         (0..<8).filter { ArtLoader.exists("vehicle_\($0)_body") }.count
     }
@@ -239,10 +241,19 @@ final class CarWashScene: WonderScene {
             paint.color = .white; paint.colorBlendFactor = 1; paint.alpha = 0; paint.zPosition = 0.5
             body.addChild(paint); paintLayer = paint
         }
-        let wt = ArtLoader.texture("vehicle_\(n)_wheel") ?? Self.wheelTexture()
+        layeredBody = "vehicle_\(n)_body"
+        let clip = SKCropNode()
+        let maskSprite = SKSpriteNode(texture: tex); maskSprite.size = body.size; maskSprite.anchorPoint = body.anchorPoint
+        clip.maskNode = maskSprite
+        clip.zPosition = 3                           // drawn as one group: above wheels (2), below foam (5)
+        car.addChild(clip); mudClip = clip
+        let real = ArtLoader.texture("vehicle_\(n)_wheel")
+        let wt = real ?? Self.wheelTexture()
         for w in m.wheels {
             let node = SKSpriteNode(texture: wt)
-            node.size = CGSize(width: w.r * 2.08 * k, height: w.r * 2.08 * k)
+            // supplied wheel sprites are cropped exactly at the tyre edge (+2 px); procedural ones need a margin
+            let side = real.map { $0.size().width * k } ?? w.r * 2.08 * k
+            node.size = CGSize(width: side, height: side)
             node.position = CGPoint(x: (w.x - m.size[0] / 2) * k, y: (m.ground_y - w.y) * k)
             node.zPosition = 2
             car.addChild(node); wheels.append(node)
@@ -257,7 +268,7 @@ final class CarWashScene: WonderScene {
     }
 
     private func newVehicle() {
-        car.removeAllChildren(); spots = []; stickers = []; wheels = []; paintLayer = nil
+        car.removeAllChildren(); spots = []; stickers = []; wheels = []; paintLayer = nil; layeredBody = nil; mudClip = nil
         cleanAnnounced = false
         if buildLayeredVehicle() { addMud(); arrive(); return }
         let tex = ArtLoader.texture("vehicle_\(vehicleIndex % 4)") ?? Self.carTexture(kind: vehicleIndex % 3)
@@ -283,13 +294,24 @@ final class CarWashScene: WonderScene {
         // dense, overlapping mud so it disappears progressively as you clean
         let bh = body.size.height
         let base = -body.anchorPoint.y * bh               // body bottom in car coordinates
-        for _ in 0..<44 {
+        let mask = layeredBody.flatMap { ArtLoader.mask($0) }
+        let wheelDiscs = wheels.map { ($0.position, $0.size.width * 0.5) }
+        /// Mud only lands on solid bodywork: never in see-through gaps (under the roof handle) or on the tyres.
+        func onBody(_ p: CGPoint) -> Bool {
+            guard let mask else { return true }
+            let u = p.x / carW + 0.5, v = 1 - (p.y - base) / bh
+            return mask.isOpaque(u: u, v: v, threshold: 200) && !wheelDiscs.contains { hypot(p.x - $0.0.x, p.y - $0.0.y) < $0.1 }
+        }
+        var placed = 0, tries = 0
+        while placed < 44 && tries < 600 {
+            tries += 1
             let p = CGPoint(x: CGFloat.random(in: -0.42...0.42) * carW, y: base + CGFloat.random(in: 0.22...0.85) * bh)
+            guard onBody(p) else { continue }
             let s = Spot(p: p, r: carW * CGFloat.random(in: 0.05...0.09))
             s.mud = CGFloat.random(in: 0.6...1)
             s.mudNode.alpha = 0.85; s.foamNode.alpha = 0; s.wetNode.alpha = 0
-            car.addChild(s.mudNode); car.addChild(s.foamNode); car.addChild(s.wetNode)
-            spots.append(s)
+            (mudClip ?? car).addChild(s.mudNode); car.addChild(s.foamNode); (mudClip ?? car).addChild(s.wetNode)
+            spots.append(s); placed += 1
         }
         // muddy wheels (need their own scrub) — on the real wheel positions when the vehicle is layered
         let wheelCentres = wheels.isEmpty ? [CGPoint(x: -0.3 * carW, y: carW * 0.06), CGPoint(x: 0.3 * carW, y: carW * 0.06)] : wheels.map(\.position)
@@ -297,7 +319,7 @@ final class CarWashScene: WonderScene {
             for _ in 0..<4 {
                 let s = Spot(p: CGPoint(x: c.x + .random(in: -12...12), y: c.y + .random(in: -12...12)), r: carW * 0.06)
                 s.isWheel = true
-                car.addChild(s.mudNode); car.addChild(s.foamNode); car.addChild(s.wetNode)
+                (mudClip ?? car).addChild(s.mudNode); car.addChild(s.foamNode); (mudClip ?? car).addChild(s.wetNode)
                 spots.append(s)
             }
         }

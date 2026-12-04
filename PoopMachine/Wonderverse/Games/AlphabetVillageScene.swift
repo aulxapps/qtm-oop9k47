@@ -100,14 +100,12 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         super.didMove(to: view)
         backgroundColor = UIColor(red: 0.86, green: 0.94, blue: 1.0, alpha: 1)
         physicsWorld.gravity = CGVector(dx: 0, dy: -6)
-        if !built, size.width > 10 { build(); built = true }
+        if !built, size.width > 10 { build(); built = true; markLaidOut() }
     }
 
     override func didChangeSize(_ oldSize: CGSize) {
-        guard built else { return }
-        removeAllChildren(); cam.removeAllChildren(); street.removeAllChildren(); hud.removeAllChildren(); bubble.removeAllChildren(); modeButton.removeAllChildren()
-        houses = []; jarStars = []; room = nil; roomPlay = nil
-        build()
+        // Keep the open room, quest and camera position; the village camera re-fits the laid-out area.
+        if built { refitForWindowChange() }
     }
 
     // MARK: Build

@@ -45,10 +45,12 @@ def key_out(rgb, key=MINT, hard=10.0, soft=22.0):
     edge_ids = set(np.unique(np.concatenate([lbl[0], lbl[-1], lbl[:, 0], lbl[:, -1]]))) - {0}
     bg = np.isin(lbl, list(edge_ids))
     # enclosed pockets of (almost) exact backdrop colour, e.g. the gap between legs
+    # (e.g. the gap between legs, or under a roof handle). A seed of near-exact key colour pulls in its whole
+    # soft-threshold component so the pocket edge gets the same soft alpha as the outer silhouette.
     pockets = (d < hard * 0.8) & ~bg
     n2, l2, st2, _ = cv2.connectedComponentsWithStats(pockets.astype(np.uint8))
     for i in range(1, n2):
-        if st2[i, 4] > 0.0008 * h * w: bg |= (l2 == i)
+        if st2[i, 4] > min(0.0008 * h * w, 600): bg |= np.isin(lbl, np.unique(lbl[l2 == i]))
     a = np.ones_like(d, np.float32)
     a[bg] = np.clip((d[bg] - hard) / (soft - hard), 0, 1)
     # keep only the main subject (drop stray specks)
@@ -89,6 +91,19 @@ def process_object(src, name, im):
     cover = float((rgba[..., 3] > 128).mean())
     log(f'- ✅ `{name}` → Art/Objects/{name}.png {size[0]}×{size[1]} RGBA (subject fills {cover:.0%} of its trimmed box)')
 
+HINTS = os.path.join(os.path.dirname(__file__), '..', 'specs', 'vehicle_hints.json')
+
+def tyre_from_hint(rgb, hx, hy, search=220, tol=14):
+    """Measure the dark tyre ring through a hinted hub: horizontal and vertical dark extents give centre and radius."""
+    dark = rgb.astype(int).sum(axis=2) < 200
+    row, col = dark[int(hy), max(0, int(hx) - search):int(hx) + search], dark[max(0, int(hy) - search):int(hy) + search, int(hx)]
+    xs, ys = np.where(row)[0], np.where(col)[0]
+    if len(xs) < 4 or len(ys) < 4: return None
+    x0, x1 = xs.min() + max(0, int(hx) - search), xs.max() + max(0, int(hx) - search)
+    y0, y1 = ys.min() + max(0, int(hy) - search), ys.max() + max(0, int(hy) - search)
+    cx, cy, r = (x0 + x1) / 2, (y0 + y1) / 2, ((x1 - x0) + (y1 - y0)) / 4
+    return (cx, cy, r) if abs(cx - hx) <= tol and abs(cy - hy) <= tol else None
+
 def process_vehicle(src, name, im):
     if not expect(im, [(1536, 1024)], name): return
     rgb = np.asarray(im.convert('RGB'))
@@ -97,43 +112,70 @@ def process_vehicle(src, name, im):
     H, W = alpha.shape
     ys, xs = np.where(alpha > 128); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
     ground = int(y1)
-    # wheels: Hough circles in the lower half of the car
-    gray = cv2.cvtColor(fg, cv2.COLOR_RGB2GRAY); gray[alpha < 128] = 255
-    band = gray[(y0 + y1) // 2: ground + 4]
     L = x1 - x0
-    circles = cv2.HoughCircles(cv2.medianBlur(band, 5), cv2.HOUGH_GRADIENT, dp=1.2, minDist=L * 0.3,
-                               param1=80, param2=30, minRadius=int(L * 0.06), maxRadius=int(L * 0.16))
-    wheels = []
-    if circles is not None:
-        for cx, cy, r in sorted(circles[0], key=lambda c: -c[2])[:4]:
-            cy += (y0 + y1) // 2
-            if abs((cy + r) - ground) < r * 0.35: wheels.append((float(cx), float(cy), float(r)))
-        wheels = sorted(wheels, key=lambda c: c[0])
+    hint = (json.load(open(HINTS)) if os.path.exists(HINTS) else {}).get(name, {})
+    wheels, how = [], 'detected'
+    if 'hubs' in hint:
+        for hx, hy in hint['hubs']:
+            t = tyre_from_hint(rgb, hx, hy)
+            wheels.append(t if t else (float(hx), float(hy), float(hint.get('baseline', ground) - hy)))
+        how = 'from hinted hubs (measured tyre ring)' if all(tyre_from_hint(rgb, *h) for h in hint['hubs']) else 'from hinted hubs'
+        if 'baseline' in hint: ground = int(hint['baseline'])
+    else:
+        gray = cv2.cvtColor(fg, cv2.COLOR_RGB2GRAY); gray[alpha < 128] = 255
+        band = gray[(y0 + y1) // 2: ground + 4]
+        circles = cv2.HoughCircles(cv2.medianBlur(band, 5), cv2.HOUGH_GRADIENT, dp=1.2, minDist=L * 0.3,
+                                   param1=80, param2=30, minRadius=int(L * 0.06), maxRadius=int(L * 0.16))
+        if circles is not None:
+            for cx, cy, r in sorted(circles[0], key=lambda c: -c[2])[:4]:
+                cy += (y0 + y1) // 2
+                if abs((cy + r) - ground) < r * 0.35: wheels.append((float(cx), float(cy), float(r)))
+    wheels = sorted(wheels, key=lambda c: c[0])
     if len(wheels) != 2:   # fall back to the spec positions (28% / 74% of the car length, resting on the ground)
         r = L * 0.105
         wheels = [(x0 + L * 0.28, ground - r, r), (x0 + L * 0.74, ground - r, r)]
+        how = 'spec positions (not detected)'
         log(f'- ⚠️ `{name}`: wheels not detected cleanly; used spec positions')
     rgba = np.dstack([fg, alpha])
-    # wheel sprite from the front wheel (circular crop)
-    cx, cy, r = wheels[1]; R = int(r * 1.04)
-    wheel = rgba[int(cy) - R:int(cy) + R, int(cx) - R:int(cx) + R].copy()
+    # wheel sprite from the front wheel (circular crop exactly at the tyre edge, so no body paint rides along)
+    cx, cy, r = wheels[1]; R = int(round(r + 2))
+    pad = np.zeros((H + 2 * R, W + 2 * R, 4), np.uint8); pad[R:R + H, R:R + W] = rgba
+    wheel = pad[int(round(cy)):int(round(cy)) + 2 * R, int(round(cx)):int(round(cx)) + 2 * R].copy()
     yy, xx = np.mgrid[:wheel.shape[0], :wheel.shape[1]]
-    disc = (((xx - R) ** 2 + (yy - R) ** 2) <= R * R).astype(np.float32)
-    wheel[..., 3] = (wheel[..., 3] * cv2.GaussianBlur(disc, (5, 5), 0)).astype(np.uint8)
+    disc = np.clip(r + 1.0 - np.sqrt((xx - R + 0.5) ** 2 + (yy - R + 0.5) ** 2), 0, 1).astype(np.float32)
+    wheel[..., 3] = (wheel[..., 3] * disc).astype(np.uint8)
     # body: wheel discs replaced by a soft dark wheel-well (the spinning wheel sprite sits on top)
     body = rgba.copy()
     for (wx, wy, wr) in wheels:
-        cv2.circle(body, (int(wx), int(wy)), int(wr * 1.02), (92, 74, 106, 255), -1, lineType=cv2.LINE_AA)
-    # paint layer: light, low-saturation body pixels (not windows/lights), as shading only
-    hsv = cv2.cvtColor(fg, cv2.COLOR_RGB2HSV).astype(np.float32)
-    paint = ((hsv[..., 1] < 0.16 * 255) & (hsv[..., 2] > 0.70 * 255) & (alpha > 200)).astype(np.uint8)
-    for (wx, wy, wr) in wheels: cv2.circle(paint, (int(wx), int(wy)), int(wr * 1.1), 0, -1)
-    paint = cv2.morphologyEx(paint, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+        cv2.circle(body, (int(round(wx)), int(round(wy))), int(wr * 0.99), (44, 36, 40, 255), -1, lineType=cv2.LINE_AA)
+    # paint layer: light, low-saturation body pixels only. Windows (blue), lights (red/amber/yellow faces plus
+    # their bezel rings), hubs and dark details (tyres, smile) are protected so recolouring never touches them.
+    hsv = cv2.cvtColor(fg, cv2.COLOR_RGB2HSV)
+    S, V, Hh = hsv[..., 1].astype(np.float32) / 255, hsv[..., 2].astype(np.float32) / 255, hsv[..., 0]
+    solid = alpha > 200
+    E = lambda k: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
+    glass = solid & (Hh >= 85) & (Hh <= 125) & (S > 0.25)                       # windows (any blue/cyan glass)
+    dark = solid & (V < 0.45)                                                   # tyres, mouth, outlines
+    warm = solid & (S > 0.55) & ((Hh < 38) | (Hh > 160)) & (V > 0.5)            # tail/head light faces
+    for (wx, wy, wr) in wheels: cv2.circle(warm.view(np.uint8), (int(wx), int(wy)), int(wr * 1.15), 0, -1)
+    nl, ll, stl, _ = cv2.connectedComponentsWithStats(warm.astype(np.uint8))
+    lights = np.isin(ll, [i for i in range(1, nl) if stl[i, 4] > 400])
+    def fill_holes(m):   # glints inside windows, eyes inside the headlight face
+        m = m.astype(np.uint8); ff = np.zeros((m.shape[0] + 2, m.shape[1] + 2), np.uint8); f = m.copy()
+        cv2.floodFill(f, ff, (0, 0), 1); return (m | (1 - f)).astype(bool)
+    glass = fill_holes(cv2.morphologyEx(glass.astype(np.uint8), cv2.MORPH_CLOSE, E(9)))
+    lights = fill_holes(cv2.morphologyEx(lights.astype(np.uint8), cv2.MORPH_CLOSE, E(9)))
+    protect = cv2.dilate(glass.astype(np.uint8), E(5)) | cv2.dilate(dark.astype(np.uint8), E(5)) | \
+              cv2.dilate(lights.astype(np.uint8), E(33))                        # 16 px: light bezel rings stay
+    # everything else that is solid is painted bodywork, including its shading (shade is carried by `lum`)
+    paint = (solid & (protect == 0) & (S < 0.55)).astype(np.uint8)
+    for (wx, wy, wr) in wheels: cv2.circle(paint, (int(wx), int(wy)), int(wr * 1.03), 0, -1)
+    paint = cv2.morphologyEx(cv2.morphologyEx(paint, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)), cv2.MORPH_CLOSE, E(5))
     lum = cv2.cvtColor(fg, cv2.COLOR_RGB2GRAY).astype(np.float32)
     lum = np.clip(lum / max(1, np.percentile(lum[paint > 0], 98) if paint.any() else 255) * 255, 0, 255).astype(np.uint8)
     paint_rgba = np.dstack([lum, lum, lum, (cv2.GaussianBlur(paint.astype(np.float32), (3, 3), 0) * 255).astype(np.uint8)])
     # trim all body-space layers with the same box so they stay registered
-    bx0, by0, bx1, by1 = max(0, x0 - 4), max(0, y0 - 4), min(W, x1 + 5), min(H, y1 + 5)
+    bx0, by0, bx1, by1 = max(0, x0 - 4), max(0, y0 - 4), min(W, x1 + 5), min(H, max(y1, ground) + 5)
     body_t, paint_t = body[by0:by1, bx0:bx1], paint_rgba[by0:by1, bx0:bx1]
     out = os.path.join(ART, 'Vehicles'); os.makedirs(out, exist_ok=True)
     Image.fromarray(body_t, 'RGBA').save(os.path.join(out, name + '_body.png'), optimize=True)
@@ -144,7 +186,8 @@ def process_vehicle(src, name, im):
             'paint_fraction': round(float(paint.mean()), 3)}
     json.dump(meta, open(os.path.join(out, name + '.json'), 'w'), indent=1)
     log(f'- ✅ `{name}` → Vehicles/{name}_body.png {meta["size"][0]}×{meta["size"][1]}, _wheel.png {wheel.shape[1]}×{wheel.shape[0]}, '
-        f'_paint.png (paintable {meta["paint_fraction"]:.0%}), {name}.json wheels at ' + ', '.join(f'({w["x"]:.0f},{w["y"]:.0f}) r{w["r"]:.0f}' for w in meta['wheels']))
+        f'_paint.png (paintable {meta["paint_fraction"]:.0%}), {name}.json; wheels {how} at source ' +
+        ', '.join(f'({wx:.0f},{wy:.0f}) r{wr:.0f}' for wx, wy, wr in wheels) + f', ground y {ground}')
 
 def process_jpg(src, name, im, folder, sizes):
     if not expect(im, sizes, name): return

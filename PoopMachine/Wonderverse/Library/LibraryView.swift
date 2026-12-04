@@ -13,8 +13,14 @@ struct LibraryView: View {
 
     var body: some View {
         GeometryReader { geo in
+            // Layout follows the available window width only (iPhone, iPad, Split View, iPhone Duo outer/inner).
             let wide = geo.size.width > 600
-            let cols = Array(repeating: GridItem(.flexible(), spacing: wide ? 26 : 16), count: wide ? 3 : 2)
+            let sidePad: CGFloat = wide ? 40 : 16
+            let gap: CGFloat = wide ? 26 : 16
+            let usable = geo.size.width - SafeArea.leading - SafeArea.trailing - 2 * sidePad
+            let minCover: CGFloat = wide ? 230 : 150
+            let count = min(5, max(2, Int((usable + gap) / (minCover + gap))))
+            let cols = Array(repeating: GridItem(.flexible(), spacing: gap), count: count)
             ZStack(alignment: .top) {
                 LibraryBackdrop(world: world)
 
@@ -30,17 +36,20 @@ struct LibraryView: View {
                                     .animation(.spring(response: 0.55, dampingFraction: 0.75).delay(Double(i) * 0.05), value: appeared)
                             }
                         }
-                        .padding(.horizontal, wide ? 40 : 16)
+                        .padding(.leading, sidePad + SafeArea.leading)
+                        .padding(.trailing, sidePad + SafeArea.trailing)
                         Color.clear.frame(height: 110)
                     }
                 }
 
                 LibraryHeader(world: world)
                     .padding(.top, SafeArea.top + 6)
+                    .padding(.leading, SafeArea.leading)
+                    .padding(.trailing, SafeArea.trailing)
             }
             .overlay(alignment: .bottomTrailing) {
                 WorldSwitchButton(target: world.other)
-                    .padding(.trailing, 18)
+                    .padding(.trailing, 18 + SafeArea.trailing)
                     .padding(.bottom, SafeArea.bottom + 14)
             }
         }
@@ -75,6 +84,8 @@ struct LibraryView: View {
 
 struct LibraryHeader: View {
     let world: World
+    @ScaledMetric(relativeTo: .largeTitle) private var headSize: CGFloat = 40
+    @ScaledMetric(relativeTo: .subheadline) private var subSize: CGFloat = 17
 
     var body: some View {
         HStack(alignment: .center, spacing: 14) {
@@ -95,10 +106,12 @@ struct LibraryHeader: View {
 
             VStack(alignment: .leading, spacing: 0) {
                 Text(world.title)
-                    .font(.system(size: 40, weight: .black, design: .rounded))
+                    .font(.system(size: min(headSize, 52), weight: .black, design: .rounded))
                     .foregroundStyle(world.deep)
+                    .lineLimit(1).minimumScaleFactor(0.6)
                 Text(world.subtitle)
-                    .font(.system(size: 17, weight: .heavy, design: .rounded))
+                    .font(.system(size: min(subSize, 24), weight: .heavy, design: .rounded))
+                    .lineLimit(1).minimumScaleFactor(0.7)
                     .foregroundStyle(world.deep.opacity(0.75))
             }
             .padding(.horizontal, 18).padding(.vertical, 6)
@@ -188,6 +201,7 @@ struct GameCoverCard: View {
     let pressed: Bool
     let shaking: Bool
     @State private var cover: UIImage?
+    @ScaledMetric(relativeTo: .headline) private var titleSize: CGFloat = 17   // Dynamic Type
 
     var body: some View {
         TimelineView(.animation(minimumInterval: 1.0 / 30)) { tl in
@@ -232,7 +246,7 @@ struct GameCoverCard: View {
                 }
             }
             Text(entry.title)
-                .font(.system(size: 17, weight: .black, design: .rounded))
+                .font(.system(size: titleSize, weight: .black, design: .rounded))
                 .foregroundStyle(entry.world.deep)
                 .multilineTextAlignment(.center)
                 .lineLimit(2)
@@ -310,4 +324,7 @@ enum SafeArea {
     }
     static var top: CGFloat { window?.safeAreaInsets.top ?? 44 }
     static var bottom: CGFloat { window?.safeAreaInsets.bottom ?? 20 }
+    /// Side insets can be asymmetric (landscape notch side, iPhone Duo inner display); read both.
+    static var leading: CGFloat { window?.safeAreaInsets.left ?? 0 }
+    static var trailing: CGFloat { window?.safeAreaInsets.right ?? 0 }
 }

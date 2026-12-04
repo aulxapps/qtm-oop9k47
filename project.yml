@@ -43,10 +43,18 @@ targets:
           UIApplicationSupportsMultipleScenes: false
         UIStatusBarHidden: true
         UIViewControllerBasedStatusBarAppearance: true
-        UIRequiresFullScreen: true
+        # Resizable universal app: iPad Split View / Slide Over / Stage Manager and iPhone Duo Split View.
+        # Layout follows the window size, never the device model (iPhone Duo's inner display ignores
+        # supported orientations anyway).
+        UIRequiresFullScreen: false
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         UISupportedInterfaceOrientations~ipad:
           - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
     scheme:
       shared: true

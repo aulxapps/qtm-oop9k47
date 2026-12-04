@@ -1,6 +1,7 @@
 import SpriteKit
 import SwiftUI
 import CoreMotion
+import CoreImage
 
 /// The approved "Magical Playroom" homepage, built from the supplied artwork:
 /// repaired background + cut-out characters, with jelly idles, tap reactions, twinkling lights,
@@ -79,7 +80,19 @@ final class HomeScene: WonderScene {
         if world.parent != nil { relayout() }
     }
 
+    /// Blurred extension of the plate, shown only where a window shape leaves margins around the approved art
+    /// (landscape, iPad / iPhone Duo inner display, narrow Split View). Not part of `world`, so it never parallaxes.
+    private let backdrop = SKEffectNode()
+    private let backdropPlate = SKSpriteNode()
+
     private func build() {
+        backdrop.filter = CIFilter(name: "CIGaussianBlur", parameters: [kCIInputRadiusKey: 28])
+        backdrop.shouldEnableEffects = true
+        backdrop.zPosition = -10
+        backdropPlate.anchorPoint = CGPoint(x: 0.5, y: 0.5)
+        backdropPlate.color = UIColor(red: 1, green: 0.97, blue: 0.93, alpha: 1); backdropPlate.colorBlendFactor = 0.18
+        backdrop.addChild(backdropPlate)
+        addChild(backdrop)
         addChild(world)
         plate.anchorPoint = .zero
         plate.zPosition = 0
@@ -160,9 +173,22 @@ final class HomeScene: WonderScene {
         plate.size = CGSize(width: HomeLayout.canvas.width, height: PH)
 
         let PW = HomeLayout.canvas.width
-        s = max(W / PW, H / PH) * 1.03                      // 3% overscan for parallax
+        // One rule for every window shape (no device checks): cover the window, but never crop away more than
+        // 28% of the art's width or 20% of its height. Wide or very narrow windows therefore show the whole
+        // composition with a soft blurred extension of the plate in the margins.
+        let cover = max(W / PW, H / PH), fit = min(W / PW, H / PH)
+        s = max(fit, min(cover, W / (PW * 0.72), H / (PH * 0.80)))
+        if s >= cover * 0.999 { s *= 1.03 }                 // 3% overscan for parallax when the plate fills the window
+        let margins = PW * s < W - 1 || PH * s < H - 1
+        backdrop.isHidden = !margins
+        if margins {
+            backdropPlate.texture = plate.texture
+            backdropPlate.size = CGSize(width: PW * cover * 1.08, height: PH * cover * 1.08)
+            backdrop.position = CGPoint(x: W / 2, y: H / 2)
+            backdrop.shouldRasterize = false; backdrop.shouldRasterize = true   // re-render once per layout, not per frame
+        }
         let ox = (W - PW * s) / 2
-        let oyTop = (H - PH * s) * (tall ? 0.5 : 0.3)
+        let oyTop = (H - PH * s) * (tall || PW * s < W ? 0.5 : 0.3)   // wide windows crop top and bottom evenly
         basePos = CGPoint(x: ox, y: H - oyTop - PH * s)
         world.setScale(s)
         world.position = basePos

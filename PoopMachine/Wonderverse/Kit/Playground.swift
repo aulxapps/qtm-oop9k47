@@ -372,7 +372,7 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
         if !built, size.width > 10 { rebuild() }
     }
 
-    override func didChangeSize(_ oldSize: CGSize) { if built { rebuild() } }
+    override func didChangeSize(_ oldSize: CGSize) { if built { refitForWindowChange() } }
 
     private func rebuild() {
         removeAllChildren(); removeAllActions(); physicsWorld.removeAllJoints()
@@ -384,6 +384,7 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
         addChild(playground)          // at the scene origin, so scene and playground coordinates are the same
         setUp()
         built = true
+        markLaidOut()
         afterSetUp()
     }
 
