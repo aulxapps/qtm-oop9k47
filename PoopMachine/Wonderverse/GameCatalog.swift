@@ -18,7 +18,7 @@ enum World: String, CaseIterable, Identifiable {
 
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
-    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway
+    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld
     case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon
 }
 
@@ -92,6 +92,7 @@ enum GameCatalog {
         .init(id: "livingStorybooks", title: "Living Storybooks", spokenName: "Living Storybooks!", world: .learn, kind: .premium(.livingStorybooks), hero: "🐛", inDevelopment: true),
         .init(id: "littleSupermarket", title: "Little Supermarket", spokenName: "Little Supermarket!", world: .learn, kind: .premium(.littleSupermarket), hero: "🐱", inDevelopment: true),
         .init(id: "patternRailway", title: "Pattern Railway", spokenName: "Pattern Railway!", world: .learn, kind: .premium(.patternRailway), hero: "🐱", inDevelopment: true),
+        .init(id: "bigSmallWorld", title: "Big and Small World", spokenName: "Big and Small World!", world: .learn, kind: .premium(.bigSmallWorld), hero: "🐱", inDevelopment: true),
         .init(id: "abc", title: "ABC Party", spokenName: "A B C Party!", world: .learn, kind: .classic(.abc), hero: "🍎"),
         .init(id: "traceLetters", title: "Letter Tracing", spokenName: "Letter tracing!", world: .learn, kind: .classic(.traceLetters), hero: "🐛"),
         .init(id: "counting", title: "Counting Fun", spokenName: "Counting fun! One, two, three!", world: .learn, kind: .classic(.counting), hero: "🍓"),

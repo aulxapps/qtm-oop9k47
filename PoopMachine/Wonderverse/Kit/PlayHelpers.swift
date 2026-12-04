@@ -1,0 +1,214 @@
+import SpriteKit
+import UIKit
+
+/// Shared pieces for the premium game scenes: pictures with development stand-ins, things that glide back to their
+/// place, header progress dots, and the base scene for "choose one" rounds.
+enum PlayArt {
+    static let ink = UIColor(red: 0.45, green: 0.33, blue: 0.70, alpha: 1)
+    static let gold = UIColor(red: 1, green: 0.78, blue: 0.30, alpha: 1)
+    static let rose = UIColor(red: 1, green: 0.62, blue: 0.72, alpha: 1)
+    static let mint = UIColor(red: 0.35, green: 0.78, blue: 0.62, alpha: 1)
+
+    static func fit(_ t: CGSize, in side: CGFloat) -> CGSize { let k = side / max(t.width, t.height, 1); return CGSize(width: t.width * k, height: t.height * k) }
+    /// The picture of a word (`obj_<word>`), or its development stand-in.
+    static func picture(_ word: String, standIn: String, side: CGFloat) -> SKSpriteNode {
+        let n = SKSpriteNode(texture: PlayObject.texture(word: word, art: standIn)); n.size = fit(n.texture!.size(), in: side); n.name = word; return n
+    }
+    /// A named art file, or its development stand-in.
+    static func sprite(_ art: String, standIn: String, side: CGFloat) -> SKSpriteNode {
+        let tex = ArtLoader.texture(art) ?? FXTexture.cartoon(standIn)
+        let n = SKSpriteNode(texture: tex); n.size = fit(tex.size(), in: side); return n
+    }
+    /// A system symbol tinted in one colour (drawn by the app, needs no art).
+    static func symbol(_ name: String, side: CGFloat, color: UIColor = ink) -> SKSpriteNode {
+        let n = SKSpriteNode(texture: FXTexture.symbol(name)); n.size = CGSize(width: side, height: side); n.color = color; n.colorBlendFactor = 1; return n
+    }
+    /// A white rounded plate (choice card, tray).
+    static func plate(_ size: CGSize, corner: CGFloat = 0.22) -> SKShapeNode {
+        let p = SKShapeNode(rectOf: size, cornerRadius: min(size.width, size.height) * corner)
+        p.fillColor = UIColor(white: 1, alpha: 0.92); p.strokeColor = ink.withAlphaComponent(0.25); p.lineWidth = 3; p.name = "plate"; return p
+    }
+    /// A round white button with a picture on it.
+    static func disc(radius r: CGFloat, icon: SKNode) -> SKNode {
+        let node = SKNode(), d = SKShapeNode(circleOfRadius: r)
+        d.fillColor = .white; d.strokeColor = ink; d.lineWidth = 5; d.name = "disc"; node.addChild(d); node.addChild(icon); return node
+    }
+    /// One dot per round of a trip (gold when done, white for the current one) and a star once any trip is finished.
+    static func dots(into node: SKNode, count: Int, current: Int, star: Bool) {
+        node.removeAllChildren()
+        for k in 0..<count {
+            let d = SKShapeNode(circleOfRadius: k == current ? 9 : 7)
+            d.fillColor = k < current ? gold : (k == current ? .white : UIColor(white: 1, alpha: 0.5))
+            d.strokeColor = ink.withAlphaComponent(0.5); d.lineWidth = 2
+            d.position = CGPoint(x: (CGFloat(k) - CGFloat(count - 1) / 2) * 26, y: 0); node.addChild(d)
+        }
+        if star { let s = symbol("star.fill", side: 20, color: gold); s.position = CGPoint(x: 0, y: -24); node.addChild(s) }
+    }
+}
+
+/// Things that wait at a home place: they do not fall or spin, can be carried, and glide home when let go anywhere
+/// that does not accept them.
+final class HomingItems {
+    private(set) var all: [(object: PlayObject, home: CGPoint)] = []
+
+    @discardableResult func put(_ word: String, standIn: String, size: CGFloat, tag: String, at home: CGPoint, in playground: Playground) -> PlayObject {
+        let o = PlayObject(word: word, art: standIn, behaviour: .toy, size: size, tags: [tag])
+        o.physicsBody?.affectedByGravity = false; o.physicsBody?.allowsRotation = false; o.physicsBody?.linearDamping = 5
+        o.physicsBody?.collisionBitMask = 0
+        all.append((o, home)); playground.add(o, at: home); return o
+    }
+    func take(_ o: PlayObject, from playground: Playground) { all.removeAll { $0.object === o }; playground.remove(o) }
+    func clear(in playground: Playground?) {
+        playground?.cancelAllTouches()
+        for i in all where i.object.parent != nil { playground?.remove(i.object) }
+        all = []
+    }
+    func object(_ word: String) -> PlayObject? { all.first { $0.object.word == word }?.object }
+    func isNear(_ p: CGPoint, within d: CGFloat) -> Bool { all.contains { hypot($0.object.position.x - p.x, $0.object.position.y - p.y) < d } }
+    /// Call every frame: anything not held glides back to its place.
+    func glideHome() {
+        for i in all where i.object.holder == nil && i.object.parent != nil {
+            let d = CGVector(dx: i.home.x - i.object.position.x, dy: i.home.y - i.object.position.y)
+            i.object.physicsBody?.velocity = hypot(d.dx, d.dy) > 1 ? CGVector(dx: d.dx * 10, dy: d.dy * 10) : .zero
+        }
+    }
+}
+
+/// Base scene for games made of "choose one" rounds: a prompt on top, a few large choices under it, calm pacing
+/// (ChoicePacing), a hint after two wrong choices, progress dots, a star for finished trips, VoiceOver actions.
+/// Subclasses supply the rounds and the pictures.
+class ChoiceGameScene: PlaygroundScene {
+    // What a subclass provides
+    var choiceCount: Int { 3 }
+    var promptShare: CGFloat { 0.5 }
+    var roundsPerTrip: Int { 5 }
+    var roundIndex: Int { 0 }
+    var tripsKey: String { "" }
+    var backdropArt: String { "" }
+    var skyTop: UIColor { UIColor(red: 0.90, green: 0.95, blue: 1, alpha: 1) }
+    var skyBottom: UIColor { UIColor(red: 0.90, green: 0.97, blue: 0.91, alpha: 1) }
+    var promptLine: String { "" }
+    var welcomeLine: String { "" }
+    var tripLine: String { "Well done!" }
+    func buildPrompt(_ node: SKNode, in rect: CGRect) {}
+    func choiceNode(_ k: Int, side: CGFloat) -> SKNode { SKNode() }
+    func choiceName(_ k: Int) -> String { "" }
+    func isRight(_ k: Int) -> Bool { false }
+    func praise(_ k: Int) -> String { "Yes!" }
+    /// Extra effect for a right answer (the prompt may change to show the result).
+    func celebrate(_ k: Int) {}
+    /// Moves the rules on to the next round; true when that finished a trip.
+    func advanceRound() -> Bool { false }
+
+    private(set) var CL = ChoiceLayout()
+    private(set) var pacing = ChoicePacing()
+    let promptNode = SKNode()
+    private let cards = SKNode(), dots = SKNode()
+    private var moving = false
+    private var lastLine: TimeInterval = -9
+    private var prefix = ""
+
+    func say(_ line: String) { Phonics.shared.say(line); lastLine = t }
+    private var tripsDone: Int { tripsKey.isEmpty ? 0 : UserDefaults.standard.integer(forKey: tripsKey) }
+
+    override func setUp() {
+        backdrop(backdropArt, top: skyTop, bottom: skyBottom)
+        playground.speaksWords = false; playground.respawnFood = false
+        promptNode.zPosition = 5; addChild(promptNode)
+        cards.zPosition = 20; addChild(cards)
+        dots.zPosition = 60; addChild(dots)
+        prefix = welcomeLine
+        showRound()
+    }
+
+    private func showRound() {
+        pacing = ChoicePacing()
+        // the number of choices may change from round to round, so the layout is worked out for each round
+        CL = ChoiceLayout.compute(width: size.width, height: size.height,
+                                  insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing),
+                                  count: choiceCount, promptShare: promptShare)
+        dots.position = CL.frame.progress; dots.setScale(CL.frame.progressScale)
+        promptNode.removeAllActions(); promptNode.removeAllChildren(); buildPrompt(promptNode, in: CL.prompt)
+        cards.removeAllActions(); cards.removeAllChildren()
+        for k in 0..<choiceCount {
+            let card = SKNode(), s = CL.choiceSize
+            card.position = CL.choices[k]; card.name = "card\(k)"
+            card.addChild(PlayArt.plate(CGSize(width: s, height: s)))
+            let content = choiceNode(k, side: s * 0.78); content.zPosition = 1; card.addChild(content)
+            cards.addChild(card)
+        }
+        PlayArt.dots(into: dots, count: roundsPerTrip, current: roundIndex, star: tripsDone > 0)
+        let ready: () -> Void = { [weak self] in
+            guard let self else { return }
+            self.moving = false
+            self.say(self.prefix.isEmpty ? self.promptLine : self.prefix + " " + self.promptLine); self.prefix = ""
+        }
+        moving = true
+        if CalmMotion.enabled { cards.alpha = 1; promptNode.alpha = 1; ready() }
+        else { cards.alpha = 0; promptNode.alpha = 0; promptNode.run(.fadeIn(withDuration: 0.25)); cards.run(.fadeIn(withDuration: 0.25), completion: ready) }
+    }
+
+    private func card(_ k: Int) -> SKNode? { cards.childNode(withName: "card\(k)") }
+    private func plate(_ k: Int) -> SKShapeNode? { card(k)?.childNode(withName: "plate") as? SKShapeNode }
+
+    func choose(_ k: Int) {
+        guard !moving, k >= 0, k < choiceCount else { return }
+        switch pacing.choose(isRight: isRight(k), at: t) {
+        case .correct:
+            plate(k)?.strokeColor = PlayArt.gold; plate(k)?.lineWidth = 8
+            for j in 0..<choiceCount where j != k { card(j)?.removeAllActions(); card(j)?.setScale(1); card(j)?.alpha = 0.4 }
+            card(k)?.removeAllActions(); card(k)?.setScale(1)
+            if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.12, duration: 0.14), .scale(to: 1, duration: 0.18)])) }
+            Sfx.chime(79 + roundIndex * 2); Burst.emit(.sparkles, at: CL.choices[k], in: self, count: 10)
+            say(praise(k)); celebrate(k)
+        case .tryAgain(let hint):
+            Sfx.boing()                                              // calm: nothing is lost, just try another one
+            if !CalmMotion.enabled, let c = card(k), c.action(forKey: "no") == nil {
+                c.run(.sequence([.moveBy(x: -7, y: 0, duration: 0.05), .moveBy(x: 14, y: 0, duration: 0.1), .moveBy(x: -7, y: 0, duration: 0.05)]), withKey: "no")
+            }
+            if t - lastLine > 2 { say(hint ? promptLine : "Hmm, try another one.") }
+            if hint { showHint() }
+        case .ignored:
+            break                                                    // still pausing after the last choice
+        }
+    }
+
+    private func showHint() {
+        for k in 0..<choiceCount where isRight(k) {
+            plate(k)?.strokeColor = PlayArt.gold; plate(k)?.lineWidth = 7
+            if !CalmMotion.enabled, let c = card(k), c.action(forKey: "hint") == nil {
+                c.run(.repeatForever(.sequence([.scale(to: 1.07, duration: 0.5), .scale(to: 1, duration: 0.5)])), withKey: "hint")
+            }
+        }
+    }
+
+    override func handleTap(at p: CGPoint) -> Bool {
+        if let k = CL.choiceIndex(at: p) { choose(k); return true }
+        if CL.prompt.contains(p) { if !moving, t - lastLine > 0.8 { say(promptLine) }; return true }     // hear it again
+        return false
+    }
+
+    override func step(_ dt: TimeInterval) {
+        // a right answer is enjoyed for ChoicePacing.correctPause on the scene's clock, then the next round comes
+        guard !moving, pacing.next(at: t) else { return }
+        if advanceRound() {
+            if !tripsKey.isEmpty { let d = UserDefaults.standard; d.set(d.integer(forKey: tripsKey) + 1, forKey: tripsKey) }
+            Sfx.chime(91); Burst.emit(.stars, at: .zero, in: self, count: 16)
+            prefix = tripLine
+        }
+        moving = true
+        if CalmMotion.enabled { showRound() }
+        else { promptNode.run(.fadeOut(withDuration: 0.25)); cards.run(.fadeOut(withDuration: 0.25)) { [weak self] in self?.showRound() } }
+    }
+
+    // MARK: VoiceOver
+
+    override var accessibilitySummary: String {
+        promptLine + " Choices: " + (0..<choiceCount).map { choiceName($0) }.joined(separator: ", ") + ". Round \(roundIndex + 1) of \(roundsPerTrip)."
+    }
+    override var accessibilityActionNames: [String] { ["Hear it again"] + (0..<choiceCount).map { "Choose \(choiceName($0))" } }
+    override func performAccessibilityAction(_ name: String) {
+        if name == "Hear it again" { say(promptLine); return }
+        if let k = (0..<choiceCount).first(where: { "Choose \(choiceName($0))" == name }) { choose(k) }
+    }
+}

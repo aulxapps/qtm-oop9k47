@@ -3015,12 +3015,31 @@
   },
   "bigSmallWorld": {
    "world": "learn",
-   "status": "planned",
    "title": "Big and Small World",
    "assets": [
     [
      "cover_bigSmallWorld",
      "cover"
+    ],
+    [
+     "bigsmall_bg",
+     "background"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_ant",
+     "object"
+    ],
+    [
+     "obj_aeroplane",
+     "object"
+    ],
+    [
+     "obj_alligator",
+     "object"
     ]
    ]
   },

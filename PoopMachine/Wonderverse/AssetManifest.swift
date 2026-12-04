@@ -18,7 +18,7 @@ enum AssetManifest {
         "livingStorybooks": ["cover_livingStorybooks", "village_interior", "obj_ant", "obj_apple", "obj_aeroplane", "obj_alligator"],
         "littleSupermarket": ["cover_littleSupermarket", "market_bg", "market_basket", "market_till", "obj_apple", "obj_banana", "obj_orange", "obj_grapes", "obj_bread", "obj_milk", "obj_egg", "obj_honey", "obj_carrot", "obj_tomato", "obj_corn", "obj_cheese"],
         "patternRailway": ["cover_patternRailway", "railway_bg", "railway_engine", "railway_carriage", "obj_apple", "obj_ant", "obj_aeroplane", "obj_alligator"],
-        "bigSmallWorld": ["cover_bigSmallWorld"],
+        "bigSmallWorld": ["cover_bigSmallWorld", "bigsmall_bg", "obj_apple", "obj_ant", "obj_aeroplane", "obj_alligator"],
         "numberConstruction": ["cover_numberConstruction"],
         "puzzleKingdom": ["cover_puzzleKingdom"],
         "weatherScientist": ["cover_weatherScientist"],

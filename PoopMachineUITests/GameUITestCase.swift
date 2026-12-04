@@ -1,0 +1,62 @@
+import XCTest
+
+/// Shared base for the premium games' native QA (consolidated review, developer switch only): launch straight into
+/// one game, tap by position, keep screenshots for the reviewer, and the common interruption/rotation/return check.
+class GameUITestCase: XCTestCase {
+    var app: XCUIApplication!
+    /// Stable id of the game under test, and its library ("learn" or "fun").
+    var gameID: String { "" }
+    var world: String { "learn" }
+
+    override func setUp() {
+        continueAfterFailure = false
+        app = XCUIApplication()
+        app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-unlockAll", "YES", "-startScreen", "game:\(gameID)"]
+        app.launch()
+        XCTAssertTrue(app.descendants(matching: .any)["back"].waitForExistence(timeout: 10))
+        sleep(2)
+    }
+    override func tearDown() { XCUIDevice.shared.orientation = .portrait }
+
+    func at(_ x: CGFloat, _ y: CGFloat) -> XCUICoordinate { app.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)) }
+    func snap(_ n: String) { let a = XCTAttachment(screenshot: app.screenshot()); a.name = "\(gameID)-\(n)"; a.lifetime = .keepAlways; add(a) }
+
+    /// Where a ChoiceGameScene puts its choices (same arithmetic as ChoiceLayout, with the usual safe-area insets of
+    /// the window's shape; close enough for taps on cards of 76 pt or more).
+    func choicePoints(_ n: Int, share: CGFloat = 0.5) -> [XCUICoordinate] {
+        let f = app.windows.firstMatch.frame, W = f.width, H = f.height, portrait = H > W
+        let top: CGFloat = portrait ? (H >= 800 ? 59 : 20) : 0, bottom: CGFloat = portrait ? (H >= 800 ? 34 : 0) : 21, side: CGFloat = portrait || W > 1000 ? 0 : 59
+        let bodyTop = top + 10 + 72 + 10, bodyBottom = H - bottom - 12, bodyW = W - 2 * side - 20, bodyH = bodyBottom - bodyTop
+        let choicesH = bodyH * (1 - share), cols = bodyW / CGFloat(n) * 0.86 >= 84 ? n : (n + 1) / 2, rows = (n + cols - 1) / cols
+        let cellW = bodyW / CGFloat(cols), cellH = choicesH / CGFloat(rows), size = min(cellW * 0.86, cellH * 0.86, 170), pitch = min(cellW, size * 1.3)
+        return (0..<n).map { k in
+            let r = k / cols, inRow = min(cols, n - r * cols), i = k % cols
+            let x = W / 2 + (CGFloat(i) - CGFloat(inRow - 1) / 2) * pitch, y = bodyBottom - choicesH + (CGFloat(r) + 0.5) * cellH
+            return app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: x, dy: y))
+        }
+    }
+
+    /// Plays rounds of a choice game by tapping every choice in turn (one of them is right), waiting out the pause
+    /// after a wrong choice and the change of round.
+    func playChoiceRounds(_ rounds: Int, choices n: @autoclosure () -> Int, share: CGFloat = 0.5) {
+        for r in 0..<rounds {
+            for p in choicePoints(n(), share: share) { p.tap(); sleep(1) }
+            if r == 0 { snap("first-round-done") }
+            sleep(3)
+        }
+        XCTAssertEqual(app.state, .runningForeground)
+    }
+
+    /// Home button and back, rotation, then the back button: must land in the game's own library.
+    func interruptRotateAndReturn() {
+        XCUIDevice.shared.press(.home); sleep(2); app.activate()
+        let back = app.descendants(matching: .any)["back"]
+        XCTAssertTrue(back.waitForExistence(timeout: 5))
+        XCUIDevice.shared.orientation = .landscapeLeft; sleep(1)
+        XCTAssertTrue(back.isHittable); snap("landscape")
+        XCUIDevice.shared.orientation = .portrait; sleep(1)
+        back.press(forDuration: 1.2)
+        XCTAssertTrue(app.descendants(matching: .any)["game.\(gameID)"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.descendants(matching: .any)[world == "learn" ? "game.bubblePop" : "game.abc"].exists, "landed in the other library")
+    }
+}
