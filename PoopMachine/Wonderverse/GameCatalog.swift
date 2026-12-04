@@ -18,8 +18,8 @@ enum World: String, CaseIterable, Identifiable {
 
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
-    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld, numberConstruction, puzzleKingdom
-    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon, constructionParadise, themePark
+    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld, numberConstruction, puzzleKingdom, weatherScientist, discoverUniverse, seedToFlower
+    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon, constructionParadise, themePark, iceCreamFactory, animalSpa, bubbleUniverse
 }
 
 /// How a catalogue entry is played.
@@ -95,6 +95,9 @@ enum GameCatalog {
         .init(id: "bigSmallWorld", title: "Big and Small World", spokenName: "Big and Small World!", world: .learn, kind: .premium(.bigSmallWorld), hero: "🐱", inDevelopment: true),
         .init(id: "numberConstruction", title: "Number Construction Site", spokenName: "Number Construction Site!", world: .learn, kind: .premium(.numberConstruction), hero: "🐱", inDevelopment: true),
         .init(id: "puzzleKingdom", title: "Puzzle Kingdom", spokenName: "Puzzle Kingdom!", world: .learn, kind: .premium(.puzzleKingdom), hero: "🐱", inDevelopment: true),
+        .init(id: "weatherScientist", title: "Little Weather Scientist", spokenName: "Little Weather Scientist!", world: .learn, kind: .premium(.weatherScientist), hero: "🐱", inDevelopment: true),
+        .init(id: "discoverUniverse", title: "Discover the Universe", spokenName: "Discover the Universe!", world: .learn, kind: .premium(.discoverUniverse), hero: "🐱", inDevelopment: true),
+        .init(id: "seedToFlower", title: "From Seed to Flower", spokenName: "From Seed to Flower!", world: .learn, kind: .premium(.seedToFlower), hero: "🐱", inDevelopment: true),
         .init(id: "abc", title: "ABC Party", spokenName: "A B C Party!", world: .learn, kind: .classic(.abc), hero: "🍎"),
         .init(id: "traceLetters", title: "Letter Tracing", spokenName: "Letter tracing!", world: .learn, kind: .classic(.traceLetters), hero: "🐛"),
         .init(id: "counting", title: "Counting Fun", spokenName: "Counting fun! One, two, three!", world: .learn, kind: .classic(.counting), hero: "🍓"),
@@ -118,6 +121,9 @@ enum GameCatalog {
         .init(id: "myLittleDragon", title: "My Little Dragon", spokenName: "My Little Dragon!", world: .fun, kind: .premium(.myLittleDragon), hero: "🐷", inDevelopment: true),
         .init(id: "constructionParadise", title: "Construction Paradise", spokenName: "Construction Paradise!", world: .fun, kind: .premium(.constructionParadise), hero: "🐷", inDevelopment: true),
         .init(id: "themePark", title: "Magical Theme Park", spokenName: "Magical Theme Park!", world: .fun, kind: .premium(.themePark), hero: "🐷", inDevelopment: true),
+        .init(id: "iceCreamFactory", title: "Ice Cream Factory", spokenName: "Ice Cream Factory!", world: .fun, kind: .premium(.iceCreamFactory), hero: "🐷", inDevelopment: true),
+        .init(id: "animalSpa", title: "Animal Spa", spokenName: "Animal Spa!", world: .fun, kind: .premium(.animalSpa), hero: "🐷", inDevelopment: true),
+        .init(id: "bubbleUniverse", title: "Bubble Universe", spokenName: "Bubble Universe!", world: .fun, kind: .premium(.bubbleUniverse), hero: "🐷", inDevelopment: true),
         .init(id: "bubblePop", title: "Bubble Pop", spokenName: "Bubble pop!", world: .fun, kind: .classic(.bubblePop), hero: "🐙"),
         .init(id: "flush", title: "Flush!", spokenName: "Flush!", world: .fun, kind: .classic(.flush), hero: "💩"),
         .init(id: "bath", title: "Bath Time", spokenName: "Bath time!", world: .fun, kind: .classic(.bath), hero: "🦆"),

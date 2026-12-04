@@ -3097,34 +3097,151 @@
   },
   "weatherScientist": {
    "world": "learn",
-   "status": "planned",
    "title": "Little Weather Scientist",
    "assets": [
     [
      "cover_weatherScientist",
      "cover"
+    ],
+    [
+     "weather_bg",
+     "background"
+    ],
+    [
+     "weather_sunny",
+     "sprite"
+    ],
+    [
+     "weather_rainy",
+     "sprite"
+    ],
+    [
+     "weather_snowy",
+     "sprite"
+    ],
+    [
+     "weather_windy",
+     "sprite"
+    ],
+    [
+     "obj_sunhat",
+     "sprite"
+    ],
+    [
+     "obj_umbrella",
+     "sprite"
+    ],
+    [
+     "obj_mittens",
+     "sprite"
+    ],
+    [
+     "obj_kite",
+     "sprite"
     ]
    ]
   },
   "discoverUniverse": {
    "world": "learn",
-   "status": "planned",
    "title": "Discover the Universe",
    "assets": [
     [
      "cover_discoverUniverse",
      "cover"
+    ],
+    [
+     "universe_bg",
+     "background"
+    ],
+    [
+     "universe_sun",
+     "sprite"
+    ],
+    [
+     "universe_moon",
+     "sprite"
+    ],
+    [
+     "universe_earth",
+     "sprite"
+    ],
+    [
+     "universe_star",
+     "sprite"
+    ],
+    [
+     "universe_rocket",
+     "sprite"
+    ],
+    [
+     "universe_saturn",
+     "sprite"
+    ],
+    [
+     "universe_comet",
+     "sprite"
+    ],
+    [
+     "universe_astronaut",
+     "sprite"
+    ],
+    [
+     "universe_telescope",
+     "sprite"
     ]
    ]
   },
   "seedToFlower": {
    "world": "learn",
-   "status": "planned",
    "title": "From Seed to Flower",
    "assets": [
     [
      "cover_seedToFlower",
      "cover"
+    ],
+    [
+     "seed_bg",
+     "background"
+    ],
+    [
+     "seed_seed",
+     "sprite"
+    ],
+    [
+     "seed_sprout",
+     "sprite"
+    ],
+    [
+     "seed_bud",
+     "sprite"
+    ],
+    [
+     "seed_flower",
+     "sprite"
+    ],
+    [
+     "seed_thirsty",
+     "sprite"
+    ],
+    [
+     "seed_shade",
+     "sprite"
+    ],
+    [
+     "seed_pot",
+     "sprite"
+    ],
+    [
+     "seed_water",
+     "sprite"
+    ],
+    [
+     "seed_sun",
+     "sprite"
+    ],
+    [
+     "seed_bee",
+     "sprite"
     ]
    ]
   },
@@ -3581,34 +3698,183 @@
   },
   "iceCreamFactory": {
    "world": "fun",
-   "status": "planned",
    "title": "Ice Cream Factory",
    "assets": [
     [
      "cover_iceCreamFactory",
      "cover"
+    ],
+    [
+     "icecream_bg",
+     "background"
+    ],
+    [
+     "icecream_sundae",
+     "sprite"
+    ],
+    [
+     "icecream_cone",
+     "sprite"
+    ],
+    [
+     "icecream_lolly",
+     "sprite"
+    ],
+    [
+     "icecream_churn",
+     "sprite"
+    ],
+    [
+     "icecream_jug",
+     "sprite"
+    ],
+    [
+     "icecream_freezer",
+     "sprite"
+    ],
+    [
+     "icecream_bell",
+     "sprite"
+    ],
+    [
+     "obj_vanilla",
+     "sprite"
+    ],
+    [
+     "obj_strawberry",
+     "sprite"
+    ],
+    [
+     "obj_blueberry",
+     "sprite"
+    ],
+    [
+     "obj_banana",
+     "sprite"
+    ],
+    [
+     "obj_cherry",
+     "sprite"
+    ],
+    [
+     "obj_sprinkles",
+     "sprite"
+    ],
+    [
+     "obj_wafer",
+     "sprite"
     ]
    ]
   },
   "animalSpa": {
    "world": "fun",
-   "status": "planned",
    "title": "Animal Spa",
    "assets": [
     [
      "cover_animalSpa",
      "cover"
+    ],
+    [
+     "spa_bg",
+     "background"
+    ],
+    [
+     "spa_puppy",
+     "sprite"
+    ],
+    [
+     "spa_kitten",
+     "sprite"
+    ],
+    [
+     "spa_bunny",
+     "sprite"
+    ],
+    [
+     "spa_shower",
+     "sprite"
+    ],
+    [
+     "spa_dryer",
+     "sprite"
+    ],
+    [
+     "spa_comb",
+     "sprite"
+    ],
+    [
+     "obj_towel",
+     "sprite"
+    ],
+    [
+     "obj_brush",
+     "sprite"
+    ],
+    [
+     "obj_bow",
+     "sprite"
+    ],
+    [
+     "obj_soap",
+     "sprite"
+    ],
+    [
+     "obj_sponge",
+     "sprite"
     ]
    ]
   },
   "bubbleUniverse": {
    "world": "fun",
-   "status": "planned",
    "title": "Bubble Universe",
    "assets": [
     [
      "cover_bubbleUniverse",
      "cover"
+    ],
+    [
+     "bubbles_bg",
+     "background"
+    ],
+    [
+     "bubbles_bowl",
+     "sprite"
+    ],
+    [
+     "bubbles_giant",
+     "sprite"
+    ],
+    [
+     "bubbles_machine",
+     "sprite"
+    ],
+    [
+     "bubbles_blow",
+     "sprite"
+    ],
+    [
+     "bubbles_pop",
+     "sprite"
+    ],
+    [
+     "obj_soap",
+     "sprite"
+    ],
+    [
+     "obj_water",
+     "sprite"
+    ],
+    [
+     "obj_wand",
+     "sprite"
+    ],
+    [
+     "obj_star",
+     "sprite"
+    ],
+    [
+     "obj_fish",
+     "sprite"
     ]
    ]
   },

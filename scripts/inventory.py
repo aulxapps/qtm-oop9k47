@@ -29,8 +29,9 @@ for f in glob.glob(os.path.join(ROOT, 'PoopMachine/Wonderverse/Games/*.swift')):
         body = src[pos:marks[k + 1][0] if k + 1 < len(marks) else len(src)]
         scenes[name] = dict(file=os.path.relpath(f, ROOT), base=base, loc=body.count('\n'),
                             touches=len(re.findall(r'override func touches(Began|Moved|Ended|Cancelled)', body)),
-                            playground='Playground(' in body or base in ('PlaygroundScene', 'ChoiceGameScene'), choice=base == 'ChoiceGameScene',
-                            voice='accessibilityActionNames' in body or base == 'ChoiceGameScene')
+                            playground='Playground(' in body or base in ('PlaygroundScene', 'ChoiceGameScene', 'QuizGameScene', 'StepsGameScene'),
+                            choice=base in ('ChoiceGameScene', 'QuizGameScene'), steps=base == 'StepsGameScene',
+                            voice='accessibilityActionNames' in body or base in ('ChoiceGameScene', 'QuizGameScene', 'StepsGameScene'))
 
 unit = {os.path.basename(f): open(f).read() for f in glob.glob(os.path.join(ROOT, 'PoopMachineTests/*.swift'))}
 ui = {os.path.basename(f): open(f).read() for f in glob.glob(os.path.join(ROOT, 'PoopMachineUITests/*.swift'))}
@@ -123,7 +124,7 @@ for world, label in (('learn', 'LEARN (32)'), ('fun', 'FUN (31)')):
         if r['world'] != world: continue
         sc = r['sc']
         route = f"`{r['scene']}`" if r['scene'] else N
-        inter = N if not sc else (f"{'Shared choice rounds (tap, pause, hint)' if sc['choice'] else 'Playground engine (tap, drag, feed)' if sc['playground'] else 'own touch handling'}"
+        inter = N if not sc else (f"{'Shared choice rounds (tap, pause, hint)' if sc['choice'] else 'Shared steps (carry or tap things, big button)' if sc['steps'] else 'Playground engine (tap, drag, feed)' if sc['playground'] else 'own touch handling'}"
                                   f"{', own handlers ×' + str(sc['touches']) if sc['touches'] and sc['playground'] else ''}, {sc['loc']} lines"
                                   f"{', VoiceOver actions' if sc['voice'] else ''}")
         artc = f"{r['have']}/{r['need']}" + (' (cover only listed)' if not r['entry'] else '') + (f" present, {len(r['pending'])} awaiting approval" if r['pending'] else '')

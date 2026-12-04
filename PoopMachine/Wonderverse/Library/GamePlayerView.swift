@@ -191,6 +191,12 @@ struct PremiumGameHost: View {
             case .constructionParadise: s = ConstructionParadiseScene(size: sz)
             case .themePark: s = ThemeParkScene(size: sz)
             case .puzzleKingdom: s = PuzzleKingdomScene(size: sz)
+            case .weatherScientist: s = WeatherScientistScene(size: sz)
+            case .iceCreamFactory: s = IceCreamFactoryScene(size: sz)
+            case .discoverUniverse: s = DiscoverUniverseScene(size: sz)
+            case .animalSpa: s = AnimalSpaScene(size: sz)
+            case .seedToFlower: s = SeedToFlowerScene(size: sz)
+            case .bubbleUniverse: s = BubbleUniverseScene(size: sz)
             }
             s.isPaused = paused
             s.scaleMode = .resizeFill
