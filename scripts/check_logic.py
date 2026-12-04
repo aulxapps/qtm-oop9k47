@@ -70,16 +70,16 @@ for f in ('PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift', 'PoopMachi
             if any(0x2600 <= ord(c) <= 0x27BF or ord(c) >= 0x1F300 for c in lit): emoji.append(f'{f.split("/")[-1]}:{n}')
 check(not emoji, f'emoji in child-facing labels: {emoji}')
 cat = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/GameCatalog.swift')]
-check(cat.count('inDevelopment: true') == 45, 'all 45 premium games still behind the developer switch')
+check(cat.count('inDevelopment: true') == 63, 'all 63 premium games still behind the developer switch')
 print('Offline/audio: no network APIs; speech + loops stop on exit/pause; rest time pauses premium games; back button in safe area; '
-      'no emoji labels; 45 premium games gated')
+      'no emoji labels; 63 premium games gated')
 
 # both libraries: what a child sees vs the developer switch; free games; vehicle data integrity
 ents = re.findall(r'id: "([^"]+)", title: "[^"]+", spokenName: "[^"]*", world: \.(\w+), kind: \.(\w+)\((?:\.(\w+))?.*?\)(.*?)\),\n', cat)
 lib = {w: [i for i, ww, k, _, rest in ents if ww == w and (k == 'classic' or 'inDevelopment: true' not in rest)] for w in ('learn', 'fun')}
 dev = {w: [i for i, ww, *_ in ents if ww == w] for w in ('learn', 'fun')}
 check(len(lib['learn']) == 9 and len(lib['fun']) == 17, f"child libraries should show the original 9 + 17, got {len(lib['learn'])} + {len(lib['fun'])}")
-check(len(dev['learn']) == 41 and len(dev['fun']) == 30, 'developer switch should add the 32 + 13 premium games')
+check(len(dev['learn']) == 41 and len(dev['fun']) == 48, 'developer switch should add the 32 + 31 premium games')
 store = code[os.path.join(ROOT, 'PoopMachine/Support/Store.swift')]
 check('static let freeTemplates: [GameTemplate] = [.bubblePop, .abc, .flush]' in store, 'free games changed')
 veh = sorted(glob.glob(os.path.join(ROOT, 'PoopMachine/Art/Vehicles/vehicle_*_body.png')))
@@ -93,7 +93,7 @@ print(f"Libraries: child LEARN {len(lib['learn'])} / FUN {len(lib['fun'])} origi
       f"{len(dev['learn'])} / {len(dev['fun'])}; free games unchanged; {len(veh)} layered vehicles complete; covers ≥150 pt")
 
 import runpy
-for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py', 'scripts/check_village_layout.py', 'scripts/check_wordbook.py', 'scripts/check_bakery.py', 'scripts/check_story.py', 'scripts/check_supermarket.py', 'scripts/check_choice_kit.py', 'scripts/check_steps_kit.py', 'scripts/check_pattern.py', 'scripts/check_dragon.py', 'scripts/check_bigsmall.py', 'scripts/check_numcon.py', 'scripts/check_construction.py', 'scripts/check_themepark.py', 'scripts/check_puzzle.py', 'scripts/check_weatherScientist.py', 'scripts/check_iceCreamFactory.py', 'scripts/check_discoverUniverse.py', 'scripts/check_animalSpa.py', 'scripts/check_seedToFlower.py', 'scripts/check_bubbleUniverse.py', 'scripts/check_wildlifeDiscovery.py', 'scripts/check_oceanLab.py', 'scripts/check_feelingsVillage.py', 'scripts/check_recyclingCentre.py', 'scripts/check_shadowTheatre.py', 'scripts/check_whatHappensNext.py', 'scripts/check_oppositesAdventure.py', 'scripts/check_aroundTheWorld.py', 'scripts/check_roadSafetyTown.py', 'scripts/check_memoryMansion.py', 'scripts/check_musicalRainbow.py', 'scripts/check_animalDoctor.py', 'scripts/check_pottyAdventure.py', 'scripts/check_healthyHabits.py', 'scripts/check_animalOrchestra.py', 'scripts/check_buildARobot.py', 'scripts/inventory.py', 'scripts/check_pose_pipeline.py'):
+for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py', 'scripts/check_village_layout.py', 'scripts/check_wordbook.py', 'scripts/check_bakery.py', 'scripts/check_story.py', 'scripts/check_supermarket.py', 'scripts/check_types.py', 'scripts/check_choice_kit.py', 'scripts/check_steps_kit.py', 'scripts/check_pattern.py', 'scripts/check_dragon.py', 'scripts/check_bigsmall.py', 'scripts/check_numcon.py', 'scripts/check_construction.py', 'scripts/check_themepark.py', 'scripts/check_puzzle.py', 'scripts/check_weatherScientist.py', 'scripts/check_iceCreamFactory.py', 'scripts/check_discoverUniverse.py', 'scripts/check_animalSpa.py', 'scripts/check_seedToFlower.py', 'scripts/check_bubbleUniverse.py', 'scripts/check_wildlifeDiscovery.py', 'scripts/check_oceanLab.py', 'scripts/check_feelingsVillage.py', 'scripts/check_recyclingCentre.py', 'scripts/check_shadowTheatre.py', 'scripts/check_whatHappensNext.py', 'scripts/check_oppositesAdventure.py', 'scripts/check_aroundTheWorld.py', 'scripts/check_roadSafetyTown.py', 'scripts/check_memoryMansion.py', 'scripts/check_musicalRainbow.py', 'scripts/check_animalDoctor.py', 'scripts/check_pottyAdventure.py', 'scripts/check_healthyHabits.py', 'scripts/check_animalOrchestra.py', 'scripts/check_buildARobot.py', 'scripts/check_squishyMonsterLand.py', 'scripts/check_snowWonderland.py', 'scripts/check_surpriseEggKingdom.py', 'scripts/check_ultimatePoopMachine.py', 'scripts/check_miniatureAirport.py', 'scripts/check_interactiveDollhouse.py', 'scripts/check_magicalBeach.py', 'scripts/check_puppetTheatre.py', 'scripts/check_animalFashionStudio.py', 'scripts/check_robotWorkshop.py', 'scripts/check_pirateIsland.py', 'scripts/check_kineticSand.py', 'scripts/check_spaceStation.py', 'scripts/check_fantasyCastle.py', 'scripts/check_happyFarm.py', 'scripts/check_musicalWaterPark.py', 'scripts/check_toyWorkshop.py', 'scripts/check_paintStudio.py', 'scripts/inventory.py', 'scripts/check_pose_pipeline.py'):
     if os.path.exists(os.path.join(ROOT, extra)): fails += runpy.run_path(os.path.join(ROOT, extra)).get('FAILS', [])
 
 if fails:

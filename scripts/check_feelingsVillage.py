@@ -3,10 +3,10 @@ import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gamecheck as G
 def body(check):
-    src = G.read('PoopMachine/Wonderverse/Logic/FeelingsGame.swift'); scene = G.read('PoopMachine/Wonderverse/Games/FeelingsVillageScene.swift')
+    src = G.read('PoopMachine/Wonderverse/Logic/FeelingsVillageGame.swift'); scene = G.read('PoopMachine/Wonderverse/Games/FeelingsVillageScene.swift')
     table = lambda name: dict(re.findall(r'"(\w+)": "([^"]*)"', re.search(rf'static let {name}: \[String: String\] = \[(.*?)\]\n', src, re.S).group(1)))
     objs, arts, questions, answers = table('standIns'), table('arts'), table('questions'), table('answers') if 'static let answers' in src else {}; drawn = table('drawn')
-    rounds, ev = G.quiz_game(check, 'feelingsVillage', 'FeelingsVillageScene', 'learn', 'FeelingsGame.swift', {'cover_feelingsVillage', 'feelings_bg'} | {'feelings_' + k for k in arts} | {'obj_' + k for k in objs} | set(),
+    rounds, ev = G.quiz_game(check, 'feelingsVillage', 'FeelingsVillageScene', 'learn', 'FeelingsVillageGame.swift', {'cover_feelingsVillage', 'feelings_bg'} | {'feelings_' + k for k in arts} | {'obj_' + k for k in objs} | set(),
                              ('feelings_bg',), ('"feelings_\\(key)"',))
     used = set()
     for n, (p, ch, a) in enumerate(rounds):

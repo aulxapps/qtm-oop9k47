@@ -19,7 +19,7 @@ enum World: String, CaseIterable, Identifiable {
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
     case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld, numberConstruction, puzzleKingdom, weatherScientist, discoverUniverse, seedToFlower, wildlifeDiscovery, oceanLab, feelingsVillage, recyclingCentre, shadowTheatre, whatHappensNext, oppositesAdventure, aroundTheWorld, roadSafetyTown, memoryMansion, musicalRainbow, animalDoctor, pottyAdventure, healthyHabits, animalOrchestra, buildARobot
-    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon, constructionParadise, themePark, iceCreamFactory, animalSpa, bubbleUniverse
+    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon, constructionParadise, themePark, iceCreamFactory, animalSpa, bubbleUniverse, squishyMonsterLand, snowWonderland, surpriseEggKingdom, ultimatePoopMachine, miniatureAirport, interactiveDollhouse, magicalBeach, puppetTheatre, animalFashionStudio, robotWorkshop, pirateIsland, kineticSand, spaceStation, fantasyCastle, happyFarm, musicalWaterPark, toyWorkshop, paintStudio
 }
 
 /// How a catalogue entry is played.
@@ -140,6 +140,24 @@ enum GameCatalog {
         .init(id: "iceCreamFactory", title: "Ice Cream Factory", spokenName: "Ice Cream Factory!", world: .fun, kind: .premium(.iceCreamFactory), hero: "🐷", inDevelopment: true),
         .init(id: "animalSpa", title: "Animal Spa", spokenName: "Animal Spa!", world: .fun, kind: .premium(.animalSpa), hero: "🐷", inDevelopment: true),
         .init(id: "bubbleUniverse", title: "Bubble Universe", spokenName: "Bubble Universe!", world: .fun, kind: .premium(.bubbleUniverse), hero: "🐷", inDevelopment: true),
+        .init(id: "squishyMonsterLand", title: "Squishy Monster Land", spokenName: "Squishy Monster Land!", world: .fun, kind: .premium(.squishyMonsterLand), hero: "🐷", inDevelopment: true),
+        .init(id: "snowWonderland", title: "Snow Wonderland", spokenName: "Snow Wonderland!", world: .fun, kind: .premium(.snowWonderland), hero: "🐷", inDevelopment: true),
+        .init(id: "surpriseEggKingdom", title: "Surprise Egg Kingdom", spokenName: "Surprise Egg Kingdom!", world: .fun, kind: .premium(.surpriseEggKingdom), hero: "🐷", inDevelopment: true),
+        .init(id: "ultimatePoopMachine", title: "Ultimate Poop Machine", spokenName: "Ultimate Poop Machine!", world: .fun, kind: .premium(.ultimatePoopMachine), hero: "🐷", inDevelopment: true),
+        .init(id: "miniatureAirport", title: "Miniature Airport", spokenName: "Miniature Airport!", world: .fun, kind: .premium(.miniatureAirport), hero: "🐷", inDevelopment: true),
+        .init(id: "interactiveDollhouse", title: "Interactive Dollhouse", spokenName: "Interactive Dollhouse!", world: .fun, kind: .premium(.interactiveDollhouse), hero: "🐷", inDevelopment: true),
+        .init(id: "magicalBeach", title: "Magical Beach", spokenName: "Magical Beach!", world: .fun, kind: .premium(.magicalBeach), hero: "🐷", inDevelopment: true),
+        .init(id: "puppetTheatre", title: "Puppet Theatre", spokenName: "Puppet Theatre!", world: .fun, kind: .premium(.puppetTheatre), hero: "🐷", inDevelopment: true),
+        .init(id: "animalFashionStudio", title: "Animal Fashion Studio", spokenName: "Animal Fashion Studio!", world: .fun, kind: .premium(.animalFashionStudio), hero: "🐷", inDevelopment: true),
+        .init(id: "robotWorkshop", title: "Robot Workshop", spokenName: "Robot Workshop!", world: .fun, kind: .premium(.robotWorkshop), hero: "🐷", inDevelopment: true),
+        .init(id: "pirateIsland", title: "Pirate Discovery Island", spokenName: "Pirate Discovery Island!", world: .fun, kind: .premium(.pirateIsland), hero: "🐷", inDevelopment: true),
+        .init(id: "kineticSand", title: "Kinetic Sand Playground", spokenName: "Kinetic Sand Playground!", world: .fun, kind: .premium(.kineticSand), hero: "🐷", inDevelopment: true),
+        .init(id: "spaceStation", title: "Space Station", spokenName: "Space Station!", world: .fun, kind: .premium(.spaceStation), hero: "🐷", inDevelopment: true),
+        .init(id: "fantasyCastle", title: "Fantasy Castle", spokenName: "Fantasy Castle!", world: .fun, kind: .premium(.fantasyCastle), hero: "🐷", inDevelopment: true),
+        .init(id: "happyFarm", title: "Happy Little Farm", spokenName: "Happy Little Farm!", world: .fun, kind: .premium(.happyFarm), hero: "🐷", inDevelopment: true),
+        .init(id: "musicalWaterPark", title: "Musical Water Park", spokenName: "Musical Water Park!", world: .fun, kind: .premium(.musicalWaterPark), hero: "🐷", inDevelopment: true),
+        .init(id: "toyWorkshop", title: "Interactive Toy Workshop", spokenName: "Interactive Toy Workshop!", world: .fun, kind: .premium(.toyWorkshop), hero: "🐷", inDevelopment: true),
+        .init(id: "paintStudio", title: "Magical Paint Studio", spokenName: "Magical Paint Studio!", world: .fun, kind: .premium(.paintStudio), hero: "🐷", inDevelopment: true),
         .init(id: "bubblePop", title: "Bubble Pop", spokenName: "Bubble pop!", world: .fun, kind: .classic(.bubblePop), hero: "🐙"),
         .init(id: "flush", title: "Flush!", spokenName: "Flush!", world: .fun, kind: .classic(.flush), hero: "💩"),
         .init(id: "bath", title: "Bath Time", spokenName: "Bath time!", world: .fun, kind: .classic(.bath), hero: "🦆"),

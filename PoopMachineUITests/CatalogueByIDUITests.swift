@@ -7,7 +7,7 @@ final class CatalogueByIDUITests: XCTestCase {
     static let builtPremium: [(id: String, world: String)] = [
         ("alphabetVillage", "learn"), ("numberIsland", "learn"), ("colourLab", "learn"), ("phonicsExpress", "learn"), ("shapeFactory", "learn"),
         ("writingGarden", "learn"), ("first500Words", "learn"), ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
-        ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("bigSmallWorld", "learn"), ("numberConstruction", "learn"), ("constructionParadise", "fun"), ("themePark", "fun"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("iceCreamFactory", "fun"), ("discoverUniverse", "learn"), ("animalSpa", "fun"), ("seedToFlower", "learn"), ("bubbleUniverse", "fun"), ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("recyclingCentre", "learn"), ("shadowTheatre", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"), ("aroundTheWorld", "learn"), ("roadSafetyTown", "learn"), ("memoryMansion", "learn"), ("musicalRainbow", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"), ("healthyHabits", "learn"), ("animalOrchestra", "learn"), ("buildARobot", "learn"),
+        ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("bigSmallWorld", "learn"), ("numberConstruction", "learn"), ("constructionParadise", "fun"), ("themePark", "fun"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("iceCreamFactory", "fun"), ("discoverUniverse", "learn"), ("animalSpa", "fun"), ("seedToFlower", "learn"), ("bubbleUniverse", "fun"), ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("recyclingCentre", "learn"), ("shadowTheatre", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"), ("aroundTheWorld", "learn"), ("roadSafetyTown", "learn"), ("memoryMansion", "learn"), ("musicalRainbow", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"), ("healthyHabits", "learn"), ("animalOrchestra", "learn"), ("buildARobot", "learn"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"), ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"), ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"), ("spaceStation", "fun"), ("fantasyCastle", "fun"), ("happyFarm", "fun"), ("musicalWaterPark", "fun"), ("toyWorkshop", "fun"), ("paintStudio", "fun"),
     ]
     /// The original 26 games. They stay until an approved replacement is ready.
     static let legacy: [(id: String, world: String)] = [
@@ -20,17 +20,6 @@ final class CatalogueByIDUITests: XCTestCase {
     ]
     /// Approved tracker titles with no route yet (developer-only "In production" tiles, never playable).
     static let planned: [(id: String, world: String)] = [
-        
-        
-        
-        
-        
-        
-        ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"),
-        ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"),
-        ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"),
-        ("spaceStation", "fun"), ("fantasyCastle", "fun"), ("happyFarm", "fun"), ("musicalWaterPark", "fun"), ("toyWorkshop", "fun"),
-        ("paintStudio", "fun"),
     ]
 
     override func setUp() { continueAfterFailure = true }

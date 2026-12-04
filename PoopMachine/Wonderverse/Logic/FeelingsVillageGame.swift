@@ -1,7 +1,7 @@
 import Foundation
 
 /// Feelings Village (`feelingsVillage`): the table of rounds for the shared QuizGame. Something happens to a villager: how do they feel?
-enum FeelingsGame {
+enum FeelingsVillageGame {
     /// Pictures of things (`obj_<word>`) and of this game's own art (`feelings_<key>`), with development stand-ins.
     static let standIns: [String: String] = [:]
     static let arts: [String: String] = ["happy": "😊", "sad": "😢", "sleepy": "😴", "surprised": "😮", "gift": "🎁", "broken": "🧸", "bedtime": "🛏️", "jackbox": "🎉", "hug": "🤗", "birthday": "🎂", "rainpicnic": "🌧️", "yawn": "🥱", "balloon": "🎈", "lost": "🔍"]
