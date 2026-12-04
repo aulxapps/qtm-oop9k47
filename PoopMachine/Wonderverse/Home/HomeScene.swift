@@ -73,6 +73,7 @@ final class HomeScene: WonderScene {
     }
 
     override func willMove(from view: SKView) {
+        super.willMove(from: view)
         motion.stopDeviceMotionUpdates()
     }
 

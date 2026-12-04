@@ -303,9 +303,25 @@ class WonderScene: SKScene {
     private var last: TimeInterval = 0
     var dt: TimeInterval = 0
 
+    /// Quiet room tone for this game (synthesised, see AmbientLoops.swift). nil = silence.
+    var ambience: AmbientLoop? { nil }
+
     override func didMove(to view: SKView) {
         view.isMultipleTouchEnabled = true
         view.ignoresSiblingOrder = true
+        if let a = ambience { SoundEngine.shared.startLoop(a) }
+    }
+
+    override func willMove(from view: SKView) {
+        SoundEngine.shared.stopAllLoops()
+    }
+
+    /// Rest time / parental pause silences every loop; resuming brings the room tone back.
+    override var isPaused: Bool {
+        didSet {
+            guard isPaused != oldValue else { return }
+            if isPaused { SoundEngine.shared.stopAllLoops() } else if let a = ambience { SoundEngine.shared.startLoop(a) }
+        }
     }
 
     override func update(_ currentTime: TimeInterval) {

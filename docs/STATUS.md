@@ -7,7 +7,8 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
-| (this batch) | Unit + UI test targets added; VoiceOver LEARN/FUN on Home; card/back identifiers; alphabet data checked against the tests (26 rooms; X uses end /ks/) | Car Wash audio pass; next art from queue |
+| (this batch) | Synthesised loop channel (water spray, scrub, dryer air, garage tone, birdsong): seamless crossfade, fades, follows parent sound/volume, silenced on pause/rest and on exit; Car Wash tool loops follow fingers; Alphabet Village birdsong | Next art from queue; expression rig spec |
+| 55ce776 | Unit + UI test targets added; VoiceOver LEARN/FUN on Home; card/back identifiers; alphabet data checked against the tests (26 rooms; X uses end /ks/) | — |
 | 9202fb2 | Family car layers (hubs (407,746)/(1104,746) r134, ground 881; paint excludes windows/lights/face; roof gap keyed); universal layout; asset check OK; brace balance OK | — |
 
 ## Owner-only blockers (everything else continues)
@@ -28,7 +29,8 @@ tools · 6. remaining 10 covers, then each game's backgrounds and objects.
 - ✓ Universal iPhone/iPad, live resize keeps game and audio; Dynamic Type; asymmetric safe areas; no device detection
 - ✓ Parental controls: session limit + rest screen; gate unlock; no child purchase prompts
 - ✓ Test targets ready for the final review
-- ☐ Audio: ambience and SFX per game (open-licence or synthesised only)
+- ✓ Audio loop system + Car Wash and Alphabet Village beds (synthesised)
+- ☐ Ambience for the other 10 premium games (assign as each is built)
 - ☐ Expression rig (eyes, eyelids, mouth), eye tracking, per-part reactions (needs layered character art)
 - ☐ Texture atlases and lazy loading once art volume grows
 - ☐ Remaining 10 premium games' art and gameplay; full 63-title catalogue

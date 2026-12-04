@@ -65,6 +65,20 @@ final class CarWashScene: WonderScene {
         UIColor(red: 1.0, green: 0.78, blue: 0.86, alpha: 1), UIColor(red: 0.93, green: 0.94, blue: 0.96, alpha: 1),
     ]
 
+    override var ambience: AmbientLoop? { .garageTone }
+
+    /// Tool sound that lasts exactly as long as a finger is working on the car.
+    private var toolLoop: AmbientLoop?
+    private func updateToolLoop() {
+        let want: AmbientLoop? = (fingers.isEmpty || state != .washing) ? nil : {
+            switch tool { case .water: return .waterSpray; case .brush, .soap: return .scrub; case .dryer: return .dryerAir; default: return nil }
+        }()
+        guard want != toolLoop else { return }
+        if let old = toolLoop { SoundEngine.shared.stopLoop(old) }
+        if let new = want { SoundEngine.shared.startLoop(new) }
+        toolLoop = want
+    }
+
     override func didMove(to view: SKView) {
         super.didMove(to: view)
         backgroundColor = UIColor(red: 0.88, green: 0.95, blue: 1.0, alpha: 1)
@@ -387,8 +401,8 @@ final class CarWashScene: WonderScene {
             lastSqueak = t
             switch tool {
             case .soap, .brush: Sfx.squeak()
-            case .water: Sfx.splash()
-            case .dryer: Sfx.whoosh()
+            case .water: if Int.random(in: 0..<4) == 0 { Sfx.splash() }     // accents over the spray loop
+            case .dryer: break                                                 // dryerAir loop
             case .polish: Sfx.squeak()
             case .paint: break
             }
@@ -411,6 +425,7 @@ final class CarWashScene: WonderScene {
         guard built else { return }
         let d = CGFloat(dt)
         for (_, p) in fingers { apply(at: p, dt: d) }
+        updateToolLoop()
         for s in spots {
             s.mudNode.alpha = 0.85 * s.mud
             s.foamNode.alpha = s.foam

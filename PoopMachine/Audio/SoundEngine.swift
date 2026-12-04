@@ -57,6 +57,7 @@ final class SoundEngine: NSObject {
     func applySettings() {
         // Capped below full scale to keep things gentle on little ears.
         engine.mainMixerNode.outputVolume = Float(max(0, min(1, AppSettings.volume))) * 0.85
+        LoopChannel.shared.applySettings()
     }
 
     func play(_ sound: Sound, volume: Float = 1, minInterval: CFTimeInterval = 0.03) {

@@ -96,6 +96,8 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private var velocity: CGFloat = 0
     private var moved = false
 
+    override var ambience: AmbientLoop? { .birdsong }     // outdoor village, very quiet
+
     override func didMove(to view: SKView) {
         super.didMove(to: view)
         backgroundColor = UIColor(red: 0.86, green: 0.94, blue: 1.0, alpha: 1)
