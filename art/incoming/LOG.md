@@ -1001,3 +1001,71 @@
 
 - ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_baby_longneck` (sha256 34188816e15fc8c4…), `obj_baby_trex` (d138811603b3c840…, sent as obj_baby_trex_v2.png) and `obj_baby_triceratops` (6ee6c2889bdb68d3…, sent as obj_baby_triceratops_v2.png), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, recognisable and friendly (no teeth, claws or spikes), passed `--inspect` and every cut-out check unchanged (cut-outs fill 59%, 77% and 74% of their boxes). Pending approval, developer-only. `dinoNursery` now has every file as a candidate.
 - ℹ️ **Artwork batch 19** (2026-12-05): `potty_sit` (the owner chose the picture with no child and no body), ten pictures of `bubbleUniverse` and eight of `animalOrchestra` were **drawn locally** by `scripts/compose_art_batch19.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn after failing unchanged checks: `orchestra_baton` (a loose note and the margin), `obj_wand` and `obj_trumpet` (margin). Pending approval, developer-only. Not drawn: `obj_fish` (a character in Ocean Paradise), `orchestra_cats`, `orchestra_frogs`, `orchestra_bears` (characters).
+
+**beach_bay.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 141,705 bytes, sha256 `8a70067a355f7f05084c772b1ee0a668de8a9ff6fa245b1a91e9fe6b26432846`
+- ✅ `beach_bay` → Art/Sprites/beach_bay.png 900×663 RGBA (subject fills 76% of its box)
+
+**beach_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 52,741 bytes, sha256 `93886f3157933d681cdc23943691d40a5a885aab5709e313286f172660f67ed6`
+- ✅ `beach_bg` → Art/Scenes/beach_bg.jpg 1024×1536
+
+**beach_castle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 34,085 bytes, sha256 `2ab8b6b16503eeb4cd8c64cd01cf2d2b53c5b6a4e75dee6f9689df5de0cadca3`
+- ✅ `beach_castle` → Art/Sprites/beach_castle.png 855×761 RGBA (subject fills 78% of its box)
+
+**beach_digging.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 128,901 bytes, sha256 `c46af5da3b92ba866da6774449be9d6f620876769a035535d85e3197b0514a59`
+- ✅ `beach_digging` → Art/Sprites/beach_digging.png 637×813 RGBA (subject fills 45% of its box)
+
+**beach_hand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,826 bytes, sha256 `f4c8b95d08b2140712dc7c433ffa337c7e65cb45c8601ce72370cf1a87e1bdb9`
+- ✅ `beach_hand` → Art/Sprites/beach_hand.png 655×811 RGBA (subject fills 62% of its box)
+
+**beach_hole.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,001 bytes, sha256 `f7c5f86b28c147579d5cc83a378ba805a898d0a036d1ef6a5ce6fcff49674ce4`
+- ✅ `beach_hole` → Art/Sprites/beach_hole.png 900×533 RGBA (subject fills 79% of its box)
+
+**beach_wave.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 107,631 bytes, sha256 `7563f87cd3f56587d1f04efe777467c47e84dd7ea0cb339b1fadeeb3f898da30`
+- ✅ `beach_wave` → Art/Sprites/beach_wave.png 885×773 RGBA (subject fills 72% of its box)
+
+**cover_animalSpa.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 154,895 bytes, sha256 `7835f2fe43c6b192781d09ec7c05f661141c690873c01d1b751a7bc35214cb61`
+- ✅ `cover_animalSpa` → Art/Covers/cover_animalSpa.jpg 1024×1024
+
+**cover_magicalBeach.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 125,441 bytes, sha256 `0f671d195f6870616bb3af93c847b85772c9639bbec8e0c112379d4cbda8ddd7`
+- ✅ `cover_magicalBeach` → Art/Covers/cover_magicalBeach.jpg 1024×1024
+
+**obj_bow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 136,536 bytes, sha256 `e98855af0d48e121468da7ab08e89cdfb54c748d45c5f9e72c7208011a864f6f`
+- ✅ `obj_bow` → Art/Objects/obj_bow.png 900×654 RGBA (subject fills 64% of its box)
+
+**obj_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 192,540 bytes, sha256 `c24a6b032d8b4026af11da7fbddd92dbeee9f04209e75f12b83ac2663def62de`
+- ✅ `obj_brush` → Art/Objects/obj_brush.png 666×871 RGBA (subject fills 60% of its box)
+
+**obj_flag.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,917 bytes, sha256 `360cbd4da535343aba98d0f9c613da0cd7201a14bcb9b6d8c2fd9aed2dcf9587`
+- ✅ `obj_flag` → Art/Objects/obj_flag.png 803×900 RGBA (subject fills 31% of its box)
+
+**obj_shell.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 125,839 bytes, sha256 `dc52521f69044f8bdd9e225a455fc4a101ee336daf833655fe088a52c81ad004`
+- ✅ `obj_shell` → Art/Objects/obj_shell.png 891×621 RGBA (subject fills 68% of its box)
+
+**obj_spade.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 107,486 bytes, sha256 `1b2f1361f96485b772e87cc9e58338ac14429b15e85bca764b9d92a83b6fcc56`
+- ✅ `obj_spade` → Art/Objects/obj_spade.png 530×842 RGBA (subject fills 44% of its box)
+
+**spa_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 39,720 bytes, sha256 `e98015b450c8e4a7698dd17227a5a393c2171d5caaface04b0c7caeb59e1ff16`
+- ✅ `spa_bg` → Art/Scenes/spa_bg.jpg 1024×1536
+
+**spa_comb.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,169 bytes, sha256 `002fbcd5903843e6ceb0a3e0b059d6373b2f0c18c36663c749d6035e05bdb09d`
+- ✅ `spa_comb` → Art/Sprites/spa_comb.png 895×561 RGBA (subject fills 80% of its box)
+
+**spa_dryer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 85,946 bytes, sha256 `9107060778d6e2128b6eaec9d7f92436c4022165c75d200275fe3b106c153011`
+- ✅ `spa_dryer` → Art/Sprites/spa_dryer.png 900×755 RGBA (subject fills 47% of its box)
+
+**spa_shower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,135 bytes, sha256 `926f6dab8b3d0d4f9196005a6d11a96cfc5a13f78111b4867259fa713539f15c`
+- ✅ `spa_shower` → Art/Sprites/spa_shower.png 691×771 RGBA (subject fills 53% of its box)
+
+**spa_shower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,249 bytes, sha256 `d68a9d5da8fce7570db39ff0e43147a4747eef198601a1a701ba3b9c20375627`
+- ✅ `spa_shower` → Art/Sprites/spa_shower.png 691×873 RGBA (subject fills 56% of its box)
+
+**spa_dryer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 85,864 bytes, sha256 `4d4d907d3a9e294770bf7b8caf3f892304c25cb82894dbe7a7b3e38b8dd1e4d4`
+- ✅ `spa_dryer` → Art/Sprites/spa_dryer.png 871×781 RGBA (subject fills 48% of its box)
+
+**spa_comb.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 50,471 bytes, sha256 `dae6905c9af3e56875e505d7989c60ec7d93a6907ae483694817a6d8a19e7cfb`
+- ✅ `spa_comb` → Art/Sprites/spa_comb.png 895×831 RGBA (subject fills 83% of its box)
+
+**spa_shower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,266 bytes, sha256 `01e3da16187f8d990364c115e018ecaa0384567aed3f60d2ce62bb97c17431e3`
+- ✅ `spa_shower` → Art/Sprites/spa_shower.png 691×823 RGBA (subject fills 57% of its box)
+
+- ℹ️ **Artwork batch 20** (2026-12-05): seven pictures of `animalSpa` (`cover_animalSpa`, `spa_bg`, `spa_shower`, `spa_dryer`, `spa_comb`, `obj_brush`, `obj_bow`) and eleven of `magicalBeach` (`cover_magicalBeach`, `beach_bg`, `beach_castle`, `beach_bay`, `beach_hole`, `beach_digging`, `beach_hand`, `beach_wave`, `obj_spade`, `obj_shell`, `obj_flag`) were **drawn locally** by `scripts/compose_art_batch20.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn after failing unchanged checks: `spa_shower` and `spa_comb` (outline), `spa_dryer` (margin). Pending approval, developer-only. Not drawn: `spa_puppy`, `spa_kitten`, `spa_bunny` (characters).

@@ -16,3 +16,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_bucket.png`, `obj_spade.png`, `obj_shell.png`, `obj_flag.png`, `obj_boat.png`, `obj_duck.png`, `obj_star.png` | 1024×1024 on mint | Beach things: bucket, toy spade, shell, flag, toy boat, rubber duck, starfish. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 20 candidates (5 Dec 2026):** all eleven missing pictures are bundled as locally drawn candidates awaiting approval (`art/review/batch20/`); bucket, boat, duck and star are earlier candidates. File gap: none. Approval gap: all 15 files. The three button pictures were drawn at 1024×1024, not 512. **For the owner to look at:** `beach_hand` follows the brief (an open hand) as one soft shape in the palette's peach with no detail; the starfish on the cover has no face. The wave is the weakest drawing.

@@ -1,0 +1,151 @@
+{
+ "batch": "batch20",
+ "script": "scripts/compose_art_batch20.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_animalSpa": {
+   "game": "animalSpa",
+   "source_sha256": "7835f2fe43c6b192781d09ec7c05f661141c690873c01d1b751a7bc35214cb61",
+   "bundled": "PoopMachine/Art/Covers/cover_animalSpa.jpg",
+   "bundled_sha256": "df0d68cedb825dbcb598d31f44124f1da19dc402682035b425cf54159440fcfe",
+   "bundled_bytes": 51408,
+   "made_from": "drawn entirely in the script (tub of foam, towel, brush, bow, bubbles; the puppy and duck are left out)"
+  },
+  "spa_bg": {
+   "game": "animalSpa",
+   "source_sha256": "e98015b450c8e4a7698dd17227a5a393c2171d5caaface04b0c7caeb59e1ff16",
+   "bundled": "PoopMachine/Art/Scenes/spa_bg.jpg",
+   "bundled_sha256": "6e368a04ca35efcdb4cd508dca9e3f39143fc9e9a854cc21e4b8615b548b325b",
+   "bundled_bytes": 42572,
+   "made_from": "drawn entirely in the script (tiled wall, round mirror, plain raised platform, shelf front)"
+  },
+  "cover_magicalBeach": {
+   "game": "magicalBeach",
+   "source_sha256": "0f671d195f6870616bb3af93c847b85772c9639bbec8e0c112379d4cbda8ddd7",
+   "bundled": "PoopMachine/Art/Covers/cover_magicalBeach.jpg",
+   "bundled_sha256": "08fcbd877f32f85d20c862817d0d2f0f4734d4a096933d79ebfb0b2b9c6de345",
+   "bundled_bytes": 45326,
+   "made_from": "drawn entirely in the script (sandcastle with flag, bucket, spade, gentle wave, plain starfish without a face)"
+  },
+  "beach_bg": {
+   "game": "magicalBeach",
+   "source_sha256": "93886f3157933d681cdc23943691d40a5a885aab5709e313286f172660f67ed6",
+   "bundled": "PoopMachine/Art/Scenes/beach_bg.jpg",
+   "bundled_sha256": "b8fb98b010ba08e4ab5eb5ed1e7aaf5335767dc6ce0a77af9e41f9e034d09d09",
+   "bundled_bytes": 27989,
+   "made_from": "drawn entirely in the script (pale sky, calm sea line, one striped umbrella, plain sand, plain strip)"
+  },
+  "spa_shower": {
+   "game": "animalSpa",
+   "source_sha256": "01e3da16187f8d990364c115e018ecaa0384567aed3f60d2ce62bb97c17431e3",
+   "bundled": "PoopMachine/Art/Sprites/spa_shower.png",
+   "bundled_sha256": "93f0fc4cdb210f9bbac92d0548494c18cc36abcea69d498113b9ce68464d6519",
+   "bundled_bytes": 72045,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "spa_dryer": {
+   "game": "animalSpa",
+   "source_sha256": "4d4d907d3a9e294770bf7b8caf3f892304c25cb82894dbe7a7b3e38b8dd1e4d4",
+   "bundled": "PoopMachine/Art/Sprites/spa_dryer.png",
+   "bundled_sha256": "3e1815d19a32edcbebb3a837364a30aa0f39dd960f5ab6b0d73f3860220bcadc",
+   "bundled_bytes": 109137,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "spa_comb": {
+   "game": "animalSpa",
+   "source_sha256": "dae6905c9af3e56875e505d7989c60ec7d93a6907ae483694817a6d8a19e7cfb",
+   "bundled": "PoopMachine/Art/Sprites/spa_comb.png",
+   "bundled_sha256": "d8101d429003054c31e24040129bb9f276df5f4668448c7cfdf46b3feef13b4b",
+   "bundled_bytes": 54916,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_brush": {
+   "game": "animalSpa",
+   "source_sha256": "c24a6b032d8b4026af11da7fbddd92dbeee9f04209e75f12b83ac2663def62de",
+   "bundled": "PoopMachine/Art/Objects/obj_brush.png",
+   "bundled_sha256": "4e860cf80f1f44c13660ad775e9b917b66c0d229a87da3c86771e9bd6851e619",
+   "bundled_bytes": 237229,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bow": {
+   "game": "animalSpa",
+   "source_sha256": "e98855af0d48e121468da7ab08e89cdfb54c748d45c5f9e72c7208011a864f6f",
+   "bundled": "PoopMachine/Art/Objects/obj_bow.png",
+   "bundled_sha256": "c0161372cd193fef37cdcc0f832dcbd9998f32d15b06e4eb97a930966fa9acd6",
+   "bundled_bytes": 182762,
+   "made_from": "drawn entirely in the script"
+  },
+  "beach_castle": {
+   "game": "magicalBeach",
+   "source_sha256": "2ab8b6b16503eeb4cd8c64cd01cf2d2b53c5b6a4e75dee6f9689df5de0cadca3",
+   "bundled": "PoopMachine/Art/Sprites/beach_castle.png",
+   "bundled_sha256": "962306b62dd24c292682bac182cadef5dc01a4d198c59aa99aa50706d190ef8d",
+   "bundled_bytes": 37365,
+   "made_from": "drawn entirely in the script"
+  },
+  "beach_bay": {
+   "game": "magicalBeach",
+   "source_sha256": "8a70067a355f7f05084c772b1ee0a668de8a9ff6fa245b1a91e9fe6b26432846",
+   "bundled": "PoopMachine/Art/Sprites/beach_bay.png",
+   "bundled_sha256": "fa5754221df172b9e858d24560b20bf0a45b45d376a89d21bbdedec6ba7e23c8",
+   "bundled_bytes": 186920,
+   "made_from": "drawn entirely in the script"
+  },
+  "beach_hole": {
+   "game": "magicalBeach",
+   "source_sha256": "f7c5f86b28c147579d5cc83a378ba805a898d0a036d1ef6a5ce6fcff49674ce4",
+   "bundled": "PoopMachine/Art/Sprites/beach_hole.png",
+   "bundled_sha256": "b532392214758e7b56e3c6bc87b6b1fcb25ebf2ddf8250141c3a7d7feb0fd97b",
+   "bundled_bytes": 98883,
+   "made_from": "drawn entirely in the script"
+  },
+  "beach_digging": {
+   "game": "magicalBeach",
+   "source_sha256": "c46af5da3b92ba866da6774449be9d6f620876769a035535d85e3197b0514a59",
+   "bundled": "PoopMachine/Art/Sprites/beach_digging.png",
+   "bundled_sha256": "ae90d53cbde156b1e676ae63d84d2a53f0e24972668a6a9d30707d5d0fc97377",
+   "bundled_bytes": 141306,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "beach_hand": {
+   "game": "magicalBeach",
+   "source_sha256": "f4c8b95d08b2140712dc7c433ffa337c7e65cb45c8601ce72370cf1a87e1bdb9",
+   "bundled": "PoopMachine/Art/Sprites/beach_hand.png",
+   "bundled_sha256": "fe7dbe155f3dccf6bec95ed2a6cad022223a0b4bd8893131b82cbc2c8a382a6c",
+   "bundled_bytes": 65575,
+   "made_from": "drawn entirely in the script (one soft shape in the palette peach, no detail) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "beach_wave": {
+   "game": "magicalBeach",
+   "source_sha256": "7563f87cd3f56587d1f04efe777467c47e84dd7ea0cb339b1fadeeb3f898da30",
+   "bundled": "PoopMachine/Art/Sprites/beach_wave.png",
+   "bundled_sha256": "0f106f33e6db19f2cca892680421392cdbce31fc49c5e3fc54b91c8ec0cd6b54",
+   "bundled_bytes": 117693,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_spade": {
+   "game": "magicalBeach",
+   "source_sha256": "1b2f1361f96485b772e87cc9e58338ac14429b15e85bca764b9d92a83b6fcc56",
+   "bundled": "PoopMachine/Art/Objects/obj_spade.png",
+   "bundled_sha256": "1e9a3e1de58d0168b63a72e069efe017307ba6a968bd803030d118f43d0f06e5",
+   "bundled_bytes": 116966,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_shell": {
+   "game": "magicalBeach",
+   "source_sha256": "dc52521f69044f8bdd9e225a455fc4a101ee336daf833655fe088a52c81ad004",
+   "bundled": "PoopMachine/Art/Objects/obj_shell.png",
+   "bundled_sha256": "3eb47121538e6f6f206cbd18a03fb1f41dfc964d11c68a625eb794b43eeb5451",
+   "bundled_bytes": 136007,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_flag": {
+   "game": "magicalBeach",
+   "source_sha256": "360cbd4da535343aba98d0f9c613da0cd7201a14bcb9b6d8c2fd9aed2dcf9587",
+   "bundled": "PoopMachine/Art/Objects/obj_flag.png",
+   "bundled_sha256": "e257515fe4b5e8d2ac8f1d5e3470795872936632ed04a815218af0d826fdfee1",
+   "bundled_bytes": 87667,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

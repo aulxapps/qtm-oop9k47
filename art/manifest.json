@@ -3046,7 +3046,9 @@
     "obj_violin",
     "obj_trumpet",
     "obj_flute",
-    "obj_wand"
+    "obj_wand",
+    "obj_shell",
+    "obj_spade"
    ]
   },
   "livingStorybooks": {
@@ -4843,6 +4845,9 @@
      "obj_rope",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_flag"
    ]
   },
   "themePark": {
@@ -5037,7 +5042,14 @@
    "pendingApproval": [
     "obj_sponge",
     "obj_towel",
-    "obj_soap"
+    "obj_soap",
+    "cover_animalSpa",
+    "spa_bg",
+    "spa_shower",
+    "spa_dryer",
+    "spa_comb",
+    "obj_brush",
+    "obj_bow"
    ]
   },
   "bubbleUniverse": {
@@ -5248,7 +5260,8 @@
    ],
    "pendingApproval": [
     "obj_teddy",
-    "obj_bunny"
+    "obj_bunny",
+    "obj_flag"
    ]
   },
   "surpriseEggKingdom": {
@@ -5309,7 +5322,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_star"
+    "obj_star",
+    "obj_bow"
    ]
   },
   "ultimatePoopMachine": {
@@ -5624,7 +5638,18 @@
     "obj_bucket",
     "obj_duck",
     "obj_boat",
-    "obj_star"
+    "obj_star",
+    "cover_magicalBeach",
+    "beach_bg",
+    "beach_castle",
+    "beach_bay",
+    "beach_hole",
+    "beach_digging",
+    "beach_hand",
+    "beach_wave",
+    "obj_spade",
+    "obj_shell",
+    "obj_flag"
    ]
   },
   "puppetTheatre": {
@@ -5760,6 +5785,9 @@
      "obj_boots",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_bow"
    ]
   },
   "robotWorkshop": {
@@ -5886,7 +5914,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_coin"
+    "obj_coin",
+    "obj_spade"
    ]
   },
   "kineticSand": {
@@ -6021,7 +6050,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_star"
+    "obj_star",
+    "obj_flag"
    ]
   },
   "fantasyCastle": {
@@ -6095,7 +6125,8 @@
    ],
    "pendingApproval": [
     "obj_flower",
-    "obj_key"
+    "obj_key",
+    "obj_flag"
    ]
   },
   "happyFarm": {
@@ -6312,6 +6343,9 @@
      "obj_ribbon",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_bow"
    ]
   },
   "paintStudio": {

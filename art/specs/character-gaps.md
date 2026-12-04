@@ -94,3 +94,39 @@ Technical rules as above: square, 1024 px or larger, plain flat mint `#8ED5A8` t
 - `obj_frog`: sitting, facing the viewer. **Not green** (too close to the backdrop): a warm golden-yellow body with a cream tummy and soft orange spots on the back. Two big round eyes sitting on top of the head, a wide closed smile, pink cheeks. Front legs straight down between the bent back legs, wide rounded feet with three soft toes. No tongue showing.
 - `obj_cat`: sitting upright, facing the viewer. Soft lavender-grey fur with a cream muzzle, tummy and paw tips. Two pointed ears with pink insides, small pink triangular nose, three short whiskers each side in a darker thread (not thin loose lines beyond the face), a small smile. Front paws together, tail curled forward around the feet and touching the body.
 - `obj_koala`: sitting, facing the viewer. Soft grey fur with a cream tummy and chin. Two large round fluffy ears with pale pink-cream insides, a large oval dark-brown nose, small eyes, a small smile. Arms resting on the tummy, short legs forward with cream soles, no tail visible.
+
+## Ocean Paradise and Bubble Universe: fish, dolphin, octopus, crab (not yet supplied)
+
+Technical rules as above (square, 1024 px or larger, flat mint `#8ED5A8`, 40 px margin, one plush toy, dark brown not black, no text, shadow or loose pieces, at least half of its box covered). Intake game: `oceanParadise`. They swim, so side views are right here; all **face right**. No green or turquoise bodies (too close to the backdrop).
+
+- `obj_fish` (also closes Bubble Universe): a tiny round toy fish in side view. Warm orange body with two soft cream bands, a cream tummy, one big friendly eye, a small smile, a short rounded tail fin and one small side fin touching the body, a low rounded top fin. Plump, almost as tall as it is long.
+- `obj_dolphin`: a chubby dolphin in side view, body gently curved like a smile. Soft lavender-blue back, cream tummy, short rounded beak with a smile, one big eye, a rounded back fin, one flipper against the body, tail flukes turned up and close to the body.
+- `obj_octopus`: sitting, facing the viewer. Coral-pink round head with pink cheeks and two big eyes, a small smile, eight short thick arms curled outward at the tips and all touching each other at the base (no gaps between them), paler pink undersides.
+- `obj_crab`: facing the viewer. Coral-red wide rounded shell, two eyes on short thick stalks, a small smile, two chunky rounded claws held up close to the shell, six short stubby legs tucked under the shell edge.
+
+## Animal Spa: three pets in the same tub (not yet supplied)
+
+Names `spa_puppy`, `spa_kitten`, `spa_bunny`; intake game `animalSpa`. The intake tool at present takes only `obj_` names; its name rule (not any picture check) will be extended when these arrive. Each pet sits in the **same low round tub**: lavender tub with a pale rim, seen from the front, filling the lower 40% of the picture, a little foam on the rim. Same technical rules as above.
+
+- `spa_puppy`: a happy puppy, cream with one coral ear, facing the viewer, front paws on the rim, small open smile.
+- `spa_kitten`: a calm kitten, lilac-grey with a white tummy, pointed ears with pink insides, eyes gently closed or half closed, paws on the rim.
+- `spa_bunny`: a bunny, white with pink inner ears standing upright, pink nose, paws on the rim.
+
+## Animal Kingdom (not yet supplied)
+
+Names `obj_lion`, `obj_elephant`, `obj_zebra`, `obj_parrot`, `obj_tiger`, `obj_bear`; intake game `animalKingdom`. All sitting, facing the viewer, same technical rules.
+
+- `obj_lion`: golden-yellow with a round caramel-brown mane, cream muzzle, tail with a brown tuft curled against the body.
+- `obj_elephant`: soft lavender-grey, large round ears with pink insides, short thick trunk curled upward, no tusks or two tiny rounded cream ones.
+- `obj_zebra`: cream-white with **dark brown** stripes (not black, and wide rather than many), short upright brown mane, pink muzzle.
+- `obj_parrot`: plump, three-quarter view facing right; coral-red body, golden and blue wing feathers folded close, short curved cream beak, short tail.
+- `obj_tiger`: warm orange with dark brown stripes, cream muzzle and tummy, round ears, tail curled forward.
+- `obj_bear`: warm brown with a cream muzzle and tummy, round ears, paws in front (it must look different from the cream teddy: darker, no stitching or bow).
+
+## Animal Orchestra: three groups on a bandstand (not yet supplied)
+
+Names `orchestra_cats`, `orchestra_frogs`, `orchestra_bears`; intake game `animalOrchestra` (same note on the name rule). Each picture shows the group standing on the **same little bandstand**: a low wooden platform with a coral front edge across the bottom quarter. Paws or hands held out ready to hold instruments, **no instruments drawn**. Same technical rules; the whole group must be one connected shape (animals touching shoulder to shoulder).
+
+- `orchestra_cats`: three cats (cream, lilac-grey, caramel).
+- `orchestra_frogs`: two frogs in golden-yellow with orange spots (not green).
+- `orchestra_bears`: three bear cubs in warm brown, honey and cream.
