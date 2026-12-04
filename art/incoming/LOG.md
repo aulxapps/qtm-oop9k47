@@ -268,3 +268,12 @@
 
 **obj_teddy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 794,574 bytes, sha256 `5eb7a415ed7047bbea95289bbdad115502653d6ad331a61db2b125f501d25fa6`
 - ✅ `obj_teddy` → Art/Objects/obj_teddy.png 741×900 RGBA (subject fills 76% of its box)
+
+**obj_bunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 827,560 bytes, sha256 `98a216d12eaea2f5f7f1b483efcccb41979c00f8d7e9d1e7790f78e17f06f182`
+- ✅ `obj_bunny` → Art/Objects/obj_bunny.png 802×900 RGBA (subject fills 71% of its box)
+
+**obj_teddy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 794,574 bytes, sha256 `5eb7a415ed7047bbea95289bbdad115502653d6ad331a61db2b125f501d25fa6`
+- ✅ `obj_teddy` → Art/Objects/obj_teddy.png 741×900 RGBA (subject fills 76% of its box)
+
+**obj_bunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 778,356 bytes, sha256 `4f0a48b4ac3bb84808b2bcfd95591884499cb0e13cfa1ed146bf1f3b30757930`
+- ✅ `obj_bunny` → Art/Objects/obj_bunny.png 802×900 RGBA (subject fills 71% of its box)
