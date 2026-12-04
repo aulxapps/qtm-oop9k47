@@ -3461,45 +3461,273 @@
   },
   "animalDoctor": {
    "world": "learn",
-   "status": "planned",
    "title": "Little Animal Doctor",
    "assets": [
     [
      "cover_animalDoctor",
      "cover"
+    ],
+    [
+     "doctor_bg",
+     "background"
+    ],
+    [
+     "doctor_puppy",
+     "sprite"
+    ],
+    [
+     "doctor_kitten",
+     "sprite"
+    ],
+    [
+     "doctor_bunny",
+     "sprite"
+    ],
+    [
+     "doctor_heart",
+     "sprite"
+    ],
+    [
+     "doctor_hug",
+     "sprite"
+    ],
+    [
+     "doctor_torch",
+     "sprite"
+    ],
+    [
+     "obj_stethoscope",
+     "sprite"
+    ],
+    [
+     "obj_thermometer",
+     "sprite"
+    ],
+    [
+     "obj_bandage",
+     "sprite"
+    ],
+    [
+     "obj_cotton",
+     "sprite"
+    ],
+    [
+     "obj_water",
+     "sprite"
+    ],
+    [
+     "obj_carrot",
+     "sprite"
     ]
    ]
   },
   "pottyAdventure": {
    "world": "learn",
-   "status": "planned",
    "title": "Potty Training Adventure",
    "assets": [
     [
      "cover_pottyAdventure",
      "cover"
+    ],
+    [
+     "potty_bg",
+     "background"
+    ],
+    [
+     "potty_little",
+     "sprite"
+    ],
+    [
+     "potty_big",
+     "sprite"
+    ],
+    [
+     "potty_sit",
+     "sprite"
+    ],
+    [
+     "potty_wait",
+     "sprite"
+    ],
+    [
+     "potty_flush",
+     "sprite"
+    ],
+    [
+     "obj_paper",
+     "sprite"
+    ],
+    [
+     "obj_soap",
+     "sprite"
+    ],
+    [
+     "obj_towel",
+     "sprite"
+    ],
+    [
+     "obj_stool",
+     "sprite"
     ]
    ]
   },
   "healthyHabits": {
    "world": "learn",
-   "status": "planned",
    "title": "Happy Healthy Habits",
    "assets": [
     [
      "cover_healthyHabits",
      "cover"
+    ],
+    [
+     "habits_bg",
+     "background"
+    ],
+    [
+     "habits_teeth",
+     "sprite"
+    ],
+    [
+     "habits_hands",
+     "sprite"
+    ],
+    [
+     "habits_plate",
+     "sprite"
+    ],
+    [
+     "habits_brush",
+     "sprite"
+    ],
+    [
+     "habits_bubbles",
+     "sprite"
+    ],
+    [
+     "habits_munch",
+     "sprite"
+    ],
+    [
+     "obj_toothbrush",
+     "sprite"
+    ],
+    [
+     "obj_toothpaste",
+     "sprite"
+    ],
+    [
+     "obj_cup",
+     "sprite"
+    ],
+    [
+     "obj_soap",
+     "sprite"
+    ],
+    [
+     "obj_towel",
+     "sprite"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_carrot",
+     "sprite"
+    ],
+    [
+     "obj_water",
+     "sprite"
     ]
    ]
   },
   "roadSafetyTown": {
    "world": "learn",
-   "status": "planned",
    "title": "Little Road Safety Town",
    "assets": [
     [
      "cover_roadSafetyTown",
      "cover"
+    ],
+    [
+     "road_bg",
+     "background"
+    ],
+    [
+     "road_redlight",
+     "sprite"
+    ],
+    [
+     "road_greenlight",
+     "sprite"
+    ],
+    [
+     "road_crossing",
+     "sprite"
+    ],
+    [
+     "road_bike",
+     "sprite"
+    ],
+    [
+     "road_car",
+     "sprite"
+    ],
+    [
+     "road_ballroad",
+     "sprite"
+    ],
+    [
+     "road_scooter",
+     "sprite"
+    ],
+    [
+     "road_dark",
+     "sprite"
+    ],
+    [
+     "road_stop",
+     "sprite"
+    ],
+    [
+     "road_walk",
+     "sprite"
+    ],
+    [
+     "road_run",
+     "sprite"
+    ],
+    [
+     "road_zebra",
+     "sprite"
+    ],
+    [
+     "road_road",
+     "sprite"
+    ],
+    [
+     "road_helmet",
+     "sprite"
+    ],
+    [
+     "road_seatbelt",
+     "sprite"
+    ],
+    [
+     "road_cap",
+     "sprite"
+    ],
+    [
+     "road_ask",
+     "sprite"
+    ],
+    [
+     "road_chase",
+     "sprite"
+    ],
+    [
+     "road_bright",
+     "sprite"
     ]
    ]
   },
@@ -3571,12 +3799,35 @@
   },
   "memoryMansion": {
    "world": "learn",
-   "status": "planned",
    "title": "Memory Mansion",
    "assets": [
     [
      "cover_memoryMansion",
      "cover"
+    ],
+    [
+     "memory_bg",
+     "background"
+    ],
+    [
+     "memory_door",
+     "sprite"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_ant",
+     "object"
+    ],
+    [
+     "obj_aeroplane",
+     "object"
+    ],
+    [
+     "obj_alligator",
+     "object"
     ]
    ]
   },
@@ -3612,34 +3863,127 @@
   },
   "animalOrchestra": {
    "world": "learn",
-   "status": "planned",
    "title": "Animal Orchestra",
    "assets": [
     [
      "cover_animalOrchestra",
      "cover"
+    ],
+    [
+     "orchestra_bg",
+     "background"
+    ],
+    [
+     "orchestra_cats",
+     "sprite"
+    ],
+    [
+     "orchestra_frogs",
+     "sprite"
+    ],
+    [
+     "orchestra_bears",
+     "sprite"
+    ],
+    [
+     "orchestra_baton",
+     "sprite"
+    ],
+    [
+     "obj_drum",
+     "sprite"
+    ],
+    [
+     "obj_trumpet",
+     "sprite"
+    ],
+    [
+     "obj_guitar",
+     "sprite"
+    ],
+    [
+     "obj_violin",
+     "sprite"
+    ],
+    [
+     "obj_flute",
+     "sprite"
     ]
    ]
   },
   "musicalRainbow": {
    "world": "learn",
-   "status": "planned",
    "title": "Musical Rainbow",
    "assets": [
     [
      "cover_musicalRainbow",
      "cover"
+    ],
+    [
+     "rainbow_bg",
+     "background"
     ]
    ]
   },
   "buildARobot": {
    "world": "learn",
-   "status": "planned",
    "title": "Build a Robot",
    "assets": [
     [
      "cover_buildARobot",
      "cover"
+    ],
+    [
+     "robot_bg",
+     "background"
+    ],
+    [
+     "robot_walker",
+     "sprite"
+    ],
+    [
+     "robot_roller",
+     "sprite"
+    ],
+    [
+     "robot_helper",
+     "sprite"
+    ],
+    [
+     "robot_spanner",
+     "sprite"
+    ],
+    [
+     "robot_button",
+     "sprite"
+    ],
+    [
+     "robot_blueprint",
+     "sprite"
+    ],
+    [
+     "obj_robohead",
+     "sprite"
+    ],
+    [
+     "obj_robobody",
+     "sprite"
+    ],
+    [
+     "obj_roboarms",
+     "sprite"
+    ],
+    [
+     "obj_robolegs",
+     "sprite"
+    ],
+    [
+     "obj_antenna",
+     "sprite"
+    ],
+    [
+     "obj_wheels",
+     "sprite"
     ]
    ]
   },

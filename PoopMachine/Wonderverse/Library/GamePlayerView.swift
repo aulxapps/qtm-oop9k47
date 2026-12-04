@@ -205,6 +205,14 @@ struct PremiumGameHost: View {
             case .whatHappensNext: s = WhatHappensNextScene(size: sz)
             case .oppositesAdventure: s = OppositesAdventureScene(size: sz)
             case .aroundTheWorld: s = AroundTheWorldScene(size: sz)
+            case .roadSafetyTown: s = RoadSafetyTownScene(size: sz)
+            case .memoryMansion: s = MemoryMansionScene(size: sz)
+            case .musicalRainbow: s = MusicalRainbowScene(size: sz)
+            case .animalDoctor: s = AnimalDoctorScene(size: sz)
+            case .pottyAdventure: s = PottyAdventureScene(size: sz)
+            case .healthyHabits: s = HealthyHabitsScene(size: sz)
+            case .animalOrchestra: s = AnimalOrchestraScene(size: sz)
+            case .buildARobot: s = BuildARobotScene(size: sz)
             }
             s.isPaused = paused
             s.scaleMode = .resizeFill

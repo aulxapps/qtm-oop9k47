@@ -18,7 +18,7 @@ enum World: String, CaseIterable, Identifiable {
 
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
-    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld, numberConstruction, puzzleKingdom, weatherScientist, discoverUniverse, seedToFlower, wildlifeDiscovery, oceanLab, feelingsVillage, recyclingCentre, shadowTheatre, whatHappensNext, oppositesAdventure, aroundTheWorld
+    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words, livingStorybooks, littleSupermarket, patternRailway, bigSmallWorld, numberConstruction, puzzleKingdom, weatherScientist, discoverUniverse, seedToFlower, wildlifeDiscovery, oceanLab, feelingsVillage, recyclingCentre, shadowTheatre, whatHappensNext, oppositesAdventure, aroundTheWorld, roadSafetyTown, memoryMansion, musicalRainbow, animalDoctor, pottyAdventure, healthyHabits, animalOrchestra, buildARobot
     case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery, myLittleDragon, constructionParadise, themePark, iceCreamFactory, animalSpa, bubbleUniverse
 }
 
@@ -106,6 +106,14 @@ enum GameCatalog {
         .init(id: "whatHappensNext", title: "What Happens Next?", spokenName: "What Happens Next?!", world: .learn, kind: .premium(.whatHappensNext), hero: "🐱", inDevelopment: true),
         .init(id: "oppositesAdventure", title: "Opposites Adventure", spokenName: "Opposites Adventure!", world: .learn, kind: .premium(.oppositesAdventure), hero: "🐱", inDevelopment: true),
         .init(id: "aroundTheWorld", title: "Around the World", spokenName: "Around the World!", world: .learn, kind: .premium(.aroundTheWorld), hero: "🐱", inDevelopment: true),
+        .init(id: "roadSafetyTown", title: "Little Road Safety Town", spokenName: "Little Road Safety Town!", world: .learn, kind: .premium(.roadSafetyTown), hero: "🐱", inDevelopment: true),
+        .init(id: "memoryMansion", title: "Memory Mansion", spokenName: "Memory Mansion!", world: .learn, kind: .premium(.memoryMansion), hero: "🐱", inDevelopment: true),
+        .init(id: "musicalRainbow", title: "Musical Rainbow", spokenName: "Musical Rainbow!", world: .learn, kind: .premium(.musicalRainbow), hero: "🐱", inDevelopment: true),
+        .init(id: "animalDoctor", title: "Little Animal Doctor", spokenName: "Little Animal Doctor!", world: .learn, kind: .premium(.animalDoctor), hero: "🐱", inDevelopment: true),
+        .init(id: "pottyAdventure", title: "Potty Training Adventure", spokenName: "Potty Training Adventure!", world: .learn, kind: .premium(.pottyAdventure), hero: "🐱", inDevelopment: true),
+        .init(id: "healthyHabits", title: "Happy Healthy Habits", spokenName: "Happy Healthy Habits!", world: .learn, kind: .premium(.healthyHabits), hero: "🐱", inDevelopment: true),
+        .init(id: "animalOrchestra", title: "Animal Orchestra", spokenName: "Animal Orchestra!", world: .learn, kind: .premium(.animalOrchestra), hero: "🐱", inDevelopment: true),
+        .init(id: "buildARobot", title: "Build a Robot", spokenName: "Build a Robot!", world: .learn, kind: .premium(.buildARobot), hero: "🐱", inDevelopment: true),
         .init(id: "abc", title: "ABC Party", spokenName: "A B C Party!", world: .learn, kind: .classic(.abc), hero: "🍎"),
         .init(id: "traceLetters", title: "Letter Tracing", spokenName: "Letter tracing!", world: .learn, kind: .classic(.traceLetters), hero: "🐛"),
         .init(id: "counting", title: "Counting Fun", spokenName: "Counting fun! One, two, three!", world: .learn, kind: .classic(.counting), hero: "🍓"),
