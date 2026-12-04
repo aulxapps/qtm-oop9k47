@@ -18,7 +18,8 @@ enum World: String, CaseIterable, Identifiable {
 
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
-    case alphabetVillage, carWash
+    case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden
+    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney
 }
 
 /// How a catalogue entry is played.
@@ -35,6 +36,9 @@ struct CatalogEntry: Identifiable {
     let kind: GameKind
     /// Hero character drawn on the generated cover (Cartoon table key).
     let hero: String
+    /// Gameplay works but premium artwork has not arrived yet: hidden from children
+    /// (shown only with the developer switch, for testing and screenshots).
+    var inDevelopment = false
     /// Bundle image used as the illustrated cover once ChatGPT artwork is supplied ("cover_<id>.jpg").
     var coverAsset: String { "cover_\(id)" }
 
@@ -50,12 +54,22 @@ struct CatalogEntry: Identifiable {
 enum GameCatalog {
     static let all: [CatalogEntry] = learn + fun
 
-    static func entries(for world: World) -> [CatalogEntry] { world == .learn ? learn : fun }
+    static var showsInDevelopment: Bool { UserDefaults.standard.bool(forKey: "devGames") }
+
+    /// What a child sees in a library: finished games only (plus in-development ones with the developer switch).
+    static func entries(for world: World) -> [CatalogEntry] {
+        (world == .learn ? learn : fun).filter { !$0.inDevelopment || showsInDevelopment }
+    }
     static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } }
 
     // MARK: LEARN — Discover & Explore (educational only)
     static let learn: [CatalogEntry] = [
-        .init(id: "alphabetVillage", title: "Magical Alphabet Village", spokenName: "Magical Alphabet Village!", world: .learn, kind: .premium(.alphabetVillage), hero: "🐵"),
+        .init(id: "alphabetVillage", title: "Magical Alphabet Village", spokenName: "Magical Alphabet Village!", world: .learn, kind: .premium(.alphabetVillage), hero: "🐵", inDevelopment: true),
+        .init(id: "numberIsland", title: "Number Adventure Island", spokenName: "Number Adventure Island!", world: .learn, kind: .premium(.numberIsland), hero: "🐸", inDevelopment: true),
+        .init(id: "colourLab", title: "Magical Colour Laboratory", spokenName: "Magical Colour Laboratory!", world: .learn, kind: .premium(.colourLab), hero: "🦋", inDevelopment: true),
+        .init(id: "phonicsExpress", title: "Phonics Express", spokenName: "Phonics Express! Choo choo!", world: .learn, kind: .premium(.phonicsExpress), hero: "🐱", inDevelopment: true),
+        .init(id: "shapeFactory", title: "Shape Engineering Factory", spokenName: "Shape Engineering Factory!", world: .learn, kind: .premium(.shapeFactory), hero: "🐶", inDevelopment: true),
+        .init(id: "writingGarden", title: "Magic Writing Garden", spokenName: "Magic Writing Garden!", world: .learn, kind: .premium(.writingGarden), hero: "🐞", inDevelopment: true),
         .init(id: "abc", title: "ABC Party", spokenName: "A B C Party!", world: .learn, kind: .classic(.abc), hero: "🍎"),
         .init(id: "traceLetters", title: "Letter Tracing", spokenName: "Letter tracing!", world: .learn, kind: .classic(.traceLetters), hero: "🐛"),
         .init(id: "counting", title: "Counting Fun", spokenName: "Counting fun! One, two, three!", world: .learn, kind: .classic(.counting), hero: "🍓"),
@@ -69,7 +83,12 @@ enum GameCatalog {
 
     // MARK: FUN — Play & Giggle (entertainment & sensory only)
     static let fun: [CatalogEntry] = [
-        .init(id: "carWash", title: "Ultimate Car Wash", spokenName: "Ultimate car wash!", world: .fun, kind: .premium(.carWash), hero: "🐶"),
+        .init(id: "carWash", title: "Ultimate Car Wash", spokenName: "Ultimate car wash!", world: .fun, kind: .premium(.carWash), hero: "🐶", inDevelopment: true),
+        .init(id: "wonderMachine", title: "The Wonder Machine", spokenName: "The Wonder Machine!", world: .fun, kind: .premium(.wonderMachine), hero: "🐵", inDevelopment: true),
+        .init(id: "animalKingdom", title: "Enchanted Animal Kingdom", spokenName: "Enchanted Animal Kingdom!", world: .fun, kind: .premium(.animalKingdom), hero: "🦁", inDevelopment: true),
+        .init(id: "dinoNursery", title: "Dinosaur Nursery", spokenName: "Dinosaur Nursery!", world: .fun, kind: .premium(.dinoNursery), hero: "🐸", inDevelopment: true),
+        .init(id: "oceanParadise", title: "Ocean Paradise", spokenName: "Ocean Paradise!", world: .fun, kind: .premium(.oceanParadise), hero: "🐙", inDevelopment: true),
+        .init(id: "trainJourney", title: "Magical Train Journey", spokenName: "Magical Train Journey! Choo choo!", world: .fun, kind: .premium(.trainJourney), hero: "🐷", inDevelopment: true),
         .init(id: "bubblePop", title: "Bubble Pop", spokenName: "Bubble pop!", world: .fun, kind: .classic(.bubblePop), hero: "🐙"),
         .init(id: "flush", title: "Flush!", spokenName: "Flush!", world: .fun, kind: .classic(.flush), hero: "💩"),
         .init(id: "bath", title: "Bath Time", spokenName: "Bath time!", world: .fun, kind: .classic(.bath), hero: "🦆"),

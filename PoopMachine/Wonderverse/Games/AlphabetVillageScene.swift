@@ -2,27 +2,45 @@ import SpriteKit
 import UIKit
 
 /// LEARN · Magical Alphabet Village
-/// A street of 26 letter houses. Explore freely (every door opens to its word, with phonics),
-/// or follow Panda's quest: "Can you find the house for B? B says buh!" — five stars fill the jar,
-/// then a village-wide celebration and a new round. Houses near the camera are chosen so toddlers
-/// are never sent on long hunts.
-final class AlphabetVillageScene: WonderScene {
-    struct Word { let letter: String; let word: String; let art: String; let sound: String }
+/// A street of 26 letter houses. FREE EXPLORATION is the default: open any door and step inside a room
+/// full of animated things that start with that letter (A: apple, aeroplane, ant, alligator) — drag them,
+/// fling the aeroplane into a loop, feed the apple to the alligator, tap the ant to make it hop. Every
+/// tap says the word with its true Australian-English first sound (IPA, no added "uh").
+/// GUIDED mode is optional (Panda button): Panda suggests a letter; finding it fills the star jar.
+/// Nothing ever blocks exploring.
+final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
+    struct Thing { let word: String; let art: String; let behaviour: PlayBehaviour }
+    struct Letter { let letter: Character; let things: [Thing] }
 
-    static let words: [Word] = [
-        .init(letter: "A", word: "Apple", art: "🍎", sound: "ah"), .init(letter: "B", word: "Banana", art: "🍌", sound: "buh"),
-        .init(letter: "C", word: "Cat", art: "🐱", sound: "kuh"), .init(letter: "D", word: "Dog", art: "🐶", sound: "duh"),
-        .init(letter: "E", word: "Elephant", art: "🐘", sound: "eh"), .init(letter: "F", word: "Frog", art: "🐸", sound: "fff"),
-        .init(letter: "G", word: "Grapes", art: "🍇", sound: "guh"), .init(letter: "H", word: "Horse", art: "🐴", sound: "huh"),
-        .init(letter: "I", word: "Insect", art: "🐞", sound: "ih"), .init(letter: "J", word: "Jellyfish", art: "🪼", sound: "juh"),
-        .init(letter: "K", word: "Kiwi", art: "🥝", sound: "kuh"), .init(letter: "L", word: "Lion", art: "🦁", sound: "lll"),
-        .init(letter: "M", word: "Monkey", art: "🐵", sound: "mmm"), .init(letter: "N", word: "Nest", art: "🪺", sound: "nnn"),
-        .init(letter: "O", word: "Octopus", art: "🐙", sound: "oh"), .init(letter: "P", word: "Pig", art: "🐷", sound: "puh"),
-        .init(letter: "Q", word: "Queen", art: "👑", sound: "kwuh"), .init(letter: "R", word: "Rabbit", art: "🐰", sound: "rrr"),
-        .init(letter: "S", word: "Snail", art: "🐌", sound: "sss"), .init(letter: "T", word: "Turtle", art: "🐢", sound: "tuh"),
-        .init(letter: "U", word: "Umbrella", art: "☂️", sound: "uh"), .init(letter: "V", word: "Violin", art: "🎻", sound: "vvv"),
-        .init(letter: "W", word: "Whale", art: "🐳", sound: "wuh"), .init(letter: "X", word: "Fox", art: "🦊", sound: "ks"),
-        .init(letter: "Y", word: "Yo-yo", art: "🪀", sound: "yuh"), .init(letter: "Z", word: "Zebra", art: "🦓", sound: "zzz"),
+    private static func T(_ w: String, _ a: String, _ b: PlayBehaviour) -> Thing { Thing(word: w, art: a, behaviour: b) }
+
+    static let letters: [Letter] = [
+        Letter(letter: "a", things: [T("apple", "🍎", .food), T("aeroplane", "✈️", .flyer), T("ant", "🐜", .creature), T("alligator", "🐊", .eater)]),
+        Letter(letter: "b", things: [T("banana", "🍌", .food), T("bear", "🐻", .eater), T("ball", "⚽", .ball), T("butterfly", "🦋", .flyer)]),
+        Letter(letter: "c", things: [T("cake", "🍰", .food), T("cow", "🐮", .eater), T("cat", "🐱", .creature), T("car", "🚗", .toy)]),
+        Letter(letter: "d", things: [T("donut", "🍩", .food), T("dog", "🐶", .eater), T("duck", "🦆", .creature), T("drum", "🥁", .tapper(.drum))]),
+        Letter(letter: "e", things: [T("elephant", "🐘", .creature), T("egg", "🥚", .egg(taps: 3, hatchInto: "🐥")), T("eagle", "🦅", .flyer)]),
+        Letter(letter: "f", things: [T("frog", "🐸", .creature), T("fish", "🐟", .floater), T("flower", "🌸", .tapper(.glow)), T("fox", "🦊", .creature)]),
+        Letter(letter: "g", things: [T("grapes", "🍇", .food), T("goat", "🐐", .eater), T("giraffe", "🦒", .creature), T("guitar", "🎸", .tapper(.chime))]),
+        Letter(letter: "h", things: [T("honey", "🍯", .food), T("hippo", "🦛", .eater), T("helicopter", "🚁", .flyer), T("horse", "🐴", .creature)]),
+        Letter(letter: "i", things: [T("ice cream", "🍦", .food), T("iguana", "🦎", .eater), T("insect", "🐞", .creature)]),
+        Letter(letter: "j", things: [T("jellyfish", "🪼", .floater), T("juice", "🧃", .toy), T("jeep", "🚙", .toy)]),
+        Letter(letter: "k", things: [T("kiwi fruit", "🥝", .food), T("koala", "🐨", .eater), T("kangaroo", "🦘", .creature), T("kite", "🪁", .flyer)]),
+        Letter(letter: "l", things: [T("lemon", "🍋", .food), T("lion", "🦁", .eater), T("ladybird", "🐞", .creature), T("leaf", "🍃", .floater)]),
+        Letter(letter: "m", things: [T("mango", "🥭", .food), T("monkey", "🐵", .eater), T("mouse", "🐭", .creature), T("moon", "🌙", .floater)]),
+        Letter(letter: "n", things: [T("nuts", "🥜", .food), T("nest", "🪺", .toy), T("noodles", "🍜", .toy)]),
+        Letter(letter: "o", things: [T("orange", "🍊", .food), T("otter", "🦦", .eater), T("octopus", "🐙", .creature), T("owl", "🦉", .flyer)]),
+        Letter(letter: "p", things: [T("pear", "🍐", .food), T("pig", "🐷", .eater), T("penguin", "🐧", .creature), T("parrot", "🦜", .flyer)]),
+        Letter(letter: "q", things: [T("queen's crown", "👑", .toy), T("quail", "🐦", .creature)]),
+        Letter(letter: "r", things: [T("rice ball", "🍙", .food), T("rabbit", "🐰", .eater), T("rocket", "🚀", .flyer), T("rainbow", "🌈", .tapper(.glow))]),
+        Letter(letter: "s", things: [T("strawberry", "🍓", .food), T("snake", "🐍", .eater), T("snail", "🐌", .creature), T("sun", "☀️", .tapper(.glow))]),
+        Letter(letter: "t", things: [T("tomato", "🍅", .food), T("turtle", "🐢", .eater), T("train", "🚂", .toy), T("teddy", "🧸", .toy)]),
+        Letter(letter: "u", things: [T("umbrella", "☂️", .floater), T("unicorn", "🦄", .creature), T("UFO", "🛸", .flyer)]),
+        Letter(letter: "v", things: [T("violin", "🎻", .tapper(.chime)), T("van", "🚐", .toy), T("volcano", "🌋", .tapper(.erupt))]),
+        Letter(letter: "w", things: [T("watermelon", "🍉", .food), T("whale", "🐳", .creature), T("worm", "🪱", .creature)]),
+        Letter(letter: "x", things: [T("fox", "🦊", .creature), T("box", "📦", .toy), T("T-rex", "🦖", .creature)]),
+        Letter(letter: "y", things: [T("yoghurt", "🥛", .food), T("yak", "🐃", .eater), T("yo-yo", "🪀", .ball), T("yacht", "⛵", .floater)]),
+        Letter(letter: "z", things: [T("zucchini", "🥒", .food), T("zebra", "🦓", .eater)]),
     ]
 
     /// Pastel house colours (white, cream, silver, soft blue/green first; no red / black / dark blue).
@@ -36,19 +54,15 @@ final class AlphabetVillageScene: WonderScene {
         UIColor(red: 1.00, green: 0.80, blue: 0.55, alpha: 1), UIColor(red: 0.74, green: 0.66, blue: 0.95, alpha: 1),
         UIColor(red: 1.00, green: 0.70, blue: 0.80, alpha: 1), UIColor(red: 0.80, green: 0.82, blue: 0.86, alpha: 1),
     ]
+    private static let ink = UIColor(red: 0.45, green: 0.33, blue: 0.70, alpha: 1)
 
     private final class House {
         let index: Int
         let node = SKNode()
         let body: SKSpriteNode
         let door: SKSpriteNode
-        let letter: SKLabelNode
-        let prize: SKSpriteNode
-        var openUntil: TimeInterval = 0
         var wiggleAt: TimeInterval = -9
-        init(index: Int, body: SKSpriteNode, door: SKSpriteNode, letter: SKLabelNode, prize: SKSpriteNode) {
-            self.index = index; self.body = body; self.door = door; self.letter = letter; self.prize = prize
-        }
+        init(index: Int, body: SKSpriteNode, door: SKSpriteNode) { self.index = index; self.body = body; self.door = door }
     }
 
     private let cam = SKCameraNode()
@@ -58,16 +72,24 @@ final class AlphabetVillageScene: WonderScene {
     private let hud = SKNode()
     private let bubble = SKNode()
     private let bubbleLetter = SKLabelNode(fontNamed: "AvenirNext-Heavy")
+    private let modeButton = SKNode()
     private var jarStars: [SKSpriteNode] = []
     private var spacing: CGFloat = 300
     private var houseW: CGFloat = 220
     private var groundY: CGFloat = 0
+    private var guided = false
     private var target: Int?
     private var stars = 0
     private var built = false
     private var lastHint: TimeInterval = 0
 
-    // touch: a finger that moves becomes a pan; otherwise it is a tap
+    // interior
+    private var room: SKNode?
+    private var roomPlay: Playground?
+    private var roomExit: SKNode?
+    private var roomTouches: [UITouch: Bool] = [:]
+
+    // street touch: a finger that moves becomes a pan; otherwise it is a tap
     private var panTouch: UITouch?
     private var panStart = CGPoint.zero
     private var camStart = CGFloat(0)
@@ -77,16 +99,21 @@ final class AlphabetVillageScene: WonderScene {
     override func didMove(to view: SKView) {
         super.didMove(to: view)
         backgroundColor = UIColor(red: 0.86, green: 0.94, blue: 1.0, alpha: 1)
-        if !built { build(); built = true }
+        physicsWorld.gravity = CGVector(dx: 0, dy: -6)
+        if !built, size.width > 10 { build(); built = true }
     }
 
-    override func didChangeSize(_ oldSize: CGSize) { if built { removeAllChildren(); houses = []; jarStars = []; build() } }
+    override func didChangeSize(_ oldSize: CGSize) {
+        guard built else { return }
+        removeAllChildren(); cam.removeAllChildren(); street.removeAllChildren(); hud.removeAllChildren(); bubble.removeAllChildren(); modeButton.removeAllChildren()
+        houses = []; jarStars = []; room = nil; roomPlay = nil
+        build()
+    }
 
     // MARK: Build
 
     private func build() {
         let W = size.width, H = size.height
-        guard W > 10 else { return }
         houseW = min(W * 0.56, 340)
         spacing = houseW * 1.18
         groundY = -H * 0.18
@@ -94,254 +121,298 @@ final class AlphabetVillageScene: WonderScene {
         addChild(cam)
         addChild(street)
 
-        // Sky, far hills and clouds (parallax children of the camera so they never run out)
-        let sky = SKSpriteNode(texture: Self.gradient([UIColor(red: 0.74, green: 0.88, blue: 1, alpha: 1), UIColor(red: 1, green: 0.96, blue: 0.9, alpha: 1)], size: CGSize(width: 8, height: 256)))
-        sky.size = CGSize(width: W * 1.2, height: H * 1.2); sky.zPosition = -100
-        cam.addChild(sky)
+        if let bg = ArtLoader.texture("village_bg") {
+            let n = SKSpriteNode(texture: bg); n.size = CGSize(width: H * bg.size().width / bg.size().height, height: H); n.zPosition = -100
+            cam.addChild(n)
+        } else {
+            let sky = SKSpriteNode(texture: Self.gradient([UIColor(red: 0.74, green: 0.88, blue: 1, alpha: 1), UIColor(red: 1, green: 0.96, blue: 0.9, alpha: 1)], size: CGSize(width: 8, height: 256)))
+            sky.size = CGSize(width: W * 1.2, height: H * 1.2); sky.zPosition = -100
+            cam.addChild(sky)
+        }
         for i in 0..<5 {
             let c = SKSpriteNode.glow(color: .white, radius: W * CGFloat.random(in: 0.12...0.2))
-            c.blendMode = .alpha; c.alpha = 0.85
-            c.yScale = 0.45
+            c.blendMode = .alpha; c.alpha = 0.85; c.yScale = 0.45
             c.position = CGPoint(x: -W / 2 + CGFloat(i) * W * 0.3, y: H * CGFloat.random(in: 0.18...0.36))
             c.zPosition = -90; c.name = "cloud"
             cam.addChild(c)
         }
-        let hills = SKShapeNode(path: Self.hillsPath(width: CGFloat(Self.words.count + 4) * spacing, height: H * 0.18))
+        let hills = SKShapeNode(path: Self.hillsPath(width: CGFloat(Self.letters.count + 4) * spacing, height: H * 0.18))
         hills.fillColor = UIColor(red: 0.72, green: 0.90, blue: 0.74, alpha: 1); hills.strokeColor = .clear
         hills.position = CGPoint(x: -spacing * 2, y: groundY + houseW * 0.25); hills.zPosition = -50
         street.addChild(hills)
-        let road = SKSpriteNode(color: UIColor(red: 0.98, green: 0.91, blue: 0.80, alpha: 1),
-                                size: CGSize(width: CGFloat(Self.words.count + 6) * spacing, height: H * 0.5))
-        road.anchorPoint = CGPoint(x: 0, y: 1)
-        road.position = CGPoint(x: -spacing * 3, y: groundY); road.zPosition = -40
+        let road = SKSpriteNode(color: UIColor(red: 0.98, green: 0.91, blue: 0.80, alpha: 1), size: CGSize(width: CGFloat(Self.letters.count + 6) * spacing, height: H * 0.5))
+        road.anchorPoint = CGPoint(x: 0, y: 1); road.position = CGPoint(x: -spacing * 3, y: groundY); road.zPosition = -40
         street.addChild(road)
-        let path = SKSpriteNode(color: UIColor(red: 0.93, green: 0.84, blue: 0.72, alpha: 1),
-                                size: CGSize(width: road.size.width, height: 26))
-        path.anchorPoint = CGPoint(x: 0, y: 0.5); path.position = CGPoint(x: -spacing * 3, y: groundY - 40); path.zPosition = -39
-        street.addChild(path)
 
-        for (i, w) in Self.words.enumerated() { houses.append(makeHouse(i, w)) }
+        for i in 0..<Self.letters.count { houses.append(makeHouse(i)) }
 
-        // Guide character (Panda from the supplied character sheet)
         if CharacterNode.available("panda") {
-            let g = CharacterNode(character: "panda", height: min(H * 0.22, 260))
-            g.position = CGPoint(x: -W * 0.27, y: -H * 0.5 + H * 0.05)
+            let g = CharacterNode(character: "panda", height: min(H * 0.2, 240))
+            g.position = CGPoint(x: -W * 0.3, y: -H * 0.5 + H * 0.05)
             g.zPosition = 200
-            cam.addChild(g)
-            guide = g
+            cam.addChild(g); guide = g
         }
-        // Speech bubble with the target letter
-        let bShape = SKShapeNode(rectOf: CGSize(width: 150, height: 130), cornerRadius: 40)
-        bShape.fillColor = .white; bShape.strokeColor = UIColor(red: 0.62, green: 0.48, blue: 0.84, alpha: 1); bShape.lineWidth = 6
+        let bShape = SKShapeNode(rectOf: CGSize(width: 140, height: 120), cornerRadius: 40)
+        bShape.fillColor = .white; bShape.strokeColor = Self.ink; bShape.lineWidth = 6
         bubble.addChild(bShape)
-        bubbleLetter.fontSize = 96; bubbleLetter.fontColor = UIColor(red: 0.45, green: 0.33, blue: 0.70, alpha: 1)
-        bubbleLetter.verticalAlignmentMode = .center
+        bubbleLetter.fontSize = 84; bubbleLetter.fontColor = Self.ink; bubbleLetter.verticalAlignmentMode = .center
         bubble.addChild(bubbleLetter)
-        bubble.position = CGPoint(x: -W * 0.27 + 150, y: -H * 0.5 + H * 0.05 + min(H * 0.22, 260) + 40)
+        bubble.position = CGPoint(x: -W * 0.3 + 130, y: -H * 0.5 + H * 0.05 + min(H * 0.2, 240) + 30)
         bubble.zPosition = 210; bubble.setScale(0)
         cam.addChild(bubble)
 
-        // Star jar (top centre)
+        // Optional guided-mode switch (bottom right): explore ⇄ play with Panda
+        let mb = SKShapeNode(rectOf: CGSize(width: 150, height: 70), cornerRadius: 35)
+        mb.fillColor = .white; mb.strokeColor = Self.ink; mb.lineWidth = 5; mb.name = "bg"
+        modeButton.addChild(mb)
+        let ml = SKLabelNode(fontNamed: "AvenirNext-Heavy"); ml.fontSize = 24; ml.fontColor = Self.ink
+        ml.verticalAlignmentMode = .center; ml.name = "label"
+        modeButton.addChild(ml)
+        modeButton.position = CGPoint(x: W / 2 - 95, y: -H / 2 + 70); modeButton.zPosition = 300
+        cam.addChild(modeButton)
+        updateModeButton()
+
         hud.position = CGPoint(x: 0, y: H * 0.5 - 70); hud.zPosition = 300
         cam.addChild(hud)
         for k in 0..<5 {
             let s = SKSpriteNode(texture: FXTexture.symbol("star.fill"))
-            s.size = CGSize(width: 46, height: 46)
-            s.position = CGPoint(x: CGFloat(k - 2) * 52, y: 0)
-            s.color = UIColor(white: 1, alpha: 1); s.colorBlendFactor = 1; s.alpha = 0.55
+            s.size = CGSize(width: 44, height: 44); s.position = CGPoint(x: CGFloat(k - 2) * 50, y: 0)
+            s.color = .white; s.colorBlendFactor = 1; s.alpha = 0.55
             hud.addChild(s); jarStars.append(s)
         }
+        hud.alpha = 0
         cam.position = CGPoint(x: houses[0].node.position.x + spacing * 0.6, y: 0)
-        run(.sequence([.wait(forDuration: 1.4), .run { [weak self] in self?.newQuest() }]))
+        run(.sequence([.wait(forDuration: 0.8), .run { Phonics.shared.say("Welcome to Alphabet Village! Open any door!") }]))
     }
 
-    private func makeHouse(_ i: Int, _ w: Word) -> House {
+    private func makeHouse(_ i: Int) -> House {
+        let L = Self.letters[i]
         let n = SKNode()
         n.position = CGPoint(x: CGFloat(i) * spacing, y: groundY)
         street.addChild(n)
-        let bodyTex: SKTexture
-        if let art = ArtLoader.texture("village_house_\(i % 6)") { bodyTex = art }       // supplied artwork, when available
-        else { bodyTex = Self.houseTexture(wall: Self.houseColors[i % 6], roof: Self.roofColors[(i + 2) % 6]) }
-        let body = SKSpriteNode(texture: bodyTex)
-        body.size = CGSize(width: houseW, height: houseW * 1.25)
-        body.anchorPoint = CGPoint(x: 0.5, y: 0)
+        let tex = ArtLoader.texture("village_house_\(i % 6)") ?? Self.houseTexture(wall: Self.houseColors[i % 6], roof: Self.roofColors[(i + 2) % 6])
+        let body = SKSpriteNode(texture: tex)
+        body.size = CGSize(width: houseW, height: houseW * 1.25); body.anchorPoint = CGPoint(x: 0.5, y: 0)
         n.addChild(body)
         let door = SKSpriteNode(texture: Self.doorTexture())
-        door.size = CGSize(width: houseW * 0.42, height: houseW * 0.5)
-        door.anchorPoint = CGPoint(x: 0, y: 0)          // hinged on the left
+        door.size = CGSize(width: houseW * 0.42, height: houseW * 0.5); door.anchorPoint = .zero
         door.position = CGPoint(x: -houseW * 0.21, y: houseW * 0.02); door.zPosition = 2
         n.addChild(door)
         let l = SKLabelNode(fontNamed: "AvenirNext-Heavy")
-        l.text = w.letter; l.fontSize = houseW * 0.3
-        l.fontColor = UIColor(red: 0.45, green: 0.33, blue: 0.70, alpha: 1)
-        l.verticalAlignmentMode = .center
+        l.text = String(L.letter).uppercased() + String(L.letter)
+        l.fontSize = houseW * 0.2; l.fontColor = Self.ink; l.verticalAlignmentMode = .center
         l.position = CGPoint(x: houseW * 0.21, y: houseW * 0.26); l.zPosition = 3
         door.addChild(l)
-        let prize = SKSpriteNode(texture: FXTexture.cartoon(w.art, size: 240))
-        prize.size = CGSize(width: houseW * 0.55, height: houseW * 0.55)
-        prize.position = CGPoint(x: 0, y: houseW * 0.25); prize.zPosition = 1; prize.setScale(0.01); prize.alpha = 0
-        n.addChild(prize)
-        return House(index: i, body: body, door: door, letter: l, prize: prize)
+        // a peek of the first thing in the window
+        let peek = SKSpriteNode(texture: PlayObject.texture(for: L.things[0].art))
+        peek.size = CGSize(width: houseW * 0.16, height: houseW * 0.16)
+        peek.position = CGPoint(x: -houseW * 0.25, y: houseW * 0.78); peek.zPosition = 3
+        peek.run(.repeatForever(.sequence([.moveBy(x: 0, y: 6, duration: 0.9), .moveBy(x: 0, y: -6, duration: 0.9)])))
+        n.addChild(peek)
+        return House(index: i, body: body, door: door)
     }
 
-    // MARK: Quest
+    // MARK: Interiors
+
+    private func openRoom(_ h: House) {
+        let L = Self.letters[h.index]
+        h.door.run(.sequence([.scaleX(to: 0.1, duration: 0.25), .wait(forDuration: 0.6), .scaleX(to: 1, duration: 0.3)]))
+        Sfx.whoosh()
+        let W = size.width, H = size.height
+        let r = SKNode(); r.zPosition = 500
+        let dim = SKSpriteNode(color: UIColor(red: 1, green: 0.97, blue: 0.92, alpha: 1), size: CGSize(width: W, height: H))
+        dim.alpha = 0; dim.run(.fadeAlpha(to: 0.97, duration: 0.25))
+        r.addChild(dim)
+        let panelRect = CGRect(x: -W / 2 + 14, y: -H / 2 + 120, width: W - 28, height: H - 260)
+        if let art = ArtLoader.texture("village_interior_\(h.index % 6)") ?? ArtLoader.texture("village_interior") {
+            let bg = SKSpriteNode(texture: art); bg.size = panelRect.size; bg.position = CGPoint(x: panelRect.midX, y: panelRect.midY)
+            r.addChild(bg)
+        } else {
+            let panel = SKShapeNode(rect: panelRect, cornerRadius: 40)
+            panel.fillColor = Self.houseColors[h.index % 6]; panel.strokeColor = .white; panel.lineWidth = 10
+            r.addChild(panel)
+            let floor = SKShapeNode(rect: CGRect(x: panelRect.minX, y: panelRect.minY, width: panelRect.width, height: panelRect.height * 0.22), cornerRadius: 40)
+            floor.fillColor = UIColor(red: 0.98, green: 0.9, blue: 0.78, alpha: 1); floor.strokeColor = .clear
+            r.addChild(floor)
+        }
+        let title = SKLabelNode(fontNamed: "AvenirNext-Heavy")
+        title.text = String(L.letter).uppercased() + " " + String(L.letter)
+        title.fontSize = 76; title.fontColor = Self.ink; title.verticalAlignmentMode = .center
+        title.position = CGPoint(x: 0, y: H / 2 - 80)
+        r.addChild(title)
+        // exit (back to the street)
+        let ex = SKNode()
+        let disc = SKShapeNode(circleOfRadius: 42); disc.fillColor = .white; disc.strokeColor = Self.ink; disc.lineWidth = 6
+        ex.addChild(disc)
+        let ic = SKSpriteNode(texture: FXTexture.symbol("door.left.hand.open")); ic.size = CGSize(width: 44, height: 44); ic.color = Self.ink; ic.colorBlendFactor = 1
+        ex.addChild(ic)
+        ex.position = CGPoint(x: 0, y: -H / 2 + 66)
+        r.addChild(ex)
+        roomExit = ex
+
+        let pg = Playground(bounds: panelRect.insetBy(dx: 12, dy: 12))
+        pg.letter = L.letter
+        pg.delegate = self
+        r.addChild(pg)
+        let sz = min(W, H) * 0.22
+        for (k, th) in L.things.enumerated() {
+            let fx = (CGFloat(k) + 0.5) / CGFloat(L.things.count)
+            let p = CGPoint(x: panelRect.minX + panelRect.width * fx, y: panelRect.midY + CGFloat.random(in: -40...60))
+            let o = PlayObject(word: th.word, art: th.art, behaviour: th.behaviour, size: sz)
+            r.run(.wait(forDuration: 0.25 + Double(k) * 0.15)) { pg.add(o, at: p) }
+        }
+        cam.addChild(r)
+        room = r; roomPlay = pg
+        Phonics.shared.letterWord(L.letter, word: L.things.map(\.word).joined(separator: ", "))
+        guide?.noteAttention()
+        if guided, target == h.index { found(h) }
+    }
+
+    private func closeRoom() {
+        guard let r = room else { return }
+        Sfx.whoosh(); Phonics.shared.stop()
+        room = nil; roomPlay = nil; roomTouches = [:]
+        r.run(.sequence([.fadeOut(withDuration: 0.2), .removeFromParent()]))
+        if guided, target == nil { run(.sequence([.wait(forDuration: 0.8), .run { [weak self] in self?.newQuest() }])) }
+    }
+
+    func playgroundTapped(_ o: PlayObject) { guide?.noteAttention() }
+    func playgroundFed(_ food: PlayObject, to eater: PlayObject) {
+        Phonics.shared.say("Yum! The \(eater.word) ate the \(food.word)!")
+    }
+    func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {}
+    func playgroundRemoved(_ o: PlayObject, from target: PlayTarget) {}
+    func playgroundHatched(_ o: PlayObject) { Phonics.shared.say("A baby chick!") }
+
+    // MARK: Guided mode (optional)
+
+    private func updateModeButton() {
+        (modeButton.childNode(withName: "label") as? SKLabelNode)?.text = guided ? "Explore" : "Play ⭐️"
+        (modeButton.childNode(withName: "bg") as? SKShapeNode)?.fillColor = guided ? UIColor(red: 1, green: 0.96, blue: 0.78, alpha: 1) : .white
+    }
+
+    private func toggleMode() {
+        guided.toggle()
+        updateModeButton(); Sfx.click()
+        if guided {
+            hud.run(.fadeIn(withDuration: 0.3))
+            Phonics.shared.say("Let's play with Panda!")
+            run(.sequence([.wait(forDuration: 1.2), .run { [weak self] in self?.newQuest() }]))
+        } else {
+            hud.run(.fadeOut(withDuration: 0.3)); bubble.run(.scale(to: 0, duration: 0.2)); target = nil
+            Phonics.shared.say("Explore anywhere!")
+        }
+    }
 
     private func newQuest() {
-        let centre = Int(((cam.position.x) / spacing).rounded())
-        let options = (max(0, centre - 3)...min(Self.words.count - 1, centre + 3)).filter { $0 != target }
+        guard guided, room == nil else { return }
+        let centre = Int((cam.position.x / spacing).rounded())
+        let options = (max(0, centre - 3)...min(Self.letters.count - 1, centre + 3)).filter { $0 != target }
         target = options.randomElement() ?? 0
-        guard let tIdx = target else { return }
-        let w = Self.words[tIdx]
-        bubbleLetter.text = w.letter
+        guard let ti = target else { return }
+        let L = Self.letters[ti]
+        bubbleLetter.text = String(L.letter).uppercased()
         bubble.removeAllActions()
         bubble.run(.sequence([.scale(to: 1.15, duration: 0.2), .scale(to: 1, duration: 0.12)]))
         guide?.react(.wave, hold: 1.4)
-        Sfx.say("Can you find the house for \(w.letter)? \(w.letter) says \(w.sound)!")
+        Phonics.shared.say("Can you find the \(String(L.letter).uppercased()) house?")
+        Phonics.shared.sound(L.letter, interrupt: false)
         lastHint = t
     }
 
-    private func openHouse(_ h: House) {
-        let w = Self.words[h.index]
-        guide?.noteAttention()
-        let isOpen = h.openUntil > t
-        h.openUntil = t + 4
-        if !isOpen {
-            h.door.run(.sequence([.scaleX(to: 0.12, duration: 0.25), .wait(forDuration: 3.4), .scaleX(to: 1, duration: 0.3)]))
-            h.prize.removeAllActions()
-            h.prize.run(.sequence([
-                .group([.fadeIn(withDuration: 0.15), .scale(to: 1.15, duration: 0.3), .moveBy(x: 0, y: houseW * 0.55, duration: 0.3)]),
-                .scale(to: 1, duration: 0.12),
-                .repeat(.sequence([.moveBy(x: 0, y: 12, duration: 0.3), .moveBy(x: 0, y: -12, duration: 0.3)]), count: 5),
-                .group([.fadeOut(withDuration: 0.25), .scale(to: 0.01, duration: 0.25), .moveBy(x: 0, y: -houseW * 0.55, duration: 0.25)]),
-            ]))
-            Sfx.pop()
-        }
-        if let tIdx = target, tIdx == h.index {
-            // Correct!
-            Sfx.tada()
-            Sfx.say("Yes! \(w.letter) is for \(w.word)! \(w.sound), \(w.sound), \(w.word)!")
-            guide?.react(.laugh, hold: 1.6)
-            Burst.emit(.stars, at: CGPoint(x: h.node.position.x, y: h.node.position.y + houseW * 0.9), in: street, count: 22)
-            target = nil
-            bubble.run(.scale(to: 0, duration: 0.2))
-            flyStar(from: h)
-        } else if target != nil {
-            h.wiggleAt = t
-            let tw = Self.words[target!]
-            Sfx.say("That's \(w.letter). \(w.letter) is for \(w.word)! Now find \(tw.letter)!")
-            guide?.react(.surprised, hold: 1.0)
-        } else {
-            Sfx.say("\(w.letter) is for \(w.word)! \(w.sound), \(w.word)!")
-        }
-    }
-
-    private func flyStar(from h: House) {
+    private func found(_ h: House) {
+        target = nil
+        bubble.run(.scale(to: 0, duration: 0.2))
+        Sfx.tada(); guide?.react(.laugh, hold: 1.6)
         let star = SKSpriteNode(texture: FXTexture.symbol("star.fill"))
-        star.color = Burst.pastel[0]; star.colorBlendFactor = 1
-        star.size = CGSize(width: 70, height: 70)
-        star.position = cam.convert(CGPoint(x: h.node.position.x, y: h.node.position.y + houseW), from: street)
-        star.zPosition = 400
+        star.color = Burst.pastel[0]; star.colorBlendFactor = 1; star.size = CGSize(width: 70, height: 70)
+        star.position = CGPoint(x: 0, y: 0); star.zPosition = 900
         cam.addChild(star)
         let slot = jarStars[min(stars, jarStars.count - 1)]
         star.run(.sequence([.group([.move(to: CGPoint(x: hud.position.x + slot.position.x, y: hud.position.y), duration: 0.8),
-                                    .rotate(byAngle: .pi * 2, duration: 0.8), .scale(to: 0.66, duration: 0.8)]),
-                            .removeFromParent()])) { [weak self] in
+                                    .rotate(byAngle: .pi * 2, duration: 0.8), .scale(to: 0.63, duration: 0.8)]), .removeFromParent()])) { [weak self] in
             guard let self else { return }
             slot.color = Burst.pastel[0]; slot.alpha = 1
-            slot.run(.sequence([.scale(to: 1.4, duration: 0.12), .scale(to: 1, duration: 0.15)]))
             Sfx.chime(76 + self.stars * 2)
             self.stars += 1
-            if self.stars >= 5 { self.celebrate() }
-            else { self.run(.sequence([.wait(forDuration: 2.2), .run { [weak self] in self?.newQuest() }])) }
+            if self.stars >= 5 {
+                self.stars = 0
+                Phonics.shared.say("Hooray! You found five letters!")
+                for k in 0..<6 { self.run(.wait(forDuration: Double(k) * 0.25)) { Burst.emit(.stars, at: CGPoint(x: .random(in: -150...150), y: .random(in: 0...250)), in: self.cam, count: 20) } }
+                self.run(.wait(forDuration: 2)) { for s in self.jarStars { s.color = .white; s.alpha = 0.55 } }
+            }
         }
-    }
-
-    private func celebrate() {
-        Sfx.say("Hooray! You are a letter superstar!")
-        guide?.react(.laugh, hold: 3)
-        for k in 0..<8 {
-            run(.sequence([.wait(forDuration: Double(k) * 0.25), .run { [weak self] in
-                guard let self else { return }
-                let p = CGPoint(x: CGFloat.random(in: -self.size.width * 0.4...self.size.width * 0.4), y: CGFloat.random(in: 0...self.size.height * 0.35))
-                Burst.emit(k % 2 == 0 ? .stars : .sparkles, at: p, in: self.cam, count: 24)
-                Sfx.pop()
-            }]))
-        }
-        run(.sequence([.wait(forDuration: 4), .run { [weak self] in
-            guard let self else { return }
-            self.stars = 0
-            for s in self.jarStars { s.color = .white; s.alpha = 0.55 }
-            self.newQuest()
-        }]))
     }
 
     // MARK: Frame
 
     override func tick(_ dt: TimeInterval) {
         guard built, !houses.isEmpty else { return }
-        if panTouch == nil, abs(velocity) > 1 {
-            cam.position.x -= velocity * CGFloat(dt)
-            velocity *= 0.92
-        }
-        let minX = houses.first!.node.position.x, maxX = houses.last!.node.position.x
-        cam.position.x = max(minX, min(maxX, cam.position.x))
+        roomPlay?.update(dt)
+        if room == nil, panTouch == nil, abs(velocity) > 1 { cam.position.x -= velocity * CGFloat(dt); velocity *= 0.92 }
+        cam.position.x = max(houses.first!.node.position.x, min(houses.last!.node.position.x, cam.position.x))
         for h in houses {
-            let wig = t - h.wiggleAt < 0.6 ? CGFloat(sin((t - h.wiggleAt) * 40) * exp(-(t - h.wiggleAt) * 5)) * 0.06 : 0
-            h.node.zRotation = wig
-            // the target house glows gently after a while to help little ones
-            let isTarget = target == h.index && t - lastHint > 8
-            h.body.colorBlendFactor = isTarget ? CGFloat(0.25 + 0.25 * sin(t * 5)) : 0
+            let k = t - h.wiggleAt
+            h.node.zRotation = k < 0.6 ? CGFloat(sin(k * 40) * exp(-k * 5)) * 0.05 : 0
+            let isTarget = guided && target == h.index && t - lastHint > 8
             h.body.color = .white
+            h.body.colorBlendFactor = isTarget ? CGFloat(0.25 + 0.25 * sin(t * 5)) : 0
         }
         for c in cam.children where c.name == "cloud" {
             c.position.x -= CGFloat(dt) * 12
             if c.position.x < -size.width * 0.8 { c.position.x = size.width * 0.8 }
         }
         guide?.update(dt)
-        if target != nil, t - lastHint > 14 {
-            lastHint = t - 6
-            let w = Self.words[target!]
-            Sfx.say("Find \(w.letter)! \(w.sound)!")
-        }
     }
 
     // MARK: Touch
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
-        guard let touch = touches.first, panTouch == nil else { return }
-        panTouch = touch
-        panStart = touch.location(in: self.view)
-        camStart = cam.position.x
-        velocity = 0
-        moved = false
-    }
-
-    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
-        guard let p = panTouch, touches.contains(p) else { return }
-        let now = p.location(in: self.view), prev = p.previousLocation(in: self.view)
-        let dx = now.x - panStart.x
-        if abs(dx) > 14 { moved = true }
-        if moved {
-            cam.position.x = camStart - dx
-            velocity = (now.x - prev.x) / max(CGFloat(dt), 1.0 / 120)
+        for touch in touches {
+            if let r = room, let pg = roomPlay {
+                if let ex = roomExit, hypot(touch.location(in: r).x - ex.position.x, touch.location(in: r).y - ex.position.y) < 50 { closeRoom(); return }
+                roomTouches[touch] = pg.touchBegan(touch, at: touch.location(in: pg))
+                continue
+            }
+            let cp = touch.location(in: cam)
+            if hypot(cp.x - modeButton.position.x, cp.y - modeButton.position.y) < 70 { toggleMode(); continue }
+            guard panTouch == nil else { continue }
+            panTouch = touch; panStart = touch.location(in: view); camStart = cam.position.x; velocity = 0; moved = false
         }
     }
 
+    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
+        if let pg = roomPlay {
+            for touch in touches where roomTouches[touch] == true { pg.touchMoved(touch, at: touch.location(in: pg)) }
+            return
+        }
+        guard let p = panTouch, touches.contains(p) else { return }
+        let now = p.location(in: view), prev = p.previousLocation(in: view)
+        if abs(now.x - panStart.x) > 14 { moved = true }
+        if moved { cam.position.x = camStart - (now.x - panStart.x); velocity = (now.x - prev.x) / max(CGFloat(dt), 1.0 / 120) }
+    }
+
     override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+        if let pg = roomPlay {
+            for touch in touches { if roomTouches[touch] == true { pg.touchEnded(touch, at: touch.location(in: pg)) }; roomTouches[touch] = nil }
+            return
+        }
         guard let p = panTouch, touches.contains(p) else { return }
         panTouch = nil
         guard !moved else { return }
-        let sp = p.location(in: self)
-        if let g = guide, g.contains(scenePoint: sp, in: self) { g.poke(); return }
+        if let g = guide, g.contains(scenePoint: p.location(in: self), in: self) { g.poke(); return }
         let local = p.location(in: street)
         if let h = houses.first(where: { abs($0.node.position.x - local.x) < houseW * 0.55 && local.y > groundY - 20 && local.y < groundY + houseW * 1.3 }) {
-            openHouse(h)
+            openRoom(h)
         } else {
             Burst.emit(.sparkles, at: p.location(in: cam), in: cam, count: 6)
         }
     }
 
-    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) { panTouch = nil }
+    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
+        panTouch = nil
+        for touch in touches { roomPlay?.touchCancelled(touch); roomTouches[touch] = nil }
+    }
 
     // MARK: Interim procedural textures (replaced by supplied "village_house_N" artwork)
 

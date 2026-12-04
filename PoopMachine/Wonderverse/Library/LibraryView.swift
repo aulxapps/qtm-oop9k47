@@ -55,8 +55,8 @@ struct LibraryView: View {
         guard tapped == nil else { return }
         Haptics.tap()
         guard e.isUnlocked else {
-            Sfx.squeak()
-            FunnyVoice.shared.teach("This one is locked. Ask a grown-up!")
+            // No purchase prompts for children: locked covers just wiggle. Unlocking lives behind the parental gate.
+            Sfx.click()
             withAnimation(.default) { shake = e.id }
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { shake = nil }
             return

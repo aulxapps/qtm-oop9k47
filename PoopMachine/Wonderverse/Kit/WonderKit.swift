@@ -294,3 +294,86 @@ class WonderScene: SKScene {
     /// Override for per-frame logic.
     func tick(_ dt: TimeInterval) {}
 }
+
+// MARK: - Interim textures for blocks and shapes (replaced by supplied art when bundled)
+
+enum BlockArt {
+    private static var cache: [String: SKTexture] = [:]
+    static let pastel: [UIColor] = [
+        UIColor(red: 0.62, green: 0.82, blue: 1.0, alpha: 1), UIColor(red: 0.70, green: 0.92, blue: 0.76, alpha: 1),
+        UIColor(red: 1.0, green: 0.86, blue: 0.62, alpha: 1), UIColor(red: 0.84, green: 0.76, blue: 1.0, alpha: 1),
+        UIColor(red: 1.0, green: 0.78, blue: 0.86, alpha: 1),
+    ]
+
+    /// Rounded toy block with a big letter or number.
+    static func block(_ text: String, color: UIColor) -> SKTexture {
+        let key = "block-\(text)-\(color.hashValue)"
+        if let t = cache[key] { return t }
+        let s = CGSize(width: 200, height: 200)
+        let img = UIGraphicsImageRenderer(size: s).image { ctx in
+            let r = CGRect(origin: .zero, size: s).insetBy(dx: 10, dy: 10)
+            ctx.cgContext.setShadow(offset: CGSize(width: 0, height: 6), blur: 8, color: UIColor(white: 0.3, alpha: 0.25).cgColor)
+            color.setFill(); UIBezierPath(roundedRect: r, cornerRadius: 40).fill()
+            ctx.cgContext.setShadow(offset: .zero, blur: 0)
+            UIColor.white.withAlphaComponent(0.35).setFill()
+            UIBezierPath(roundedRect: CGRect(x: 30, y: 24, width: 140, height: 30), cornerRadius: 15).fill()
+            let para = NSMutableParagraphStyle(); para.alignment = .center
+            let attrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 120, weight: .black).rounded(),
+                                                        .foregroundColor: UIColor(red: 0.42, green: 0.32, blue: 0.66, alpha: 1), .paragraphStyle: para]
+            (text as NSString).draw(in: CGRect(x: 0, y: 26, width: 200, height: 160), withAttributes: attrs)
+        }
+        let t = SKTexture(image: img); cache[key] = t; return t
+    }
+
+    enum Shape: String, CaseIterable { case circle, square, triangle, rectangle, star, heart }
+
+    static func path(_ shape: Shape, in r: CGRect) -> UIBezierPath {
+        switch shape {
+        case .circle: return UIBezierPath(ovalIn: r)
+        case .square: return UIBezierPath(roundedRect: r, cornerRadius: r.width * 0.12)
+        case .rectangle: return UIBezierPath(roundedRect: r.insetBy(dx: 0, dy: r.height * 0.25), cornerRadius: r.width * 0.08)
+        case .triangle:
+            let p = UIBezierPath(); p.move(to: CGPoint(x: r.midX, y: r.minY)); p.addLine(to: CGPoint(x: r.maxX, y: r.maxY)); p.addLine(to: CGPoint(x: r.minX, y: r.maxY)); p.close(); return p
+        case .star:
+            let p = UIBezierPath()
+            for i in 0..<10 { let a = CGFloat(i) * .pi / 5 - .pi / 2, rr = (i % 2 == 0 ? 1 : 0.45) * r.width / 2
+                let pt = CGPoint(x: r.midX + cos(a) * rr, y: r.midY + sin(a) * rr); i == 0 ? p.move(to: pt) : p.addLine(to: pt) }
+            p.close(); return p
+        case .heart:
+            let p = UIBezierPath(); let w = r.width, h = r.height
+            p.move(to: CGPoint(x: r.midX, y: r.maxY))
+            p.addCurve(to: CGPoint(x: r.minX, y: r.minY + h * 0.3), controlPoint1: CGPoint(x: r.minX + w * 0.1, y: r.minY + h * 0.75), controlPoint2: CGPoint(x: r.minX, y: r.minY + h * 0.5))
+            p.addArc(withCenter: CGPoint(x: r.minX + w * 0.25, y: r.minY + h * 0.3), radius: w * 0.25, startAngle: .pi, endAngle: 0, clockwise: true)
+            p.addArc(withCenter: CGPoint(x: r.minX + w * 0.75, y: r.minY + h * 0.3), radius: w * 0.25, startAngle: .pi, endAngle: 0, clockwise: true)
+            p.addCurve(to: CGPoint(x: r.midX, y: r.maxY), controlPoint1: CGPoint(x: r.maxX, y: r.minY + h * 0.5), controlPoint2: CGPoint(x: r.maxX - w * 0.1, y: r.minY + h * 0.75))
+            return p
+        }
+    }
+
+    /// Glossy shape piece; `outline: true` gives the dashed blueprint slot.
+    static func shape(_ shape: Shape, color: UIColor, outline: Bool = false) -> SKTexture {
+        let key = "shape-\(shape.rawValue)-\(color.hashValue)-\(outline)"
+        if let t = cache[key] { return t }
+        let s = CGSize(width: 200, height: 200)
+        let img = UIGraphicsImageRenderer(size: s).image { ctx in
+            let p = path(shape, in: CGRect(origin: .zero, size: s).insetBy(dx: 14, dy: 14))
+            if outline {
+                UIColor.white.withAlphaComponent(0.45).setFill(); p.fill()
+                color.setStroke(); p.lineWidth = 8; p.setLineDash([18, 12], count: 2, phase: 0); p.stroke()
+            } else {
+                ctx.cgContext.setShadow(offset: CGSize(width: 0, height: 6), blur: 8, color: UIColor(white: 0.3, alpha: 0.25).cgColor)
+                color.setFill(); p.fill()
+                ctx.cgContext.setShadow(offset: .zero, blur: 0)
+                UIColor.white.setStroke(); p.lineWidth = 7; p.stroke()
+            }
+        }
+        let t = SKTexture(image: img); cache[key] = t; return t
+    }
+}
+
+extension UIFont {
+    func rounded() -> UIFont {
+        guard let d = fontDescriptor.withDesign(.rounded) else { return self }
+        return UIFont(descriptor: d, size: pointSize)
+    }
+}

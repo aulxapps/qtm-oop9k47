@@ -149,9 +149,20 @@ struct PremiumGameHost: View {
         .onAppear {
             guard scene == nil else { return }
             let s: WonderScene
+            let sz = CGSize(width: 390, height: 844)
             switch game {
-            case .alphabetVillage: s = AlphabetVillageScene(size: CGSize(width: 390, height: 844))
-            case .carWash: s = CarWashScene(size: CGSize(width: 390, height: 844))
+            case .alphabetVillage: s = AlphabetVillageScene(size: sz)
+            case .numberIsland: s = NumberIslandScene(size: sz)
+            case .colourLab: s = ColourLabScene(size: sz)
+            case .phonicsExpress: s = PhonicsExpressScene(size: sz)
+            case .shapeFactory: s = ShapeFactoryScene(size: sz)
+            case .writingGarden: s = WritingGardenScene(size: sz)
+            case .carWash: s = CarWashScene(size: sz)
+            case .wonderMachine: s = WonderMachineScene(size: sz)
+            case .animalKingdom: s = AnimalKingdomScene(size: sz)
+            case .dinoNursery: s = DinoNurseryScene(size: sz)
+            case .oceanParadise: s = OceanParadiseScene(size: sz)
+            case .trainJourney: s = TrainJourneyScene(size: sz)
             }
             s.scaleMode = .resizeFill
             scene = s

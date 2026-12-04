@@ -1,0 +1,62 @@
+name: Wonderverse screenshots
+
+# Manual only (never runs on push): builds the given branch and captures the homepage, both
+# libraries and every new game on an iPhone and an iPad simulator. Uploads them as an artifact.
+on:
+  workflow_dispatch:
+
+jobs:
+  shots:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+      - name: Build for simulator
+        run: |
+          xcodebuild build \
+            -project PoopMachine.xcodeproj -scheme PoopMachine -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO | tail -5
+      - name: Capture
+        run: |
+          set -e
+          APP=build/Build/Products/Debug-iphonesimulator/PoopMachine.app
+          BID=$(/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" "$APP/Info.plist")
+          pick() { xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          devs = json.load(sys.stdin)['devices']
+          ds = [d for rt, l in devs.items() if 'iOS' in rt for d in l if d['name'].startswith('$1')]
+          pref = [d for d in ds if '$2' in d['name']]
+          print((pref or ds)[-1]['udid'])"; }
+          mkdir -p shots
+          for dev in phone ipad; do
+            if [ $dev = phone ]; then UDID=$(pick iPhone Pro); else UDID=$(pick iPad 13); fi
+            xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl install "$UDID" "$APP"
+            shot() {
+              name=$1; wait=$2; shift 2
+              xcrun simctl terminate "$UDID" "$BID" 2>/dev/null || true
+              xcrun simctl launch "$UDID" "$BID" -skipWelcome YES -hasSeenGuidedAccessGuide YES -devGames YES -unlockAll YES "$@"
+              sleep "$wait"
+              xcrun simctl io "$UDID" screenshot "shots/$dev-$name.png"
+            }
+            shot 01-home 6 -startScreen home
+            shot 02-learn 6 -startScreen learn
+            shot 03-fun 6 -startScreen fun
+            n=4
+            for g in alphabetVillage numberIsland colourLab phonicsExpress shapeFactory writingGarden carWash wonderMachine animalKingdom dinoNursery oceanParadise trainJourney bubblePop; do
+              shot "$(printf '%02d' $n)-$g" 5 -startScreen "game:$g"; n=$((n+1))
+            done
+            xcrun simctl shutdown "$UDID"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wonderverse-screenshots
+          path: shots

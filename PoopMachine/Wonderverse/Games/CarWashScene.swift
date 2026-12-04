@@ -8,14 +8,15 @@ import UIKit
 ///   Paint → choose a new colour, tap to add star stickers · Honk & drive away → next vehicle.
 /// Every tool really changes the car's state; the car bounces on its suspension as you scrub.
 final class CarWashScene: WonderScene {
-    enum Tool: Int, CaseIterable { case soap, brush, water, dryer, paint
-        var icon: String { ["bubbles.and.sparkles.fill", "paintbrush.pointed.fill", "drop.fill", "wind", "paintpalette.fill"][rawValue] }
-        var spoken: String { ["Soap!", "Scrub scrub!", "Water!", "Dry it!", "Paint!"][rawValue] }
+    enum Tool: Int, CaseIterable { case soap, brush, water, dryer, polish, paint
+        var icon: String { ["bubbles.and.sparkles.fill", "paintbrush.pointed.fill", "drop.fill", "wind", "sparkles", "paintpalette.fill"][rawValue] }
+        var spoken: String { ["Soap!", "Scrub scrub!", "Water!", "Dry it!", "Polish!", "Paint!"][rawValue] }
     }
 
     private final class Spot {      // one patch of mud / foam / water on the car body (car-local coords)
         let p: CGPoint
-        var mud: CGFloat = 1, foam: CGFloat = 0, wet: CGFloat = 0
+        var mud: CGFloat = 1, foam: CGFloat = 0, wet: CGFloat = 0, polish: CGFloat = 0
+        var isWheel = false
         let mudNode: SKSpriteNode, foamNode: SKSpriteNode, wetNode: SKSpriteNode
         init(p: CGPoint, r: CGFloat) {
             self.p = p
@@ -50,6 +51,14 @@ final class CarWashScene: WonderScene {
 
     enum State { case arriving, washing, leaving }
 
+    // premium touches
+    private let garage = SKNode()
+    private var garageOpen = false
+    private let shine = SKSpriteNode(texture: FXTexture.beam)
+    private var drips: [SKSpriteNode] = []
+    private var rollers: [SKSpriteNode] = []
+    private var tapStart: [UITouch: (CGPoint, TimeInterval)] = [:]
+
     private static let bodyColors: [UIColor] = [
         UIColor(red: 0.62, green: 0.82, blue: 1.0, alpha: 1), UIColor(red: 0.70, green: 0.92, blue: 0.76, alpha: 1),
         UIColor(red: 1.0, green: 0.86, blue: 0.62, alpha: 1), UIColor(red: 0.84, green: 0.76, blue: 1.0, alpha: 1),
@@ -63,7 +72,7 @@ final class CarWashScene: WonderScene {
     }
 
     override func didChangeSize(_ oldSize: CGSize) {
-        if built { removeAllChildren(); toolButtons = []; paintPots = []; spots = []; stickers = []; wheels = []; build() }
+        if built { removeAllChildren(); garage.removeAllChildren(); toolButtons = []; paintPots = []; spots = []; stickers = []; wheels = []; rollers = []; drips = []; build() }
     }
 
     // MARK: Build
@@ -151,6 +160,37 @@ final class CarWashScene: WonderScene {
         driveButton.position = CGPoint(x: 0, y: H / 2 - 150); driveButton.zPosition = 300; driveButton.setScale(0)
         addChild(driveButton)
 
+        // Roller garage door at the back of the bay (tap it to open / close)
+        garage.zPosition = -60
+        garage.position = CGPoint(x: 0, y: H * 0.18)
+        let frameN = SKShapeNode(rect: CGRect(x: -W * 0.42, y: -H * 0.2, width: W * 0.84, height: H * 0.34), cornerRadius: 24)
+        frameN.fillColor = UIColor(red: 0.93, green: 0.95, blue: 0.98, alpha: 1); frameN.strokeColor = .white; frameN.lineWidth = 10
+        garage.addChild(frameN)
+        let door = SKCropNode()
+        let mask = SKSpriteNode(color: .white, size: CGSize(width: W * 0.8, height: H * 0.32)); mask.position = CGPoint(x: 0, y: -H * 0.03)
+        door.maskNode = mask
+        let slats = SKNode(); slats.name = "slats"
+        for k in 0..<9 {
+            let slat = SKSpriteNode(color: k % 2 == 0 ? UIColor(red: 0.85, green: 0.90, blue: 0.97, alpha: 1) : UIColor(red: 0.80, green: 0.87, blue: 0.95, alpha: 1),
+                                    size: CGSize(width: W * 0.8, height: H * 0.036))
+            slat.position = CGPoint(x: 0, y: -H * 0.17 + CGFloat(k) * H * 0.036)
+            slats.addChild(slat)
+        }
+        door.addChild(slats)
+        garage.addChild(door)
+        addChild(garage)
+        // spinning side brushes
+        for side in [-1.0, 1.0] as [CGFloat] {
+            let r = SKSpriteNode(texture: Self.brushTexture())
+            r.size = CGSize(width: carW * 0.42, height: carW * 0.42)
+            r.position = CGPoint(x: side * (carW * 0.5 + carW * 0.1), y: -H * 0.06 + carW * 0.22)
+            r.zPosition = 30; r.alpha = 0
+            addChild(r); rollers.append(r)
+        }
+        shine.size = CGSize(width: carW * 0.25, height: carW * 0.9)
+        shine.color = .white; shine.colorBlendFactor = 1; shine.blendMode = .add; shine.zRotation = -0.6
+        shine.alpha = 0; shine.zPosition = 8
+
         if CharacterNode.available("panda") {
             let g = CharacterNode(character: "panda", height: min(H * 0.16, 200))
             g.position = CGPoint(x: W / 2 - 70, y: -H * 0.08 - 10)
@@ -179,19 +219,31 @@ final class CarWashScene: WonderScene {
                 car.addChild(w); wheels.append(w)
             }
         }
-        // mud spots spread over the body
+        // dense, overlapping mud so it disappears progressively as you clean
         let bh = body.size.height
-        for _ in 0..<14 {
-            let p = CGPoint(x: CGFloat.random(in: -0.4...0.4) * carW, y: CGFloat.random(in: 0.25...0.8) * bh)
-            let s = Spot(p: p, r: carW * CGFloat.random(in: 0.08...0.13))
+        for _ in 0..<44 {
+            let p = CGPoint(x: CGFloat.random(in: -0.42...0.42) * carW, y: CGFloat.random(in: 0.22...0.85) * bh)
+            let s = Spot(p: p, r: carW * CGFloat.random(in: 0.05...0.09))
+            s.mud = CGFloat.random(in: 0.6...1)
             s.mudNode.alpha = 0.85; s.foamNode.alpha = 0; s.wetNode.alpha = 0
             car.addChild(s.mudNode); car.addChild(s.foamNode); car.addChild(s.wetNode)
             spots.append(s)
         }
+        // muddy wheels (need their own scrub)
+        for x in [-0.3, 0.3] as [CGFloat] {
+            for _ in 0..<4 {
+                let s = Spot(p: CGPoint(x: carW * x + .random(in: -12...12), y: carW * 0.06 + .random(in: -12...12)), r: carW * 0.06)
+                s.isWheel = true
+                car.addChild(s.mudNode); car.addChild(s.foamNode); car.addChild(s.wetNode)
+                spots.append(s)
+            }
+        }
+        shine.removeFromParent(); shine.position = CGPoint(x: -carW * 0.3, y: bh * 0.55); car.addChild(shine)
         // drive in
         state = .arriving
         car.position.x = -size.width
         Sfx.toot()
+        setGarage(open: true)
         car.run(.sequence([.moveTo(x: 0, duration: 1.4), .run { [weak self] in
             guard let self else { return }
             self.state = .washing
@@ -229,24 +281,41 @@ final class CarWashScene: WonderScene {
             case .brush: if s.foam > 0.2 { s.mud = max(0, s.mud - k * 2.2) } else { s.mud = max(0, s.mud - k * 0.5) }
             case .water: s.foam = max(0, s.foam - k * 3); s.mud = max(0, s.mud - k * 0.9); s.wet = min(1, s.wet + k * 3)
             case .dryer: s.wet = max(0, s.wet - k * 2.5)
+            case .polish: if s.mud < 0.1, s.foam < 0.1, s.wet < 0.2 { s.polish = min(1, s.polish + k * 2.5) }
             case .paint: break
             }
         }
         if touched && (tool == .brush || tool == .soap) { bounceAt = t - 0.2 }
         if tool == .soap, Int.random(in: 0..<6) == 0 { Burst.emit(.foam, at: scenePoint, in: self, count: 3, scale: 0.8) }
         if tool == .dryer, Int.random(in: 0..<4) == 0 { Burst.emit(.sparkles, at: scenePoint, in: self, count: 2, scale: 0.6) }
+        if tool == .polish, touched, Int.random(in: 0..<3) == 0 { Burst.emit(.sparkles, at: scenePoint, in: self, count: 3, scale: 0.7) }
+        if tool == .water, touched, drips.count < 40, Int.random(in: 0..<2) == 0 {
+            let d = SKSpriteNode.glow(color: UIColor(red: 0.75, green: 0.9, blue: 1, alpha: 1), radius: .random(in: 6...11))
+            d.blendMode = .alpha; d.alpha = 0.9; d.zPosition = 7
+            d.position = CGPoint(x: p.x + .random(in: -30...30), y: p.y + .random(in: -20...20))
+            car.addChild(d); drips.append(d)
+        }
         if t - lastSqueak > 0.22 {
             lastSqueak = t
             switch tool {
             case .soap, .brush: Sfx.squeak()
             case .water: Sfx.splash()
             case .dryer: Sfx.whoosh()
+            case .polish: Sfx.squeak()
             case .paint: break
             }
         }
     }
 
-    private var isClean: Bool { spots.allSatisfy { $0.mud < 0.08 && $0.foam < 0.08 && $0.wet < 0.1 } }
+    private var isClean: Bool { spots.allSatisfy { $0.mud < 0.08 && $0.foam < 0.08 && $0.wet < 0.1 } && drips.isEmpty }
+
+    private func setGarage(open: Bool) {
+        garageOpen = open
+        guard let slats = garage.childNode(withName: "//slats") else { return }
+        slats.removeAllActions()
+        slats.run(.moveTo(y: open ? size.height * 0.3 : 0, duration: 0.9))
+        SoundEngine.shared.play(.wobble(open ? 2 : 0))
+    }
 
     // MARK: Frame
 
@@ -260,6 +329,27 @@ final class CarWashScene: WonderScene {
             s.foamNode.setScale(1 + 0.05 * CGFloat(sin(t * 6 + Double(s.p.x))))
             s.wetNode.alpha = 0.7 * s.wet
             if s.foam > 0, tool != .water { s.foam = max(0, s.foam - d * 0.01) }
+        }
+        // drips run down and fall off; the dryer blows them away
+        for d in drips {
+            d.position.y -= CGFloat(dt) * (tool == .dryer && !fingers.isEmpty ? 160 : 26)
+            if tool == .dryer, let f = fingers.values.first, hypot(car.convert(f, from: self).x - d.position.x, car.convert(f, from: self).y - d.position.y) < carW * 0.25 {
+                d.alpha -= CGFloat(dt) * 3
+            }
+            if d.position.y < 0 { d.alpha -= CGFloat(dt) * 2 }
+        }
+        drips.filter { $0.alpha <= 0.02 }.forEach { $0.removeFromParent() }
+        drips.removeAll { $0.alpha <= 0.02 }
+        // wet / polished reflection sweeps across the body
+        let wet = spots.map(\.wet).reduce(0, +) / CGFloat(max(1, spots.count))
+        let pol = spots.map(\.polish).reduce(0, +) / CGFloat(max(1, spots.count))
+        shine.alpha = min(0.75, wet * 0.6 + pol * 0.7)
+        shine.position.x = -carW * 0.45 + CGFloat((t * 0.35).truncatingRemainder(dividingBy: 1)) * carW * 0.9
+        // side brushes spin while scrubbing
+        for (i, r) in rollers.enumerated() {
+            let on = tool == .brush && !fingers.isEmpty && state == .washing
+            r.alpha += ((on ? 1 : 0) - r.alpha) * 0.2
+            r.zRotation += CGFloat(dt) * (i == 0 ? 12 : -12) * r.alpha
         }
         // suspension bounce + jelly on the body
         let rx = Reaction.at((t - bounceAt) / 0.7)
@@ -293,7 +383,8 @@ final class CarWashScene: WonderScene {
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         for touch in touches {
             let p = touch.location(in: self)
-            if let i = toolButtons.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < 56 }) {
+            let hitR = toolButtons.count > 1 ? abs(toolButtons[1].position.x - toolButtons[0].position.x) / 2 : 50
+            if let i = toolButtons.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < hitR }) {
                 selectTool(Tool(rawValue: i)!); continue
             }
             if driveButton.xScale > 0.5, driveButton.contains(p) { driveAway(); continue }
@@ -304,6 +395,10 @@ final class CarWashScene: WonderScene {
                 continue
             }
             if let g = guide, g.contains(scenePoint: p, in: self) { g.poke(); continue }
+            if p.y > size.height * 0.02, abs(p.x) < size.width * 0.4, !body.contains(car.convert(p, from: self)) {
+                setGarage(open: !garageOpen); continue
+            }
+            tapStart[touch] = (p, t)
             if tool == .paint, state == .washing, body.contains(car.convert(p, from: self)) {
                 let s = SKSpriteNode(texture: FXTexture.symbol(["star.fill", "heart.fill", "sparkle"].randomElement()!))
                 s.color = Burst.pastel.randomElement()!; s.colorBlendFactor = 1
@@ -321,7 +416,19 @@ final class CarWashScene: WonderScene {
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
         for touch in touches where fingers[touch] != nil { fingers[touch] = touch.location(in: self) }
     }
-    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) { for t in touches { fingers[t] = nil } }
+    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for touch in touches {
+            // a quick, still tap on the car makes it honk / giggle / burp
+            if let st = tapStart[touch], t - st.1 < 0.3, hypot(touch.location(in: self).x - st.0.x, touch.location(in: self).y - st.0.y) < 10,
+               body.contains(car.convert(st.0, from: self)), state == .washing {
+                bounceAt = t
+                let funny: [() -> Void] = [{ Sfx.toot() }, { SoundEngine.shared.play(.burp) }, { Sfx.giggle() }, { Sfx.boing() }]
+                funny.randomElement()?()
+            }
+            tapStart[touch] = nil
+            fingers[touch] = nil
+        }
+    }
     override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) { for t in touches { fingers[t] = nil } }
 
     private func driveAway() {
@@ -330,8 +437,12 @@ final class CarWashScene: WonderScene {
         Sfx.toot(); Sfx.say("Beep beep! Bye bye!")
         guide?.react(.wave, hold: 1.5)
         driveButton.run(.scale(to: 0, duration: 0.2))
+        drips.forEach { $0.removeFromParent() }; drips = []
         car.run(.sequence([.moveBy(x: 0, y: 20, duration: 0.15), .moveBy(x: 0, y: -20, duration: 0.15),
                            .moveTo(x: size.width * 1.2, duration: 1.2), .run { [weak self] in
+            guard let self else { return }
+            self.setGarage(open: false)
+        }, .wait(forDuration: 1.0), .run { [weak self] in
             guard let self else { return }
             self.vehicleIndex += 1
             self.newVehicle()
