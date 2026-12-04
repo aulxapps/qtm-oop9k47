@@ -438,7 +438,10 @@
     "obj_leaf",
     "obj_drum",
     "obj_guitar",
-    "obj_violin"
+    "obj_violin",
+    "obj_cat",
+    "obj_frog",
+    "obj_koala"
    ]
   },
   "numberIsland": {
@@ -502,7 +505,10 @@
     "obj_strawberry",
     "obj_watermelon",
     "obj_rabbit",
-    "obj_pig"
+    "obj_pig",
+    "obj_frog",
+    "obj_cat",
+    "obj_koala"
    ]
   },
   "colourLab": {
@@ -3048,7 +3054,15 @@
     "obj_flute",
     "obj_wand",
     "obj_shell",
-    "obj_spade"
+    "obj_spade",
+    "obj_koala",
+    "obj_frog",
+    "obj_cat",
+    "obj_carrot",
+    "obj_cup",
+    "obj_blanket",
+    "obj_toothbrush",
+    "obj_toothpaste"
    ]
   },
   "livingStorybooks": {
@@ -3153,7 +3167,8 @@
    ],
    "pendingApproval": [
     "obj_egg",
-    "obj_banana"
+    "obj_banana",
+    "obj_carrot"
    ]
   },
   "patternRailway": {
@@ -3777,7 +3792,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_water"
+    "obj_water",
+    "obj_carrot"
    ]
   },
   "pottyAdventure": {
@@ -3915,7 +3931,19 @@
    "pendingApproval": [
     "obj_soap",
     "obj_towel",
-    "obj_water"
+    "obj_water",
+    "cover_healthyHabits",
+    "habits_bg",
+    "habits_teeth",
+    "habits_hands",
+    "habits_plate",
+    "habits_brush",
+    "habits_bubbles",
+    "habits_munch",
+    "obj_toothbrush",
+    "obj_toothpaste",
+    "obj_cup",
+    "obj_carrot"
    ]
   },
   "roadSafetyTown": {
@@ -4770,7 +4798,8 @@
    "pendingApproval": [
     "obj_teddy",
     "obj_banana",
-    "obj_ball"
+    "obj_ball",
+    "obj_carrot"
    ]
   },
   "constructionParadise": {
@@ -5261,7 +5290,8 @@
    "pendingApproval": [
     "obj_teddy",
     "obj_bunny",
-    "obj_flag"
+    "obj_flag",
+    "obj_carrot"
    ]
   },
   "surpriseEggKingdom": {
@@ -5323,7 +5353,15 @@
    ],
    "pendingApproval": [
     "obj_star",
-    "obj_bow"
+    "obj_bow",
+    "cover_surpriseEggKingdom",
+    "eggs_bg",
+    "eggs_golden",
+    "eggs_spotted",
+    "eggs_striped",
+    "eggs_knock",
+    "eggs_crack",
+    "obj_blanket"
    ]
   },
   "ultimatePoopMachine": {
@@ -5395,7 +5433,8 @@
     "machine_bg",
     "obj_banana",
     "obj_paper",
-    "obj_soap"
+    "obj_soap",
+    "obj_carrot"
    ]
   },
   "miniatureAirport": {
@@ -5566,7 +5605,9 @@
     "obj_duck",
     "obj_spoon",
     "obj_soap",
-    "obj_towel"
+    "obj_towel",
+    "obj_blanket",
+    "obj_cup"
    ]
   },
   "magicalBeach": {
@@ -6204,7 +6245,8 @@
    ],
    "pendingApproval": [
     "obj_bucket",
-    "obj_egg"
+    "obj_egg",
+    "obj_carrot"
    ]
   },
   "musicalWaterPark": {

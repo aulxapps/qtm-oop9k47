@@ -11,3 +11,5 @@ Status: gameplay built, developer-only. The list is `art/manifest.json`; there w
 | `obj_duck` | 1024×1024 on mint | Batch 4 candidate. |
 
 **Batch 16 candidates (5 Dec 2026):** cover, scenery, boat and the three fruits are bundled as locally drawn candidates awaiting approval. **Still missing:** `obj_frog`, `obj_rabbit`, `obj_pig`, `obj_cat`, `obj_koala`. The cover leaves the animals out. (`art/review/batch16/`)
+
+**5 Dec 2026, later:** `obj_frog`, `obj_cat` and `obj_koala` were supplied by the owner and accepted as candidates (`art/review/batch4/`); the rabbit and pig were accepted earlier. File gap: none. Approval gap: all 12 files.

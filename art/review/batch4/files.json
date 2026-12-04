@@ -16,5 +16,8 @@
  "obj_hen": "trainJourney",
  "obj_baby_longneck": "dinoNursery",
  "obj_baby_trex": "dinoNursery",
- "obj_baby_triceratops": "dinoNursery"
+ "obj_baby_triceratops": "dinoNursery",
+ "obj_frog": "numberIsland",
+ "obj_cat": "numberIsland",
+ "obj_koala": "numberIsland"
 }

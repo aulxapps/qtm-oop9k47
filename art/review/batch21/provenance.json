@@ -1,0 +1,167 @@
+{
+ "batch": "batch21",
+ "script": "scripts/compose_art_batch21.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_surpriseEggKingdom": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "730239be828afb5ae5956e8929a8560a6cf449e47b3366d7023e12e0cec2724f",
+   "bundled": "PoopMachine/Art/Covers/cover_surpriseEggKingdom.jpg",
+   "bundled_sha256": "4921b6f13e5f29995dca19e3d816d1d5d709098221d0fd2ccc384a32bce7a5e8",
+   "bundled_bytes": 47425,
+   "made_from": "drawn entirely in the script (giant golden egg with a crack in a nest, tiny crown, sparkles, far castles)"
+  },
+  "eggs_bg": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "1216c7a9841761c6145ff8b539dc9fb3206419e08df9bdbfe176b11c1d91bc10",
+   "bundled": "PoopMachine/Art/Scenes/eggs_bg.jpg",
+   "bundled_sha256": "beeb776b0becc4380f0c78798e3eb3f9d46c959e79d59921f3965f66d120840d",
+   "bundled_bytes": 37177,
+   "made_from": "drawn entirely in the script (far castles on hills, bunting, plain floor, plain strip)"
+  },
+  "cover_healthyHabits": {
+   "game": "healthyHabits",
+   "source_sha256": "e1625262821c2ab6543debfc615d6293f6210f055617ddf30fd7dc79413c9619",
+   "bundled": "PoopMachine/Art/Covers/cover_healthyHabits.jpg",
+   "bundled_sha256": "6876062e2dbc460317808c0c00bac259edd4a2eaeec725ff6d034cc7899c8fee",
+   "bundled_bytes": 46128,
+   "made_from": "drawn in the script (toothbrush, soap, counter, sparkles) plus the approved cut-out obj_apple"
+  },
+  "habits_bg": {
+   "game": "healthyHabits",
+   "source_sha256": "66c795a524ecd195b3675bc3b82b38b6a4249fcd9553b1012db157b4e3b2cb63",
+   "bundled": "PoopMachine/Art/Scenes/habits_bg.jpg",
+   "bundled_sha256": "6543da59083f9259c619b0e6d411494eb4a363ae1acef4087c65a77c16f15238",
+   "bundled_bytes": 40393,
+   "made_from": "drawn entirely in the script (mirror, window, plain counter, cupboard front)"
+  },
+  "eggs_golden": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "6d13f7c5e879bdbc818e1be838a74f55299521c2f53bc79817dd8d5c61ea55a3",
+   "bundled": "PoopMachine/Art/Sprites/eggs_golden.png",
+   "bundled_sha256": "8057e4ea246c8bd4f7abfde3e7ebbcf4e08925ca16e6d04381c4561a6901f161",
+   "bundled_bytes": 104592,
+   "made_from": "drawn entirely in the script"
+  },
+  "eggs_spotted": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "e5b94265ad11407516a9bc9565e6dc963318dcd8101613f8e2889e1ec926b1a6",
+   "bundled": "PoopMachine/Art/Sprites/eggs_spotted.png",
+   "bundled_sha256": "6d7621ba4ca4f2d311b55618e1c26097b6949cc97785f02cd5c8929e3f20e667",
+   "bundled_bytes": 134606,
+   "made_from": "drawn entirely in the script"
+  },
+  "eggs_striped": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "7d619cb5cdcd564ca64b9571cac45dc9c5b5fc20fb2b8e1291a82633fe43ef3b",
+   "bundled": "PoopMachine/Art/Sprites/eggs_striped.png",
+   "bundled_sha256": "ac6aac36f85cb8af3835ac55072b8a7199bf2fa126dbfd63e7254b04c99f178d",
+   "bundled_bytes": 176120,
+   "made_from": "drawn entirely in the script"
+  },
+  "eggs_knock": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "7add348fbadfa0e1eb294593c00766fd038b6b00098cfe6baffca54da6d49046",
+   "bundled": "PoopMachine/Art/Sprites/eggs_knock.png",
+   "bundled_sha256": "44cee1b25fbd16a217a819192f06ba9ce11a158f656c6381e2cbb2bc738effa6",
+   "bundled_bytes": 69059,
+   "made_from": "drawn entirely in the script (a soft shape with no face around it, as the brief asks) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "eggs_crack": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "e54746e53b1eb6e81396434667c67d798664466cb804010c969296c6a36e0532",
+   "bundled": "PoopMachine/Art/Sprites/eggs_crack.png",
+   "bundled_sha256": "6948698de475d7addf83827e81e7c15efaecfffe8b850b91247fe01a8e84ffa8",
+   "bundled_bytes": 73551,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_blanket": {
+   "game": "surpriseEggKingdom",
+   "source_sha256": "a0b1b349560af011a7db4b755973c5c5528c3303e02d2d8ad009950d237a96d8",
+   "bundled": "PoopMachine/Art/Objects/obj_blanket.png",
+   "bundled_sha256": "716244f1533fd94022c025dddc94ab343d5261795e578e2ade8638753851fe28",
+   "bundled_bytes": 65054,
+   "made_from": "drawn entirely in the script"
+  },
+  "habits_teeth": {
+   "game": "healthyHabits",
+   "source_sha256": "b63fee9266d6c17bbdaeefdcc6ef4ab7cd9d7499836ca0561a65e52a16a71ec7",
+   "bundled": "PoopMachine/Art/Sprites/habits_teeth.png",
+   "bundled_sha256": "f37da666fc7a107427157fe710d19a980dc1507064f8c3529d26c9627a8c9d2b",
+   "bundled_bytes": 97884,
+   "made_from": "drawn entirely in the script (a soft shape with no face around it, as the brief asks)"
+  },
+  "habits_hands": {
+   "game": "healthyHabits",
+   "source_sha256": "98eeb8a4b09e4db958fbecb5b6595e3daa075ba7df48bfc2378598eb52693aa9",
+   "bundled": "PoopMachine/Art/Sprites/habits_hands.png",
+   "bundled_sha256": "e79db438b5a6cf808256f580605e3ca7e8f327d4939905a9535128287dc20ba5",
+   "bundled_bytes": 135483,
+   "made_from": "drawn entirely in the script (a soft shape with no face around it, as the brief asks)"
+  },
+  "habits_plate": {
+   "game": "healthyHabits",
+   "source_sha256": "3615c31c2750ab26f9fd574adb29a356dd2f5c06a500e83e6c80c6f063f1b28f",
+   "bundled": "PoopMachine/Art/Sprites/habits_plate.png",
+   "bundled_sha256": "20eef906fbcd5c08e9064fa86e5f33d2b6577876c44ea63676619c89941f451e",
+   "bundled_bytes": 78351,
+   "made_from": "drawn entirely in the script"
+  },
+  "habits_brush": {
+   "game": "healthyHabits",
+   "source_sha256": "0c22399c9d31964ff177c0e9047ec238c0ea5905a17e38e2c22066541037d10f",
+   "bundled": "PoopMachine/Art/Sprites/habits_brush.png",
+   "bundled_sha256": "1fb8a2cd1b403e5bf8fa52312e3c2f35aa600f1a8af8866f78000cbf5ca7921c",
+   "bundled_bytes": 131859,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "habits_bubbles": {
+   "game": "healthyHabits",
+   "source_sha256": "42031181db50a9303a8fe0ed4d8a1c69a8698d5031e3a51c91874e8e4d84772b",
+   "bundled": "PoopMachine/Art/Sprites/habits_bubbles.png",
+   "bundled_sha256": "57cffafec220c93c1d4ac60c94b9e8d55d4baeb92242eaf0bcb37957474a4eeb",
+   "bundled_bytes": 150212,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "habits_munch": {
+   "game": "healthyHabits",
+   "source_sha256": "af242b8dba58ce2a28b1f6e90b86a1aa6d233c85c4e850ae8012d17a7d431773",
+   "bundled": "PoopMachine/Art/Sprites/habits_munch.png",
+   "bundled_sha256": "1a8cda5ed6f21a95b115e522869e0b7994f824b846f08b1873914083b4f472fe",
+   "bundled_bytes": 102015,
+   "made_from": "drawn entirely in the script (a soft shape with no face around it, as the brief asks) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_toothbrush": {
+   "game": "healthyHabits",
+   "source_sha256": "3d865d84275b5217238f76649c840590e5e92519a62cfac1445815f7e013f645",
+   "bundled": "PoopMachine/Art/Objects/obj_toothbrush.png",
+   "bundled_sha256": "b358c9cb0e9e543445ebda58ea204dbe179f8caa1f7868a8246c343627a4b10c",
+   "bundled_bytes": 114916,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_toothpaste": {
+   "game": "healthyHabits",
+   "source_sha256": "39117e74f58615778aad8ad3d7bf2ed2edbb2b760a269d0ea2b848866d4ad0cf",
+   "bundled": "PoopMachine/Art/Objects/obj_toothpaste.png",
+   "bundled_sha256": "ae8e12b26283551421fe1eef72b79978be7aa8622e01531724344e0eb59805e5",
+   "bundled_bytes": 135559,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_cup": {
+   "game": "healthyHabits",
+   "source_sha256": "7dbf3fb9316d7625f72f0b4d84a3d4f977b017c758853c4431dd5ac2f74942bc",
+   "bundled": "PoopMachine/Art/Objects/obj_cup.png",
+   "bundled_sha256": "62214ddcce4eb5ecc8a94c687a649617e987b2afa8d21c5a0b57ff397a746ca8",
+   "bundled_bytes": 78220,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_carrot": {
+   "game": "healthyHabits",
+   "source_sha256": "fe708c1de9103463256c8e47cfdb1f054dc6bbe02b1442daca75cbcbb69fc3ee",
+   "bundled": "PoopMachine/Art/Objects/obj_carrot.png",
+   "bundled_sha256": "3c1d967b1d70633df7fce8ca189b71b3cfa9ab918cc62fe1862666ef6f300716",
+   "bundled_bytes": 111039,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

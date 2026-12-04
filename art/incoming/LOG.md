@@ -1069,3 +1069,90 @@
 - ✅ `spa_shower` → Art/Sprites/spa_shower.png 691×823 RGBA (subject fills 57% of its box)
 
 - ℹ️ **Artwork batch 20** (2026-12-05): seven pictures of `animalSpa` (`cover_animalSpa`, `spa_bg`, `spa_shower`, `spa_dryer`, `spa_comb`, `obj_brush`, `obj_bow`) and eleven of `magicalBeach` (`cover_magicalBeach`, `beach_bg`, `beach_castle`, `beach_bay`, `beach_hole`, `beach_digging`, `beach_hand`, `beach_wave`, `obj_spade`, `obj_shell`, `obj_flag`) were **drawn locally** by `scripts/compose_art_batch20.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn after failing unchanged checks: `spa_shower` and `spa_comb` (outline), `spa_dryer` (margin). Pending approval, developer-only. Not drawn: `spa_puppy`, `spa_kitten`, `spa_bunny` (characters).
+
+**obj_frog.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 915,953 bytes, sha256 `1bad26b79ceb0cb071b1b312a0baf18a7f576e621222f62d8c88dc062f75e48f`
+- ✅ `obj_frog` → Art/Objects/obj_frog.png 852×855 RGBA (subject fills 72% of its box)
+
+**obj_cat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 764,612 bytes, sha256 `24f75629aca791f2adaed65e8c61798893d2d3bb1afdf5821caea2f00284833b`
+- ✅ `obj_cat` → Art/Objects/obj_cat.png 593×844 RGBA (subject fills 80% of its box)
+
+**obj_koala.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,017,224 bytes, sha256 `56ac23a8a7988276f2a5d1cc9388a074f52661b463e3891bcaebf0034e360678`
+- ✅ `obj_koala` → Art/Objects/obj_koala.png 900×858 RGBA (subject fills 70% of its box)
+
+**cover_healthyHabits.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 208,611 bytes, sha256 `e1625262821c2ab6543debfc615d6293f6210f055617ddf30fd7dc79413c9619`
+- ✅ `cover_healthyHabits` → Art/Covers/cover_healthyHabits.jpg 1024×1024
+
+**cover_surpriseEggKingdom.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 150,439 bytes, sha256 `730239be828afb5ae5956e8929a8560a6cf449e47b3366d7023e12e0cec2724f`
+- ✅ `cover_surpriseEggKingdom` → Art/Covers/cover_surpriseEggKingdom.jpg 1024×1024
+
+**eggs_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 61,987 bytes, sha256 `1216c7a9841761c6145ff8b539dc9fb3206419e08df9bdbfe176b11c1d91bc10`
+- ✅ `eggs_bg` → Art/Scenes/eggs_bg.jpg 1024×1536
+
+**eggs_crack.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,915 bytes, sha256 `e54746e53b1eb6e81396434667c67d798664466cb804010c969296c6a36e0532`
+- ✅ `eggs_crack` → Art/Sprites/eggs_crack.png 722×830 RGBA (subject fills 68% of its box)
+
+**eggs_golden.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 94,069 bytes, sha256 `6d13f7c5e879bdbc818e1be838a74f55299521c2f53bc79817dd8d5c61ea55a3`
+- ✅ `eggs_golden` → Art/Sprites/eggs_golden.png 871×855 RGBA (subject fills 56% of its box)
+
+**eggs_knock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,443 bytes, sha256 `d062c595c4ff760f44677db1cb08e4c4fe218dfd94a05109599df8a67ba2414a`
+- ✅ `eggs_knock` → Art/Sprites/eggs_knock.png 776×826 RGBA (subject fills 50% of its box)
+
+**eggs_spotted.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 120,611 bytes, sha256 `e5b94265ad11407516a9bc9565e6dc963318dcd8101613f8e2889e1ec926b1a6`
+- ✅ `eggs_spotted` → Art/Sprites/eggs_spotted.png 871×855 RGBA (subject fills 56% of its box)
+
+**eggs_striped.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 146,141 bytes, sha256 `7d619cb5cdcd564ca64b9571cac45dc9c5b5fc20fb2b8e1291a82633fe43ef3b`
+- ✅ `eggs_striped` → Art/Sprites/eggs_striped.png 871×855 RGBA (subject fills 56% of its box)
+
+**habits_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 40,755 bytes, sha256 `66c795a524ecd195b3675bc3b82b38b6a4249fcd9553b1012db157b4e3b2cb63`
+- ✅ `habits_bg` → Art/Scenes/habits_bg.jpg 1024×1536
+
+**habits_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 136,754 bytes, sha256 `098676063303ba40932b6ff6363ba4f8f5b6b40322ba013e02362f277bb7a129`
+- ✅ `habits_brush` → Art/Sprites/habits_brush.png 636×898 RGBA (subject fills 31% of its box)
+
+**habits_bubbles.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 132,941 bytes, sha256 `42031181db50a9303a8fe0ed4d8a1c69a8698d5031e3a51c91874e8e4d84772b`
+- ✅ `habits_bubbles` → Art/Sprites/habits_bubbles.png 811×851 RGBA (subject fills 75% of its box)
+
+**habits_hands.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 95,944 bytes, sha256 `98eeb8a4b09e4db958fbecb5b6595e3daa075ba7df48bfc2378598eb52693aa9`
+- ✅ `habits_hands` → Art/Sprites/habits_hands.png 900×716 RGBA (subject fills 70% of its box)
+
+**habits_munch.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,571 bytes, sha256 `ca64ec46694b4ef0258a32cb5368b6d6ec7a6ccb9be34e0ae96b5d8adfe86c3d`
+- ✅ `habits_munch` → Art/Sprites/habits_munch.png 900×745 RGBA (subject fills 58% of its box)
+
+**habits_plate.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,763 bytes, sha256 `3615c31c2750ab26f9fd574adb29a356dd2f5c06a500e83e6c80c6f063f1b28f`
+- ✅ `habits_plate` → Art/Sprites/habits_plate.png 900×588 RGBA (subject fills 89% of its box)
+
+**habits_teeth.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,493 bytes, sha256 `b63fee9266d6c17bbdaeefdcc6ef4ab7cd9d7499836ca0561a65e52a16a71ec7`
+- ✅ `habits_teeth` → Art/Sprites/habits_teeth.png 900×522 RGBA (subject fills 76% of its box)
+
+**obj_blanket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,282 bytes, sha256 `a0b1b349560af011a7db4b755973c5c5528c3303e02d2d8ad009950d237a96d8`
+- ✅ `obj_blanket` → Art/Objects/obj_blanket.png 815×651 RGBA (subject fills 93% of its box)
+
+**obj_carrot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 122,864 bytes, sha256 `6e0fa4c8240cf75f340a129a05760b84054b2f2be5a83e0029f8d3778a4738e9`
+- ✅ `obj_carrot` → Art/Objects/obj_carrot.png 620×900 RGBA (subject fills 42% of its box)
+
+**obj_cup.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 78,368 bytes, sha256 `7dbf3fb9316d7625f72f0b4d84a3d4f977b017c758853c4431dd5ac2f74942bc`
+- ✅ `obj_cup` → Art/Objects/obj_cup.png 615×807 RGBA (subject fills 84% of its box)
+
+**obj_toothbrush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 108,533 bytes, sha256 `3d865d84275b5217238f76649c840590e5e92519a62cfac1445815f7e013f645`
+- ✅ `obj_toothbrush` → Art/Objects/obj_toothbrush.png 507×856 RGBA (subject fills 32% of its box)
+
+**obj_toothpaste.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 124,845 bytes, sha256 `aca8ad32fb40b0e1a2b816ef64c45e5d08d4aaf1b19d154e451f0f5f6c89608d`
+- ✅ `obj_toothpaste` → Art/Objects/obj_toothpaste.png 615×900 RGBA (subject fills 47% of its box)
+
+**eggs_knock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,467 bytes, sha256 `7add348fbadfa0e1eb294593c00766fd038b6b00098cfe6baffca54da6d49046`
+- ✅ `eggs_knock` → Art/Sprites/eggs_knock.png 684×727 RGBA (subject fills 50% of its box)
+
+**habits_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 118,862 bytes, sha256 `0c22399c9d31964ff177c0e9047ec238c0ea5905a17e38e2c22066541037d10f`
+- ✅ `habits_brush` → Art/Sprites/habits_brush.png 560×791 RGBA (subject fills 31% of its box)
+
+**habits_munch.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 92,944 bytes, sha256 `af242b8dba58ce2a28b1f6e90b86a1aa6d233c85c4e850ae8012d17a7d431773`
+- ✅ `habits_munch` → Art/Sprites/habits_munch.png 806×667 RGBA (subject fills 58% of its box)
+
+**obj_toothpaste.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 124,480 bytes, sha256 `39117e74f58615778aad8ad3d7bf2ed2edbb2b760a269d0ea2b848866d4ad0cf`
+- ✅ `obj_toothpaste` → Art/Objects/obj_toothpaste.png 567×829 RGBA (subject fills 47% of its box)
+
+**obj_carrot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 102,623 bytes, sha256 `fe708c1de9103463256c8e47cfdb1f054dc6bbe02b1442daca75cbcbb69fc3ee`
+- ✅ `obj_carrot` → Art/Objects/obj_carrot.png 550×799 RGBA (subject fills 42% of its box)
+
+- ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_frog` (sha256 1b6d79cee190a786…), `obj_cat` (91a176e312bedf59…, sent as obj_cat_v2.png) and `obj_koala` (172fb8edbfa8caee…), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, subjects recognisable, passed `--inspect` and every cut-out check unchanged (cut-outs fill 72%, 81% and 70% of their boxes). Pending approval under every game that lists them, developer-only. `numberIsland` now has every file as a candidate.
+- ℹ️ **Artwork batch 21** (2026-12-05): eight pictures of `surpriseEggKingdom` (`cover_surpriseEggKingdom`, `eggs_bg`, `eggs_golden`, `eggs_spotted`, `eggs_striped`, `eggs_knock`, `eggs_crack`, `obj_blanket`) and twelve of `healthyHabits` (`cover_healthyHabits`, `habits_bg`, `habits_teeth`, `habits_hands`, `habits_plate`, `habits_brush`, `habits_bubbles`, `habits_munch`, `obj_toothbrush`, `obj_toothpaste`, `obj_cup`, `obj_carrot`) were **drawn locally** by `scripts/compose_art_batch21.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn slightly smaller after failing the unchanged 40 px margin check: `eggs_knock`, `habits_brush`, `habits_munch`, `obj_toothpaste`, `obj_carrot`. Pending approval, developer-only. Not drawn: `eggs_toy0`, `eggs_toy1`, `eggs_toy2` (little characters).

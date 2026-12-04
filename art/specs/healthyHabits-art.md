@@ -16,3 +16,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_toothbrush.png`, `obj_toothpaste.png`, `obj_cup.png`, `obj_soap.png`, `obj_towel.png`, `obj_apple.png`, `obj_carrot.png`, `obj_water.png` | 1024×1024 on mint | Habit things: toothbrush, toothpaste tube (no words), rinsing cup, soap, towel, apple (approved), carrot, a glass or drop of water. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 21 candidates (5 Dec 2026):** all twelve missing pictures are bundled as locally drawn candidates awaiting approval (`art/review/batch21/`); soap, towel and water are earlier candidates and the apple is approved. File gap: none. Approval gap: 15 files. The three button pictures were drawn at 1024×1024, not 512. **For the owner to look at:** `habits_teeth`, `habits_munch` (a mouth only, no face) and `habits_hands` (two soft peach shapes over a basin) follow the brief.

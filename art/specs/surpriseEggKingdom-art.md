@@ -18,3 +18,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_blanket.png`, `obj_star.png`, `obj_bow.png` | 1024×1024 on mint | Egg things: a folded blanket, a star, a ribbon bow. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 21 candidates (5 Dec 2026):** the cover, scenery, three giant eggs (one shared nest, checked), the knock and crack button pictures (drawn at 1024×1024, not 512) and the blanket are bundled as locally drawn candidates awaiting approval (`art/review/batch21/`); star and bow are earlier candidates. **Still missing:** `eggs_toy0`, `eggs_toy1`, `eggs_toy2` (little characters, briefs in `character-gaps.md`). **For the owner to look at:** `eggs_knock` follows the brief (a small fist) as one soft shape in the palette's peach.
