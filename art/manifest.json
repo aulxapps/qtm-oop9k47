@@ -3067,6 +3067,10 @@
      "numcon_block",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_numberConstruction",
+    "numcon_bg"
    ]
   },
   "puzzleKingdom": {
@@ -3147,6 +3151,10 @@
      "obj_kite",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_weatherScientist",
+    "weather_bg"
    ]
   },
   "discoverUniverse": {
@@ -3803,6 +3811,10 @@
      "obj_eggshell",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_recyclingCentre",
+    "recycling_bg"
    ]
   },
   "memoryMansion": {

@@ -1,0 +1,55 @@
+{
+ "batch": "batch3",
+ "script": "scripts/compose_art_batch3.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_numberConstruction": {
+   "game": "numberConstruction",
+   "source_sha256": "8a14958270ee5cd795d6211a92e96964745e06b756da7bd873021e9fc4a16f6d",
+   "bundled": "PoopMachine/Art/Covers/cover_numberConstruction.jpg",
+   "bundled_sha256": "eaca6765d67d0ddd91fb923f24f07246c189f2285e0b3dddcb3bcc4c3c736ba8",
+   "bundled_bytes": 51089,
+   "made_from": "drawn entirely in the script (digger, three blocks, fence, sand)"
+  },
+  "numcon_bg": {
+   "game": "numberConstruction",
+   "source_sha256": "da2ccaab1a98823f25e19e7865c2eaf10c2160aa401ce5c445f88343a5e7e76a",
+   "bundled": "PoopMachine/Art/Scenes/numcon_bg.jpg",
+   "bundled_sha256": "0d305226b1bd89cc648e12e2b1b5b2ac35dd1a79953ed3bdb940cab09d3a5548",
+   "bundled_bytes": 37073,
+   "made_from": "drawn entirely in the script (sky, fence, level sandy strip, sand)"
+  },
+  "cover_weatherScientist": {
+   "game": "weatherScientist",
+   "source_sha256": "bd055f4f16ff4f209c4ad13df71bb2eda88126a7d4f0198acb0c356d7b3a1cf4",
+   "bundled": "PoopMachine/Art/Covers/cover_weatherScientist.jpg",
+   "bundled_sha256": "9e0890502e5417b4eea0112dcfcdaf07510b6142212a67f293f4f3185946b367",
+   "bundled_bytes": 55785,
+   "made_from": "drawn entirely in the script (sun behind a cloud, weather station, umbrella, kite)"
+  },
+  "weather_bg": {
+   "game": "weatherScientist",
+   "source_sha256": "85b3ca1000a2f39677f7915821a94a9d969822f5a5f3071bee727f8eb87c86a5",
+   "bundled": "PoopMachine/Art/Scenes/weather_bg.jpg",
+   "bundled_sha256": "89cc6d689fc716cf3860b30006fad1c5a058331297ee0a450f598561f7f7f0ea",
+   "bundled_bytes": 54987,
+   "made_from": "drawn entirely in the script (round window, cushion, wooden shelf)"
+  },
+  "cover_recyclingCentre": {
+   "game": "recyclingCentre",
+   "source_sha256": "271a579cabb46cad06d789dc57b3873b56299299a1fef2db4d7ab21d0746d7cd",
+   "bundled": "PoopMachine/Art/Covers/cover_recyclingCentre.jpg",
+   "bundled_sha256": "69c1ecbab92d46d1b5359c94ec8968f7dcd425a1269fe2a7331b6da96b1940ad",
+   "bundled_bytes": 58995,
+   "made_from": "drawn entirely in the script (three smiling bins, newspaper, bottle, apple core)"
+  },
+  "recycling_bg": {
+   "game": "recyclingCentre",
+   "source_sha256": "936778ff1ad10aa613e0e933b1d4e8e61d3115af3a09b8f17992d84eaac357d0",
+   "bundled": "PoopMachine/Art/Scenes/recycling_bg.jpg",
+   "bundled_sha256": "0218e09b338a8ee52df1e555a13a11c222c47ce085c8f9a7178c2651f3092a38",
+   "bundled_bytes": 49055,
+   "made_from": "drawn entirely in the script (yard, truck, sorting table, paving)"
+  }
+ }
+}

@@ -349,6 +349,7 @@ def cover_rainbow():
 GAMES = [('bigSmallWorld', 'Big and Small World', 'bigsmall_bg', 0.42, 3), ('puzzleKingdom', 'Puzzle Kingdom', 'puzzle_bg', 0.55, 3), ('shadowTheatre', 'Shadow Theatre', 'shadow_bg', 0.5, 3),
          ('memoryMansion', 'Memory Mansion', 'memory_bg', 0.5, 3), ('musicalRainbow', 'Musical Rainbow', 'rainbow_bg', 0.5, 3)]
 INK = (115, 84, 179)
+SHEET_TITLE = 'Artwork batch 1 - CANDIDATES, not owner-approved - drawn locally by scripts/compose_art_batch1.py'
 def in_window(bg, W, H, top, bottom, side, share, n):
     """The scenery as the game shows it in a W×H window (aspect fill, centred) with the choice cards, prompt area
     outline and back button drawn where ChoiceLayout puts them."""
@@ -365,7 +366,7 @@ def in_window(bg, W, H, top, bottom, side, share, n):
 def contact_sheet():
     R = lambda n: Image.open(os.path.join(OUT, n + '.png')).convert('RGB'); pad = 16; row_h = 440
     sheet = Image.new('RGB', (pad + 420 + 380 + 290 + 215 + 480 + 250 + 6 * pad, 44 + len(GAMES) * (row_h + pad) + pad), PAL['ivory']); d = ImageDraw.Draw(sheet)
-    d.text((pad, 14), 'Artwork batch 1 - CANDIDATES, not owner-approved - drawn locally by scripts/compose_art_batch1.py - columns: cover 1024x1024 | cover as cropped in the library (0.9 box) | scenery 1024x1536 | '
+    d.text((pad, 14), SHEET_TITLE + ' - columns: cover 1024x1024 | cover as cropped in the library (0.9 box) | scenery 1024x1536 | '
                       'in a 393x852 phone with cards | in an 852x393 landscape phone | extra', fill=PAL['purple'])
     for r, (gid, title, bgname, share, n) in enumerate(GAMES):
         y = 44 + r * (row_h + pad); x = pad; cover = R('cover_' + gid); bg = R(bgname)

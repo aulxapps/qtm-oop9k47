@@ -14,3 +14,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_sunhat.png`, `obj_umbrella.png`, `obj_mittens.png`, `obj_kite.png` | 1024×1024 on mint | What we need: a straw sun hat, an open umbrella, a pair of mittens, a diamond kite with a tail. One subject each, about 80% of the frame. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 3 candidates (5 Dec 2026):** `cover_weatherScientist` and `weather_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch3/`). **Still missing:** `weather_sunny`, `weather_rainy`, `weather_snowy`, `weather_windy`, `obj_sunhat`, `obj_umbrella`, `obj_mittens`, `obj_kite` (round pictures; no characters needed).

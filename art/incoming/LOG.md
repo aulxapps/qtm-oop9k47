@@ -240,3 +240,23 @@
 - ✅ `airport_landing` → Art/Sprites/airport_landing.png 630×486 RGBA (subject fills 53% of its box)
 
 - ℹ️ **Artwork batch 2** (2026-12-05): 24 files for `aroundTheWorld` and `miniatureAirport` (covers, `world_bg`, ten `world_*` place pictures, `obj_panda` from the approved Panda pose, `airport_bg`, `airport_gate`, `airport_runway`, four `airport_*` button pictures, `obj_suitcase`, `obj_backpack`, `obj_ticket`) were **drawn locally** by `scripts/compose_art_batch2.py`. **Not owner-approved**: listed under `pendingApproval`, games stay developer-only. Several were re-processed while greens too close to the mint key and loose decorative pieces were being removed (the pipeline cuts those out). Hashes, layers and how to reverse: `art/review/batch2/PROVENANCE.md`.
+
+**cover_numberConstruction.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 124,414 bytes, sha256 `8a14958270ee5cd795d6211a92e96964745e06b756da7bd873021e9fc4a16f6d`
+- ✅ `cover_numberConstruction` → Art/Covers/cover_numberConstruction.jpg 1024×1024
+
+**cover_recyclingCentre.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 163,775 bytes, sha256 `271a579cabb46cad06d789dc57b3873b56299299a1fef2db4d7ab21d0746d7cd`
+- ✅ `cover_recyclingCentre` → Art/Covers/cover_recyclingCentre.jpg 1024×1024
+
+**cover_weatherScientist.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 203,446 bytes, sha256 `bd055f4f16ff4f209c4ad13df71bb2eda88126a7d4f0198acb0c356d7b3a1cf4`
+- ✅ `cover_weatherScientist` → Art/Covers/cover_weatherScientist.jpg 1024×1024
+
+**numcon_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 52,331 bytes, sha256 `da2ccaab1a98823f25e19e7865c2eaf10c2160aa401ce5c445f88343a5e7e76a`
+- ✅ `numcon_bg` → Art/Scenes/numcon_bg.jpg 1024×1536
+
+**recycling_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 49,627 bytes, sha256 `936778ff1ad10aa613e0e933b1d4e8e61d3115af3a09b8f17992d84eaac357d0`
+- ✅ `recycling_bg` → Art/Scenes/recycling_bg.jpg 1024×1536
+
+**weather_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 105,156 bytes, sha256 `85b3ca1000a2f39677f7915821a94a9d969822f5a5f3071bee727f8eb87c86a5`
+- ✅ `weather_bg` → Art/Scenes/weather_bg.jpg 1024×1536
+
+- ℹ️ **Artwork batch 3** (2026-12-05): `cover_numberConstruction`, `numcon_bg`, `cover_weatherScientist`, `weather_bg`, `cover_recyclingCentre`, `recycling_bg` were **drawn locally** by `scripts/compose_art_batch3.py`. **Not owner-approved**: listed under `pendingApproval`, games stay developer-only. Hashes and how to reverse: `art/review/batch3/PROVENANCE.md`. Isolation from the originals and Home is checked by `scripts/check_art_isolation.py` against `art/approved_baseline.json`.

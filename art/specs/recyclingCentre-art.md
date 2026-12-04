@@ -13,3 +13,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_newspaper.png`, `obj_bottle.png`, `obj_peel.png`, `obj_box.png`, `obj_jar.png`, `obj_core.png`, `obj_envelope.png`, `obj_can.png`, `obj_leaves.png`, `obj_eggshell.png` | 1024×1024 on mint | Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking. |
 
 The bins carry pictures, never words. The three bin cards change places from round to round, so the picture on the bin (not its place) is what tells them apart.
+
+**Batch 3 candidates (5 Dec 2026):** `cover_recyclingCentre` and `recycling_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch3/`). **Still missing:** the three bins `recycling_paper`, `recycling_bottles`, `recycling_food` and the ten things to sort (`obj_newspaper` … `obj_eggshell`); no characters needed.
