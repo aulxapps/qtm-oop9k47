@@ -150,7 +150,7 @@ final class WonderMachineScene: PlaygroundScene, SKPhysicsContactDelegate {
 final class AnimalKingdomScene: PlaygroundScene {
     private var pool: PlayTarget!
     private var bushes: [SKSpriteNode] = []
-    private var hidden = ["🐯", "🐻", "🦊", "🐨"]
+    private var hiddenAnimals = ["🐯", "🐻", "🦊", "🐨"]
     private var sky = SKSpriteNode()
     private var night = false
     private var flies: [SKSpriteNode] = []
@@ -205,7 +205,7 @@ final class AnimalKingdomScene: PlaygroundScene {
         if let b = bushes.first(where: { $0.contains(p) }) {
             b.run(.sequence([.rotate(toAngle: 0.1, duration: 0.08), .rotate(toAngle: -0.1, duration: 0.1), .rotate(toAngle: 0, duration: 0.08)]))
             Sfx.squeak()
-            if let art = hidden.popLast() {
+            if let art = hiddenAnimals.popLast() {
                 let names = ["🐯": "tiger", "🐻": "bear", "🦊": "fox", "🐨": "koala"]
                 let o = PlayObject(word: names[art] ?? "friend", art: art, behaviour: .creature, size: min(size.width, size.height) * 0.15)
                 playground.add(o, at: CGPoint(x: b.position.x, y: b.position.y - 40))
@@ -331,7 +331,7 @@ final class TrainJourneyScene: PlaygroundScene {
     private var inner = (a: CGFloat(0), b: CGFloat(0), c: CGPoint.zero)
     private var useInner = false, nextInner = false
     private var theta = -CGFloat.pi / 2
-    private var speed: CGFloat = 0, running = false
+    private var trainSpeed: CGFloat = 0, running = false
     private var cars: [SKSpriteNode] = []
     private var riders: [[SKSpriteNode]] = [[], []]
     private var waiting: [SKSpriteNode] = []
@@ -385,9 +385,9 @@ final class TrainJourneyScene: PlaygroundScene {
     }
 
     override func step(_ dt: TimeInterval) {
-        speed += ((running ? 1.1 : 0) - speed) * 0.04
+        trainSpeed += ((running ? 1.1 : 0) - trainSpeed) * 0.04
         let before = theta
-        theta += speed * CGFloat(dt) * (useInner ? 1.4 : 1)
+        theta += trainSpeed * CGFloat(dt) * (useInner ? 1.4 : 1)
         // switch loops when passing the station at the bottom (θ = -π/2 + 2πk)
         let crossed = floor((before + .pi / 2) / (2 * .pi)) != floor((theta + .pi / 2) / (2 * .pi))
         if crossed, useInner != nextInner { useInner = nextInner; theta = -.pi / 2 + 0.001 }
@@ -401,8 +401,8 @@ final class TrainJourneyScene: PlaygroundScene {
         for (w, list) in riders.enumerated() { for (j, r) in list.enumerated() { r.position = CGPoint(x: cars[w + 1].position.x + CGFloat(j) * 12 - 6, y: cars[w + 1].position.y + 30) } }
     }
 
-    private var atBottom: Bool { !running && speed < 0.15 && abs(sin(theta) + 1) < 0.08 }
-    private var atTop: Bool { !running && speed < 0.15 && !useInner && abs(sin(theta) - 1) < 0.08 }
+    private var atBottom: Bool { !running && trainSpeed < 0.15 && abs(sin(theta) + 1) < 0.08 }
+    private var atTop: Bool { !running && trainSpeed < 0.15 && !useInner && abs(sin(theta) - 1) < 0.08 }
 
     override func handleTap(at p: CGPoint) -> Bool {
         if cars[0].contains(p) {

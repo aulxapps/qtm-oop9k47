@@ -250,7 +250,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         r.addChild(ex)
         roomExit = ex
 
-        let pg = Playground(bounds: panelRect.insetBy(dx: 12, dy: 12))
+        let pg = Playground(area: panelRect.insetBy(dx: 12, dy: 12))
         pg.letter = L.letter
         pg.delegate = self
         r.addChild(pg)

@@ -427,7 +427,7 @@ final class ShapeFactoryScene: PlaygroundScene {
 
     private func rebuildTargets() {
         // fresh playground targets for the next blueprint
-        let fresh = Playground(bounds: playground.bounds)
+        let fresh = Playground(area: playground.area)
         fresh.delegate = self; fresh.zPosition = playground.zPosition
         playground.removeFromParent(); playground = fresh; addChild(fresh)
         newBuild()

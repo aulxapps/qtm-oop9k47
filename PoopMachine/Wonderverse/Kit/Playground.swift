@@ -118,7 +118,7 @@ extension PlaygroundDelegate {
 }
 
 final class Playground: SKNode {
-    let bounds: CGRect
+    let area: CGRect
     private(set) var objects: [PlayObject] = []
     private(set) var targets: [PlayTarget] = []
     weak var delegate: PlaygroundDelegate?
@@ -127,10 +127,10 @@ final class Playground: SKNode {
     var letter: Character?
     private var t: TimeInterval = 0
 
-    init(bounds: CGRect) {
-        self.bounds = bounds
+    init(area: CGRect) {
+        self.area = area
         super.init()
-        physicsBody = SKPhysicsBody(edgeLoopFrom: bounds)
+        physicsBody = SKPhysicsBody(edgeLoopFrom: area)
         physicsBody?.friction = 0.6
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
@@ -260,7 +260,7 @@ final class Playground: SKNode {
             let word = food.word, art = food.art, sz = food.baseSize, tags = food.tags
             run(.sequence([.wait(forDuration: 1.6), .run { [weak self] in
                 guard let self else { return }
-                let p = CGPoint(x: CGFloat.random(in: self.bounds.minX + sz...self.bounds.maxX - sz), y: self.bounds.maxY - sz)
+                let p = CGPoint(x: CGFloat.random(in: self.area.minX + sz...self.area.maxX - sz), y: self.area.maxY - sz)
                 self.add(PlayObject(word: word, art: art, behaviour: .food, size: sz, tags: tags), at: p)
             }]))
         }
@@ -294,8 +294,8 @@ final class Playground: SKNode {
             case .flyer:
                 if o.flightStart >= 0, t - o.flightStart < 3.5 {
                     let k = t - o.flightStart
-                    let c = CGPoint(x: bounds.midX, y: bounds.midY + bounds.height * 0.1)
-                    let goal = CGPoint(x: c.x + CGFloat(sin(k * 1.8)) * bounds.width * 0.36, y: c.y + CGFloat(sin(k * 3.6)) * bounds.height * 0.18)
+                    let c = CGPoint(x: area.midX, y: area.midY + area.height * 0.1)
+                    let goal = CGPoint(x: c.x + CGFloat(sin(k * 1.8)) * area.width * 0.36, y: c.y + CGFloat(sin(k * 3.6)) * area.height * 0.18)
                     b.velocity = CGVector(dx: (goal.x - o.position.x) * 4, dy: (goal.y - o.position.y) * 4)
                     o.hover = goal
                 } else {
@@ -310,7 +310,7 @@ final class Playground: SKNode {
                 b.applyForce(CGVector(dx: CGFloat(sin(t + Double(o.hash % 7))) * 2, dy: 6))
             case .swimmer:
                 if hypot(o.wanderTarget.x - o.position.x, o.wanderTarget.y - o.position.y) < 30 || Int.random(in: 0..<240) == 0 {
-                    o.wanderTarget = CGPoint(x: .random(in: bounds.minX + 60...bounds.maxX - 60), y: .random(in: bounds.minY + 60...bounds.maxY - 60))
+                    o.wanderTarget = CGPoint(x: .random(in: area.minX + 60...area.maxX - 60), y: .random(in: area.minY + 60...area.maxY - 60))
                 }
                 let d = CGVector(dx: o.wanderTarget.x - o.position.x, dy: o.wanderTarget.y - o.position.y)
                 let len = max(1, hypot(d.dx, d.dy))
@@ -344,7 +344,7 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
         removeAllChildren(); removeAllActions(); physicsWorld.removeAllJoints()
         physicsWorld.gravity = CGVector(dx: 0, dy: -6)
         let b = CGRect(x: -size.width / 2, y: -size.height / 2 + 20, width: size.width, height: size.height - 110)
-        playground = Playground(bounds: b)
+        playground = Playground(area: b)
         playground.delegate = self
         playground.zPosition = 10
         addChild(playground)          // at the scene origin, so scene and playground coordinates are the same
