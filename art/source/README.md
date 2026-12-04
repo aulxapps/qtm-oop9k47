@@ -1,0 +1,11 @@
+# Approved artwork sources (exact bytes — do not edit)
+
+| File | What | Size | SHA-256 |
+|---|---|---|---|
+| `magical-playroom-approved.png` | Approved Magical Playroom homepage — the visual benchmark for all art | 602×887 RGB PNG, 887,578 bytes | `12214d8eba4f70a8f8debae5cd287cf4c55d829f0bcfe376090c038fe2a769a2` |
+
+Supplied files as received (before processing) live in `art/incoming/`:
+
+| File | Used as | Size | SHA-256 |
+|---|---|---|---|
+| `learn-library-preview.png` | `PoopMachine/Art/Home/library_learn.jpg` (JPEG q90, 1024×1536) | 1024×1536 RGB PNG, 2,682,847 bytes | `db858a891cb253802814d077b53c72312d28be100fb3663df31e3bb67e6f5577` |

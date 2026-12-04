@@ -156,7 +156,9 @@ struct LibraryBackdrop: View {
             } else {
                 LinearGradient(colors: [world.tint, .white], startPoint: .top, endPoint: .bottom)
             }
-            LinearGradient(colors: [.white.opacity(0.25), .white.opacity(0.05), .white.opacity(0.35)], startPoint: .top, endPoint: .bottom)
+            // Supplied room art is shown at full richness; only a faint wash at the very bottom keeps the
+            // lowest row of covers legible over the rug (the old 25-35% white wash made rooms look faded).
+            LinearGradient(colors: [.clear, .clear, .white.opacity(0.12)], startPoint: .top, endPoint: .bottom)
             TimelineView(.animation) { tl in
                 Canvas { ctx, size in
                     let t = tl.date.timeIntervalSinceReferenceDate
