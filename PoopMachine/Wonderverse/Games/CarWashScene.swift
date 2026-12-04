@@ -14,25 +14,14 @@ final class CarWashScene: WonderScene {
         var spoken: String { ["Soap!", "Scrub scrub!", "Water!", "Dry it!", "Polish!", "Paint!"][rawValue] }
     }
 
-    private final class Spot {      // one patch of mud / foam / water on the car body (car-local coords)
-        let p: CGPoint
-        var mud: CGFloat = 1, foam: CGFloat = 0, wet: CGFloat = 0, polish: CGFloat = 0
-        var isWheel = false
-        let mudNode: SKSpriteNode, foamNode: SKSpriteNode, wetNode: SKSpriteNode
-        init(p: CGPoint, r: CGFloat) {
-            self.p = p
-            mudNode = SKSpriteNode.glow(color: UIColor(red: 0.68, green: 0.52, blue: 0.38, alpha: 1), radius: r)
-            mudNode.blendMode = .alpha
-            foamNode = SKSpriteNode(texture: FXTexture.bubble); foamNode.size = CGSize(width: r * 1.6, height: r * 1.6)
-            wetNode = SKSpriteNode.glow(color: UIColor(red: 0.7, green: 0.88, blue: 1, alpha: 1), radius: r * 0.6)
-            for (n, z) in [(mudNode, 3.0), (foamNode, 5.0), (wetNode, 4.0)] { n.position = p; n.zPosition = CGFloat(z) }
-        }
-    }
-
     private let car = SKNode()
     private var body = SKSpriteNode()
     private var wheels: [SKSpriteNode] = []
-    private var spots: [Spot] = []
+    /// Tactile dirt / foam / water / shine grid over the body (see CarWashSurface.swift), drawn as one texture.
+    private var surface = CarWashSurface(cols: 1, rows: 1)
+    private let surfaceSprite = SKSpriteNode()
+    private var surfaceDirty = true
+    private var lastSurfaceDraw: TimeInterval = -1
     private var stickers: [SKSpriteNode] = []
     private var tool: Tool = .soap
     private var toolButtons: [SKNode] = []
@@ -358,7 +347,7 @@ final class CarWashScene: WonderScene {
     }
 
     private func newVehicle() {
-        car.removeAllChildren(); spots = []; stickers = []; wheels = []; paintLayer = nil; layeredBody = nil; mudClip = nil
+        car.removeAllChildren(); stickers = []; wheels = []; paintLayer = nil; layeredBody = nil; mudClip = nil
         cleanAnnounced = false
         if buildLayeredVehicle() { addMud(); arrive(); return }
         let tex = ArtLoader.texture("vehicle_\(vehicleIndex % 4)") ?? Self.carTexture(kind: vehicleIndex % 3)
@@ -381,39 +370,37 @@ final class CarWashScene: WonderScene {
     }
 
     private func addMud() {
-        // dense, overlapping mud so it disappears progressively as you clean
-        let bh = body.size.height
-        let base = -body.anchorPoint.y * bh               // body bottom in car coordinates
-        let mask = layeredBody.flatMap { ArtLoader.mask($0) }
-        let wheelDiscs = wheels.map { ($0.position, $0.size.width * 0.5) }
-        /// Mud only lands on solid bodywork: never in see-through gaps (under the roof handle) or on the tyres.
-        func onBody(_ p: CGPoint) -> Bool {
-            guard let mask else { return true }
-            let u = p.x / carW + 0.5, v = 1 - (p.y - base) / bh
-            return mask.isOpaque(u: u, v: v, threshold: 200) && !wheelDiscs.contains { hypot(p.x - $0.0.x, p.y - $0.0.y) < $0.1 }
+        // A fine grid over the body: mud only on solid bodywork (never in see-through gaps under the roof handle),
+        // heavier on the sills and wheels. Cleaning is local to the finger.
+        let bw = body.size.width, bh = body.size.height
+        let cols = 96, rows = max(16, Int((CGFloat(cols) * bh / bw).rounded()))
+        var solid = Array(repeating: true, count: cols * rows)
+        if let mask = layeredBody.flatMap({ ArtLoader.mask($0) }) {
+            for r in 0..<rows { for c in 0..<cols {
+                let u = (CGFloat(c) + 0.5) / CGFloat(cols), vTop = 1 - (CGFloat(r) + 0.5) / CGFloat(rows)
+                solid[r * cols + c] = mask.isOpaque(u: u, v: vTop, threshold: 160)
+            } }
         }
-        var placed = 0, tries = 0
-        while placed < 44 && tries < 600 {
-            tries += 1
-            let p = CGPoint(x: CGFloat.random(in: -0.42...0.42) * carW, y: base + CGFloat.random(in: 0.22...0.85) * bh)
-            guard onBody(p) else { continue }
-            let s = Spot(p: p, r: carW * CGFloat.random(in: 0.05...0.09))
-            s.mud = CGFloat.random(in: 0.6...1)
-            s.mudNode.alpha = 0.85; s.foamNode.alpha = 0; s.wetNode.alpha = 0
-            (mudClip ?? car).addChild(s.mudNode); car.addChild(s.foamNode); (mudClip ?? car).addChild(s.wetNode)
-            spots.append(s); placed += 1
-        }
-        // muddy wheels (need their own scrub) — on the real wheel positions when the vehicle is layered
-        let wheelCentres = wheels.isEmpty ? [CGPoint(x: -0.3 * carW, y: carW * 0.06), CGPoint(x: 0.3 * carW, y: carW * 0.06)] : wheels.map(\.position)
-        for c in wheelCentres {
-            for _ in 0..<4 {
-                let s = Spot(p: CGPoint(x: c.x + .random(in: -12...12), y: c.y + .random(in: -12...12)), r: carW * 0.06)
-                s.isWheel = true
-                (mudClip ?? car).addChild(s.mudNode); car.addChild(s.foamNode); (mudClip ?? car).addChild(s.wetNode)
-                spots.append(s)
-            }
-        }
+        surface = CarWashSurface(cols: cols, rows: rows, solid: solid)
+        surface.makeMuddy(seed: UInt64(vehicleIndex) &* 7919 &+ 17)
+        surfaceSprite.removeFromParent()
+        surfaceSprite.size = body.size; surfaceSprite.anchorPoint = body.anchorPoint
+        surfaceSprite.position = .zero; surfaceSprite.zPosition = 0     // inside the body-shaped clip (z 3 overall)
+        (mudClip ?? car).addChild(surfaceSprite)
+        surfaceDirty = true; drawSurface(force: true)
+        let base = -body.anchorPoint.y * bh
         shine.removeFromParent(); shine.position = CGPoint(x: -carW * 0.3, y: base + bh * 0.55); car.addChild(shine)
+    }
+
+    /// Uploads the grid as a small RGBA texture (linear filtering gives soft, organic edges), at most 30×/s.
+    private func drawSurface(force: Bool = false) {
+        guard surfaceDirty, force || t - lastSurfaceDraw > 1.0 / 30 else { return }
+        surfaceDirty = false; lastSurfaceDraw = t
+        let px = surface.rgba()
+        // SpriteKit raw-data textures start at the bottom-left row, which matches the grid's bottom-up rows.
+        let tex = SKTexture(data: Data(px), size: CGSize(width: surface.cols, height: surface.rows))
+        tex.filteringMode = .linear
+        surfaceSprite.texture = tex
     }
 
     private func arrive() {
@@ -447,21 +434,12 @@ final class CarWashScene: WonderScene {
     private func apply(at scenePoint: CGPoint, dt: CGFloat) {
         guard state == .washing else { return }
         let p = car.convert(scenePoint, from: self)
-        let r = carW * 0.2
+        let bw = body.size.width, bh = body.size.height
+        let u = Float((p.x + bw * body.anchorPoint.x) / bw), v = Float((p.y + bh * body.anchorPoint.y) / bh)
         var touched = false
-        for s in spots {
-            let d = hypot(s.p.x - p.x, s.p.y - p.y)
-            guard d < r else { continue }
-            touched = true
-            let k = (1 - d / r) * dt
-            switch tool {
-            case .soap: s.foam = min(1, s.foam + k * 3)
-            case .brush: if s.foam > 0.2 { s.mud = max(0, s.mud - k * 2.2) } else { s.mud = max(0, s.mud - k * 0.5) }
-            case .water: s.foam = max(0, s.foam - k * 3); s.mud = max(0, s.mud - k * 0.9); s.wet = min(1, s.wet + k * 3)
-            case .dryer: s.wet = max(0, s.wet - k * 2.5)
-            case .polish: if s.mud < 0.1, s.foam < 0.1, s.wet < 0.2 { s.polish = min(1, s.polish + k * 2.5) }
-            case .paint: break
-            }
+        if let st = Self.surfaceTool(tool), u > -0.15, u < 1.15, v > -0.15, v < 1.15 {
+            touched = surface.apply(st, u: u, v: v, radius: 0.13, dt: Float(dt)) > 0.0005
+            if touched { surfaceDirty = true }
         }
         if touched && (tool == .brush || tool == .soap) { bounceAt = t - 0.2 }
         if tool == .soap, Int.random(in: 0..<6) == 0 { Burst.emit(.foam, at: scenePoint, in: self, count: 3, scale: 0.8) }
@@ -485,7 +463,11 @@ final class CarWashScene: WonderScene {
         }
     }
 
-    private var isClean: Bool { spots.allSatisfy { $0.mud < 0.08 && $0.foam < 0.08 && $0.wet < 0.1 } && drips.isEmpty }
+    private var isClean: Bool { surface.isClean && drips.isEmpty }
+
+    private static func surfaceTool(_ t: Tool) -> CarWashSurface.Tool? {
+        switch t { case .soap: .soap; case .brush: .brush; case .water: .water; case .dryer: .dryer; case .polish: .polish; case .paint: nil }
+    }
 
     private func setGarage(open: Bool) {
         garageOpen = open
@@ -535,13 +517,8 @@ final class CarWashScene: WonderScene {
         let d = CGFloat(dt)
         for (_, p) in fingers { apply(at: p, dt: d) }
         updateToolLoop()
-        for s in spots {
-            s.mudNode.alpha = 0.85 * s.mud
-            s.foamNode.alpha = s.foam
-            s.foamNode.setScale(1 + 0.05 * CGFloat(sin(t * 6 + Double(s.p.x))))
-            s.wetNode.alpha = 0.7 * s.wet
-            if s.foam > 0, tool != .water { s.foam = max(0, s.foam - d * 0.01) }
-        }
+        if tool != .water { surface.settle(dt: Float(d)); if Int(t * 2) != Int((t - dt) * 2) { surfaceDirty = true } }
+        drawSurface()
         // drips run down and fall off; the dryer blows them away
         for d in drips {
             d.position.y -= CGFloat(dt) * (tool == .dryer && !fingers.isEmpty ? 160 : 26)
@@ -553,8 +530,7 @@ final class CarWashScene: WonderScene {
         drips.filter { $0.alpha <= 0.02 }.forEach { $0.removeFromParent() }
         drips.removeAll { $0.alpha <= 0.02 }
         // wet / polished reflection sweeps across the body
-        let wet = spots.map(\.wet).reduce(0, +) / CGFloat(max(1, spots.count))
-        let pol = spots.map(\.polish).reduce(0, +) / CGFloat(max(1, spots.count))
+        let wet = CGFloat(surface.averageWet), pol = CGFloat(surface.averageShine)
         shine.alpha = min(0.75, wet * 0.6 + pol * 0.7)
         shine.position.x = -carW * 0.45 + CGFloat((t * 0.35).truncatingRemainder(dividingBy: 1)) * carW * 0.9
         // side brushes spin while scrubbing
