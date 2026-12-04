@@ -9,5 +9,9 @@
  "obj_giraffe": "aroundTheWorld",
  "obj_kangaroo": "aroundTheWorld",
  "obj_polarbear": "aroundTheWorld",
- "obj_turtle": "aroundTheWorld"
+ "obj_turtle": "aroundTheWorld",
+ "obj_rabbit": "trainJourney",
+ "obj_pig": "trainJourney",
+ "obj_cow": "trainJourney",
+ "obj_hen": "trainJourney"
 }

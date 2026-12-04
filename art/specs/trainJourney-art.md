@@ -11,3 +11,5 @@ Status: gameplay built, developer-only. The list is `art/manifest.json`; there w
 | `obj_rabbit`, `obj_pig`, `obj_cow`, `obj_hen` | 1024×1024 on mint | The riders: characters, briefs in `character-gaps.md`. |
 
 **Batch 15 candidates (5 Dec 2026):** cover, scenery, sign and lever are bundled as locally drawn candidates awaiting approval (`art/review/batch15/`). **Still missing:** `obj_rabbit`, `obj_pig`, `obj_cow`, `obj_hen`. The cover leaves the riders out; the train is small on it.
+
+**5 Dec 2026, later:** `obj_rabbit`, `obj_pig`, `obj_cow` and `obj_hen` were supplied by the owner and accepted as candidates (`art/review/batch4/`). File gap: none. Approval gap: all 10 files.

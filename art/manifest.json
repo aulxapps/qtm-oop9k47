@@ -430,7 +430,11 @@
     "obj_egg",
     "obj_banana",
     "obj_strawberry",
-    "obj_watermelon"
+    "obj_watermelon",
+    "obj_ball",
+    "obj_cow",
+    "obj_pig",
+    "obj_rabbit"
    ]
   },
   "numberIsland": {
@@ -492,7 +496,9 @@
     "obj_boat",
     "obj_banana",
     "obj_strawberry",
-    "obj_watermelon"
+    "obj_watermelon",
+    "obj_rabbit",
+    "obj_pig"
    ]
   },
   "colourLab": {
@@ -966,7 +972,11 @@
     "cover_trainJourney",
     "train_bg",
     "obj_station_sign",
-    "obj_lever"
+    "obj_lever",
+    "obj_rabbit",
+    "obj_pig",
+    "obj_cow",
+    "obj_hen"
    ]
   },
   "first500Words": {
@@ -3011,7 +3021,12 @@
     "obj_banana",
     "obj_strawberry",
     "obj_watermelon",
-    "obj_boat"
+    "obj_boat",
+    "obj_cow",
+    "obj_pig",
+    "obj_hen",
+    "obj_rabbit",
+    "obj_ball"
    ]
   },
   "livingStorybooks": {
@@ -3593,7 +3608,8 @@
    ],
    "pendingApproval": [
     "obj_duck",
-    "obj_boat"
+    "obj_boat",
+    "obj_ball"
    ]
   },
   "feelingsVillage": {
@@ -4689,7 +4705,8 @@
    ],
    "pendingApproval": [
     "obj_teddy",
-    "obj_banana"
+    "obj_banana",
+    "obj_ball"
    ]
   },
   "constructionParadise": {
@@ -5077,6 +5094,9 @@
      "obj_ball",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_ball"
    ]
   },
   "snowWonderland": {
@@ -6117,7 +6137,17 @@
    ],
    "pendingApproval": [
     "obj_duck",
-    "obj_boat"
+    "obj_boat",
+    "cover_musicalWaterPark",
+    "waterpark_bg",
+    "waterpark_fountain",
+    "waterpark_slide",
+    "waterpark_pool",
+    "waterpark_drop",
+    "waterpark_go",
+    "waterpark_jet",
+    "obj_ball",
+    "obj_floatring"
    ]
   },
   "toyWorkshop": {

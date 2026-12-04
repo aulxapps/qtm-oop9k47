@@ -1,0 +1,87 @@
+{
+ "batch": "batch17",
+ "script": "scripts/compose_art_batch17.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_musicalWaterPark": {
+   "game": "musicalWaterPark",
+   "source_sha256": "10f4f044ee80fbe8da021fb1ccef6035b0cdab08b1eceb5169805f01c600b9e5",
+   "bundled": "PoopMachine/Art/Covers/cover_musicalWaterPark.jpg",
+   "bundled_sha256": "bced96e778af83eaf9e6f5e044d75a5595f184160fb5021e5a2696a5f4ac74a7",
+   "bundled_bytes": 73066,
+   "made_from": "drawn entirely in the script (fountain with five jets, notes, potted palms, ball, float ring; the duck is left out)"
+  },
+  "waterpark_bg": {
+   "game": "musicalWaterPark",
+   "source_sha256": "197fc91d4d5106dd99ff57441e81cd24fe643c30d834c53c02a69f0aca8d5d4a",
+   "bundled": "PoopMachine/Art/Scenes/waterpark_bg.jpg",
+   "bundled_sha256": "261f3aa9a4274aa978399c5b1112e1826551bad00e2578f93db929dd911a3d66",
+   "bundled_bytes": 38459,
+   "made_from": "drawn entirely in the script (sky, low wall, potted palms, plain tiled floor, one row of tiles, plain path)"
+  },
+  "waterpark_fountain": {
+   "game": "musicalWaterPark",
+   "source_sha256": "8a9634a549088b94e9f54ab1966d3fca213620c6b0edc8109d6a4b871030ab94",
+   "bundled": "PoopMachine/Art/Sprites/waterpark_fountain.png",
+   "bundled_sha256": "ebf1bbb3c60fb1f4670722a406a7357f1e2a621e6144b14991ea6b19de4c405e",
+   "bundled_bytes": 83879,
+   "made_from": "drawn entirely in the script"
+  },
+  "waterpark_slide": {
+   "game": "musicalWaterPark",
+   "source_sha256": "480715efdb48f3510bffbf478b1296edadc0b4c4a73cc93ea71a76b308b9c93b",
+   "bundled": "PoopMachine/Art/Sprites/waterpark_slide.png",
+   "bundled_sha256": "3c1aff47e79d6f88eac7a3c239a8c63db9e3c604014e5bf4ae434495e7fa290e",
+   "bundled_bytes": 129216,
+   "made_from": "drawn entirely in the script"
+  },
+  "waterpark_pool": {
+   "game": "musicalWaterPark",
+   "source_sha256": "017f4aa9f81ed77ed5411b3d9d78f9de0287869dcf3fad25aed81649bac85f21",
+   "bundled": "PoopMachine/Art/Sprites/waterpark_pool.png",
+   "bundled_sha256": "72da7a44e87d7db6e4021d224e7603fbd0e8d16f0b7c1e5f3c60d52558395e5c",
+   "bundled_bytes": 140372,
+   "made_from": "drawn entirely in the script"
+  },
+  "waterpark_drop": {
+   "game": "musicalWaterPark",
+   "source_sha256": "67272492b2ec2cb487b8e6538dc69116fe93d2140b3cf50ac1b32203936425b4",
+   "bundled": "PoopMachine/Art/Sprites/waterpark_drop.png",
+   "bundled_sha256": "14a765454f1b860c555ba9a5ecf249fba2059cca77862f6dc84cefedad7d89c4",
+   "bundled_bytes": 82424,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "waterpark_go": {
+   "game": "musicalWaterPark",
+   "source_sha256": "465756239462aaecd06b1d8f76cc6c1af046f88edc0aff96a5deb9854d51bf85",
+   "bundled": "PoopMachine/Art/Sprites/waterpark_go.png",
+   "bundled_sha256": "2b9a1e002fb8e39e55935e7bed8a51d43029a7d5345c4386672e1f07ec9286b5",
+   "bundled_bytes": 201740,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "waterpark_jet": {
+   "game": "musicalWaterPark",
+   "source_sha256": "6926b718650ded860b7b9f719714804b1488e830966259bab49249e0d2e02bb1",
+   "bundled": "PoopMachine/Art/Sprites/waterpark_jet.png",
+   "bundled_sha256": "0bf965470d07de308d2ce9e114e0cc07c1f85b9564953bf075e8db58ebb19ef0",
+   "bundled_bytes": 66120,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_ball": {
+   "game": "musicalWaterPark",
+   "source_sha256": "d5423aa8e28317806b0fd07994bc5014ff796a542e660b3c0daacb0f8f18f75c",
+   "bundled": "PoopMachine/Art/Objects/obj_ball.png",
+   "bundled_sha256": "8d4d3e6fb1b96c2e5ade531dbf35a3e41d6f496f0730eee0811aed6888a3d41a",
+   "bundled_bytes": 126224,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_floatring": {
+   "game": "musicalWaterPark",
+   "source_sha256": "42f45351464222f43a96800b07bef76c238035da269ba2ebc180a7f45413bbd1",
+   "bundled": "PoopMachine/Art/Objects/obj_floatring.png",
+   "bundled_sha256": "494a4aa58196cff089d5f79da1fdfc73ece397e7c67bc628bd6da8ece047086d",
+   "bundled_bytes": 187023,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

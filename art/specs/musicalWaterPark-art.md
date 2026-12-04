@@ -16,3 +16,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_duck.png`, `obj_boat.png`, `obj_ball.png`, `obj_floatring.png` | 1024×1024 on mint | Water toys: rubber duck, toy boat, ball (all shared), a float ring. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 17 candidates (5 Dec 2026):** the cover, scenery, fountain, slide, pool, three button pictures, ball and float ring are bundled as locally drawn candidates awaiting approval (`art/review/batch17/`). With the duck (batch 4) and boat (batch 16) candidates the file gap is none; approval gap: all 12 files. The cover leaves the duck out (an unapproved character candidate). The three button pictures were drawn at 1024×1024, not 512.

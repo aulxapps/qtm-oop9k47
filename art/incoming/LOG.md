@@ -789,3 +789,48 @@
 - ✅ `cover_numberIsland` → Art/Covers/cover_numberIsland.jpg 1024×1024
 
 - ℹ️ **Artwork batch 16** (2026-12-05): the non-character pictures of `animalKingdom` (`cover_animalKingdom`, `kingdom_bg`, `obj_bush`), `oceanParadise` (`cover_oceanParadise`, `ocean_bg`, `obj_treasure_chest`, `obj_treasure_chest_open`, `obj_fish_food`) and `numberIsland` (`cover_numberIsland`, `island_bg`, `obj_boat`, `obj_banana`, `obj_strawberry`, `obj_watermelon`) were **drawn locally** by `scripts/compose_art_batch16.py`; where a name appears more than once above, the last entry is the bundled one. Redrawn after failing unchanged checks: `obj_bush` (pale greens were cut away with the backdrop), `obj_treasure_chest_open` (the pipeline cuts `_open` pictures with the closed picture's box, so the lid may not rise above it), `obj_strawberry` (margin). Pending approval, developer-only. Characters still missing for all three games.
+
+**obj_rabbit.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 707,398 bytes, sha256 `0d44953f87ca685af2f95f8fcf4741a1d2401deb6c2bac6079d59e0ff75533e3`
+- ✅ `obj_rabbit` → Art/Objects/obj_rabbit.png 604×900 RGBA (subject fills 69% of its box)
+
+**obj_pig.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 759,348 bytes, sha256 `185617202b12a099a2ffd2a4cf85406cf702190d44cb7d57854eb0bef4544207`
+- ✅ `obj_pig` → Art/Objects/obj_pig.png 694×795 RGBA (subject fills 82% of its box)
+
+**obj_cow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 927,780 bytes, sha256 `c999ad9169c94a25200306b202bbc88a8d9e0bf2a94de3b5ac0fc881b112df15`
+- ✅ `obj_cow` → Art/Objects/obj_cow.png 800×860 RGBA (subject fills 73% of its box)
+
+**obj_hen.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 775,810 bytes, sha256 `0e6d8f4e34fbec7160a05d18a56717c5059a138a1fccd83956e53ec37478e6e5`
+- ✅ `obj_hen` → Art/Objects/obj_hen.png 720×900 RGBA (subject fills 62% of its box)
+
+**cover_musicalWaterPark.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 209,327 bytes, sha256 `10f4f044ee80fbe8da021fb1ccef6035b0cdab08b1eceb5169805f01c600b9e5`
+- ✅ `cover_musicalWaterPark` → Art/Covers/cover_musicalWaterPark.jpg 1024×1024
+
+**obj_ball.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 114,003 bytes, sha256 `d5423aa8e28317806b0fd07994bc5014ff796a542e660b3c0daacb0f8f18f75c`
+- ✅ `obj_ball` → Art/Objects/obj_ball.png 891×891 RGBA (subject fills 77% of its box)
+
+**obj_floatring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 146,491 bytes, sha256 `42f45351464222f43a96800b07bef76c238035da269ba2ebc180a7f45413bbd1`
+- ✅ `obj_floatring` → Art/Objects/obj_floatring.png 900×722 RGBA (subject fills 64% of its box)
+
+**waterpark_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 46,512 bytes, sha256 `197fc91d4d5106dd99ff57441e81cd24fe643c30d834c53c02a69f0aca8d5d4a`
+- ✅ `waterpark_bg` → Art/Scenes/waterpark_bg.jpg 1024×1536
+
+**waterpark_drop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,975 bytes, sha256 `67272492b2ec2cb487b8e6538dc69116fe93d2140b3cf50ac1b32203936425b4`
+- ✅ `waterpark_drop` → Art/Sprites/waterpark_drop.png 671×881 RGBA (subject fills 65% of its box)
+
+**waterpark_fountain.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 72,761 bytes, sha256 `8a9634a549088b94e9f54ab1966d3fca213620c6b0edc8109d6a4b871030ab94`
+- ✅ `waterpark_fountain` → Art/Sprites/waterpark_fountain.png 875×827 RGBA (subject fills 58% of its box)
+
+**waterpark_go.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 157,664 bytes, sha256 `465756239462aaecd06b1d8f76cc6c1af046f88edc0aff96a5deb9854d51bf85`
+- ✅ `waterpark_go` → Art/Sprites/waterpark_go.png 900×900 RGBA (subject fills 77% of its box)
+
+**waterpark_jet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,023 bytes, sha256 `6926b718650ded860b7b9f719714804b1488e830966259bab49249e0d2e02bb1`
+- ✅ `waterpark_jet` → Art/Sprites/waterpark_jet.png 683×801 RGBA (subject fills 42% of its box)
+
+**waterpark_pool.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 110,704 bytes, sha256 `017f4aa9f81ed77ed5411b3d9d78f9de0287869dcf3fad25aed81649bac85f21`
+- ✅ `waterpark_pool` → Art/Sprites/waterpark_pool.png 900×639 RGBA (subject fills 64% of its box)
+
+**waterpark_slide.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 92,393 bytes, sha256 `480715efdb48f3510bffbf478b1296edadc0b4c4a73cc93ea71a76b308b9c93b`
+- ✅ `waterpark_slide` → Art/Sprites/waterpark_slide.png 896×900 RGBA (subject fills 44% of its box)
+
+- ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_rabbit` (sha256 06bf0528dfbf02e2…), `obj_pig` (ac3efbcbd0f9d804…), `obj_cow` (14c297cfb5f30fe4…) and `obj_hen` (b091619aec03e1c5…), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, subjects recognisable, passed `--inspect` and every cut-out check unchanged (cut-outs fill 69%, 82%, 73% and 62% of their boxes). Pending approval under every game that lists them (14 marks added), developer-only. `trainJourney` now has every file as a candidate.
+- ℹ️ **Artwork batch 17** (2026-12-05): ten pictures of `musicalWaterPark` (`cover_musicalWaterPark`, `waterpark_bg`, `waterpark_fountain`, `waterpark_slide`, `waterpark_pool`, `waterpark_drop`, `waterpark_go`, `waterpark_jet`, `obj_ball`, `obj_floatring`) were **drawn locally** by `scripts/compose_art_batch17.py`. Pending approval, developer-only. `musicalWaterPark` now has every file as a candidate.
