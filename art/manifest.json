@@ -552,6 +552,16 @@
      "obj_shape_heart",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_shapeFactory",
+    "factory_bg",
+    "obj_shape_circle",
+    "obj_shape_square",
+    "obj_shape_triangle",
+    "obj_shape_rectangle",
+    "obj_shape_star",
+    "obj_shape_heart"
    ]
   },
   "writingGarden": {
@@ -4368,7 +4378,8 @@
     "obj_camel",
     "obj_monkey",
     "obj_penguin",
-    "obj_whale"
+    "obj_whale",
+    "obj_giraffe"
    ]
   },
   "littleBakery": {

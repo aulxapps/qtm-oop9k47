@@ -493,3 +493,34 @@
 - ✅ `seed_thirsty` → Art/Sprites/seed_thirsty.png 900×685 RGBA (subject fills 56% of its box)
 
 - ℹ️ **Artwork batch 8** (2026-12-05): the nine space pictures (`universe_sun` … `universe_telescope`) and the ten plant pictures (`seed_seed` … `seed_bee`) were **drawn locally** by `scripts/compose_art_batch8.py`; where a name appears more than once above, the last entry is the bundled one (drawings were revised until the unchanged checks passed). Pending approval, developer-only. `art/review/batch8/PROVENANCE.md`.
+
+**obj_giraffe.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 896,720 bytes, sha256 `ea4a7b660a977ccf51be7544e75ddc54c0d74d261dcb5fa2e9febbe5fda67a2e`
+- ✅ `obj_giraffe` → Art/Objects/obj_giraffe.png 754×900 RGBA (subject fills 77% of its box)
+
+**cover_shapeFactory.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 181,794 bytes, sha256 `4f5e39c988f5c2c2eea626572449a2a08294cb88519558ebac3f6125977b6c01`
+- ✅ `cover_shapeFactory` → Art/Covers/cover_shapeFactory.jpg 1024×1024
+
+**factory_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 47,212 bytes, sha256 `e4c60c67340180c9484dbb1be6d4a1e7792ba113d4efa9f05a95af2fcd9312dd`
+- ✅ `factory_bg` → Art/Scenes/factory_bg.jpg 1024×1536
+
+**obj_shape_circle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 78,474 bytes, sha256 `ba36691be8358ff28bb56af275c434de9b632c53a35e65dd983887ae23cb3a80`
+- ✅ `obj_shape_circle` → Art/Objects/obj_shape_circle.png 891×891 RGBA (subject fills 77% of its box)
+
+**obj_shape_heart.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,508 bytes, sha256 `00803e7fa49da85c304b8236cb73713e6c682d8a22fa1bbf372d27c405803e6c`
+- ✅ `obj_shape_heart` → Art/Objects/obj_shape_heart.png 900×830 RGBA (subject fills 62% of its box)
+
+**obj_shape_rectangle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 32,133 bytes, sha256 `8b18d200432ecf16abcca624a1d347007aee4b59c7f704de83a8c1faf3a02037`
+- ✅ `obj_shape_rectangle` → Art/Objects/obj_shape_rectangle.png 891×539 RGBA (subject fills 96% of its box)
+
+**obj_shape_square.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,705 bytes, sha256 `d8d81adcaf3bc14e1a35db7a258c4a57eef3b27cd8a28796a327a7291076a8ca`
+- ✅ `obj_shape_square` → Art/Objects/obj_shape_square.png 891×891 RGBA (subject fills 97% of its box)
+
+**obj_shape_star.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 80,423 bytes, sha256 `8adc4d2125f07f3a0e779e1fa4f01a85ba6bf7180e9c7e69817737b6ba37e2b8`
+- ✅ `obj_shape_star` → Art/Objects/obj_shape_star.png 847×807 RGBA (subject fills 42% of its box)
+
+**obj_shape_triangle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,600 bytes, sha256 `b862e428f6ddab42b9b4b22a4682e419d34a2b1b4842dfd1f38012cd8dfe5c99`
+- ✅ `obj_shape_triangle` → Art/Objects/obj_shape_triangle.png 891×777 RGBA (subject fills 49% of its box)
+
+- ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_giraffe` second picture (sha256 9d8c0001d5d488d6…, 1254×1254), ChatGPT-generated and attached by the owner, hash verified, subject recognisable (spots, two horns), passed `--inspect` and every cut-out check unchanged (cut-out 754×900). Pending approval, developer-only.
+- ❌ **Rejected, owner-supplied** (2026-12-05): `obj_kangaroo` second picture (sha256 e5db0a5539c52373…). Hash verified and `--inspect` passed, but it was rejected on identity before intake: round ears and a round bear-like face. Kept only in `art/review/rejected/`. New brief in `art/specs/character-gaps.md`.
+- ℹ️ **Artwork batch 9** (2026-12-05): all eight pictures of `shapeFactory` (`cover_shapeFactory`, `factory_bg`, six `obj_shape_*`) were **drawn locally** by `scripts/compose_art_batch9.py`. Pending approval, developer-only. `art/review/batch9/PROVENANCE.md`.

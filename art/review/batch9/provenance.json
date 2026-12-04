@@ -1,0 +1,71 @@
+{
+ "batch": "batch9",
+ "script": "scripts/compose_art_batch9.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_shapeFactory": {
+   "game": "shapeFactory",
+   "source_sha256": "4f5e39c988f5c2c2eea626572449a2a08294cb88519558ebac3f6125977b6c01",
+   "bundled": "PoopMachine/Art/Covers/cover_shapeFactory.jpg",
+   "bundled_sha256": "2aca26e6c86fb2d493d53b5a456bf8c726085b60d5a3fe8719a43d37d5979397",
+   "bundled_bytes": 54338,
+   "made_from": "drawn entirely in the script (two gears, belt, five shapes)"
+  },
+  "factory_bg": {
+   "game": "shapeFactory",
+   "source_sha256": "e4c60c67340180c9484dbb1be6d4a1e7792ba113d4efa9f05a95af2fcd9312dd",
+   "bundled": "PoopMachine/Art/Scenes/factory_bg.jpg",
+   "bundled_sha256": "0a26061f2af4fe439ebeb2756f9a38cc0b106fef14073993c37b67c4ab07a191",
+   "bundled_bytes": 23644,
+   "made_from": "drawn entirely in the script (pale wall, two gears, plain floor)"
+  },
+  "obj_shape_circle": {
+   "game": "shapeFactory",
+   "source_sha256": "ba36691be8358ff28bb56af275c434de9b632c53a35e65dd983887ae23cb3a80",
+   "bundled": "PoopMachine/Art/Objects/obj_shape_circle.png",
+   "bundled_sha256": "ea9c85c0f36aa0411e1386339290dde09404f78b64d50824a2244fd9f0bd03ad",
+   "bundled_bytes": 123217,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_shape_square": {
+   "game": "shapeFactory",
+   "source_sha256": "d8d81adcaf3bc14e1a35db7a258c4a57eef3b27cd8a28796a327a7291076a8ca",
+   "bundled": "PoopMachine/Art/Objects/obj_shape_square.png",
+   "bundled_sha256": "c1b2d94f0ae2a29022fba066a3ce126854e6832575138bbc085f3bb105ba6ec6",
+   "bundled_bytes": 43169,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_shape_triangle": {
+   "game": "shapeFactory",
+   "source_sha256": "b862e428f6ddab42b9b4b22a4682e419d34a2b1b4842dfd1f38012cd8dfe5c99",
+   "bundled": "PoopMachine/Art/Objects/obj_shape_triangle.png",
+   "bundled_sha256": "db33bb2d86ef5fc2df3606c2c714746a1a4612bb4a405aaa9ad23b78dd2b99d4",
+   "bundled_bytes": 60807,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_shape_rectangle": {
+   "game": "shapeFactory",
+   "source_sha256": "8b18d200432ecf16abcca624a1d347007aee4b59c7f704de83a8c1faf3a02037",
+   "bundled": "PoopMachine/Art/Objects/obj_shape_rectangle.png",
+   "bundled_sha256": "fbbbedb3481563f1c6bb947df5dda1ccb6cee72597c09c9ff347d957eda8f96e",
+   "bundled_bytes": 31854,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_shape_star": {
+   "game": "shapeFactory",
+   "source_sha256": "8adc4d2125f07f3a0e779e1fa4f01a85ba6bf7180e9c7e69817737b6ba37e2b8",
+   "bundled": "PoopMachine/Art/Objects/obj_shape_star.png",
+   "bundled_sha256": "01dc03c4b036f49045e58b299a644f871f5cf9828f45159d3dea2cf30e0614b8",
+   "bundled_bytes": 85386,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_shape_heart": {
+   "game": "shapeFactory",
+   "source_sha256": "00803e7fa49da85c304b8236cb73713e6c682d8a22fa1bbf372d27c405803e6c",
+   "bundled": "PoopMachine/Art/Objects/obj_shape_heart.png",
+   "bundled_sha256": "37f89652e786029dd033725a02867ec144eb0ba1ce10fccc645ae82f934fdcb0",
+   "bundled_bytes": 121778,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}
