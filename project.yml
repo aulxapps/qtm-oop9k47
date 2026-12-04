@@ -58,3 +58,35 @@ targets:
           - UIInterfaceOrientationLandscapeRight
     scheme:
       shared: true
+      testTargets:
+        - PoopMachineTests
+        - PoopMachineUITests
+  # Test targets run only in the single consolidated native review (docs/FINAL_BUILD.md); `xcodebuild build`
+  # does not compile them, so existing workflows are unchanged.
+  PoopMachineTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: PoopMachineTests
+    dependencies:
+      - target: PoopMachine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.poopmachine.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/PoopMachine.app/PoopMachine
+        BUNDLE_LOADER: $(TEST_HOST)
+        TARGETED_DEVICE_FAMILY: "1,2"
+  PoopMachineUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: PoopMachineUITests
+    dependencies:
+      - target: PoopMachine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.poopmachine.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: PoopMachine
+        TARGETED_DEVICE_FAMILY: "1,2"

@@ -218,7 +218,9 @@ struct GameCoverCard: View {
         }
         .accessibilityElement()
         .accessibilityLabel(entry.title)
+        .accessibilityValue(entry.isUnlocked ? "" : "Locked. A grown-up can unlock it.")
         .accessibilityAddTraits(.isButton)
+        .accessibilityIdentifier("game.\(entry.id)")
     }
 
     private var card: some View {

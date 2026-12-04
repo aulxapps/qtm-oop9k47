@@ -23,6 +23,16 @@ xcodegen generate
 xcodebuild -project PoopMachine.xcodeproj -scheme PoopMachine -destination 'generic/platform=iOS Simulator' build
 ```
 
+### Automated checks (run on every destination below)
+```sh
+# unit (catalogue, pricing, phonics, alphabet rooms, vehicle and anchor data) + UI (libraries, exit-to-own-library,
+# live rotation keeps the game running, controls reachable, VoiceOver home entry points)
+xcodebuild test -project PoopMachine.xcodeproj -scheme PoopMachine \
+  -destination 'platform=iOS Simulator,name=iPhone 17 Pro' -resultBundlePath shots/iphone.xcresult
+# repeat with: iPhone SE (3rd generation) · iPhone 17 Pro Max · iPad Pro 13-inch · iPad mini · iPhone Duo (Device Hub)
+```
+Screenshots are attached to each `.xcresult` and saved with `keepAlways`.
+
 ## 2. Consolidated native review (single pass, the only review given to Prabhdeep)
 Run with the release catalogue (no `-devGames`). Then repeat once with `-devGames YES` for internal checks only.
 

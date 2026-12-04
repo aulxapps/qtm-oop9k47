@@ -1,0 +1,103 @@
+import XCTest
+@testable import PoopMachine
+
+/// Fast checks for the final consolidated review (run with `xcodebuild test`). No network, no purchases.
+final class CatalogAndAssetTests: XCTestCase {
+
+    // MARK: Catalogue
+
+    func testEveryClassicGameLivesInExactlyOneWorld() {
+        let placed = GameCatalog.all.compactMap { e -> GameTemplate? in if case .classic(let t) = e.kind { return t }; return nil }
+        XCTAssertEqual(Set(placed).count, placed.count, "a classic game appears twice")
+        XCTAssertEqual(Set(placed), Set(GameTemplate.playable), "a classic game is missing from the libraries")
+    }
+
+    func testIdsAreUniqueAndPlannedTitlesDoNotRepeat() {
+        let ids = GameCatalog.all.map(\.id)
+        XCTAssertEqual(Set(ids).count, ids.count)
+        XCTAssertTrue(Set(GameCatalog.plannedLearn).isDisjoint(with: GameCatalog.plannedFun))
+        XCTAssertEqual(Set(GameCatalog.plannedLearn).count, GameCatalog.plannedLearn.count)
+        XCTAssertEqual(Set(GameCatalog.plannedFun).count, GameCatalog.plannedFun.count)
+    }
+
+    func testPricingFreeGamesUnchanged() {
+        let free = Set(GameCatalog.all.filter(\.isFree).map(\.id))
+        XCTAssertEqual(free, ["bubblePop", "abc", "flush"])
+        for id in free { XCTAssertNil(GameCatalog.replacedBy[id], "free game \(id) must never be replaced") }
+    }
+
+    func testReplacementsPointAtRealPremiumGamesInTheSameWorld() {
+        for (old, new) in GameCatalog.replacedBy {
+            guard let o = GameCatalog.entry(id: old), let n = GameCatalog.entry(id: new) else { return XCTFail("\(old)→\(new)") }
+            XCTAssertEqual(o.world, n.world)
+            if case .premium = n.kind {} else { XCTFail("\(new) is not premium") }
+        }
+    }
+
+    func testUnfinishedPremiumGamesAreHiddenFromChildren() {
+        for e in GameCatalog.all {
+            guard case .premium = e.kind else { continue }
+            if e.inDevelopment || !AssetManifest.isComplete(e.id) {
+                XCTAssertFalse(GameCatalog.isChildVisible(e), "\(e.id) would be shown with unfinished art")
+            }
+        }
+        // An original game stays visible while its replacement is not ready.
+        for (old, new) in GameCatalog.replacedBy {
+            if let n = GameCatalog.entry(id: new), !GameCatalog.isChildVisible(n), let o = GameCatalog.entry(id: old) {
+                XCTAssertTrue(GameCatalog.isChildVisible(o), "\(old) disappeared before \(new) was ready")
+            }
+        }
+    }
+
+    func testEveryPremiumGameHasAManifestEntry() {
+        for e in GameCatalog.all { if case .premium = e.kind { XCTAssertNotNil(AssetManifest.required[e.id], e.id) } }
+    }
+
+    // MARK: Phonics (Australian English, no added "uh")
+
+    func testLetterSoundsCoverAlphabetWithoutSchwa() {
+        XCTAssertEqual(Phonics.ipa.count, 26)
+        for (letter, ipa) in Phonics.ipa {
+            XCTAssertFalse(ipa.contains("ə"), "\(letter) has an added schwa")
+            XCTAssertFalse(ipa.isEmpty)
+        }
+    }
+
+    func testAlphabetRoomsAreCompleteAndWordsStartWithTheirLetter() {
+        let rooms = AlphabetVillageScene.letters
+        XCTAssertEqual(rooms.map { String($0.letter) }.joined(), "abcdefghijklmnopqrstuvwxyz")
+        for r in rooms {
+            XCTAssertGreaterThanOrEqual(r.things.count, 2, "room \(r.letter) is too empty to explore")
+            for t in r.things {
+                // X uses its real /ks/ sound, which toddlers meet at the END of words (fox, box, T-rex).
+                if r.letter == "x" { XCTAssertTrue(t.word.lowercased().contains("x"), t.word) }
+                else { XCTAssertEqual(t.word.lowercased().first, r.letter, "\(t.word) in room \(r.letter)") }
+            }
+        }
+    }
+
+    // MARK: Bundled art data
+
+    func testLayeredVehiclesAreConsistent() throws {
+        var n = 0
+        while let p = Bundle.main.path(forResource: "vehicle_\(n)", ofType: "json") {
+            let m = try JSONDecoder().decode(CarWashScene.VehicleMeta.self, from: Data(contentsOf: URL(fileURLWithPath: p)))
+            XCTAssertEqual(m.wheels.count, 2, "vehicle_\(n)")
+            for w in m.wheels {
+                XCTAssertTrue((0...m.size[0]).contains(w.x) && (0...m.size[1]).contains(w.y), "vehicle_\(n) wheel outside body")
+                XCTAssertEqual(w.y + w.r, m.ground_y, accuracy: w.r * 0.1, "vehicle_\(n) wheel not on the ground line")
+            }
+            for part in ["body", "wheel", "paint"] { XCTAssertTrue(ArtLoader.exists("vehicle_\(n)_\(part)"), "vehicle_\(n)_\(part)") }
+            n += 1
+        }
+    }
+
+    func testObjectAnchorsAreInsideTheirArt() throws {
+        guard let p = Bundle.main.path(forResource: "object_anchors", ofType: "json") else { return }
+        let any = try JSONSerialization.jsonObject(with: Data(contentsOf: URL(fileURLWithPath: p))) as? [String: [String: Any]] ?? [:]
+        for (word, a) in any {
+            XCTAssertTrue(ArtLoader.exists("obj_\(word)"), "anchor for missing art obj_\(word)")
+            if let m = a["mouth"] as? [Double] { XCTAssertTrue(m.count == 2 && m.allSatisfy { (0...1).contains($0) }, word) }
+        }
+    }
+}

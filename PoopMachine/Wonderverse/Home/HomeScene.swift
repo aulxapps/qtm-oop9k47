@@ -428,5 +428,21 @@ struct HomeView: View {
                 scene.onEnterWorld = { w in AppNav.shared.open(w) }
             }
             .accessibilityLabel("Poop Machine home. Tap LEARN or FUN.")
+            .accessibilityIdentifier("home")
+            // The doors are drawn in SpriteKit, so VoiceOver gets explicit LEARN and FUN buttons.
+            .overlay(alignment: .bottom) {
+                HStack(spacing: 40) {
+                    ForEach(World.allCases) { w in
+                        Color.clear.frame(width: 44, height: 44)
+                            .accessibilityElement()
+                            .accessibilityLabel("\(w.title). \(w.subtitle)")
+                            .accessibilityAddTraits(.isButton)
+                            .accessibilityIdentifier("home.\(w.rawValue)")
+                            .accessibilityAction { AppNav.shared.open(w) }
+                    }
+                }
+                .allowsHitTesting(false)          // touch still goes to the artwork
+                .padding(.bottom, 120)
+            }
     }
 }

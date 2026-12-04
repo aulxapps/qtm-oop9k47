@@ -65,6 +65,8 @@ struct BackToLibraryButton: View {
         }
         .accessibilityLabel("Back to \(world.title)")
         .accessibilityHint("Press and hold.")
+        .accessibilityIdentifier("back")
+        .accessibilityAction { AppNav.shared.exitGame() }     // VoiceOver double-tap goes back directly
     }
 }
 
