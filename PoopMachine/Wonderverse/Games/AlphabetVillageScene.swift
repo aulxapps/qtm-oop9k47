@@ -225,8 +225,17 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         r.addChild(dim)
         let panelRect = CGRect(x: -W / 2 + 14, y: -H / 2 + 120, width: W - 28, height: H - 260)
         if let art = ArtLoader.texture("village_interior_\(h.index % 6)") ?? ArtLoader.texture("village_interior") {
-            let bg = SKSpriteNode(texture: art); bg.size = panelRect.size; bg.position = CGPoint(x: panelRect.midX, y: panelRect.midY)
-            r.addChild(bg)
+            // Aspect-fill (no stretching), cropped to the rounded room panel; floor kept at the bottom.
+            let k = max(panelRect.width / art.size().width, panelRect.height / art.size().height)
+            let bg = SKSpriteNode(texture: art)
+            bg.size = CGSize(width: art.size().width * k, height: art.size().height * k)
+            bg.anchorPoint = CGPoint(x: 0.5, y: 0)
+            bg.position = CGPoint(x: panelRect.midX, y: panelRect.minY)
+            let crop = SKCropNode()
+            let mask = SKShapeNode(rect: panelRect, cornerRadius: 40); mask.fillColor = .white; mask.strokeColor = .clear
+            crop.maskNode = mask
+            crop.addChild(bg)
+            r.addChild(crop)
         } else {
             let panel = SKShapeNode(rect: panelRect, cornerRadius: 40)
             panel.fillColor = Self.houseColors[h.index % 6]; panel.strokeColor = .white; panel.lineWidth = 10
