@@ -82,3 +82,161 @@
 
 **rainbow_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 58,574 bytes, sha256 `c30f85804fd9b8c72f9a6374dd8ba4210da4002c822b4f98b4b881a82100a93f`
 - ✅ `rainbow_bg` → Art/Scenes/rainbow_bg.jpg 1024×1536
+
+**airport_belt.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,487 bytes, sha256 `be2006060aa161815d1da7e63409035bd82ca1f3f98eaf7996ee30b78eae8ec4`
+- ✅ `airport_belt` → Art/Sprites/airport_belt.png 855×696 RGBA (subject fills 50% of its box)
+
+**airport_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 41,718 bytes, sha256 `2b0ff1bad46f6a7cd03f3f961550c090c74532f24d6a1b558075125d33c689d6`
+- ✅ `airport_bg` → Art/Scenes/airport_bg.jpg 1024×1536
+
+**airport_gate.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,200 bytes, sha256 `956507a1884904864e8ca3aaaaead409a10c8e86e8e5a31cbf0c01c707639f44`
+- ✅ `airport_gate` → Art/Sprites/airport_gate.png 900×714 RGBA (subject fills 63% of its box)
+
+**airport_go.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 275,588 bytes, sha256 `8e281aefc40f227e97b6af517fac86fe7c1d6acfad2515ec890cb262405ffa07`
+- ✅ `airport_go` → Art/Sprites/airport_go.png 622×504 RGBA (subject fills 52% of its box)
+
+**airport_landing.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 272,069 bytes, sha256 `fa9fe26a65b72c62a65f031d7d963e7fc16a8b9d4473843fb9569f4d78aeece5`
+- ✅ `airport_landing` → Art/Sprites/airport_landing.png 795×645 RGBA (subject fills 39% of its box)
+
+**airport_runway.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 192,184 bytes, sha256 `0cd82db94c0f5517a4ee581d01f1db0c50037e90eaf781dfb62af8d60f62a2dc`
+- ✅ `airport_runway` → Art/Sprites/airport_runway.png 900×744 RGBA (subject fills 45% of its box)
+
+**airport_wave.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 106,054 bytes, sha256 `5a7fc23088a478eaf2e283cf66ff5a3c9619de1c3a9bafe6480c327b645618b7`
+- ✅ `airport_wave` → Art/Sprites/airport_wave.png 555×723 RGBA (subject fills 52% of its box)
+
+**cover_aroundTheWorld.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 416,846 bytes, sha256 `4e39b1d1c85ad6fe739abff92e561164cd078f482d484c25194fcf58800f9a07`
+- ✅ `cover_aroundTheWorld` → Art/Covers/cover_aroundTheWorld.jpg 1024×1024
+
+**cover_miniatureAirport.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 337,381 bytes, sha256 `d0dc7e82be4fb2f93b9f9ee3cc3c6799dec86a9ae13d9ab8756f9c3794848991`
+- ✅ `cover_miniatureAirport` → Art/Covers/cover_miniatureAirport.jpg 1024×1024
+
+**obj_backpack.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 69,486 bytes, sha256 `45de39ffec7f2ba37eb359a817abf353e52ce08870a39a743fad3ae654f71440`
+- ✅ `obj_backpack` → Art/Objects/obj_backpack.png 535×781 RGBA (subject fills 78% of its box)
+
+**obj_panda.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 435,259 bytes, sha256 `05ad1fc6dbfdb542a65b45c80b15bd8aa8dc0294e1ee9023bf5ca68b77fdadd2`
+- ✅ `obj_panda` → Art/Objects/obj_panda.png 548×805 RGBA (subject fills 76% of its box)
+
+**obj_suitcase.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,074 bytes, sha256 `83ca86166364df81d0baa241ad1b6c9ec202ef311fca270b65fef13694aecaaf`
+- ✅ `obj_suitcase` → Art/Objects/obj_suitcase.png 566×900 RGBA (subject fills 81% of its box)
+
+**obj_ticket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,412 bytes, sha256 `45f0c95333d8a9bd99261d07823a0af35571723bb1c1b8a8409fdc3bca24aaed`
+- ✅ `obj_ticket` → Art/Objects/obj_ticket.png 768×467 RGBA (subject fills 73% of its box)
+
+**world_arctic.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 91,088 bytes, sha256 `c459ac2aedaab8f5e31807d804f5cf4798077bf3e58377186849c3d0bb1977d7`
+- ✅ `world_arctic` → Art/Sprites/world_arctic.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_bamboo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 114,721 bytes, sha256 `3ac32bf92a3d08cc72e83c42ca7f2546d85133461b0bd72dee651114aa50fbee`
+- ✅ `world_bamboo` → Art/Sprites/world_bamboo.png 900×900 RGBA (subject fills 81% of its box)
+
+**world_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 137,539 bytes, sha256 `ea8e5572ec8dd2d3a28f9e92674c22bef5bd0c5281baa2756fad299ff8172ffe`
+- ✅ `world_bg` → Art/Scenes/world_bg.jpg 1024×1536
+
+**world_desert.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 108,400 bytes, sha256 `b1f8d8e9f5f62c073efa1eeae3961f38a5a3240af16441e90c2c7d2464917848`
+- ✅ `world_desert` → Art/Sprites/world_desert.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_jungle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 259,945 bytes, sha256 `bc662d2f74dafb1c72e8c6080fb66d7ac60f563a911f472c3b8ed14a90c1e5db`
+- ✅ `world_jungle` → Art/Sprites/world_jungle.png 900×900 RGBA (subject fills 92% of its box)
+
+**world_ocean.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 205,505 bytes, sha256 `73f4a8f2ae5bee0e41b1b9978ec8841bc1fbf8de629367bf48c964476b133002`
+- ✅ `world_ocean` → Art/Sprites/world_ocean.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_outback.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,602 bytes, sha256 `d4fad92e800203da6e90328102368c5e04de6216a9ecad413d5f512fe39c94be`
+- ✅ `world_outback` → Art/Sprites/world_outback.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_reef.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 215,565 bytes, sha256 `56d6e5f2de1139f8910d8ad31df795e4386ab96ad316f56bebb3c79091818cb9`
+- ✅ `world_reef` → Art/Sprites/world_reef.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_river.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 109,458 bytes, sha256 `ada507afd6bc28e885d38e4b612a8f11cdfacd0d93821edf220d45943951537a`
+- ✅ `world_river` → Art/Sprites/world_river.png 900×900 RGBA (subject fills 91% of its box)
+
+**world_savanna.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 162,251 bytes, sha256 `70db36f89da1d40149242de7e1df25bbcdc96477906642b017429ecf38ac9bc6`
+- ✅ `world_savanna` → Art/Sprites/world_savanna.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_snow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,762 bytes, sha256 `544577b306e93e0f9c2d8235af8f1df5ae79af0c73dd46f22b4431457913d231`
+- ✅ `world_snow` → Art/Sprites/world_snow.png 900×900 RGBA (subject fills 97% of its box)
+
+**airport_belt.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,487 bytes, sha256 `be2006060aa161815d1da7e63409035bd82ca1f3f98eaf7996ee30b78eae8ec4`
+- ✅ `airport_belt` → Art/Sprites/airport_belt.png 855×696 RGBA (subject fills 50% of its box)
+
+**airport_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 42,353 bytes, sha256 `f3e30bfea992a63c895d9a51de8eac31924c487d3dbca76d031e9701ac569640`
+- ✅ `airport_bg` → Art/Scenes/airport_bg.jpg 1024×1536
+
+**airport_gate.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,200 bytes, sha256 `956507a1884904864e8ca3aaaaead409a10c8e86e8e5a31cbf0c01c707639f44`
+- ✅ `airport_gate` → Art/Sprites/airport_gate.png 900×714 RGBA (subject fills 63% of its box)
+
+**airport_go.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 275,588 bytes, sha256 `8e281aefc40f227e97b6af517fac86fe7c1d6acfad2515ec890cb262405ffa07`
+- ✅ `airport_go` → Art/Sprites/airport_go.png 622×504 RGBA (subject fills 52% of its box)
+
+**airport_landing.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 272,069 bytes, sha256 `fa9fe26a65b72c62a65f031d7d963e7fc16a8b9d4473843fb9569f4d78aeece5`
+- ✅ `airport_landing` → Art/Sprites/airport_landing.png 795×645 RGBA (subject fills 39% of its box)
+
+**airport_runway.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 192,184 bytes, sha256 `0cd82db94c0f5517a4ee581d01f1db0c50037e90eaf781dfb62af8d60f62a2dc`
+- ✅ `airport_runway` → Art/Sprites/airport_runway.png 900×744 RGBA (subject fills 45% of its box)
+
+**airport_wave.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 106,054 bytes, sha256 `5a7fc23088a478eaf2e283cf66ff5a3c9619de1c3a9bafe6480c327b645618b7`
+- ✅ `airport_wave` → Art/Sprites/airport_wave.png 555×723 RGBA (subject fills 52% of its box)
+
+**cover_aroundTheWorld.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 426,379 bytes, sha256 `b153253f88b552b88e35389ddc4d0c21e0a7fdeceaadeac754390427aeb4929b`
+- ✅ `cover_aroundTheWorld` → Art/Covers/cover_aroundTheWorld.jpg 1024×1024
+
+**cover_miniatureAirport.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 337,652 bytes, sha256 `eeda1e90eb99e55d255039368f9b080325464756b7a00b536e65e1f01431b0fc`
+- ✅ `cover_miniatureAirport` → Art/Covers/cover_miniatureAirport.jpg 1024×1024
+
+**obj_backpack.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 69,486 bytes, sha256 `45de39ffec7f2ba37eb359a817abf353e52ce08870a39a743fad3ae654f71440`
+- ✅ `obj_backpack` → Art/Objects/obj_backpack.png 535×781 RGBA (subject fills 78% of its box)
+
+**obj_panda.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 435,259 bytes, sha256 `05ad1fc6dbfdb542a65b45c80b15bd8aa8dc0294e1ee9023bf5ca68b77fdadd2`
+- ✅ `obj_panda` → Art/Objects/obj_panda.png 548×805 RGBA (subject fills 76% of its box)
+
+**obj_suitcase.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,600 bytes, sha256 `8e03c0c287da179608841845ec56fdb79a3be62e75e38953a8f956221ecdd98a`
+- ✅ `obj_suitcase` → Art/Objects/obj_suitcase.png 551×875 RGBA (subject fills 81% of its box)
+
+**obj_ticket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,412 bytes, sha256 `45f0c95333d8a9bd99261d07823a0af35571723bb1c1b8a8409fdc3bca24aaed`
+- ✅ `obj_ticket` → Art/Objects/obj_ticket.png 768×467 RGBA (subject fills 73% of its box)
+
+**world_arctic.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 91,088 bytes, sha256 `c459ac2aedaab8f5e31807d804f5cf4798077bf3e58377186849c3d0bb1977d7`
+- ✅ `world_arctic` → Art/Sprites/world_arctic.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_bamboo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 117,204 bytes, sha256 `c1759f4b9f0bb61a2e4593b2b1347678a87572cfe70e182a20dbb2c96b4e939f`
+- ✅ `world_bamboo` → Art/Sprites/world_bamboo.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 137,870 bytes, sha256 `11ecc82c19453162ce614acda83ae33aef741aad44c1c25296461cd78007ae9f`
+- ✅ `world_bg` → Art/Scenes/world_bg.jpg 1024×1536
+
+**world_desert.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 109,591 bytes, sha256 `2cb9835ae93e4d447f76c8aab0588f89e8f57502a8e5063e366615d8feadf1ec`
+- ✅ `world_desert` → Art/Sprites/world_desert.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_jungle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 269,874 bytes, sha256 `5656718e9d30989051bb35644a89b9bd534be6f2e973849d8096a384ce4f08ed`
+- ✅ `world_jungle` → Art/Sprites/world_jungle.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_ocean.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 205,505 bytes, sha256 `73f4a8f2ae5bee0e41b1b9978ec8841bc1fbf8de629367bf48c964476b133002`
+- ✅ `world_ocean` → Art/Sprites/world_ocean.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_outback.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,374 bytes, sha256 `33864eaeeabd2e990f568b6a24cc660ac8386e35efca2d86358ec1774c32bdfb`
+- ✅ `world_outback` → Art/Sprites/world_outback.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_reef.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 215,565 bytes, sha256 `56d6e5f2de1139f8910d8ad31df795e4386ab96ad316f56bebb3c79091818cb9`
+- ✅ `world_reef` → Art/Sprites/world_reef.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_river.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 110,122 bytes, sha256 `b57a8fb7432501ea3f83249395505549c786ec3e5e6a9e9a6633c08274a6399e`
+- ✅ `world_river` → Art/Sprites/world_river.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_savanna.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 163,282 bytes, sha256 `7cabe23321784df97b00606d403108f456765edc23c77ec2bdf77dea7621647c`
+- ✅ `world_savanna` → Art/Sprites/world_savanna.png 900×900 RGBA (subject fills 97% of its box)
+
+**world_snow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,762 bytes, sha256 `544577b306e93e0f9c2d8235af8f1df5ae79af0c73dd46f22b4431457913d231`
+- ✅ `world_snow` → Art/Sprites/world_snow.png 900×900 RGBA (subject fills 97% of its box)
+
+**airport_go.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 270,472 bytes, sha256 `f73e92f44753b489e35f379c30d838a73751a4f5f73ed40780d69e48e70331d5`
+- ✅ `airport_go` → Art/Sprites/airport_go.png 622×504 RGBA (subject fills 52% of its box)
+
+**airport_landing.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 267,743 bytes, sha256 `cd01cbcf8ad2a4a5d85301df7aad75d4e3866dfbdbd7325e81d83d8853148977`
+- ✅ `airport_landing` → Art/Sprites/airport_landing.png 795×645 RGBA (subject fills 39% of its box)
+
+**airport_wave.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 85,076 bytes, sha256 `215327a8243ed20ddbfeae501889db51c73fbd2bbea3d60d0eb7d0bc0b7a9234`
+- ✅ `airport_wave` → Art/Sprites/airport_wave.png 491×723 RGBA (subject fills 58% of its box)
+
+**airport_landing.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 263,940 bytes, sha256 `ee079fa63fe70f0a96817af507e1804dc90cb7db4818a53fb14eddb90200d355`
+- ✅ `airport_landing` → Art/Sprites/airport_landing.png 630×486 RGBA (subject fills 53% of its box)
+
+- ℹ️ **Artwork batch 2** (2026-12-05): 24 files for `aroundTheWorld` and `miniatureAirport` (covers, `world_bg`, ten `world_*` place pictures, `obj_panda` from the approved Panda pose, `airport_bg`, `airport_gate`, `airport_runway`, four `airport_*` button pictures, `obj_suitcase`, `obj_backpack`, `obj_ticket`) were **drawn locally** by `scripts/compose_art_batch2.py`. **Not owner-approved**: listed under `pendingApproval`, games stay developer-only. Several were re-processed while greens too close to the mint key and loose decorative pieces were being removed (the pipeline cuts those out). Hashes, layers and how to reverse: `art/review/batch2/PROVENANCE.md`.

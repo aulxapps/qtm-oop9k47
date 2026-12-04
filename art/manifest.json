@@ -4288,6 +4288,21 @@
      "obj_turtle",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_aroundTheWorld",
+    "world_bg",
+    "world_snow",
+    "world_desert",
+    "world_jungle",
+    "world_ocean",
+    "world_savanna",
+    "world_bamboo",
+    "world_river",
+    "world_outback",
+    "world_arctic",
+    "world_reef",
+    "obj_panda"
    ]
   },
   "littleBakery": {
@@ -5071,6 +5086,19 @@
      "obj_aeroplane",
      "object"
     ]
+   ],
+   "pendingApproval": [
+    "cover_miniatureAirport",
+    "airport_bg",
+    "airport_gate",
+    "airport_runway",
+    "airport_belt",
+    "airport_go",
+    "airport_landing",
+    "airport_wave",
+    "obj_suitcase",
+    "obj_backpack",
+    "obj_ticket"
    ]
   },
   "interactiveDollhouse": {

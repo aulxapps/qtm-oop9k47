@@ -20,3 +20,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_penguin.png`, `obj_camel.png`, `obj_monkey.png`, `obj_whale.png`, `obj_giraffe.png`, `obj_panda.png`, `obj_alligator.png`, `obj_kangaroo.png`, `obj_polarbear.png`, `obj_turtle.png` | 1024×1024 on mint | Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame. |
 
 Cards, buttons, progress dots and the hint glow are drawn by the app.
+
+**Batch 2 candidates (5 Dec 2026):** cover, `world_bg`, all ten `world_*` places and `obj_panda` (the approved Panda pose) are bundled as locally drawn candidates awaiting approval (`art/review/batch2/`). The cover uses the approved Panda, alligator and aeroplane in place of the briefed penguin, kangaroo and giraffe. **Still missing (not drawn: animals need the painted toy style):** `obj_penguin`, `obj_camel`, `obj_monkey`, `obj_whale`, `obj_giraffe`, `obj_kangaroo`, `obj_polarbear`, `obj_turtle`.

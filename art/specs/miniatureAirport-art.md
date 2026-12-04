@@ -16,3 +16,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 | `obj_suitcase.png`, `obj_backpack.png`, `obj_teddy.png`, `obj_bunny.png`, `obj_duck.png`, `obj_ticket.png` | 1024×1024 on mint | Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words). |
 
 The first plan uses the approved `obj_aeroplane` as its main picture. Tray, big button and progress dots are drawn by the app.
+
+**Batch 2 candidates (5 Dec 2026):** cover, `airport_bg`, `airport_gate`, `airport_runway`, the four button pictures, `obj_suitcase`, `obj_backpack` and `obj_ticket` are bundled as locally drawn candidates awaiting approval (`art/review/batch2/`). **Still missing (not drawn: characters need the painted toy style):** `obj_teddy`, `obj_bunny`, `obj_duck` (shared with several other games).

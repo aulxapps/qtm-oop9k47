@@ -1,0 +1,199 @@
+{
+ "batch": "batch2",
+ "script": "scripts/compose_art_batch2.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_aroundTheWorld": {
+   "game": "aroundTheWorld",
+   "source_sha256": "b153253f88b552b88e35389ddc4d0c21e0a7fdeceaadeac754390427aeb4929b",
+   "bundled": "PoopMachine/Art/Covers/cover_aroundTheWorld.jpg",
+   "bundled_sha256": "50b9e91a4d8d01f69ed3f655637ddd6efe29baa5b922250e8c09eb18cb4f004c",
+   "bundled_bytes": 94282,
+   "made_from": "globe and meadow drawn in the script; approved `panda_wave`, `obj_alligator`, `obj_aeroplane`. The brief asks for a penguin, kangaroo and giraffe: not available yet, so approved characters stand in"
+  },
+  "world_bg": {
+   "game": "aroundTheWorld",
+   "source_sha256": "11ecc82c19453162ce614acda83ae33aef741aad44c1c25296461cd78007ae9f",
+   "bundled": "PoopMachine/Art/Scenes/world_bg.jpg",
+   "bundled_sha256": "5e674d2f1d7c0cef888e6d76d5d3673d9d6322355e89e3626fb9633922985645",
+   "bundled_bytes": 71751,
+   "made_from": "drawn entirely in the script (wall map of abstract land shapes, round frame, suitcase-pattern floor)"
+  },
+  "world_snow": {
+   "game": "aroundTheWorld",
+   "source_sha256": "544577b306e93e0f9c2d8235af8f1df5ae79af0c73dd46f22b4431457913d231",
+   "bundled": "PoopMachine/Art/Sprites/world_snow.png",
+   "bundled_sha256": "9f39d2d0b14f31c312f0caf4cc36d1b424a35ff5e64ccbe0cabb119a2cbddfb5",
+   "bundled_bytes": 105237,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_desert": {
+   "game": "aroundTheWorld",
+   "source_sha256": "2cb9835ae93e4d447f76c8aab0588f89e8f57502a8e5063e366615d8feadf1ec",
+   "bundled": "PoopMachine/Art/Sprites/world_desert.png",
+   "bundled_sha256": "6a558dd2bd7fb70a9152465f70a8261bb43f914c98a43128e6d5a18592022ccd",
+   "bundled_bytes": 128655,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_jungle": {
+   "game": "aroundTheWorld",
+   "source_sha256": "5656718e9d30989051bb35644a89b9bd534be6f2e973849d8096a384ce4f08ed",
+   "bundled": "PoopMachine/Art/Sprites/world_jungle.png",
+   "bundled_sha256": "1048b7741c50cd5edac8fde1eb21a9a3fe5372786c85ce2539588200e9079834",
+   "bundled_bytes": 316766,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_ocean": {
+   "game": "aroundTheWorld",
+   "source_sha256": "73f4a8f2ae5bee0e41b1b9978ec8841bc1fbf8de629367bf48c964476b133002",
+   "bundled": "PoopMachine/Art/Sprites/world_ocean.png",
+   "bundled_sha256": "18dcd3d1f3b42a147de1e37f2111253134c7c31f03b10c621d1bd0959c732e1d",
+   "bundled_bytes": 241991,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_savanna": {
+   "game": "aroundTheWorld",
+   "source_sha256": "7cabe23321784df97b00606d403108f456765edc23c77ec2bdf77dea7621647c",
+   "bundled": "PoopMachine/Art/Sprites/world_savanna.png",
+   "bundled_sha256": "f8cf4125c68ddb6008ecfcb3971c24375fc5606fa38e586548cb90efc5f9cfd4",
+   "bundled_bytes": 193072,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_bamboo": {
+   "game": "aroundTheWorld",
+   "source_sha256": "c1759f4b9f0bb61a2e4593b2b1347678a87572cfe70e182a20dbb2c96b4e939f",
+   "bundled": "PoopMachine/Art/Sprites/world_bamboo.png",
+   "bundled_sha256": "3779751ef986596981c1a2c2e9e7e15a70e2f60674718d3397986114fcf92fc3",
+   "bundled_bytes": 154549,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_river": {
+   "game": "aroundTheWorld",
+   "source_sha256": "b57a8fb7432501ea3f83249395505549c786ec3e5e6a9e9a6633c08274a6399e",
+   "bundled": "PoopMachine/Art/Sprites/world_river.png",
+   "bundled_sha256": "a6e8607405bec6fe4a0218934fc6deb52d4233455690fc5799c992e4da293661",
+   "bundled_bytes": 142828,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_outback": {
+   "game": "aroundTheWorld",
+   "source_sha256": "33864eaeeabd2e990f568b6a24cc660ac8386e35efca2d86358ec1774c32bdfb",
+   "bundled": "PoopMachine/Art/Sprites/world_outback.png",
+   "bundled_sha256": "b855ca8ece668641d674bcc9cdbb1e5218033cba77798fd650a403a69a458eec",
+   "bundled_bytes": 142933,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_arctic": {
+   "game": "aroundTheWorld",
+   "source_sha256": "c459ac2aedaab8f5e31807d804f5cf4798077bf3e58377186849c3d0bb1977d7",
+   "bundled": "PoopMachine/Art/Sprites/world_arctic.png",
+   "bundled_sha256": "5e76fd856c1914668c4700cc88080d1685df227d14abf63815dc0297c53eac53",
+   "bundled_bytes": 108969,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "world_reef": {
+   "game": "aroundTheWorld",
+   "source_sha256": "56d6e5f2de1139f8910d8ad31df795e4386ab96ad316f56bebb3c79091818cb9",
+   "bundled": "PoopMachine/Art/Sprites/world_reef.png",
+   "bundled_sha256": "bfea16f926e0a0559c14ff4bd0ae710fe08934c2d04a56f639aa742d5c847a93",
+   "bundled_bytes": 260714,
+   "made_from": "drawn entirely in the script as a framed place picture on flat mint"
+  },
+  "obj_panda": {
+   "game": "aroundTheWorld",
+   "source_sha256": "05ad1fc6dbfdb542a65b45c80b15bd8aa8dc0294e1ee9023bf5ca68b77fdadd2",
+   "bundled": "PoopMachine/Art/Objects/obj_panda.png",
+   "bundled_sha256": "1ce0c4e804600423538a1bb689a836b55f432f778d633227d2431d41aa24fb0a",
+   "bundled_bytes": 481319,
+   "made_from": "the approved `panda_front` pose placed on flat mint, unchanged"
+  },
+  "cover_miniatureAirport": {
+   "game": "miniatureAirport",
+   "source_sha256": "eeda1e90eb99e55d255039368f9b080325464756b7a00b536e65e1f01431b0fc",
+   "bundled": "PoopMachine/Art/Covers/cover_miniatureAirport.jpg",
+   "bundled_sha256": "44fab2d328222cd84e619cb31dfd85855df0204633753df425f5398b59890ba2",
+   "bundled_bytes": 84273,
+   "made_from": "airport drawn in the script; the approved `obj_aeroplane`"
+  },
+  "airport_bg": {
+   "game": "miniatureAirport",
+   "source_sha256": "f3e30bfea992a63c895d9a51de8eac31924c487d3dbca76d031e9701ac569640",
+   "bundled": "PoopMachine/Art/Scenes/airport_bg.jpg",
+   "bundled_sha256": "da781f18e600f89e28a3865992618bd312b4d504a44e9ff5813f6e40a32d0527",
+   "bundled_bytes": 29309,
+   "made_from": "drawn entirely in the script"
+  },
+  "airport_gate": {
+   "game": "miniatureAirport",
+   "source_sha256": "956507a1884904864e8ca3aaaaead409a10c8e86e8e5a31cbf0c01c707639f44",
+   "bundled": "PoopMachine/Art/Sprites/airport_gate.png",
+   "bundled_sha256": "b64715f4dde9df8e860ed55470139a5bcf43df04f5b64d5b98815b1fe5a8e16f",
+   "bundled_bytes": 75130,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "airport_runway": {
+   "game": "miniatureAirport",
+   "source_sha256": "0cd82db94c0f5517a4ee581d01f1db0c50037e90eaf781dfb62af8d60f62a2dc",
+   "bundled": "PoopMachine/Art/Sprites/airport_runway.png",
+   "bundled_sha256": "f98be425dfa96d57b97fb400daa7d151d97c734e1fa04b33ad53d5d549eaaefa",
+   "bundled_bytes": 232151,
+   "made_from": "runway drawn in the script; the approved `obj_aeroplane`"
+  },
+  "airport_belt": {
+   "game": "miniatureAirport",
+   "source_sha256": "be2006060aa161815d1da7e63409035bd82ca1f3f98eaf7996ee30b78eae8ec4",
+   "bundled": "PoopMachine/Art/Sprites/airport_belt.png",
+   "bundled_sha256": "a39f5f5017f48fa6b6aaa2fecae05078884c425b6f3b5c6f3345491332941f1e",
+   "bundled_bytes": 53145,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "airport_go": {
+   "game": "miniatureAirport",
+   "source_sha256": "f73e92f44753b489e35f379c30d838a73751a4f5f73ed40780d69e48e70331d5",
+   "bundled": "PoopMachine/Art/Sprites/airport_go.png",
+   "bundled_sha256": "f3dbb95be763588fba7c8bcee4c3eaa94d720f71cb6331454e5e1233fa68e534",
+   "bundled_bytes": 309652,
+   "made_from": "the approved `obj_aeroplane`, tilted up, on flat mint"
+  },
+  "airport_landing": {
+   "game": "miniatureAirport",
+   "source_sha256": "ee079fa63fe70f0a96817af507e1804dc90cb7db4818a53fb14eddb90200d355",
+   "bundled": "PoopMachine/Art/Sprites/airport_landing.png",
+   "bundled_sha256": "7010ea55fb4a650256e99753cf7d2d93da2156ccb9659d11d113f20d2028aa2b",
+   "bundled_bytes": 303580,
+   "made_from": "the approved `obj_aeroplane`, tilted down, on flat mint"
+  },
+  "airport_wave": {
+   "game": "miniatureAirport",
+   "source_sha256": "215327a8243ed20ddbfeae501889db51c73fbd2bbea3d60d0eb7d0bc0b7a9234",
+   "bundled": "PoopMachine/Art/Sprites/airport_wave.png",
+   "bundled_sha256": "b52c5115af2e8decf7aa4dc7bdae90a9365ce578acc5b8ba9f5f1ccd132bb6bc",
+   "bundled_bytes": 92194,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "obj_suitcase": {
+   "game": "miniatureAirport",
+   "source_sha256": "8e03c0c287da179608841845ec56fdb79a3be62e75e38953a8f956221ecdd98a",
+   "bundled": "PoopMachine/Art/Objects/obj_suitcase.png",
+   "bundled_sha256": "30564bb00808452f81af2444180f0473300299a632603719644a1f2d3d0cc62d",
+   "bundled_bytes": 54491,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "obj_backpack": {
+   "game": "miniatureAirport",
+   "source_sha256": "45de39ffec7f2ba37eb359a817abf353e52ce08870a39a743fad3ae654f71440",
+   "bundled": "PoopMachine/Art/Objects/obj_backpack.png",
+   "bundled_sha256": "7ed6be4d9b1036029cc4df107b988960fc0faef0c4946bd30e10d97cb72ec057",
+   "bundled_bytes": 85102,
+   "made_from": "drawn entirely in the script on flat mint"
+  },
+  "obj_ticket": {
+   "game": "miniatureAirport",
+   "source_sha256": "45f0c95333d8a9bd99261d07823a0af35571723bb1c1b8a8409fdc3bca24aaed",
+   "bundled": "PoopMachine/Art/Objects/obj_ticket.png",
+   "bundled_sha256": "65902fd41d6740e3754f404c4e80197a05b7a8853681bb400c05df04c0c044c5",
+   "bundled_bytes": 81711,
+   "made_from": "drawn entirely in the script on flat mint"
+  }
+ }
+}
