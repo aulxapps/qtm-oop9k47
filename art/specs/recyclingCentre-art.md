@@ -17,3 +17,5 @@ The bins carry pictures, never words. The three bin cards change places from rou
 **Batch 3 candidates (5 Dec 2026):** `cover_recyclingCentre` and `recycling_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch3/`). **Still missing:** the three bins `recycling_paper`, `recycling_bottles`, `recycling_food` and the ten things to sort (`obj_newspaper` … `obj_eggshell`); no characters needed.
 
 **Batch 5 candidates (5 Dec 2026):** the three bins added (the food bin's green is a little more yellow than on the cover so it survives the mint cut-out). **Still missing:** the ten things to sort (`obj_newspaper`, `obj_bottle`, `obj_peel`, `obj_box`, `obj_jar`, `obj_core`, `obj_envelope`, `obj_can`, `obj_leaves`, `obj_eggshell`); no characters needed.
+
+**Batch 6 candidates (5 Dec 2026):** the ten things to sort added as locally drawn candidates. File gap: none. Approval gap: all 15 files. The banana peel is the weakest drawing of the set.

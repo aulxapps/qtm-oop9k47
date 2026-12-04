@@ -341,3 +341,42 @@
 - ✅ `recycling_food` → Art/Sprites/recycling_food.png 610×827 RGBA (subject fills 77% of its box)
 
 - ℹ️ **Artwork batch 5** (2026-12-05): `numcon_digger`, `numcon_block`, `weather_sunny/rainy/snowy/windy`, `obj_sunhat`, `obj_umbrella`, `obj_mittens`, `obj_kite`, `recycling_paper/bottles/food` were **drawn locally** by `scripts/compose_art_batch5.py`. **Not owner-approved**: `pendingApproval`, games stay developer-only. Number Construction Site and Little Weather Scientist now have every listed file as a candidate. `art/review/batch5/PROVENANCE.md`.
+
+**obj_penguin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 732,441 bytes, sha256 `8801e96ac65da0901cd1313bae10a2db03efe21c87021636ab6dc7706877ac15`
+- ✅ `obj_penguin` → Art/Objects/obj_penguin.png 833×900 RGBA (subject fills 62% of its box)
+
+**obj_whale.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 628,911 bytes, sha256 `6ad9894b7ef13395e5ac1afc9f4a867f6f8faac231f9074729c1e87b7985e10f`
+- ✅ `obj_whale` → Art/Objects/obj_whale.png 900×576 RGBA (subject fills 66% of its box)
+
+**obj_bottle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 36,503 bytes, sha256 `8989424a80dbaa2dfb6de447e4bc3c0ec617b6f8375c2503f17e068991d51a20`
+- ✅ `obj_bottle` → Art/Objects/obj_bottle.png 331×851 RGBA (subject fills 75% of its box)
+
+**obj_box.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 47,076 bytes, sha256 `230c6ccb6cad5216f4ad8938716f51ce26dd7c3678a9202d6c5435fd3ba9a39f`
+- ✅ `obj_box` → Art/Objects/obj_box.png 780×720 RGBA (subject fills 67% of its box)
+
+**obj_can.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 74,526 bytes, sha256 `20f6e4d26787b5ed12ac0d57b7f6262ad233e602ef8bca1aa7dbb6f3e64e496c`
+- ✅ `obj_can` → Art/Objects/obj_can.png 451×761 RGBA (subject fills 93% of its box)
+
+**obj_core.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,930 bytes, sha256 `ca921a27fe46ad5bf93be797bc1941cd5ffbded90514cda4888461898b953738`
+- ✅ `obj_core` → Art/Objects/obj_core.png 471×781 RGBA (subject fills 57% of its box)
+
+**obj_eggshell.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,596 bytes, sha256 `c9afc31786367825b7a2b01cffa1e448ad49c029db6ad75a49d375ddc078e091`
+- ✅ `obj_eggshell` → Art/Objects/obj_eggshell.png 664×398 RGBA (subject fills 60% of its box)
+
+**obj_envelope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,865 bytes, sha256 `7c4fbc6b4c7b64c998cbdc012d6de74b7558fcc6bfbce76827707007480a3c30`
+- ✅ `obj_envelope` → Art/Objects/obj_envelope.png 774×548 RGBA (subject fills 80% of its box)
+
+**obj_jar.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 39,753 bytes, sha256 `73d8a513d8bdcffe51766c62529775237a6e4cbd2c579fd5dd6966f32ae269dc`
+- ✅ `obj_jar` → Art/Objects/obj_jar.png 511×801 RGBA (subject fills 91% of its box)
+
+**obj_leaves.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,779 bytes, sha256 `41d056dc9d097631fa331cac3d7537285425752104ba8f056a98447f01c70bf1`
+- ✅ `obj_leaves` → Art/Objects/obj_leaves.png 753×566 RGBA (subject fills 57% of its box)
+
+**obj_newspaper.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 93,230 bytes, sha256 `be53c7ae7379fa92ffb5d728a4b29d5b3b3ca862136f1d1f4b7a8018d336e29d`
+- ✅ `obj_newspaper` → Art/Objects/obj_newspaper.png 760×681 RGBA (subject fills 78% of its box)
+
+**obj_peel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 63,090 bytes, sha256 `4595a3293608db4d6952246723d1a434c1a3349ea25acea3b2a472f1b198c4c7`
+- ✅ `obj_peel` → Art/Objects/obj_peel.png 605×605 RGBA (subject fills 44% of its box)
+
+- ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_penguin` (sha256 52cf821169f5466b…) and `obj_whale` (sha256 8f4859c4db5c8fba…), ChatGPT-generated and attached by the owner, hashes verified against his message, passed `scripts/ingest_generated.py --inspect` and the cut-out checks unchanged; originals in `art/review/batch4/source/`. Pending approval, developer-only.
+- ℹ️ **Artwork batch 6** (2026-12-05): the ten things to sort for `recyclingCentre` (`obj_newspaper`, `obj_bottle`, `obj_peel`, `obj_box`, `obj_jar`, `obj_core`, `obj_envelope`, `obj_can`, `obj_leaves`, `obj_eggshell`) were **drawn locally** by `scripts/compose_art_batch6.py`. Pending approval, developer-only. `art/review/batch6/PROVENANCE.md`.

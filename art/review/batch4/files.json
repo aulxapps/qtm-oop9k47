@@ -3,5 +3,7 @@
  "obj_bunny": "themePark",
  "obj_duck": "themePark",
  "obj_camel": "aroundTheWorld",
- "obj_monkey": "aroundTheWorld"
+ "obj_monkey": "aroundTheWorld",
+ "obj_penguin": "aroundTheWorld",
+ "obj_whale": "aroundTheWorld"
 }

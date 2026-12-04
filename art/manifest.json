@@ -3827,7 +3827,17 @@
     "recycling_bg",
     "recycling_paper",
     "recycling_bottles",
-    "recycling_food"
+    "recycling_food",
+    "obj_newspaper",
+    "obj_bottle",
+    "obj_peel",
+    "obj_box",
+    "obj_jar",
+    "obj_core",
+    "obj_envelope",
+    "obj_can",
+    "obj_leaves",
+    "obj_eggshell"
    ]
   },
   "memoryMansion": {
@@ -4329,7 +4339,9 @@
     "world_reef",
     "obj_panda",
     "obj_camel",
-    "obj_monkey"
+    "obj_monkey",
+    "obj_penguin",
+    "obj_whale"
    ]
   },
   "littleBakery": {
