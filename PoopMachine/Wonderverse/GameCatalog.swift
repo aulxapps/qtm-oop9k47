@@ -124,20 +124,27 @@ enum GameCatalog {
         .init(id: "kaleidoscope", title: "Kaleidoscope", spokenName: "Kaleidoscope!", world: .fun, kind: .classic(.kaleidoscope), hero: "🦋"),
     ]
 
-    // MARK: Planned catalogue (63 experiences). Each title is fixed to ONE world now, so the
-    // separation holds as games are built. Planned titles are not shown to children until playable.
+    // MARK: Authoritative catalogue (owner list of 4 Dec 2026): 32 LEARN + 31 FUN = 63 new experiences, each fixed
+    // to ONE world. They are in addition to the original 26 games, which stay until an approved replacement is ready.
+    // Planned titles are never shown to children until playable, approved and asset-complete.
     static let plannedLearn: [String] = [
-        "Magical Alphabet Village", "Number Adventure Island", "Magical Colour Laboratory", "Phonics Express",
-        "Magic Writing Garden", "Shape Engineering Factory", "My First 500 Words", "Living Storybooks",
-        "Little Supermarket", "Pattern Railway", "Big and Small World", "Australian Wildlife Discovery",
-        "Little Weather Scientist", "Discover the Universe", "Memory Mansion", "Puzzle Kingdom",
-        "The Feelings Village", "Potty Training Adventure", "Happy Healthy Habits",
+        "Magical Alphabet Village", "Phonics Express", "My First 500 Words", "Magic Writing Garden",
+        "Living Storybooks", "Number Adventure Island", "Little Supermarket", "Shape Engineering Factory",
+        "Pattern Railway", "Big and Small World", "Number Construction Site", "Puzzle Kingdom",
+        "Magical Colour Laboratory", "Little Weather Scientist", "Discover the Universe", "From Seed to Flower",
+        "Australian Wildlife Discovery", "Ocean Discovery Laboratory", "Feelings Village", "Little Animal Doctor",
+        "Potty Training Adventure", "Happy Healthy Habits", "Little Road Safety Town", "Little Recycling Centre",
+        "Memory Mansion", "Shadow Theatre", "Animal Orchestra", "Musical Rainbow", "Build a Robot",
+        "What Happens Next?", "Opposites Adventure", "Around the World",
     ]
     static let plannedFun: [String] = [
-        "Ultimate Car Wash", "The Wonder Machine", "Enchanted Animal Kingdom", "Dinosaur Nursery",
-        "Ocean Paradise", "Magical Train Journey", "Little Bakery", "My Little Dragon", "Construction Paradise",
-        "Magical Theme Park", "Ice Cream Factory", "Animal Spa", "Bubble Universe", "Squishy Monster Land",
-        "Snow Wonderland", "Ultimate Poop Machine", "Surprise Egg Kingdom", "Magical Beach", "Happy Little Farm",
+        "Ultimate Car Wash", "The Wonder Machine", "Ocean Paradise", "Dinosaur Nursery", "Magical Train Journey",
+        "Little Bakery", "My Little Dragon", "Construction Paradise", "Magical Theme Park", "Ice Cream Factory",
+        "Animal Spa", "Bubble Universe", "Squishy Monster Land", "Snow Wonderland", "Surprise Egg Kingdom",
+        "Ultimate Poop Machine", "Miniature Airport", "Interactive Dollhouse", "Magical Beach", "Puppet Theatre",
+        "Animal Fashion Studio", "Robot Workshop", "Pirate Discovery Island", "Kinetic Sand Playground",
+        "Space Station", "Fantasy Castle", "Happy Little Farm", "Musical Water Park", "Enchanted Animal Kingdom",
+        "Interactive Toy Workshop", "Magical Paint Studio",
     ]
 
     /// Every playable classic template must live in exactly one world, and no planned title in both.

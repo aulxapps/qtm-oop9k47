@@ -20,6 +20,21 @@ final class CatalogAndAssetTests: XCTestCase {
         XCTAssertEqual(Set(GameCatalog.plannedFun).count, GameCatalog.plannedFun.count)
     }
 
+    func testAuthoritativeCatalogueIs32Plus31WithoutDuplicates() {
+        XCTAssertEqual(GameCatalog.plannedLearn.count, 32)
+        XCTAssertEqual(GameCatalog.plannedFun.count, 31)
+        // every premium game already built is one of the authoritative titles, in its own world
+        for e in GameCatalog.all {
+            guard case .premium = e.kind else { continue }
+            XCTAssertTrue((e.world == .learn ? GameCatalog.plannedLearn : GameCatalog.plannedFun).contains(e.title), e.title)
+        }
+        // the original 26 are kept and never collide with a new title
+        let originals = GameCatalog.all.filter { if case .classic = $0.kind { return true }; return false }
+        XCTAssertEqual(originals.count, 26)
+        let planned = Set(GameCatalog.plannedLearn + GameCatalog.plannedFun)
+        for o in originals { XCTAssertFalse(planned.contains(o.title), "\(o.title) duplicates a new title") }
+    }
+
     func testPricingFreeGamesUnchanged() {
         let free = Set(GameCatalog.all.filter(\.isFree).map(\.id))
         XCTAssertEqual(free, ["bubblePop", "abc", "flush"])
