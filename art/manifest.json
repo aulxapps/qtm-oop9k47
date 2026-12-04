@@ -1,5 +1,5 @@
 {
- "_doc": "Premium asset manifest. kind: cover(1024x1024 RGB) | background(RGB) | sprite(RGBA cut-out) | vehicle(layered set). Generated Swift: PoopMachine/Wonderverse/AssetManifest.swift (run art/tools/check_assets.py). 4 Dec 2026: carWash drops obj_brush_roller and garage_door (painted in the approved workshop backplate); alphabetVillage adds obj_chick (the E-room egg hatches into it). Planned tracker titles (status: planned) list only their cover until each game's spec adds its backgrounds and sprites.",
+ "_doc": "Premium asset manifest. kind: cover(1024x1024 RGB) | background(RGB) | sprite(RGBA cut-out) | vehicle(layered set). Generated Swift: PoopMachine/Wonderverse/AssetManifest.swift (run art/tools/check_assets.py). 4 Dec 2026: carWash drops obj_brush_roller and garage_door (painted in the approved workshop backplate); alphabetVillage adds obj_chick (the E-room egg hatches into it). Planned tracker titles (status: planned) list only their cover until each game's spec adds its backgrounds and sprites. pendingApproval lists files that are present but not owner-approved (locally composed candidates); such a game must stay developer-only.",
  "games": {
   "alphabetVillage": {
    "world": "learn",
@@ -2901,6 +2901,9 @@
      "obj_alligator",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_livingStorybooks"
    ]
   },
   "littleSupermarket": {

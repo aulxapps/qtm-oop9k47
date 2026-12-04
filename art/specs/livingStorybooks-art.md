@@ -1,13 +1,21 @@
 # Art for Living Storybooks (`livingStorybooks`)
 
 Status: the first story, **"Ant and the Big Red Apple"**, is built and uses only artwork that is already approved and
-in the app (`village_interior`, `obj_ant`, `obj_apple`, `obj_aeroplane`, `obj_alligator`). 5 of 6 manifest files are
-present. Style, palette and the mint cut-out rule: see `alphabet-village-and-car-wash-remaining-art.md`.
+in the app (`village_interior`, `obj_ant`, `obj_apple`, `obj_aeroplane`, `obj_alligator`). all 6 manifest files are present (the cover is a local composition awaiting approval). Style, palette and the mint cut-out rule: see `alphabet-village-and-car-wash-remaining-art.md`.
 
-## Required to finish story 1
+## Cover: a locally composed candidate is in place (awaiting approval)
+`cover_livingStorybooks` is now bundled: 1024×1024, composed by `scripts/compose_cover_storybooks.py` from the approved
+room, ant, apple and alligator, with the open book, light and sparkles drawn in the script. It has no text and uses
+no outside art. It is **not owner-approved**: beside the painted covers it is a flatter collage (compare them in
+`art/review/cover_livingStorybooks_contact_sheet.png`). If a painted cover is preferred, supply:
+
 | File | Size | What it is |
 |---|---|---|
-| `cover_livingStorybooks.png` | 1024×1024 RGB | Cover: an open storybook with Ant, the red apple and Alligator stepping out of the pages, Magical Playroom style. No text. |
+| `cover_livingStorybooks.png` | 1024×1024 RGB | An open storybook on the playroom rug with Ant, the red apple and Alligator stepping out of the pages, golden story-light and sparkles rising from the fold, painted in the same soft-3D style and lighting as `cover_alphabetVillage`. No text. |
+
+**Pose that would improve either version (not available, so not used):** `obj_alligator_open` (mouth wide open towards
+the apple) — 1024×1024 on mint, same position and size as `obj_alligator`, only the jaw changes, mouth opening inside
+the existing head outline; send the mouth centre in pixels. The cover uses the closed-mouth alligator until then.
 
 ## Wanted for story 1 (each lifts the quality; the game already works without them)
 | File | Size | What it is |

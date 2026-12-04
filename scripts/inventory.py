@@ -68,12 +68,14 @@ for n, (gid, title, world) in enumerate(tracker, 1):
     playable = bool(sc and (sc['touches'] or sc['playground']))
     u = specific(unit, gid, scene); x = specific(ui, gid, scene); l = specific(local, gid, scene)
     in_byid = (gid, world) in id_list('builtPremium') or (gid, world) in id_list('planned')
-    complete = need is not None and have == need
+    pending = [n for n in manifest.get(gid, {}).get('pendingApproval', []) if n in art]
+    check(not pending or (e and e['dev']), f'{gid}: has art awaiting approval, so it must stay behind the developer switch')
+    complete = need is not None and have == need and not pending
     visible = bool(e) and not e['dev'] and complete
     counts['entry'] += bool(e); counts['route'] += bool(scene); counts['play'] += playable; counts['art'] += complete
     counts['cover'] += f'cover_{gid}' in art; counts['unit'] += bool(u); counts['ui'] += bool(x); counts['local'] += bool(l); counts['visible'] += visible
     rows.append(dict(n=n, id=gid, title=title, world=world, entry=bool(e), scene=scene, sc=sc, playable=playable, have=have, need=need,
-                     missing=missing, unit=u, ui=x, local=l, byid=in_byid, visible=visible, dev=bool(e and e['dev'])))
+                     missing=missing, pending=pending, unit=u, ui=x, local=l, byid=in_byid, visible=visible, dev=bool(e and e['dev'])))
 for gid in E:
     if E[gid]['kind'] == 'premium': check(any(r['id'] == gid for r in rows), f'{gid}: premium entry is not on the approved tracker')
 check(sorted(id_list('builtPremium')) == sorted((r['id'], r['world']) for r in rows if r['entry']), 'CatalogueByIDUITests.builtPremium is out of date')
@@ -111,7 +113,7 @@ out = ['# Poop Machine: stable-ID inventory', '',
        '## Summary', '',
        f'- Approved tracker: **{len(tracker)}** titles (32 LEARN + 31 FUN), every one with a stable ID and an art-manifest entry.',
        f'- Catalogue entry + real route + playable scene: **{counts["play"]} of 63**. No route or gameplay yet: **{63 - counts["entry"]}**.',
-       f'- Approved art complete: **{counts["art"]} of 63**. Cover present: **{counts["cover"]} of 63**.',
+       f'- Approved art complete: **{counts["art"]} of 63**. Cover present: **{counts["cover"]} of 63** (' + str(sum(bool(r["pending"]) for r in rows)) + ' of them a local candidate awaiting approval).',
        f'- Game-specific tests: local checks run for **{counts["local"]}**, Swift unit tests written for **{counts["unit"]}**, Swift UI tests written for **{counts["ui"]}**; open/play/return by ID written for all {counts["entry"]} built games.',
        f'- Visible to children: **{counts["visible"]}** premium games (unfinished games stay behind the developer switch) and all **{len(legacy)}** original games.', '']
 for world, label in (('learn', 'LEARN (32)'), ('fun', 'FUN (31)')):
@@ -123,7 +125,7 @@ for world, label in (('learn', 'LEARN (32)'), ('fun', 'FUN (31)')):
         inter = N if not sc else (f"{'Playground engine (tap, drag, feed)' if sc['playground'] else 'own touch handling'}"
                                   f"{', own handlers ×' + str(sc['touches']) if sc['touches'] and sc['playground'] else ''}, {sc['loc']} lines"
                                   f"{', VoiceOver actions' if sc['voice'] else ''}")
-        artc = f"{r['have']}/{r['need']}" + (' (cover only listed)' if not r['entry'] else '')
+        artc = f"{r['have']}/{r['need']}" + (' (cover only listed)' if not r['entry'] else '') + (f" present, {len(r['pending'])} awaiting approval" if r['pending'] else '')
         vis = 'yes' if r['visible'] else ('no: developer switch' if r['entry'] else 'no: not built')
         out.append(f"| {r['n']} | `{r['id']}` | {r['title']} | {route} | {inter} | {artc} | {tests_cell(r)} | {vis} |")
     out.append('')
@@ -134,6 +136,9 @@ first = {w: next((r for r in rows if r['world'] == w and not r['entry']), None) 
 out += ['', '## Next unbuilt title in tracker order', '']
 for w in ('learn', 'fun'):
     if first[w]: out.append(f"- {w.upper()}: `{first[w]['id']}` ({first[w]['title']})")
+out += ['', '## Present but awaiting owner approval', '']
+for r in rows:
+    if r['pending']: out.append(f"- `{r['id']}`: " + ', '.join(f'`{x}`' for x in r['pending']) + ' (locally composed candidate; see `art/incoming/LOG.md`)')
 out += ['', '## Missing art for the built games', '']
 for r in rows:
     if r['entry'] and r['missing']:

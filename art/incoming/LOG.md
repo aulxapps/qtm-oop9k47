@@ -25,3 +25,8 @@
 
 **vehicle_1.png** (2026-12-04): PNG 1536×1024 RGB no alpha, 1,566,965 bytes, sha256 `618f1702584da348bd53398ff6f5bfc7d8a16b0d419ec702604345f766b7ce67`
 - ✅ `vehicle_1` → Vehicles/vehicle_1_body.png 1274×817, _wheel.png 270×270, _paint.png (paintable 22%), vehicle_1.json; wheels from hinted hubs (measured tyre ring) at source (408,790) r134, (1053,790) r133, ground y 925
+
+**cover_livingStorybooks.png** (2026-12-04): PNG 1024×1024 RGB no alpha, 1,022,617 bytes, sha256 `133a14938cb4ccc0277b4c081b7068c4117be3d10db3285ff1e2c4a69c2f1ef0`
+- ✅ `cover_livingStorybooks` → Art/Covers/cover_livingStorybooks.jpg 1024×1024
+
+- ℹ️ `cover_livingStorybooks` (sha256 133a14938cb4ccc0…) was **composed locally** by `scripts/compose_cover_storybooks.py` from approved layers (`village_interior`, `obj_ant`, `obj_apple`, `obj_alligator`) plus a book, light and sparkles drawn in the script. No generation service, no third-party art. **Not owner-approved**: simpler than the painted covers (see `art/review/cover_livingStorybooks_contact_sheet.png`). Replace with a painted cover if one is supplied. The game stays developer-only either way.
