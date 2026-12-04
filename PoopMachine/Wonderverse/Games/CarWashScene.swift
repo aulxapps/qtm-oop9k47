@@ -413,7 +413,9 @@ final class CarWashScene: WonderScene {
             guard let self else { return }
             self.state = .washing
             self.bounceAt = self.t
-            Sfx.say("Oh no, it's so muddy! Let's wash it!")
+            // calm, varied greetings; after a few cars the voice steps back and lets the child just play
+            let lines = ["Oh no, it's so muddy! Let's wash it!", "Splish splash, here comes a muddy car!", "Hello car! Bath time!"]
+            if self.vehicleIndex < 3 || self.vehicleIndex % 3 == 0 { Sfx.say(lines[self.vehicleIndex % lines.count]) }
             self.guide?.react(.surprised, hold: 1.2)
         }]))
         driveButton.run(.scale(to: 0, duration: 0.2))

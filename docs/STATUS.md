@@ -7,6 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this batch) | Car Wash backplate (floor row 1180 locked to tyres, ≤0.8 pt error in 6 window shapes, live reflow without rebuild); 63-title catalogue reconciled (32+31, originals kept); Alphabet Village Explore/Sounds with true en-AU first sounds + 92 object reactions; tactile Car Wash surface. `python3 scripts/check_logic.py` passes | Next art: vehicle_1 + hub hints, obj_alligator_open/blink, village_bg |
 | e00cd09 | Synthesised loop channel (water spray, scrub, dryer air, garage tone, birdsong): seamless crossfade, fades, follows parent sound/volume, silenced on pause/rest and on exit; Car Wash tool loops follow fingers; Alphabet Village birdsong | Next art from queue; expression rig spec |
 | 55ce776 | Unit + UI test targets added; VoiceOver LEARN/FUN on Home; card/back identifiers; alphabet data checked against the tests (26 rooms; X uses end /ks/) | — |
 | 9202fb2 | Family car layers (hubs (407,746)/(1104,746) r134, ground 881; paint excludes windows/lights/face; roof gap keyed); universal layout; asset check OK; brace balance OK | — |
@@ -16,11 +17,10 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 |---|---|---|---|
 | No macOS/Xcode host | Compiling, tests, native review, TestFlight | Final stage only: a Mac with Xcode 27.1, or (b) below | Only connected device is Windows `aulakhz` (win32 x64) |
 | Hosted macOS minutes can't be verified as free | Same as above, if a Mac isn't available | Owner checks GitHub → Settings → Billing → Actions minutes left for the month | Session's GitHub token is repo-scoped (billing API returns 403); private macOS minutes count 10× |
-| Missing artwork | Child visibility of each premium game | Supply files per `art/manifest.json` (queue below) | `check_assets.py`: alphabetVillage 6/100, carWash 2/14, others 0 |
-| Remaining catalogue titles | Catalogue completion (32 LEARN / 31 FUN) | Owner sends the missing 13 LEARN + 12 FUN names | `plannedLearn`/`plannedFun` hold 19 + 19 |
+| Missing artwork | Child visibility of each premium game | Supply files per `art/manifest.json` (queue below) | `check_assets.py`: alphabetVillage 6/100, carWash 3/14, others 0 |
 
 ## Art queue (priority)
-1. `carwash_bg` 1024×1536 · 2. `obj_alligator_open`, `obj_alligator_blink`, `obj_ant_blink` · 3. `village_bg`,
+1. `vehicle_1` 1536×1024 mint, side view facing right (send hub centres + tyre baseline) · 2. `obj_alligator_open`, `obj_alligator_blink`, `obj_ant_blink` · 3. `village_bg`,
 `village_house_0…5` · 4. letters B–Z objects · 5. `vehicle_1…3` (send hub centres + tyre baseline with each) and wash
 tools · 6. remaining 10 covers, then each game's backgrounds and objects.
 
