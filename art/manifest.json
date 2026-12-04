@@ -2908,12 +2908,70 @@
   },
   "littleSupermarket": {
    "world": "learn",
-   "status": "planned",
-   "title": "Little Supermarket",
    "assets": [
     [
      "cover_littleSupermarket",
      "cover"
+    ],
+    [
+     "market_bg",
+     "background"
+    ],
+    [
+     "market_basket",
+     "sprite"
+    ],
+    [
+     "market_till",
+     "sprite"
+    ],
+    [
+     "obj_apple",
+     "sprite"
+    ],
+    [
+     "obj_banana",
+     "sprite"
+    ],
+    [
+     "obj_orange",
+     "sprite"
+    ],
+    [
+     "obj_grapes",
+     "sprite"
+    ],
+    [
+     "obj_bread",
+     "sprite"
+    ],
+    [
+     "obj_milk",
+     "sprite"
+    ],
+    [
+     "obj_egg",
+     "sprite"
+    ],
+    [
+     "obj_honey",
+     "sprite"
+    ],
+    [
+     "obj_carrot",
+     "sprite"
+    ],
+    [
+     "obj_tomato",
+     "sprite"
+    ],
+    [
+     "obj_corn",
+     "sprite"
+    ],
+    [
+     "obj_cheese",
+     "sprite"
     ]
    ]
   },
