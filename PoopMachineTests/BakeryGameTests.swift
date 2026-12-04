@@ -35,10 +35,10 @@ final class BakeryGameTests: XCTestCase {
 
     func testInterruptedPlayKeepsProgressAndJumpsAreCapped() {
         var g = mixed()
-        while g.stir < 0.5 { g.stir(by: 12) }
-        let half = g.stir
+        while g.stirred < 0.5 { g.stir(by: 12) }
+        let half = g.stirred
         g.stir(by: 5000)                                        // resize / second finger: one small move at most
-        XCTAssertEqual(g.stir, half + 120 / BakeryGame.stirDistance, accuracy: 1e-6); XCTAssertEqual(g.stage, .mix)
+        XCTAssertEqual(g.stirred, half + 120 / BakeryGame.stirDistance, accuracy: 1e-6); XCTAssertEqual(g.stage, .mix)
         while !g.stir(by: 12) {}
         g.startOven(); for _ in 0..<60 { g.tick(1.0 / 60) }
         let b = g.bake

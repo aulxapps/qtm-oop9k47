@@ -177,7 +177,7 @@ final class LittleBakeryScene: PlaygroundScene {
                 let local = treat.convert(at, from: self), hw = treat.size.width * 0.36, hh = treat.size.height * 0.36
                 d.position = CGPoint(x: min(max(local.x, -hw), hw), y: min(max(local.y, -hh), hh))
                 decorations.addChild(d)
-                Sfx.chime(78 + game.toppings); Burst.emit(.sparkles, at: at, in: self, count: 6)
+                Sfx.chime(78 + game.toppingCount); Burst.emit(.sparkles, at: at, in: self, count: 6)
             }
             if game.stage == .decorate { spawn(word, tag: "topping", at: spot, delay: 0.35) }     // there is always more
         }
@@ -257,7 +257,7 @@ final class LittleBakeryScene: PlaygroundScene {
 
     override func step(_ dt: TimeInterval) {
         switch game.stage {
-        case .mix: fill.xScale = max(0.001, game.stir)
+        case .mix: fill.xScale = max(0.001, game.stirred)
         case .bake:
             fill.xScale = max(0.001, CGFloat(game.bake))
             if game.tick(dt) {
@@ -274,9 +274,9 @@ final class LittleBakeryScene: PlaygroundScene {
         switch game.stage {
         case .choose: return "Little Bakery. Choose a recipe: " + BakeryGame.recipes.map(\.title).joined(separator: ", ") + "."
         case .ingredients: return "\(game.current?.title ?? ""). Still to add: \(game.remaining.joined(separator: ", "))."
-        case .mix: return "Stir the bowl. \(Int(game.stir * 100)) percent mixed."
+        case .mix: return "Stir the bowl. \(Int(game.stirred * 100)) percent mixed."
         case .bake: return game.ovenOn ? "Baking. \(Int(game.bake * 100)) percent done." : "Ready for the oven."
-        case .decorate: return "Decorate, then serve. \(game.toppings) toppings on."
+        case .decorate: return "Decorate, then serve. \(game.toppingCount) toppings on."
         case .serve: return "Serving to Panda."
         }
     }
@@ -287,9 +287,11 @@ final class LittleBakeryScene: PlaygroundScene {
         case .choose: if game.choose(0) { enter(); say(BakeryGame.recipes[0].title) }
         case .ingredients:
             if let w = game.remaining.first, game.add(w) { say(w); enter() }
-        case .mix: if game.stir(by: 120) { enter(); say("Tap the oven!") }
+        case .mix:
+            for _ in 0..<20 where game.stage == .mix { game.stir(by: 120) }     // one action finishes the stirring
+            enter(); say("Tap the oven!")
         case .bake: if !game.ovenOn { pressAction() }
-        case .decorate: if game.toppings == 0 { _ = game.addTopping(); say("A topping!") } else { pressAction() }
+        case .decorate: if game.toppingCount == 0 { _ = game.addTopping(); say("A topping!") } else { pressAction() }
         case .serve: break
         }
     }
