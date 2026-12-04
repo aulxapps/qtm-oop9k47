@@ -7,7 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
-| (this batch) | Car Wash backplate (floor row 1180 locked to tyres, ≤0.8 pt error in 6 window shapes, live reflow without rebuild); 63-title catalogue reconciled (32+31, originals kept); Alphabet Village Explore/Sounds with true en-AU first sounds + 92 object reactions; tactile Car Wash surface. `python3 scripts/check_logic.py` passes | Next art: vehicle_1 + hub hints, obj_alligator_open/blink, village_bg |
+| 4e73beb | Car Wash backplate (floor row 1180 locked to tyres, ≤0.8 pt error in 6 window shapes, live reflow without rebuild); 63-title catalogue reconciled (32+31, originals kept); Alphabet Village Explore/Sounds with true en-AU first sounds + 92 object reactions; tactile Car Wash surface. `python3 scripts/check_logic.py` passes | Next art: vehicle_1 + hub hints, obj_alligator_open/blink, village_bg |
 | e00cd09 | Synthesised loop channel (water spray, scrub, dryer air, garage tone, birdsong): seamless crossfade, fades, follows parent sound/volume, silenced on pause/rest and on exit; Car Wash tool loops follow fingers; Alphabet Village birdsong | Next art from queue; expression rig spec |
 | 55ce776 | Unit + UI test targets added; VoiceOver LEARN/FUN on Home; card/back identifiers; alphabet data checked against the tests (26 rooms; X uses end /ks/) | — |
 | 9202fb2 | Family car layers (hubs (407,746)/(1104,746) r134, ground 881; paint excludes windows/lights/face; roof gap keyed); universal layout; asset check OK; brace balance OK | — |
