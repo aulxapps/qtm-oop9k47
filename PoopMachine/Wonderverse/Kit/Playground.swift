@@ -40,6 +40,11 @@ final class PlayObject: SKSpriteNode {
     var baseSize: CGFloat
     var wanderTarget = CGPoint.zero
     var reactAt: TimeInterval = -9
+    /// Object-specific reaction (AlphabetLoop.Motion), blended into the per-frame update so it never fights
+    /// physics, facing or squash.
+    var motion: AlphabetLoop.Motion = .none
+    var motionAt: TimeInterval = -9
+    var motionBaseRotation: CGFloat = 0
     weak var inTarget: PlayTarget?
     /// Supplied animation frames (same canvas as the main sprite): obj_<word>_blink / _open.
     var baseTexture: SKTexture?
@@ -265,6 +270,11 @@ final class Playground: SKNode {
         delegate?.playgroundTapped(o)
     }
 
+    /// Starts an object-specific reaction (see AlphabetLoop.reactions).
+    func react(_ o: PlayObject, _ m: AlphabetLoop.Motion) {
+        o.motion = m; o.motionAt = t; o.motionBaseRotation = o.zRotation
+    }
+
     func feed(_ food: PlayObject, to eater: PlayObject) {
         food.physicsBody = nil
         food.holder = nil
@@ -354,8 +364,31 @@ final class Playground: SKNode {
                 o.position.y += CGFloat(sin(t * 3 + Double(o.hash % 5))) * 0.3
             default: break
             }
-            // squash on reaction
-            if t - o.reactAt < 1.2 { o.yScale = 1 + Reaction.at((t - o.reactAt) / 0.7).squash }
+            // squash on reaction, combined with the object's own reaction motion
+            let squashing = t - o.reactAt < 1.2
+            var ys: CGFloat = squashing ? 1 + Reaction.at((t - o.reactAt) / 0.7).squash : 1
+            let mk = CGFloat((t - o.motionAt) / 0.6)
+            if o.motion != .none {
+                let sign: CGFloat = o.xScale < 0 ? -1 : 1
+                if mk < 1 {
+                    let bump = sin(.pi * mk)
+                    switch o.motion {
+                    case .hop: ys *= 1 + 0.25 * bump
+                    case .stretch: ys *= 1 + 0.28 * bump; o.xScale = sign * (1 - 0.1 * bump)
+                    case .wiggle: o.zRotation = o.motionBaseRotation + 0.22 * sin(mk * 4 * .pi) * (1 - mk)
+                    case .shake: o.zRotation = o.motionBaseRotation + 0.08 * sin(mk * 12 * .pi) * (1 - mk)
+                    case .spin: o.zRotation = o.motionBaseRotation + 2 * .pi * (1 - pow(1 - mk, 3))
+                    case .flip: o.xScale = abs(o.xScale) > 0 ? cos(2 * .pi * mk) * (o.facing >= 0 ? 1 : -1) : o.xScale
+                    case .snap: o.xScale = sign * (1 + 0.12 * sin(mk * 6 * .pi) * (1 - mk))
+                    case .none: break
+                    }
+                    o.yScale = ys
+                } else {
+                    o.xScale = (o.facing >= 0 ? 1 : -1); o.yScale = ys
+                    if [.wiggle, .shake, .spin].contains(o.motion) { o.zRotation = o.motionBaseRotation }
+                    o.motion = .none
+                }
+            } else if squashing { o.yScale = ys }
         }
     }
 }

@@ -70,6 +70,20 @@ final class Phonics {
         synth.speak(utterance(word))
     }
 
+    /// Speaks a planned sequence (see AlphabetLoop): words, letter sounds (IPA, no added "uh") and letter names.
+    func speak(_ parts: [AlphabetLoop.Part]) {
+        guard !muted, !parts.isEmpty else { return }
+        stop()
+        for p in parts {
+            switch p {
+            case .word(let w): synth.speak(utterance(w))
+            case .letterName(let l): synth.speak(utterance(String(l).uppercased()))
+            case .sound(let l):
+                if let ipa = Self.ipa[Character(l.lowercased())] { synth.speak(utterance(String(l), ipa: ipa, rate: 0.36)) }
+            }
+        }
+    }
+
     /// Sounds out a short word then blends it: "k … æ … t … cat".
     func blend(_ letters: [Character], word: String) {
         guard !muted else { return }

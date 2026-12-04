@@ -264,6 +264,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
                           width: panelRect.width - 24, height: panelRect.height * 0.88 - 12)
         let pg = Playground(area: play)
         pg.letter = L.letter
+        pg.speaksWords = false                // speech comes from AlphabetLoop (mode-aware, true first sounds)
         pg.delegate = self
         r.addChild(pg)
         let sz = min(W, H) * 0.3              // big, toddler-sized objects (was 0.22)
@@ -275,7 +276,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         }
         cam.addChild(r)
         room = r; roomPlay = pg
-        Phonics.shared.letterWord(L.letter, word: L.things.map(\.word).joined(separator: ", "))
+        Phonics.shared.speak(AlphabetLoop.roomGreeting(letter: L.letter, words: L.things.map(\.word), mode: mode))
         guide?.noteAttention()
         if guided, target == h.index { found(h) }
     }
@@ -288,7 +289,27 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         if guided, target == nil { run(.sequence([.wait(forDuration: 0.8), .run { [weak self] in self?.newQuest() }])) }
     }
 
-    func playgroundTapped(_ o: PlayObject) { guide?.noteAttention() }
+    /// Explore: the object's name. Sounds: its true first sound (or the letter name), then the name.
+    /// Every object also answers in its own way (voice, movement, a playful line).
+    func playgroundTapped(_ o: PlayObject) {
+        guide?.noteAttention()
+        guard let room = currentLetter else { return }
+        let rx = AlphabetLoop.reaction(for: o.word)
+        var parts = AlphabetLoop.speech(for: o.word, letter: room, mode: mode)
+        if mode == .explore, let line = rx.line, Int.random(in: 0..<2) == 0 { parts.append(.word(line)) }
+        Phonics.shared.speak(parts)
+        if let v = rx.voice { Self.play(voice: v) }
+        roomPlay?.react(o, rx.motion)
+    }
+
+    private var currentLetter: Character? { roomPlay?.letter }
+    private var mode: AlphabetLoop.Mode { guided ? .sounds : .explore }
+
+    private static func play(voice: String) {
+        let map: [String: AnimalVoice] = Dictionary(uniqueKeysWithValues: AnimalVoice.allCases.map { ("\($0)", $0) })
+        if let v = map[voice] { SoundEngine.shared.play(.voice(v), volume: 0.8) } else if voice == "squeak" { Sfx.squeak() }
+    }
+
     func playgroundFed(_ food: PlayObject, to eater: PlayObject) {
         Phonics.shared.say("Yum! The \(eater.word) ate the \(food.word)!")
     }
@@ -299,7 +320,8 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     // MARK: Guided mode (optional)
 
     private func updateModeButton() {
-        (modeButton.childNode(withName: "label") as? SKLabelNode)?.text = guided ? "Explore" : "Play ⭐️"
+        // The button names the mode you can switch TO.
+        (modeButton.childNode(withName: "label") as? SKLabelNode)?.text = guided ? "Explore" : "Sounds ⭐️"
         (modeButton.childNode(withName: "bg") as? SKShapeNode)?.fillColor = guided ? UIColor(red: 1, green: 0.96, blue: 0.78, alpha: 1) : .white
     }
 
@@ -308,7 +330,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         updateModeButton(); Sfx.click()
         if guided {
             hud.run(.fadeIn(withDuration: 0.3))
-            Phonics.shared.say("Let's play with Panda!")
+            Phonics.shared.say("Let's listen to letter sounds with Panda!")
             run(.sequence([.wait(forDuration: 1.2), .run { [weak self] in self?.newQuest() }]))
         } else {
             hud.run(.fadeOut(withDuration: 0.3)); bubble.run(.scale(to: 0, duration: 0.2)); target = nil
