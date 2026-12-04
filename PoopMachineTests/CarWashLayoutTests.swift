@@ -13,6 +13,17 @@ final class CarWashLayoutTests: XCTestCase {
         ("iPhone Duo inner", 900, 860, .init(top: 24, bottom: 20, left: 24, right: 0)),
     ]
 
+    func testTouchMappingIsExactAcrossResizes() {
+        let body = CGSize(width: 312, height: 312 * 817.0 / 1274), anchor = CGPoint(x: 0.5, y: (817.0 - 761) / 817)
+        for (c, k) in [(CGPoint(x: 0, y: -186), CGFloat(1)), (CGPoint(x: 0, y: -94), 1.1), (CGPoint(x: 0, y: -300), 0.6)] {
+            for (u, v) in [(Float(0.1), Float(0.1)), (0.5, 0.5), (0.9, 0.8), (0.22, 0.2)] {
+                let p = CarWashLayout.scenePoint(u: u, v: v, carPosition: c, carScale: k, bodySize: body, anchor: anchor)
+                let back = CarWashLayout.bodyUV(scenePoint: p, carPosition: c, carScale: k, bodySize: body, anchor: anchor)
+                XCTAssertEqual(back.u, u, accuracy: 1e-5); XCTAssertEqual(back.v, v, accuracy: 1e-5)
+            }
+        }
+    }
+
     func testControlsAreReachableAndNeverCoverTheCar() {
         for (name, W, H, ins) in windows {
             let L = CarWashLayout.compute(width: W, height: H, insets: ins, tools: 6, pots: 6, carAspect: 702.0 / 1263, guideAspect: 0.63, hasBackplate: true)

@@ -75,7 +75,7 @@ print('Offline/audio: no network APIs; speech + loops stop on exit/pause; rest t
       'no emoji labels; 12 premium games gated')
 
 import runpy
-for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py'):
+for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py'):
     if os.path.exists(os.path.join(ROOT, extra)): fails += runpy.run_path(os.path.join(ROOT, extra)).get('FAILS', [])
 
 if fails:

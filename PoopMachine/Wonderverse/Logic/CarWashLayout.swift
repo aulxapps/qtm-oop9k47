@@ -97,4 +97,16 @@ struct CarWashLayout {
         L.guideHeight = gh; L.guideWidth = gh * guideAspect
         return L
     }
+
+    /// Scene point → body-space (u, v) on the car (0…1, bottom-left origin), for a car node at `carPosition`
+    /// scaled by `carScale`, with a body of `bodySize` (car units) anchored at `anchor`. Used for every wash touch,
+    /// so the same spot on the car maps to the same cells before and after any live resize.
+    static func bodyUV(scenePoint p: CGPoint, carPosition c: CGPoint, carScale k: CGFloat, bodySize b: CGSize, anchor a: CGPoint) -> (u: Float, v: Float) {
+        let x = (p.x - c.x) / k, y = (p.y - c.y) / k
+        return (Float((x + b.width * a.x) / b.width), Float((y + b.height * a.y) / b.height))
+    }
+    /// Inverse of bodyUV (for tests and effects placed on the car).
+    static func scenePoint(u: Float, v: Float, carPosition c: CGPoint, carScale k: CGFloat, bodySize b: CGSize, anchor a: CGPoint) -> CGPoint {
+        CGPoint(x: c.x + (CGFloat(u) * b.width - b.width * a.x) * k, y: c.y + (CGFloat(v) * b.height - b.height * a.y) * k)
+    }
 }

@@ -363,6 +363,7 @@ final class CarWashScene: WonderScene {
     private func newVehicle() {
         car.removeAllChildren(); stickers = []; wheelShiny = []; wheels = []; paintLayer = nil; layeredBody = nil; mudClip = nil
         cleanAnnounced = false
+        if built { selectTool(.soap, speak: false) }       // every new muddy car starts calmly with soap, not paint
         if buildLayeredVehicle() { addMud(); arrive(); return }
         let tex = ArtLoader.texture("vehicle_\(vehicleIndex % 4)") ?? Self.carTexture(kind: vehicleIndex % 3)
         body = SKSpriteNode(texture: tex)
@@ -450,8 +451,8 @@ final class CarWashScene: WonderScene {
     private func apply(at scenePoint: CGPoint, dt: CGFloat) {
         guard state == .washing else { return }
         let p = car.convert(scenePoint, from: self)
-        let bw = body.size.width, bh = body.size.height
-        let u = Float((p.x + bw * body.anchorPoint.x) / bw), v = Float((p.y + bh * body.anchorPoint.y) / bh)
+        let (u, v) = CarWashLayout.bodyUV(scenePoint: scenePoint, carPosition: car.position, carScale: car.xScale,
+                                          bodySize: body.size, anchor: body.anchorPoint)
         var touched = false
         if let st = Self.surfaceTool(tool), u > -0.15, u < 1.15, v > -0.15, v < 1.15 {
             touched = surface.apply(st, u: u, v: v, radius: 0.13, dt: Float(dt)) > 0.0005
@@ -531,6 +532,9 @@ final class CarWashScene: WonderScene {
     override func tick(_ dt: TimeInterval) {
         guard built else { return }
         let d = CGFloat(dt)
+        // Re-read every finger each frame: a still finger stays on the same spot of the car through live resizes
+        // (Split View, rotation, iPhone Duo fold) instead of acting where it was in the old layout.
+        for touch in Array(fingers.keys) { fingers[touch] = touch.location(in: self) }
         for (_, p) in fingers { apply(at: p, dt: d) }
         updateToolLoop()
         if tool != .water { surface.settle(dt: Float(d)); if Int(t * 2) != Int((t - dt) * 2) { surfaceDirty = true } }
@@ -635,8 +639,19 @@ final class CarWashScene: WonderScene {
             tapStart[touch] = nil
             fingers[touch] = nil
         }
+        stopToolEffectsIfIdle()
     }
-    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) { for t in touches { fingers[t] = nil } }
+    /// Interrupted wash (call, notification, Control Centre, app switch, rest time): stop spraying and scrubbing at
+    /// once — no waiting for the next frame, which never comes while the app is going to the background.
+    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for touch in touches { fingers[touch] = nil; tapStart[touch] = nil }
+        stopToolEffectsIfIdle()
+    }
+    private func stopToolEffectsIfIdle() {
+        guard fingers.isEmpty else { return }
+        brush.alpha = 0; nozzle.particleBirthRate = 0
+        updateToolLoop()
+    }
 
     private func driveAway() {
         guard state == .washing else { return }
