@@ -276,7 +276,8 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         }
         cam.addChild(r)
         room = r; roomPlay = pg
-        Phonics.shared.speak(AlphabetLoop.roomGreeting(letter: L.letter, words: L.things.map(\.word), mode: mode))
+        let first = !visitedRooms.contains(h.index); visitedRooms.insert(h.index)
+        Phonics.shared.speak(AlphabetLoop.roomGreeting(letter: L.letter, words: L.things.map(\.word), mode: mode, firstVisit: first))
         guide?.noteAttention()
         if guided, target == h.index { found(h) }
     }
@@ -284,7 +285,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private func closeRoom() {
         guard let r = room else { return }
         Sfx.whoosh(); Phonics.shared.stop()
-        room = nil; roomPlay = nil; roomTouches = [:]
+        room = nil; roomPlay = nil; roomTouches = [:]; lastSpoken = [:]
         r.run(.sequence([.fadeOut(withDuration: 0.2), .removeFromParent()]))
         if guided, target == nil { run(.sequence([.wait(forDuration: 0.8), .run { [weak self] in self?.newQuest() }])) }
     }
@@ -297,12 +298,15 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         let rx = AlphabetLoop.reaction(for: o.word)
         var parts = AlphabetLoop.speech(for: o.word, letter: room, mode: mode)
         if mode == .explore, let line = rx.line, Int.random(in: 0..<2) == 0 { parts.append(.word(line)) }
-        Phonics.shared.speak(parts)
+        let id = ObjectIdentifier(o)
+        if AlphabetLoop.shouldSpeak(now: t, lastSpoken: lastSpoken[id]) { Phonics.shared.speak(parts); lastSpoken[id] = t }
         if let v = rx.voice { Self.play(voice: v) }
         roomPlay?.react(o, rx.motion)
     }
 
     private var currentLetter: Character? { roomPlay?.letter }
+    private var visitedRooms: Set<Int> = []
+    private var lastSpoken: [ObjectIdentifier: TimeInterval] = [:]
     private var mode: AlphabetLoop.Mode { guided ? .sounds : .explore }
 
     private static func play(voice: String) {
@@ -321,7 +325,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     private func updateModeButton() {
         // The button names the mode you can switch TO.
-        (modeButton.childNode(withName: "label") as? SKLabelNode)?.text = guided ? "Explore" : "Sounds ⭐️"
+        (modeButton.childNode(withName: "label") as? SKLabelNode)?.text = guided ? "Explore" : "Sounds"
         (modeButton.childNode(withName: "bg") as? SKShapeNode)?.fillColor = guided ? UIColor(red: 1, green: 0.96, blue: 0.78, alpha: 1) : .white
     }
 

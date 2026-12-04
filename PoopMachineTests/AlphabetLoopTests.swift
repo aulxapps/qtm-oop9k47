@@ -29,6 +29,14 @@ final class AlphabetLoopTests: XCTestCase {
         }
     }
 
+    func testRepeatTapsAndReturnVisitsStayCalm() {
+        XCTAssertTrue(AlphabetLoop.shouldSpeak(now: 10, lastSpoken: nil))
+        XCTAssertFalse(AlphabetLoop.shouldSpeak(now: 10.4, lastSpoken: 10))
+        XCTAssertTrue(AlphabetLoop.shouldSpeak(now: 11.6, lastSpoken: 10))
+        XCTAssertEqual(AlphabetLoop.roomGreeting(letter: "a", words: ["apple", "ant"], mode: .explore, firstVisit: false), [.letterName("a")])
+        XCTAssertEqual(AlphabetLoop.roomGreeting(letter: "a", words: ["apple"], mode: .sounds, firstVisit: false), [.letterName("a"), .sound("a")])
+    }
+
     func testRoomGreetingFollowsMode() {
         XCTAssertEqual(AlphabetLoop.roomGreeting(letter: "b", words: ["ball"], mode: .explore), [.letterName("b"), .word("ball")])
         XCTAssertEqual(AlphabetLoop.roomGreeting(letter: "b", words: ["ball"], mode: .sounds), [.letterName("b"), .sound("b"), .word("ball")])

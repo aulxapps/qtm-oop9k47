@@ -22,6 +22,28 @@ final class CarWashScene: WonderScene {
     private let surfaceSprite = SKSpriteNode()
     private var surfaceDirty = true
     private var lastSurfaceDraw: TimeInterval = -1
+    /// Per-wheel progress: each wheel celebrates once when it is clean (sparkle, chime, a happy spin).
+    private var wheelShiny: [Bool] = []
+    private var lastWheelCheck: TimeInterval = 0
+    private var wheelRegions: [(u: Float, v: Float, r: Float)] {
+        let bw = body.size.width, bh = body.size.height
+        guard bw > 0, bh > 0 else { return [] }
+        return wheels.map { w in (Float((w.position.x + bw * body.anchorPoint.x) / bw), Float((w.position.y + bh * body.anchorPoint.y) / bh),
+                                  Float(w.size.width * 0.47 / bw)) }
+    }
+    private func checkWheels() {
+        guard state == .washing, t - lastWheelCheck > 0.25 else { return }
+        lastWheelCheck = t
+        if wheelShiny.count != wheels.count { wheelShiny = Array(repeating: false, count: wheels.count) }
+        for i in surface.newlyCleanRegions(wheelRegions, celebrated: wheelShiny) {
+            wheelShiny[i] = true
+            let w = wheels[i]
+            Sfx.chime(i == 0 ? 81 : 84)
+            Burst.emit(.sparkles, at: car.convert(w.position, to: self), in: self, count: 14, scale: 0.8)
+            w.run(.rotate(byAngle: -.pi * 2, duration: 0.6))
+            if wheelShiny.filter({ $0 }).count == 1 { Sfx.say("Shiny wheel!") }
+        }
+    }
     private var stickers: [SKSpriteNode] = []
     private var tool: Tool = .soap
     private var toolButtons: [SKNode] = []
@@ -46,6 +68,7 @@ final class CarWashScene: WonderScene {
     private let backplateBlurSprite = SKSpriteNode()
     private var designCarW: CGFloat = 300          // car internals (mud grid, wheels) stay in these units
     private var guideBaseHeight: CGFloat = 1
+    private var toolHitRadius: CGFloat = 44
     /// Scene y of the floor line the wheels stand on (= source row 1180 of the backplate).
     private var groundY: CGFloat = 0
     static let backplateGroundRow: CGFloat = 1180, backplateHeight: CGFloat = 1536
@@ -250,33 +273,24 @@ final class CarWashScene: WonderScene {
     private func layoutUI() {
         let W = size.width, H = size.height
         guard W > 10, H > 10 else { return }
-        let wide = W / H > 1.15
-        let hasBackplate = backplate != nil
-        groundY = hasBackplate ? (wide ? -H * 0.30 : -H * 0.22) : -H * 0.06
-        let wantCarW = min(W * (wide ? 0.58 : 0.82), 560, H * 0.8)
-        car.setScale(wantCarW / designCarW)
+        let L = CarWashLayout.compute(width: W, height: H,
+                                      insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing),
+                                      tools: toolButtons.count, pots: paintPots.count,
+                                      carAspect: body.size.width > 0 ? body.size.height / body.size.width : 0.556,
+                                      guideAspect: 0.63, hasBackplate: backplate != nil)
+        groundY = L.groundY
+        car.setScale(L.carWidth / designCarW)
         car.position.y = groundY
         if state != .arriving && state != .leaving { car.position.x = 0 }
-        carW = designCarW                                  // car-space maths (spots, wheels) is unscaled
-
-        let n = CGFloat(toolButtons.count)
-        let gap = wide ? min((H - 60) / n, 120) : min(W / n, 120)
-        let k = min(1, gap * 0.42 / 44)
-        let barY = -H / 2 + 92
-        for (j, b) in toolButtons.enumerated() {
-            let i = CGFloat(j) - (n - 1) / 2
-            b.position = wide ? CGPoint(x: W / 2 - 62, y: -i * gap) : CGPoint(x: i * gap, y: barY)
-            b.setScale(k)
-        }
-        for (j, p) in paintPots.enumerated() {
-            p.position = wide ? CGPoint(x: -W / 2 + 62, y: (2.5 - CGFloat(j)) * min((H - 60) / 6, 80))
-                              : CGPoint(x: (CGFloat(j) - 2.5) * min(W / 6.5, 80), y: barY + 80)
-        }
-        driveButton.position = CGPoint(x: 0, y: wide ? H / 2 - 60 : H / 2 - 150)
+        carW = designCarW                                  // car-space maths (surface, wheels) is unscaled
+        for (j, b) in toolButtons.enumerated() { b.position = L.tools[j]; b.setScale(L.toolScale) }
+        for (j, p) in paintPots.enumerated() { p.position = L.pots[j]; p.setScale(L.potScale) }
+        driveButton.position = L.drive
         if let g = guide {
-            g.setScale(min(H * 0.16, 200) / guideBaseHeight)
-            g.position = wide ? CGPoint(x: W / 2 - 170, y: groundY + 10) : CGPoint(x: W / 2 - 70, y: groundY - H * 0.02 - 10)
+            g.isHidden = L.guideHeight < 1                 // only when there is truly no room (very short windows)
+            g.setScale(max(0.01, L.guideHeight / guideBaseHeight)); g.position = L.guide
         }
+        toolHitRadius = L.toolHitRadius
         layoutBackplate(visible: CGRect(x: -W / 2, y: -H / 2, width: W, height: H))
     }
 
@@ -347,7 +361,7 @@ final class CarWashScene: WonderScene {
     }
 
     private func newVehicle() {
-        car.removeAllChildren(); stickers = []; wheels = []; paintLayer = nil; layeredBody = nil; mudClip = nil
+        car.removeAllChildren(); stickers = []; wheelShiny = []; wheels = []; paintLayer = nil; layeredBody = nil; mudClip = nil
         cleanAnnounced = false
         if buildLayeredVehicle() { addMud(); arrive(); return }
         let tex = ArtLoader.texture("vehicle_\(vehicleIndex % 4)") ?? Self.carTexture(kind: vehicleIndex % 3)
@@ -521,6 +535,7 @@ final class CarWashScene: WonderScene {
         updateToolLoop()
         if tool != .water { surface.settle(dt: Float(d)); if Int(t * 2) != Int((t - dt) * 2) { surfaceDirty = true } }
         drawSurface()
+        checkWheels()
         // drips run down and fall off; the dryer blows them away
         for d in drips {
             d.position.y -= CGFloat(dt) * (tool == .dryer && !fingers.isEmpty ? 160 : 26)
@@ -573,19 +588,19 @@ final class CarWashScene: WonderScene {
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         for touch in touches {
             let p = touch.location(in: self)
-            let hitR = toolButtons.count > 1 ? hypot(toolButtons[1].position.x - toolButtons[0].position.x,
-                                                      toolButtons[1].position.y - toolButtons[0].position.y) / 2 : 50
-            if let i = toolButtons.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < hitR }) {
+            if let i = toolButtons.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < toolHitRadius }) {
                 selectTool(Tool(rawValue: i)!); continue
             }
             if driveButton.xScale > 0.5, driveButton.contains(p) { driveAway(); continue }
-            if tool == .paint, let k = paintPots.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < 44 }) {
+            if tool == .paint, let k = paintPots.indices.min(by: { hypot(paintPots[$0].position.x - p.x, paintPots[$0].position.y - p.y)
+                                                                    < hypot(paintPots[$1].position.x - p.x, paintPots[$1].position.y - p.y) }),
+               hypot(paintPots[k].position.x - p.x, paintPots[k].position.y - p.y) < 40 * paintPots[k].xScale + 4 {
                 paint(Self.bodyColors[k])
                 bounceAt = t; Sfx.pop(); Sfx.say("Ooh, pretty!")
                 Burst.emit(.sparkles, at: CGPoint(x: car.position.x, y: car.position.y + body.size.height * 0.5), in: self, count: 14)
                 continue
             }
-            if let g = guide, g.contains(scenePoint: p, in: self) { g.poke(); continue }
+            if let g = guide, !g.isHidden, g.contains(scenePoint: p, in: self) { g.poke(); continue }
             if p.y > size.height * 0.02, abs(p.x) < size.width * 0.4, !body.contains(car.convert(p, from: self)) {
                 if backplate != nil { flashLamps() } else { setGarage(open: !garageOpen) }
                 continue

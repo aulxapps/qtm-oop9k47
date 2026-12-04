@@ -8,16 +8,20 @@ struct GamePlayerView: View {
     @Environment(\.gamesPaused) private var paused
 
     var body: some View {
-        ZStack(alignment: .topLeading) {
-            switch entry.kind {
-            case .classic(let template):
-                ClassicGameHost(template: template, paused: paused)
-            case .premium(let game):
-                PremiumGameHost(game: game)
+        GeometryReader { _ in      // re-evaluated on every window change, so the insets below stay current
+            ZStack(alignment: .topLeading) {
+                switch entry.kind {
+                case .classic(let template):
+                    ClassicGameHost(template: template, paused: paused)
+                case .premium(let game):
+                    PremiumGameHost(game: game, paused: paused)
+                }
+                // Inside the real safe area (notch side in landscape, rounded corners, iPhone Duo inner display).
+                BackToLibraryButton(world: entry.world)
+                    .padding(.leading, 14 + SafeArea.leading)
+                    .padding(.top, 10 + SafeArea.top)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
             }
-            BackToLibraryButton(world: entry.world)
-                .padding(.leading, 14)
-                .padding(.top, 10)
         }
         .ignoresSafeArea()
         .onAppear { FunnyVoice.shared.teach(entry.spokenName) }
@@ -138,16 +142,19 @@ struct DirectTouchView: UIViewRepresentable {
 
 struct PremiumGameHost: View {
     let game: PremiumGame
+    /// Rest time / parental pause: freezes the scene, which also silences its speech and sound loops.
+    var paused: Bool = false
     @State private var scene: WonderScene?
 
     var body: some View {
         ZStack {
             if let scene {
-                SpriteView(scene: scene, preferredFramesPerSecond: 60, options: [.ignoresSiblingOrder])
+                SpriteView(scene: scene, isPaused: paused, preferredFramesPerSecond: 60, options: [.ignoresSiblingOrder])
             } else {
                 Color(red: 0.98, green: 0.95, blue: 0.92)
             }
         }
+        .onChange(of: paused) { _, now in scene?.isPaused = now }   // scene-level: stops speech and loops too
         .onAppear {
             guard scene == nil else { return }
             let s: WonderScene
@@ -166,6 +173,7 @@ struct PremiumGameHost: View {
             case .oceanParadise: s = OceanParadiseScene(size: sz)
             case .trainJourney: s = TrainJourneyScene(size: sz)
             }
+            s.isPaused = paused
             s.scaleMode = .resizeFill
             scene = s
         }

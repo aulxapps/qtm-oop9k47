@@ -113,6 +113,17 @@ struct CarWashSurface {
     var shineFraction: Float { fraction { shine[$0] > 0.6 } }
     /// Forgiving: 97% of the bodywork is enough, so a missed corner never stalls a toddler.
     var isClean: Bool { cleanFraction >= 0.97 && dryFraction >= 0.97 }
+    /// Progress of one region (e.g. a wheel): fraction of its solid cells with mud gone. 1 when it has no cells.
+    func cleanFraction(u: Float, v: Float, radius: Float) -> Float {
+        let cs = cells(u: u, v: v, radius: radius)
+        guard !cs.isEmpty else { return 1 }
+        return Float(cs.filter { mud[$0.0] < 0.08 }.count) / Float(cs.count)
+    }
+    /// Index of each region that has just become clean (≥ 95%), given which were already celebrated.
+    func newlyCleanRegions(_ regions: [(u: Float, v: Float, r: Float)], celebrated: [Bool]) -> [Int] {
+        regions.indices.filter { !(celebrated.indices.contains($0) && celebrated[$0]) && cleanFraction(u: regions[$0].u, v: regions[$0].v, radius: regions[$0].r) >= 0.95 }
+    }
+
     var averageWet: Float { average(wet) }
     var averageShine: Float { average(shine) }
     private func average(_ a: [Float]) -> Float {

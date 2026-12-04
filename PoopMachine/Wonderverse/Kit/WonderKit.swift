@@ -314,13 +314,15 @@ class WonderScene: SKScene {
 
     override func willMove(from view: SKView) {
         SoundEngine.shared.stopAllLoops()
+        Phonics.shared.stop()                       // leaving a game never leaves a voice talking
     }
 
     /// Rest time / parental pause silences every loop; resuming brings the room tone back.
     override var isPaused: Bool {
         didSet {
             guard isPaused != oldValue else { return }
-            if isPaused { SoundEngine.shared.stopAllLoops() } else if let a = ambience { SoundEngine.shared.startLoop(a) }
+            if isPaused { SoundEngine.shared.stopAllLoops(); Phonics.shared.stop() }
+            else if let a = ambience { SoundEngine.shared.startLoop(a) }
         }
     }
 

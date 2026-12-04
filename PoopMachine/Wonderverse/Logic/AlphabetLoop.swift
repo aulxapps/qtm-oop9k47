@@ -50,13 +50,20 @@ enum AlphabetLoop {
         return [.letterName(l), .word(word)]
     }
 
-    /// What the voice says when a room opens.
-    static func roomGreeting(letter: Character, words: [String], mode: Mode) -> [Part] {
+    /// What the voice says when a room opens. The first visit names everything in the room; return visits stay
+    /// short (just the letter) so repeat play isn't a lecture.
+    static func roomGreeting(letter: Character, words: [String], mode: Mode, firstVisit: Bool = true) -> [Part] {
         let l = Character(letter.lowercased())
-        switch mode {
-        case .explore: return [.letterName(l)] + words.map { .word($0) }
-        case .sounds:  return [.letterName(l), .sound(l)] + words.map { .word($0) }
-        }
+        let intro: [Part] = mode == .sounds ? [.letterName(l), .sound(l)] : [.letterName(l)]
+        return firstVisit ? intro + words.map { .word($0) } : intro
+    }
+
+    /// Toddlers tap the same thing again and again: the reaction always plays, but the same object only
+    /// speaks again after a short rest, so speech never stutters ("æ-æ-æ…").
+    static let repeatSpeechInterval: TimeInterval = 1.5
+    static func shouldSpeak(now: TimeInterval, lastSpoken: TimeInterval?) -> Bool {
+        guard let last = lastSpoken else { return true }
+        return now - last >= repeatSpeechInterval
     }
 
     // MARK: Object-specific reactions

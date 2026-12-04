@@ -42,8 +42,41 @@ for w in ['aeroplane', 'eagle', 'giraffe', 'ice cream', 'owl', 'unicorn', 'UFO']
 check(speech('apple', 'a', 'sounds') == [('sound', 'a'), ('sound', 'a'), ('word', 'apple')], 'apple')
 print(f'Alphabet Village: {n} objects in 26 rooms checked (speech in both modes, reactions, voices)')
 
-if os.path.exists(os.path.join(ROOT, 'scripts/check_carwash.py')):
-    import runpy; fails += runpy.run_path(os.path.join(ROOT, 'scripts/check_carwash.py')).get('FAILS', [])
+# repeat behaviour (mirror of AlphabetLoop.shouldSpeak / roomGreeting)
+iv = float(re.search(r'repeatSpeechInterval: TimeInterval = ([\d.]+)', loop).group(1))
+should = lambda now, last: last is None or now - last >= iv
+check(should(10, None) and not should(10.4, 10) and should(10 + iv, 10), 'repeat-tap speech rule')
+check('firstVisit ? intro + words.map' in loop, 'return visits use the short greeting')
+check('visitedRooms' in village and 'shouldSpeak(now: t, lastSpoken:' in village, 'scene uses repeat/revisit rules')
+print(f'Alphabet Village repeat: same object re-speaks after {iv}s; return visits say only the letter (+ sound in Sounds mode)')
+
+# offline + audio safety (static, whole app)
+import glob
+code = {f: open(f).read() for f in glob.glob(os.path.join(ROOT, 'PoopMachine/**/*.swift'), recursive=True)}
+net = [os.path.relpath(f, ROOT) for f, t in code.items()
+       if re.search(r'\b(URLSession|URLRequest|NWConnection|NWPathMonitor|WKWebView|SFSafariViewController)\b', re.sub(r'//.*', '', t))]
+check(not net, f'network APIs in app code: {net}')
+kit = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/Kit/WonderKit.swift')]
+check('Phonics.shared.stop()                       // leaving a game' in kit, 'speech stops when a game is left')
+check(re.search(r'if isPaused \{ SoundEngine.shared.stopAllLoops\(\); Phonics.shared.stop\(\) \}', kit) is not None, 'pause silences speech and loops')
+host = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/Library/GamePlayerView.swift')]
+check('PremiumGameHost(game: game, paused: paused)' in host and 'scene?.isPaused = now' in host, 'rest time pauses premium games')
+check('padding(.leading, 14 + SafeArea.leading)' in host and 'padding(.top, 10 + SafeArea.top)' in host, 'back button inside safe area')
+emoji = []
+for f in ('PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift', 'PoopMachine/Wonderverse/Games/CarWashScene.swift'):
+    for n, line in enumerate(open(os.path.join(ROOT, f)), 1):
+        if 'T("' in line: continue                       # placeholder art keys (dev only; replaced by bundled art)
+        for lit in re.findall(r'"([^"\\]*)"', line):
+            if any(0x2600 <= ord(c) <= 0x27BF or ord(c) >= 0x1F300 for c in lit): emoji.append(f'{f.split("/")[-1]}:{n}')
+check(not emoji, f'emoji in child-facing labels: {emoji}')
+cat = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/GameCatalog.swift')]
+check(cat.count('inDevelopment: true') == 12, 'all 12 premium games still behind the developer switch')
+print('Offline/audio: no network APIs; speech + loops stop on exit/pause; rest time pauses premium games; back button in safe area; '
+      'no emoji labels; 12 premium games gated')
+
+import runpy
+for extra in ('scripts/check_carwash.py', 'scripts/check_carwash_layout.py'):
+    if os.path.exists(os.path.join(ROOT, extra)): fails += runpy.run_path(os.path.join(ROOT, extra)).get('FAILS', [])
 
 if fails:
     print('FAIL'); [print(' -', f) for f in fails]; sys.exit(1)

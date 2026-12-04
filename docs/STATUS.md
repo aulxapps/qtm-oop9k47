@@ -7,6 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this batch) | vehicle_1 van integrated (measured hubs (407.5,790)/(1053,790) r134, baseline 925 vs estimate (409,794)/(1056,794)/925); paint mask now body-colour based (glass, parcels, awning, face, cheeks, lights protected); Car Wash layout from window+safe areas (14 shapes: no overlaps, hit radius ≥26.7 pt); per-wheel progress; back button in safe area; rest time now pauses premium games and silences speech; Alphabet repeat-tap and revisit rules; emoji label removed. `python3 scripts/check_logic.py` passes | Next art: obj_alligator_open / obj_alligator_blink, then village_bg |
 | 4e73beb | Car Wash backplate (floor row 1180 locked to tyres, ≤0.8 pt error in 6 window shapes, live reflow without rebuild); 63-title catalogue reconciled (32+31, originals kept); Alphabet Village Explore/Sounds with true en-AU first sounds + 92 object reactions; tactile Car Wash surface. `python3 scripts/check_logic.py` passes | Next art: vehicle_1 + hub hints, obj_alligator_open/blink, village_bg |
 | e00cd09 | Synthesised loop channel (water spray, scrub, dryer air, garage tone, birdsong): seamless crossfade, fades, follows parent sound/volume, silenced on pause/rest and on exit; Car Wash tool loops follow fingers; Alphabet Village birdsong | Next art from queue; expression rig spec |
 | 55ce776 | Unit + UI test targets added; VoiceOver LEARN/FUN on Home; card/back identifiers; alphabet data checked against the tests (26 rooms; X uses end /ks/) | — |
@@ -17,10 +18,10 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 |---|---|---|---|
 | No macOS/Xcode host | Compiling, tests, native review, TestFlight | Final stage only: a Mac with Xcode 27.1, or (b) below | Only connected device is Windows `aulakhz` (win32 x64) |
 | Hosted macOS minutes can't be verified as free | Same as above, if a Mac isn't available | Owner checks GitHub → Settings → Billing → Actions minutes left for the month | Session's GitHub token is repo-scoped (billing API returns 403); private macOS minutes count 10× |
-| Missing artwork | Child visibility of each premium game | Supply files per `art/manifest.json` (queue below) | `check_assets.py`: alphabetVillage 6/100, carWash 3/14, others 0 |
+| Missing artwork | Child visibility of each premium game | Supply files per `art/manifest.json` (queue below) | `check_assets.py`: alphabetVillage 6/100, carWash 4/14, others 0 |
 
 ## Art queue (priority)
-1. `vehicle_1` 1536×1024 mint, side view facing right (send hub centres + tyre baseline) · 2. `obj_alligator_open`, `obj_alligator_blink`, `obj_ant_blink` · 3. `village_bg`,
+1. `obj_alligator_open`, `obj_alligator_blink`, `obj_ant_blink` · 3. `village_bg`,
 `village_house_0…5` · 4. letters B–Z objects · 5. `vehicle_1…3` (send hub centres + tyre baseline with each) and wash
 tools · 6. remaining 10 covers, then each game's backgrounds and objects.
 

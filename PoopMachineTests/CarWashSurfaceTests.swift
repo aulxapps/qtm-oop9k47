@@ -36,6 +36,17 @@ final class CarWashSurfaceTests: XCTestCase {
         for i in muddy { XCTAssertEqual(s.shine[i], 0) }
     }
 
+    func testEachWheelCelebratesOnceWhenClean() {
+        var s = muddy(9)
+        let wheels: [(u: Float, v: Float, r: Float)] = [(0.22, 0.2, 0.1), (0.77, 0.2, 0.1)]
+        XCTAssertEqual(s.newlyCleanRegions(wheels, celebrated: [false, false]), [])
+        for _ in 0..<60 { s.apply(.soap, u: 0.22, v: 0.2, radius: 0.13, dt: 1.0 / 30) }
+        for _ in 0..<120 { s.apply(.brush, u: 0.22, v: 0.2, radius: 0.13, dt: 1.0 / 30) }
+        XCTAssertEqual(s.newlyCleanRegions(wheels, celebrated: [false, false]), [0], "only the scrubbed wheel")
+        XCTAssertEqual(s.newlyCleanRegions(wheels, celebrated: [true, false]), [], "never twice")
+        XCTAssertLessThan(s.cleanFraction(u: 0.77, v: 0.2, radius: 0.1), 0.95)
+    }
+
     func testCalmFullWashReachesClean() {
         var s = muddy(21)
         for (tool, passes) in [(CarWashSurface.Tool.soap, 2), (.brush, 3), (.water, 2), (.dryer, 2)] {

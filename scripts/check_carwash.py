@@ -140,3 +140,36 @@ for k, ov in enumerate((a, b)):
     base = Image.fromarray(body).copy(); base.alpha_composite(Image.fromarray(np.dstack([np.asarray(ov)[..., :3], (np.asarray(ov)[..., 3] * (body[..., 3] / 255)).astype(np.uint8)])))
     sheet.alpha_composite(base, (k * (W + 20), 0))
 sheet.convert('RGB').resize((sheet.width // 2, sheet.height // 2)).save(os.path.join(ROOT, 'art/review/carwash_surface.png'))
+
+# ---------- per-wheel progress on both real vehicles ----------
+import json
+def surface_for(n):
+    body = np.asarray(Image.open(os.path.join(ROOT, f'PoopMachine/Art/Vehicles/vehicle_{n}_body.png')))
+    H, W = body.shape[:2]; rows = max(16, round(96 * H / W))
+    al = np.asarray(Image.fromarray(body[..., 3]).resize((max(1, W // 6), max(1, H // 6))))
+    so = np.zeros((rows, 96), bool)
+    for r in range(rows):
+        for c in range(96):
+            so[r, c] = al[min(al.shape[0] - 1, int((1 - (r + .5) / rows) * al.shape[0])), min(al.shape[1] - 1, int((c + .5) / 96 * al.shape[1]))] > 160
+    return Surface(96, rows, so), json.load(open(os.path.join(ROOT, f'PoopMachine/Art/Vehicles/vehicle_{n}.json')))
+def clean_frac(s, u, v, r):
+    cs = s.cells(u, v, r); return 1 if not cs else sum(1 for i, _ in cs if s.mud[i] < .08) / len(cs)
+for n in (0, 1):
+    if not os.path.exists(os.path.join(ROOT, f'PoopMachine/Art/Vehicles/vehicle_{n}.json')): continue
+    s, m = surface_for(n); s.make_muddy(9)
+    sw, sh = m['size']
+    regions = [(w['x'] / sw, (sh - w['y']) / sh, .94 * (w['r'] + 2) / sw) for w in m['wheels']]
+    check(all(clean_frac(s, *rg) < .95 for rg in regions), f'vehicle_{n}: a wheel starts clean')
+    u, v, r = regions[0]
+    for _ in range(60): s.apply('soap', u, v, .13, 1 / 30)
+    for _ in range(150): s.apply('brush', u, v, .13, 1 / 30)
+    newly = [i for i, rg in enumerate(regions) if clean_frac(s, *rg) >= .95]
+    check(newly == [0], f'vehicle_{n}: scrubbing the rear wheel cleaned {newly}')
+    # whole-vehicle calm wash also works on this body
+    F = Surface(s.cols, s.rows, s.solid.reshape(s.rows, s.cols)); F.make_muddy(4)
+    for tool, passes in (('soap', 2), ('brush', 3), ('water', 2), ('dryer', 2)):
+        for _ in range(passes):
+            for vv in np.linspace(.04, .96, 13):
+                for uu in np.linspace(.02, .98, 24): F.apply(tool, uu, vv, .13, 1 / 30)
+    check(F.is_clean, f'vehicle_{n}: scripted wash not clean ({F.clean:.3f}/{F.dry:.3f})')
+    print(f'vehicle_{n}: wheels at u={[round(r[0], 2) for r in regions]} — scrubbing the rear wheel celebrates only it; full wash clean={F.is_clean}')

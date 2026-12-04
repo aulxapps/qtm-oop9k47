@@ -1,4 +1,31 @@
 {
- "vehicle_0": {"hubs": [[408, 747], [1107, 747]], "baseline": 881,
-               "note": "Family car. Hub centres and tyre baseline supplied by the coordinator (source pixels, 1536x1024)."}
+ "vehicle_0": {
+  "hubs": [
+   [
+    408,
+    747
+   ],
+   [
+    1107,
+    747
+   ]
+  ],
+  "baseline": 881,
+  "note": "Family car. Hub centres and tyre baseline supplied by the coordinator (source pixels, 1536x1024).",
+  "light_bezel_px": 16
+ },
+ "vehicle_1": {
+  "hubs": [
+   [
+    409,
+    794
+   ],
+   [
+    1056,
+    794
+   ]
+  ],
+  "baseline": 925,
+  "note": "Delivery van. Hub/baseline estimates from the coordinator; measured tyre rings (407.5,790)/(1053,790) r134, bottom 924."
+ }
 }

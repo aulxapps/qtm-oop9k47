@@ -154,22 +154,42 @@ def process_vehicle(src, name, im):
     S, V, Hh = hsv[..., 1].astype(np.float32) / 255, hsv[..., 2].astype(np.float32) / 255, hsv[..., 0]
     solid = alpha > 200
     E = lambda k: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
-    glass = solid & (Hh >= 85) & (Hh <= 125) & (S > 0.25)                       # windows (any blue/cyan glass)
-    dark = solid & (V < 0.45)                                                   # tyres, mouth, outlines
-    warm = solid & (S > 0.55) & ((Hh < 38) | (Hh > 160)) & (V > 0.5)            # tail/head light faces
+    nowheel = solid.copy()
+    for (wx, wy, wr) in wheels: cv2.circle(nowheel.view(np.uint8), (int(wx), int(wy)), int(wr * 1.1), 0, -1)
+    # The vehicle's own body colour = the most common chroma (Lab a*, b*) on its solid, non-wheel pixels.
+    # Paint = pixels near that chroma, shading included (lightness may vary); every other colour is protected
+    # by construction: glass, parcels, awnings, faces, cheeks, lights, trim, tyres.
+    labi = cv2.cvtColor(fg, cv2.COLOR_RGB2LAB).astype(np.float32)
+    A, B, Lc = labi[..., 1] - 128, labi[..., 2] - 128, labi[..., 0] * 100 / 255
+    sel = nowheel & (Lc > 35)
+    hist, ae, be = np.histogram2d(A[sel], B[sel], bins=64, range=[[-64, 64], [-64, 64]])
+    hist = cv2.GaussianBlur(hist.astype(np.float32), (5, 5), 0)
+    ia, ib = np.unravel_index(np.argmax(hist), hist.shape)
+    ma, mb = (ae[ia] + ae[ia + 1]) / 2, (be[ib] + be[ib + 1]) / 2
+    dist = np.sqrt((A - ma) ** 2 + (B - mb) ** 2)
+    # same hue as the body but paler (specular highlights, rim light) is bodywork too
+    mm = max(1e-3, float(np.hypot(ma, mb))); cm = np.hypot(A, B)
+    cosang = (A * ma + B * mb) / np.maximum(cm * mm, 1e-3)
+    paler = (cm > 0.25 * mm) & (cm < 1.9 * mm) & (cosang > 0.93) & (mm > 8)
+    tyreless = solid.copy()                              # paint may run right up to the tyre edge (+1 px)
+    for (wx, wy, wr) in wheels: cv2.circle(tyreless.view(np.uint8), (int(round(wx)), int(round(wy))), int(wr + 1), 0, -1)
+    bodycol = tyreless & ((dist < 13) | paler) & (Lc > 30)
+    glass = solid & (Hh >= 85) & (Hh <= 125) & (S > 0.25) & ~bodycol            # windows (any blue/teal not body)
+    dark = solid & (V < 0.45)                                                   # tyres, eyes, mouth, outlines
+    warm = solid & (S > 0.55) & ((Hh < 38) | (Hh > 160)) & (V > 0.5) & ~bodycol  # tail/head/fog light faces
     for (wx, wy, wr) in wheels: cv2.circle(warm.view(np.uint8), (int(wx), int(wy)), int(wr * 1.15), 0, -1)
     nl, ll, stl, _ = cv2.connectedComponentsWithStats(warm.astype(np.uint8))
-    lights = np.isin(ll, [i for i in range(1, nl) if stl[i, 4] > 400])
+    bezel = int(hint.get('light_bezel_px', 4))       # rim kept around each light (family car: 16 px cream bezel)
+    lights = np.isin(ll, [i for i in range(1, nl) if 400 < stl[i, 4] < 16000])  # light-sized only (not awnings)
     def fill_holes(m):   # glints inside windows, eyes inside the headlight face
         m = m.astype(np.uint8); ff = np.zeros((m.shape[0] + 2, m.shape[1] + 2), np.uint8); f = m.copy()
         cv2.floodFill(f, ff, (0, 0), 1); return (m | (1 - f)).astype(bool)
     glass = fill_holes(cv2.morphologyEx(glass.astype(np.uint8), cv2.MORPH_CLOSE, E(9)))
     lights = fill_holes(cv2.morphologyEx(lights.astype(np.uint8), cv2.MORPH_CLOSE, E(9)))
     protect = cv2.dilate(glass.astype(np.uint8), E(5)) | cv2.dilate(dark.astype(np.uint8), E(5)) | \
-              cv2.dilate(lights.astype(np.uint8), E(33))                        # 16 px: light bezel rings stay
-    # everything else that is solid is painted bodywork, including its shading (shade is carried by `lum`)
-    paint = (solid & (protect == 0) & (S < 0.55)).astype(np.uint8)
-    for (wx, wy, wr) in wheels: cv2.circle(paint, (int(wx), int(wy)), int(wr * 1.03), 0, -1)
+              cv2.dilate(lights.astype(np.uint8), E(2 * bezel + 1))             # light bezel rings stay
+    paint = (bodycol & (protect == 0)).astype(np.uint8)
+    for (wx, wy, wr) in wheels: cv2.circle(paint, (int(round(wx)), int(round(wy))), int(wr + 1), 0, -1)
     paint = cv2.morphologyEx(cv2.morphologyEx(paint, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)), cv2.MORPH_CLOSE, E(5))
     lum = cv2.cvtColor(fg, cv2.COLOR_RGB2GRAY).astype(np.float32)
     lum = np.clip(lum / max(1, np.percentile(lum[paint > 0], 98) if paint.any() else 255) * 255, 0, 255).astype(np.uint8)
