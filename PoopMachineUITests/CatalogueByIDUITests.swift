@@ -6,7 +6,7 @@ final class CatalogueByIDUITests: XCTestCase {
     /// Built premium games (real route + scene), hidden from children until art is approved.
     static let builtPremium: [(id: String, world: String)] = [
         ("alphabetVillage", "learn"), ("numberIsland", "learn"), ("colourLab", "learn"), ("phonicsExpress", "learn"), ("shapeFactory", "learn"),
-        ("writingGarden", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
+        ("writingGarden", "learn"), ("first500Words", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
         ("oceanParadise", "fun"), ("trainJourney", "fun"),
     ]
     /// The original 26 games. They stay until an approved replacement is ready.
@@ -20,7 +20,7 @@ final class CatalogueByIDUITests: XCTestCase {
     ]
     /// Approved tracker titles with no route yet (developer-only "In production" tiles, never playable).
     static let planned: [(id: String, world: String)] = [
-        ("first500Words", "learn"), ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("bigSmallWorld", "learn"),
+        ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("bigSmallWorld", "learn"),
         ("numberConstruction", "learn"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("discoverUniverse", "learn"), ("seedToFlower", "learn"),
         ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"),
         ("healthyHabits", "learn"), ("roadSafetyTown", "learn"), ("recyclingCentre", "learn"), ("memoryMansion", "learn"), ("shadowTheatre", "learn"),

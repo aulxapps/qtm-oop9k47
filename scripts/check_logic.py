@@ -70,16 +70,16 @@ for f in ('PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift', 'PoopMachi
             if any(0x2600 <= ord(c) <= 0x27BF or ord(c) >= 0x1F300 for c in lit): emoji.append(f'{f.split("/")[-1]}:{n}')
 check(not emoji, f'emoji in child-facing labels: {emoji}')
 cat = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/GameCatalog.swift')]
-check(cat.count('inDevelopment: true') == 12, 'all 12 premium games still behind the developer switch')
+check(cat.count('inDevelopment: true') == 13, 'all 13 premium games still behind the developer switch')
 print('Offline/audio: no network APIs; speech + loops stop on exit/pause; rest time pauses premium games; back button in safe area; '
-      'no emoji labels; 12 premium games gated')
+      'no emoji labels; 13 premium games gated')
 
 # both libraries: what a child sees vs the developer switch; free games; vehicle data integrity
 ents = re.findall(r'id: "([^"]+)", title: "[^"]+", spokenName: "[^"]*", world: \.(\w+), kind: \.(\w+)\((?:\.(\w+))?.*?\)(.*?)\),\n', cat)
 lib = {w: [i for i, ww, k, _, rest in ents if ww == w and (k == 'classic' or 'inDevelopment: true' not in rest)] for w in ('learn', 'fun')}
 dev = {w: [i for i, ww, *_ in ents if ww == w] for w in ('learn', 'fun')}
 check(len(lib['learn']) == 9 and len(lib['fun']) == 17, f"child libraries should show the original 9 + 17, got {len(lib['learn'])} + {len(lib['fun'])}")
-check(len(dev['learn']) == 15 and len(dev['fun']) == 23, 'developer switch should add the 6 + 6 premium games')
+check(len(dev['learn']) == 16 and len(dev['fun']) == 23, 'developer switch should add the 7 + 6 premium games')
 store = code[os.path.join(ROOT, 'PoopMachine/Support/Store.swift')]
 check('static let freeTemplates: [GameTemplate] = [.bubblePop, .abc, .flush]' in store, 'free games changed')
 veh = sorted(glob.glob(os.path.join(ROOT, 'PoopMachine/Art/Vehicles/vehicle_*_body.png')))
@@ -93,7 +93,7 @@ print(f"Libraries: child LEARN {len(lib['learn'])} / FUN {len(lib['fun'])} origi
       f"{len(dev['learn'])} / {len(dev['fun'])}; free games unchanged; {len(veh)} layered vehicles complete; covers ≥150 pt")
 
 import runpy
-for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py', 'scripts/check_village_layout.py', 'scripts/inventory.py', 'scripts/check_pose_pipeline.py'):
+for extra in ('scripts/check_play_rules.py', 'scripts/check_carwash.py', 'scripts/check_carwash_layout.py', 'scripts/check_carwash_qa.py', 'scripts/check_village_layout.py', 'scripts/check_wordbook.py', 'scripts/inventory.py', 'scripts/check_pose_pipeline.py'):
     if os.path.exists(os.path.join(ROOT, extra)): fails += runpy.run_path(os.path.join(ROOT, extra)).get('FAILS', [])
 
 if fails:

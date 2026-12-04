@@ -28,5 +28,7 @@ enum LaunchOptions {
     static var startScreen: String? { d.string(forKey: "startScreen") }
     /// UI tests only: open an Alphabet Village room directly ("a"…"z") and place room objects deterministically.
     static var openRoom: Character? { d.string(forKey: "openRoom")?.lowercased().first }
+    /// UI tests only: open a My First 500 Words group directly (group id, e.g. "farm").
+    static var openGroup: String? { d.string(forKey: "openGroup") }
     static var uiTestLayout: Bool { d.bool(forKey: "uiTestLayout") }
 }
