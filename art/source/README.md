@@ -9,3 +9,4 @@ Supplied files as received (before processing) live in `art/incoming/`:
 | File | Used as | Size | SHA-256 |
 |---|---|---|---|
 | `learn-library-preview.png` | `PoopMachine/Art/Home/library_learn.jpg` (JPEG q90, 1024×1536) | 1024×1536 RGB PNG, 2,682,847 bytes | `db858a891cb253802814d077b53c72312d28be100fb3663df31e3bb67e6f5577` |
+| `fun-library-preview.png` | `PoopMachine/Art/Home/library_fun.jpg` (JPEG q90, 1024×1536) | 1024×1536 RGB PNG, 2,562,106 bytes | `1e1dafdd94b7ba28777fe87fe8776e4fc39fa5c6d0186dfc1948f331137de08b` |

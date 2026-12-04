@@ -243,7 +243,10 @@ struct GameCoverCard: View {
         }
         .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(.white, lineWidth: 5))
-        .shadow(color: entry.world.deep.opacity(0.28), radius: 12, y: 6)
+        // White rims alone are ~1.5:1 against the cream room walls; a soft outer ring in the world's
+        // colour plus a firmer shadow keeps every cover clearly separated from the artwork.
+        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(entry.world.deep.opacity(0.35), lineWidth: 2).padding(-2.5))
+        .shadow(color: entry.world.deep.opacity(0.38), radius: 14, y: 7)
         .saturation(entry.isUnlocked ? 1 : 0.55)
     }
 }
