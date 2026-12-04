@@ -522,6 +522,13 @@
      "obj_letter_block",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_phonicsExpress",
+    "phonics_bg",
+    "obj_locomotive",
+    "obj_carriage",
+    "obj_letter_block"
    ]
   },
   "shapeFactory": {
@@ -3034,6 +3041,12 @@
      "obj_alligator",
      "object"
     ]
+   ],
+   "pendingApproval": [
+    "cover_patternRailway",
+    "railway_bg",
+    "railway_engine",
+    "railway_carriage"
    ]
   },
   "bigSmallWorld": {

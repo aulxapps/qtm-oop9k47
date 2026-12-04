@@ -15,3 +15,5 @@ cut-out rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text, num
 The app draws one engine and five identical wagons in a row, each one "unit" wide, so engine and wagon should fill
 about 92% of the frame width and share one baseline. The load stands on the wagon bed; the empty wagon gets a gold ring
 from the app. Choice plates, progress dots and the hint glow are drawn by the app and need no art.
+
+**Batch 11 candidates (5 Dec 2026):** the cover, scenery, engine and wagon are bundled as locally drawn candidates awaiting approval (`art/review/batch11/`). Checked against this brief: rail top on row 520, engine and wagon wheels on row 940, wagon bed on row 560, both 91% of the frame wide. File gap: none. Approval gap: those 4 files. The train is small on the cover.

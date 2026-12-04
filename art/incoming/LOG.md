@@ -553,3 +553,33 @@
 - ✅ `obj_paintbrush` → Art/Objects/obj_paintbrush.png 720×570 RGBA (subject fills 38% of its box)
 
 - ℹ️ **Artwork batch 10** (2026-12-05): all four pictures of `writingGarden` and all five of `colourLab` were **drawn locally** by `scripts/compose_art_batch10.py`. Pending approval, developer-only. `art/review/batch10/PROVENANCE.md`.
+
+**cover_patternRailway.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 160,830 bytes, sha256 `236153edc5eb04b8fbd4687a3e39fe6815091570264a5e461bd91039438ea245`
+- ✅ `cover_patternRailway` → Art/Covers/cover_patternRailway.jpg 1024×1024
+
+**cover_phonicsExpress.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 120,508 bytes, sha256 `922c2f31bfef8d451dafb9aecb726cf01188b99e6b493493316ad2491d5a2bbf`
+- ✅ `cover_phonicsExpress` → Art/Covers/cover_phonicsExpress.jpg 1024×1024
+
+**obj_carriage.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,682 bytes, sha256 `015945d21ab8a7a9bb66b27ba053d16e7306566d49596d3d96e9641412ee771d`
+- ✅ `obj_carriage` → Art/Objects/obj_carriage.png 900×600 RGBA (subject fills 77% of its box)
+
+**obj_letter_block.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,661 bytes, sha256 `e5e10bd11b064285e411e04bf9780bf77bc0d89885348635160c3bf599ba2bab`
+- ✅ `obj_letter_block` → Art/Objects/obj_letter_block.png 771×771 RGBA (subject fills 95% of its box)
+
+**obj_locomotive.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 98,887 bytes, sha256 `7f66d9694d4fa9f8a3fa868c79ce7bd592c84875dadcdff230b4cb6cd8d51a8e`
+- ✅ `obj_locomotive` → Art/Objects/obj_locomotive.png 900×630 RGBA (subject fills 69% of its box)
+
+**phonics_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 37,328 bytes, sha256 `a8a43c9d989ff31a1e6e806c78b0944a4e161dcadaa04380063d725cb1f0b71c`
+- ✅ `phonics_bg` → Art/Scenes/phonics_bg.jpg 1024×1536
+
+**railway_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 43,745 bytes, sha256 `59157e9d1ad8ec29faea6447225dadb2c48478f801eb35f0d1be1306b7fd7def`
+- ✅ `railway_bg` → Art/Scenes/railway_bg.jpg 1024×1536
+
+**railway_carriage.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,434 bytes, sha256 `9abc203fba23d1221bdbcc7c489f074ccf695b8f78835a61d8d6b4b91d533106`
+- ✅ `railway_carriage` → Art/Sprites/railway_carriage.png 900×372 RGBA (subject fills 72% of its box)
+
+**railway_engine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 98,991 bytes, sha256 `d0544460d69013ff75c3e6fedc8a805e19504feaed9833024cf8174ece92ae49`
+- ✅ `railway_engine` → Art/Sprites/railway_engine.png 900×630 RGBA (subject fills 69% of its box)
+
+- ℹ️ **Artwork batch 11** (2026-12-05): `cover_patternRailway`, `railway_bg`, `railway_engine`, `railway_carriage` and `cover_phonicsExpress`, `phonics_bg`, `obj_locomotive`, `obj_carriage`, `obj_letter_block` were **drawn locally** by `scripts/compose_art_batch11.py` (the railway cover also places the approved `obj_apple` and `obj_ant`). Pending approval, developer-only. `art/review/batch11/PROVENANCE.md`.
+- ℹ️ **Provenance record added** (2026-12-05): `cover_livingStorybooks` (bundled sha256 e70efcd3fd5979c4…, source bfafe42a64ff0be4…, commit 7d7b900) now has `art/review/batch0/PROVENANCE.md`, written from git history and this log only. The file itself was not touched. Still pending approval.

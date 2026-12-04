@@ -1,0 +1,15 @@
+{
+ "batch": "batch0",
+ "script": "scripts/compose_cover_storybooks_v2.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_livingStorybooks": {
+   "game": "livingStorybooks",
+   "source_sha256": "bfafe42a64ff0be441b4b7cde36a33b4828f94785b506d30190e3b93bca9c420",
+   "bundled": "PoopMachine/Art/Covers/cover_livingStorybooks.jpg",
+   "bundled_sha256": "e70efcd3fd5979c47b62321995145835b49539ccabe0a286201b78642bf62e03",
+   "bundled_bytes": 152572,
+   "made_from": "composed by scripts/compose_cover_storybooks_v2.py (candidate B, commit 7d7b900, 4 Dec 2026) from the approved layers village_interior, obj_ant, obj_apple, obj_alligator plus a book, light and sparkles drawn in the script; candidate A (commit b4d040a) is kept as art/review/cover_livingStorybooks_A.png"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "batch": "batch11",
+ "script": "scripts/compose_art_batch11.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_patternRailway": {
+   "game": "patternRailway",
+   "source_sha256": "236153edc5eb04b8fbd4687a3e39fe6815091570264a5e461bd91039438ea245",
+   "bundled": "PoopMachine/Art/Covers/cover_patternRailway.jpg",
+   "bundled_sha256": "44ae5df524f4d75f063a854fd2d71e4f4cbdc3d71b7ec465dfa7a8edfbd7b011",
+   "bundled_bytes": 63926,
+   "made_from": "drawn in the script (engine, three wagons, track, hills) plus the approved cut-outs obj_apple and obj_ant as the loads"
+  },
+  "railway_bg": {
+   "game": "patternRailway",
+   "source_sha256": "59157e9d1ad8ec29faea6447225dadb2c48478f801eb35f0d1be1306b7fd7def",
+   "bundled": "PoopMachine/Art/Scenes/railway_bg.jpg",
+   "bundled_sha256": "449aed13d04161aedafe47222331f17d40c2d31722e3f6cd6b0a2bdfa6aa4684",
+   "bundled_bytes": 33718,
+   "made_from": "drawn entirely in the script (sky, hills, one level track with its rail top on row 520, plain meadow)"
+  },
+  "railway_engine": {
+   "game": "patternRailway",
+   "source_sha256": "d0544460d69013ff75c3e6fedc8a805e19504feaed9833024cf8174ece92ae49",
+   "bundled": "PoopMachine/Art/Sprites/railway_engine.png",
+   "bundled_sha256": "0bea08c21a87a7e3def27a6e3662ce7fd6a7e15835082d8585c772e7ff155c73",
+   "bundled_bytes": 153108,
+   "made_from": "drawn entirely in the script"
+  },
+  "railway_carriage": {
+   "game": "patternRailway",
+   "source_sha256": "9abc203fba23d1221bdbcc7c489f074ccf695b8f78835a61d8d6b4b91d533106",
+   "bundled": "PoopMachine/Art/Sprites/railway_carriage.png",
+   "bundled_sha256": "797f050ee0d6645e2b85325ead585f551317703df883621599fff3ad28ee222a",
+   "bundled_bytes": 57380,
+   "made_from": "drawn entirely in the script"
+  },
+  "cover_phonicsExpress": {
+   "game": "phonicsExpress",
+   "source_sha256": "922c2f31bfef8d451dafb9aecb726cf01188b99e6b493493316ad2491d5a2bbf",
+   "bundled": "PoopMachine/Art/Covers/cover_phonicsExpress.jpg",
+   "bundled_sha256": "2a588ae4255959941791841076f46f7c2ad42d7d218d467a7d3c85dec1a9cc16",
+   "bundled_bytes": 56749,
+   "made_from": "drawn entirely in the script (engine, three wagons with blank blocks, sound curves; no letters)"
+  },
+  "phonics_bg": {
+   "game": "phonicsExpress",
+   "source_sha256": "a8a43c9d989ff31a1e6e806c78b0944a4e161dcadaa04380063d725cb1f0b71c",
+   "bundled": "PoopMachine/Art/Scenes/phonics_bg.jpg",
+   "bundled_sha256": "ea47d12502237da8ae64d0c363884fec211e3848ec4cbc5355bd2100967864a4",
+   "bundled_bytes": 21390,
+   "made_from": "drawn entirely in the script (sky, hills, trees, plain meadow)"
+  },
+  "obj_locomotive": {
+   "game": "phonicsExpress",
+   "source_sha256": "7f66d9694d4fa9f8a3fa868c79ce7bd592c84875dadcdff230b4cb6cd8d51a8e",
+   "bundled": "PoopMachine/Art/Objects/obj_locomotive.png",
+   "bundled_sha256": "547e5cb7e1b1db7a3faa2045fcf4c2d6d4af01e078cc639f6ebf09d9a20f5ca6",
+   "bundled_bytes": 128852,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_carriage": {
+   "game": "phonicsExpress",
+   "source_sha256": "015945d21ab8a7a9bb66b27ba053d16e7306566d49596d3d96e9641412ee771d",
+   "bundled": "PoopMachine/Art/Objects/obj_carriage.png",
+   "bundled_sha256": "a3ac717b383554e2ab448c0f4e383c6eb8eaf8e6c1b83ce412bb8c87f1bc3b60",
+   "bundled_bytes": 86680,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_letter_block": {
+   "game": "phonicsExpress",
+   "source_sha256": "e5e10bd11b064285e411e04bf9780bf77bc0d89885348635160c3bf599ba2bab",
+   "bundled": "PoopMachine/Art/Objects/obj_letter_block.png",
+   "bundled_sha256": "ba3df945d3e6050f07171f34a54e1a553980d7078f52cd669cfea2f80b480746",
+   "bundled_bytes": 56512,
+   "made_from": "drawn entirely in the script (blank face: the app writes the letter)"
+  }
+ }
+}
