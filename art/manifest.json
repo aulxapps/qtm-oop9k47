@@ -4314,7 +4314,9 @@
     "world_outback",
     "world_arctic",
     "world_reef",
-    "obj_panda"
+    "obj_panda",
+    "obj_camel",
+    "obj_monkey"
    ]
   },
   "littleBakery": {
@@ -4595,7 +4597,8 @@
     ]
    ],
    "pendingApproval": [
-    "obj_bunny"
+    "obj_bunny",
+    "obj_duck"
    ]
   },
   "iceCreamFactory": {
