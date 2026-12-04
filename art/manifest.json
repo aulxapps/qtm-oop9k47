@@ -412,6 +412,21 @@
      "obj_chick",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_butterfly",
+    "obj_duck",
+    "obj_flower",
+    "obj_giraffe",
+    "obj_kangaroo",
+    "obj_kite",
+    "obj_monkey",
+    "obj_penguin",
+    "obj_turtle",
+    "obj_teddy",
+    "obj_umbrella",
+    "obj_whale",
+    "obj_box"
    ]
   },
   "numberIsland": {
@@ -465,6 +480,9 @@
      "obj_watermelon",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_duck"
    ]
   },
   "colourLab": {
@@ -701,6 +719,18 @@
      "obj_marble",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_wonderMachine",
+    "machine_bg",
+    "obj_hopper",
+    "obj_ramp",
+    "obj_paddle_wheel",
+    "obj_gear",
+    "obj_bell",
+    "obj_bucket",
+    "obj_go_button",
+    "obj_marble"
    ]
   },
   "animalKingdom": {
@@ -750,6 +780,10 @@
      "obj_bush",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_giraffe",
+    "obj_monkey"
    ]
   },
   "dinoNursery": {
@@ -795,6 +829,9 @@
      "obj_bubble_tub",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_leaves"
    ]
   },
   "oceanParadise": {
@@ -840,6 +877,9 @@
      "obj_fish_food",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_turtle"
    ]
   },
   "trainJourney": {
@@ -885,6 +925,10 @@
      "obj_lever",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_locomotive",
+    "obj_carriage"
    ]
   },
   "first500Words": {
@@ -2902,6 +2946,28 @@
      "obj_crane",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_duck",
+    "obj_giraffe",
+    "obj_monkey",
+    "obj_panda",
+    "obj_camel",
+    "obj_kangaroo",
+    "obj_whale",
+    "obj_turtle",
+    "obj_penguin",
+    "obj_butterfly",
+    "obj_backpack",
+    "obj_bottle",
+    "obj_teddy",
+    "obj_kite",
+    "obj_balloon",
+    "obj_bucket",
+    "obj_flower",
+    "obj_umbrella",
+    "obj_bell",
+    "obj_paintbrush"
    ]
   },
   "livingStorybooks": {
@@ -3476,6 +3542,9 @@
      "obj_anchor",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_duck"
    ]
   },
   "feelingsVillage": {
@@ -4405,7 +4474,10 @@
     "obj_monkey",
     "obj_penguin",
     "obj_whale",
-    "obj_giraffe"
+    "obj_giraffe",
+    "obj_kangaroo",
+    "obj_polarbear",
+    "obj_turtle"
    ]
   },
   "littleBakery": {
@@ -4687,7 +4759,15 @@
    ],
    "pendingApproval": [
     "obj_bunny",
-    "obj_duck"
+    "obj_duck",
+    "cover_themePark",
+    "themepark_bg",
+    "themepark_carousel",
+    "themepark_train",
+    "themepark_slide",
+    "themepark_go",
+    "obj_balloon",
+    "obj_teddy"
    ]
   },
   "iceCreamFactory": {
@@ -5006,6 +5086,10 @@
      "obj_lantern",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_teddy",
+    "obj_bunny"
    ]
   },
   "surpriseEggKingdom": {
@@ -5130,6 +5214,9 @@
      "obj_soap",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "machine_bg"
    ]
   },
   "miniatureAirport": {
@@ -5208,7 +5295,10 @@
     "airport_wave",
     "obj_suitcase",
     "obj_backpack",
-    "obj_ticket"
+    "obj_ticket",
+    "obj_teddy",
+    "obj_bunny",
+    "obj_duck"
    ]
   },
   "interactiveDollhouse": {
@@ -5291,6 +5381,10 @@
      "obj_duck",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_teddy",
+    "obj_duck"
    ]
   },
   "magicalBeach": {
@@ -5357,6 +5451,10 @@
      "obj_star",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_bucket",
+    "obj_duck"
    ]
   },
   "puppetTheatre": {
@@ -5423,6 +5521,9 @@
      "obj_bunny",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_bunny"
    ]
   },
   "animalFashionStudio": {
@@ -5815,6 +5916,9 @@
      "obj_flower",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_flower"
    ]
   },
   "happyFarm": {
@@ -5889,6 +5993,9 @@
      "obj_carrot",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_bucket"
    ]
   },
   "musicalWaterPark": {
@@ -5943,6 +6050,9 @@
      "obj_floatring",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_duck"
    ]
   },
   "toyWorkshop": {

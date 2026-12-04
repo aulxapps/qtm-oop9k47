@@ -583,3 +583,79 @@
 
 - ℹ️ **Artwork batch 11** (2026-12-05): `cover_patternRailway`, `railway_bg`, `railway_engine`, `railway_carriage` and `cover_phonicsExpress`, `phonics_bg`, `obj_locomotive`, `obj_carriage`, `obj_letter_block` were **drawn locally** by `scripts/compose_art_batch11.py` (the railway cover also places the approved `obj_apple` and `obj_ant`). Pending approval, developer-only. `art/review/batch11/PROVENANCE.md`.
 - ℹ️ **Provenance record added** (2026-12-05): `cover_livingStorybooks` (bundled sha256 e70efcd3fd5979c4…, source bfafe42a64ff0be4…, commit 7d7b900) now has `art/review/batch0/PROVENANCE.md`, written from git history and this log only. The file itself was not touched. Still pending approval.
+
+**obj_kangaroo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 506,014 bytes, sha256 `0e78532d29f4320f9dc8d9052fb2e7291e830470a059791d16a0530ade697cd3`
+- ✅ `obj_kangaroo` → Art/Objects/obj_kangaroo.png 517×882 RGBA (subject fills 59% of its box)
+
+**obj_polarbear.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 789,573 bytes, sha256 `3b2f82854f7dd722c3a46a79cc8ae6179fc27a24f1e07db5515684f0bb1b1489`
+- ✅ `obj_polarbear` → Art/Objects/obj_polarbear.png 809×900 RGBA (subject fills 78% of its box)
+
+**obj_turtle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 953,576 bytes, sha256 `81e80b923f931bbd49910e401428278486964eb0bdb94dc3dc700fdfb461aed8`
+- ✅ `obj_turtle` → Art/Objects/obj_turtle.png 900×763 RGBA (subject fills 72% of its box)
+
+**cover_themePark.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 214,868 bytes, sha256 `a9be2aba4d67ebf12dcfdab0b222f160c1b100c3ca0cbaa48cdf6e38c40b311c`
+- ✅ `cover_themePark` → Art/Covers/cover_themePark.jpg 1024×1024
+
+**cover_wonderMachine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 194,558 bytes, sha256 `75bd16d8a4c1482d3433518132fe0840c7f8651899b2c796a95497ac13d765c1`
+- ✅ `cover_wonderMachine` → Art/Covers/cover_wonderMachine.jpg 1024×1024
+
+**machine_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 32,702 bytes, sha256 `05e73193d42f8af6be2c20f0bc205a57e9f6c46df8775265be1071238e65c97d`
+- ✅ `machine_bg` → Art/Scenes/machine_bg.jpg 1024×1536
+
+**obj_balloon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,245 bytes, sha256 `1d895d91517d6f948ea9f3d3ebad5244a3b3582e4e56c3173e1a52ca03cfb661`
+- ✅ `obj_balloon` → Art/Objects/obj_balloon.png 643×900 RGBA (subject fills 59% of its box)
+
+**obj_bell.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,103 bytes, sha256 `79b0efee3308ff568fac013d8c8cd75b2bf0d2335c2db6665876c3fba8aedebf`
+- ✅ `obj_bell` → Art/Objects/obj_bell.png 848×900 RGBA (subject fills 60% of its box)
+
+**obj_bucket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,360 bytes, sha256 `b1ab9ccb9189f42d59fa349860308a95565debfa02e51aecaa11c132e1648284`
+- ✅ `obj_bucket` → Art/Objects/obj_bucket.png 815×891 RGBA (subject fills 62% of its box)
+
+**obj_gear.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 100,921 bytes, sha256 `2e88424cc96a66286d66d9ac80631b98a81bcaed3dfdf2655291f6677befafff`
+- ✅ `obj_gear` → Art/Objects/obj_gear.png 900×900 RGBA (subject fills 63% of its box)
+
+**obj_go_button.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 132,165 bytes, sha256 `10ba3f764b14952fbf42726a0c1b45310079fb895591f8334317e830dfea0bab`
+- ✅ `obj_go_button` → Art/Objects/obj_go_button.png 900×900 RGBA (subject fills 77% of its box)
+
+**obj_hopper.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,503 bytes, sha256 `024177d38b31b28e6191f677b88aed63486e6c60c1268f65c45dcfdceb4d351b`
+- ✅ `obj_hopper` → Art/Objects/obj_hopper.png 867×871 RGBA (subject fills 51% of its box)
+
+**obj_marble.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 119,787 bytes, sha256 `b29a7b7ed5dfd1921e4576fb0cff8a1cc649d7e7d94c340dfd176dc6b77c3c6e`
+- ✅ `obj_marble` → Art/Objects/obj_marble.png 871×871 RGBA (subject fills 77% of its box)
+
+**obj_paddle_wheel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 135,608 bytes, sha256 `5f147389c259038e003efed051a2ee68df234bdf1cbb1bf2ce1b97fe3ec6c7cb`
+- ✅ `obj_paddle_wheel` → Art/Objects/obj_paddle_wheel.png 821×900 RGBA (subject fills 50% of its box)
+
+**obj_ramp.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,749 bytes, sha256 `0018e5cdf31469c798e4e55f7b7ce58674c7fcf7ebfca873e86b452fbd79be77`
+- ✅ `obj_ramp` → Art/Objects/obj_ramp.png 900×633 RGBA (subject fills 39% of its box)
+
+**themepark_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 103,817 bytes, sha256 `abcb50c554f3e10e5f465a9d703a3c22f11e738b7e9dacd99053e3d714d2dfdc`
+- ✅ `themepark_bg` → Art/Scenes/themepark_bg.jpg 1024×1536
+
+**themepark_carousel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 105,404 bytes, sha256 `f63f8d0b9fab14ae93c87d0b255830d4c9b9e0d12a0e82430b6063d2609e53f1`
+- ✅ `themepark_carousel` → Art/Sprites/themepark_carousel.png 874×900 RGBA (subject fills 46% of its box)
+
+**themepark_go.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 144,174 bytes, sha256 `71da7896437929bd83d07380ca721ff2f7202d4dc9c904b7c1536af989dced35`
+- ✅ `themepark_go` → Art/Sprites/themepark_go.png 900×900 RGBA (subject fills 77% of its box)
+
+**themepark_slide.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,037 bytes, sha256 `d815023a7bc070853100c8880b28d7265415c1afc9edb7b2fba49fce72363455`
+- ✅ `themepark_slide` → Art/Sprites/themepark_slide.png 831×900 RGBA (subject fills 44% of its box)
+
+**themepark_train.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,221 bytes, sha256 `72891dca88bd297175339446b69fd5c9f7d0e4989ce96eaf3bc6297f4766ccbc`
+- ✅ `themepark_train` → Art/Sprites/themepark_train.png 900×524 RGBA (subject fills 61% of its box)
+
+**themepark_carousel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 109,339 bytes, sha256 `0c0aca73ca6d978b2cb72fbf7610de15df8fa436b579b4b435fb5a0855d01beb`
+- ✅ `themepark_carousel` → Art/Sprites/themepark_carousel.png 874×900 RGBA (subject fills 73% of its box)
+
+**obj_ramp.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 75,659 bytes, sha256 `b3423070b4886e664a432edb5dd33649a2e520811c1382aa5a849d4fbe9ac560`
+- ✅ `obj_ramp` → Art/Objects/obj_ramp.png 900×635 RGBA (subject fills 68% of its box)
+
+**cover_themePark.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 194,867 bytes, sha256 `79024a4a71f0b44922ae0a85a9a4d9718dfe6a699e75d2047750a4afb9fc1a7f`
+- ✅ `cover_themePark` → Art/Covers/cover_themePark.jpg 1024×1024
+
+**cover_wonderMachine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 191,540 bytes, sha256 `bdf2912b00eb9be02937cc0f8b2d47ce79d6f8d774bad05eca6985eef63f3b1f`
+- ✅ `cover_wonderMachine` → Art/Covers/cover_wonderMachine.jpg 1024×1024
+
+- ℹ️ **Batch 4, owner-supplied** (2026-12-05): `obj_kangaroo` third picture (sha256 ebbb2861d1eaaa66…), `obj_polarbear` (sha256 a0f6b49cfd4d0507…) and `obj_turtle` (sha256 ec52d3d51c5a934e…), ChatGPT-generated and attached by the owner, 1254×1254, hashes verified, subjects recognisable, passed `--inspect` and every cut-out check unchanged (cut-outs fill 59%, 78% and 72% of their boxes). Pending approval, developer-only. `aroundTheWorld` now has every file as a candidate.
+- ℹ️ **Artwork batch 12** (2026-12-05): seven pictures of `themePark` and ten of `wonderMachine` were **drawn locally** by `scripts/compose_art_batch12.py`; `themepark_carousel` and `obj_ramp` were redrawn as solid shapes after failing the unchanged outline check. Pending approval, developer-only. `art/review/batch12/PROVENANCE.md`.
+- ℹ️ **Pending marks completed** (2026-12-05): every recorded candidate is now marked `pendingApproval` under each game that lists it, not only the game it was recorded for (56 marks added, e.g. `machine_bg` under `ultimatePoopMachine`). No file changed.

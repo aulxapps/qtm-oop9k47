@@ -1,0 +1,143 @@
+{
+ "batch": "batch12",
+ "script": "scripts/compose_art_batch12.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_themePark": {
+   "game": "themePark",
+   "source_sha256": "79024a4a71f0b44922ae0a85a9a4d9718dfe6a699e75d2047750a4afb9fc1a7f",
+   "bundled": "PoopMachine/Art/Covers/cover_themePark.jpg",
+   "bundled_sha256": "e91322d003dbf489c63aac6202b5c30d4aecf68b92efed63ce78058befc9e4ec",
+   "bundled_bytes": 69183,
+   "made_from": "drawn entirely in the script (carousel with empty seats, balloons, bunting; the teddy and bunny of the brief are left out)"
+  },
+  "themepark_bg": {
+   "game": "themePark",
+   "source_sha256": "abcb50c554f3e10e5f465a9d703a3c22f11e738b7e9dacd99053e3d714d2dfdc",
+   "bundled": "PoopMachine/Art/Scenes/themepark_bg.jpg",
+   "bundled_sha256": "d9c17cf246521ef1789f67b97c3255d9dcb8cbb5d89461eeae559f83c110f669",
+   "bundled_bytes": 47184,
+   "made_from": "drawn entirely in the script (sky, bunting, far-off tents, open paved circle, plain path)"
+  },
+  "cover_wonderMachine": {
+   "game": "wonderMachine",
+   "source_sha256": "bdf2912b00eb9be02937cc0f8b2d47ce79d6f8d774bad05eca6985eef63f3b1f",
+   "bundled": "PoopMachine/Art/Covers/cover_wonderMachine.jpg",
+   "bundled_sha256": "3da3aa2975b26a1e7bc0281a162d9cf974c233378e2672527e2714b30c81fa75",
+   "bundled_bytes": 53096,
+   "made_from": "drawn entirely in the script (hopper, two ramps, paddle wheel, gear, bell, bucket, marbles)"
+  },
+  "machine_bg": {
+   "game": "wonderMachine",
+   "source_sha256": "05e73193d42f8af6be2c20f0bc205a57e9f6c46df8775265be1071238e65c97d",
+   "bundled": "PoopMachine/Art/Scenes/machine_bg.jpg",
+   "bundled_sha256": "24dd90f2498bd0e38131c103e7f931330b15057a23b119370f479667bf9a7e71",
+   "bundled_bytes": 29749,
+   "made_from": "drawn entirely in the script (pale pipes and a shelf of jars in the top third, plain wall, plain floor strip); also on the list of ultimatePoopMachine"
+  },
+  "themepark_carousel": {
+   "game": "themePark",
+   "source_sha256": "0c0aca73ca6d978b2cb72fbf7610de15df8fa436b579b4b435fb5a0855d01beb",
+   "bundled": "PoopMachine/Art/Sprites/themepark_carousel.png",
+   "bundled_sha256": "5bd5761d841179bd1762d7e1a6587d32323d8ef87988d4dd0250af9d06aeb8fc",
+   "bundled_bytes": 132749,
+   "made_from": "drawn entirely in the script"
+  },
+  "themepark_train": {
+   "game": "themePark",
+   "source_sha256": "72891dca88bd297175339446b69fd5c9f7d0e4989ce96eaf3bc6297f4766ccbc",
+   "bundled": "PoopMachine/Art/Sprites/themepark_train.png",
+   "bundled_sha256": "b10d3c2051c38afec322069b34e3e81bef13961e89270cbf064148b05064095b",
+   "bundled_bytes": 150939,
+   "made_from": "drawn entirely in the script"
+  },
+  "themepark_slide": {
+   "game": "themePark",
+   "source_sha256": "d815023a7bc070853100c8880b28d7265415c1afc9edb7b2fba49fce72363455",
+   "bundled": "PoopMachine/Art/Sprites/themepark_slide.png",
+   "bundled_sha256": "1eb64044bdfe709673e81693d1fb852278cca8ebf15104bc40b76a0737dd94e5",
+   "bundled_bytes": 101811,
+   "made_from": "drawn entirely in the script"
+  },
+  "themepark_go": {
+   "game": "themePark",
+   "source_sha256": "71da7896437929bd83d07380ca721ff2f7202d4dc9c904b7c1536af989dced35",
+   "bundled": "PoopMachine/Art/Sprites/themepark_go.png",
+   "bundled_sha256": "8c646abb351cd44a453936bb34225b9449ab7d03805e6bfe0fd552d127af116e",
+   "bundled_bytes": 190795,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_balloon": {
+   "game": "themePark",
+   "source_sha256": "1d895d91517d6f948ea9f3d3ebad5244a3b3582e4e56c3173e1a52ca03cfb661",
+   "bundled": "PoopMachine/Art/Objects/obj_balloon.png",
+   "bundled_sha256": "ddd5d4ec197f9248584b436a55be3050bd2765411e0e406b42bfe924cd708aac",
+   "bundled_bytes": 105066,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_hopper": {
+   "game": "wonderMachine",
+   "source_sha256": "024177d38b31b28e6191f677b88aed63486e6c60c1268f65c45dcfdceb4d351b",
+   "bundled": "PoopMachine/Art/Objects/obj_hopper.png",
+   "bundled_sha256": "a12d1d571e7c0d3c112a20cc5699f34197d050aa5ebfcf4ab57515103caffc72",
+   "bundled_bytes": 60267,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_ramp": {
+   "game": "wonderMachine",
+   "source_sha256": "b3423070b4886e664a432edb5dd33649a2e520811c1382aa5a849d4fbe9ac560",
+   "bundled": "PoopMachine/Art/Objects/obj_ramp.png",
+   "bundled_sha256": "740d3bd5a10657bb171313eb8dd2f9990a8f51ad617f09e8bf3c952365f41ad9",
+   "bundled_bytes": 120694,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_paddle_wheel": {
+   "game": "wonderMachine",
+   "source_sha256": "5f147389c259038e003efed051a2ee68df234bdf1cbb1bf2ce1b97fe3ec6c7cb",
+   "bundled": "PoopMachine/Art/Objects/obj_paddle_wheel.png",
+   "bundled_sha256": "e2329f3ce40a4254903febd1044a48bd739db8a89fc10ede553c8456093e3252",
+   "bundled_bytes": 190902,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_gear": {
+   "game": "wonderMachine",
+   "source_sha256": "2e88424cc96a66286d66d9ac80631b98a81bcaed3dfdf2655291f6677befafff",
+   "bundled": "PoopMachine/Art/Objects/obj_gear.png",
+   "bundled_sha256": "09b81b8b0521cc9e474312c30c5516c0b9a19d3a3f9369012b1b90e75fd8751e",
+   "bundled_bytes": 135325,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bell": {
+   "game": "wonderMachine",
+   "source_sha256": "79b0efee3308ff568fac013d8c8cd75b2bf0d2335c2db6665876c3fba8aedebf",
+   "bundled": "PoopMachine/Art/Objects/obj_bell.png",
+   "bundled_sha256": "a57421fdf4764400758819884ca407024b94e5cc0877f87484334aced1bac274",
+   "bundled_bytes": 97286,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bucket": {
+   "game": "wonderMachine",
+   "source_sha256": "b1ab9ccb9189f42d59fa349860308a95565debfa02e51aecaa11c132e1648284",
+   "bundled": "PoopMachine/Art/Objects/obj_bucket.png",
+   "bundled_sha256": "ce0f3fce7932a11c1cb7d2fbf7d8f8b0af50be2e35e1de842644e2ab3d811a3f",
+   "bundled_bytes": 103745,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_go_button": {
+   "game": "wonderMachine",
+   "source_sha256": "10ba3f764b14952fbf42726a0c1b45310079fb895591f8334317e830dfea0bab",
+   "bundled": "PoopMachine/Art/Objects/obj_go_button.png",
+   "bundled_sha256": "0df35be149d4b036e44ae858cae43cdace02a31fedbecafdea00f97d087894c4",
+   "bundled_bytes": 175643,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_marble": {
+   "game": "wonderMachine",
+   "source_sha256": "b29a7b7ed5dfd1921e4576fb0cff8a1cc649d7e7d94c340dfd176dc6b77c3c6e",
+   "bundled": "PoopMachine/Art/Objects/obj_marble.png",
+   "bundled_sha256": "58d872fd99e924fb1330f0d56c2e050ace5c27095a4e1497aeaf74f25f6cdb70",
+   "bundled_bytes": 129380,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

@@ -6,5 +6,8 @@
  "obj_monkey": "aroundTheWorld",
  "obj_penguin": "aroundTheWorld",
  "obj_whale": "aroundTheWorld",
- "obj_giraffe": "aroundTheWorld"
+ "obj_giraffe": "aroundTheWorld",
+ "obj_kangaroo": "aroundTheWorld",
+ "obj_polarbear": "aroundTheWorld",
+ "obj_turtle": "aroundTheWorld"
 }
