@@ -1,5 +1,6 @@
 import SpriteKit
 import UIKit
+import CoreImage
 
 /// FUN · Ultimate Car Wash
 /// A muddy vehicle rolls in. Pick a tool and use your finger:
@@ -48,6 +49,17 @@ final class CarWashScene: WonderScene {
     private var built = false
     private var cleanAnnounced = false
     private var driveButton = SKNode()
+    /// Supplied workshop backplate (1024×1536). Its own layer behind car, foam and tools; never flattened.
+    private var backplate: SKSpriteNode?
+    private var lamps: [SKSpriteNode] = []
+    /// Soft blurred extension of the backplate for windows wider than the art (never more than 40% of the width).
+    private let backplateBlur = SKEffectNode()
+    private let backplateBlurSprite = SKSpriteNode()
+    private var designCarW: CGFloat = 300          // car internals (mud grid, wheels) stay in these units
+    private var guideBaseHeight: CGFloat = 1
+    /// Scene y of the floor line the wheels stand on (= source row 1180 of the backplate).
+    private var groundY: CGFloat = 0
+    static let backplateGroundRow: CGFloat = 1180, backplateHeight: CGFloat = 1536
 
     enum State { case arriving, washing, leaving }
 
@@ -86,7 +98,9 @@ final class CarWashScene: WonderScene {
     }
 
     override func didChangeSize(_ oldSize: CGSize) {
-        if built { refitForWindowChange() }          // keep the car, mud and tools exactly as they are
+        // Live reflow: move and scale the existing nodes. Nothing is rebuilt, so mud, foam, paint, the current
+        // tool and the audio loops carry on exactly as they were.
+        if built { layoutUI() }
     }
 
     // MARK: Build
@@ -95,12 +109,32 @@ final class CarWashScene: WonderScene {
         let W = size.width, H = size.height
         guard W > 10 else { return }
         anchorPoint = CGPoint(x: 0.5, y: 0.5)
-        carW = min(W * 0.82, 560)
+        // Layout follows the window shape only: wide windows get a side tool column and a height-limited car.
+        let wide = W / H > 1.15
+        carW = min(W * (wide ? 0.58 : 0.82), 560, H * 0.8)
+        designCarW = carW
+        let hasBackplate = ArtLoader.exists("carwash_bg")
+        groundY = hasBackplate ? (wide ? -H * 0.30 : -H * 0.22) : -H * 0.06
 
         // Wash bay backdrop (supplied artwork "carwash_bg" when available)
         if let bg = ArtLoader.texture("carwash_bg") {
-            let n = SKSpriteNode(texture: bg); n.size = CGSize(width: max(W, H * bg.size().width / bg.size().height), height: H); n.zPosition = -100
-            addChild(n)
+            let n = SKSpriteNode(texture: bg)
+            n.size = bg.size(); n.zPosition = -100
+            addChild(n); backplate = n
+            // the two painted ceiling lamps glow when the bay is tapped (source pixels → sprite-local points)
+            let sz = bg.size()
+            for x in [255.0, 767.0] as [CGFloat] {
+                let g = SKSpriteNode.glow(color: UIColor(red: 1, green: 0.93, blue: 0.70, alpha: 1), radius: 150)
+                g.position = CGPoint(x: (x / 1024 - 0.5) * sz.width, y: (0.5 - 170 / 1536) * sz.height)
+                g.blendMode = .add; g.alpha = 0.25; g.zPosition = 1
+                n.addChild(g); lamps.append(g)
+            }
+            backplateBlur.filter = CIFilter(name: "CIGaussianBlur", parameters: [kCIInputRadiusKey: 22])
+            backplateBlur.zPosition = -110
+            backplateBlurSprite.texture = bg; backplateBlurSprite.size = bg.size()
+            backplateBlurSprite.color = UIColor(red: 1, green: 0.96, blue: 0.93, alpha: 1); backplateBlurSprite.colorBlendFactor = 0.15
+            backplateBlur.addChild(backplateBlurSprite)
+            addChild(backplateBlur)
         } else {
             let wall = SKSpriteNode(texture: AlphabetVillageScene.gradient([UIColor(red: 0.80, green: 0.92, blue: 1, alpha: 1), UIColor(red: 0.98, green: 0.97, blue: 1, alpha: 1)], size: CGSize(width: 8, height: 256)))
             wall.size = CGSize(width: W, height: H); wall.zPosition = -100
@@ -120,19 +154,20 @@ final class CarWashScene: WonderScene {
             stripe.position = CGPoint(x: 0, y: -H * 0.08); stripe.zPosition = -79
             addChild(stripe)
         }
-        car.position = CGPoint(x: 0, y: -H * 0.06)
+        car.position = CGPoint(x: 0, y: groundY)
         car.zPosition = 10
         addChild(car)
 
         // Tool bar
         let barY = -H / 2 + 92
         let n = CGFloat(Tool.allCases.count)
-        let gap = min(W / n, 120)
+        let gap = wide ? min((H - 60) / n, 120) : min(W / n, 120)
         for t in Tool.allCases {
             let b = SKNode()
-            b.position = CGPoint(x: (CGFloat(t.rawValue) - (n - 1) / 2) * gap, y: barY)
+            let i = CGFloat(t.rawValue) - (n - 1) / 2
+            b.position = wide ? CGPoint(x: W / 2 - 62, y: -i * gap) : CGPoint(x: i * gap, y: barY)
             b.zPosition = 300; b.name = "tool\(t.rawValue)"
-            let disc = SKShapeNode(circleOfRadius: min(44, gap * 0.42))
+            let disc = SKShapeNode(circleOfRadius: 44)      // scaled per window in layoutUI()
             disc.fillColor = .white; disc.strokeColor = UIColor(red: 0.62, green: 0.82, blue: 1, alpha: 1); disc.lineWidth = 6
             disc.name = "disc"
             b.addChild(disc)
@@ -147,7 +182,8 @@ final class CarWashScene: WonderScene {
             p.blendMode = .alpha
             let dot = SKShapeNode(circleOfRadius: 26); dot.fillColor = c; dot.strokeColor = .white; dot.lineWidth = 5
             p.addChild(dot)
-            p.position = CGPoint(x: (CGFloat(k) - 2.5) * min(W / 6.5, 80), y: barY + 100)
+            p.position = wide ? CGPoint(x: -W / 2 + 62, y: (2.5 - CGFloat(k)) * min((H - 60) / 6, 80))
+                              : CGPoint(x: (CGFloat(k) - 2.5) * min(W / 6.5, 80), y: barY + 80)
             p.zPosition = 300; p.alpha = 0
             addChild(p); paintPots.append(p)
         }
@@ -171,10 +207,12 @@ final class CarWashScene: WonderScene {
         dl.fontColor = UIColor(red: 0.25, green: 0.45, blue: 0.35, alpha: 1); dl.verticalAlignmentMode = .center
         db.addChild(dl)
         driveButton = db
-        driveButton.position = CGPoint(x: 0, y: H / 2 - 150); driveButton.zPosition = 300; driveButton.setScale(0)
+        driveButton.position = CGPoint(x: 0, y: wide ? H / 2 - 60 : H / 2 - 150); driveButton.zPosition = 300; driveButton.setScale(0)
         addChild(driveButton)
 
-        // Roller garage door at the back of the bay (tap it to open / close)
+        // Roller garage door at the back of the bay (tap it to open / close). The supplied backplate already
+        // paints the door and the striped brushes, so the drawn placeholders are only used without it.
+        if !hasBackplate {
         garage.zPosition = -60
         garage.position = CGPoint(x: 0, y: H * 0.18)
         let frameN = SKShapeNode(rect: CGRect(x: -W * 0.42, y: -H * 0.2, width: W * 0.84, height: H * 0.34), cornerRadius: 24)
@@ -201,18 +239,56 @@ final class CarWashScene: WonderScene {
             r.zPosition = 30; r.alpha = 0
             addChild(r); rollers.append(r)
         }
+        }
         shine.size = CGSize(width: carW * 0.25, height: carW * 0.9)
         shine.color = .white; shine.colorBlendFactor = 1; shine.blendMode = .add; shine.zRotation = -0.6
         shine.alpha = 0; shine.zPosition = 8
 
         if CharacterNode.available("panda") {
-            let g = CharacterNode(character: "panda", height: min(H * 0.16, 200))
-            g.position = CGPoint(x: W / 2 - 70, y: -H * 0.08 - 10)
+            guideBaseHeight = min(H * 0.16, 200)
+            let g = CharacterNode(character: "panda", height: guideBaseHeight)
+            g.position = wide ? CGPoint(x: W / 2 - 170, y: groundY + 10) : CGPoint(x: W / 2 - 70, y: groundY - H * 0.02 - 10)
             g.zPosition = 20
             addChild(g); guide = g
         }
         selectTool(.soap, speak: false)
         newVehicle()
+        layoutUI()
+    }
+
+    /// Places everything for the current window shape (window size only; no device checks). Called once after
+    /// building and again on every live size change (Split View, Stage Manager, rotation, iPhone Duo fold).
+    private func layoutUI() {
+        let W = size.width, H = size.height
+        guard W > 10, H > 10 else { return }
+        let wide = W / H > 1.15
+        let hasBackplate = backplate != nil
+        groundY = hasBackplate ? (wide ? -H * 0.30 : -H * 0.22) : -H * 0.06
+        let wantCarW = min(W * (wide ? 0.58 : 0.82), 560, H * 0.8)
+        car.setScale(wantCarW / designCarW)
+        car.position.y = groundY
+        if state != .arriving && state != .leaving { car.position.x = 0 }
+        carW = designCarW                                  // car-space maths (spots, wheels) is unscaled
+
+        let n = CGFloat(toolButtons.count)
+        let gap = wide ? min((H - 60) / n, 120) : min(W / n, 120)
+        let k = min(1, gap * 0.42 / 44)
+        let barY = -H / 2 + 92
+        for (j, b) in toolButtons.enumerated() {
+            let i = CGFloat(j) - (n - 1) / 2
+            b.position = wide ? CGPoint(x: W / 2 - 62, y: -i * gap) : CGPoint(x: i * gap, y: barY)
+            b.setScale(k)
+        }
+        for (j, p) in paintPots.enumerated() {
+            p.position = wide ? CGPoint(x: -W / 2 + 62, y: (2.5 - CGFloat(j)) * min((H - 60) / 6, 80))
+                              : CGPoint(x: (CGFloat(j) - 2.5) * min(W / 6.5, 80), y: barY + 80)
+        }
+        driveButton.position = CGPoint(x: 0, y: wide ? H / 2 - 60 : H / 2 - 150)
+        if let g = guide {
+            g.setScale(min(H * 0.16, 200) / guideBaseHeight)
+            g.position = wide ? CGPoint(x: W / 2 - 170, y: groundY + 10) : CGPoint(x: W / 2 - 70, y: groundY - H * 0.02 - 10)
+        }
+        layoutBackplate(visible: CGRect(x: -W / 2, y: -H / 2, width: W, height: H))
     }
 
     /// Layered vehicle produced by art/tools/process_incoming.py from a supplied side-view image:
@@ -419,6 +495,39 @@ final class CarWashScene: WonderScene {
         SoundEngine.shared.play(.wobble(open ? 2 : 0))
     }
 
+    /// The backplate's floor row (1180 of 1536) always sits exactly on the car's ground line, and the art always
+    /// fills the window top to bottom. Wide windows keep the arch and door in view instead of zooming into the floor;
+    /// the sides are then filled by a blurred copy of the same art (at most 40% of the width).
+    private func layoutBackplate(visible v: CGRect) {
+        guard let bp = backplate, let tex = bp.texture else { return }
+        let tw = tex.size().width, th = tex.size().height
+        let gy = th * Self.backplateGroundRow / Self.backplateHeight        // floor row in texture points (top origin)
+        let archTop = th * 330 / Self.backplateHeight
+        let vertical = max((v.maxY - groundY) / gy, (groundY - v.minY) / (th - gy))
+        let cover = max(v.width / tw, vertical)
+        let keepArch = max((v.maxY - groundY) / (gy - archTop), 0.6 * v.width / tw)
+        let sc = max(vertical, min(cover, keepArch)) * 1.005
+        bp.setScale(sc)
+        bp.position = CGPoint(x: v.midX, y: groundY + (gy - th / 2) * sc)
+        let margins = tw * sc < v.width - 1
+        backplateBlur.isHidden = !margins
+        if margins {
+            let cs = cover * 1.02
+            backplateBlurSprite.setScale(cs)
+            backplateBlurSprite.position = CGPoint(x: v.midX, y: groundY + (gy - th / 2) * cs)
+            backplateBlur.shouldRasterize = false; backplateBlur.shouldRasterize = true
+        }
+    }
+
+    private func flashLamps() {
+        Sfx.chime(Int.random(in: 76...84))
+        for l in lamps { l.removeAllActions(); l.run(.sequence([.fadeAlpha(to: 0.95, duration: 0.12), .fadeAlpha(to: 0.25, duration: 0.9)])) }
+        if let bp = backplate {     // a few bubbles drift up from the painted arch
+            let arch = bp.convert(CGPoint(x: 0, y: (0.5 - 360 / 1536) * (bp.texture?.size().height ?? 1536)), to: self)
+            Burst.emit(.bubbles, at: arch, in: self, count: 8)
+        }
+    }
+
     // MARK: Frame
 
     override func tick(_ dt: TimeInterval) {
@@ -486,7 +595,8 @@ final class CarWashScene: WonderScene {
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         for touch in touches {
             let p = touch.location(in: self)
-            let hitR = toolButtons.count > 1 ? abs(toolButtons[1].position.x - toolButtons[0].position.x) / 2 : 50
+            let hitR = toolButtons.count > 1 ? hypot(toolButtons[1].position.x - toolButtons[0].position.x,
+                                                      toolButtons[1].position.y - toolButtons[0].position.y) / 2 : 50
             if let i = toolButtons.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < hitR }) {
                 selectTool(Tool(rawValue: i)!); continue
             }
@@ -499,7 +609,8 @@ final class CarWashScene: WonderScene {
             }
             if let g = guide, g.contains(scenePoint: p, in: self) { g.poke(); continue }
             if p.y > size.height * 0.02, abs(p.x) < size.width * 0.4, !body.contains(car.convert(p, from: self)) {
-                setGarage(open: !garageOpen); continue
+                if backplate != nil { flashLamps() } else { setGarage(open: !garageOpen) }
+                continue
             }
             tapStart[touch] = (p, t)
             if tool == .paint, state == .washing, body.contains(car.convert(p, from: self)) {

@@ -16,3 +16,6 @@
 
 **vehicle_0.png** (2026-12-04): PNG 1536×1024 RGB no alpha, 1,522,050 bytes, sha256 `addee573bbb9787d2bf24038e286fa8dee6495c194fbe9e2caf264e2009e0cd2`
 - ✅ `vehicle_0` → Vehicles/vehicle_0_body.png 1263×702, _wheel.png 272×272, _paint.png (paintable 22%), vehicle_0.json; wheels from hinted hubs (measured tyre ring) at source (407,746) r134, (1104,746) r134, ground y 881
+
+**carwash_bg.png** (2026-12-04): PNG 1024×1536 RGB no alpha, 2,288,949 bytes, sha256 `4a455bea9dec61edd67c43abed927edae0e9de1210241980fd0c8a3937b2f63c`
+- ✅ `carwash_bg` → Art/Scenes/carwash_bg.jpg 1024×1536
