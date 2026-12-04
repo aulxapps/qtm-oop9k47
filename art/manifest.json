@@ -2977,12 +2977,39 @@
   },
   "patternRailway": {
    "world": "learn",
-   "status": "planned",
    "title": "Pattern Railway",
    "assets": [
     [
      "cover_patternRailway",
      "cover"
+    ],
+    [
+     "railway_bg",
+     "background"
+    ],
+    [
+     "railway_engine",
+     "sprite"
+    ],
+    [
+     "railway_carriage",
+     "sprite"
+    ],
+    [
+     "obj_apple",
+     "object"
+    ],
+    [
+     "obj_ant",
+     "object"
+    ],
+    [
+     "obj_aeroplane",
+     "object"
+    ],
+    [
+     "obj_alligator",
+     "object"
     ]
    ]
   },
