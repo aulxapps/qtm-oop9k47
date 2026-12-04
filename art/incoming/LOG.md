@@ -30,3 +30,8 @@
 - ✅ `cover_livingStorybooks` → Art/Covers/cover_livingStorybooks.jpg 1024×1024
 
 - ℹ️ `cover_livingStorybooks` (sha256 133a14938cb4ccc0…) was **composed locally** by `scripts/compose_cover_storybooks.py` from approved layers (`village_interior`, `obj_ant`, `obj_apple`, `obj_alligator`) plus a book, light and sparkles drawn in the script. No generation service, no third-party art. **Not owner-approved**: simpler than the painted covers (see `art/review/cover_livingStorybooks_contact_sheet.png`). Replace with a painted cover if one is supplied. The game stays developer-only either way.
+
+**cover_livingStorybooks.png** (2026-12-04): PNG 1024×1024 RGB no alpha, 1,105,218 bytes, sha256 `bfafe42a64ff0be441b4b7cde36a33b4828f94785b506d30190e3b93bca9c420`
+- ✅ `cover_livingStorybooks` → Art/Covers/cover_livingStorybooks.jpg 1024×1024
+
+- ℹ️ `cover_livingStorybooks` replaced by **candidate B** (sha256 bfafe42a64ff0be4…), composed by `scripts/compose_cover_storybooks_v2.py` from the same approved layers: floor under the book, page block and cover board, shadows cast from the characters' own silhouettes, light from the fold. Still **not owner-approved** (`pendingApproval` in `art/manifest.json`). Candidate A (sha256 133a14938cb4ccc0…) is kept at `art/review/cover_livingStorybooks_A.png`; to restore it: `cp art/review/cover_livingStorybooks_A.png art/incoming/cover_livingStorybooks.png && python3 art/tools/process_incoming.py art/incoming/cover_livingStorybooks.png`.

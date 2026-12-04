@@ -6,8 +6,9 @@ in the app (`village_interior`, `obj_ant`, `obj_apple`, `obj_aeroplane`, `obj_al
 ## Cover: a locally composed candidate is in place (awaiting approval)
 `cover_livingStorybooks` is now bundled: 1024×1024, composed by `scripts/compose_cover_storybooks.py` from the approved
 room, ant, apple and alligator, with the open book, light and sparkles drawn in the script. It has no text and uses
-no outside art. It is **not owner-approved**: beside the painted covers it is a flatter collage (compare them in
-`art/review/cover_livingStorybooks_contact_sheet.png`). If a painted cover is preferred, supply:
+no outside art. The bundled file is **candidate B** (`scripts/compose_cover_storybooks_v2.py`): thicker book, cast
+shadows, light from the fold, floor under the book. Candidate A is kept in `art/review/` and can be restored (see
+`art/incoming/LOG.md`). Compare both in `art/review/cover_livingStorybooks_AB_contact_sheet.png`. It is **not owner-approved**: beside the painted covers the room and book are still simpler and less detailed. If a painted cover is preferred, supply:
 
 | File | Size | What it is |
 |---|---|---|
