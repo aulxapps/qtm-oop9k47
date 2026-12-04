@@ -7,7 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
-| (this batch) | Synthesised loop channel (water spray, scrub, dryer air, garage tone, birdsong): seamless crossfade, fades, follows parent sound/volume, silenced on pause/rest and on exit; Car Wash tool loops follow fingers; Alphabet Village birdsong | Next art from queue; expression rig spec |
+| e00cd09 | Synthesised loop channel (water spray, scrub, dryer air, garage tone, birdsong): seamless crossfade, fades, follows parent sound/volume, silenced on pause/rest and on exit; Car Wash tool loops follow fingers; Alphabet Village birdsong | Next art from queue; expression rig spec |
 | 55ce776 | Unit + UI test targets added; VoiceOver LEARN/FUN on Home; card/back identifiers; alphabet data checked against the tests (26 rooms; X uses end /ks/) | — |
 | 9202fb2 | Family car layers (hubs (407,746)/(1104,746) r134, ground 881; paint excludes windows/lights/face; roof gap keyed); universal layout; asset check OK; brace balance OK | — |
 
