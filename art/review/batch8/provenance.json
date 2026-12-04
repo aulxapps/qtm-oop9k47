@@ -1,0 +1,159 @@
+{
+ "batch": "batch8",
+ "script": "scripts/compose_art_batch8.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "universe_sun": {
+   "game": "discoverUniverse",
+   "source_sha256": "cc7dbc20bccf0da9553b67ae971e05a0ace16d43b0e6126f4e03f6ba02f74fa6",
+   "bundled": "PoopMachine/Art/Sprites/universe_sun.png",
+   "bundled_sha256": "8085e086ffd326d75ed249c001f2b6b83745f2e02f9d26c04a7719a1c145ea7c",
+   "bundled_bytes": 134838,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_moon": {
+   "game": "discoverUniverse",
+   "source_sha256": "185faf14b0bb123a3f9f3d5c4eae01f679f9e77a6733450ced932e2831d9c94c",
+   "bundled": "PoopMachine/Art/Sprites/universe_moon.png",
+   "bundled_sha256": "30a38d2da829985ff7e98933b88ba1a3ec0cb25fde1124f355513e700d9e1581",
+   "bundled_bytes": 69547,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_earth": {
+   "game": "discoverUniverse",
+   "source_sha256": "9f5db34ca7a40dc0c70220cc5c69b7ecfe9a8920128e80b2a3f62141cf3bc605",
+   "bundled": "PoopMachine/Art/Sprites/universe_earth.png",
+   "bundled_sha256": "63679e765ba0a451f15143917a643bca9757c56bbaf0ce92b294eb47d2d1222c",
+   "bundled_bytes": 136197,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_star": {
+   "game": "discoverUniverse",
+   "source_sha256": "b2cb67f8a934f42a11b8ebf90adfe4347a8f6febc291e323cfa60863f0f44077",
+   "bundled": "PoopMachine/Art/Sprites/universe_star.png",
+   "bundled_sha256": "429f007635ce6b2c061942ef48da779043430a9d91c033786b546877d0ada279",
+   "bundled_bytes": 69394,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_rocket": {
+   "game": "discoverUniverse",
+   "source_sha256": "93748ad3c016c3ddfc0b897cd27d98b7961bba75c86ca99a3ef9e3f92f471f06",
+   "bundled": "PoopMachine/Art/Sprites/universe_rocket.png",
+   "bundled_sha256": "ccf412927d4a6a8f1c4ed577abd3aacac529d6dcb4bb274bdeb633049ee24a3d",
+   "bundled_bytes": 92224,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_saturn": {
+   "game": "discoverUniverse",
+   "source_sha256": "b411d9729686fd5bef20088cd9a0d3e90880c2ce1200e2e8169fbe451939c9e7",
+   "bundled": "PoopMachine/Art/Sprites/universe_saturn.png",
+   "bundled_sha256": "0d964fee90a6624daaa7d742aecd4f1ae6bdb0567587014de01ff4e9f080310c",
+   "bundled_bytes": 140804,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_comet": {
+   "game": "discoverUniverse",
+   "source_sha256": "edb90a7733c5f7aca7fa7e283d207e01d4f7f098d8d9f0cef803fc68af9f5dd5",
+   "bundled": "PoopMachine/Art/Sprites/universe_comet.png",
+   "bundled_sha256": "c735245a26a64f405c03f3bb88e8ee67aa970435fc82d2f9063bbeab38eb1353",
+   "bundled_bytes": 89375,
+   "made_from": "drawn entirely in the script"
+  },
+  "universe_astronaut": {
+   "game": "discoverUniverse",
+   "source_sha256": "82aa776ecd4cff13ef4b45a0ea551a05b50fa6b78b9a23e6dc2e823c556c44d7",
+   "bundled": "PoopMachine/Art/Sprites/universe_astronaut.png",
+   "bundled_sha256": "3bea633b6d2c3690d8a128b4fac75c3286a5a2219e0fd80cf647a62d2dfd6ad3",
+   "bundled_bytes": 107776,
+   "made_from": "drawn entirely in the script (a simple toy figure; a painted character may replace it)"
+  },
+  "universe_telescope": {
+   "game": "discoverUniverse",
+   "source_sha256": "91d650d9caa525e4c7c2627b5e46b7435762f7c9ccf99710d790aadc47b233a8",
+   "bundled": "PoopMachine/Art/Sprites/universe_telescope.png",
+   "bundled_sha256": "0353e981f8672df4e1195991200042ffafc975aa75100c26fcf52fcd91967a28",
+   "bundled_bytes": 127592,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "seed_seed": {
+   "game": "seedToFlower",
+   "source_sha256": "c4c4696baac725b2618bb03b9bf019c02dbcd4edf463df2e094a0e3f84c91aa0",
+   "bundled": "PoopMachine/Art/Sprites/seed_seed.png",
+   "bundled_sha256": "3582cabf87e295cf9823dea145f62f17edcd798a153cc6f7600ffc5165be1b23",
+   "bundled_bytes": 62269,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_sprout": {
+   "game": "seedToFlower",
+   "source_sha256": "ac747dfc04a3d929fd59e1ff3391496fb62db31af45a11ac3bf33349541788bc",
+   "bundled": "PoopMachine/Art/Sprites/seed_sprout.png",
+   "bundled_sha256": "664540e3d4d00f0116b58bfd3cb8dea2370f75fc1398e81b305b5b3db1b38d98",
+   "bundled_bytes": 90515,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_bud": {
+   "game": "seedToFlower",
+   "source_sha256": "b126931379d1d4dedcea8cd66ec30da7c6c6cbc6a5ef5a724e7e0d18a7a53184",
+   "bundled": "PoopMachine/Art/Sprites/seed_bud.png",
+   "bundled_sha256": "54d846626400b77768bf4be30bbb993d33dc732c644a5ab5536f8a38ac4cdd20",
+   "bundled_bytes": 130233,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_flower": {
+   "game": "seedToFlower",
+   "source_sha256": "f3f9c76d84875a301526c12b5197756a59552c0c709eda626388acbf4a0521fe",
+   "bundled": "PoopMachine/Art/Sprites/seed_flower.png",
+   "bundled_sha256": "85514966739639a664bad4e721ff7f2e805d040ad4e9ec958e73f6c0f0bebd0a",
+   "bundled_bytes": 150149,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_thirsty": {
+   "game": "seedToFlower",
+   "source_sha256": "81f037df4aa755f97d40d740199d285bac1ee589770e06903957c9c6cf84210e",
+   "bundled": "PoopMachine/Art/Sprites/seed_thirsty.png",
+   "bundled_sha256": "48bc948968b67f8fcb09b0e361bce63b6471eeca5c5f0417df50721b285f6688",
+   "bundled_bytes": 152833,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_shade": {
+   "game": "seedToFlower",
+   "source_sha256": "1924485ae6cb0662f3c2302ac062a2d2ef076c073c4fa30af1bc689b9d65a274",
+   "bundled": "PoopMachine/Art/Sprites/seed_shade.png",
+   "bundled_sha256": "7e897b5594ef9693138e7fb2cfa92ad59139fd229c775399ced1c8a7f9d4ae23",
+   "bundled_bytes": 61289,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_pot": {
+   "game": "seedToFlower",
+   "source_sha256": "03615a5dde8539a3a7f7366247323afde7fd871536d61d4085793c50e3b76e7d",
+   "bundled": "PoopMachine/Art/Sprites/seed_pot.png",
+   "bundled_sha256": "b85e0a0cb5aaa805cb65814daf4b1294e591a3ac0129e06a55f6419d356cb4dc",
+   "bundled_bytes": 50324,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_water": {
+   "game": "seedToFlower",
+   "source_sha256": "9884ca8c1bfc3910e169a2de091d6245a98252c62f67e8f057289be6e5d2a69f",
+   "bundled": "PoopMachine/Art/Sprites/seed_water.png",
+   "bundled_sha256": "2ff42b926a01623f74c59d417ddd32b28eb950e9318d654759b4e2ebc6e9e16f",
+   "bundled_bytes": 119260,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_sun": {
+   "game": "seedToFlower",
+   "source_sha256": "fe163da756347478180721c76384852e2ebd32fdd4298f41e109da40017d4eaf",
+   "bundled": "PoopMachine/Art/Sprites/seed_sun.png",
+   "bundled_sha256": "a34c7880b2cc263eda95c6b236cdd096da3088d07b121ecf28165981bfa49c80",
+   "bundled_bytes": 119669,
+   "made_from": "drawn entirely in the script"
+  },
+  "seed_bee": {
+   "game": "seedToFlower",
+   "source_sha256": "1f2ee519ed0b7b4df2c79508bc8e09886ca65fa3822d81b7024d1b6ff6c1fa26",
+   "bundled": "PoopMachine/Art/Sprites/seed_bee.png",
+   "bundled_sha256": "6b3201847eea0b786d2b2624c962d47226889478726668c79e4c0e7913c69c1b",
+   "bundled_bytes": 98967,
+   "made_from": "drawn entirely in the script (a simple toy figure; a painted character may replace it)"
+  }
+ }
+}

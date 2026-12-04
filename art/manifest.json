@@ -3218,7 +3218,16 @@
    ],
    "pendingApproval": [
     "cover_discoverUniverse",
-    "universe_bg"
+    "universe_bg",
+    "universe_sun",
+    "universe_moon",
+    "universe_earth",
+    "universe_star",
+    "universe_rocket",
+    "universe_saturn",
+    "universe_comet",
+    "universe_astronaut",
+    "universe_telescope"
    ]
   },
   "seedToFlower": {
@@ -3276,7 +3285,17 @@
    ],
    "pendingApproval": [
     "cover_seedToFlower",
-    "seed_bg"
+    "seed_bg",
+    "seed_seed",
+    "seed_sprout",
+    "seed_bud",
+    "seed_flower",
+    "seed_thirsty",
+    "seed_shade",
+    "seed_pot",
+    "seed_water",
+    "seed_sun",
+    "seed_bee"
    ]
   },
   "wildlifeDiscovery": {

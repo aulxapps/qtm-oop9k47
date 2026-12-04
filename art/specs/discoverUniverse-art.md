@@ -20,3 +20,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 The telescope lens, the shape shown in it (the wanted picture tinted in one colour), cards, dots and hint glow are drawn by the app. Each space picture must have a clear, different outline, because it is also shown as a shape.
 
 **Batch 7 candidates (5 Dec 2026):** `cover_discoverUniverse` and `universe_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch7/`). **Still missing:** the nine space pictures (`universe_sun` … `universe_telescope`); `universe_astronaut` is a character.
+
+**Batch 8 candidates (5 Dec 2026):** the nine space pictures added as locally drawn candidates. File gap: none. Approval gap: all 11 files. `universe_telescope` was drawn at 1024×1024 (the pipeline needs 1024), not the 512 of the brief. The astronaut is a simple toy figure.

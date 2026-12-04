@@ -20,8 +20,8 @@ These pictures need the painted toy style of the approved `obj_apple` / `obj_all
 | `obj_polarbear` | `aroundTheWorld` |
 | `obj_turtle` | `alphabetVillage`, `aroundTheWorld`, `first500Words`, `oceanParadise` |
 | `obj_bee` | `first500Words` |
-| `seed_bee` | `seedToFlower` |
-| `universe_astronaut` | `discoverUniverse` |
+| `seed_bee` (**simple local candidate drawn 5 Dec 2026**, awaiting approval, a painted character may replace it: `art/review/batch8/`) | `seedToFlower` |
+| `universe_astronaut` (**simple local candidate drawn 5 Dec 2026**, awaiting approval, a painted character may replace it: `art/review/batch8/`) | `discoverUniverse` |
 
 Question games skipped by the local artwork batches because their rounds need one of these: `discoverUniverse` (astronaut), `seedToFlower` (bee), `wildlifeDiscovery`, `oceanLab` (duck), `feelingsVillage`, `roadSafetyTown`, `whatHappensNext`, `oppositesAdventure` (animals or children in most pictures).
 

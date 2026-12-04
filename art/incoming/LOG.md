@@ -398,3 +398,98 @@
 
 - ❌ **Rejected, owner-supplied** (2026-12-05): `obj_giraffe` (sha256 a97971ecafe60527…, 1254×1254) and `obj_kangaroo` (sha256 72e9eb9cb4b3f5d6…, 1254×1254), ChatGPT-generated and attached by the owner. Hashes matched his message, subjects were right and `--inspect` passed, but the mandatory cut-out check failed for both: the cut-out fills 49.5% (giraffe) and 49.6% (kangaroo) of its box, under the unchanged 50% minimum. Nothing was kept or bundled; the rule was not changed. `scripts/ingest_generated.py` now undoes its own changes and exits 1 when a cut-out check fails. New briefs: `art/specs/character-gaps.md`.
 - ℹ️ **Artwork batch 7** (2026-12-05): `cover_discoverUniverse`, `universe_bg`, `cover_seedToFlower`, `seed_bg` were **drawn locally** by `scripts/compose_art_batch7.py` (an earlier `universe_bg` entry above was replaced by the calmer one). Pending approval, developer-only. `art/review/batch7/PROVENANCE.md`.
+
+**universe_astronaut.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 93,794 bytes, sha256 `82aa776ecd4cff13ef4b45a0ea551a05b50fa6b78b9a23e6dc2e823c556c44d7`
+- ✅ `universe_astronaut` → Art/Sprites/universe_astronaut.png 610×851 RGBA (subject fills 58% of its box)
+
+**universe_comet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 72,363 bytes, sha256 `edb90a7733c5f7aca7fa7e283d207e01d4f7f098d8d9f0cef803fc68af9f5dd5`
+- ✅ `universe_comet` → Art/Sprites/universe_comet.png 781×800 RGBA (subject fills 37% of its box)
+
+**universe_earth.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 124,785 bytes, sha256 `9f5db34ca7a40dc0c70220cc5c69b7ecfe9a8920128e80b2a3f62141cf3bc605`
+- ✅ `universe_earth` → Art/Sprites/universe_earth.png 851×851 RGBA (subject fills 77% of its box)
+
+**universe_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,188 bytes, sha256 `749f808a22d0f38338086209f1f20a6928a07d690b354978aa72776c5059d2c2`
+- ✅ `universe_moon` → Art/Sprites/universe_moon.png 770×851 RGBA (subject fills 35% of its box)
+
+**universe_rocket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,758 bytes, sha256 `93748ad3c016c3ddfc0b897cd27d98b7961bba75c86ca99a3ef9e3f92f471f06`
+- ✅ `universe_rocket` → Art/Sprites/universe_rocket.png 491×860 RGBA (subject fills 45% of its box)
+
+**universe_saturn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 128,057 bytes, sha256 `b411d9729686fd5bef20088cd9a0d3e90880c2ce1200e2e8169fbe451939c9e7`
+- ✅ `universe_saturn` → Art/Sprites/universe_saturn.png 864×481 RGBA (subject fills 53% of its box)
+
+**universe_star.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,534 bytes, sha256 `b2cb67f8a934f42a11b8ebf90adfe4347a8f6febc291e323cfa60863f0f44077`
+- ✅ `universe_star` → Art/Sprites/universe_star.png 867×825 RGBA (subject fills 38% of its box)
+
+**universe_sun.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 122,007 bytes, sha256 `cc7dbc20bccf0da9553b67ae971e05a0ace16d43b0e6126f4e03f6ba02f74fa6`
+- ✅ `universe_sun` → Art/Sprites/universe_sun.png 795×795 RGBA (subject fills 62% of its box)
+
+**universe_telescope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 106,509 bytes, sha256 `91d650d9caa525e4c7c2627b5e46b7435762f7c9ccf99710d790aadc47b233a8`
+- ✅ `universe_telescope` → Art/Sprites/universe_telescope.png 636×637 RGBA (subject fills 32% of its box)
+
+**seed_bee.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 88,056 bytes, sha256 `1f2ee519ed0b7b4df2c79508bc8e09886ca65fa3822d81b7024d1b6ff6c1fa26`
+- ✅ `seed_bee` → Art/Sprites/seed_bee.png 769×771 RGBA (subject fills 66% of its box)
+
+**seed_bud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,069 bytes, sha256 `1c631171a1718ac0e98f473253f8430323609ff9bb7810c4a5cd03279a70b526`
+- ✅ `seed_bud` → Art/Sprites/seed_bud.png 611×723 RGBA (subject fills 29% of its box)
+
+**seed_flower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 96,330 bytes, sha256 `97dbaae646a477d9a9fa845ebe1a11aad8d4189aa3dcf5a1a78cc949ac53b2ec`
+- ✅ `seed_flower` → Art/Sprites/seed_flower.png 611×838 RGBA (subject fills 37% of its box)
+
+**seed_pot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,022 bytes, sha256 `03615a5dde8539a3a7f7366247323afde7fd871536d61d4085793c50e3b76e7d`
+- ✅ `seed_pot` → Art/Sprites/seed_pot.png 545×556 RGBA (subject fills 75% of its box)
+
+**seed_seed.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 32,346 bytes, sha256 `ae3b9f9df890d8aedd6d32dffaab8707b5adcf539344bd3f4432eeeb76c980c5`
+- ✅ `seed_seed` → Art/Sprites/seed_seed.png 611×187 RGBA (subject fills 61% of its box)
+
+**seed_shade.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,591 bytes, sha256 `0c6113fc271222159a83f694b38b12d7a4c794ef675b9ce85b7d7bd9f90009ec`
+- ✅ `seed_shade` → Art/Sprites/seed_shade.png 489×866 RGBA (subject fills 51% of its box)
+
+**seed_sprout.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,542 bytes, sha256 `f3d4eb9ad8188ccdea04597d0e9b23f7d9820b45156e7f9329b1a9e247ce27d8`
+- ✅ `seed_sprout` → Art/Sprites/seed_sprout.png 611×436 RGBA (subject fills 33% of its box)
+
+**seed_sun.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 105,431 bytes, sha256 `fe163da756347478180721c76384852e2ebd32fdd4298f41e109da40017d4eaf`
+- ✅ `seed_sun` → Art/Sprites/seed_sun.png 890×890 RGBA (subject fills 41% of its box)
+
+**seed_thirsty.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,189 bytes, sha256 `d3cce455e15eb645e9f6cd8916a5a82995a3e292a1bec6294f9b821e6458cb27`
+- ✅ `seed_thirsty` → Art/Sprites/seed_thirsty.png 641×527 RGBA (subject fills 38% of its box)
+
+**seed_water.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 74,723 bytes, sha256 `c11146ce94d6c2e7a9deeff85a8787a2203fb1bb53a284fb437bbd77214c02db`
+- ✅ `seed_water` → Art/Sprites/seed_water.png 831×511 RGBA (subject fills 58% of its box)
+
+**universe_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 63,366 bytes, sha256 `185faf14b0bb123a3f9f3d5c4eae01f679f9e77a6733450ced932e2831d9c94c`
+- ✅ `universe_moon` → Art/Sprites/universe_moon.png 846×891 RGBA (subject fills 46% of its box)
+
+**seed_seed.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,110 bytes, sha256 `c4c4696baac725b2618bb03b9bf019c02dbcd4edf463df2e094a0e3f84c91aa0`
+- ✅ `seed_seed` → Art/Sprites/seed_seed.png 900×390 RGBA (subject fills 67% of its box)
+
+**seed_sprout.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,540 bytes, sha256 `ac747dfc04a3d929fd59e1ff3391496fb62db31af45a11ac3bf33349541788bc`
+- ✅ `seed_sprout` → Art/Sprites/seed_sprout.png 900×614 RGBA (subject fills 49% of its box)
+
+**seed_bud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 101,289 bytes, sha256 `31b45228ff6847862ee329962ca0500336e337eaa154e3dbb052bd05ca2da7bf`
+- ✅ `seed_bud` → Art/Sprites/seed_bud.png 900×789 RGBA (subject fills 47% of its box)
+
+**seed_flower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 115,843 bytes, sha256 `0acfd62670ca8112b8c9887ac6008a80fa8d670aa76cee929862df1cfba6f081`
+- ✅ `seed_flower` → Art/Sprites/seed_flower.png 900×858 RGBA (subject fills 48% of its box)
+
+**seed_thirsty.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 100,210 bytes, sha256 `f5b088f0bb0c81bcc56081d7425aa0019db46eb4c6aae0bb09f2cb48c99b630d`
+- ✅ `seed_thirsty` → Art/Sprites/seed_thirsty.png 900×689 RGBA (subject fills 51% of its box)
+
+**seed_shade.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,657 bytes, sha256 `1924485ae6cb0662f3c2302ac062a2d2ef076c073c4fa30af1bc689b9d65a274`
+- ✅ `seed_shade` → Art/Sprites/seed_shade.png 490×871 RGBA (subject fills 53% of its box)
+
+**seed_water.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 93,613 bytes, sha256 `9884ca8c1bfc3910e169a2de091d6245a98252c62f67e8f057289be6e5d2a69f`
+- ✅ `seed_water` → Art/Sprites/seed_water.png 879×645 RGBA (subject fills 63% of its box)
+
+**seed_bud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 98,351 bytes, sha256 `b126931379d1d4dedcea8cd66ec30da7c6c6cbc6a5ef5a724e7e0d18a7a53184`
+- ✅ `seed_bud` → Art/Sprites/seed_bud.png 900×789 RGBA (subject fills 47% of its box)
+
+**seed_flower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 115,038 bytes, sha256 `f3f9c76d84875a301526c12b5197756a59552c0c709eda626388acbf4a0521fe`
+- ✅ `seed_flower` → Art/Sprites/seed_flower.png 900×858 RGBA (subject fills 49% of its box)
+
+**seed_thirsty.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 100,181 bytes, sha256 `a5c4dd09a7274e8ab5879473c21dde7a5454b3cfc2f029caddda02a729e3bf7b`
+- ✅ `seed_thirsty` → Art/Sprites/seed_thirsty.png 900×689 RGBA (subject fills 51% of its box)
+
+**seed_thirsty.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 109,840 bytes, sha256 `81f037df4aa755f97d40d740199d285bac1ee589770e06903957c9c6cf84210e`
+- ✅ `seed_thirsty` → Art/Sprites/seed_thirsty.png 900×685 RGBA (subject fills 56% of its box)
+
+- ℹ️ **Artwork batch 8** (2026-12-05): the nine space pictures (`universe_sun` … `universe_telescope`) and the ten plant pictures (`seed_seed` … `seed_bee`) were **drawn locally** by `scripts/compose_art_batch8.py`; where a name appears more than once above, the last entry is the bundled one (drawings were revised until the unchanged checks passed). Pending approval, developer-only. `art/review/batch8/PROVENANCE.md`.

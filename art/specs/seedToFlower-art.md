@@ -21,3 +21,5 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 Cards, buttons, progress dots and the hint glow are drawn by the app.
 
 **Batch 7 candidates (5 Dec 2026):** `cover_seedToFlower` and `seed_bg` are bundled as locally drawn candidates awaiting approval (`art/review/batch7/`). The cover has the four pots but **no bee** (a character; recorded as a gap). **Still missing:** the ten plant pictures (`seed_seed` … `seed_water`) and `seed_bee`.
+
+**Batch 8 candidates (5 Dec 2026):** the ten plant pictures added as locally drawn candidates. File gap: none. Approval gap: all 12 files. The four growth stages share one mound and each is taller than the last (checked). The bee is a simple toy figure and is still absent from the cover.
