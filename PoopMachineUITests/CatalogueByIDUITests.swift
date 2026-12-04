@@ -7,7 +7,7 @@ final class CatalogueByIDUITests: XCTestCase {
     static let builtPremium: [(id: String, world: String)] = [
         ("alphabetVillage", "learn"), ("numberIsland", "learn"), ("colourLab", "learn"), ("phonicsExpress", "learn"), ("shapeFactory", "learn"),
         ("writingGarden", "learn"), ("first500Words", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
-        ("oceanParadise", "fun"), ("trainJourney", "fun"),
+        ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"),
     ]
     /// The original 26 games. They stay until an approved replacement is ready.
     static let legacy: [(id: String, world: String)] = [
@@ -25,7 +25,7 @@ final class CatalogueByIDUITests: XCTestCase {
         ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"),
         ("healthyHabits", "learn"), ("roadSafetyTown", "learn"), ("recyclingCentre", "learn"), ("memoryMansion", "learn"), ("shadowTheatre", "learn"),
         ("animalOrchestra", "learn"), ("musicalRainbow", "learn"), ("buildARobot", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"),
-        ("aroundTheWorld", "learn"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("constructionParadise", "fun"), ("themePark", "fun"),
+        ("aroundTheWorld", "learn"), ("myLittleDragon", "fun"), ("constructionParadise", "fun"), ("themePark", "fun"),
         ("iceCreamFactory", "fun"), ("animalSpa", "fun"), ("bubbleUniverse", "fun"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"),
         ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"),
         ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"),

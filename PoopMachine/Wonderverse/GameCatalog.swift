@@ -19,7 +19,7 @@ enum World: String, CaseIterable, Identifiable {
 /// Premium games built as SpriteKit scenes.
 enum PremiumGame: String {
     case alphabetVillage, numberIsland, colourLab, phonicsExpress, shapeFactory, writingGarden, first500Words
-    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney
+    case carWash, wonderMachine, animalKingdom, dinoNursery, oceanParadise, trainJourney, littleBakery
 }
 
 /// How a catalogue entry is played.
@@ -108,6 +108,7 @@ enum GameCatalog {
         .init(id: "dinoNursery", title: "Dinosaur Nursery", spokenName: "Dinosaur Nursery!", world: .fun, kind: .premium(.dinoNursery), hero: "🐸", inDevelopment: true),
         .init(id: "oceanParadise", title: "Ocean Paradise", spokenName: "Ocean Paradise!", world: .fun, kind: .premium(.oceanParadise), hero: "🐙", inDevelopment: true),
         .init(id: "trainJourney", title: "Magical Train Journey", spokenName: "Magical Train Journey! Choo choo!", world: .fun, kind: .premium(.trainJourney), hero: "🐷", inDevelopment: true),
+        .init(id: "littleBakery", title: "Little Bakery", spokenName: "Little Bakery!", world: .fun, kind: .premium(.littleBakery), hero: "🐷", inDevelopment: true),
         .init(id: "bubblePop", title: "Bubble Pop", spokenName: "Bubble pop!", world: .fun, kind: .classic(.bubblePop), hero: "🐙"),
         .init(id: "flush", title: "Flush!", spokenName: "Flush!", world: .fun, kind: .classic(.flush), hero: "💩"),
         .init(id: "bath", title: "Bath Time", spokenName: "Bath time!", world: .fun, kind: .classic(.bath), hero: "🦆"),

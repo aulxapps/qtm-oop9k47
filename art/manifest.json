@@ -3151,12 +3151,86 @@
   },
   "littleBakery": {
    "world": "fun",
-   "status": "planned",
-   "title": "Little Bakery",
    "assets": [
     [
      "cover_littleBakery",
      "cover"
+    ],
+    [
+     "bakery_bg",
+     "background"
+    ],
+    [
+     "bakery_bowl",
+     "sprite"
+    ],
+    [
+     "bakery_bowl_batter",
+     "sprite"
+    ],
+    [
+     "bakery_oven",
+     "sprite"
+    ],
+    [
+     "bakery_spoon",
+     "sprite"
+    ],
+    [
+     "bakery_treat_cupcake",
+     "sprite"
+    ],
+    [
+     "bakery_treat_biscuit",
+     "sprite"
+    ],
+    [
+     "bakery_treat_cake",
+     "sprite"
+    ],
+    [
+     "bakery_treat_bread",
+     "sprite"
+    ],
+    [
+     "obj_flour",
+     "sprite"
+    ],
+    [
+     "obj_egg",
+     "sprite"
+    ],
+    [
+     "obj_milk",
+     "sprite"
+    ],
+    [
+     "obj_butter",
+     "sprite"
+    ],
+    [
+     "obj_sugar",
+     "sprite"
+    ],
+    [
+     "obj_honey",
+     "sprite"
+    ],
+    [
+     "obj_icing",
+     "sprite"
+    ],
+    [
+     "obj_sprinkles",
+     "sprite"
+    ],
+    [
+     "obj_strawberry",
+     "sprite"
+    ],
+    [
+     "obj_cherry",
+     "sprite"
     ]
    ]
   },

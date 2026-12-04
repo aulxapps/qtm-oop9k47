@@ -40,7 +40,7 @@ enum AssetManifest {
         "whatHappensNext": ["cover_whatHappensNext"],
         "oppositesAdventure": ["cover_oppositesAdventure"],
         "aroundTheWorld": ["cover_aroundTheWorld"],
-        "littleBakery": ["cover_littleBakery"],
+        "littleBakery": ["cover_littleBakery", "bakery_bg", "bakery_bowl", "bakery_bowl_batter", "bakery_oven", "bakery_spoon", "bakery_treat_cupcake", "bakery_treat_biscuit", "bakery_treat_cake", "bakery_treat_bread", "obj_flour", "obj_egg", "obj_milk", "obj_butter", "obj_sugar", "obj_honey", "obj_icing", "obj_sprinkles", "obj_strawberry", "obj_cherry"],
         "myLittleDragon": ["cover_myLittleDragon"],
         "constructionParadise": ["cover_constructionParadise"],
         "themePark": ["cover_themePark"],
