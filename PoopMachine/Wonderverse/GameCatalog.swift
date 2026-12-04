@@ -56,9 +56,25 @@ enum GameCatalog {
 
     static var showsInDevelopment: Bool { UserDefaults.standard.bool(forKey: "devGames") }
 
-    /// What a child sees in a library: finished games only (plus in-development ones with the developer switch).
+    /// A premium game is shown to children only when the owner has approved it (inDevelopment == false)
+    /// AND every premium asset in art/manifest.json is bundled — never with temporary art.
+    static func isChildVisible(_ e: CatalogEntry) -> Bool {
+        if case .premium = e.kind { return !e.inDevelopment && AssetManifest.isComplete(e.id) }
+        // An original game stays until its approved replacement is visible (free games are never replaced).
+        if let rep = replacedBy[e.id], let r = entry(id: rep), isChildVisible(r) { return false }
+        return true
+    }
+
+    /// Original game → the premium experience that will replace it once approved and complete.
+    /// The three free games (Bubble Pop, ABC, Flush) are deliberately not replaced (pricing unchanged).
+    static let replacedBy: [String: String] = [
+        "traceLetters": "writingGarden", "counting": "numberIsland", "colorSort": "colourLab",
+        "colorsShapes": "shapeFactory", "animalSafari": "animalKingdom",
+    ]
+
+    /// What a child sees in a library (the developer switch shows everything, for testing).
     static func entries(for world: World) -> [CatalogEntry] {
-        (world == .learn ? learn : fun).filter { !$0.inDevelopment || showsInDevelopment }
+        (world == .learn ? learn : fun).filter { showsInDevelopment || isChildVisible($0) }
     }
     static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } }
 

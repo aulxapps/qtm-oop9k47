@@ -201,9 +201,65 @@ final class CarWashScene: WonderScene {
         newVehicle()
     }
 
+    /// Layered vehicle produced by art/tools/process_incoming.py from a supplied side-view image:
+    /// vehicle_<n>_body.png (wheel wells filled), vehicle_<n>_wheel.png, vehicle_<n>_paint.png (shading of the
+    /// repaintable bodywork only) and vehicle_<n>.json (body size, ground line, wheel centres/radii in body pixels).
+    struct VehicleMeta: Decodable {
+        struct Wheel: Decodable { let x: CGFloat; let y: CGFloat; let r: CGFloat }
+        let size: [CGFloat]
+        let ground_y: CGFloat
+        let wheels: [Wheel]
+    }
+    private var paintLayer: SKSpriteNode?
+    private var layeredCount: Int {
+        (0..<8).filter { ArtLoader.exists("vehicle_\($0)_body") }.count
+    }
+
+    private static func meta(_ n: Int) -> VehicleMeta? {
+        guard let p = Bundle.main.path(forResource: "vehicle_\(n)", ofType: "json"),
+              let d = FileManager.default.contents(atPath: p) else { return nil }
+        return try? JSONDecoder().decode(VehicleMeta.self, from: d)
+    }
+
+    /// Returns true when a layered premium vehicle was built.
+    private func buildLayeredVehicle() -> Bool {
+        let count = layeredCount
+        guard count > 0 else { return false }
+        let n = vehicleIndex % count
+        guard let tex = ArtLoader.texture("vehicle_\(n)_body"), let m = Self.meta(n) else { return false }
+        let k = carW / m.size[0]                          // body pixels → points
+        body = SKSpriteNode(texture: tex)
+        body.size = CGSize(width: carW, height: m.size[1] * k)
+        body.anchorPoint = CGPoint(x: 0.5, y: (m.size[1] - m.ground_y) / m.size[1])   // ground line sits on the floor
+        body.colorBlendFactor = 0
+        car.addChild(body)
+        if let pt = ArtLoader.texture("vehicle_\(n)_paint") {
+            let paint = SKSpriteNode(texture: pt)
+            paint.size = body.size; paint.anchorPoint = body.anchorPoint
+            paint.color = .white; paint.colorBlendFactor = 1; paint.alpha = 0; paint.zPosition = 0.5
+            body.addChild(paint); paintLayer = paint
+        }
+        let wt = ArtLoader.texture("vehicle_\(n)_wheel") ?? Self.wheelTexture()
+        for w in m.wheels {
+            let node = SKSpriteNode(texture: wt)
+            node.size = CGSize(width: w.r * 2.08 * k, height: w.r * 2.08 * k)
+            node.position = CGPoint(x: (w.x - m.size[0] / 2) * k, y: (m.ground_y - w.y) * k)
+            node.zPosition = 2
+            car.addChild(node); wheels.append(node)
+        }
+        return true
+    }
+
+    /// Repaint: layered vehicles recolour only the bodywork shading layer (windows, lights and face keep their colours).
+    private func paint(_ c: UIColor) {
+        if let p = paintLayer { p.color = c; p.run(.fadeAlpha(to: 1, duration: 0.25)) }
+        else { body.color = c; body.colorBlendFactor = 0.85 }
+    }
+
     private func newVehicle() {
-        car.removeAllChildren(); spots = []; stickers = []; wheels = []
+        car.removeAllChildren(); spots = []; stickers = []; wheels = []; paintLayer = nil
         cleanAnnounced = false
+        if buildLayeredVehicle() { addMud(); arrive(); return }
         let tex = ArtLoader.texture("vehicle_\(vehicleIndex % 4)") ?? Self.carTexture(kind: vehicleIndex % 3)
         body = SKSpriteNode(texture: tex)
         body.size = CGSize(width: carW, height: carW * tex.size().height / tex.size().width)
@@ -219,26 +275,36 @@ final class CarWashScene: WonderScene {
                 car.addChild(w); wheels.append(w)
             }
         }
+        addMud()
+        arrive()
+    }
+
+    private func addMud() {
         // dense, overlapping mud so it disappears progressively as you clean
         let bh = body.size.height
+        let base = -body.anchorPoint.y * bh               // body bottom in car coordinates
         for _ in 0..<44 {
-            let p = CGPoint(x: CGFloat.random(in: -0.42...0.42) * carW, y: CGFloat.random(in: 0.22...0.85) * bh)
+            let p = CGPoint(x: CGFloat.random(in: -0.42...0.42) * carW, y: base + CGFloat.random(in: 0.22...0.85) * bh)
             let s = Spot(p: p, r: carW * CGFloat.random(in: 0.05...0.09))
             s.mud = CGFloat.random(in: 0.6...1)
             s.mudNode.alpha = 0.85; s.foamNode.alpha = 0; s.wetNode.alpha = 0
             car.addChild(s.mudNode); car.addChild(s.foamNode); car.addChild(s.wetNode)
             spots.append(s)
         }
-        // muddy wheels (need their own scrub)
-        for x in [-0.3, 0.3] as [CGFloat] {
+        // muddy wheels (need their own scrub) — on the real wheel positions when the vehicle is layered
+        let wheelCentres = wheels.isEmpty ? [CGPoint(x: -0.3 * carW, y: carW * 0.06), CGPoint(x: 0.3 * carW, y: carW * 0.06)] : wheels.map(\.position)
+        for c in wheelCentres {
             for _ in 0..<4 {
-                let s = Spot(p: CGPoint(x: carW * x + .random(in: -12...12), y: carW * 0.06 + .random(in: -12...12)), r: carW * 0.06)
+                let s = Spot(p: CGPoint(x: c.x + .random(in: -12...12), y: c.y + .random(in: -12...12)), r: carW * 0.06)
                 s.isWheel = true
                 car.addChild(s.mudNode); car.addChild(s.foamNode); car.addChild(s.wetNode)
                 spots.append(s)
             }
         }
-        shine.removeFromParent(); shine.position = CGPoint(x: -carW * 0.3, y: bh * 0.55); car.addChild(shine)
+        shine.removeFromParent(); shine.position = CGPoint(x: -carW * 0.3, y: base + bh * 0.55); car.addChild(shine)
+    }
+
+    private func arrive() {
         // drive in
         state = .arriving
         car.position.x = -size.width
@@ -389,7 +455,7 @@ final class CarWashScene: WonderScene {
             }
             if driveButton.xScale > 0.5, driveButton.contains(p) { driveAway(); continue }
             if tool == .paint, let k = paintPots.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < 44 }) {
-                body.color = Self.bodyColors[k]; body.colorBlendFactor = 0.85
+                paint(Self.bodyColors[k])
                 bounceAt = t; Sfx.pop(); Sfx.say("Ooh, pretty!")
                 Burst.emit(.sparkles, at: CGPoint(x: car.position.x, y: car.position.y + body.size.height * 0.5), in: self, count: 14)
                 continue

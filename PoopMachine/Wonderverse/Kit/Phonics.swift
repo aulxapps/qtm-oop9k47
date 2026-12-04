@@ -32,7 +32,7 @@ final class Phonics {
         return u
     }
 
-    private var muted: Bool { !AppSettings.soundEnabled || FunnyVoice.suppressed }
+    private var muted: Bool { !AppSettings.soundEnabled || !AppSettings.voiceEnabled || FunnyVoice.suppressed }
 
     func stop() { synth.stopSpeaking(at: .immediate) }
 

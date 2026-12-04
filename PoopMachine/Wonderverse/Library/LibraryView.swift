@@ -192,7 +192,7 @@ struct GameCoverCard: View {
     var body: some View {
         TimelineView(.animation(minimumInterval: 1.0 / 30)) { tl in
             let t = tl.date.timeIntervalSinceReferenceDate
-            let bob = sin(t * 1.6 + Double(index) * 0.9) * 4
+            let bob = UIAccessibility.isReduceMotionEnabled ? 0 : sin(t * 1.6 + Double(index) * 0.9) * 4
             card
                 .offset(y: bob)
                 .rotationEffect(.degrees(shaking ? sin(t * 60) * 5 : 0))

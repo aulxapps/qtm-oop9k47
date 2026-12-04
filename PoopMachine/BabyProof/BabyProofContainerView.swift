@@ -41,6 +41,11 @@ struct BabyProofContainerView<Content: View>: View {
     // scenePhase isn't delivered to SwiftUI hosted in a UIKit scene, so track activity directly.
     @State private var appActive = true
     @ObservedObject private var nav = AppNav.shared
+    @AppStorage(AppSettings.Keys.sessionLimitMinutes) private var sessionLimit = 0
+    @State private var playStart = Date()
+    @State private var restTime = false
+    @State private var lastInactive = Date.distantPast
+    private let sessionTick = Timer.publish(every: 15, on: .main, in: .common).autoconnect()
 
     init(@ViewBuilder content: () -> Content) {
         self.content = content()
@@ -48,12 +53,24 @@ struct BabyProofContainerView<Content: View>: View {
 
     var body: some View {
         content
-            .environment(\.gamesPaused, sheet != nil || !appActive)
+            .environment(\.gamesPaused, sheet != nil || !appActive || restTime)
+            .overlay { if restTime { RestTimeView().transition(.opacity) } }
+            .onReceive(sessionTick) { _ in
+                guard sessionLimit > 0, appActive, sheet == nil, !restTime else { return }
+                if Date().timeIntervalSince(playStart) >= Double(sessionLimit) * 60 {
+                    withAnimation(.easeInOut(duration: 0.8)) { restTime = true }
+                }
+            }
+            .onReceive(NotificationCenter.default.publisher(for: .parentGateUnlocked)) { _ in
+                // Only a grown-up who passed the gate can end rest time; it also starts a fresh session.
+                restTime = false
+                playStart = Date()
+            }
             .ignoresSafeArea()
             .overlay(alignment: .topTrailing) {
                 // The homepage artwork has its own "Grown-ups" cloud (same 3-second hold), so the
                 // generic lock is only shown on the other screens.
-                if nav.screen != .home || LaunchOptions.forcedTemplate != nil {
+                if nav.screen != .home || LaunchOptions.forcedTemplate != nil || restTime {
                     ParentModeButton { sheet = .gate }
                         .padding(.top, 4)
                         .padding(.trailing, 10)
@@ -99,10 +116,12 @@ struct BabyProofContainerView<Content: View>: View {
             }
             .onReceive(NotificationCenter.default.publisher(for: UIApplication.didBecomeActiveNotification)) { _ in
                 appActive = true
+                if Date().timeIntervalSince(lastInactive) > 15 * 60, !restTime { playStart = Date() }   // long break = new session
                 SoundEngine.shared.startEngineIfNeeded()
             }
             .onReceive(NotificationCenter.default.publisher(for: UIApplication.willResignActiveNotification)) { _ in
                 appActive = false
+                lastInactive = Date()
             }
     }
 }

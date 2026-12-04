@@ -13,7 +13,10 @@ struct ParentalGateView: View {
                 ParentSettingsView(onClose: onClose)
                     .transition(.opacity)
             } else {
-                MathChallengeView(onSuccess: { withAnimation { unlocked = true } }, onCancel: onClose)
+                MathChallengeView(onSuccess: {
+                    withAnimation { unlocked = true }
+                    NotificationCenter.default.post(name: .parentGateUnlocked, object: nil)
+                }, onCancel: onClose)
             }
         }
     }
@@ -144,6 +147,7 @@ struct ParentSettingsView: View {
     @AppStorage(AppSettings.Keys.keepAwake) private var keepAwake = true
     @AppStorage(AppSettings.Keys.musicEnabled) private var musicEnabled = true
     @AppStorage(AppSettings.Keys.voiceEnabled) private var voiceEnabled = true
+    @AppStorage(AppSettings.Keys.sessionLimitMinutes) private var sessionLimit = 0
     @State private var guidedAccessOn = UIAccessibility.isGuidedAccessEnabled
     @ObservedObject private var store = Store.shared
     @State private var showRedeem = false
@@ -216,8 +220,14 @@ struct ParentSettingsView: View {
 
                 Section {
                     Toggle(isOn: $keepAwake) { Label("Keep screen awake while playing", systemImage: "sun.max.fill") }
+                    Picker(selection: $sessionLimit) {
+                        Text("Off").tag(0)
+                        ForEach([10, 15, 20, 30, 45], id: \.self) { Text("\($0) minutes").tag($0) }
+                    } label: { Label("Play time limit", systemImage: "timer") }
                 } header: {
                     Text("Play")
+                } footer: {
+                    Text("When the time is up, a calm \"rest time\" screen appears and play pauses. Open the grown-ups lock to continue.")
                 }
 
                 Section {

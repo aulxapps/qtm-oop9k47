@@ -1,0 +1,4 @@
+{
+ "_comment": "Unit coordinates on the trimmed sprite, top-left origin, measured on the actual cut-outs (art/tools). mouth = where food is delivered; feedRadius = catch radius as a fraction of sprite width.",
+ "alligator": { "mouth": [0.88, 0.44], "feedRadius": 0.40 }
+}

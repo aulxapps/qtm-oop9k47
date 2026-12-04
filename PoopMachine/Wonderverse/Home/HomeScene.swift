@@ -196,6 +196,9 @@ final class HomeScene: WonderScene {
         if let a = motion.deviceMotion?.attitude {
             parTarget = CGPoint(x: max(-1, min(1, a.roll / 0.45)), y: max(-1, min(1, (a.pitch - 0.7) / 0.45)))
         }
+        let calm = UIAccessibility.isReduceMotionEnabled          // Reduce Motion: no tilt parallax or drifting motes
+        if calm { parTarget = .zero }
+        for m in motes { m.node.isHidden = calm }
         par.x += (parTarget.x - par.x) * 0.06
         par.y += (parTarget.y - par.y) * 0.06
         if !zooming { world.position = CGPoint(x: basePos.x - par.x * 5, y: basePos.y + par.y * 4) }

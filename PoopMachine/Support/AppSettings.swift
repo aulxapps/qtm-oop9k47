@@ -10,6 +10,8 @@ enum AppSettings {
         static let musicEnabled = "musicEnabled"
         static let voiceEnabled = "voiceEnabled"
         static let hasSeenGuidedAccessGuide = "hasSeenGuidedAccessGuide"
+        /// Optional parent play-time limit in minutes (0 = off).
+        static let sessionLimitMinutes = "sessionLimitMinutes"
     }
 
     static func registerDefaults() {
@@ -21,6 +23,7 @@ enum AppSettings {
             Keys.musicEnabled: true,
             Keys.voiceEnabled: true,
             Keys.hasSeenGuidedAccessGuide: false,
+            Keys.sessionLimitMinutes: 0,
         ])
     }
 

@@ -259,7 +259,10 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         r.addChild(ex)
         roomExit = ex
 
-        let pg = Playground(area: panelRect.insetBy(dx: 12, dy: 12))
+        // Physics floor on the rug (≈12% above the panel bottom), so things rest on the room's floor art.
+        let play = CGRect(x: panelRect.minX + 12, y: panelRect.minY + panelRect.height * 0.12,
+                          width: panelRect.width - 24, height: panelRect.height * 0.88 - 12)
+        let pg = Playground(area: play)
         pg.letter = L.letter
         pg.delegate = self
         r.addChild(pg)

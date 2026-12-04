@@ -41,12 +41,24 @@ final class PlayObject: SKSpriteNode {
     var wanderTarget = CGPoint.zero
     var reactAt: TimeInterval = -9
     weak var inTarget: PlayTarget?
+    /// Supplied animation frames (same canvas as the main sprite): obj_<word>_blink / _open.
+    var baseTexture: SKTexture?
+    var blinkTexture: SKTexture?
+    var openTexture: SKTexture?
+    var nextBlink: TimeInterval = .random(in: 2...5)
+    /// Measured anchors from object_anchors.json (unit coords, top-left origin).
+    var mouthAnchor: CGPoint?
+    var feedRadius: CGFloat = 0.55
 
     init(word: String, art: String, behaviour: PlayBehaviour, size: CGFloat, tags: Set<String> = []) {
         self.word = word; self.art = art; self.behaviour = behaviour; self.tags = tags; baseSize = size
         let tex = PlayObject.texture(word: word, art: art)
         let ar = tex.size().width / max(1, tex.size().height)
         super.init(texture: tex, color: .clear, size: CGSize(width: size * min(1.4, ar), height: size / max(1, ar)))
+        baseTexture = tex
+        blinkTexture = ArtLoader.texture(PlayObject.slug(word) + "_blink")
+        openTexture = ArtLoader.texture(PlayObject.slug(word) + "_open")
+        if let a = ObjectAnchors.shared[word] { mouthAnchor = a.mouth; feedRadius = a.feedRadius ?? feedRadius }
         configurePhysics()
     }
     /// Object with an explicit texture (letter blocks, shape pieces, marbles…).
@@ -84,7 +96,12 @@ final class PlayObject: SKSpriteNode {
 
     var isCreature: Bool { switch behaviour { case .creature, .eater, .swimmer: return true; default: return false } }
     var isFood: Bool { if case .food = behaviour { return true }; return false }
-    var mouth: CGPoint { CGPoint(x: position.x + facing * size.width * 0.32, y: position.y + size.height * 0.08) }
+    var mouth: CGPoint {
+        let w = abs(size.width), h = abs(size.height)
+        let a = mouthAnchor ?? CGPoint(x: 0.82, y: 0.42)
+        return CGPoint(x: position.x + facing * (a.x - 0.5) * w, y: position.y + (0.5 - a.y) * h)
+    }
+    var feedDistance: CGFloat { abs(size.width) * feedRadius }
 }
 
 /// A drop zone. `accepts` decides which objects count; contents are remembered in order.
@@ -192,7 +209,7 @@ final class Playground: SKNode {
         o.hover = o.position
         if case .flyer = o.behaviour { o.flightStart = t; SoundEngine.shared.play(.whoosh) }
         // dropped on a food-eater?
-        if o.isFood, let eater = objects.first(where: { if case .eater = $0.behaviour { return hypot($0.mouth.x - o.position.x, $0.mouth.y - o.position.y) < $0.size.width * 0.55 }; return false }) {
+        if o.isFood, let eater = objects.first(where: { if case .eater = $0.behaviour { return hypot($0.mouth.x - o.position.x, $0.mouth.y - o.position.y) < $0.feedDistance }; return false }) {
             feed(o, to: eater); return
         }
         // dropped into / out of a target?
@@ -275,6 +292,7 @@ final class Playground: SKNode {
         Burst.emit(.stars, at: o.position, in: self, count: 20)
         o.art = art
         o.texture = PlayObject.texture(for: art)
+        o.baseTexture = o.texture; o.blinkTexture = nil; o.openTexture = nil
         o.behaviour = .eater          // babies are hungry!
         o.configurePhysics()
         o.run(.sequence([.scale(to: 1.3, duration: 0.15), .scale(to: 1, duration: 0.15)]))
@@ -285,6 +303,18 @@ final class Playground: SKNode {
 
     func update(_ dt: TimeInterval) {
         t += dt
+        let foods = objects.filter(\.isFood)
+        for o in objects {
+            if let open = o.openTexture, case .eater = o.behaviour {
+                let near = foods.contains { hypot($0.position.x - o.mouth.x, $0.position.y - o.mouth.y) < o.feedDistance * 2.2 && $0.holder != nil }
+                o.texture = near ? open : o.baseTexture
+            }
+            if let blink = o.blinkTexture, o.texture === o.baseTexture, t > o.nextBlink {
+                o.texture = blink
+                o.nextBlink = t + .random(in: 2.5...5.5)
+                o.run(.sequence([.wait(forDuration: 0.14), .run { [weak o] in if o?.texture === blink { o?.texture = o?.baseTexture } }]))
+            }
+        }
         for o in objects where o.holder == nil {
             guard let b = o.physicsBody else { continue }
             switch o.behaviour {
@@ -421,4 +451,24 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
         playground.addChild(s)
         return s
     }
+}
+
+/// Per-object anchors measured on the supplied cut-outs (PoopMachine/Art/Objects/object_anchors.json).
+final class ObjectAnchors {
+    struct Entry: Decodable { let mouth: [CGFloat]?; let feedRadius: CGFloat? }
+    struct Anchor { let mouth: CGPoint?; let feedRadius: CGFloat? }
+    static let shared = ObjectAnchors()
+    private var table: [String: Anchor] = [:]
+    private init() {
+        guard let p = Bundle.main.path(forResource: "object_anchors", ofType: "json"),
+              let d = FileManager.default.contents(atPath: p),
+              let raw = try? JSONSerialization.jsonObject(with: d) as? [String: Any] else { return }
+        for (k, v) in raw where !k.hasPrefix("_") {
+            guard let obj = try? JSONSerialization.data(withJSONObject: v),
+                  let e = try? JSONDecoder().decode(Entry.self, from: obj) else { continue }
+            let m = e.mouth.flatMap { $0.count == 2 ? CGPoint(x: $0[0], y: $0[1]) : nil }
+            table[k] = Anchor(mouth: m, feedRadius: e.feedRadius)
+        }
+    }
+    subscript(word: String) -> Anchor? { table[word.lowercased()] }
 }
