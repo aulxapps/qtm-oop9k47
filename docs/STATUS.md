@@ -7,7 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
-| (this commit) | Intake 20 procedural household pictures (17 accepted; bed, couch and night light refused on meaning); fact-lookup source files sent to Codex | Game props batch50: Little Bakery, then Ice Cream, Kinetic Sand, Construction |
+| 07cb3e0 | Intake 20 procedural household pictures (17 accepted; bed, couch and night light refused on meaning); fact-lookup source files sent to Codex | Game props batch50: Little Bakery, then Ice Cream, Kinetic Sand, Construction |
 | 1c5df06 | Facts packs 10+11 merged: 237 new IDs (524 total; 9 trimmed/normalised), all 500 First 500 Words now have a teaching fact (new check, red-green proven); Codex fact-pack validator integrated, validates bundled JSON (26 helper tests) | Game props: Little Bakery, Kinetic Sand, Construction, Ice Cream; clothes and household |
 | bdb9996 | Intake 51 food words (49 accepted; beetroot and passionfruit refused, near-black 9-11%); 51 food facts merged (287; apricot/mushroom/nuts trimmed to 14 words); Codex release-evidence evaluator integrated (21 helper tests) | Game props: Little Bakery, Kinetic Sand, Construction, Ice Cream; clothes and household |
 | a6b68a8 | art_handoff now regenerates missing_only.csv and missing_characters.csv on every run (were stale at 338/older) | Game props: Little Bakery, Kinetic Sand, Construction, Ice Cream; clothes and household |
