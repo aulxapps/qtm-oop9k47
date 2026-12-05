@@ -149,6 +149,13 @@ for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
         for _lit in re.findall(r'"((?:[^"\\]|\\.)*)"', open(os.path.join(_d, _f), encoding='utf-8').read()):
             if re.search(r'(?<!Ultimate )Poop Machine|POOP MACHINE|Fun & Learning World', _lit) or _lit in ('POOP', 'MACHINE'): FAILS.append(f'brand: {_f} still shows "{_lit[:60]}"')
 if re.search(r'(?<!Ultimate )Poop Machine', open(os.path.join(ROOT, 'appstore/metadata.json'), encoding='utf-8').read()): FAILS.append('brand: store metadata still says Poop Machine')
+# Supporting-cast voice auditions: audition only, never bundled
+_vc = os.path.join(ROOT, 'audio/review/voice-cast-auditions')
+if os.path.isdir(_vc):
+    _vn = {f for f in os.listdir(_vc) if f.endswith('.wav')}
+    for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
+        for _f in _fs:
+            if _f in _vn: FAILS.append(f'voice auditions: {_f} is bundled before the owner chose it and its rights were cleared')
 if len(_man['files']) != 14 or not _man['status'].startswith('awaiting'): FAILS.append('oopsy preview sounds: expected 14 pending files')
 _aud = R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift')
 if 'static var enabled: Bool { OopsyBrand.showsOopsyHome }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')

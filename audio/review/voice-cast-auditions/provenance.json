@@ -1,0 +1,333 @@
+{
+ "scope": "AUDITION ONLY. Not bundled, not approved, not cleared for commercial output.",
+ "model": "kokoro-v1.0.onnx",
+ "model_sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+ "voices": "voices-v1.0.bin",
+ "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+ "wrapper": "kokoro-onnx (MIT)",
+ "weights_licence": "Apache-2.0 (hexgrad/Kokoro-82M)",
+ "files": [
+  {
+   "file": "teacher_narrator_A.wav",
+   "role": "teacher_narrator",
+   "used_for": "teach-then-ask narration in the Learning games (developer-gated LearningNarrator today)",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bf_alice",
+    "voice_b": "bf_lily",
+    "weight_a": 0.6,
+    "speed": 0.92,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "This is a koala. Koalas sleep in gum trees.",
+    "Can you find the koala?",
+    "Nearly! This one is a wombat. Let's try again.",
+    "You found it! Well done!"
+   ],
+   "seconds": 12.27,
+   "sha256": "06c58d649b0bcc6e012c27e77bcecced75a4016eca19442b28606855b8b1e29b"
+  },
+  {
+   "file": "teacher_narrator_B.wav",
+   "role": "teacher_narrator",
+   "used_for": "teach-then-ask narration in the Learning games (developer-gated LearningNarrator today)",
+   "option": "B",
+   "recipe": {
+    "voice_a": "af_aoede",
+    "voice_b": "af_kore",
+    "weight_a": 0.6,
+    "speed": 0.92,
+    "lang": "en-us"
+   },
+   "lines": [
+    "This is a koala. Koalas sleep in gum trees.",
+    "Can you find the koala?",
+    "Nearly! This one is a wombat. Let's try again.",
+    "You found it! Well done!"
+   ],
+   "seconds": 10.14,
+   "sha256": "c9126eee809de7a42cb5c0c0dafa11fe7274eb6138ca2138e9e70e90f1cf0154"
+  },
+  {
+   "file": "doctor_helper_A.wav",
+   "role": "doctor_helper",
+   "used_for": "Little Animal Doctor, Animal Spa, Happy Healthy Habits, Potty Training Adventure",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bf_lily",
+    "voice_b": "af_nicole",
+    "weight_a": 0.55,
+    "speed": 0.9,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "Hello, little patient! Let's listen to your tummy.",
+    "A cool cloth makes it feel better.",
+    "All better! Big gentle hug."
+   ],
+   "seconds": 9.67,
+   "sha256": "4ed6798009ba067279b0852f8ecfc1b15b9ae44c742b6d68344ce4ca4bc52637"
+  },
+  {
+   "file": "doctor_helper_B.wav",
+   "role": "doctor_helper",
+   "used_for": "Little Animal Doctor, Animal Spa, Happy Healthy Habits, Potty Training Adventure",
+   "option": "B",
+   "recipe": {
+    "voice_a": "am_michael",
+    "voice_b": "am_eric",
+    "weight_a": 0.6,
+    "speed": 0.9,
+    "lang": "en-us"
+   },
+   "lines": [
+    "Hello, little patient! Let's listen to your tummy.",
+    "A cool cloth makes it feel better.",
+    "All better! Big gentle hug."
+   ],
+   "seconds": 8.77,
+   "sha256": "1a93f2fd39b75663a8a78be1213be53b1fdac12b771aee91e9063f86e691a73c"
+  },
+  {
+   "file": "captain_guide_A.wav",
+   "role": "captain_guide",
+   "used_for": "Pirate Discovery Island, Miniature Airport, Magical Train Journey, Space Station",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bm_lewis",
+    "voice_b": "bm_daniel",
+    "weight_a": 0.6,
+    "speed": 1.0,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "All aboard, explorers!",
+    "Look through the window. Can you see the moon?",
+    "Hooray! We made it!"
+   ],
+   "seconds": 6.77,
+   "sha256": "4d6393da9cbb3fe7aaf1e94a8f265b5adf398ee3f7127eb5209c2340cea654cb"
+  },
+  {
+   "file": "captain_guide_B.wav",
+   "role": "captain_guide",
+   "used_for": "Pirate Discovery Island, Miniature Airport, Magical Train Journey, Space Station",
+   "option": "B",
+   "recipe": {
+    "voice_a": "af_river",
+    "voice_b": "af_jessica",
+    "weight_a": 0.6,
+    "speed": 1.0,
+    "lang": "en-us"
+   },
+   "lines": [
+    "All aboard, explorers!",
+    "Look through the window. Can you see the moon?",
+    "Hooray! We made it!"
+   ],
+   "seconds": 6.9,
+   "sha256": "0d8edd2f75bd9ffddaf9cb9bba6585940d5c990bd5af1dfc164324bf30a83d6d"
+  },
+  {
+   "file": "robot_friend_A.wav",
+   "role": "robot_friend",
+   "used_for": "Build a Robot, Robot Workshop",
+   "option": "A",
+   "recipe": {
+    "voice_a": "am_echo",
+    "voice_b": "am_liam",
+    "weight_a": 0.6,
+    "speed": 1.12,
+    "lang": "en-us"
+   },
+   "lines": [
+    "Beep boop! Hello, builder!",
+    "Click! My arm is on. Now my wheels!",
+    "Whirr! I can roll! Thank you!"
+   ],
+   "seconds": 6.9,
+   "sha256": "b0290ddc80060b0e26cd5c6ae501954d29ceed09f7b1675178e077c5589ec13a"
+  },
+  {
+   "file": "robot_friend_B.wav",
+   "role": "robot_friend",
+   "used_for": "Build a Robot, Robot Workshop",
+   "option": "B",
+   "recipe": {
+    "voice_a": "af_nova",
+    "voice_b": "af_sky",
+    "weight_a": 0.55,
+    "speed": 1.12,
+    "lang": "en-us"
+   },
+   "lines": [
+    "Beep boop! Hello, builder!",
+    "Click! My arm is on. Now my wheels!",
+    "Whirr! I can roll! Thank you!"
+   ],
+   "seconds": 7.22,
+   "sha256": "69848fb829a83d04566370e4f44cb6288973b7e8a90eed8bc453e09d17fc722f"
+  },
+  {
+   "file": "gentle_creature_A.wav",
+   "role": "gentle_creature",
+   "used_for": "My Little Dragon, Squishy Monster Land, Fantasy Castle (big, kind, never scary)",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bm_george",
+    "voice_b": "am_adam",
+    "weight_a": 0.55,
+    "speed": 0.88,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "Oh! Hello. I am a little bit sleepy.",
+    "Yum! That apple was crunchy.",
+    "Hee hee. That tickles!"
+   ],
+   "seconds": 7.49,
+   "sha256": "615a9ccf1682fcf41f7551cb808c6eb51b80444cad28d9f85fd1f0a24729ce7c"
+  },
+  {
+   "file": "gentle_creature_B.wav",
+   "role": "gentle_creature",
+   "used_for": "My Little Dragon, Squishy Monster Land, Fantasy Castle (big, kind, never scary)",
+   "option": "B",
+   "recipe": {
+    "voice_a": "af_alloy",
+    "voice_b": "af_kore",
+    "weight_a": 0.5,
+    "speed": 0.9,
+    "lang": "en-us"
+   },
+   "lines": [
+    "Oh! Hello. I am a little bit sleepy.",
+    "Yum! That apple was crunchy.",
+    "Hee hee. That tickles!"
+   ],
+   "seconds": 7.47,
+   "sha256": "b2cc28e53df3633472ba5cbd78e83a194efb1bcd6d5982400a1fc88d49d7c605"
+  },
+  {
+   "file": "shop_baker_A.wav",
+   "role": "shop_baker",
+   "used_for": "Little Supermarket, Little Bakery, Ice Cream Factory",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bf_emma",
+    "voice_b": "bf_alice",
+    "weight_a": 0.35,
+    "speed": 0.98,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "Welcome to the shop! What shall we buy?",
+    "One, two, three apples in the basket.",
+    "Mmm, the cake is ready. Smells lovely!"
+   ],
+   "seconds": 8.48,
+   "sha256": "21650b3fa5687abf162717d98048c35e94d58ddde80a24e0ab008dff9cf71bc9"
+  },
+  {
+   "file": "shop_baker_B.wav",
+   "role": "shop_baker",
+   "used_for": "Little Supermarket, Little Bakery, Ice Cream Factory",
+   "option": "B",
+   "recipe": {
+    "voice_a": "am_eric",
+    "voice_b": "am_liam",
+    "weight_a": 0.5,
+    "speed": 0.98,
+    "lang": "en-us"
+   },
+   "lines": [
+    "Welcome to the shop! What shall we buy?",
+    "One, two, three apples in the basket.",
+    "Mmm, the cake is ready. Smells lovely!"
+   ],
+   "seconds": 8.22,
+   "sha256": "5aa8a9039560ffd7adc51676f681947e7a48a6ec81ca66295c1932cc8c68ca46"
+  },
+  {
+   "file": "nature_guide_A.wav",
+   "role": "nature_guide",
+   "used_for": "Australian Wildlife Discovery, Happy Little Farm, From Seed to Flower, Ocean Discovery Laboratory",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bm_daniel",
+    "voice_b": "bm_george",
+    "weight_a": 0.6,
+    "speed": 0.94,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "Shh. Listen. Is that a kookaburra?",
+    "A tiny seed needs sun and water.",
+    "The turtle swims all the way home."
+   ],
+   "seconds": 9.33,
+   "sha256": "60f3369968dd3cb9b2a14cd7e12b2edb98987e795cd458c7968aa92b9fe5fc5f"
+  },
+  {
+   "file": "nature_guide_B.wav",
+   "role": "nature_guide",
+   "used_for": "Australian Wildlife Discovery, Happy Little Farm, From Seed to Flower, Ocean Discovery Laboratory",
+   "option": "B",
+   "recipe": {
+    "voice_a": "af_jessica",
+    "voice_b": "af_river",
+    "weight_a": 0.6,
+    "speed": 0.94,
+    "lang": "en-us"
+   },
+   "lines": [
+    "Shh. Listen. Is that a kookaburra?",
+    "A tiny seed needs sun and water.",
+    "The turtle swims all the way home."
+   ],
+   "seconds": 8.65,
+   "sha256": "bdaa2d4c1208c84e0917665c8aec91f8dc20ee98f42db3572b55ddbc0a9c44b2"
+  },
+  {
+   "file": "storyteller_A.wav",
+   "role": "storyteller",
+   "used_for": "Living Storybooks, Puppet Theatre, Shadow Theatre",
+   "option": "A",
+   "recipe": {
+    "voice_a": "bf_isabella",
+    "voice_b": "bf_lily",
+    "weight_a": 0.5,
+    "speed": 0.9,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "Once upon a time, a little caterpillar was very hungry.",
+    "Turn the page. What happens next?",
+    "And they all lived happily. The end!"
+   ],
+   "seconds": 9.69,
+   "sha256": "2cb92d67aecff2df19812757d55469eebff9cdc46e56a91fa7173eb714b28920"
+  },
+  {
+   "file": "storyteller_B.wav",
+   "role": "storyteller",
+   "used_for": "Living Storybooks, Puppet Theatre, Shadow Theatre",
+   "option": "B",
+   "recipe": {
+    "voice_a": "bm_fable",
+    "voice_b": "bm_lewis",
+    "weight_a": 0.6,
+    "speed": 0.9,
+    "lang": "en-gb"
+   },
+   "lines": [
+    "Once upon a time, a little caterpillar was very hungry.",
+    "Turn the page. What happens next?",
+    "And they all lived happily. The end!"
+   ],
+   "seconds": 10.84,
+   "sha256": "31a7a339a30e0c2f4f56e1fb7eaa99d9246995ca262d762f05d00eb22c780796"
+  }
+ ]
+}
