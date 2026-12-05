@@ -1,45 +1,9 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,construction_bridge.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
-missing,construction_brush.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
-missing,construction_crane.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
-missing,construction_digger.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
-missing,construction_hammer.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
-missing,construction_house.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
-missing,construction_tower.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
-missing,icecream_bell.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a golden service bell.,iceCreamFactory-art.md
-missing,icecream_churn.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a toy ice cream churn with a handle.,iceCreamFactory-art.md
-missing,icecream_cone.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A plain wafer cone in a little stand, **empty**.",iceCreamFactory-art.md
-missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a snowflake on a little freezer door.,iceCreamFactory-art.md
-missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
-missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
-missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,obj_broom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_bunting.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_heartmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_lawnmower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_rake.png,1024×1024 on mint,no,sprite,first500Words kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_roller.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_scissors.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_shellmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_shovel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_skipping_rope.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_spanner.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_starmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_streamer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_swing.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_vacuum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_vanilla.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
-missing,obj_wafer.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
-missing,obj_wheelbarrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_whisk.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
 missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
-missing,sand_heap.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with a soft cone-shaped heap of peach play sand.,kineticSand-art.md
 missing,sand_pour.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: sand pouring from a cup.,kineticSand-art.md
 missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand pressing down.,kineticSand-art.md
 missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
 missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
-missing,sand_tray.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,"A shallow tray of soft lilac play sand, flat, seen at a slight angle.",kineticSand-art.md

@@ -175,3 +175,15 @@ Fill: a supplied picture's cut-out must cover at least half of its own bounding 
 |---|---|
 | `obj_broom` | cut-out keeps 39% of its box (needs 50%): the long thin handle above the bristles leaves the box mostly empty. Shorten the handle to about the bristle height and thicken it, or tilt the whole broom so the bristle fan fills the box |
 | `obj_bunting` | cut-out keeps 44% of its box (needs 50%): the gaps between flags and below the string. Make the flags larger so neighbours touch, and drop the string sag |
+
+## Round of 5 Dec 2026, 18:44/18:48: final household 16 + Kinetic Sand 12, 20 accepted
+| file | reason |
+|---|---|
+| `obj_lead` | 8% near-black (the deep purple strap falls under lightness 45; limit 6%). Lift the purple to a mid lavender-violet |
+| `obj_tongs` | cut-out overlap 95% rounded but under the 95% line: the narrow gap between the two arms. Close the arms so they touch along their length, or widen each arm |
+| `obj_stick` | not taken in on meaning: a thick sawn log, nearly the same as the accepted obj_log. Draw a thin forked twig with one or two leaves, laid flat and chunky enough to fill half its box |
+| `sand_cutter` | source is 512×512; every supplied sprite must be at least 1024×1024 (the ledger's 512 is the display size). Please re-export the same drawing at 1024×1024 on mint |
+| `sand_pour` | source is 512×512; every supplied sprite must be at least 1024×1024 (the ledger's 512 is the display size). Please re-export the same drawing at 1024×1024 on mint |
+| `sand_press` | source is 512×512; every supplied sprite must be at least 1024×1024 (the ledger's 512 is the display size). Please re-export the same drawing at 1024×1024 on mint |
+| `sand_rolling` | source is 512×512; every supplied sprite must be at least 1024×1024 (the ledger's 512 is the display size). Please re-export the same drawing at 1024×1024 on mint |
+| `sand_squish` | source is 512×512; every supplied sprite must be at least 1024×1024 (the ledger's 512 is the display size). Please re-export the same drawing at 1024×1024 on mint |

@@ -2980,3 +2980,93 @@
 
 **obj_sugar.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,634 bytes, sha256 `ed801c68f42834c6b952ba1a8578096d85141430cb65ea4db20e459f78da938a`
 - ✅ `obj_sugar` → Art/Objects/obj_sugar.png 655×651 RGBA (subject fills 48% of its box)
+
+**construction_bridge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,522 bytes, sha256 `1237d1ea5c07d4ea38c9d35daa651c4b12282fd940decc0f73c9bdcae836e25b`
+- ✅ `construction_bridge` → Art/Sprites/construction_bridge.png 795×811 RGBA (subject fills 39% of its box)
+
+**construction_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,941 bytes, sha256 `c32cde6ef220b74d2da15078d5bfdb6719758ff466a7368b1018861bceba8f0c`
+- ✅ `construction_brush` → Art/Sprites/construction_brush.png 721×741 RGBA (subject fills 25% of its box)
+
+**construction_crane.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 66,676 bytes, sha256 `b319ffb654b5d662d3816a3b41bb66e7f10b4669feaa9e67352f4b6ab62c6ddb`
+- ✅ `construction_crane` → Art/Sprites/construction_crane.png 551×756 RGBA (subject fills 40% of its box)
+
+**construction_digger.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,711 bytes, sha256 `70c7ca0ef32fbd6ca4aadaea16d70e3814aa6866fe855f9f8178c029b739558d`
+- ✅ `construction_digger` → Art/Sprites/construction_digger.png 741×561 RGBA (subject fills 52% of its box)
+
+**construction_hammer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 37,549 bytes, sha256 `27771ba8ae6aa6290217a5ab8da7717691e77cabb5909bd6c04fd536c4073926`
+- ✅ `construction_hammer` → Art/Sprites/construction_hammer.png 518×725 RGBA (subject fills 32% of its box)
+
+**construction_house.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,331 bytes, sha256 `c19b5cd765e23d1e2efefeefa8698b3ebf851c6cdc98fd7df2d3a50f73e84f40`
+- ✅ `construction_house` → Art/Sprites/construction_house.png 795×801 RGBA (subject fills 64% of its box)
+
+**construction_tower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,488 bytes, sha256 `10f9a08ba5eddd075ea96ff7cacf3176ec002ecb1e62a705dafca97f2f3b099c`
+- ✅ `construction_tower` → Art/Sprites/construction_tower.png 795×872 RGBA (subject fills 32% of its box)
+
+**icecream_bell.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,968 bytes, sha256 `d1c5eb4a5ac17ed7d8a91b63393cc13a8257ef24b0783da1202993a62ce88eb7`
+- ✅ `icecream_bell` → Art/Sprites/icecream_bell.png 695×636 RGBA (subject fills 63% of its box)
+
+**icecream_churn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,619 bytes, sha256 `6d11a84376343523a3f19e2bf2e7a3cd201085228e55dc626a1d0df608a026ee`
+- ✅ `icecream_churn` → Art/Sprites/icecream_churn.png 571×721 RGBA (subject fills 81% of its box)
+
+**icecream_cone.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,128 bytes, sha256 `16e6c8dfcd8e67b5d76082d627ca7c286ee9d9cbe3c6b8cdcc4d41c2f54141bc`
+- ✅ `icecream_cone` → Art/Sprites/icecream_cone.png 531×701 RGBA (subject fills 52% of its box)
+
+**icecream_freezer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,892 bytes, sha256 `e39e702eb6214027865af3556919531d5c6740a18df7d6e7fc90161b72967dac`
+- ✅ `icecream_freezer` → Art/Sprites/icecream_freezer.png 595×721 RGBA (subject fills 96% of its box)
+
+**icecream_jug.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,356 bytes, sha256 `f62cb2b9aae5da00fee62514cc56e78ea983a92abe4c74753871a2422bd54c61`
+- ✅ `icecream_jug` → Art/Sprites/icecream_jug.png 658×641 RGBA (subject fills 73% of its box)
+
+**icecream_lolly.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,034 bytes, sha256 `01f6e9d53ac390664080ddbbd739daf3f9efa1bc74111afcf60cab809e2ada3c`
+- ✅ `icecream_lolly` → Art/Sprites/icecream_lolly.png 535×761 RGBA (subject fills 73% of its box)
+
+**icecream_sundae.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,297 bytes, sha256 `3d8dd5a8f3accce82d70882a48702ddf8fd4faa2d6bb71cb2ba803d2d3cdff08`
+- ✅ `icecream_sundae` → Art/Sprites/icecream_sundae.png 655×491 RGBA (subject fills 62% of its box)
+
+**obj_vanilla.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,123 bytes, sha256 `5c81c064fb91ae90cb321bb0f91c34be474ffa08ef8f3a8a82b8470dce552e97`
+- ✅ `obj_vanilla` → Art/Objects/obj_vanilla.png 691×501 RGBA (subject fills 72% of its box)
+
+**obj_wafer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,434 bytes, sha256 `fc8a0767dd4c18e2e0caa13406782f68fcaf33e6d5437d912d1b4bdc9e7370a4`
+- ✅ `obj_wafer` → Art/Objects/obj_wafer.png 789×451 RGBA (subject fills 59% of its box)
+
+**construction_bridge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 46,167 bytes, sha256 `6f924dd0d20281b01d344a094df5ff68e499281c95bfff21c3664ea7dd894bc9`
+- ✅ `construction_bridge` → Art/Sprites/construction_bridge.png 795×661 RGBA (subject fills 49% of its box)
+
+**construction_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 34,054 bytes, sha256 `89673c03f54bd054261fc26d84e1e0365fb1cb8b6b62d0aef51ca075a85b8ae9`
+- ✅ `construction_brush` → Art/Sprites/construction_brush.png 811×231 RGBA (subject fills 67% of its box)
+
+**construction_bridge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,564 bytes, sha256 `1ee242c230d3f984fda517ac1e2bbb6f8f7246894eb50cb645b08b42c18412b1`
+- ✅ `construction_bridge` → Art/Sprites/construction_bridge.png 795×671 RGBA (subject fills 53% of its box)
+
+**construction_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,369 bytes, sha256 `80cb9251bb903de77e8619d5879b891170d45bc369600c031dc9ef5cb3c2d38f`
+- ✅ `construction_brush` → Art/Sprites/construction_brush.png 831×411 RGBA (subject fills 69% of its box)
+
+**construction_bridge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,650 bytes, sha256 `485674ecd5f9303118198561c5b87ad891333ceee2478e9b94decb5e2d655bd1`
+- ✅ `construction_bridge` → Art/Sprites/construction_bridge.png 795×671 RGBA (subject fills 61% of its box)
+
+**construction_bridge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 50,683 bytes, sha256 `5373078e76b659d90a41a4518ac17bf432029b9ac8a15677871a490a40d50a47`
+- ✅ `construction_bridge` → Art/Sprites/construction_bridge.png 795×693 RGBA (subject fills 61% of its box)
+
+**construction_bridge.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,893 bytes, sha256 `485611977a01ad5383f60723e27b178296c029ec5398c1d2418e684f018e9cef`
+- ✅ `construction_bridge` → Art/Sprites/construction_bridge.png 795×693 RGBA (subject fills 69% of its box)
+
+**obj_heartmould.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 506,373 bytes, sha256 `21c12d00f7f9810728277885a40f69ed928ef7a9b003191c0e13e4491d92c77c`
+- ✅ `obj_heartmould` → Art/Objects/obj_heartmould.png 773×748 RGBA (subject fills 72% of its box)
+
+**obj_roller.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 340,403 bytes, sha256 `dc77648efb4d3f9b57eea5249415654195d04a4f34804b6a63731f325b5e1499`
+- ✅ `obj_roller` → Art/Objects/obj_roller.png 900×290 RGBA (subject fills 72% of its box)
+
+**obj_shellmould.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 610,490 bytes, sha256 `591fdbb3521bf1de619d9b2411e4a64c1a7ac1d070195608581b966c9af083ad`
+- ✅ `obj_shellmould` → Art/Objects/obj_shellmould.png 900×851 RGBA (subject fills 70% of its box)
+
+**obj_starmould.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 615,051 bytes, sha256 `f340a3f41fd93ab2808bc95ea891b08c0e4364840630ea46d4b50b9e729b92a8`
+- ✅ `obj_starmould` → Art/Objects/obj_starmould.png 899×878 RGBA (subject fills 63% of its box)
+
+**sand_block.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 718,170 bytes, sha256 `9191435117fa7df654e9732960cc4bec46693d966f2c54a80e90456a8f098ff9`
+- ✅ `sand_block` → Art/Sprites/sand_block.png 900×567 RGBA (subject fills 85% of its box)
+
+**sand_heap.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 737,791 bytes, sha256 `de5952cd3b09f608829ad4b13bc02d13cc1dc9ebddebeb20fd7a7a08c3b52d52`
+- ✅ `sand_heap` → Art/Sprites/sand_heap.png 900×568 RGBA (subject fills 85% of its box)
+
+**sand_tray.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 799,712 bytes, sha256 `9243b0d38bfed34deb05641519e29a13f6a2ab581df6fee054e21987d9c9dcdd`
+- ✅ `sand_tray` → Art/Sprites/sand_tray.png 900×567 RGBA (subject fills 85% of its box)

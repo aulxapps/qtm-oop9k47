@@ -1,0 +1,135 @@
+{
+ "batch": "batch51",
+ "script": "scripts/compose_art_batch51.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "icecream_bell": {
+   "game": "iceCreamFactory",
+   "source_sha256": "d1c5eb4a5ac17ed7d8a91b63393cc13a8257ef24b0783da1202993a62ce88eb7",
+   "bundled": "PoopMachine/Art/Sprites/icecream_bell.png",
+   "bundled_sha256": "783c253ad8166badd7b58652f5f59862e5f981ec7c93a7de14ee88117b13999f",
+   "bundled_bytes": 54702,
+   "made_from": "drawn entirely in the script"
+  },
+  "icecream_churn": {
+   "game": "iceCreamFactory",
+   "source_sha256": "6d11a84376343523a3f19e2bf2e7a3cd201085228e55dc626a1d0df608a026ee",
+   "bundled": "PoopMachine/Art/Sprites/icecream_churn.png",
+   "bundled_sha256": "524a7095a8f9f89514d4a2e5690d9e5c4382ae126460d1e33b8914882d981afe",
+   "bundled_bytes": 50923,
+   "made_from": "drawn entirely in the script"
+  },
+  "icecream_cone": {
+   "game": "iceCreamFactory",
+   "source_sha256": "16e6c8dfcd8e67b5d76082d627ca7c286ee9d9cbe3c6b8cdcc4d41c2f54141bc",
+   "bundled": "PoopMachine/Art/Sprites/icecream_cone.png",
+   "bundled_sha256": "94d09ee011271f16b6bea2cd3ce288e781d12da3a1d434a6cf6f647f7b2bcc6f",
+   "bundled_bytes": 86391,
+   "made_from": "drawn entirely in the script"
+  },
+  "icecream_freezer": {
+   "game": "iceCreamFactory",
+   "source_sha256": "e39e702eb6214027865af3556919531d5c6740a18df7d6e7fc90161b72967dac",
+   "bundled": "PoopMachine/Art/Sprites/icecream_freezer.png",
+   "bundled_sha256": "bb67c7888b572a60e1137cd0dd7fc7915dd6979dec1b4b5b242187722c9b972f",
+   "bundled_bytes": 50044,
+   "made_from": "drawn entirely in the script"
+  },
+  "icecream_jug": {
+   "game": "iceCreamFactory",
+   "source_sha256": "f62cb2b9aae5da00fee62514cc56e78ea983a92abe4c74753871a2422bd54c61",
+   "bundled": "PoopMachine/Art/Sprites/icecream_jug.png",
+   "bundled_sha256": "6e2d8a4bfa659e3183d9aad2ba3b886f87e7add44d4a03ad4b03da5245baabc6",
+   "bundled_bytes": 47480,
+   "made_from": "drawn entirely in the script"
+  },
+  "icecream_lolly": {
+   "game": "iceCreamFactory",
+   "source_sha256": "01f6e9d53ac390664080ddbbd739daf3f9efa1bc74111afcf60cab809e2ada3c",
+   "bundled": "PoopMachine/Art/Sprites/icecream_lolly.png",
+   "bundled_sha256": "884de0f0ba92ec600a8fb80e1b58e2604eea6fa64c1468412abe2e8c90be0ab5",
+   "bundled_bytes": 59572,
+   "made_from": "drawn entirely in the script"
+  },
+  "icecream_sundae": {
+   "game": "iceCreamFactory",
+   "source_sha256": "3d8dd5a8f3accce82d70882a48702ddf8fd4faa2d6bb71cb2ba803d2d3cdff08",
+   "bundled": "PoopMachine/Art/Sprites/icecream_sundae.png",
+   "bundled_sha256": "60c9c3206a8394c6fdbc203643f1ec892da18fcd1919e110bd80fbb6fba60212",
+   "bundled_bytes": 41092,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_vanilla": {
+   "game": "iceCreamFactory",
+   "source_sha256": "5c81c064fb91ae90cb321bb0f91c34be474ffa08ef8f3a8a82b8470dce552e97",
+   "bundled": "PoopMachine/Art/Objects/obj_vanilla.png",
+   "bundled_sha256": "a1890f7f77032d81c6d130a445df4b9337f9b868e8b636a78bdf5e231ba336b9",
+   "bundled_bytes": 45172,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_wafer": {
+   "game": "iceCreamFactory",
+   "source_sha256": "fc8a0767dd4c18e2e0caa13406782f68fcaf33e6d5437d912d1b4bdc9e7370a4",
+   "bundled": "PoopMachine/Art/Objects/obj_wafer.png",
+   "bundled_sha256": "f1d93996b798d2b1e43691c4922ea3a741ba379a6b7533ad2cc8c1abfdc3dc19",
+   "bundled_bytes": 78654,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_house": {
+   "game": "constructionParadise",
+   "source_sha256": "c19b5cd765e23d1e2efefeefa8698b3ebf851c6cdc98fd7df2d3a50f73e84f40",
+   "bundled": "PoopMachine/Art/Sprites/construction_house.png",
+   "bundled_sha256": "464a231d99a6312d7856bfb2bdea6f3b4fe35efbd0929447c8f97e95541672ad",
+   "bundled_bytes": 95318,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_tower": {
+   "game": "constructionParadise",
+   "source_sha256": "10f9a08ba5eddd075ea96ff7cacf3176ec002ecb1e62a705dafca97f2f3b099c",
+   "bundled": "PoopMachine/Art/Sprites/construction_tower.png",
+   "bundled_sha256": "75fae17be63350472de407671a9d221398fe3ef4c846ff31a720b54e4fbfebdd",
+   "bundled_bytes": 58899,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_bridge": {
+   "game": "constructionParadise",
+   "source_sha256": "485611977a01ad5383f60723e27b178296c029ec5398c1d2418e684f018e9cef",
+   "bundled": "PoopMachine/Art/Sprites/construction_bridge.png",
+   "bundled_sha256": "03e9b604f24499bbc977b96e5b933520d5c48393f3979989066825926016fa2c",
+   "bundled_bytes": 55949,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_crane": {
+   "game": "constructionParadise",
+   "source_sha256": "b319ffb654b5d662d3816a3b41bb66e7f10b4669feaa9e67352f4b6ab62c6ddb",
+   "bundled": "PoopMachine/Art/Sprites/construction_crane.png",
+   "bundled_sha256": "b32aa4d9f90449e31429f070f00f01dbcf2f3162b1ed2fce2ad5bcfb0c5b8c51",
+   "bundled_bytes": 69960,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_brush": {
+   "game": "constructionParadise",
+   "source_sha256": "80cb9251bb903de77e8619d5879b891170d45bc369600c031dc9ef5cb3c2d38f",
+   "bundled": "PoopMachine/Art/Sprites/construction_brush.png",
+   "bundled_sha256": "39e79b1c77c1722be75a28c7084ce7370e8f8668c5f75302cc323083cac43f3a",
+   "bundled_bytes": 45306,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_digger": {
+   "game": "constructionParadise",
+   "source_sha256": "70c7ca0ef32fbd6ca4aadaea16d70e3814aa6866fe855f9f8178c029b739558d",
+   "bundled": "PoopMachine/Art/Sprites/construction_digger.png",
+   "bundled_sha256": "af5f17dda8a45e762351ae8ebe22302026aa4f970cc484aac07ea00f4c3ac1b2",
+   "bundled_bytes": 55213,
+   "made_from": "drawn entirely in the script"
+  },
+  "construction_hammer": {
+   "game": "constructionParadise",
+   "source_sha256": "27771ba8ae6aa6290217a5ab8da7717691e77cabb5909bd6c04fd536c4073926",
+   "bundled": "PoopMachine/Art/Sprites/construction_hammer.png",
+   "bundled_sha256": "429e1deeaab0be3fec0f46fd1813479d0c087a0e7fe51487728e718aeec6fed8",
+   "bundled_bytes": 39459,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

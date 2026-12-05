@@ -796,6 +796,13 @@
    "shown": [
     "cover_constructionParadise",
     "construction_bg",
+    "construction_house",
+    "construction_tower",
+    "construction_bridge",
+    "construction_crane",
+    "construction_brush",
+    "construction_digger",
+    "construction_hammer",
     "obj_brick",
     "obj_plank",
     "obj_window",
@@ -805,15 +812,7 @@
     "obj_flag",
     "obj_rope"
    ],
-   "missing": [
-    "construction_house",
-    "construction_tower",
-    "construction_bridge",
-    "construction_crane",
-    "construction_brush",
-    "construction_digger",
-    "construction_hammer"
-   ]
+   "missing": []
   },
   "dinoNursery": {
    "cover": "cover_dinoNursery",
@@ -1334,6 +1333,8 @@
     "obj_phone",
     "obj_key",
     "obj_bin",
+    "obj_broom",
+    "obj_vacuum",
     "obj_fan",
     "obj_heater",
     "obj_cup",
@@ -1354,6 +1355,7 @@
     "obj_lunchbox",
     "obj_tea_towel",
     "obj_apron",
+    "obj_whisk",
     "obj_bed",
     "obj_pillow",
     "obj_blanket",
@@ -1386,12 +1388,14 @@
     "obj_dinosaur",
     "obj_toy_car",
     "obj_train_set",
+    "obj_skipping_rope",
     "obj_bucket",
     "obj_spade",
     "obj_bubbles",
     "obj_crayon",
     "obj_paint",
     "obj_playdough",
+    "obj_swing",
     "obj_car",
     "obj_bus",
     "obj_truck",
@@ -1457,6 +1461,9 @@
     "obj_wattle",
     "obj_watering_can",
     "obj_hose",
+    "obj_wheelbarrow",
+    "obj_rake",
+    "obj_shovel",
     "obj_flowerpot",
     "obj_fence",
     "obj_gate",
@@ -1465,6 +1472,7 @@
     "obj_garden_gnome",
     "obj_letterbox",
     "obj_shed",
+    "obj_lawnmower",
     "obj_compost_bin",
     "obj_vegetable_patch",
     "obj_circle",
@@ -1530,6 +1538,7 @@
     "obj_present",
     "obj_candle",
     "obj_party_hat",
+    "obj_streamer",
     "obj_lolly",
     "obj_cupcake",
     "obj_donut",
@@ -1540,12 +1549,14 @@
     "obj_sprinkles",
     "obj_ribbon",
     "obj_card",
+    "obj_bunting",
     "obj_confetti",
     "obj_wand",
     "obj_crown",
     "obj_mask",
     "obj_lantern",
     "obj_hammer",
+    "obj_spanner",
     "obj_screwdriver",
     "obj_saw",
     "obj_nail",
@@ -1562,25 +1573,13 @@
     "obj_torch",
     "obj_magnet",
     "obj_glue",
+    "obj_scissors",
     "obj_crane"
    ],
    "missing": [
     "obj_lead",
-    "obj_broom",
-    "obj_vacuum",
     "obj_tongs",
-    "obj_whisk",
-    "obj_skipping_rope",
-    "obj_swing",
-    "obj_stick",
-    "obj_wheelbarrow",
-    "obj_rake",
-    "obj_shovel",
-    "obj_lawnmower",
-    "obj_streamer",
-    "obj_bunting",
-    "obj_spanner",
-    "obj_scissors"
+    "obj_stick"
    ]
   },
   "happyFarm": {
@@ -1744,13 +1743,6 @@
    "shown": [
     "cover_iceCreamFactory",
     "icecream_bg",
-    "obj_strawberry",
-    "obj_blueberry",
-    "obj_banana",
-    "obj_cherry",
-    "obj_sprinkles"
-   ],
-   "missing": [
     "icecream_sundae",
     "icecream_cone",
     "icecream_lolly",
@@ -1759,8 +1751,14 @@
     "icecream_freezer",
     "icecream_bell",
     "obj_vanilla",
+    "obj_strawberry",
+    "obj_blueberry",
+    "obj_banana",
+    "obj_cherry",
+    "obj_sprinkles",
     "obj_wafer"
-   ]
+   ],
+   "missing": []
   },
   "interactiveDollhouse": {
    "cover": "cover_interactiveDollhouse",
@@ -1865,22 +1863,22 @@
    ],
    "shown": [
     "cover_kineticSand",
-    "sand_bg"
-   ],
-   "missing": [
+    "sand_bg",
     "sand_tray",
     "sand_block",
     "sand_heap",
-    "sand_press",
-    "sand_squish",
-    "sand_rolling",
-    "sand_cutter",
-    "sand_pour",
     "obj_starmould",
     "obj_shellmould",
     "obj_heartmould",
     "obj_rake",
     "obj_roller"
+   ],
+   "missing": [
+    "sand_press",
+    "sand_squish",
+    "sand_rolling",
+    "sand_cutter",
+    "sand_pour"
    ]
   },
   "littleBakery": {

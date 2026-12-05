@@ -3570,7 +3570,20 @@
     "obj_hairbrush",
     "obj_heater",
     "obj_jug",
-    "obj_letterbox"
+    "obj_letterbox",
+    "obj_broom",
+    "obj_bunting",
+    "obj_lawnmower",
+    "obj_rake",
+    "obj_scissors",
+    "obj_shovel",
+    "obj_skipping_rope",
+    "obj_spanner",
+    "obj_streamer",
+    "obj_swing",
+    "obj_vacuum",
+    "obj_wheelbarrow",
+    "obj_whisk"
    ]
   },
   "livingStorybooks": {
@@ -5575,7 +5588,14 @@
     "obj_rope",
     "obj_window",
     "obj_roof",
-    "obj_door"
+    "obj_door",
+    "construction_house",
+    "construction_tower",
+    "construction_bridge",
+    "construction_crane",
+    "construction_brush",
+    "construction_digger",
+    "construction_hammer"
    ]
   },
   "themePark": {
@@ -5712,7 +5732,16 @@
     "icecream_bg",
     "obj_blueberry",
     "obj_cherry",
-    "obj_sprinkles"
+    "obj_sprinkles",
+    "icecream_bell",
+    "icecream_churn",
+    "icecream_cone",
+    "icecream_freezer",
+    "icecream_jug",
+    "icecream_lolly",
+    "icecream_sundae",
+    "obj_vanilla",
+    "obj_wafer"
    ]
   },
   "animalSpa": {
@@ -6839,7 +6868,15 @@
    ],
    "pendingApproval": [
     "cover_kineticSand",
-    "sand_bg"
+    "sand_bg",
+    "obj_rake",
+    "obj_heartmould",
+    "obj_roller",
+    "obj_shellmould",
+    "obj_starmould",
+    "sand_block",
+    "sand_heap",
+    "sand_tray"
    ]
   },
   "spaceStation": {
