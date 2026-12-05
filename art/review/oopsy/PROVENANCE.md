@@ -35,3 +35,22 @@ Validation of the logo and home background (measured, nothing changed):
   stand on the grass below it.
 - Bundling plan: once Deep approves the preview art, both files are bundled under the exact names `oopsy_logo` and
   `oopsy_home_bg`; the Oopsy home already loads them by those names (developer-only), and nothing else changes.
+
+## Owner correction (5 Dec 2026): the full homepage plate and its layers
+
+| File | Size | sha256 | Status |
+|---|---|---|---|
+| `source/oopsy_home_plate.png` | 1254×1254 RGB | `e6bcc8492b1e82b0d1b57d02c5c62890b59ef932447fb755eaa75d9ba3df439d` | Pending. Bundled as `Art/Oopsy/oopsy_home_plate.jpg` (developer-only) |
+| `source/oopsy_doorframe_fun.png` | 1000×1450 RGBA | `2612a865ce14ee2c79f0aa705a24902e894a846dc21b1b1b0e837fde72b2c4ab` | Pending, not bundled (the plate already shows the frames) |
+| `source/oopsy_doorframe_learning.png` | 1000×1450 RGBA | `221c5a0eea66fb490ccfc205476deae8bb154741cbe82df459fc4a87eaadb22c` | Pending, not bundled |
+| `source/oopsy_doorleaf_fun.png` | 860×1380 RGBA | `1fe913cc7c194f2a9937996fa8217521dc57acfabdb861532bddf5eeeab90d81` | Pending, not bundled: its design differs from the plate's door (no stars, ribbon label), so the opening uses the leaf cut from the plate to stay seamless |
+| `source/oopsy_doorleaf_learning.png` | 860×1380 RGBA | `c59ab0447faf9ea9433801a0f3cf32248e3b69e89d57a67e4ce47a69bba79cd1` | Pending, not bundled (same reason) |
+| `source/oopsy_doorway_fun.png` | 1290×2070 RGBA, arch mask (99.5 % clear outside, 100 % opaque inside) | `f2b7857e3d3cbd95b80380b98f16804ab3071fbebfabf5911615e13085a37e43` | Pending. Bundled (developer-only): seen through the opening FUN door |
+| `source/oopsy_doorway_learning.png` | 1290×2070 RGBA, arch mask (same) | `a9a085f711eaf61f374d2199a64cbcfb008ed1040c218d449e6263f75435d2a1` | Pending. Bundled (developer-only) |
+| `source/oopsy_library_fun_bg.png` | 2048×2732 RGB | `55667e5e4663e42663d082aeff8d5e4c71b9690319e2ed3194e171377b5247b5` | Pending. Bundled (developer-only), behind the FUN games with a 35 % white wash (middle is busy: spread 39) |
+| `source/oopsy_library_learning_bg.png` | 2048×2732 RGB | `40a1ad8966f5bc16c55de9849a1070351353efedc246b864adbeef071a7253ce` | Pending. Bundled (developer-only), same wash (spread 40) |
+
+`oopsy_home_bg` is now also bundled (developer-only), softly blurred around the square plate so portrait and wide
+windows continue the garden without stretching or cropping the plate. Bundled hashes are in `provenance.json` and
+checked by `scripts/check_oopsy.py`. `plate_mockup.png` compares the owner's reference with the layout on a phone,
+iPad landscape and narrow Split View, and two door-opening frames.

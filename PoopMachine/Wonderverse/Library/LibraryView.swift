@@ -215,7 +215,10 @@ struct LibraryBackdrop: View {
 
     var body: some View {
         ZStack {
-            if let img = ArtLoader.image("library_\(world.rawValue)") {
+            if OopsyBrand.showsOopsyHome, let img = ArtLoader.image(world == .fun ? "oopsy_library_fun_bg" : "oopsy_library_learning_bg") {
+                // Developer-only Oopsy preview: the world the child walked into, washed so the covers stay readable.
+                Image(uiImage: img).resizable().scaledToFill().overlay(Color.white.opacity(0.35))
+            } else if let img = ArtLoader.image("library_\(world.rawValue)") {
                 Image(uiImage: img).resizable().scaledToFill()
             } else {
                 LinearGradient(colors: [world.tint, .white], startPoint: .top, endPoint: .bottom)

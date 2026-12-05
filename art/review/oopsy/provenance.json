@@ -1,0 +1,60 @@
+{
+ "group": "oopsy",
+ "note": "Owner homepage direction, 5 Dec 2026. Shown only with -devGames YES -devOopsyHome YES.",
+ "files": {
+  "oopsy_home_plate": {
+   "source": "art/review/oopsy/source/oopsy_home_plate.png",
+   "source_sha256": "e6bcc8492b1e82b0d1b57d02c5c62890b59ef932447fb755eaa75d9ba3df439d",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_home_plate.jpg",
+   "bundled_sha256": "a62b34f580badf51b671f13c9cf15b1a9464a697a1076cf1d3a9d87764aa9a85",
+   "bundled_bytes": 518726,
+   "made_from": "re-encoded as JPEG quality 92, same pixels size",
+   "status": "pending owner approval; developer-only (Oopsy preview)"
+  },
+  "oopsy_doorway_fun": {
+   "source": "art/review/oopsy/source/oopsy_doorway_fun.png",
+   "source_sha256": "f2b7857e3d3cbd95b80380b98f16804ab3071fbebfabf5911615e13085a37e43",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_doorway_fun.png",
+   "bundled_sha256": "f5857867ffb009bc0fe46eeb3db9a6b881e12ef5bde0de00c9978933bef1c525",
+   "bundled_bytes": 3718248,
+   "made_from": "same PNG, losslessly re-compressed",
+   "status": "pending owner approval; developer-only (Oopsy preview)"
+  },
+  "oopsy_doorway_learning": {
+   "source": "art/review/oopsy/source/oopsy_doorway_learning.png",
+   "source_sha256": "a9a085f711eaf61f374d2199a64cbcfb008ed1040c218d449e6263f75435d2a1",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_doorway_learning.png",
+   "bundled_sha256": "51a9aee41b30e15863aa2341af3707a2e3543275aa36f2d62bb0438c34289ddf",
+   "bundled_bytes": 4081204,
+   "made_from": "same PNG, losslessly re-compressed",
+   "status": "pending owner approval; developer-only (Oopsy preview)"
+  },
+  "oopsy_library_fun_bg": {
+   "source": "art/review/oopsy/source/oopsy_library_fun_bg.png",
+   "source_sha256": "55667e5e4663e42663d082aeff8d5e4c71b9690319e2ed3194e171377b5247b5",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_library_fun_bg.jpg",
+   "bundled_sha256": "d364b9a195e14df22ec97f87a61979d04251327dc6fba809746e72410e3a9747",
+   "bundled_bytes": 790508,
+   "made_from": "re-encoded as JPEG quality 88, same pixels size",
+   "status": "pending owner approval; developer-only (Oopsy preview)"
+  },
+  "oopsy_library_learning_bg": {
+   "source": "art/review/oopsy/source/oopsy_library_learning_bg.png",
+   "source_sha256": "40a1ad8966f5bc16c55de9849a1070351353efedc246b864adbeef071a7253ce",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_library_learning_bg.jpg",
+   "bundled_sha256": "a159375b31040598fcf4002e2a909975d4e8283d8438e69a670fd5172cd1f9d2",
+   "bundled_bytes": 895304,
+   "made_from": "re-encoded as JPEG quality 88, same pixels size",
+   "status": "pending owner approval; developer-only (Oopsy preview)"
+  },
+  "oopsy_home_bg": {
+   "source": "art/review/oopsy/source/oopsy_home_bg.png",
+   "source_sha256": "72eb992f72f02d503b73cc8dc875e7586a44e74b103a416a7eae106bf5a3b037",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_home_bg.jpg",
+   "bundled_sha256": "e291ccb6c4d4fc9acf9208b0d7c3b237be1586cba4b9fdec6016cb035eb12241",
+   "bundled_bytes": 325789,
+   "made_from": "resized 2732\u21921536 (Lanczos) and re-encoded as JPEG quality 86: it is only shown softly blurred around the plate",
+   "status": "pending owner approval; developer-only (Oopsy preview)"
+  }
+ }
+}

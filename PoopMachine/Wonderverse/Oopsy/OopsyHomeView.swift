@@ -6,6 +6,15 @@ import UIKit
 /// gentle easing; under Reduce Motion a short cross-fade instead), says the welcome and opens that world's library.
 /// Shown only with `-devGames YES -devOopsyHome YES`; the approved home stays the default.
 struct OopsyHomeView: View {
+    static let leafSeconds = 0.6, moveDelay = 0.45, moveSeconds = 0.9, calmSeconds = 0.35
+    static var totalSeconds: Double { CalmMotion.enabled ? calmSeconds + 0.05 : moveDelay + moveSeconds + 0.05 }
+    var body: some View {
+        if let plate = OopsyPlate.image { OopsyPlateHome(plate: plate) } else { OopsyDrawnHome() }   // the owner's full scene first
+    }
+}
+
+/// Stand-in used only until the owner's full homepage plate is bundled.
+struct OopsyDrawnHome: View {
     @State private var opening: OopsyDoor?
     @State private var leaf: CGFloat = 0          // 0 closed … 1 open
     @State private var zoom: CGFloat = 1
@@ -14,8 +23,7 @@ struct OopsyHomeView: View {
     @State private var moment: OopsyMoment?
     @State private var reactTick = 0
 
-    static let leafSeconds = 0.6, moveDelay = 0.45, moveSeconds = 0.9, calmSeconds = 0.35
-    static var totalSeconds: Double { CalmMotion.enabled ? calmSeconds + 0.05 : moveDelay + moveSeconds + 0.05 }
+    private typealias T = OopsyHomeView
 
     var body: some View {
         GeometryReader { geo in
@@ -107,14 +115,14 @@ struct OopsyHomeView: View {
         OopsyAudio.shared.play(d == .fun ? .funDoor : .learningDoor)   // boing and giggle / magical chime
         let done = { OopsyWelcome.shared.show(d); AppNav.shared.open(d.world) }
         if CalmMotion.enabled {
-            withAnimation(.easeInOut(duration: Self.calmSeconds)) { veil = 1 }
-            DispatchQueue.main.asyncAfter(deadline: .now() + Self.calmSeconds + 0.05, execute: done)
+            withAnimation(.easeInOut(duration: T.calmSeconds)) { veil = 1 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + T.calmSeconds + 0.05, execute: done)
         } else {
-            withAnimation(.easeInOut(duration: Self.leafSeconds)) { leaf = 1 }
-            DispatchQueue.main.asyncAfter(deadline: .now() + Self.moveDelay) {
-                withAnimation(.easeIn(duration: Self.moveSeconds)) { zoom = 3.4; veil = 0.85 }
+            withAnimation(.easeInOut(duration: T.leafSeconds)) { leaf = 1 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + T.moveDelay) {
+                withAnimation(.easeIn(duration: T.moveSeconds)) { zoom = 3.4; veil = 0.85 }
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + Self.moveDelay + Self.moveSeconds + 0.05, execute: done)
+            DispatchQueue.main.asyncAfter(deadline: .now() + T.moveDelay + T.moveSeconds + 0.05, execute: done)
         }
     }
 }
@@ -249,20 +257,25 @@ struct OopsyGateButton: View {
     let symbol: String
     let label: String
     let id: String
+    /// Over the owner's painted button: only the hold ring shows (while held), the painting stays visible.
+    var painted: Bool = false
     @State private var progress: CGFloat = 0
     @State private var pressing = false
 
     var body: some View {
         ZStack {
-            Circle().fill(Color.white.opacity(0.75)).frame(width: 46, height: 46)
-            Image(systemName: symbol).font(.system(size: 18, weight: .semibold))
-                .foregroundStyle(Color(red: 0.42, green: 0.25, blue: 0.70))
+            if !painted {
+                Circle().fill(Color.white.opacity(0.75)).frame(width: 46, height: 46)
+                Image(systemName: symbol).font(.system(size: 18, weight: .semibold))
+                    .foregroundStyle(Color(red: 0.42, green: 0.25, blue: 0.70))
+            }
             Circle().trim(from: 0, to: progress)
                 .stroke(Color(red: 0.42, green: 0.25, blue: 0.70), style: StrokeStyle(lineWidth: 4, lineCap: .round))
-                .rotationEffect(.degrees(-90)).frame(width: 46, height: 46)
+                .rotationEffect(.degrees(-90)).frame(width: painted ? nil : 46, height: painted ? nil : 46)
+                .padding(painted ? 4 : 0)
         }
         .contentShape(Rectangle())
-        .opacity(pressing ? 1 : 0.8)
+        .opacity(painted ? 1 : (pressing ? 1 : 0.8))
         .onLongPressGesture(minimumDuration: 3, maximumDistance: 40) {
             progress = 0
             Haptics.success()

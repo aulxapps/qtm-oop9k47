@@ -71,10 +71,44 @@ man = json.load(open(os.path.join(ROOT, 'audio/oopsy_audio_manifest.json')))
 swift_cues = re.findall(r'\b(\w+)\b', ' '.join(re.findall(r'^    case ([\w, ]+)$', aud.split('enum OopsyCue')[1].split('var category')[0], re.M)))
 check(sorted(c['cue'] for c in man['cues']) == sorted(swift_cues), f'audio manifest cues differ from OopsyCue: {sorted(swift_cues)}')
 check(all(c['status'].startswith('awaiting') for c in man['cues']) and 'none integrated' in man['supporting_voices']['status'], 'the audio manifest marks something approved')
+# the owner's full plate (owner correction): touch areas mirrored on the 14 windows, never stretched or cropped
+plate = R('PoopMachine/Wonderverse/Oopsy/OopsyPlate.swift')
+rect = lambda n: tuple(float(v) for v in re.search(rf'static let {n} = CGRect\(x: ([\d.]+), y: ([\d.]+), width: ([\d.]+), height: ([\d.]+)\)', plate).groups())
+pt = lambda n: tuple(float(v) for v in re.search(rf'{n} = CGPoint\(x: ([\d.]+), y: ([\d.]+)\)', plate).groups())
+PS = float(re.search(r'static let size: CGFloat = ([\d.]+)', plate).group(1)); pr = float(re.search(r'playRadius: CGFloat = ([\d.]+)', plate).group(1)); cr = float(re.search(r'cornerRadius: CGFloat = ([\d.]+)', plate).group(1))
+fd, ld, om = rect('funDoor'), rect('learnDoor'), rect('oopsy')
+for d, play in ((fd, pt('funPlay')), (ld, pt('learnPlay'))):
+    check(d[0] + pr <= play[0] <= d[0] + d[2] - pr and d[1] <= play[1] - pr and play[1] + pr <= d[1] + d[3], 'a painted play button is not inside its door\'s touch area')
+check(not G.inter((fd[0], fd[1], fd[0] + fd[2], fd[1] + fd[3]), (ld[0], ld[1], ld[0] + ld[2], ld[1] + ld[3])), 'the plate doors overlap')
+for d in (fd, ld): check(not G.inter((om[0], om[1], om[0] + om[2], om[1] + om[3]), (d[0], d[1], d[0] + d[2], d[1] + d[3])), 'Oopsy\'s touch area overlaps a door')
+pdoor = []
+for name, (W, H, (t, b, l, r)) in G.windows().items():
+    w, h = W - l - r, H - t - b; side = min(w, h); ox, oy = l + (w - side) / 2, t + (h - side) / 2; k = side / PS
+    check(ox >= l - .5 and oy >= t - .5 and ox + side <= W - r + .5 and oy + side <= H - b + .5, f'{name}: the plate leaves the safe area')
+    for c in (pt('grownUps'), pt('settings')):
+        dd = max(48, cr * 2 * k); cx, cy = ox + c[0] * k, oy + c[1] * k
+        x0 = min(max(cx - dd / 2, ox), ox + side - dd); y0 = min(max(cy - dd / 2, oy), oy + side - dd)
+        check(x0 >= l - .5 and y0 >= t - .5 and x0 + dd <= W - r + .5 and y0 + dd <= H - b + .5, f'{name}: a corner touch area leaves the safe area')
+        check(abs((x0 + dd / 2) - cx) <= dd / 2 and abs((y0 + dd / 2) - cy) <= dd / 2, f'{name}: a corner touch area no longer covers its painted button')
+    pdoor.append(min(fd[2], ld[2]) * k)
+check('if let plate = OopsyPlate.image { OopsyPlateHome(plate: plate) } else { OopsyDrawnHome() }' in home, 'the Oopsy home does not use the owner\'s plate first')
+check('OopsyPlate.leaf(d)' in plate and 'cg.cropping(to:' in plate, 'the opening door is not cut from the plate (it would not match the scene at rest)')
+check(plate.count('.disabled(opening != nil)') == 1 and plate.count('guard opening == nil else { return }') == 2, 'plate: double taps not blocked')
+check('paused: CalmMotion.enabled' in plate and 'CalmMotion.enabled ? 0.45' in plate and 'if !CalmMotion.enabled { withAnimation(.easeInOut(duration: 2.4).repeatForever' in plate, 'plate: glow or stars move under Reduce Motion')
+check('accessibilityIdentifier("oopsy.door.\\(d.rawValue)")' in plate and 'OopsyGateButton(symbol: "person.2.fill", label: "Grown-ups", id: "oopsy.grownups", painted: true)' in plate, 'plate: doors or corner buttons lack their accessible touch areas')
+lib = R('PoopMachine/Wonderverse/Library/LibraryView.swift')
+check('if OopsyBrand.showsOopsyHome, let img = ArtLoader.image(world == .fun ? "oopsy_library_fun_bg" : "oopsy_library_learning_bg")' in lib, 'the Oopsy library scenes are not behind the developer switch')
+import hashlib
+prov = json.load(open(os.path.join(ROOT, 'art/review/oopsy/provenance.json')))['files']
+for n, v in prov.items():
+    check(os.path.exists(os.path.join(ROOT, v['bundled'])) and hashlib.sha256(open(os.path.join(ROOT, v['bundled']), 'rb').read()).hexdigest() == v['bundled_sha256'], f'{n}: bundled file differs from its record')
+    check(hashlib.sha256(open(os.path.join(ROOT, v['source']), 'rb').read()).hexdigest() == v['source_sha256'], f'{n}: kept original differs from its record')
+    check('pending' in v['status'], f'{n} is marked approved')
+check(not any(f.startswith('oopsy') for d in ('Home', 'Characters') for f in os.listdir(os.path.join(ROOT, 'PoopMachine/Art', d))), 'an Oopsy file sits in the approved Home or character folders')
 # nothing outside the brief changed: bundle IDs, purchase product IDs, release workflow
 diff = subprocess.run(['git', 'diff', 'HEAD', '--', 'project.yml', 'PoopMachine/Support/Store.swift', '.github/workflows'], cwd=ROOT, capture_output=True, text=True).stdout
 check(diff == '', 'project settings, store identifiers or workflows changed with the Oopsy work')
-print(f'Oopsy home (developer-only): layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
+print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch areas {min(pdoor):.0f}-{max(pdoor):.0f} pt wide), leaves cut from the plate, glow and stars still under Reduce Motion, {len(prov)} pending files match their records; drawn stand-in: layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
       f'never under the corner buttons or title), behind -devGames + -devOopsyHome with the approved home as default, '
       f'doors open the existing libraries, entrance {total:.2f} s (fade under Reduce Motion), double taps blocked, '
       f'welcome spoken via Phonics and announced, banner never takes touches, gate via the 3-second hold')

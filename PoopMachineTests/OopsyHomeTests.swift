@@ -68,4 +68,21 @@ final class OopsyHomeTests: XCTestCase {
         d.set(false, forKey: AppSettings.Keys.voiceEnabled)
         XCTAssertFalse(OopsyAudio.allowed(.voice))
     }
+
+    func testPlateFitsSquareAndTouchAreasCoverThePaintedDoors() {
+        for (w, h, t, b, l, r) in [(402.0, 874.0, 62.0, 34.0, 0.0, 0.0), (1376, 1032, 24, 20, 0, 0), (320, 1032, 24, 20, 0, 0), (874, 402, 0, 21, 62, 62)] as [(CGFloat, CGFloat, CGFloat, CGFloat, CGFloat, CGFloat)] {
+            let L = OopsyPlateLayout.compute(width: w, height: h, top: t, bottom: b, leading: l, trailing: r)
+            let safe = CGRect(x: l, y: t, width: w - l - r, height: h - t - b)
+            XCTAssertEqual(L.side, min(safe.width, safe.height), accuracy: 0.01)                       // square, never stretched
+            XCTAssertTrue(safe.insetBy(dx: -0.5, dy: -0.5).contains(CGRect(origin: L.origin, size: CGSize(width: L.side, height: L.side))))
+            let plate = CGRect(origin: L.origin, size: CGSize(width: L.side, height: L.side)).insetBy(dx: -0.5, dy: -0.5)
+            for d in OopsyDoor.allCases {
+                let door = L.rect(OopsyPlate.door(d))
+                XCTAssertTrue(door.contains(L.point(OopsyPlate.play(d))))
+                XCTAssertGreaterThanOrEqual(door.width, 88)
+            }
+            XCTAssertTrue(plate.contains(L.corner(OopsyPlate.grownUps)) && plate.contains(L.corner(OopsyPlate.settings)))
+            XCTAssertGreaterThanOrEqual(L.corner(OopsyPlate.grownUps).width, 48)
+        }
+    }
 }

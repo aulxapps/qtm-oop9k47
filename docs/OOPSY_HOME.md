@@ -13,6 +13,29 @@ Everything here is **developer-only and pending Deep's review**.
 
 **Turn it on:** `-devGames YES -devOopsyHome YES` (with `-skipWelcome YES` for quick checks).
 
+## Owner correction (5 Dec 2026): the full homepage plate
+
+Deep's direction is to make the home **exactly like the reference**. The Oopsy home now shows the owner's full square
+scene (`oopsy_home_plate`) at rest, fitted whole inside the safe area: never stretched or cropped. Around it the matching
+garden continues, softly blurred.
+
+On top of the painted scene:
+- **Doors:** transparent arch-shaped touch areas lie exactly over the painted doors, measured on the 1254 px plate and checked on 14 windows. Door touch areas are 89–288 pt wide.
+- **Oopsy:** a transparent touch area over the painted mascot.
+- **Corner buttons:** transparent 3-second-hold areas over the painted Grown-ups and Settings buttons, at least 48 pt and kept inside the plate. They lead to the existing parental gate.
+- **Glow:** the gold and cyan door rims and the play-button halos breathe gently, one slow cycle every 4.8 s, never flashing.
+- **Stars:** eight small stars twinkle and drift slowly, 3–5 s each.
+- **Reduce Motion:** the glow and stars hold still.
+
+**Door entrance**
+- The leaf that swings open is cut from the plate itself, so the door that moves is pixel-identical to the scene at rest.
+- Behind it the arch-shaped `oopsy_doorway_fun` or `oopsy_doorway_learning` is revealed.
+- The same 1.4 s hinge-and-forward camera, welcome and libraries follow as before.
+
+**Libraries:** in the preview, the libraries use `oopsy_library_*_bg` with a soft wash so covers stay readable.
+
+**Still pending:** all of this, plus the earlier drawn stand-in (`OopsyDrawnHome`), shows only if the plate is missing. Everything is developer-only and pending Deep's approval.
+
 ## What is built
 
 Code is in `PoopMachine/Wonderverse/Oopsy/`.
