@@ -211,6 +211,13 @@ final class AnimalKingdomScene: PlaygroundScene {
                 playground.add(o, at: CGPoint(x: b.position.x, y: b.position.y - 40))
                 o.physicsBody?.applyImpulse(CGVector(dx: 0, dy: 30))
                 Phonics.shared.say("Peekaboo! A \(o.word)!")
+                if PlayMilestone.allFound(hiddenLeft: hiddenAnimals.count) {      // last hidden friend found: one gentle celebration
+                    run(.wait(forDuration: 1.4)) { [weak self] in
+                        guard let self else { return }
+                        Sfx.tada(); Burst.emit(.stars, at: b.position, in: self, count: PlayMilestone.burst(calm: CalmMotion.enabled))
+                        Phonics.shared.say("You found everyone hiding! Hooray!")
+                    }
+                }
             }
             return true
         }
@@ -279,7 +286,14 @@ final class DinoNurseryScene: PlaygroundScene {
     override func playgroundHatched(_ o: PlayObject) {
         hatched += 1
         Phonics.shared.say("Hello, baby dinosaur!")
-        if hatched == 3 { run(.wait(forDuration: 20)) { [weak self] in self?.layEggs() } }
+        if PlayMilestone.allHatched(hatched, of: 3) {                              // every egg hatched: celebrate, then new eggs later
+            run(.wait(forDuration: 1.4)) { [weak self] in
+                guard let self else { return }
+                Sfx.tada(); Burst.emit(.hearts, at: CGPoint(x: -self.size.width * 0.1, y: 0), in: self, count: PlayMilestone.burst(calm: CalmMotion.enabled))
+                Phonics.shared.say("All the babies have hatched! Welcome, little dinosaurs!")
+            }
+            run(.wait(forDuration: 20)) { [weak self] in self?.layEggs() }
+        }
     }
     override func playgroundFed(_ food: PlayObject, to eater: PlayObject) { Phonics.shared.say("Munch munch! Yummy \(food.word)!") }
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
@@ -317,8 +331,21 @@ final class OceanParadiseScene: PlaygroundScene {
         }
         playground.add(PlayObject(word: "fish food", art: "🦐", behaviour: .food, size: sz * 0.6), at: CGPoint(x: W * 0.3, y: H * 0.3))
     }
+    private var met: Set<String> = []
+    private var celebrated = false
     override func afterSetUp() { Phonics.shared.say("Splash! Let's explore the ocean!") }
     override func emptyTap(at p: CGPoint) { Burst.emit(.bubbles, at: p, in: self, count: 12); Sfx.pop() }
+    /// Saying hello (a tap) to every sea friend is the gentle milestone: one celebration, then free play carries on.
+    override func playgroundTapped(_ o: PlayObject) {
+        guard PlayMilestone.seaFriends.contains(o.word), met.insert(o.word).inserted, !celebrated,
+              PlayMilestone.everyoneMet(met, of: PlayMilestone.seaFriends) else { return }
+        celebrated = true
+        run(.wait(forDuration: 1.2)) { [weak self] in
+            guard let self else { return }
+            Sfx.tada(); Burst.emit(.bubbles, at: .zero, in: self, count: PlayMilestone.burst(calm: CalmMotion.enabled))
+            Phonics.shared.say("You said hello to every sea friend! Hooray!")
+        }
+    }
     override func playgroundFed(_ food: PlayObject, to eater: PlayObject) { Phonics.shared.say("Yum! The \(eater.word) loves fish food!") }
 }
 

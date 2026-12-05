@@ -119,6 +119,8 @@ final class ColourLabScene: PlaygroundScene {
     private var drain = SKNode()
     private var poured: [String] = []
     private var current: UIColor?
+    private var mixed: Set<String> = []          // colours made by mixing this visit (gentle milestone, never a fail state)
+    private var celebrated = false
 
     override func setUp() {
         backdrop("colourlab_bg", top: UIColor(red: 0.93, green: 0.9, blue: 1, alpha: 1), bottom: UIColor(red: 1, green: 0.97, blue: 0.93, alpha: 1))
@@ -188,6 +190,7 @@ final class ColourLabScene: PlaygroundScene {
             if set.count >= 2 {
                 let parts = set.sorted().joined(separator: " and ")
                 Phonics.shared.say("\(parts) make \(self.mixName())!")
+                self.noteMix(self.mixName())
             } else { Phonics.shared.say(p.name) }
         }
     }
@@ -215,6 +218,20 @@ final class ColourLabScene: PlaygroundScene {
         let n = mixName().replacingOccurrences(of: "light ", with: "")
         let c = named[n] ?? paints.first(where: { $0.name == n })?.color ?? .white
         return mixName().hasPrefix("light ") ? c.withAlphaComponent(0.55) : c
+    }
+
+    /// Making orange, green AND purple is the lab's milestone: one celebration, then the play just carries on.
+    private func noteMix(_ name: String) {
+        guard PlayMilestone.mixedColours.contains(name), mixed.insert(name).inserted else { return }
+        Sfx.chime(88)
+        guard !celebrated, PlayMilestone.allColoursMixed(mixed) else { return }
+        celebrated = true
+        run(.wait(forDuration: 1.6)) { [weak self] in
+            guard let self else { return }
+            Sfx.tada(); Burst.emit(.stars, at: self.bowl.position, in: self, count: PlayMilestone.burst(calm: CalmMotion.enabled))
+            if !CalmMotion.enabled { self.bowl.run(.sequence([.scale(to: 1.08, duration: 0.15), .scale(to: 1, duration: 0.15)])) }
+            Phonics.shared.say("You made orange, green and purple! What a colour scientist!")
+        }
     }
 
     private func empty() {
