@@ -1,0 +1,51 @@
+{
+ "approved_title": {
+  "file": "PoopMachine/Art/Home/home_title.png",
+  "sha256": "2034f6cf2f8ceb53c598c8aa86735e7f6c6b431cdbd298161158c8ea95425bde",
+  "size": [
+   1179,
+   591
+  ],
+  "mode": "RGBA",
+  "opaque_share": 0.766,
+  "corners_transparent": true,
+  "strong_red": 0.0441,
+  "near_black": 0.0269
+ },
+ "title_rect": {
+  "x": 555,
+  "y": 37,
+  "width": 1179,
+  "height": 591
+ },
+ "alternatives": [
+  {
+   "alternative": "title_oopsy_A",
+   "sha256": "54f7e001e0a8377e25560d32d4eb3b97321fd5150f3e5158550a86b0e9289086",
+   "checks": "pass",
+   "size": [
+    1179,
+    591
+   ],
+   "mode": "RGBA",
+   "opaque_share": 0.679,
+   "corners_transparent": true,
+   "strong_red": 0.0,
+   "near_black": 0.0
+  },
+  {
+   "alternative": "title_oopsy_B",
+   "sha256": "0e5167626f221db6984e1e2a48e19d71975fd7bfaba6f116289add1a1534b1fb",
+   "checks": "pass",
+   "size": [
+    1179,
+    591
+   ],
+   "mode": "RGBA",
+   "opaque_share": 0.621,
+   "corners_transparent": true,
+   "strong_red": 0.0,
+   "near_black": 0.0
+  }
+ ]
+}
