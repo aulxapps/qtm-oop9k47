@@ -3126,7 +3126,8 @@
     "obj_fox",
     "obj_owl",
     "obj_hay",
-    "obj_wheel"
+    "obj_wheel",
+    "obj_ribbon"
    ]
   },
   "livingStorybooks": {
@@ -6647,7 +6648,18 @@
    "pendingApproval": [
     "obj_bow",
     "obj_block",
-    "obj_wheel"
+    "obj_wheel",
+    "toyshop_bg",
+    "toyshop_car",
+    "toyshop_boat",
+    "toyshop_brush",
+    "toyshop_fluff",
+    "toyshop_hammer",
+    "toyshop_hug",
+    "toyshop_sandpaper",
+    "obj_buttons",
+    "obj_ribbon",
+    "obj_sail"
    ]
   },
   "paintStudio": {
@@ -6710,6 +6722,19 @@
      "obj_frame",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "paint_bg",
+    "paint_flower",
+    "obj_pinkpaint",
+    "obj_yellowpaint",
+    "obj_bluepaint",
+    "obj_greenpaint",
+    "obj_glitter",
+    "obj_frame",
+    "paint_brush",
+    "paint_pencil",
+    "paint_wand"
    ]
   }
  }

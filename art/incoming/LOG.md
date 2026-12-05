@@ -1840,3 +1840,99 @@
 
 **workshop_screwdriver.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,006 bytes, sha256 `bd6bdfbaa7b622d612981fa717b507284450b6ac2b09282bf57abf34a8b1539d`
 - ✅ `workshop_screwdriver` → Art/Sprites/workshop_screwdriver.png 531×831 RGBA (subject fills 39% of its box)
+
+**paint_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 38,260 bytes, sha256 `c2092262ca6b5d21477cbe7669df563dd0c386979043216d4d05086c09635660`
+- ✅ `paint_bg` → Art/Scenes/paint_bg.jpg 1024×1536
+
+**toyshop_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 48,839 bytes, sha256 `ce39e65f26b22b7e23e6f1897de44b25d2ea4ef8099f64877cefd354c13f2a3b`
+- ✅ `toyshop_bg` → Art/Scenes/toyshop_bg.jpg 1024×1536
+
+**paint_flower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,046 bytes, sha256 `fdb69c55945e634f333b35a7843cdeae6fa98cab05717a565a528a54b8f764e6`
+- ✅ `paint_flower` → Art/Sprites/paint_flower.png 635×851 RGBA (subject fills 58% of its box)
+
+**obj_pinkpaint.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,832 bytes, sha256 `4e21a6d11d558401abfa4f59614323af8cb219c2148f59907ffbf2ef25b62dfe`
+- ✅ `obj_pinkpaint` → Art/Objects/obj_pinkpaint.png 535×581 RGBA (subject fills 93% of its box)
+
+**obj_yellowpaint.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,116 bytes, sha256 `d7d77da38cbe7a389aa0aabefb9cc478f2f585f758eff32b4d7bc52e462951ab`
+- ✅ `obj_yellowpaint` → Art/Objects/obj_yellowpaint.png 535×581 RGBA (subject fills 93% of its box)
+
+**obj_bluepaint.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,744 bytes, sha256 `f77e62676aa5195a9ba0a837e0b2746e0ad287e370f3c022893ea9b892cdd509`
+- ✅ `obj_bluepaint` → Art/Objects/obj_bluepaint.png 535×581 RGBA (subject fills 93% of its box)
+
+**obj_greenpaint.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,217 bytes, sha256 `1c9b940b40e6ae1977cbe45f50ab6a459e56d0823fcb1365938b3f99a6972ccf`
+- ✅ `obj_greenpaint` → Art/Objects/obj_greenpaint.png 535×564 RGBA (subject fills 90% of its box)
+
+**obj_glitter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,523 bytes, sha256 `34c813b72b807e676d08565523e1a39ddb83e493961a9942262eb1daef70c043`
+- ✅ `obj_glitter` → Art/Objects/obj_glitter.png 535×731 RGBA (subject fills 79% of its box)
+
+**obj_frame.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 37,834 bytes, sha256 `6b1522c6e81e0cdda3220ff8be4d645cbc3dc61dc6bcd6fa151ae920132d90d0`
+- ✅ `obj_frame` → Art/Objects/obj_frame.png 815×815 RGBA (subject fills 76% of its box)
+
+**paint_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,927 bytes, sha256 `78d776177fb018f74aa1985df12e43e9e77ce65963ac65dd36ff3c30ad70d00a`
+- ✅ `paint_brush` → Art/Sprites/paint_brush.png 424×784 RGBA (subject fills 23% of its box)
+
+**paint_pencil.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,320 bytes, sha256 `2322353f9420b7eef2994fcaa0582ba79e99270a11ddc8b1d09fc7ef6f7c0535`
+- ✅ `paint_pencil` → Art/Sprites/paint_pencil.png 528×697 RGBA (subject fills 38% of its box)
+
+**paint_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 88,502 bytes, sha256 `77e69cf343a1132cf91c293d8be4600463c47960d199fee7d045b03cff354b31`
+- ✅ `paint_wand` → Art/Sprites/paint_wand.png 549×820 RGBA (subject fills 24% of its box)
+
+**toyshop_car.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,278 bytes, sha256 `b144ee0217744575907d989f189fe74b490b65fa8730f93d06a3202e7399c369`
+- ✅ `toyshop_car` → Art/Sprites/toyshop_car.png 815×591 RGBA (subject fills 47% of its box)
+
+**toyshop_boat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,484 bytes, sha256 `bb821bae71a1ce434e094af2ed27ee3902badef507a797b264a0be0b3a91d2bd`
+- ✅ `toyshop_boat` → Art/Sprites/toyshop_boat.png 815×721 RGBA (subject fills 35% of its box)
+
+**toyshop_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,927 bytes, sha256 `78d776177fb018f74aa1985df12e43e9e77ce65963ac65dd36ff3c30ad70d00a`
+- ✅ `toyshop_brush` → Art/Sprites/toyshop_brush.png 424×784 RGBA (subject fills 23% of its box)
+
+**toyshop_fluff.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,197 bytes, sha256 `e2853b6b8aa372f3c35663d30641af6018a7d76b7724b2c5aabba5e1793310ca`
+- ✅ `toyshop_fluff` → Art/Sprites/toyshop_fluff.png 771×628 RGBA (subject fills 71% of its box)
+
+**toyshop_hammer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 96,978 bytes, sha256 `41b5512ae68cbb8865a5c54d864248bc7d2eaa97ce8cd42badedfe1c7993e0c4`
+- ✅ `toyshop_hammer` → Art/Sprites/toyshop_hammer.png 562×798 RGBA (subject fills 32% of its box)
+
+**toyshop_hug.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 100,655 bytes, sha256 `8a9240cbd1c5185e51d329c97eb9646021dd6a95bb5a8b7991c0468dfacd2318`
+- ✅ `toyshop_hug` → Art/Sprites/toyshop_hug.png 861×780 RGBA (subject fills 50% of its box)
+
+**toyshop_sandpaper.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,459 bytes, sha256 `0c5bb4dc5614ea59e8aac2366f4e21501dcba072e977e1789c56466aaea639f7`
+- ✅ `toyshop_sandpaper` → Art/Sprites/toyshop_sandpaper.png 695×471 RGBA (subject fills 84% of its box)
+
+**obj_buttons.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 95,698 bytes, sha256 `6473473fe1eb2243f66cfce4a40fde4c73a7d9cd5ddfb1298ab74715432c53a6`
+- ✅ `obj_buttons` → Art/Objects/obj_buttons.png 735×635 RGBA (subject fills 96% of its box)
+
+**obj_ribbon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 54,322 bytes, sha256 `f9ffa395eb9435b1d32b7eb28f0f80a0b129f3dfeda04ede20f1cf3a8161a64a`
+- ✅ `obj_ribbon` → Art/Objects/obj_ribbon.png 843×421 RGBA (subject fills 24% of its box)
+
+**obj_sail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 29,954 bytes, sha256 `4667ea3bff71509dbd0f334742ddf259a34a22dcb73c66941cb9825f1a41ad7f`
+- ✅ `obj_sail` → Art/Objects/obj_sail.png 570×791 RGBA (subject fills 47% of its box)
+
+**paint_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 38,298 bytes, sha256 `ef699a49b439bba8110bb05e34812b2be33e880011eba3f56810df9a3276f4a0`
+- ✅ `paint_bg` → Art/Scenes/paint_bg.jpg 1024×1536
+
+**obj_greenpaint.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,461 bytes, sha256 `515b2f9f5878ed8dbb8b466c4dc47506ae8a6b3abed69382d32ea96baa7fcbe6`
+- ✅ `obj_greenpaint` → Art/Objects/obj_greenpaint.png 535×581 RGBA (subject fills 92% of its box)
+
+**paint_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 39,008 bytes, sha256 `9335d46da53eb989e7e90975a0a278332a3f15ac25d60d797cf0e927589c6ba0`
+- ✅ `paint_brush` → Art/Sprites/paint_brush.png 235×861 RGBA (subject fills 71% of its box)
+
+**toyshop_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 39,008 bytes, sha256 `9335d46da53eb989e7e90975a0a278332a3f15ac25d60d797cf0e927589c6ba0`
+- ✅ `toyshop_brush` → Art/Sprites/toyshop_brush.png 235×861 RGBA (subject fills 71% of its box)
+
+**paint_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,664 bytes, sha256 `3b2a80d0bc1f79d0daf1d190cd95d038de9c52989c44644dd32ab2ddaab78011`
+- ✅ `paint_wand` → Art/Sprites/paint_wand.png 624×900 RGBA (subject fills 33% of its box)
+
+**obj_ribbon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 78,467 bytes, sha256 `35cd8288b0afa94a6980dcb45ca7458cdf59d7ef53d231970e98979c59117e20`
+- ✅ `obj_ribbon` → Art/Objects/obj_ribbon.png 815×651 RGBA (subject fills 41% of its box)
+
+**obj_sail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 32,634 bytes, sha256 `0b3dd1ad5c1913b0aa69ae8bd8e279b0ea5c0f624cec47b7e17ac13a8afd285f`
+- ✅ `obj_sail` → Art/Objects/obj_sail.png 600×791 RGBA (subject fills 50% of its box)
+
+**paint_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 46,252 bytes, sha256 `2aebab44566e3896740aa5905ac782f58437cf9b38fcc0941877bb200d71506c`
+- ✅ `paint_brush` → Art/Sprites/paint_brush.png 315×861 RGBA (subject fills 78% of its box)
+
+**toyshop_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 46,252 bytes, sha256 `2aebab44566e3896740aa5905ac782f58437cf9b38fcc0941877bb200d71506c`
+- ✅ `toyshop_brush` → Art/Sprites/toyshop_brush.png 315×861 RGBA (subject fills 78% of its box)
+
+**paint_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,839 bytes, sha256 `8268e3d2d9797c6e15ce44cf199075e9e82263f2a50ba54f3e5017902c0b64e7`
+- ✅ `paint_wand` → Art/Sprites/paint_wand.png 619×881 RGBA (subject fills 33% of its box)

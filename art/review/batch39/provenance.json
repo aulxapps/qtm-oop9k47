@@ -1,0 +1,183 @@
+{
+ "batch": "batch39",
+ "script": "scripts/compose_art_batch39.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "paint_bg": {
+   "game": "paintStudio",
+   "source_sha256": "ef699a49b439bba8110bb05e34812b2be33e880011eba3f56810df9a3276f4a0",
+   "bundled": "PoopMachine/Art/Scenes/paint_bg.jpg",
+   "bundled_sha256": "4fd4774d566d0b5f1823de706269a656730a9e52e7e662a29fece410aa3f7802",
+   "bundled_bytes": 33025,
+   "made_from": "drawn entirely in the script (big window and shelves of paint jars in the top third, two tidy splashes, plain floor, plain strip)"
+  },
+  "toyshop_bg": {
+   "game": "toyWorkshop",
+   "source_sha256": "ce39e65f26b22b7e23e6f1897de44b25d2ea4ef8099f64877cefd354c13f2a3b",
+   "bundled": "PoopMachine/Art/Scenes/toyshop_bg.jpg",
+   "bundled_sha256": "396feb4936eda52a92bcf9392d1d70ca1360b0e8af46b96b72349b9d71aab4cf",
+   "bundled_bytes": 34069,
+   "made_from": "drawn entirely in the script (shelves of finished toys and a round window in the top third, plain floor, plain strip)"
+  },
+  "paint_flower": {
+   "game": "paintStudio",
+   "source_sha256": "fdb69c55945e634f333b35a7843cdeae6fa98cab05717a565a528a54b8f764e6",
+   "bundled": "PoopMachine/Art/Sprites/paint_flower.png",
+   "bundled_sha256": "5c123c74b7a9f8f26520a9f57cd9f3264e8051756867385abf4fdb560a3a72ff",
+   "bundled_bytes": 79348,
+   "made_from": "drawn entirely in the script (on the shared easel; reference art/handoff/reference_easel.png)"
+  },
+  "obj_pinkpaint": {
+   "game": "paintStudio",
+   "source_sha256": "4e21a6d11d558401abfa4f59614323af8cb219c2148f59907ffbf2ef25b62dfe",
+   "bundled": "PoopMachine/Art/Objects/obj_pinkpaint.png",
+   "bundled_sha256": "db60e427c5166be2e4ca30d60b3f2ad86cd7202f612f83e5c6427cea11374da4",
+   "bundled_bytes": 42916,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_yellowpaint": {
+   "game": "paintStudio",
+   "source_sha256": "d7d77da38cbe7a389aa0aabefb9cc478f2f585f758eff32b4d7bc52e462951ab",
+   "bundled": "PoopMachine/Art/Objects/obj_yellowpaint.png",
+   "bundled_sha256": "ed4387eb8b4f236c46c8843674ca667791b75dbe861bac3ca9a9340049ac8c3d",
+   "bundled_bytes": 45282,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bluepaint": {
+   "game": "paintStudio",
+   "source_sha256": "f77e62676aa5195a9ba0a837e0b2746e0ad287e370f3c022893ea9b892cdd509",
+   "bundled": "PoopMachine/Art/Objects/obj_bluepaint.png",
+   "bundled_sha256": "a9a18e4375af5d4fde95c68ec89b5bbb7b73a32ce878d945f03a1013c46e7439",
+   "bundled_bytes": 43127,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_greenpaint": {
+   "game": "paintStudio",
+   "source_sha256": "515b2f9f5878ed8dbb8b466c4dc47506ae8a6b3abed69382d32ea96baa7fcbe6",
+   "bundled": "PoopMachine/Art/Objects/obj_greenpaint.png",
+   "bundled_sha256": "039be32ca399eed6f1579a9501e1bb265b19ffabc1108e9e4b6d05258a61eda1",
+   "bundled_bytes": 55820,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_glitter": {
+   "game": "paintStudio",
+   "source_sha256": "34c813b72b807e676d08565523e1a39ddb83e493961a9942262eb1daef70c043",
+   "bundled": "PoopMachine/Art/Objects/obj_glitter.png",
+   "bundled_sha256": "389e4f3143c8a429008ecb910925572920be53885c45759d1c4391702b080df5",
+   "bundled_bytes": 54316,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_frame": {
+   "game": "paintStudio",
+   "source_sha256": "6b1522c6e81e0cdda3220ff8be4d645cbc3dc61dc6bcd6fa151ae920132d90d0",
+   "bundled": "PoopMachine/Art/Objects/obj_frame.png",
+   "bundled_sha256": "946ff943fe1dd625d48799924c0c17d9423a32542febae83e6893508af334e0f",
+   "bundled_bytes": 40504,
+   "made_from": "drawn entirely in the script"
+  },
+  "paint_brush": {
+   "game": "paintStudio",
+   "source_sha256": "2aebab44566e3896740aa5905ac782f58437cf9b38fcc0941877bb200d71506c",
+   "bundled": "PoopMachine/Art/Sprites/paint_brush.png",
+   "bundled_sha256": "948d5145d48ef593eb2d62ec7654a26bf53733432e39fdc764b0ca5106651ab1",
+   "bundled_bytes": 44612,
+   "made_from": "drawn entirely in the script (the same brush as toyshop_brush) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "paint_pencil": {
+   "game": "paintStudio",
+   "source_sha256": "2322353f9420b7eef2994fcaa0582ba79e99270a11ddc8b1d09fc7ef6f7c0535",
+   "bundled": "PoopMachine/Art/Sprites/paint_pencil.png",
+   "bundled_sha256": "e37b9ff5ed8a57386f62cd2b7e0111f6974012b65d31f55bf04bf7f504aafbd6",
+   "bundled_bytes": 92701,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "paint_wand": {
+   "game": "paintStudio",
+   "source_sha256": "8268e3d2d9797c6e15ce44cf199075e9e82263f2a50ba54f3e5017902c0b64e7",
+   "bundled": "PoopMachine/Art/Sprites/paint_wand.png",
+   "bundled_sha256": "5c25960c6f30b1ccb5bc8cd0413ef23b1f0452fb1871da7e7a9e24f0e9707bed",
+   "bundled_bytes": 59858,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "toyshop_car": {
+   "game": "toyWorkshop",
+   "source_sha256": "b144ee0217744575907d989f189fe74b490b65fa8730f93d06a3202e7399c369",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_car.png",
+   "bundled_sha256": "88e5fba0655ad6ac1fb3d60ff002d4e57d466fb9ae8fa5564fa3a3b6766cb924",
+   "bundled_bytes": 58737,
+   "made_from": "drawn entirely in the script (on the shared bench; reference art/handoff/reference_bench.png)"
+  },
+  "toyshop_boat": {
+   "game": "toyWorkshop",
+   "source_sha256": "bb821bae71a1ce434e094af2ed27ee3902badef507a797b264a0be0b3a91d2bd",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_boat.png",
+   "bundled_sha256": "9e6c751cb1443fdd99a2e438bc2eda8a5745f76227397d9c82cfabd2761c451d",
+   "bundled_bytes": 55501,
+   "made_from": "drawn entirely in the script (on the shared bench)"
+  },
+  "toyshop_brush": {
+   "game": "toyWorkshop",
+   "source_sha256": "2aebab44566e3896740aa5905ac782f58437cf9b38fcc0941877bb200d71506c",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_brush.png",
+   "bundled_sha256": "948d5145d48ef593eb2d62ec7654a26bf53733432e39fdc764b0ca5106651ab1",
+   "bundled_bytes": 44612,
+   "made_from": "drawn entirely in the script (the same brush as paint_brush) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "toyshop_fluff": {
+   "game": "toyWorkshop",
+   "source_sha256": "e2853b6b8aa372f3c35663d30641af6018a7d76b7724b2c5aabba5e1793310ca",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_fluff.png",
+   "bundled_sha256": "4d1f930437f584dc1d81330191d27c0ac18ff9cfa0d68fc1c892b230b2fc4038",
+   "bundled_bytes": 55188,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "toyshop_hammer": {
+   "game": "toyWorkshop",
+   "source_sha256": "41b5512ae68cbb8865a5c54d864248bc7d2eaa97ce8cd42badedfe1c7993e0c4",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_hammer.png",
+   "bundled_sha256": "7088337f051ea299eb29a98c9f1815d2daeba0d6b9401479ce36513ea35dd91a",
+   "bundled_bytes": 120121,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "toyshop_hug": {
+   "game": "toyWorkshop",
+   "source_sha256": "8a9240cbd1c5185e51d329c97eb9646021dd6a95bb5a8b7991c0468dfacd2318",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_hug.png",
+   "bundled_sha256": "a7cb3390755994a632cb184941bf4c345ab56c31a3a8e3e068e52012d2824f0a",
+   "bundled_bytes": 111075,
+   "made_from": "drawn entirely in the script (the hug drawing of batch 35) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "toyshop_sandpaper": {
+   "game": "toyWorkshop",
+   "source_sha256": "0c5bb4dc5614ea59e8aac2366f4e21501dcba072e977e1789c56466aaea639f7",
+   "bundled": "PoopMachine/Art/Sprites/toyshop_sandpaper.png",
+   "bundled_sha256": "8b2c6544b4838b46e3af233a5828ffdd408176358d4e71efcfacfb68e15f6545",
+   "bundled_bytes": 43330,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_buttons": {
+   "game": "toyWorkshop",
+   "source_sha256": "6473473fe1eb2243f66cfce4a40fde4c73a7d9cd5ddfb1298ab74715432c53a6",
+   "bundled": "PoopMachine/Art/Objects/obj_buttons.png",
+   "bundled_sha256": "46c30365f19a27bf0958e67887d98a1e271adbe2d3421a8cecc991e028d329f1",
+   "bundled_bytes": 97000,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_ribbon": {
+   "game": "toyWorkshop",
+   "source_sha256": "35cd8288b0afa94a6980dcb45ca7458cdf59d7ef53d231970e98979c59117e20",
+   "bundled": "PoopMachine/Art/Objects/obj_ribbon.png",
+   "bundled_sha256": "87ebab07a388e944952edf822aced44d5e46b5bd68a2afe58d26e0baaa8f7130",
+   "bundled_bytes": 86072,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_sail": {
+   "game": "toyWorkshop",
+   "source_sha256": "0b3dd1ad5c1913b0aa69ae8bd8e279b0ea5c0f624cec47b7e17ac13a8afd285f",
+   "bundled": "PoopMachine/Art/Objects/obj_sail.png",
+   "bundled_sha256": "1b38d2f680e46ae385354034c47541449c80a16dc29816b87666ac3a6784b38f",
+   "bundled_bytes": 32542,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}
