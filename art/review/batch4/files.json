@@ -458,5 +458,13 @@
  "obj_tongue": "first500Words",
  "obj_tummy": "first500Words",
  "obj_whiskers": "first500Words",
- "opposites_fast": "oppositesAdventure"
+ "opposites_fast": "oppositesAdventure",
+ "obj_birdbath": "first500Words",
+ "obj_bone": "first500Words",
+ "obj_card": "first500Words",
+ "obj_door": "first500Words",
+ "obj_fence": "first500Words",
+ "obj_fish_tank": "first500Words",
+ "obj_fridge": "first500Words",
+ "obj_glue": "first500Words"
 }

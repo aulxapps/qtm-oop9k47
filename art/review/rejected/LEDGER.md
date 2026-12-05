@@ -130,3 +130,20 @@ Near-black is mostly the dark brown hair and eyes on these children: a warm mid-
 | `obj_fingers` | not taken in on meaning: an open hand, nearly the same picture as the accepted `obj_hand`. Show fingers on their own idea, e.g. a hand counting with three fingers up, or five fingertips wiggling in a close-up |
 | `obj_night_light` | cut-out overlap 94% (needs 95%): the soft glow halo fades into the mint and is lost in the cut. Make the glow a solid pale-gold ring touching the lamp, no soft fade |
 | `obj_scooter` | cut-out keeps only 32% of its box (needs 50% for supplied characters): the tall thin stem and deck leave the box mostly empty. Thicken the stem, deck and handlebar to about twice the width and shorten the stem a little; it now reads correctly as a kick scooter |
+
+## Round of 5 Dec 2026, 18:19: household 72/73 (36 files; 16 already accepted and skipped untouched), 8 accepted
+| file | reason |
+|---|---|
+| `obj_collar` | palette: 20% strong red (the project avoids red). Recolour the collar to turquoise, lavender or golden; keep the tag |
+| `obj_gate` | palette: 41% strong red. Recolour to cream, wood or soft lavender |
+| `obj_heater` | palette: 22% strong red. Recolour the body to cream or lavender; the warm glow can stay amber/golden |
+| `obj_broom` | subject covers 15% of the picture (needs over 15%): draw it larger, bristles fuller and wider |
+| `obj_bunting` | subject covers 13% of the picture: make the flags bigger and the string lower and thicker, filling more of the frame |
+| `obj_bath` | cut-out overlap 91% (needs 95%): the feet stand apart from the tub. Join the feet to the tub body |
+| `obj_bird_cage` | cut-out overlap 91%: the thin bars leave open mint gaps the cut treats differently. Thicken the bars and close the base and top as solid bands |
+| `obj_comb` | cut-out keeps 35% of its box (needs 50%) and overlap 95%: thin teeth on a diagonal leave the box mostly empty. Lay it flatter, thicker spine, fewer wider teeth |
+| `obj_crayon` | cut-out keeps 36% of its box: a long thin diagonal. Draw it shorter and fatter, nearer horizontal |
+| `obj_fan` | cut-out overlap 94%: the open grille gaps. Fill the grille with a solid pale disc behind the blades |
+| `obj_fork` | cut-out keeps 26% of its box: thin diagonal. Draw it chunkier and closer to horizontal or vertical |
+| `obj_hairbrush` | cut-out keeps 41% of its box: diagonal handle. Draw it shorter, chunkier and less diagonal |
+Thin diagonal objects lose most of their box: for supplied pictures the cut-out must fill at least half of its bounding box, so lay slim tools flatter and draw them chunkier.

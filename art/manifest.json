@@ -3512,7 +3512,15 @@
     "obj_toes",
     "obj_tongue",
     "obj_tummy",
-    "obj_whiskers"
+    "obj_whiskers",
+    "obj_birdbath",
+    "obj_bone",
+    "obj_card",
+    "obj_door",
+    "obj_fence",
+    "obj_fish_tank",
+    "obj_fridge",
+    "obj_glue"
    ]
   },
   "livingStorybooks": {
@@ -5516,7 +5524,8 @@
     "obj_plank",
     "obj_rope",
     "obj_window",
-    "obj_roof"
+    "obj_roof",
+    "obj_door"
    ]
   },
   "themePark": {
