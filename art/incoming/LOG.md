@@ -2197,3 +2197,33 @@
 
 **wildlife_grassland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,119 bytes, sha256 `e538f15012a001a5715985000ea1222ee8a85eb8183ce7548f37a5de0baf1c13`
 - ✅ `wildlife_grassland` → Art/Sprites/wildlife_grassland.png 863×550 RGBA (subject fills 76% of its box)
+
+**next_caterpillar.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 282,506 bytes, sha256 `d1dd6f5efaf4bab284d112bfa2474e2499d6a56445481df9ecc0150cacbcf318`
+- ✅ `next_caterpillar` → Art/Sprites/next_caterpillar.png 630×798 RGBA (subject fills 60% of its box)
+
+**next_butterfly.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 413,955 bytes, sha256 `dcc2cd9739addaf02bc6bc81293caa23104cc743698b7a9d26a7dd06390d556e`
+- ✅ `next_butterfly` → Art/Sprites/next_butterfly.png 648×900 RGBA (subject fills 64% of its box)
+
+**cover_constructionParadise.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,036,117 bytes, sha256 `e4302e8a333417b8fc08ccf9d3d596906f1289a58a206203d8462e954c373360`
+- ✅ `cover_constructionParadise` → Art/Covers/cover_constructionParadise.jpg 1024×1024
+
+**cover_first500Words.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 962,240 bytes, sha256 `e3d72e814d0bc11cc39d6c95e12e262cc1a25838eab5b384d332921d423f02bc`
+- ✅ `cover_first500Words` → Art/Covers/cover_first500Words.jpg 1024×1024
+
+
+**cover_kineticSand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,199,407 bytes, sha256 `a71d9faaeb94d29d3c9b4eec5bcf7616337748103c64a213c05d1ca6517519ad`
+- ✅ `cover_kineticSand` → Art/Covers/cover_kineticSand.jpg 1024×1024
+
+**cover_littleBakery.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,098,340 bytes, sha256 `2f58886aa69e0c95b4bf50017394c19e67904627b776faccf00c56ca5a44f3df`
+- ✅ `cover_littleBakery` → Art/Covers/cover_littleBakery.jpg 1024×1024
+
+
+
+**feelings_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 1,554,556 bytes, sha256 `612da69496bb22170421761785f184b5baaa8939227e77e18c24f36da7f1ecad`
+- ✅ `feelings_bg` → Art/Scenes/feelings_bg.jpg 1024×1536
+
+
+
+
+
+

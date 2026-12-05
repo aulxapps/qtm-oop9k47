@@ -1,6 +1,4 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
-missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 missing,next_frog.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
 missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
@@ -9,11 +7,7 @@ missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"A
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
 missing,wildlife_frog.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A green tree frog.,wildlifeDiscovery-art.md
-missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
-missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
-missing,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jpg),Cover: a tray of pastel play sand with a star shape pressed out and a little roller. No text.,kineticSand-art.md
-missing,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
 missing,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
 missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
 missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
@@ -33,7 +27,6 @@ missing,construction_house.png,1024×1024 on mint,no,sprite,constructionParadise
 missing,construction_tower.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
 missing,feelings_balloon.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a frog as a balloon bursts into confetti.,feelingsVillage-art.md
 missing,feelings_bedtime.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,"Scene: a kitten in pyjamas beside a bed, moon in the window.",feelingsVillage-art.md
-missing,feelings_bg.png,1024×1536 RGB,no,background,feelingsVillage,Art/Scenes (jpg),"A cosy village square: pastel cottages and sky in the top half with a plain paved middle (the scene picture is shown there), a flower border below for the feeling cards. No text.",feelingsVillage-art.md
 missing,feelings_birthday.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a mouse with a birthday cake and candles.,feelingsVillage-art.md
 missing,feelings_broken.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a bear looking at a toy car with a wheel off.,feelingsVillage-art.md
 missing,feelings_gift.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a bunny holding a wrapped present.,feelingsVillage-art.md
@@ -510,6 +503,8 @@ candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprit
 candidate,monster_blob.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A soft round lilac monster with one big friendly eye and a wide smile, like a jelly.",squishyMonsterLand-art.md
 candidate,monster_fluff.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A fluffy golden monster with three eyes and small horns, all rounded.",squishyMonsterLand-art.md
 candidate,monster_jelly.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,A wobbly mint-green monster with two eyes on stalks and tiny arms.,squishyMonsterLand-art.md
+candidate,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
+candidate,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 candidate,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
 candidate,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
@@ -657,13 +652,17 @@ candidate,cover_bigSmallWorld.png,1024×1024 RGB,no,cover,bigSmallWorld,Art/Cove
 candidate,cover_bubbleUniverse.png,1024×1024 RGB,no,cover,bubbleUniverse,Art/Covers (jpg),"Cover: shiny soap bubbles of many sizes drifting over a bowl, one with a tiny star inside. No text.",bubbleUniverse-art.md
 candidate,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 candidate,cover_colourLab.png,1024×1024 RGB,no,cover,colourLab,Art/Covers (jpg),"Cover: red, yellow and blue flasks on a shelf, a mixing bowl and a paintbrush on a bench. No text.",colourLab-art.md
+candidate,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 candidate,cover_dinoNursery.png,1024×1024 RGB,no,cover,dinoNursery,Art/Covers (jpg),"Cover: a nest with a whole egg and a cracked egg, a melon slice, a sleepy volcano. No text.",dinoNursery-art.md
 candidate,cover_discoverUniverse.png,1024×1024 RGB,no,cover,discoverUniverse,Art/Covers (jpg),"Cover: a toy telescope under a sky with a moon, a ringed planet and a little rocket. No text.",discoverUniverse-art.md
 candidate,cover_fantasyCastle.png,1024×1024 RGB,no,cover,fantasyCastle,Art/Covers (jpg),Cover: a pastel storybook castle on a hill with flags flying and a rainbow path to its gate. No text.,fantasyCastle-art.md
 candidate,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
+candidate,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 candidate,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
 candidate,cover_healthyHabits.png,1024×1024 RGB,no,cover,healthyHabits,Art/Covers (jpg),"Cover: a toothbrush, a bar of soap and an apple standing together like friends, sparkles around them. No text.",healthyHabits-art.md
 candidate,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
+candidate,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jpg),Cover: a tray of pastel play sand with a star shape pressed out and a little roller. No text.,kineticSand-art.md
+candidate,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
 candidate,cover_littleSupermarket.png,1024×1024 RGB,no,cover,littleSupermarket,Art/Covers (jpg),Cover: Panda at a little toy shop counter with a basket of fruit and bread. No text.,littleSupermarket-art.md
 candidate,cover_livingStorybooks.png,1024×1024 RGB,no,cover,livingStorybooks,Art/Covers (jpg),"An open storybook on the playroom rug with Ant, the red apple and Alligator stepping out of the pages, golden story-light and sparkles rising from the fold, painted in the same soft-3D style and lighting as `cover_alphabetVillage`. No text.",livingStorybooks-art.md
 candidate,cover_magicalBeach.png,1024×1024 RGB,no,cover,magicalBeach,Art/Covers (jpg),"Cover: a sandcastle with a flag, a bucket and spade, a gentle wave and a smiling starfish. No text.",magicalBeach-art.md
@@ -768,6 +767,7 @@ candidate,fashion_bg.png,1024×1536 RGB,no,background,animalFashionStudio,Art/Sc
 candidate,fashion_camera.png,512×512 on mint,no,sprite,animalFashionStudio,Art/Sprites,Button picture: a toy camera with a flash star.,animalFashionStudio-art.md
 candidate,fashion_mirror.png,512×512 on mint,no,sprite,animalFashionStudio,Art/Sprites,Button picture: a standing mirror.,animalFashionStudio-art.md
 candidate,fashion_twirl.png,512×512 on mint,no,sprite,animalFashionStudio,Art/Sprites,Button picture: a twirling ribbon.,animalFashionStudio-art.md
+candidate,feelings_bg.png,1024×1536 RGB,no,background,feelingsVillage,Art/Scenes (jpg),"A cosy village square: pastel cottages and sky in the top half with a plain paved middle (the scene picture is shown there), a flower border below for the feeling cards. No text.",feelingsVillage-art.md
 candidate,garden_bg.png,1024×1536 RGB,no,background,writingGarden,Art/Scenes (jpg),"Sky and one calm meadow. The scene draws the big letter over the middle, so it stays plain.",writingGarden-art.md
 candidate,habits_bg.png,1024×1536 RGB,no,background,healthyHabits,Art/Scenes (jpg),"A sunny bathroom-and-kitchen corner: a mirror and a window in the top third, a clean counter across rows 300–950, a cupboard front below for the tray. No text.",healthyHabits-art.md
 candidate,habits_brush.png,512×512 on mint,no,sprite,healthyHabits,Art/Sprites,Button picture: a toothbrush with a swirl of paste and sparkles.,healthyHabits-art.md

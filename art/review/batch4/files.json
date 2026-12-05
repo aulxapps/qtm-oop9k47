@@ -146,5 +146,7 @@
  "road_crossing": "roadSafetyTown",
  "road_dark": "roadSafetyTown",
  "road_redlight": "roadSafetyTown",
- "road_scooter": "roadSafetyTown"
+ "road_scooter": "roadSafetyTown",
+ "next_caterpillar": "whatHappensNext",
+ "next_butterfly": "whatHappensNext"
 }

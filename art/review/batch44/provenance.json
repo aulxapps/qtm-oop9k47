@@ -1,0 +1,39 @@
+{
+ "batch": "batch44",
+ "script": "scripts/compose_art_batch44.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_constructionParadise": {
+   "game": "constructionParadise",
+   "source_sha256": "e4302e8a333417b8fc08ccf9d3d596906f1289a58a206203d8462e954c373360",
+   "bundled": "PoopMachine/Art/Covers/cover_constructionParadise.jpg",
+   "bundled_sha256": "32c8ef6ff0c9f20f4336ecdc7521f12b7237bea0c154228f5faa074de9a2f81c",
+   "bundled_bytes": 148727,
+   "made_from": "supplied original (sha256 e4302e8a333417b8fc08ccf9d3d596906f1289a58a206203d8462e954c373360), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_first500Words": {
+   "game": "first500Words",
+   "source_sha256": "e3d72e814d0bc11cc39d6c95e12e262cc1a25838eab5b384d332921d423f02bc",
+   "bundled": "PoopMachine/Art/Covers/cover_first500Words.jpg",
+   "bundled_sha256": "6f1127855e624e3ebc825577e290279fea093851dbc2eb4b3853244d06c72050",
+   "bundled_bytes": 99662,
+   "made_from": "supplied original (sha256 e3d72e814d0bc11cc39d6c95e12e262cc1a25838eab5b384d332921d423f02bc), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_kineticSand": {
+   "game": "kineticSand",
+   "source_sha256": "a71d9faaeb94d29d3c9b4eec5bcf7616337748103c64a213c05d1ca6517519ad",
+   "bundled": "PoopMachine/Art/Covers/cover_kineticSand.jpg",
+   "bundled_sha256": "3c7325069e9fd5fc8dbb66226dcdd17ae8c4fcdb26ffcb3063eb75ad27d8ea56",
+   "bundled_bytes": 147826,
+   "made_from": "supplied original (sha256 a71d9faaeb94d29d3c9b4eec5bcf7616337748103c64a213c05d1ca6517519ad), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_littleBakery": {
+   "game": "littleBakery",
+   "source_sha256": "2f58886aa69e0c95b4bf50017394c19e67904627b776faccf00c56ca5a44f3df",
+   "bundled": "PoopMachine/Art/Covers/cover_littleBakery.jpg",
+   "bundled_sha256": "f04f5dc2b468b15a1ce024d9beea2b6eb925b8104c72378a81729b428398ded8",
+   "bundled_bytes": 121876,
+   "made_from": "supplied original (sha256 2f58886aa69e0c95b4bf50017394c19e67904627b776faccf00c56ca5a44f3df), already 1024\u00d71024, copied unchanged"
+  }
+ }
+}

@@ -739,16 +739,33 @@
    "missing": []
   },
   "constructionParadise": {
-   "cover": null,
+   "cover": "cover_constructionParadise",
    "scene": null,
-   "cover_palette": null,
+   "cover_palette": [
+    [
+     "#50b0f0",
+     0.43
+    ],
+    [
+     "#30b0f0",
+     0.17
+    ],
+    [
+     "#f0d070",
+     0.03
+    ],
+    [
+     "#f0b010",
+     0.02
+    ]
+   ],
    "scene_palette": null,
    "shown": [
+    "cover_constructionParadise",
     "obj_block",
     "obj_flag"
    ],
    "missing": [
-    "cover_constructionParadise",
     "construction_bg",
     "construction_house",
     "construction_tower",
@@ -933,7 +950,7 @@
   },
   "feelingsVillage": {
    "cover": "cover_feelingsVillage",
-   "scene": null,
+   "scene": "feelings_bg",
    "cover_palette": [
     [
      "#b0f0f0",
@@ -952,16 +969,33 @@
      0.03
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0d0d0",
+     0.61
+    ],
+    [
+     "#f0f0d0",
+     0.05
+    ],
+    [
+     "#b0d0f0",
+     0.04
+    ],
+    [
+     "#f0d0b0",
+     0.03
+    ]
+   ],
    "shown": [
     "cover_feelingsVillage",
+    "feelings_bg",
     "feelings_happy",
     "feelings_sad",
     "feelings_sleepy",
     "feelings_surprised"
    ],
    "missing": [
-    "feelings_bg",
     "feelings_gift",
     "feelings_broken",
     "feelings_bedtime",
@@ -975,11 +1009,29 @@
    ]
   },
   "first500Words": {
-   "cover": null,
+   "cover": "cover_first500Words",
    "scene": null,
-   "cover_palette": null,
+   "cover_palette": [
+    [
+     "#70f0b0",
+     0.46
+    ],
+    [
+     "#90f0b0",
+     0.19
+    ],
+    [
+     "#f0f0d0",
+     0.03
+    ],
+    [
+     "#f0d0b0",
+     0.01
+    ]
+   ],
    "scene_palette": null,
    "shown": [
+    "cover_first500Words",
     "obj_cow",
     "obj_pig",
     "obj_sheep",
@@ -1124,7 +1176,6 @@
     "obj_wheel"
    ],
    "missing": [
-    "cover_first500Words",
     "words_bg",
     "words_basket",
     "obj_tractor",
@@ -1695,13 +1746,31 @@
    "missing": []
   },
   "kineticSand": {
-   "cover": null,
+   "cover": "cover_kineticSand",
    "scene": null,
-   "cover_palette": null,
+   "cover_palette": [
+    [
+     "#d0b0f0",
+     0.55
+    ],
+    [
+     "#f0b0f0",
+     0.08
+    ],
+    [
+     "#d090d0",
+     0.04
+    ],
+    [
+     "#f090d0",
+     0.03
+    ]
+   ],
    "scene_palette": null,
-   "shown": [],
+   "shown": [
+    "cover_kineticSand"
+   ],
    "missing": [
-    "cover_kineticSand",
     "sand_bg",
     "sand_tray",
     "sand_block",
@@ -1719,18 +1788,35 @@
    ]
   },
   "littleBakery": {
-   "cover": null,
+   "cover": "cover_littleBakery",
    "scene": null,
-   "cover_palette": null,
+   "cover_palette": [
+    [
+     "#f0d090",
+     0.52
+    ],
+    [
+     "#f0d0b0",
+     0.06
+    ],
+    [
+     "#f0b070",
+     0.05
+    ],
+    [
+     "#f09050",
+     0.05
+    ]
+   ],
    "scene_palette": null,
    "shown": [
+    "cover_littleBakery",
     "obj_egg",
     "obj_milk",
     "obj_honey",
     "obj_strawberry"
    ],
    "missing": [
-    "cover_littleBakery",
     "bakery_bg",
     "bakery_bowl",
     "bakery_bowl_batter",
@@ -3666,13 +3752,14 @@
    "shown": [
     "cover_whatHappensNext",
     "next_egg",
-    "next_chick"
+    "next_caterpillar",
+    "next_chick",
+    "next_butterfly"
    ],
    "missing": [
     "next_bg",
     "next_raincloud",
     "next_icecube",
-    "next_caterpillar",
     "next_dough",
     "next_tadpole",
     "next_snowman",
@@ -3681,7 +3768,6 @@
     "next_sunset",
     "next_puddle",
     "next_water",
-    "next_butterfly",
     "next_bread",
     "next_frog",
     "next_melted",
@@ -3915,6 +4001,14 @@
   {
    "kind": "scene",
    "games": [
+    "feelingsVillage",
+    "puppetTheatre"
+   ],
+   "distance": 5.2
+  },
+  {
+   "kind": "scene",
+   "games": [
     "healthyHabits",
     "oceanLab"
    ],
@@ -4123,9 +4217,9 @@
  ],
  "summary": {
   "games": 63,
-  "with_cover": 58,
-  "with_scene": 53,
+  "with_cover": 62,
+  "with_scene": 54,
   "identical_pairs": 0,
-  "look_alike": 31
+  "look_alike": 32
  }
 }

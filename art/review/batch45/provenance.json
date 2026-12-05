@@ -1,0 +1,15 @@
+{
+ "batch": "batch45",
+ "script": "scripts/compose_art_batch45.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "feelings_bg": {
+   "game": "feelingsVillage",
+   "source_sha256": "612da69496bb22170421761785f184b5baaa8939227e77e18c24f36da7f1ecad",
+   "bundled": "PoopMachine/Art/Scenes/feelings_bg.jpg",
+   "bundled_sha256": "607f7d9af8fefe539d1f600e3d95bafb888283360c4772133a493b8e2f4b09c5",
+   "bundled_bytes": 172696,
+   "made_from": "supplied original (sha256 612da69496bb22170421761785f184b5baaa8939227e77e18c24f36da7f1ecad), already 1024\u00d71536, copied unchanged"
+  }
+ }
+}

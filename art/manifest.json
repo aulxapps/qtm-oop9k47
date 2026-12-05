@@ -3190,7 +3190,8 @@
     "obj_gorilla",
     "obj_horse",
     "obj_ladybird",
-    "obj_possum"
+    "obj_possum",
+    "cover_first500Words"
    ]
   },
   "livingStorybooks": {
@@ -3894,7 +3895,8 @@
     "feelings_sad",
     "feelings_sleepy",
     "feelings_surprised",
-    "cover_feelingsVillage"
+    "cover_feelingsVillage",
+    "feelings_bg"
    ]
   },
   "animalDoctor": {
@@ -4643,7 +4645,9 @@
    "pendingApproval": [
     "cover_whatHappensNext",
     "next_egg",
-    "next_chick"
+    "next_chick",
+    "next_caterpillar",
+    "next_butterfly"
    ]
   },
   "oppositesAdventure": {
@@ -4948,7 +4952,8 @@
     "obj_egg",
     "obj_strawberry",
     "obj_milk",
-    "obj_honey"
+    "obj_honey",
+    "cover_littleBakery"
    ]
   },
   "myLittleDragon": {
@@ -5113,7 +5118,8 @@
    ],
    "pendingApproval": [
     "obj_flag",
-    "obj_block"
+    "obj_block",
+    "cover_constructionParadise"
    ]
   },
   "themePark": {
@@ -6369,6 +6375,9 @@
      "obj_roller",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_kineticSand"
    ]
   },
   "spaceStation": {

@@ -35,3 +35,20 @@ Accepted (pending): obj_deer, obj_dinosaur, obj_emu, obj_flamingo, obj_gorilla, 
 ## Round of 5 Dec 2026, 16:15: 12 road cards, 6 accepted
 Rejected (outline overlap below 95%: the child's mint-green T-shirt, about RGB 151,211,153, is the backdrop colour, so the cut-out keys it away): `road_ask` 94%, `road_ballroad` 95% (just under), `road_bike` 94%, `road_run` 94%, `road_stop` 94%, `road_walk` 94%.
 Accepted (pending): `road_car`, `road_chase`, `road_crossing`, `road_dark`, `road_redlight`, `road_scooter`. Note: in `road_car` (1.7%), `road_chase` (1.1%) and `road_scooter` (1.9%) part of the same shirt is see-through in the cut-out; they pass the gate but should be replaced together with the six rejected cards by one consistent set with a shirt colour far from mint (for example sky blue, peach or yellow).
+
+## Round of 5 Dec 2026, 16:21: cocoon pair, 5 covers, 10 backgrounds
+Accepted (pending): `next_caterpillar`, `next_butterfly` (compact twig, cream cocoon), `cover_constructionParadise`, `cover_first500Words`, `cover_kineticSand`, `cover_littleBakery`, `feelings_bg`.
+Kept as an optional alternative only (a locally drawn candidate already exists): `wildlife_bg` → `art/review/optional/wildlife_bg_codex.png`.
+Rejected by the unchanged scenery/cover checks (rolled back completely):
+| File | Reasons |
+|---|---|
+| `cover_iceCreamFactory` | cover is dark overall (median lightness under 150) |
+| `bakery_bg` | strong red present; middle (x 200–824, rows 380–820) spread 9.0 > 8 |
+| `construction_bg` | dark areas (0.1% darkest lightness 88); strong red present |
+| `icecream_bg` | dark areas (63); strong red; counter zone rows 330–950 spread 41 > 8 |
+| `next_bg` | dark areas (81); middle (rows 800–1080) spread 21 > 8 |
+| `opposites_bg` | dark areas (91) |
+| `sand_bg` | dark areas (111); floor rows 330–950 spread 21 > 8 |
+| `village_bg` | dark areas (108); strong red present |
+| `words_bg` | dark areas (115); white cards would not stand out on 61% of the card zone (too pale) |
+The scenery rule: no area darker than lightness about 120, no strong red, the briefed zone nearly flat (spread ≤ 8), and the card zone not so pale that white cards vanish.
