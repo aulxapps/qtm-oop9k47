@@ -1,7 +1,4 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,doctor_bunny.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A bunny on the same table, ears up.",animalDoctor-art.md
-missing,doctor_kitten.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,A kitten on the same table holding up one paw.,animalDoctor-art.md
-missing,doctor_puppy.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A calm puppy sitting on a vet table, front view.",animalDoctor-art.md
 missing,dragon_front.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,"Waiting, showing a wish",myLittleDragon-art.md
 missing,dragon_laugh.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Patted; after a game; a care finished,myLittleDragon-art.md
 missing,dragon_shy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,"""Not now"" (a different care was tapped)",myLittleDragon-art.md
@@ -11,9 +8,6 @@ missing,dragon_wave.png,"1024×1536 on mint (one shared canvas, scale and foot l
 missing,farm_cow.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,"A friendly cow standing beside a small barn door, side view.",happyFarm-art.md
 missing,farm_hand.png,512×512 on mint,yes,sprite,happyFarm,Art/Sprites,Button picture: an open child's hand.,happyFarm-art.md
 missing,farm_hens.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,Two hens in front of a little hen house with nest boxes.,happyFarm-art.md
-missing,fashion_bunny.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A bunny standing on the same platform, plain.",animalFashionStudio-art.md
-missing,fashion_cat.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A cat standing like a model on a little round platform, plain (no clothes).",animalFashionStudio-art.md
-missing,fashion_puppy.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A puppy standing on the same platform, plain.",animalFashionStudio-art.md
 missing,feelings_happy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: a round cream face with a big smile and curved happy eyes.,feelingsVillage-art.md
 missing,feelings_sad.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with a small frown and one tear.,feelingsVillage-art.md
 missing,feelings_sleepy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with closed eyes and a little yawn.,feelingsVillage-art.md
@@ -744,9 +738,15 @@ missing,workshop_cloth.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,
 missing,workshop_music.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: three music notes.,robotWorkshop-art.md
 missing,workshop_screwdriver.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a toy screwdriver on a screw.,robotWorkshop-art.md
 candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Button picture: an open child's hand.,magicalBeach-art.md
+candidate,doctor_bunny.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A bunny on the same table, ears up.",animalDoctor-art.md
+candidate,doctor_kitten.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,A kitten on the same table holding up one paw.,animalDoctor-art.md
+candidate,doctor_puppy.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A calm puppy sitting on a vet table, front view.",animalDoctor-art.md
 candidate,eggs_toy0.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a duckling wearing a tiny crown, arms up.",surpriseEggKingdom-art.md
 candidate,eggs_toy1.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a little wind-up robot, arms up.",surpriseEggKingdom-art.md
 candidate,eggs_toy2.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a baby unicorn, sitting, smiling.",surpriseEggKingdom-art.md
+candidate,fashion_bunny.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A bunny standing on the same platform, plain.",animalFashionStudio-art.md
+candidate,fashion_cat.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A cat standing like a model on a little round platform, plain (no clothes).",animalFashionStudio-art.md
+candidate,fashion_puppy.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A puppy standing on the same platform, plain.",animalFashionStudio-art.md
 candidate,habits_plate.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A child's plate and cup on a placemat, **empty**.",healthyHabits-art.md
 candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A big friendly smile showing clean rounded teeth (a mouth only, no face needed).",healthyHabits-art.md
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md

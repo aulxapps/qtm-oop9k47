@@ -32,5 +32,11 @@
  "spa_bunny": "animalSpa",
  "orchestra_cats": "animalOrchestra",
  "orchestra_frogs": "animalOrchestra",
- "orchestra_bears": "animalOrchestra"
+ "orchestra_bears": "animalOrchestra",
+ "doctor_puppy": "animalDoctor",
+ "doctor_kitten": "animalDoctor",
+ "doctor_bunny": "animalDoctor",
+ "fashion_cat": "animalFashionStudio",
+ "fashion_puppy": "animalFashionStudio",
+ "fashion_bunny": "animalFashionStudio"
 }

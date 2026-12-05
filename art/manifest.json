@@ -3832,7 +3832,10 @@
    ],
    "pendingApproval": [
     "obj_water",
-    "obj_carrot"
+    "obj_carrot",
+    "doctor_puppy",
+    "doctor_kitten",
+    "doctor_bunny"
    ]
   },
   "pottyAdventure": {
@@ -5914,7 +5917,10 @@
    "pendingApproval": [
     "obj_bow",
     "obj_hat",
-    "obj_scarf"
+    "obj_scarf",
+    "fashion_cat",
+    "fashion_puppy",
+    "fashion_bunny"
    ]
   },
   "robotWorkshop": {

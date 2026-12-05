@@ -1387,3 +1387,21 @@
 
 **pirate_cheer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 114,059 bytes, sha256 `64f272e7318a428fc7951b7883d7830351d0f8f3940859494710259d1d4a4f60`
 - ✅ `pirate_cheer` → Art/Sprites/pirate_cheer.png 783×863 RGBA (subject fills 32% of its box)
+
+**doctor_puppy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 602,570 bytes, sha256 `81c79bcc6ada4a3feb14ea07cb1ac4ac918b964a35c02faf57fa1b7b6a405a8f`
+- ✅ `doctor_puppy` → Art/Sprites/doctor_puppy.png 820×900 RGBA (subject fills 59% of its box)
+
+**doctor_kitten.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 543,839 bytes, sha256 `13993db3adc60e4911fc683a1de171bdff37a27b76e0b9294dc85d53d796f94b`
+- ✅ `doctor_kitten` → Art/Sprites/doctor_kitten.png 753×900 RGBA (subject fills 59% of its box)
+
+**doctor_bunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 471,744 bytes, sha256 `6f09d169864a2cbb077ff846ee477bf6312946fcb8be3cda164068fe983f6856`
+- ✅ `doctor_bunny` → Art/Sprites/doctor_bunny.png 750×900 RGBA (subject fills 53% of its box)
+
+**fashion_cat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 427,290 bytes, sha256 `1c0db6e9284d719de96c2d5032ed461b4e3d0b4817483b05f3479eb4b1f6476c`
+- ✅ `fashion_cat` → Art/Sprites/fashion_cat.png 498×900 RGBA (subject fills 70% of its box)
+
+**fashion_puppy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 437,839 bytes, sha256 `3f65fe881bbcd3fe69169c3e0fba625e11d342197204614a0b4114d7a2b7f902`
+- ✅ `fashion_puppy` → Art/Sprites/fashion_puppy.png 606×879 RGBA (subject fills 62% of its box)
+
+**fashion_bunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 356,156 bytes, sha256 `f33bd3571b85fee8513e6c69a3b6935d593e283bbbc3d53ba37f8af73e3c9fff`
+- ✅ `fashion_bunny` → Art/Sprites/fashion_bunny.png 441×900 RGBA (subject fills 68% of its box)
