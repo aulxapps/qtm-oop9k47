@@ -38,5 +38,11 @@
  "doctor_bunny": "animalDoctor",
  "fashion_cat": "animalFashionStudio",
  "fashion_puppy": "animalFashionStudio",
- "fashion_bunny": "animalFashionStudio"
+ "fashion_bunny": "animalFashionStudio",
+ "obj_kiwi_fruit": "alphabetVillage",
+ "obj_lemon": "alphabetVillage",
+ "obj_mango": "alphabetVillage",
+ "obj_moon": "alphabetVillage",
+ "obj_nest": "alphabetVillage",
+ "obj_noodles": "alphabetVillage"
 }

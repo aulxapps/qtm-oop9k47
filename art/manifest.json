@@ -447,7 +447,13 @@
     "obj_orange",
     "obj_tomato",
     "obj_fish",
-    "obj_octopus"
+    "obj_octopus",
+    "obj_kiwi_fruit",
+    "obj_lemon",
+    "obj_mango",
+    "obj_moon",
+    "obj_nest",
+    "obj_noodles"
    ]
   },
   "numberIsland": {
@@ -3089,7 +3095,12 @@
     "obj_dolphin",
     "obj_octopus",
     "obj_pillow",
-    "obj_plate"
+    "obj_plate",
+    "obj_kiwi_fruit",
+    "obj_lemon",
+    "obj_mango",
+    "obj_moon",
+    "obj_nest"
    ]
   },
   "livingStorybooks": {

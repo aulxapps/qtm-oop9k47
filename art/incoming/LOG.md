@@ -1405,3 +1405,21 @@
 
 **fashion_bunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 356,156 bytes, sha256 `f33bd3571b85fee8513e6c69a3b6935d593e283bbbc3d53ba37f8af73e3c9fff`
 - ✅ `fashion_bunny` → Art/Sprites/fashion_bunny.png 441×900 RGBA (subject fills 68% of its box)
+
+**obj_kiwi_fruit.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 784,464 bytes, sha256 `52bca6673e46e262dc65e90a594b694c691a702d691bb669f8a5f478434fba5c`
+- ✅ `obj_kiwi_fruit` → Art/Objects/obj_kiwi_fruit.png 842×716 RGBA (subject fills 70% of its box)
+
+**obj_lemon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 368,420 bytes, sha256 `e724ed14d48c8dadf322b3c23efa99ee3d9d412be92f4082c9e04ea471c60e36`
+- ✅ `obj_lemon` → Art/Objects/obj_lemon.png 752×664 RGBA (subject fills 64% of its box)
+
+**obj_mango.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 422,225 bytes, sha256 `eda7d4d9200d516f07eec6e453a7572915342e7752a37025c60ab41fd8efe44f`
+- ✅ `obj_mango` → Art/Objects/obj_mango.png 697×780 RGBA (subject fills 65% of its box)
+
+**obj_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 314,197 bytes, sha256 `732c2ed3bf44c28d8562e39e360b9a64fab9a508d37ed2a0073845ed5de08b23`
+- ✅ `obj_moon` → Art/Objects/obj_moon.png 720×784 RGBA (subject fills 55% of its box)
+
+**obj_nest.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 516,813 bytes, sha256 `47ed385147f98ce960335a22d463e3aaf2afb0830225aabf3313f7ccd183dd3d`
+- ✅ `obj_nest` → Art/Objects/obj_nest.png 826×682 RGBA (subject fills 71% of its box)
+
+**obj_noodles.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 455,813 bytes, sha256 `6ac11fc7493f19275746fc22cde12371cfc2a97abf7eb1b6503a2ac1c1eff75b`
+- ✅ `obj_noodles` → Art/Objects/obj_noodles.png 799×675 RGBA (subject fills 74% of its box)
