@@ -160,10 +160,17 @@ final class PatternRailwayScene: PlaygroundScene {
         choose(o)
     }
 
+    private func replayPrompt() {
+        guard !moving, !game.solved, t - lastLine >= 0.8 else { return }
+        if LearningNarration.enabled { LearningNarrator.shared.say(patternLine); lastLine = t } else { say(patternLine) }
+    }
+
     /// Tapping the train: a wagon says what it carries, the engine toots.
+    /// Tapping the empty wagon repeats the whole pattern without choosing anything.
     override func handleTap(at p: CGPoint) -> Bool {
         guard !moving else { return false }
         if hypot(p.x - L.engine.x, p.y - L.engine.y) < L.unit * 0.55 { Sfx.toot(); return true }
+        if !slotRing.isHidden, slotRing.contains(p) { replayPrompt(); return true }
         for (k, w) in game.train.shown.enumerated() where abs(p.x - L.wagons[k].x) < L.unit * 0.5 && abs(p.y - cargoSpot(k).y) < L.unit * 0.6 {
             if t - lastLine > 0.6 { say(w) }
             return true
@@ -212,9 +219,12 @@ final class PatternRailwayScene: PlaygroundScene {
         return "Pattern Railway. Train \(game.index + 1) of \(PatternGame.trainsPerTrip). The wagons carry \(tr.shown.joined(separator: ", ")). What comes next? "
             + "Choices: \(tr.choices.joined(separator: ", "))."
     }
-    override var accessibilityActionNames: [String] { ["Hear the pattern"] + game.train.choices.map { "Choose \($0)" } }
+    override var accessibilityActionNames: [String] {
+        moving || game.solved ? [] : ["Hear the pattern"] + game.train.choices.map { "Choose \($0)" }
+    }
     override func performAccessibilityAction(_ name: String) {
-        if name == "Hear the pattern" { say(patternLine); return }
+        if name == "Hear the pattern" { replayPrompt(); return }
+        guard name.hasPrefix("Choose "), !moving, !game.solved else { return }
         let word = String(name.dropFirst("Choose ".count))
         if let c = choices.first(where: { $0.object.word == word }) { choose(c.object) }
     }

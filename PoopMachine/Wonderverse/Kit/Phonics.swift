@@ -41,6 +41,7 @@ final class Phonics {
     /// Plain sentence in the Australian voice.
     func say(_ text: String, interrupt: Bool = true) {
         guard !muted else { return }
+        LearningNarrator.shared.stop()
         if interrupt { stop() }
         synth.speak(utterance(text))
     }
@@ -48,6 +49,7 @@ final class Phonics {
     /// Just the sound of a letter, e.g. sound("m") → "mmm".
     func sound(_ letter: Character, interrupt: Bool = true) {
         guard !muted, let ipa = Self.ipa[Character(letter.lowercased())] else { return }
+        LearningNarrator.shared.stop()
         if interrupt { stop() }
         synth.speak(utterance(String(letter), ipa: ipa, rate: 0.36))
     }
@@ -55,6 +57,7 @@ final class Phonics {
     /// "A … æ … apple" — letter name, its sound, then the word.
     func letterWord(_ letter: Character, word: String) {
         guard !muted else { return }
+        LearningNarrator.shared.stop()
         stop()
         synth.speak(utterance(String(letter).uppercased()))
         if let ipa = Self.ipa[Character(letter.lowercased())] { synth.speak(utterance(String(letter), ipa: ipa, rate: 0.36)) }
@@ -64,6 +67,7 @@ final class Phonics {
     /// Word with its first sound emphasised: "æ, æ, apple". (X words end in the sound.)
     func word(_ word: String, letter: Character) {
         guard !muted else { return }
+        LearningNarrator.shared.stop()
         stop()
         if let ipa = Self.ipa[Character(letter.lowercased())] {
             synth.speak(utterance(String(letter), ipa: ipa, rate: 0.36))
@@ -75,6 +79,7 @@ final class Phonics {
     /// Speaks a planned sequence (see AlphabetLoop): words, letter sounds (IPA, no added "uh") and letter names.
     func speak(_ parts: [AlphabetLoop.Part]) {
         guard !muted, !parts.isEmpty else { return }
+        LearningNarrator.shared.stop()
         stop()
         for p in parts {
             switch p {
@@ -89,6 +94,7 @@ final class Phonics {
     /// Sounds out a short word then blends it: "k … æ … t … cat".
     func blend(_ letters: [Character], word: String) {
         guard !muted else { return }
+        LearningNarrator.shared.stop()
         stop()
         for l in letters { if let ipa = Self.ipa[Character(l.lowercased())] { synth.speak(utterance(String(l), ipa: ipa, rate: 0.34)) } }
         synth.speak(utterance(word, rate: 0.4))

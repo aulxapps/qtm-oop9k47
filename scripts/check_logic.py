@@ -58,7 +58,7 @@ net = [os.path.relpath(f, ROOT) for f, t in code.items()
 check(not net, f'network APIs in app code: {net}')
 kit = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/Kit/WonderKit.swift')]
 check('Phonics.shared.stop()                       // leaving a game' in kit, 'speech stops when a game is left')
-check(re.search(r'if isPaused \{ SoundEngine.shared.stopAllLoops\(\); Phonics.shared.stop\(\) \}', kit) is not None, 'pause silences speech and loops')
+check(re.search(r'if isPaused \{ SoundEngine.shared.stopAllLoops\(\); Phonics.shared.stop\(\); LearningNarrator.shared.stop\(\) \}', kit) is not None, 'pause silences speech (both voices) and loops')
 host = code[os.path.join(ROOT, 'PoopMachine/Wonderverse/Library/GamePlayerView.swift')]
 check('PremiumGameHost(game: game, paused: paused)' in host and 'scene?.isPaused = now' in host, 'rest time pauses premium games')
 check('padding(.leading, 14 + SafeArea.leading)' in host and 'padding(.top, 10 + SafeArea.top)' in host, 'back button inside safe area')

@@ -20,6 +20,7 @@ for loop, body in re.findall(r'\.(\w+):\s*\[([^\]]*)\]', music_src[music_src.ind
     for gid in re.findall(r'"(\w+)"', body): loops[gid] = loop
 host = SRC[R('PoopMachine/Wonderverse/Library/GamePlayerView.swift')]
 cleanup_ok = 'OopsyMusic.shared.leave(); LearningNarrator.shared.stop()' in host
+mini = SRC[R('PoopMachine/Engine/MiniGame.swift')] + SRC[R('PoopMachine/Engine/ProceduralGameEngine.swift')]
 
 def class_body(cls):
     for f, s in SRC.items():
@@ -67,12 +68,18 @@ for r in rows:
 for g in legacy:
     files, text = with_bases(g['cls']); learn = g['world'] == 'learn'
     row = {'route_id': g['id'], 'group': 'original', 'title': g['title'], 'world': g['world'], 'native_evidence': '', 'not_applicable_reason': ''}; ev = []
-    row['art_palette'] = 'pending'; ev.append('art: original game kept unchanged; no per-game palette audit yet')
+    engine = re.search(r'class ' + g['cls'] + r'\s*:\s*MiniGame\b', text) is not None and all(k in mini for k in ('Palette.generate', 'handleTouchBegan', 'Haptics.tap()', 'Generative background music', 'AppSettings.musicEnabled'))
+    if engine:
+        row['art_palette'] = 'source-confirmed'; ev.append('art: palette and character theme generated per card (Palette.generate, seeded per game); original catalogue kept unchanged')
+    else: row['art_palette'] = 'pending'; ev.append('art: not on the shared MiniGame engine; no per-game palette audit yet')
     for k in ('interaction_animation', 'correct_feedback', 'retry_feedback', 'completion_feedback', 'educational_narration', 'replay'):
         if not learn and k in ('educational_narration', 'replay', 'retry_feedback'):
             row[k] = 'not-applicable'; row['not_applicable_reason'] = 'Fun-library free play: no teaching question, so no narration, replay or retry prompt'; continue
-        s, e = status(text, k, files); row[k] = s or 'pending'; ev.append(e or f'{k}: not found in source (original game, unchanged)')
-    row['music'] = 'pending'; ev.append('music: original game keeps its own sounds; no Oopsy loop decision')
+        s, e = status(text, k, files)
+        if not s and engine and k == 'interaction_animation': s, e = 'source-confirmed', 'interaction_animation: shared MiniGame.handleTouchBegan (ripple, themed particle burst, tap note, haptic; party mode when mashing)'
+        row[k] = s or 'pending'; ev.append(e or f'{k}: not found in source (original game, unchanged)')
+    if engine: row['music'] = 'source-confirmed'; ev.append("music: MiniGame generative background music in the card's key, on the game's own tick (music switch respected; no Oopsy loop, so never two musics at once)")
+    else: row['music'] = 'pending'; ev.append('music: original game keeps its own sounds; no Oopsy loop decision')
     row['audio_cleanup'] = 'source-confirmed' if cleanup_ok else 'gap'; ev.append('cleanup: shared GamePlayerView.onDisappear')
     row['source_evidence'] = ' | '.join(ev); out.append(row)
 

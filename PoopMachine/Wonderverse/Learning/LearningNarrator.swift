@@ -165,6 +165,15 @@ final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
             let u = AVSpeechUtterance(attributedString: s); u.voice = voice; u.rate = 0.3; synth.speak(u)
         }
     }
+    /// Deliberate replay of a live letter instruction. Unlike replay(), this preserves the IPA sound,
+    /// not just the stored plain-text line, and never uses another game's lastLines.
+    func replayLetterInstruction(_ c: Character, instruction: String) {
+        guard Self.allowed else { return }
+        teachLetter(c)
+        let u = AVSpeechUtterance(string: instruction)
+        u.voice = voice; u.pitchMultiplier = 1.05; u.rate = 0.42; u.postUtteranceDelay = 0.25
+        synth.speak(u)
+    }
     /// Plays the last teaching again (the child can replay at any time).
     func replay() {
         guard !lastLines.isEmpty else { return }

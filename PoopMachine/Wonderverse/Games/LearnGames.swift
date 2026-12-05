@@ -15,6 +15,7 @@ final class NumberIslandScene: PlaygroundScene {
     private var dots = SKNode()
     private var goal = 2
     private var sailing = false
+    private var lastReplayAt: TimeInterval = -9
 
     override func setUp() {
         backdrop("island_bg", top: UIColor(red: 0.78, green: 0.92, blue: 1, alpha: 1), bottom: UIColor(red: 0.62, green: 0.86, blue: 0.95, alpha: 1))
@@ -67,22 +68,42 @@ final class NumberIslandScene: PlaygroundScene {
             let d = SKShapeNode(circleOfRadius: 9); d.fillColor = BlockArt.pastel[i % 5]; d.strokeColor = .white; d.lineWidth = 3
             d.position = CGPoint(x: (CGFloat(i) - CGFloat(goal - 1) / 2) * 24, y: 0); dots.addChild(d)
         }
-        Phonics.shared.say("Can you put \(goal) \(goal == 1 ? "friend" : "friends") in the boat?")
+        Phonics.shared.say("Can you put \(goal) \(goal == 1 ? "friend" : "friends") in the boat?"); lastReplayAt = t
+    }
+
+    private func replayPrompt() {
+        guard !sailing, t - lastReplayAt >= 0.8 else { return }
+        lastReplayAt = t
+        let line = "Can you put \(goal) \(goal == 1 ? "friend" : "friends") in the boat?"
+        if LearningNarration.enabled { LearningNarrator.shared.say(line) } else { Phonics.shared.say(line) }
+    }
+
+    // Tap the flag to hear the current counting instruction again, without changing the boat.
+    override func handleTap(at p: CGPoint) -> Bool {
+        let local = boat.convert(p, from: self)
+        guard hypot(local.x - flag.position.x, local.y - flag.position.y) <= 46 else { return false }
+        replayPrompt(); return true
+    }
+
+    override var accessibilitySummary: String { "Number Island. Put \(goal) \(goal == 1 ? "friend" : "friends") in the boat." }
+    override var accessibilityActionNames: [String] { sailing ? [] : ["Hear it again"] }
+    override func performAccessibilityAction(_ name: String) {
+        if name == "Hear it again" { replayPrompt() }
     }
 
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
         let n = target.contents.count
-        Phonics.shared.count(n)
+        Phonics.shared.count(n); lastReplayAt = t
         Sfx.chime(70 + n * 2)
         Burst.emit(.stars, at: o.position, in: playground, count: 8)
         if n == goal, !sailing { sail() } else if n > goal { Phonics.shared.say("\(n)! That's more than \(goal)!") }
     }
-    override func playgroundRemoved(_ o: PlayObject, from target: PlayTarget) { Phonics.shared.count(target.contents.count) }
-    override func playgroundFed(_ food: PlayObject, to eater: PlayObject) { Phonics.shared.say("Yum! The \(eater.word) loves \(food.word)!") }
+    override func playgroundRemoved(_ o: PlayObject, from target: PlayTarget) { Phonics.shared.count(target.contents.count); lastReplayAt = t }
+    override func playgroundFed(_ food: PlayObject, to eater: PlayObject) { Phonics.shared.say("Yum! The \(eater.word) loves \(food.word)!"); lastReplayAt = t }
 
     private func sail() {
         sailing = true
-        Sfx.tada(); Phonics.shared.say("\(goal)! Hooray, all aboard!")
+        Sfx.tada(); Phonics.shared.say("\(goal)! Hooray, all aboard!"); lastReplayAt = t
         let riders = boatTarget.contents
         riders.forEach { $0.physicsBody?.isDynamic = false }
         let trip = SKAction.sequence([.moveBy(x: size.width, y: 0, duration: 1.6), .moveBy(x: -size.width * 2, y: 0, duration: 0.01), .moveBy(x: size.width, y: 0, duration: 1.6)])
@@ -121,6 +142,7 @@ final class ColourLabScene: PlaygroundScene {
     private var current: UIColor?
     private var mixed: Set<String> = []          // colours made by mixing this visit (gentle milestone, never a fail state)
     private var celebrated = false
+    private var lastReplayAt: TimeInterval = -9
 
     override func setUp() {
         backdrop("colourlab_bg", top: UIColor(red: 0.93, green: 0.9, blue: 1, alpha: 1), bottom: UIColor(red: 1, green: 0.97, blue: 0.93, alpha: 1))
@@ -156,7 +178,25 @@ final class ColourLabScene: PlaygroundScene {
         addChild(drain)
     }
 
-    override func afterSetUp() { Phonics.shared.say("Tap the colours to mix them in the bowl!") }
+    override func afterSetUp() { Phonics.shared.say("Tap the colours to mix them in the bowl!"); lastReplayAt = t }
+
+    private var mixInstruction: String {
+        let colours = Set(poured)
+        if colours.isEmpty { return "Tap the colours to mix them in the bowl!" }
+        if colours.count == 1 { return colours.first! + "!" }
+        return "\(colours.sorted().joined(separator: " and ")) make \(mixName())!"
+    }
+
+    private func replayPrompt() {
+        guard t - lastReplayAt >= 0.8 else { return }
+        lastReplayAt = t
+        if LearningNarration.enabled { LearningNarrator.shared.say(mixInstruction) } else { Phonics.shared.say(mixInstruction) }
+    }
+    override var accessibilitySummary: String { "Colour Lab. " + mixInstruction }
+    override var accessibilityActionNames: [String] { ["Hear it again"] }
+    override func performAccessibilityAction(_ name: String) {
+        if name == "Hear it again" { replayPrompt() }
+    }
 
     override func handleTap(at p: CGPoint) -> Bool {
         if let i = flasks.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < 70 }) { pour(i); return true }
@@ -165,9 +205,10 @@ final class ColourLabScene: PlaygroundScene {
             picture.color = c; picture.colorBlendFactor = 0.65
             picture.run(.sequence([.scale(to: 1.15, duration: 0.12), .scale(to: 1, duration: 0.12)]))
             Sfx.sparkle(); Burst.emit(.sparkles, at: p, in: self, count: 14)
-            Phonics.shared.say("A \(mixName()) one!")
+            Phonics.shared.say("A \(mixName()) one!"); lastReplayAt = t
             return true
         }
+        if bowl.contains(p) { replayPrompt(); return true }
         return false
     }
 
@@ -192,6 +233,7 @@ final class ColourLabScene: PlaygroundScene {
                 Phonics.shared.say("\(parts) make \(self.mixName())!")
                 self.noteMix(self.mixName())
             } else { Phonics.shared.say(p.name) }
+            self.lastReplayAt = self.t
         }
     }
 
@@ -236,7 +278,7 @@ final class ColourLabScene: PlaygroundScene {
 
     private func empty() {
         poured = []; current = nil; liquid.fillColor = .clear
-        Sfx.whoosh(); Phonics.shared.say("All clean! Try a new mix.")
+        Sfx.whoosh(); Phonics.shared.say("All clean! Try a new mix."); lastReplayAt = t
     }
 }
 
@@ -252,6 +294,7 @@ final class PhonicsExpressScene: PlaygroundScene {
     private var picture = SKSpriteNode()
     private var cars: [PlayTarget] = []
     private var carRects: [CGRect] = []
+    private var lastReplayAt: TimeInterval = -9
 
     override func setUp() {
         backdrop("phonics_bg", top: UIColor(red: 0.85, green: 0.94, blue: 1, alpha: 1), bottom: UIColor(red: 0.9, green: 0.97, blue: 0.88, alpha: 1))
@@ -299,23 +342,39 @@ final class PhonicsExpressScene: PlaygroundScene {
             let o = PlayObject(word: String(ch), texture: BlockArt.block(String(ch), color: BlockArt.pastel[k % 5]), behaviour: .toy, size: sz, tags: ["letter"])
             playground.add(o, at: CGPoint(x: (CGFloat(k) - 2) * sz * 1.15, y: -size.height * 0.28))
         }
-        run(.wait(forDuration: 0.4)) { Phonics.shared.say("Let's spell \(w)!") }
+        run(.wait(forDuration: 0.4)) { [weak self] in
+            guard let self else { return }
+            Phonics.shared.say("Let's spell \(w)!"); self.lastReplayAt = self.t
+        }
     }
 
-    override func playgroundTapped(_ o: PlayObject) { if let c = o.word.first { Phonics.shared.sound(c) } }
+    override func playgroundTapped(_ o: PlayObject) { if let c = o.word.first { Phonics.shared.sound(c); lastReplayAt = t } }
+
+    private var currentWord: String { words[wordIndex % words.count].0 }
+    private var canReplayPrompt: Bool { !cars.isEmpty && !train.hasActions() && !cars.allSatisfy({ $0.isFull }) }
+    private func replayPrompt() {
+        guard canReplayPrompt, t - lastReplayAt >= 0.8 else { return }
+        lastReplayAt = t
+        if LearningNarration.enabled { LearningNarrator.shared.say(currentWord) } else { Phonics.shared.say(currentWord) }
+    }
+    override var accessibilitySummary: String { "Phonics Express. Spell \(currentWord)." }
+    override var accessibilityActionNames: [String] { canReplayPrompt ? ["Hear it again"] : [] }
+    override func performAccessibilityAction(_ name: String) {
+        if name == "Hear it again" { replayPrompt() }
+    }
 
     override func handleTap(at p: CGPoint) -> Bool {
         let lp = train.convert(p, from: self)
         if let i = carRects.firstIndex(where: { $0.contains(lp) }), let o = cars[i].contents.first, let c = o.word.first {
-            Phonics.shared.sound(c); o.run(.sequence([.scale(to: 1.2, duration: 0.1), .scale(to: 1, duration: 0.1)])); return true
+            Phonics.shared.sound(c); lastReplayAt = t; o.run(.sequence([.scale(to: 1.2, duration: 0.1), .scale(to: 1, duration: 0.1)])); return true
         }
-        if picture.contains(lp) { Phonics.shared.say(words[wordIndex % words.count].0); return true }
+        if picture.contains(lp) { replayPrompt(); return true }
         return false
     }
 
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
         guard let c = o.word.first else { return }
-        Phonics.shared.sound(c)
+        Phonics.shared.sound(c); lastReplayAt = t
         Sfx.click()
         let word = Array(words[wordIndex % words.count].0)
         let filled = cars.map { $0.contents.first?.word.first }
@@ -332,7 +391,7 @@ final class PhonicsExpressScene: PlaygroundScene {
     }
 
     private func celebrate(_ word: [Character]) {
-        Phonics.shared.blend(word, word: String(word))
+        Phonics.shared.blend(word, word: String(word)); lastReplayAt = t
         Sfx.tada()
         Burst.emit(.stars, at: CGPoint(x: 0, y: size.height * 0.15), in: self, count: 24)
         run(.wait(forDuration: 2.2)) { [weak self] in
@@ -367,6 +426,7 @@ final class ShapeFactoryScene: PlaygroundScene {
     private var slotNodes: [SKSpriteNode] = []
     private var slots: [PlayTarget] = []
     private let blueprint = SKNode()
+    private var lastReplayAt: TimeInterval = -9
 
     override func setUp() {
         backdrop("factory_bg", top: UIColor(red: 0.86, green: 0.93, blue: 1, alpha: 1), bottom: UIColor(red: 0.95, green: 0.96, blue: 0.98, alpha: 1))
@@ -407,11 +467,31 @@ final class ShapeFactoryScene: PlaygroundScene {
                 self.playground.add(piece, at: CGPoint(x: -self.size.width * 0.38 + CGFloat(i) * self.size.width * 0.19, y: -self.size.height * 0.3))
             }
         }
-        Phonics.shared.say("Let's build a \(b.name)!")
+        Phonics.shared.say("Let's build a \(b.name)!"); lastReplayAt = t
+    }
+
+    private var buildPrompt: String { "Let's build a \(builds[buildIndex % builds.count].name)!" }
+    private var canReplayPrompt: Bool { !slots.isEmpty && !slots.allSatisfy({ $0.isFull }) }
+    private func replayPrompt() {
+        guard canReplayPrompt, t - lastReplayAt >= 0.8 else { return }
+        lastReplayAt = t
+        if LearningNarration.enabled { LearningNarrator.shared.say(buildPrompt) } else { Phonics.shared.say(buildPrompt) }
+    }
+    override func handleTap(at p: CGPoint) -> Bool {
+        guard canReplayPrompt, blueprint.calculateAccumulatedFrame().contains(p) else { return false }
+        let local = playground.convert(p, from: self)
+        // Let normal draggable pieces keep their touches, even on the blueprint.
+        guard !playground.objects.contains(where: { $0.contains(local) }) else { return false }
+        replayPrompt(); return true
+    }
+    override var accessibilitySummary: String { "Shape Factory. " + buildPrompt }
+    override var accessibilityActionNames: [String] { canReplayPrompt ? ["Hear it again"] : [] }
+    override func performAccessibilityAction(_ name: String) {
+        if name == "Hear it again" { replayPrompt() }
     }
 
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
-        Phonics.shared.say(o.word + "!")
+        Phonics.shared.say(o.word + "!"); lastReplayAt = t
         Sfx.click(); Burst.emit(.sparkles, at: o.position, in: playground, count: 8)
         o.physicsBody = nil
         if slots.allSatisfy({ $0.isFull }) { comeAlive() }
@@ -429,6 +509,7 @@ final class ShapeFactoryScene: PlaygroundScene {
             case "rocket": Phonics.shared.say("Three, two, one, blast off!"); Sfx.whoosh(); move = .moveBy(x: 0, y: self.size.height * 1.2, duration: 1.6)
             default: Phonics.shared.say("A house! Hello, little house!"); Sfx.chime(); move = .sequence([.scale(to: 1.08, duration: 0.3), .scale(to: 1, duration: 0.3)])
             }
+            self.lastReplayAt = self.t
             move.timingMode = .easeIn
             for p in parts { p.run(move) }
             for n in self.slotNodes { n.run(move) }
@@ -465,11 +546,19 @@ final class WritingGardenScene: PlaygroundScene {
     private var traceTouch: UITouch?
     private var lastBloom = CGPoint(x: 9999, y: 9999)
     private let garden = SKNode()
+    private let replayBadge = SKShapeNode(circleOfRadius: 32)
+    private var lastReplayAt: TimeInterval = -9
 
     override func setUp() {
         backdrop("garden_bg", top: UIColor(red: 0.86, green: 0.95, blue: 1, alpha: 1), bottom: UIColor(red: 0.82, green: 0.95, blue: 0.82, alpha: 1))
         garden.zPosition = 5
         addChild(garden)
+        replayBadge.fillColor = .white; replayBadge.strokeColor = ink; replayBadge.lineWidth = 4
+        replayBadge.position = CGPoint(x: -size.width / 2 + SafeArea.leading + 48, y: -size.height / 2 + SafeArea.bottom + 48)
+        replayBadge.zPosition = 60; replayBadge.name = "Hear it again"
+        let speaker = SKSpriteNode(texture: FXTexture.symbol("speaker.wave.2.fill"))
+        speaker.size = CGSize(width: 34, height: 34); speaker.color = ink; speaker.colorBlendFactor = 1
+        replayBadge.addChild(speaker); addChild(replayBadge)
     }
     override func afterSetUp() { showLetter() }
 
@@ -491,13 +580,30 @@ final class WritingGardenScene: PlaygroundScene {
         let box = glyph.boundingBoxOfPath
         var y = box.minY
         while y < box.maxY { var x = box.minX; while x < box.maxX { if glyph.contains(CGPoint(x: x, y: y)) { samples.append(CGPoint(x: x, y: y)) }; x += 22 }; y += 22 }
-        Phonics.shared.letterWord(ch, word: "Trace the letter \(ch)!")
+        Phonics.shared.letterWord(ch, word: "Trace the letter \(ch)!"); lastReplayAt = t
+    }
+
+    private func replayPrompt() {
+        guard traceTouch == nil, !samples.isEmpty, t - lastReplayAt >= 0.8 else { return }
+        lastReplayAt = t
+        let ch = letters[index % letters.count]
+        let instruction = "Trace the letter \(ch)!"
+        if LearningNarration.enabled { LearningNarrator.shared.replayLetterInstruction(ch, instruction: instruction) }
+        else { Phonics.shared.letterWord(ch, word: instruction) }
+    }
+    override var accessibilitySummary: String { "Writing Garden. Trace the letter \(letters[index % letters.count])." }
+    override var accessibilityActionNames: [String] { samples.isEmpty ? [] : ["Hear it again"] }
+    override func performAccessibilityAction(_ name: String) {
+        if name == "Hear it again" { replayPrompt() }
     }
 
     override func handleTap(at p: CGPoint) -> Bool { false }
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
-        if traceTouch == nil, let t0 = touches.first { traceTouch = t0; grow(at: t0.location(in: self)) }
+        guard traceTouch == nil, let t0 = touches.first else { return }
+        let p = t0.location(in: self)
+        if replayBadge.contains(p) { replayPrompt(); return }
+        traceTouch = t0; grow(at: p)
     }
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
         guard let tt = traceTouch, touches.contains(tt) else { return }
@@ -525,7 +631,7 @@ final class WritingGardenScene: PlaygroundScene {
         traceTouch = nil
         let ch = letters[index % letters.count]
         Sfx.tada()
-        Phonics.shared.letterWord(ch, word: "Beautiful!")
+        Phonics.shared.letterWord(ch, word: "Beautiful!"); lastReplayAt = t
         glyphNode.run(.sequence([.scale(to: 1.08, duration: 0.2), .scale(to: 1, duration: 0.2)]))
         for _ in 0..<5 {
             let b = SKSpriteNode(texture: FXTexture.cartoon("🦋", size: 120)); b.size = CGSize(width: 54, height: 54)

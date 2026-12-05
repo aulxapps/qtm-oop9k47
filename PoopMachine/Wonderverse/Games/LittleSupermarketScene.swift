@@ -159,9 +159,22 @@ final class LittleSupermarketScene: PlaygroundScene {
         }
     }
 
+    private func replayPrompt() {
+        guard t - lastLine >= 0.8 else { return }
+        let line: String
+        switch game.stage {
+        case .choose: line = "Let's go shopping! Pick a list."
+        case .shop: line = "We still need " + game.stillNeeded.joined(separator: ", ") + "."
+        case .till: line = "That's everything. Tap the till!"
+        case .scanning: return
+        }
+        if LearningNarration.enabled { LearningNarrator.shared.say(line); lastLine = t } else { say(line) }
+    }
+
     override func handleTap(at p: CGPoint) -> Bool {
         if !listsButton.isHidden, hypot(p.x - listsButton.position.x, p.y - listsButton.position.y) < 44 { Sfx.whoosh(); game.startAgain(); enter(); return true }
         if !action.isHidden, hypot(p.x - action.position.x, p.y - action.position.y) < SupermarketLayout.actionRadius + 6 { startTill(); return true }
+        if !strip.isHidden, L.strip.contains(p), game.stage != .scanning { replayPrompt(); return true }
         switch game.stage {
         case .choose:
             if let i = L.cardIndex(at: p), game.choose(i) {
@@ -212,9 +225,13 @@ final class LittleSupermarketScene: PlaygroundScene {
         case .scanning: return "Panda is scanning the shopping."
         }
     }
-    override var accessibilityActionNames: [String] { ["Do the next step", "Choose another list"] }
+    override var accessibilityActionNames: [String] {
+        game.stage == .scanning ? ["Do the next step", "Choose another list"] : ["Hear it again", "Do the next step", "Choose another list"]
+    }
     override func performAccessibilityAction(_ name: String) {
-        guard name == "Do the next step" else { game.startAgain(); enter(); return }
+        if name == "Hear it again" { replayPrompt(); return }
+        if name == "Choose another list" { game.startAgain(); enter(); return }
+        guard name == "Do the next step" else { return }
         switch game.stage {
         case .choose: if game.choose(0) { enter(); say("We need " + SupermarketGame.lists[0].items.joined(separator: ", ") + ".") }
         case .shop:
