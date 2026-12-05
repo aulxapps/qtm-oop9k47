@@ -1717,3 +1717,36 @@
 
 **monster_spring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 113,738 bytes, sha256 `fcb47a924c17bf5c5d3bf90dc8cfbff2434d125603f2c78dc5b1d8eff818e7ea`
 - ✅ `monster_spring` → Art/Sprites/monster_spring.png 455×761 RGBA (subject fills 89% of its box)
+
+**farm_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 51,170 bytes, sha256 `a2284fa11320744991f014374bcc41696a46abea72013bbc7a1cc8053fc0a2f7`
+- ✅ `farm_bg` → Art/Scenes/farm_bg.jpg 1024×1536
+
+**farm_field.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 80,324 bytes, sha256 `d0c851e3ee4d8b5cbbcd4c5cd53778b8867877127da41b582b7bf70d487c7774`
+- ✅ `farm_field` → Art/Sprites/farm_field.png 855×721 RGBA (subject fills 85% of its box)
+
+**farm_milking.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,008 bytes, sha256 `9591f32857c2a94106a607a3d8aebbce09299b4097fcd7c9725b0fe9da96847b`
+- ✅ `farm_milking` → Art/Sprites/farm_milking.png 595×831 RGBA (subject fills 69% of its box)
+
+**farm_hand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 131,159 bytes, sha256 `bb0720dcd3ad12753c7b3cb4466d882ea87ca4dc253c5a65e24c130a4ea6f818`
+- ✅ `farm_hand` → Art/Sprites/farm_hand.png 705×804 RGBA (subject fills 58% of its box)
+
+**farm_nest.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,479 bytes, sha256 `a85cff25ba1fcd1658e5f96eb8107746e64084e9e50ce1f96af1bc6b233bbc91`
+- ✅ `farm_nest` → Art/Sprites/farm_nest.png 815×581 RGBA (subject fills 62% of its box)
+
+**farm_can.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,245 bytes, sha256 `68d67bf4108d01eca17f8b2113cbb8d0dca7186713c27f11411787f91571c2ce`
+- ✅ `farm_can` → Art/Sprites/farm_can.png 761×731 RGBA (subject fills 56% of its box)
+
+**farm_sun.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 136,293 bytes, sha256 `8e5f0646c5c00fac67a267f41c0e9137f5269d32cc00d1c1ba281ed5a31fe4d9`
+- ✅ `farm_sun` → Art/Sprites/farm_sun.png 803×803 RGBA (subject fills 67% of its box)
+
+**obj_hay.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,287 bytes, sha256 `493591093f47053d2bbd910b9c4cc3050142262fbb02f9cee498c2b3c1f606ee`
+- ✅ `obj_hay` → Art/Objects/obj_hay.png 775×611 RGBA (subject fills 89% of its box)
+
+**obj_basket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,159 bytes, sha256 `871741f43c6c7938b92c500003affd2a82ad2b897af1cd4d82b08926c31d101f`
+- ✅ `obj_basket` → Art/Objects/obj_basket.png 815×781 RGBA (subject fills 60% of its box)
+
+**obj_seeds.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,688 bytes, sha256 `dc60bdb7849441537456d9cbeebc8578df7d986ee8fa9c80b0de781fca456909`
+- ✅ `obj_seeds` → Art/Objects/obj_seeds.png 535×781 RGBA (subject fills 96% of its box)
+
+**farm_field.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,264 bytes, sha256 `a8c4670145f2c95e666316421200cd9750621203cb9e744f4461faecfd71412e`
+- ✅ `farm_field` → Art/Sprites/farm_field.png 855×721 RGBA (subject fills 90% of its box)

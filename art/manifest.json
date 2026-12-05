@@ -3124,7 +3124,8 @@
     "obj_bear",
     "obj_mouse",
     "obj_fox",
-    "obj_owl"
+    "obj_owl",
+    "obj_hay"
    ]
   },
   "livingStorybooks": {
@@ -6466,7 +6467,17 @@
     "obj_corn",
     "farm_cow",
     "farm_hens",
-    "cover_happyFarm"
+    "cover_happyFarm",
+    "farm_bg",
+    "farm_field",
+    "farm_milking",
+    "farm_hand",
+    "farm_nest",
+    "farm_can",
+    "farm_sun",
+    "obj_hay",
+    "obj_basket",
+    "obj_seeds"
    ]
   },
   "musicalWaterPark": {

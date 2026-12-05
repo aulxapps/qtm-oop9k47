@@ -1,0 +1,87 @@
+{
+ "batch": "batch36",
+ "script": "scripts/compose_art_batch36.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "farm_bg": {
+   "game": "happyFarm",
+   "source_sha256": "a2284fa11320744991f014374bcc41696a46abea72013bbc7a1cc8053fc0a2f7",
+   "bundled": "PoopMachine/Art/Scenes/farm_bg.jpg",
+   "bundled_sha256": "310a399c089b1a6909f5b5939d7d43730be55766a05c057a402b998d549daf0d",
+   "bundled_bytes": 32204,
+   "made_from": "drawn entirely in the script (sky, soft coral barn, fence and rolling fields in the top third, plain grassy floor, plain strip)"
+  },
+  "farm_field": {
+   "game": "happyFarm",
+   "source_sha256": "a8c4670145f2c95e666316421200cd9750621203cb9e744f4461faecfd71412e",
+   "bundled": "PoopMachine/Art/Sprites/farm_field.png",
+   "bundled_sha256": "010e6343bc09112b9eba0ce3078fed51899b7e01802665266ea189ce85da4243",
+   "bundled_bytes": 76705,
+   "made_from": "drawn entirely in the script"
+  },
+  "farm_milking": {
+   "game": "happyFarm",
+   "source_sha256": "9591f32857c2a94106a607a3d8aebbce09299b4097fcd7c9725b0fe9da96847b",
+   "bundled": "PoopMachine/Art/Sprites/farm_milking.png",
+   "bundled_sha256": "58ea0f0488608ce6776d732932602c8110119dfba6eb9f3cb0e36e5879df4b0d",
+   "bundled_bytes": 64825,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "farm_hand": {
+   "game": "happyFarm",
+   "source_sha256": "bb0720dcd3ad12753c7b3cb4466d882ea87ca4dc253c5a65e24c130a4ea6f818",
+   "bundled": "PoopMachine/Art/Sprites/farm_hand.png",
+   "bundled_sha256": "afff6369bab63bc3dfd0a0701626194bc47a18cd3222908f123d64b0b64e2cfe",
+   "bundled_bytes": 145726,
+   "made_from": "drawn entirely in the script (the open-hand drawing of batch 20, tilted) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "farm_nest": {
+   "game": "happyFarm",
+   "source_sha256": "a85cff25ba1fcd1658e5f96eb8107746e64084e9e50ce1f96af1bc6b233bbc91",
+   "bundled": "PoopMachine/Art/Sprites/farm_nest.png",
+   "bundled_sha256": "e6ae4ef81fa5a32d274f00a280d80dc3a49ddcde2384bdcdda12d3db6fc16c25",
+   "bundled_bytes": 59514,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "farm_can": {
+   "game": "happyFarm",
+   "source_sha256": "68d67bf4108d01eca17f8b2113cbb8d0dca7186713c27f11411787f91571c2ce",
+   "bundled": "PoopMachine/Art/Sprites/farm_can.png",
+   "bundled_sha256": "576c02f1323379cdd5870e86a87fbdbf8ef3a7f5ec691f809bdef4f3ed02d2f7",
+   "bundled_bytes": 93750,
+   "made_from": "drawn entirely in the script (reuses the watering-can drawing of batch 27) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "farm_sun": {
+   "game": "happyFarm",
+   "source_sha256": "8e5f0646c5c00fac67a267f41c0e9137f5269d32cc00d1c1ba281ed5a31fe4d9",
+   "bundled": "PoopMachine/Art/Sprites/farm_sun.png",
+   "bundled_sha256": "79ea96c495e67b065cd57858c7dfcdbf7a2575d1f25b043031519c5154042f9c",
+   "bundled_bytes": 148616,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_hay": {
+   "game": "happyFarm",
+   "source_sha256": "493591093f47053d2bbd910b9c4cc3050142262fbb02f9cee498c2b3c1f606ee",
+   "bundled": "PoopMachine/Art/Objects/obj_hay.png",
+   "bundled_sha256": "5ab21a59f3063a29fb501c8b9e0f048eb315403120a91be61f1ce8619add3050",
+   "bundled_bytes": 44622,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_basket": {
+   "game": "happyFarm",
+   "source_sha256": "871741f43c6c7938b92c500003affd2a82ad2b897af1cd4d82b08926c31d101f",
+   "bundled": "PoopMachine/Art/Objects/obj_basket.png",
+   "bundled_sha256": "0cb7ea41a7e0a99610d279f7d47dd2344074c2248bbb92e8e0fa9c51b4c39086",
+   "bundled_bytes": 80745,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_seeds": {
+   "game": "happyFarm",
+   "source_sha256": "dc60bdb7849441537456d9cbeebc8578df7d986ee8fa9c80b0de781fca456909",
+   "bundled": "PoopMachine/Art/Objects/obj_seeds.png",
+   "bundled_sha256": "cf18d6f620114e0af0c363b82028e66d27c20fc1ca65b660c816fdc5be295094",
+   "bundled_bytes": 60559,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}
