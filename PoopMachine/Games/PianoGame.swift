@@ -3,6 +3,9 @@ import SwiftUI
 /// Giant xylophone bars stacked full-width (low notes at the bottom). Every finger plays its own
 /// note; sliding a finger up or down glides across the bars. One bar may be a silly "toot" key.
 final class PianoGame: MiniGame {
+    // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
+    private var notesSinceLine = 0
+    private var lastNoteAt = -100.0
     private struct Key {
         var rect: CGRect
         var midi: Int
@@ -56,6 +59,7 @@ final class PianoGame: MiniGame {
         guard keys.indices.contains(i) else { return }
         keys[i].pressedAt = time
         let k = keys[i]
+        notesSinceLine += 1; lastNoteAt = time
         if k.silly {
             play(.toot(i + config.variant), minInterval: 0.08)
         } else {
@@ -89,6 +93,7 @@ final class PianoGame: MiniGame {
     override func touchCancelled(id: Int) { touchKey[id] = nil }
 
     override func update(_ dt: Double) {
+        if notesSinceLine >= 16, time - lastNoteAt > 4 { notesSinceLine = 0; RouteAudio.shared.react() }   // a tune finished: praise it, never over the notes
         flyers.removeAll { time - $0.born > 1.6 }
         waves.removeAll { time - $0.at > 1.2 }
     }

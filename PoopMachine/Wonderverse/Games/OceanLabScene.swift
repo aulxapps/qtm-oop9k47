@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `oceanLab` · Ocean Discovery Laboratory. Table in Logic/OceanLabGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Drop a thing in the water tank: will it float or sink?
 final class OceanLabScene: QuizGameScene {
+    override var routeSound: RouteSound { .splash }   // oceanLab: its own sound for its main action
     override var table: [QuizRound] { OceanLabGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

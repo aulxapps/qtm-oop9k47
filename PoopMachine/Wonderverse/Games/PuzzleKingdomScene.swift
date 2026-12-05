@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `puzzleKingdom` · Puzzle Kingdom. Table in Logic/PuzzleGame.swift; rounds, pacing, layout, hint, progress
 /// and VoiceOver come from QuizGameScene. One quarter of a picture is missing: tap the piece that fits.
 final class PuzzleKingdomScene: QuizGameScene {
+    override var routeSound: RouteSound { .click }   // puzzleKingdom: its own sound for its main action
     private var gap = CGPoint.zero, quarterSize = CGSize.zero
     private static let quarterNames = ["top left", "top right", "bottom left", "bottom right"]
 

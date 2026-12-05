@@ -413,6 +413,8 @@ final class Playground: SKNode {
 
 /// Base scene for games built on a Playground filling the screen (minus a top/bottom band).
 class PlaygroundScene: WonderScene, PlaygroundDelegate {
+    /// This game's own signature sound for its main action (see RouteSound); the choice and steps kits play it.
+    var routeSound: RouteSound { .none }
     var playground: Playground!
     var built = false
     private var owned: [UITouch: Bool] = [:]

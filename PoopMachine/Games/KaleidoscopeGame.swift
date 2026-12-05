@@ -4,6 +4,8 @@ import SwiftUI
 /// into a glowing, slowly spinning snowflake, with notes that rise toward the middle.
 /// Taps bloom into flowers with a character in the middle. Everything gently fades.
 final class KaleidoscopeGame: MiniGame {
+    // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
+    private var drawingsSinceLine = 0
     private struct Seg { var a: CGPoint; var b: CGPoint; var hue: Double; var born: Double }
     private struct Bloom { var p: CGPoint; var hue: Double; var emoji: String; var born: Double }
     private struct Pen { var last: CGPoint; var hue: Double; var sinceNote: CGFloat }
@@ -81,7 +83,11 @@ final class KaleidoscopeGame: MiniGame {
         pens[id] = pen
     }
 
-    override func touchEnded(id: Int, at p: CGPoint) { pens[id] = nil }
+    override func touchEnded(id: Int, at p: CGPoint) {
+        if pens[id] != nil { drawingsSinceLine += 1 }
+        pens[id] = nil
+        if drawingsSinceLine >= 10 { drawingsSinceLine = 0; RouteAudio.shared.react() }
+    }
     override func touchCancelled(id: Int) { pens[id] = nil }
 
     override func update(_ dt: Double) {

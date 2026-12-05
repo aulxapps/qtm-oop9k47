@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `memoryMansion` · Memory Mansion. Table in Logic/MemoryGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. A picture shows for a moment, then a door closes over it: what was behind the door?
 final class MemoryMansionScene: QuizGameScene {
+    override var routeSound: RouteSound { .sparkle }   // memoryMansion: its own sound for its main action
     override var table: [QuizRound] { MemoryGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

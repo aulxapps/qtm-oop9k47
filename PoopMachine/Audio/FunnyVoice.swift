@@ -32,9 +32,13 @@ final class FunnyVoice {
 
     private var teachingUntil: CFTimeInterval = 0
 
+    /// Stops anything mid-sentence (leaving, pausing or backgrounding a game).
+    func stop() { synth.stopSpeaking(at: .immediate) }
+
     private func speak(_ text: String, pitch: Float, rate: Float) {
         guard !Self.suppressed else { return }
         lastSpoke = CACurrentMediaTime()
+        RouteAudio.noteSpeech()
         if synth.isSpeaking { synth.stopSpeaking(at: .immediate) }
         let u = AVSpeechUtterance(string: text)
         u.voice = voice

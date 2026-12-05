@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `shadowTheatre` · Shadow Theatre. Table in Logic/ShadowGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. A shadow appears on the little stage: whose shadow is it?
 final class ShadowTheatreScene: QuizGameScene {
+    override var routeSound: RouteSound { .whoosh }   // shadowTheatre: its own sound for its main action
     override var table: [QuizRound] { ShadowGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

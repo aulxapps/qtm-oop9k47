@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `recyclingCentre` · Little Recycling Centre. Table in Logic/RecyclingGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Each thing goes in the right bin: paper, bottles and cans, or food.
 final class RecyclingCentreScene: QuizGameScene {
+    override var routeSound: RouteSound { .click }   // recyclingCentre: its own sound for its main action
     override var table: [QuizRound] { RecyclingGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

@@ -4,6 +4,7 @@ import UIKit
 /// FUN · `happyFarm` · Happy Little Farm. Plans in Logic/FarmGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Feed and milk the cow, collect the eggs and grow carrots.
 final class HappyFarmScene: StepsGameScene {
+    override var routeSound: RouteSound { .squeak }   // happyFarm: its own sound for its main action
     override var plans: [[MakeStep]] { FarmGame.plans }
     override var standIns: [String: String] { FarmGame.standIns }
     override var tripsKey: String { "happyFarm.rounds" }

@@ -5,6 +5,7 @@ import UIKit
 /// progress and VoiceOver come from ChoiceGameScene. Panda asks; a row of circles shows which size is wanted, so the
 /// question can be read without sound.
 final class BigSmallWorldScene: ChoiceGameScene {
+    override var routeSound: RouteSound { .boing }   // bigSmallWorld: its own sound for its main action
     private var game = BigSmallGame()
     private var s: BigSmallGame.Scene { game.scene }
 

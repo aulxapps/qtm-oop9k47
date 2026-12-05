@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `aroundTheWorld` · Around the World. Table in Logic/WorldGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Visit a place and find the animal that lives there.
 final class AroundTheWorldScene: QuizGameScene {
+    override var routeSound: RouteSound { .whoosh }   // aroundTheWorld: its own sound for its main action
     override var table: [QuizRound] { WorldGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

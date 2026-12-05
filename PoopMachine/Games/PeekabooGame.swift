@@ -76,6 +76,7 @@ final class PeekabooGame: MiniGame {
         if !cells.isEmpty, cells.allSatisfy({ $0.openedAt != nil }), time - celebratedAt > 4 {
             celebratedAt = time
             play(.tada)
+            RouteAudio.shared.react()                            // everyone found
             for c in cells { confetti(at: CGPoint(x: c.rect.midX, y: c.rect.midY), count: 18) }
             Haptics.success()
         }

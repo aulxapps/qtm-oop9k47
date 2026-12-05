@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `buildARobot` · Build a Robot. Plans in Logic/BuildARobotGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Follow the plan: bring the parts, tighten the bolts, switch the robot on.
 final class BuildARobotScene: StepsGameScene {
+    override var routeSound: RouteSound { .click }   // buildARobot: its own sound for its main action
     override var plans: [[MakeStep]] { BuildARobotGame.plans }
     override var standIns: [String: String] { BuildARobotGame.standIns }
     override var tripsKey: String { "buildARobot.rounds" }

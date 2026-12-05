@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `healthyHabits` · Happy Healthy Habits. Plans in Logic/HealthyHabitsGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Brush teeth, wash hands and eat a healthy snack.
 final class HealthyHabitsScene: StepsGameScene {
+    override var routeSound: RouteSound { .sparkle }   // healthyHabits: its own sound for its main action
     override var plans: [[MakeStep]] { HealthyHabitsGame.plans }
     override var standIns: [String: String] { HealthyHabitsGame.standIns }
     override var tripsKey: String { "healthyHabits.rounds" }

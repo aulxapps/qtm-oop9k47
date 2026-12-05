@@ -20,6 +20,7 @@ final class Phonics {
     ]
 
     private func utterance(_ text: String, ipa: String? = nil, rate: Float = 0.42, pitch: Float = 1.12) -> AVSpeechUtterance {
+        RouteAudio.noteSpeech()                                   // every Phonics line passes here: tells RouteAudio a game spoke
         let u: AVSpeechUtterance
         if let ipa {
             let s = NSAttributedString(string: text, attributes: [NSAttributedString.Key(AVSpeechSynthesisIPANotationAttribute): ipa])

@@ -4,6 +4,7 @@ import UIKit
 /// FUN · `toyWorkshop` · Interactive Toy Workshop. Plans in Logic/ToyWorkshopGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Make a toy car, a toy boat and a teddy bear, then wrap them up.
 final class ToyWorkshopScene: StepsGameScene {
+    override var routeSound: RouteSound { .click }   // toyWorkshop: its own sound for its main action
     override var plans: [[MakeStep]] { ToyWorkshopGame.plans }
     override var standIns: [String: String] { ToyWorkshopGame.standIns }
     override var tripsKey: String { "toyWorkshop.rounds" }

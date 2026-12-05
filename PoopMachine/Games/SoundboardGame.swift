@@ -4,6 +4,9 @@ import SwiftUI
 /// squashes, leaps, and makes its sound (moo, quack, toot, honk...). When they bump each other they
 /// sing a note. Fling them with a drag. Every finger works independently.
 final class SoundboardGame: MiniGame {
+    // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
+    private var padsSinceLine = 0
+    private var lastPadAt = -100.0
     private struct Pad {
         var center: CGPoint
         var v: CGVector
@@ -59,6 +62,7 @@ final class SoundboardGame: MiniGame {
         pads[i].held = (p, time)
         let pad = pads[i]
         play(pad.sound, minInterval: 0.12)
+        padsSinceLine += 1; lastPadAt = time
         ring(at: pad.center, color: palette.swatch(pad.swatch).lighter(0.3), size: pad.radius)
         sparkles(at: pad.center, count: 10, color: .white, spread: 260)
         Haptics.tap()
@@ -87,6 +91,7 @@ final class SoundboardGame: MiniGame {
     }
 
     override func update(_ dt: Double) {
+        if padsSinceLine >= 20, time - lastPadAt > 3 { padsSinceLine = 0; RouteAudio.shared.react() }   // after a silly song, once it's quiet
         let fdt = CGFloat(dt)
         let top = playRect.minY, bottom = height - 40
         for i in pads.indices where pads[i].heldBy == nil {

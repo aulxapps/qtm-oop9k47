@@ -110,6 +110,7 @@ final class BalloonGame: MiniGame {
             floatEmoji(face, at: pos, size: maxR, rise: 220)
             play(.pop(4))
             play(.giggle(config.variant))
+            RouteAudio.shared.react()                            // the big pop
             Haptics.thump()
             targetRadius = 0
             radius = 0

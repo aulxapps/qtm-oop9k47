@@ -4,6 +4,8 @@ import SwiftUI
 /// (big jellies sing low, small ones high), tap to make it jump, grab to carry it, fling it to bounce
 /// off the walls and squish into its friends. Their eyes follow your finger.
 final class JellyGame: MiniGame {
+    // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
+    private var pokesSinceLine = 0
     private static let n = 28
 
     private struct Blob {
@@ -85,6 +87,8 @@ final class JellyGame: MiniGame {
     override func touchEnded(id: Int, at p: CGPoint) {
         guard let i = blobs.firstIndex(where: { $0.heldBy == id }) else { return }
         blobs[i].heldBy = nil
+        pokesSinceLine += 1
+        if pokesSinceLine >= 12 { pokesSinceLine = 0; RouteAudio.shared.react() }
         let moved = distance(p, blobs[i].touchStart.p)
         if moved < 20 {
             blobs[i].v = CGVector(dx: rng.cg(-160, 160), dy: -780)

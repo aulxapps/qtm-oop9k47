@@ -102,6 +102,7 @@ final class ShapeCatcherGame: MiniGame {
         if caught.count >= goal, celebratingSince == nil {
             celebratingSince = time
             play(.tada)
+            RouteAudio.shared.react()                            // every shape caught
             play(.giggle(config.variant))
             for k in 0..<5 { confetti(at: CGPoint(x: width * CGFloat(k + 1) / 6, y: playRect.minY + 40), count: 18, power: 1.1) }
             Haptics.success()

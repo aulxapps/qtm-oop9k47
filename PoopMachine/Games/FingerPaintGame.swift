@@ -4,6 +4,8 @@ import SwiftUI
 /// gentle chimes that rise in pitch toward the top. Brushes: rainbow, neon, sparkle, emoji stamps.
 /// Because painting is all dragging, card swipes only start from the edge strips (shown as chevrons).
 final class FingerPaintGame: MiniGame {
+    // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
+    private var strokesSinceLine = 0
     private struct Segment { var a: CGPoint; var b: CGPoint; var color: Color; var width: CGFloat; var born: Double }
     private struct Stamp { var p: CGPoint; var emoji: String; var born: Double; var rot: Double }
     private struct Stroke { var last: CGPoint; var hue: Double; var swatch: Int; var travelled: CGFloat = 0; var sinceStamp: CGFloat = 0 }
@@ -68,7 +70,11 @@ final class FingerPaintGame: MiniGame {
         strokes[id] = s
     }
 
-    override func touchEnded(id: Int, at p: CGPoint) { strokes[id] = nil }
+    override func touchEnded(id: Int, at p: CGPoint) {
+        if strokes[id] != nil { strokesSinceLine += 1 }
+        strokes[id] = nil
+        if strokesSinceLine >= 8 { strokesSinceLine = 0; RouteAudio.shared.react() }   // admire the picture between strokes
+    }
     override func touchCancelled(id: Int) { strokes[id] = nil }
 
     private var brushWidth: CGFloat { brush == 3 ? 10 : 22 }

@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `feelingsVillage` · Feelings Village. Table in Logic/FeelingsVillageGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Something happens to a villager: how do they feel?
 final class FeelingsVillageScene: QuizGameScene {
+    override var routeSound: RouteSound { .giggle }   // feelingsVillage: its own sound for its main action
     override var table: [QuizRound] { FeelingsVillageGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

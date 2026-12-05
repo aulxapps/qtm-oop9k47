@@ -1,0 +1,67 @@
+import XCTest
+@testable import PoopMachine
+
+/// Route-specific audio for every game: one invitation per route, rare reactions, no overlapping voices.
+final class RouteAudioTests: XCTestCase {
+    private var routeIDs: Set<String> {
+        Set(GameCatalog.all.compactMap { e -> String? in if case .prototype = e.kind { return nil }; return e.id })
+    }
+
+    func testEveryRouteHasItsOwnInvitation() {
+        XCTAssertEqual(routeIDs.count, 89)
+        XCTAssertEqual(Set(RouteAudio.lines.keys), routeIDs, "every catalogue route, and only those, has route audio lines")
+        let invites = RouteAudio.lines.values.map(\.invite)
+        XCTAssertEqual(Set(invites).count, invites.count, "no two games share an invitation")
+        for (id, l) in RouteAudio.lines {
+            XCTAssertFalse(l.invite.isEmpty, id)
+            XCTAssertLessThanOrEqual(l.invite.split(separator: " ").count, 10, "\(id): invitations stay short")
+        }
+    }
+
+    func testInvitationNeverOverlapsAGamesOwnLine() {
+        XCTAssertTrue(RouteAudio.shouldInvite(startsSinceEntry: 0, speaking: false, allowed: true, paused: false))
+        XCTAssertFalse(RouteAudio.shouldInvite(startsSinceEntry: 1, speaking: false, allowed: true, paused: false), "the game already spoke")
+        XCTAssertFalse(RouteAudio.shouldInvite(startsSinceEntry: 0, speaking: true, allowed: true, paused: false), "a voice is speaking")
+        XCTAssertFalse(RouteAudio.shouldInvite(startsSinceEntry: 0, speaking: false, allowed: false, paused: false), "Voice or Sound off")
+        XCTAssertFalse(RouteAudio.shouldInvite(startsSinceEntry: 0, speaking: false, allowed: true, paused: true), "paused or backgrounded")
+    }
+
+    func testReactionsAreRareAndNeverOverlap() {
+        let ok = { (now: TimeInterval, last: TimeInterval, count: Int, lastSpeech: TimeInterval, speaking: Bool) in
+            RouteAudio.shouldReact(now: now, lastReaction: last, count: count, lastSpeech: lastSpeech, speaking: speaking, allowed: true, paused: false)
+        }
+        XCTAssertTrue(ok(100, -1000, 0, 50, false))
+        XCTAssertFalse(ok(100, 100 - RouteAudio.reactionGap + 1, 1, 50, false), "too soon after the last reaction")
+        XCTAssertFalse(ok(100, -1000, RouteAudio.maxReactions, 50, false), "visit cap reached")
+        XCTAssertFalse(ok(100, -1000, 0, 99, false), "another line just started")
+        XCTAssertFalse(ok(100, -1000, 0, 50, true), "a voice is speaking")
+        XCTAssertFalse(RouteAudio.shouldReact(now: 100, lastReaction: -1000, count: 0, lastSpeech: 50, speaking: false, allowed: false, paused: false))
+        XCTAssertGreaterThanOrEqual(RouteAudio.reactionGap, 15)
+        XCTAssertLessThanOrEqual(RouteAudio.maxReactions, 4)
+    }
+
+    func testReplayIsGuarded() {
+        XCTAssertTrue(RouteAudio.shouldReplay(now: 10, lastReplay: 0, allowed: true, paused: false))
+        XCTAssertFalse(RouteAudio.shouldReplay(now: 10, lastReplay: 9.5, allowed: true, paused: false))
+        XCTAssertFalse(RouteAudio.shouldReplay(now: 10, lastReplay: 0, allowed: true, paused: true))
+    }
+
+    func testTheTenSoundOnlyGamesHaveReactions() {
+        for id in ["bubblePop", "piano", "soundboard", "fingerPaint", "balloon", "jelly", "peekaboo", "shapeCatcher", "spinningWheel", "kaleidoscope"] {
+            XCTAssertGreaterThanOrEqual(RouteAudio.lines[id]?.reactions.count ?? 0, 2, id)
+        }
+    }
+
+    func testSignatureSoundsCoverEveryCase() {
+        XCTAssertEqual(RouteSound.allCases.count, 12)
+        XCTAssertEqual(RouteSound.none.rawValue, "none")
+    }
+}
+
+extension RouteAudioTests {
+    func testAGameLineThatStartsLateCutsTheRouteLine() {
+        XCTAssertTrue(RouteAudio.handsOver(now: 10, ownLineUntil: 12, emitting: false), "the game's teaching wins")
+        XCTAssertFalse(RouteAudio.handsOver(now: 10, ownLineUntil: 12, emitting: true), "RouteAudio's own start is not a hand-over")
+        XCTAssertFalse(RouteAudio.handsOver(now: 13, ownLineUntil: 12, emitting: false), "nothing of ours is playing")
+    }
+}

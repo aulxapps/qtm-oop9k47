@@ -194,6 +194,7 @@ class ChoiceGameScene: PlaygroundScene {
             card(k)?.removeAllActions(); card(k)?.setScale(1)
             if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.12, duration: 0.14), .scale(to: 1, duration: 0.18)])) }
             Sfx.chime(79 + roundIndex * 2); Burst.emit(.sparkles, at: CL.choices[k], in: self, count: 10)
+            routeSound.play()                                       // the game's own sound with the shared chime
             if LearningNarration.enabled {
                 rightAnswers += 1
                 // now and then (every third right answer) a supportive line with the child's name, if a grown-up set one
@@ -293,6 +294,7 @@ class StepsGameScene: PlaygroundScene {
     /// Extra effect when something arrives on the stage or the button is pressed. By default a press makes the
     /// stage picture wobble (not under Reduce Motion).
     func reacted(to step: MakeStep, item: String?) {
+        if item == nil { routeSound.play() }                    // the game's own sound for each press of the big button
         guard item == nil, !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }
         main.run(.sequence([.rotate(toAngle: 0.07, duration: 0.09), .rotate(toAngle: -0.07, duration: 0.16), .rotate(toAngle: 0, duration: 0.09)]))
     }

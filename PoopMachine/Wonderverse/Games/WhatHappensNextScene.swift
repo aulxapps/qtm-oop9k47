@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `whatHappensNext` · What Happens Next?. Table in Logic/NextGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Look at the picture and choose what happens next.
 final class WhatHappensNextScene: QuizGameScene {
+    override var routeSound: RouteSound { .pop }   // whatHappensNext: its own sound for its main action
     override var table: [QuizRound] { NextGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

@@ -4,6 +4,7 @@ import UIKit
 /// FUN · `magicalBeach` · Magical Beach. Plans in Logic/BeachGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Build a sandcastle, sail the toys and dig up shells.
 final class MagicalBeachScene: StepsGameScene {
+    override var routeSound: RouteSound { .splash }   // magicalBeach: its own sound for its main action
     override var plans: [[MakeStep]] { BeachGame.plans }
     override var standIns: [String: String] { BeachGame.standIns }
     override var tripsKey: String { "magicalBeach.rounds" }

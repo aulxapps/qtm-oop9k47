@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `oppositesAdventure` · Opposites Adventure. Table in Logic/OppositesGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. See one thing and find its opposite.
 final class OppositesAdventureScene: QuizGameScene {
+    override var routeSound: RouteSound { .boing }   // oppositesAdventure: its own sound for its main action
     override var table: [QuizRound] { OppositesGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

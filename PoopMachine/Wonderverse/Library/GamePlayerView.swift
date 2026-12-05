@@ -26,9 +26,14 @@ struct GamePlayerView: View {
             }
         }
         .ignoresSafeArea()
-        .onAppear { FunnyVoice.shared.teach(entry.spokenName); OopsyMusic.shared.enter(entry.id) }   // music: developer preview only
-        .onDisappear { OopsyMusic.shared.leave(); LearningNarrator.shared.stop() }
-        .onChange(of: paused) { _, p in OopsyMusic.shared.setPaused(p) }
+        .onAppear {
+            FunnyVoice.shared.teach(entry.spokenName)          // the game's name, then (if the game stays quiet) its own invitation
+            RouteAudio.shared.enter(entry.id)
+            OopsyMusic.shared.enter(entry.id)                  // music: developer preview only
+        }
+        .onDisappear { RouteAudio.shared.leave(); OopsyMusic.shared.leave(); LearningNarrator.shared.stop() }
+        .onChange(of: paused) { _, p in RouteAudio.shared.setPaused(p); OopsyMusic.shared.setPaused(p) }   // pause, sheets and backgrounding
+        .accessibilityAction(named: "Hear what to do") { RouteAudio.shared.replay() }
     }
 }
 

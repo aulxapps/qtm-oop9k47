@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `seedToFlower` · From Seed to Flower. Table in Logic/SeedGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. How a plant grows: what comes next, and what does it need?
 final class SeedToFlowerScene: QuizGameScene {
+    override var routeSound: RouteSound { .pop }   // seedToFlower: its own sound for its main action
     override var table: [QuizRound] { SeedGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

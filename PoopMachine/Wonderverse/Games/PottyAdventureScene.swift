@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `pottyAdventure` · Potty Training Adventure. Plans in Logic/PottyGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. The potty routine, one calm step at a time: sit, try, wipe, flush, wash hands.
 final class PottyAdventureScene: StepsGameScene {
+    override var routeSound: RouteSound { .splash }   // pottyAdventure: its own sound for its main action
     override var plans: [[MakeStep]] { PottyGame.plans }
     override var standIns: [String: String] { PottyGame.standIns }
     override var tripsKey: String { "pottyAdventure.rounds" }

@@ -4,6 +4,7 @@ import UIKit
 /// LEARN · `wildlifeDiscovery` · Australian Wildlife Discovery. Table in Logic/WildlifeGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Meet an Australian animal and find where it lives.
 final class WildlifeDiscoveryScene: QuizGameScene {
+    override var routeSound: RouteSound { .squeak }   // wildlifeDiscovery: its own sound for its main action
     override var table: [QuizRound] { WildlifeGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

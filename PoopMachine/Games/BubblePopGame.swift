@@ -3,6 +3,8 @@ import SwiftUI
 /// Tap (or smear a finger across) floating bubbles to pop them with confetti.
 /// Variants: bubbles rise, drift & bounce, or gently sink like snow.
 final class BubblePopGame: MiniGame {
+    // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
+    private var popsSinceLine = 0
     private struct Bubble {
         var p: CGPoint
         var v: CGVector
@@ -93,6 +95,8 @@ final class BubblePopGame: MiniGame {
         let b = bubbles[i]
         confetti(at: b.p, count: 22, colors: [palette.color(b.swatch), palette.color(b.swatch + 2), .white])
         play(.pop(rng.int(0..<5)))
+        popsSinceLine += 1
+        if popsSinceLine >= 20 { popsSinceLine = 0; RouteAudio.shared.react() }   // now and then a cheer for lots of pops
         if let e = b.emoji {
             floatEmoji(e, at: b.p, size: b.r * 1.1)
             play(voice(for: e, salt: rng.int(0..<4)))

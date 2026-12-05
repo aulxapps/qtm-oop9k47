@@ -147,7 +147,7 @@ final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
             u.rate = l.0.split(separator: " ").count == 1 ? 0.34 : 0.42      // a word on its own ("Lion!") is said slowest
             u.postUtteranceDelay = 0.25
             if let cue = l.1 { cues[ObjectIdentifier(u)] = cue }
-            synth.speak(u)
+            RouteAudio.noteSpeech(); synth.speak(u)
         }
     }
     func say(_ line: String) { say([(line, nil)]) }
@@ -162,7 +162,7 @@ final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
         say([(LearningLines.teach(String(c), kind: .letter)[0], highlight)])
         if let ipa = Phonics.ipa[Character(c.lowercased())] {
             let s = NSAttributedString(string: String(c).lowercased(), attributes: [NSAttributedString.Key(AVSpeechSynthesisIPANotationAttribute): ipa])
-            let u = AVSpeechUtterance(attributedString: s); u.voice = voice; u.rate = 0.3; synth.speak(u)
+            let u = AVSpeechUtterance(attributedString: s); u.voice = voice; u.rate = 0.3; RouteAudio.noteSpeech(); synth.speak(u)
         }
     }
     /// Deliberate replay of a live letter instruction. Unlike replay(), this preserves the IPA sound,
@@ -172,7 +172,7 @@ final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
         teachLetter(c)
         let u = AVSpeechUtterance(string: instruction)
         u.voice = voice; u.pitchMultiplier = 1.05; u.rate = 0.42; u.postUtteranceDelay = 0.25
-        synth.speak(u)
+        RouteAudio.noteSpeech(); synth.speak(u)
     }
     /// Plays the last teaching again (the child can replay at any time).
     func replay() {

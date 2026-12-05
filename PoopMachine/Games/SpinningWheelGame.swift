@@ -125,6 +125,7 @@ final class SpinningWheelGame: MiniGame {
         let seg = segmentAtPointer()
         let emoji = items[seg % items.count]
         winner = (emoji, seg, time)
+        RouteAudio.shared.react()                                // the wheel has stopped
         play(voice(for: emoji, salt: seg))
         play(.sparkle)
         confetti(at: CGPoint(x: center.x, y: center.y - radius), count: 30)
