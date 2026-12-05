@@ -54,3 +54,24 @@ Validation of the logo and home background (measured, nothing changed):
 windows continue the garden without stretching or cropping the plate. Bundled hashes are in `provenance.json` and
 checked by `scripts/check_oopsy.py`. `plate_mockup.png` compares the owner's reference with the layout on a phone,
 iPad landscape and narrow Split View, and two door-opening frames.
+
+## Oopsy pose candidates (5 Dec 2026), pending, not bundled
+
+| File | Size | sha256 | Subject box (x0, y0, x1, y1) |
+|---|---|---|---|
+| `source/oopsy_peek.png` | 1200×1320 RGBA | `42f0b994dca440669f9897c240ab23a948e1777586e7976d7929f4fbe12777af` | 47, 39, 1152, 1237 |
+| `source/oopsy_peek_giggle.png` | 1200×1320 RGBA | `4177af7099764cd0dab1f5b1f93205df4090242dbd0e94ccbffd5258498ad6d6` | 61, 42, 1141, 1293 |
+| `source/oopsy_peek_sneeze.png` | 1200×1320 RGBA | `b12ca8c8009ff61aa346a607a35d5aeab0a38f520146f740749b982122ffc340` | 47, 40, 1112, 1238 |
+| `source/oopsy_peek_shoe.png` | 1200×1320 RGBA | `2882c00e7e03ca5d003fb02da0de1583910b878bc27b6c7950c10422afd71151` | 70, 78, 1112, 1276 |
+| `source/oopsy_peek_book.png` | 1200×1320 RGBA | `1394b74531e3fb18ca7e98678404aaed32c5f7d688b09b9a4a858144af5619bc` | 59, 41, 1137, 1223 |
+| `source/oopsy_peek_wave.png` | 1200×1320 RGBA | `a6d93c2cb93f0d0774a5ac35ff60469815d55039f52aa01efb1f489df71b43cf` | 47, 54, 1153, 1230 |
+
+Assessment:
+- **Not used over the plate.** An overlay on the plate's painted Oopsy is not seamless: the head angle differs, the
+  flat-cut paws cover the arch tops and do not match the painted hands. The plate stays exactly as supplied at rest.
+- **Baselines differ.** The poses share the canvas but not one baseline: the lowest opaque row ranges 1223-1293
+  (70 px), and head width varies a little. If they are later swapped in place (gameplay or animation), they should
+  share one bottom line and head size, like the Panda set.
+- **Palette notes for Deep.** The shoe in `oopsy_peek_shoe` is red, a colour the palette usually avoids.
+  `oopsy_peek_book` is a curious reading pose, not upside down: the "upside-down book" moment line stays unpaired
+  until a matching picture exists, or Deep chooses to use it as a reading moment.
