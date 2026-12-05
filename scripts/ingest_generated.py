@@ -41,7 +41,7 @@ if __name__ == '__main__':
     if bad:
         print('REFUSED, nothing changed:'); [print(' -', b) for b in bad]; sys.exit(1)
     # everything below is undone if a cut-out check fails afterwards: the picture is then rejected, not kept
-    made = [os.path.join(B, 'source', name + '.png'), os.path.join(B, name + '.png'), os.path.join(ROOT, 'art/incoming', name + '.png'), os.path.join(ROOT, 'PoopMachine/Art/Objects', name + '.png')]
+    made = [os.path.join(B, 'source', name + '.png'), os.path.join(B, name + '.png'), os.path.join(ROOT, 'art/incoming', name + '.png'), os.path.join(ROOT, 'PoopMachine/Art/Objects', name + '.png'), os.path.join(ROOT, 'PoopMachine/Art/Sprites', name + '.png')]   # objects or sprites, both undone on rejection
     assert not any(os.path.exists(m) for m in made), f'{name} already exists; remove the earlier candidate first'
     kept = {f: open(f, 'rb').read() for f in [os.path.join(ROOT, 'art/incoming/LOG.md'), os.path.join(ROOT, 'art/manifest.json')] + [os.path.join(B, x) for x in ('files.json', 'PROVENANCE.md', 'provenance.json', 'contact_sheet.png')]}
     shutil.copy(src, os.path.join(B, 'source', name + '.png')); fj = os.path.join(B, 'files.json'); files = json.load(open(fj)); files[name] = game; json.dump(files, open(fj, 'w'), indent=1)
@@ -56,5 +56,7 @@ if __name__ == '__main__':
         for m in made:
             if os.path.exists(m): os.remove(m)
         for f, data in kept.items(): open(f, 'wb').write(data)
+        left = [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine/Art')) for f in fs if os.path.splitext(f)[0] == name]
+        assert not left, f'rejected {name} is still bundled: {left}'   # a rejected picture must never stay in the app
         print(f'REJECTED {name}: a mandatory cut-out check failed, every change was undone'); sys.exit(1)
     print(f'accepted {name} as a pending candidate for {game}; now run: python3 scripts/check_logic.py && python3 art/tools/check_assets.py')

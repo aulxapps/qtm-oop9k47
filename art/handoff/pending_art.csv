@@ -79,6 +79,7 @@ missing,wildlife_platypus.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Ar
 missing,wildlife_possum.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A ringtail possum with big eyes.,wildlifeDiscovery-art.md
 missing,wildlife_wombat.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A round wombat, side view.",wildlifeDiscovery-art.md
 missing,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot with springy legs in a ready-to-dance pose, lavender.",robotWorkshop-art.md
+missing,workshop_squeaky.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A slightly dusty robot on one wheel, one wheel missing, coral.",robotWorkshop-art.md
 missing,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
@@ -1081,7 +1082,6 @@ candidate,world_savanna.png,1024×1024 on mint,no,sprite,aroundTheWorld,Art/Spri
 candidate,world_snow.png,1024×1024 on mint,no,sprite,aroundTheWorld,Art/Sprites,Place: icy shore with snow hills.,aroundTheWorld-art.md
 approved,obj_alligator.png,1024×1024 on mint,yes,sprite,alphabetVillage livingStorybooks patternRailway bigSmallWorld puzzleKingdom memoryMansion shadowTheatre aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 approved,obj_apple.png,"**Food**: drag, throw, bounces; dropped near the alligator's mouth, it gets eaten (and a new apple drops in)",yes,sprite,alphabetVillage first500Words livingStorybooks littleSupermarket patternRailway bigSmallWorld puzzleKingdom healthyHabits memoryMansion shadowTheatre myLittleDragon ultimatePoopMachine,Art/Objects,"Round shiny apple with a leaf, upright",first-playable-A-room-and-family-car.md
-approved,workshop_squeaky.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A slightly dusty robot on one wheel, one wheel missing, coral.",robotWorkshop-art.md
 approved,cover_alphabetVillage.png,1024×1024 RGB,no,cover,alphabetVillage,Art/Covers (jpg),,
 approved,cover_carWash.png,1024×1024 RGB,no,cover,carWash,Art/Covers (jpg),,
 approved,carwash_bg.png,1024×1536 RGB,no,background,carWash,Art/Scenes (jpg),,

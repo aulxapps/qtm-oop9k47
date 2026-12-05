@@ -54,3 +54,11 @@ check(not _gap, f'a pending candidate is shown by a game that does not list it a
 print(f'Art isolation: {len(cands)} candidate files in {len(glob.glob(R("art/review/*/provenance.json")))} batches; original games and Home ask for pictures only as {prefixes or "nothing"} '
       f'and no candidate has such a name; none is named in original code; none sits in the Home or character folders; {len(base)} approved files unchanged (byte-for-byte); '
       f'shared picture names and the developer-only games that would show them: ' + '; '.join(f'{n} → {", ".join(u) or "no game yet"}' for n, u in shared.items()))
+
+# Nothing becomes "approved" by accident: a bundled file that is not pending must be on the owner-approved list.
+import csv as _csv, subprocess as _sp, sys as _sys; ROOT = G.ROOT
+OWNER_APPROVED = {'obj_alligator', 'obj_apple', 'cover_alphabetVillage', 'cover_carWash', 'carwash_bg', 'obj_aeroplane', 'obj_ant', 'vehicle_0', 'vehicle_1', 'village_interior'}
+_r = _sp.run([_sys.executable, os.path.join(ROOT, 'scripts/art_handoff.py')], cwd=ROOT, capture_output=True, text=True)
+for _row in _csv.DictReader(open(os.path.join(ROOT, 'art/handoff/pending_art.csv'))):
+    _n = _row['file'].rsplit('.', 1)[0]
+    if _row['status'] == 'approved' and _n not in OWNER_APPROVED: FAILS.append(f'isolation: {_n} is bundled but neither pending nor owner-approved')
