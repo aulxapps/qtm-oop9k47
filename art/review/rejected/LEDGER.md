@@ -79,3 +79,21 @@ VocabularyFacts.json: 22 vehicle entries added (118 in all), none replaced.
 Rejected: `obj_recorder` cut-out kept 25% of its box (a long thin diagonal: show it shorter and fatter, or upright and close-cropped with a few big holes); `obj_saxophone` 46% (the thin neck leaves empty space: a chunkier, more compact sax); `obj_vegetable_patch` 0.4% mint-coloured parts on the subject (some leaves are backdrop mint: make them a yellower or bluer green).
 VocabularyFacts.json: 44 entries added (162 in all). Instrument sounds: 13 bundled for the developer preview, played only when the child replays the teaching, after the voice; none for the microphone.
 Hand-off: Feelings Village scenes, the animal opposites, the muddy/clean puppy, the tadpole and 20 body-part cards are now marked as character art for the art contributor (none had been drawn or accepted).
+
+## Round of 5 Dec 2026, 17:08: 23 body words + crane + scooter, 13 accepted; 23 facts
+Accepted (pending): arm, chin, crane (pale tyres), ears, foot, head, knee, leg, mouth, neck, nose, paw, tail.
+| File | Reason |
+|---|---|
+| `obj_back` | 8% near-black (dark hair) |
+| `obj_eyes` | 8% near-black (dark eyes, lashes and hair) |
+| `obj_fingers` | subject touches the frame edge (backdrop not plain at the edges) |
+| `obj_hair` | 8% near-black (dark curls) |
+| `obj_hand` | subject touches the frame edge |
+| `obj_shoulders` | 6% near-black (dark hair) |
+| `obj_teeth` | touches the frame edge; 7% near-black |
+| `obj_toes` | subject touches the frame edge; also nearly the same picture as obj_foot (show a close-up of toes instead) |
+| `obj_tongue` | 9% near-black (dark hair and eyes) |
+| `obj_tummy` | 8% near-black |
+| `obj_whiskers` | subject touches the frame edge |
+| `obj_scooter` | not taken in on meaning: reads as a small ride-on toy, not a standing kick scooter (needs the tall handlebar) |
+Near-black is mostly the dark brown hair and eyes on these children: a warm mid-brown (lightness over about 45) passes, as on the accepted head, ears and neck. Edge refusals: keep at least a clear mint margin all round (crop the limb or hand inside the frame).

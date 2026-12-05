@@ -2428,3 +2428,42 @@
 
 **obj_spiral.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,282 bytes, sha256 `88f17ca4a091d5a2cb3e4702ba05babcb7f59d1c14473c8e707d26d85a98a5e9`
 - ✅ `obj_spiral` → Art/Objects/obj_spiral.png 664×682 RGBA (subject fills 64% of its box)
+
+**obj_arm.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 424,286 bytes, sha256 `3c17c81c553d962f2682bf868055e44e0ef4ef4caa3a027f7a58d0432093f83d`
+- ✅ `obj_arm` → Art/Objects/obj_arm.png 900×683 RGBA (subject fills 50% of its box)
+
+**obj_chin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 761,453 bytes, sha256 `9792dfb38a5b339c38cf73f819987cd68da538d498be33aaf0647ff36014a60b`
+- ✅ `obj_chin` → Art/Objects/obj_chin.png 900×881 RGBA (subject fills 71% of its box)
+
+**obj_crane.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 558,267 bytes, sha256 `b50672e801c76dec1abc5ba5975fe887fad13f60e5570a31541cd244375ab7bd`
+- ✅ `obj_crane` → Art/Objects/obj_crane.png 861×883 RGBA (subject fills 63% of its box)
+
+**obj_ears.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 747,476 bytes, sha256 `eb6cecbde462c6a32940b6422b4083c006ad4eff0937a28556082badd27e22c0`
+- ✅ `obj_ears` → Art/Objects/obj_ears.png 837×900 RGBA (subject fills 68% of its box)
+
+**obj_foot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 550,435 bytes, sha256 `7df2fd8c15a6f4fa9fd5a1edd4586cb644085cecc8ed97544b3eb678bf280bb7`
+- ✅ `obj_foot` → Art/Objects/obj_foot.png 736×900 RGBA (subject fills 60% of its box)
+
+**obj_head.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 751,085 bytes, sha256 `aa521c636bc31157e4fd6be64bd786ecb40e0bbfbf63d6c84c0df95d8b80a366`
+- ✅ `obj_head` → Art/Objects/obj_head.png 799×900 RGBA (subject fills 73% of its box)
+
+**obj_knee.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 640,472 bytes, sha256 `8cb3d9ea5cff2f82138950b113a41287ca945c8ac89599da09de329d39a78623`
+- ✅ `obj_knee` → Art/Objects/obj_knee.png 711×900 RGBA (subject fills 66% of its box)
+
+**obj_leg.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 422,337 bytes, sha256 `7bdb6c3e0fc16782449b2b792f4892884706e5e9dca141f4bc67e20e6342c986`
+- ✅ `obj_leg` → Art/Objects/obj_leg.png 713×900 RGBA (subject fills 51% of its box)
+
+**obj_mouth.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 539,137 bytes, sha256 `224281bb9c77fb010dfcf1b3dc50ffb48f1cc0fe612ecd4f69cc30520bd0eb7b`
+- ✅ `obj_mouth` → Art/Objects/obj_mouth.png 900×665 RGBA (subject fills 73% of its box)
+
+**obj_neck.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 632,574 bytes, sha256 `993b3765f92790ffefd2625b951e443143c7aa6cb24ee58e22cf891afd59533f`
+- ✅ `obj_neck` → Art/Objects/obj_neck.png 687×900 RGBA (subject fills 69% of its box)
+
+**obj_nose.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 483,506 bytes, sha256 `69d6bea80cde55d759339dbe01686c8371c4e0e435bddebbcfc61f63f958f659`
+- ✅ `obj_nose` → Art/Objects/obj_nose.png 843×897 RGBA (subject fills 63% of its box)
+
+**obj_paw.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 719,441 bytes, sha256 `49243019152bbe286472fc3d5d04a69d2332bf76ca2029d9c430fe52def10918`
+- ✅ `obj_paw` → Art/Objects/obj_paw.png 786×900 RGBA (subject fills 69% of its box)
+
+**obj_tail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 752,459 bytes, sha256 `fe39c45cc5ae46c61e99f17682c18935c1121056f6e98ca9ffbb72131d1030cd`
+- ✅ `obj_tail` → Art/Objects/obj_tail.png 837×900 RGBA (subject fills 66% of its box)

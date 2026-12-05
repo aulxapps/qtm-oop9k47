@@ -3322,7 +3322,20 @@
     "obj_ukulele",
     "obj_whistle",
     "obj_xylophone",
-    "obj_zoo"
+    "obj_zoo",
+    "obj_arm",
+    "obj_chin",
+    "obj_crane",
+    "obj_ears",
+    "obj_foot",
+    "obj_head",
+    "obj_knee",
+    "obj_leg",
+    "obj_mouth",
+    "obj_neck",
+    "obj_nose",
+    "obj_paw",
+    "obj_tail"
    ]
   },
   "livingStorybooks": {

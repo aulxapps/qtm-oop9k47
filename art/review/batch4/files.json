@@ -258,5 +258,18 @@
  "obj_ukulele": "first500Words",
  "obj_whistle": "first500Words",
  "obj_xylophone": "first500Words",
- "obj_zoo": "first500Words"
+ "obj_zoo": "first500Words",
+ "obj_arm": "first500Words",
+ "obj_chin": "first500Words",
+ "obj_crane": "first500Words",
+ "obj_ears": "first500Words",
+ "obj_foot": "first500Words",
+ "obj_head": "first500Words",
+ "obj_knee": "first500Words",
+ "obj_leg": "first500Words",
+ "obj_mouth": "first500Words",
+ "obj_neck": "first500Words",
+ "obj_nose": "first500Words",
+ "obj_paw": "first500Words",
+ "obj_tail": "first500Words"
 }

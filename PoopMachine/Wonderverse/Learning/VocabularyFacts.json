@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "language": "en",
-  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways. Third set (22 vehicles) added 5 Dec 2026. Fourth set (30 places and nature, 14 instruments) added 5 Dec 2026.",
+  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways. Third set (22 vehicles) added 5 Dec 2026. Fourth set (30 places and nature, 14 instruments) added 5 Dec 2026. Fifth set (body words, respectful and simple) added 5 Dec 2026.",
   "entries": [
     {
       "id": "obj_baby",
@@ -812,6 +812,121 @@
       "id": "obj_xylophone",
       "word": "xylophone",
       "fact": "A xylophone makes different notes when its bars are tapped."
+    },
+    {
+      "id": "obj_arm",
+      "word": "arm",
+      "fact": "Your arms help you reach, lift and hug."
+    },
+    {
+      "id": "obj_back",
+      "word": "back",
+      "fact": "Your back is the part of your body behind your tummy and chest."
+    },
+    {
+      "id": "obj_chin",
+      "word": "chin",
+      "fact": "Your chin is the part of your face just below your mouth."
+    },
+    {
+      "id": "obj_ears",
+      "word": "ears",
+      "fact": "Your ears help you hear sounds."
+    },
+    {
+      "id": "obj_eyes",
+      "word": "eyes",
+      "fact": "Your eyes help you see."
+    },
+    {
+      "id": "obj_fingers",
+      "word": "fingers",
+      "fact": "Your fingers help you hold and feel things."
+    },
+    {
+      "id": "obj_foot",
+      "word": "foot",
+      "fact": "Your foot helps you stand and walk."
+    },
+    {
+      "id": "obj_hair",
+      "word": "hair",
+      "fact": "Hair grows on your head and can look many different ways."
+    },
+    {
+      "id": "obj_hand",
+      "word": "hand",
+      "fact": "Your hands help you hold, touch and pick up things."
+    },
+    {
+      "id": "obj_head",
+      "word": "head",
+      "fact": "Your head is the part of your body above your neck."
+    },
+    {
+      "id": "obj_knee",
+      "word": "knee",
+      "fact": "Your knee helps your leg bend."
+    },
+    {
+      "id": "obj_leg",
+      "word": "leg",
+      "fact": "Your legs help you move, stand and walk."
+    },
+    {
+      "id": "obj_mouth",
+      "word": "mouth",
+      "fact": "Your mouth helps you eat and make sounds."
+    },
+    {
+      "id": "obj_neck",
+      "word": "neck",
+      "fact": "Your neck joins your head to your body."
+    },
+    {
+      "id": "obj_nose",
+      "word": "nose",
+      "fact": "Your nose helps you smell things."
+    },
+    {
+      "id": "obj_shoulders",
+      "word": "shoulders",
+      "fact": "Your shoulders are where your arms join your upper body."
+    },
+    {
+      "id": "obj_teeth",
+      "word": "teeth",
+      "fact": "Your teeth help you bite and chew food."
+    },
+    {
+      "id": "obj_toes",
+      "word": "toes",
+      "fact": "Your toes help you balance when you stand and walk."
+    },
+    {
+      "id": "obj_tongue",
+      "word": "tongue",
+      "fact": "Your tongue helps you taste food and make sounds."
+    },
+    {
+      "id": "obj_tummy",
+      "word": "tummy",
+      "fact": "Your tummy is the front part of your body below your chest."
+    },
+    {
+      "id": "obj_whiskers",
+      "word": "whiskers",
+      "fact": "A cat uses its whiskers to sense things nearby."
+    },
+    {
+      "id": "obj_tail",
+      "word": "tail",
+      "fact": "Many animals have a tail at the back of their body."
+    },
+    {
+      "id": "obj_paw",
+      "word": "paw",
+      "fact": "A paw is the foot of an animal like a cat or dog."
     }
   ]
 }

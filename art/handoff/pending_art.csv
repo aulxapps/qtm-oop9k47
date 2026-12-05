@@ -12,21 +12,11 @@ missing,feelings_yawn.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Spri
 missing,next_clean.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: the same puppy clean and fluffy in a towel.,whatHappensNext-art.md
 missing,next_muddy.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,Before: a puppy with muddy paws beside a bubble bath.,whatHappensNext-art.md
 missing,next_tadpole.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,Before: a tadpole with two small legs.,whatHappensNext-art.md
-missing,obj_arm.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_back.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_chin.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_ears.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_eyes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_fingers.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_foot.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_hair.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_hand.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_head.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_knee.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_leg.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_mouth.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_neck.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_nose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_shoulders.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_teeth.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_toes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -117,7 +107,6 @@ missing,obj_confetti.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 missing,obj_coral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_cot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_couch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_crane.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_crayon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_cucumber.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_cupcake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -196,7 +185,6 @@ missing,obj_pancake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_party_hat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_passionfruit.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pasta.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_paw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_peach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pear.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_peas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -279,7 +267,6 @@ missing,obj_sunset.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sweet_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_swing.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_table.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_tail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tap.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tape_measure.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tea_towel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -368,6 +355,7 @@ candidate,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/S
 candidate,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 candidate,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
 candidate,next_frog.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
+candidate,obj_arm.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_trex.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
@@ -384,6 +372,7 @@ candidate,obj_carriage.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJou
 candidate,obj_cat.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_caterpillar.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_chick.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_chin.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_cockatoo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_cow.png,1024×1024 on mint,yes,sprite,alphabetVillage trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
@@ -393,12 +382,14 @@ candidate,obj_dog.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Word
 candidate,obj_dolphin.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_duck.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words oceanLab themePark miniatureAirport interactiveDollhouse magicalBeach musicalWaterPark,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_ears.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_fish_food.png,1024×1024 on mint,yes,sprite,oceanParadise,Art/Objects,"A shaker tub with coloured flakes on its label, no words.",oceanParadise-art.md
 candidate,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_foot.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_giraffe.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
@@ -406,6 +397,7 @@ candidate,obj_goat.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Wor
 candidate,obj_goose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_guinea_pig.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_head.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hedgehog.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hen.png,1024×1024 on mint,yes,sprite,trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_hippo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
@@ -414,10 +406,12 @@ candidate,obj_jelly.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,
 candidate,obj_jellyfish.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_kangaroo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_kitten.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_knee.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_koala.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_kookaburra.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_lamb.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_leg.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_letter_block.png,1024×1024 on mint,yes,sprite,phonicsExpress,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_lion.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words puppetTheatre,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
@@ -425,6 +419,9 @@ candidate,obj_lobster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Object
 candidate,obj_locomotive.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_monkey.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_mouse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
+candidate,obj_mouth.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_neck.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_nose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_octopus.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_otter.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_owl.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
@@ -730,6 +727,7 @@ candidate,obj_core.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,
 candidate,obj_corn.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket ultimatePoopMachine happyFarm,Art/Objects,"Farm things: a hay bundle, a bucket, a corn cob, an egg, a basket, a seed packet (picture only), a carrot. Several are shared with other games.",happyFarm-art.md
 candidate,obj_cotton.png,1024×1024 on mint,no,sprite,animalDoctor,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
 candidate,obj_cousin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_crane.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_crescent.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_crocodile.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cross.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -835,6 +833,7 @@ candidate,obj_paint_bucket.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,
 candidate,obj_paintbrush.png,1024×1024 on mint,no,sprite,colourLab first500Words,Art/Objects,One toy each.,colourLab-art.md
 candidate,obj_paper.png,1024×1024 on mint,no,sprite,pottyAdventure ultimatePoopMachine,Art/Objects,"Bathroom things: a roll of toilet paper, a bar of soap, a hand towel, a small step stool. `obj_soap` and `obj_towel` are shared with other games.",pottyAdventure-art.md
 candidate,obj_park.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_paw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_peel.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_pelican.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_pentagon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -891,6 +890,7 @@ candidate,obj_strawberry.png,1024×1024 on mint,no,sprite,alphabetVillage number
 candidate,obj_suitcase.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_sunhat.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Objects,"What we need: a straw sun hat, an open umbrella, a pair of mittens, a diamond kite with a tail. One subject each, about 80% of the frame.",weatherScientist-art.md
 candidate,obj_supermarket.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_tail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_tambourine.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_teacher.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_telescope.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
