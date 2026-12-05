@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Safe intake of ONE generated character picture supplied by the owner (art/specs/character-gaps.md):
-    python3 scripts/ingest_generated.py <received file> <target name, e.g. obj_penguin> <game id for the pending list>
+    python3 scripts/ingest_generated.py <received file> <target name, e.g. obj_penguin or spa_puppy> <game id for the pending list>
     python3 scripts/ingest_generated.py --inspect <received file>      (look only, change nothing)
 It refuses the file, changing nothing, unless it is a square picture of at least 1024 px on a plain mint backdrop
 (#8ED5A8, a small drift is allowed) with one subject of sensible size and no near-black subject areas.
@@ -31,8 +31,12 @@ if __name__ == '__main__':
         bad, facts = inspect(sys.argv[2]); print(os.path.basename(sys.argv[2]), facts, 'WOULD BE REFUSED: ' + '; '.join(bad) if bad else 'would be accepted'); sys.exit(1 if bad else 0)
     src, name, game = sys.argv[1:4]
     manifest = json.load(open(os.path.join(ROOT, 'art/manifest.json')))['games']
-    assert name.startswith('obj_') and name.replace('_', '').isalnum(), 'target name must be obj_<word>'
-    assert game in manifest and name in [x[0] for x in manifest[game]['assets']], f'{name} is not on the art list of {game}'
+    # Any single cut-out picture on the game's art list (obj_teddy, spa_puppy, orchestra_cats, eggs_toy0 ...): never a
+    # cover, scenery, vehicle, pose set or Home/character file. Only the NAME rule widened; every picture check is unchanged.
+    import re
+    assert re.fullmatch(r'[a-z][a-z0-9]*(_[a-z0-9]+)+', name) and not name.startswith(('cover_', 'vehicle_', 'home_', 'library_', 'panda_', 'dragon_')) \
+        and not name.endswith('_bg'), 'target name must be a single cut-out picture name, e.g. obj_teddy or spa_puppy'
+    assert game in manifest and [name, 'sprite'] in manifest[game]['assets'] + [[x[0], 'sprite'] for x in manifest[game]['assets'] if x[1] == 'object'], f'{name} is not a cut-out picture on the art list of {game}'
     bad, facts = inspect(src); print('inspected', os.path.basename(src), facts)
     if bad:
         print('REFUSED, nothing changed:'); [print(' -', b) for b in bad]; sys.exit(1)

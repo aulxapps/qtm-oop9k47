@@ -15,6 +15,8 @@ struct GamePlayerView: View {
                     ClassicGameHost(template: template, paused: paused)
                 case .premium(let game):
                     PremiumGameHost(game: game, paused: paused)
+                case .prototype(let game):
+                    PrototypeGameHost(game: game, paused: paused)
                 }
                 // Inside the real safe area (notch side in landscape, rounded corners, iPhone Duo inner display).
                 BackToLibraryButton(world: entry.world)

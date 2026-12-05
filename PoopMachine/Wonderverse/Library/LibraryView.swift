@@ -35,6 +35,12 @@ struct LibraryView: View {
                                     .offset(y: appeared ? 0 : 40)
                                     .animation(.spring(response: 0.55, dampingFraction: 0.75).delay(Double(i) * 0.05), value: appeared)
                             }
+                            // Both developer switches only: prototypes of new mechanics, outside the approved catalogue.
+                            ForEach(Array(PrototypeCatalog.entries(for: world).enumerated()), id: \.element.id) { i, e in
+                                GameCoverCard(entry: e, index: entries.count + i, pressed: tapped == e.id, shaking: shake == e.id)
+                                    .onTapGesture { select(e) }
+                                    .opacity(appeared ? 1 : 0)
+                            }
                             // Developer switch only: tracker titles that are not built yet, as non-playable tiles.
                             ForEach(GameCatalog.roadmap(for: world)) { g in
                                 PlannedGameTile(game: g).opacity(appeared ? 1 : 0)
@@ -337,7 +343,7 @@ enum CoverFactory {
             for i in 0..<100 { game.step(to: Double(i) / 60, size: size) }
             SoundEngine.suppressed = false; FunnyVoice.suppressed = false
             content = AnyView(Canvas(opaque: true) { ctx, _ in game.render(in: ctx) }.frame(width: size.width, height: size.height))
-        case .premium:
+        case .premium, .prototype:
             content = AnyView(LinearGradient(colors: [e.world.tint, .white], startPoint: .top, endPoint: .bottom).frame(width: size.width, height: size.height))
         }
         let view = ZStack(alignment: .bottomTrailing) {

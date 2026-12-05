@@ -26,6 +26,7 @@ enum PremiumGame: String {
 enum GameKind {
     case classic(GameTemplate)     // existing Canvas mini-game, launched directly (no feed)
     case premium(PremiumGame)      // new SpriteKit game
+    case prototype(PrototypeGame)  // developer-only prototype (Prototypes/): never in the catalogue, never child-visible
 }
 
 struct CatalogEntry: Identifiable {
@@ -46,6 +47,7 @@ struct CatalogEntry: Identifiable {
         switch kind {
         case .classic(let t): return AccessState.freeTemplates.contains(t)
         case .premium: return false     // premium games are part of the one-time unlock (pricing unchanged)
+        case .prototype: return false
         }
     }
     var isUnlocked: Bool { AccessState.fullAccess || isFree }
@@ -59,6 +61,7 @@ enum GameCatalog {
     /// A premium game is shown to children only when the owner has approved it (inDevelopment == false)
     /// AND every premium asset in art/manifest.json is bundled — never with temporary art.
     static func isChildVisible(_ e: CatalogEntry) -> Bool {
+        if case .prototype = e.kind { return false }
         if case .premium = e.kind { return !e.inDevelopment && AssetManifest.isComplete(e.id) }
         // An original game stays until its approved replacement is visible (free games are never replaced).
         if let rep = replacedBy[e.id], let r = entry(id: rep), isChildVisible(r) { return false }
@@ -78,7 +81,7 @@ enum GameCatalog {
     static func entries(for world: World) -> [CatalogEntry] {
         (world == .learn ? learn : fun).filter { showsInDevelopment || isChildVisible($0) }
     }
-    static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } }
+    static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } ?? PrototypeCatalog.entry(id: id) }
 
     // MARK: LEARN — Discover & Explore (educational only)
     static let learn: [CatalogEntry] = [
