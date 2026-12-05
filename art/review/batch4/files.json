@@ -50,5 +50,13 @@
  "obj_zebra": "animalKingdom",
  "obj_parrot": "animalKingdom",
  "obj_tiger": "animalKingdom",
- "obj_bear": "animalKingdom"
+ "obj_bear": "animalKingdom",
+ "monster_blob": "squishyMonsterLand",
+ "monster_jelly": "squishyMonsterLand",
+ "monster_fluff": "squishyMonsterLand",
+ "farm_cow": "happyFarm",
+ "farm_hens": "happyFarm",
+ "obj_mouse": "puppetTheatre",
+ "obj_fox": "puppetTheatre",
+ "obj_owl": "puppetTheatre"
 }

@@ -458,7 +458,10 @@
     "obj_elephant",
     "obj_zebra",
     "obj_parrot",
-    "obj_bear"
+    "obj_bear",
+    "obj_mouse",
+    "obj_fox",
+    "obj_owl"
    ]
   },
   "numberIsland": {
@@ -3118,7 +3121,10 @@
     "obj_zebra",
     "obj_parrot",
     "obj_tiger",
-    "obj_bear"
+    "obj_bear",
+    "obj_mouse",
+    "obj_fox",
+    "obj_owl"
    ]
   },
   "livingStorybooks": {
@@ -5312,7 +5318,11 @@
     "obj_ball",
     "obj_star",
     "obj_hat",
-    "obj_glasses"
+    "obj_glasses",
+    "monster_blob",
+    "monster_jelly",
+    "monster_fluff",
+    "cover_squishyMonsterLand"
    ]
   },
   "snowWonderland": {
@@ -5893,7 +5903,11 @@
    ],
    "pendingApproval": [
     "obj_bunny",
-    "obj_lion"
+    "obj_lion",
+    "obj_mouse",
+    "obj_fox",
+    "obj_owl",
+    "cover_puppetTheatre"
    ]
   },
   "animalFashionStudio": {
@@ -6436,7 +6450,10 @@
     "obj_bucket",
     "obj_egg",
     "obj_carrot",
-    "obj_corn"
+    "obj_corn",
+    "farm_cow",
+    "farm_hens",
+    "cover_happyFarm"
    ]
   },
   "musicalWaterPark": {

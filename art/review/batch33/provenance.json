@@ -1,0 +1,31 @@
+{
+ "batch": "batch33",
+ "script": "scripts/compose_art_batch33.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_squishyMonsterLand": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "fb912d36db605b770d2af8850907c6bf74207040a370ac6fa2a5374de4d14cb2",
+   "bundled": "PoopMachine/Art/Covers/cover_squishyMonsterLand.jpg",
+   "bundled_sha256": "25cedcdf2d61b28dc44bc19c6cd5f3e0bae3c8e8447f2fa3c71f868dc242ca0b",
+   "bundled_bytes": 171106,
+   "made_from": "supplied original (sha256 fb912d36db605b770d2af8850907c6bf74207040a370ac6fa2a5374de4d14cb2), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_happyFarm": {
+   "game": "happyFarm",
+   "source_sha256": "75452ff5a3cac4721c8f36a9ce24a875df7424781301527e5d1d4cebc2254a02",
+   "bundled": "PoopMachine/Art/Covers/cover_happyFarm.jpg",
+   "bundled_sha256": "97e9661839ad5dcbd3db1fbdc65b2f0a87f5ce25ab6aa1ac273492881fd68361",
+   "bundled_bytes": 151074,
+   "made_from": "supplied original (sha256 75452ff5a3cac4721c8f36a9ce24a875df7424781301527e5d1d4cebc2254a02), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_puppetTheatre": {
+   "game": "puppetTheatre",
+   "source_sha256": "aa0a7d8e10a1026730758c3588e9db0105c7c034e631646cb1c890b6d244680d",
+   "bundled": "PoopMachine/Art/Covers/cover_puppetTheatre.jpg",
+   "bundled_sha256": "59ba7a84b5a8b9c12aca56092598fd8cde9f4ce219120974b20eb285bb6c88f3",
+   "bundled_bytes": 305266,
+   "made_from": "supplied original (sha256 aa0a7d8e10a1026730758c3588e9db0105c7c034e631646cb1c890b6d244680d), already 1024\u00d71024, copied unchanged"
+  }
+ }
+}

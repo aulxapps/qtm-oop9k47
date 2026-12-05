@@ -1654,3 +1654,36 @@
 
 **station_hop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,929 bytes, sha256 `edf530571207fd6be0cc8ff056279eb12f4af9e53c0897454914963fb34e9662`
 - ✅ `station_hop` → Art/Sprites/station_hop.png 409×751 RGBA (subject fills 67% of its box)
+
+**monster_blob.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 513,617 bytes, sha256 `b21f60e059eb7edb4dbbd24f96dfa007609f11fa938abcef5b40a4600eb7e153`
+- ✅ `monster_blob` → Art/Sprites/monster_blob.png 822×777 RGBA (subject fills 68% of its box)
+
+**monster_jelly.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 454,961 bytes, sha256 `e278692ca0e5e1c2b1badea392aecc16e291cc956a67760cfd75c4cf51a53e97`
+- ✅ `monster_jelly` → Art/Sprites/monster_jelly.png 820×842 RGBA (subject fills 60% of its box)
+
+**monster_fluff.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 893,075 bytes, sha256 `215de5c63198d3532f8b28f4267b5315cbf52002dc77a73f4b5797200da7c907`
+- ✅ `monster_fluff` → Art/Sprites/monster_fluff.png 890×835 RGBA (subject fills 67% of its box)
+
+**farm_cow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 722,938 bytes, sha256 `394bcadd175382f75d392326e65d4292c5ee662ccf10a35962b3e566169080e5`
+- ✅ `farm_cow` → Art/Sprites/farm_cow.png 843×792 RGBA (subject fills 75% of its box)
+
+**farm_hens.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 773,252 bytes, sha256 `5f28fa6a35255594542f1930e5a31aec2c54470164c072b401a75ffb2380c1ba`
+- ✅ `farm_hens` → Art/Sprites/farm_hens.png 854×842 RGBA (subject fills 70% of its box)
+
+**obj_mouse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 976,463 bytes, sha256 `e6d117b4e193ff82c291d0e044d66decb1602d530289ea3dd3c01b005f3f67f5`
+- ✅ `obj_mouse` → Art/Objects/obj_mouse.png 734×900 RGBA (subject fills 66% of its box)
+
+**obj_fox.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 852,118 bytes, sha256 `446430a9c4f86ebf37d8bd970d227451bf3235da05e4b93691993458e1b2672e`
+- ✅ `obj_fox` → Art/Objects/obj_fox.png 767×900 RGBA (subject fills 61% of its box)
+
+**obj_owl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 901,179 bytes, sha256 `02d20325049c5269650633b01752f4168dbc2af05ea5f1d4831d63dbb49b74fa`
+- ✅ `obj_owl` → Art/Objects/obj_owl.png 788×900 RGBA (subject fills 63% of its box)
+
+**cover_squishyMonsterLand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,300,871 bytes, sha256 `fb912d36db605b770d2af8850907c6bf74207040a370ac6fa2a5374de4d14cb2`
+- ✅ `cover_squishyMonsterLand` → Art/Covers/cover_squishyMonsterLand.jpg 1024×1024
+
+**cover_happyFarm.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,151,207 bytes, sha256 `75452ff5a3cac4721c8f36a9ce24a875df7424781301527e5d1d4cebc2254a02`
+- ✅ `cover_happyFarm` → Art/Covers/cover_happyFarm.jpg 1024×1024
+
+**cover_puppetTheatre.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,814,940 bytes, sha256 `aa0a7d8e10a1026730758c3588e9db0105c7c034e631646cb1c890b6d244680d`
+- ✅ `cover_puppetTheatre` → Art/Covers/cover_puppetTheatre.jpg 1024×1024

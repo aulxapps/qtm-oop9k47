@@ -5,17 +5,12 @@ missing,dragon_shy.png,"1024×1536 on mint (one shared canvas, scale and foot li
 missing,dragon_sleepy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,The nap (shown under soft lavender light),myLittleDragon-art.md
 missing,dragon_surprised.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Each bite of food,myLittleDragon-art.md
 missing,dragon_wave.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Waking up for a new day,myLittleDragon-art.md
-missing,farm_cow.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,"A friendly cow standing beside a small barn door, side view.",happyFarm-art.md
 missing,farm_hand.png,512×512 on mint,yes,sprite,happyFarm,Art/Sprites,Button picture: an open child's hand.,happyFarm-art.md
-missing,farm_hens.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,Two hens in front of a little hen house with nest boxes.,happyFarm-art.md
 missing,feelings_happy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: a round cream face with a big smile and curved happy eyes.,feelingsVillage-art.md
 missing,feelings_sad.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with a small frown and one tear.,feelingsVillage-art.md
 missing,feelings_sleepy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with closed eyes and a little yawn.,feelingsVillage-art.md
 missing,feelings_surprised.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with wide eyes and a round open mouth.,feelingsVillage-art.md
-missing,monster_blob.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A soft round lilac monster with one big friendly eye and a wide smile, like a jelly.",squishyMonsterLand-art.md
-missing,monster_fluff.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A fluffy golden monster with three eyes and small horns, all rounded.",squishyMonsterLand-art.md
 missing,monster_hand.png,512×512 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,Button picture: an open child's hand.,squishyMonsterLand-art.md
-missing,monster_jelly.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,A wobbly mint-green monster with two eyes on stalks and tiny arms.,squishyMonsterLand-art.md
 missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 missing,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
@@ -34,7 +29,6 @@ missing,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 missing,obj_goat.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_goose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -50,9 +44,7 @@ missing,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500W
 missing,obj_lamb.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_lobster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_mouse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 missing,obj_otter.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
-missing,obj_owl.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 missing,obj_peacock.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_platypus.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_pony.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -117,16 +109,13 @@ missing,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jp
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
 missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
-missing,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
 missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
 missing,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jpg),Cover: a tray of pastel play sand with a star shape pressed out and a little roller. No text.,kineticSand-art.md
 missing,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
 missing,cover_oppositesAdventure.png,1024×1024 RGB,no,cover,oppositesAdventure,Art/Covers (jpg),"Cover: a big elephant and a tiny mouse on a see-saw, the mouse up and the elephant down. No text.",oppositesAdventure-art.md
 missing,cover_paintStudio.png,1024×1024 RGB,no,cover,paintStudio,Art/Covers (jpg),"Cover: an easel with a bright butterfly painting, pots of paint and a brush leaving a rainbow stroke. No text.",paintStudio-art.md
-missing,cover_puppetTheatre.png,1024×1024 RGB,no,cover,puppetTheatre,Art/Covers (jpg),Cover: a small puppet theatre with a lion and a mouse puppet peeking over the stage. No text.,puppetTheatre-art.md
 missing,cover_roadSafetyTown.png,1024×1024 RGB,no,cover,roadSafetyTown,Art/Covers (jpg),"Cover: a toy town street with a zebra crossing, a pedestrian light and a child holding a grown-up's hand. No text.",roadSafetyTown-art.md
 missing,cover_robotWorkshop.png,1024×1024 RGB,no,cover,robotWorkshop,Art/Covers (jpg),"Cover: a friendly robot on a workbench being polished, a battery and a spring beside it. No text.",robotWorkshop-art.md
-missing,cover_squishyMonsterLand.png,1024×1024 RGB,no,cover,squishyMonsterLand,Art/Covers (jpg),"Cover: three squishy monsters squashed together in a hug, one wearing a tiny hat. No text.",squishyMonsterLand-art.md
 missing,cover_toyWorkshop.png,1024×1024 RGB,no,cover,toyWorkshop,Art/Covers (jpg),"Cover: a cosy toymaker's bench with a half-painted toy car, a teddy and curls of wood shavings. No text.",toyWorkshop-art.md
 missing,cover_whatHappensNext.png,1024×1024 RGB,no,cover,whatHappensNext,Art/Covers (jpg),"Cover: two picture cards side by side with a gold arrow-free path of dots between them: an egg, then a chick. No text.",whatHappensNext-art.md
 missing,cover_wildlifeDiscovery.png,1024×1024 RGB,no,cover,wildlifeDiscovery,Art/Covers (jpg),"Cover: a koala in a gum tree, a kangaroo with a joey and a kookaburra on a branch. No text.",wildlifeDiscovery-art.md
@@ -684,11 +673,16 @@ candidate,doctor_puppy.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprite
 candidate,eggs_toy0.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a duckling wearing a tiny crown, arms up.",surpriseEggKingdom-art.md
 candidate,eggs_toy1.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a little wind-up robot, arms up.",surpriseEggKingdom-art.md
 candidate,eggs_toy2.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a baby unicorn, sitting, smiling.",surpriseEggKingdom-art.md
+candidate,farm_cow.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,"A friendly cow standing beside a small barn door, side view.",happyFarm-art.md
+candidate,farm_hens.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,Two hens in front of a little hen house with nest boxes.,happyFarm-art.md
 candidate,fashion_bunny.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A bunny standing on the same platform, plain.",animalFashionStudio-art.md
 candidate,fashion_cat.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A cat standing like a model on a little round platform, plain (no clothes).",animalFashionStudio-art.md
 candidate,fashion_puppy.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A puppy standing on the same platform, plain.",animalFashionStudio-art.md
 candidate,habits_plate.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A child's plate and cup on a placemat, **empty**.",healthyHabits-art.md
 candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A big friendly smile showing clean rounded teeth (a mouth only, no face needed).",healthyHabits-art.md
+candidate,monster_blob.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A soft round lilac monster with one big friendly eye and a wide smile, like a jelly.",squishyMonsterLand-art.md
+candidate,monster_fluff.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A fluffy golden monster with three eyes and small horns, all rounded.",squishyMonsterLand-art.md
+candidate,monster_jelly.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,A wobbly mint-green monster with two eyes on stalks and tiny arms.,squishyMonsterLand-art.md
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_trex.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_triceratops.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
@@ -705,6 +699,7 @@ candidate,obj_duck.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIslan
 candidate,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_fish_food.png,1024×1024 on mint,yes,sprite,oceanParadise,Art/Objects,"A shaker tub with coloured flakes on its label, no words.",oceanParadise-art.md
+candidate,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_giraffe.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_hen.png,1024×1024 on mint,yes,sprite,trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
@@ -714,7 +709,9 @@ candidate,obj_letter_block.png,1024×1024 on mint,yes,sprite,phonicsExpress,Art/
 candidate,obj_lion.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words puppetTheatre,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_locomotive.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_monkey.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_mouse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 candidate,obj_octopus.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
+candidate,obj_owl.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 candidate,obj_panda.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_parrot.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_penguin.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
@@ -751,6 +748,7 @@ candidate,cover_colourLab.png,1024×1024 RGB,no,cover,colourLab,Art/Covers (jpg)
 candidate,cover_dinoNursery.png,1024×1024 RGB,no,cover,dinoNursery,Art/Covers (jpg),"Cover: a nest with a whole egg and a cracked egg, a melon slice, a sleepy volcano. No text.",dinoNursery-art.md
 candidate,cover_discoverUniverse.png,1024×1024 RGB,no,cover,discoverUniverse,Art/Covers (jpg),"Cover: a toy telescope under a sky with a moon, a ringed planet and a little rocket. No text.",discoverUniverse-art.md
 candidate,cover_fantasyCastle.png,1024×1024 RGB,no,cover,fantasyCastle,Art/Covers (jpg),Cover: a pastel storybook castle on a hill with flags flying and a rainbow path to its gate. No text.,fantasyCastle-art.md
+candidate,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
 candidate,cover_healthyHabits.png,1024×1024 RGB,no,cover,healthyHabits,Art/Covers (jpg),"Cover: a toothbrush, a bar of soap and an apple standing together like friends, sparkles around them. No text.",healthyHabits-art.md
 candidate,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
 candidate,cover_littleSupermarket.png,1024×1024 RGB,no,cover,littleSupermarket,Art/Covers (jpg),Cover: Panda at a little toy shop counter with a basket of fruit and bread. No text.,littleSupermarket-art.md
@@ -769,6 +767,7 @@ candidate,cover_patternRailway.png,1024×1024 RGB,no,cover,patternRailway,Art/Co
 candidate,cover_phonicsExpress.png,1024×1024 RGB,no,cover,phonicsExpress,Art/Covers (jpg),"Cover: a toy engine pulling three wagons, a blank toy block on each, soft sound curves from the engine. No letters.",phonicsExpress-art.md
 candidate,cover_pirateIsland.png,1024×1024 RGB,no,cover,pirateIsland,Art/Covers (jpg),"Cover: a little pirate ship sailing towards an island with a palm tree, a friendly parrot on the mast. No text.",pirateIsland-art.md
 candidate,cover_pottyAdventure.png,1024×1024 RGB,no,cover,pottyAdventure,Art/Covers (jpg),Cover: a cheerful little potty with a gold star above it and a roll of paper beside it. No text.,pottyAdventure-art.md
+candidate,cover_puppetTheatre.png,1024×1024 RGB,no,cover,puppetTheatre,Art/Covers (jpg),Cover: a small puppet theatre with a lion and a mouse puppet peeking over the stage. No text.,puppetTheatre-art.md
 candidate,cover_puzzleKingdom.png,1024×1024 RGB,no,cover,puzzleKingdom,Art/Covers (jpg),"Cover: a little castle made of four big jigsaw-like squares, one square floating in to complete it, a gold crown on top. No text.",puzzleKingdom-art.md
 candidate,cover_recyclingCentre.png,1024×1024 RGB,no,cover,recyclingCentre,Art/Covers (jpg),"Cover: three smiling bins in a row with a newspaper, a bottle and an apple core hopping towards them. No text.",recyclingCentre-art.md
 candidate,cover_seedToFlower.png,1024×1024 RGB,no,cover,seedToFlower,Art/Covers (jpg),"Cover: a row of four pots showing seed, sprout, bud and open flower, a bee above the last. No text.",seedToFlower-art.md
@@ -776,6 +775,7 @@ candidate,cover_shadowTheatre.png,1024×1024 RGB,no,cover,shadowTheatre,Art/Cove
 candidate,cover_shapeFactory.png,1024×1024 RGB,no,cover,shapeFactory,Art/Covers (jpg),"Cover: shapes riding a toy factory belt, gears behind. No text.",shapeFactory-art.md
 candidate,cover_snowWonderland.png,1024×1024 RGB,no,cover,snowWonderland,Art/Covers (jpg),"Cover: a smiling snowman with a carrot nose, a sledge beside him and soft snow falling. No text.",snowWonderland-art.md
 candidate,cover_spaceStation.png,1024×1024 RGB,no,cover,spaceStation,Art/Covers (jpg),"Cover: a toy rocket flying towards a round space station, the moon behind it. No text.",spaceStation-art.md
+candidate,cover_squishyMonsterLand.png,1024×1024 RGB,no,cover,squishyMonsterLand,Art/Covers (jpg),"Cover: three squishy monsters squashed together in a hug, one wearing a tiny hat. No text.",squishyMonsterLand-art.md
 candidate,cover_surpriseEggKingdom.png,1024×1024 RGB,no,cover,surpriseEggKingdom,Art/Covers (jpg),"Cover: a giant golden egg with a crack and a tiny crown on top, sparkles peeking out. No text.",surpriseEggKingdom-art.md
 candidate,cover_themePark.png,1024×1024 RGB,no,cover,themePark,Art/Covers (jpg),"Cover: a toy carousel with a teddy and a bunny riding, balloons, bunting. No text.",themePark-art.md
 candidate,cover_trainJourney.png,1024×1024 RGB,no,cover,trainJourney,Art/Covers (jpg),"Cover: a toy engine and a coach on a track, a blank station sign, far-off mountains. No text.",trainJourney-art.md
