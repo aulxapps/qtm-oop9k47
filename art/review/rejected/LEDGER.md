@@ -116,3 +116,10 @@ Near-black is mostly the dark brown hair and eyes on these children: a warm mid-
 |---|---|
 | `obj_beetroot` | 9.0% near-black (the deep beetroot red-purple falls under lightness 45). Lift to a brighter magenta-plum |
 | `obj_passionfruit` | 10.8% near-black (dark purple skin and seed pulp). Lift the skin to a mid plum and the pulp to golden with mid-brown seeds |
+
+## Round of 5 Dec 2026, 17:59: 20 procedural household pictures, 17 accepted
+| file | reason |
+|---|---|
+| `obj_bed` | not taken in on meaning: a front-on box with a blanket reads as a framed picture. Show a side-on bed with legs, a pillow and a turned-down blanket |
+| `obj_couch` | not taken in on meaning: reads as a one-seat armchair (the fact says it fits more than one person). Make it at least twice as wide with two or three seat cushions |
+| `obj_night_light` | not taken in on meaning: a yellow blob on a base does not read as a light. Use a small plug-in moon or star lamp with a soft glow ring |

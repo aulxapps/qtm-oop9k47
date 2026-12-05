@@ -3457,7 +3457,24 @@
     "obj_spinach",
     "obj_sweet_potato",
     "obj_yoghurt",
-    "obj_zucchini"
+    "obj_zucchini",
+    "obj_bin",
+    "obj_book",
+    "obj_bookshelf",
+    "obj_bowl",
+    "obj_candle",
+    "obj_chair",
+    "obj_clock",
+    "obj_compost_bin",
+    "obj_cot",
+    "obj_food_bowl",
+    "obj_lamp",
+    "obj_mirror",
+    "obj_phone",
+    "obj_radio",
+    "obj_table",
+    "obj_television",
+    "obj_window"
    ]
   },
   "livingStorybooks": {
@@ -5445,7 +5462,8 @@
     "construction_bg",
     "obj_brick",
     "obj_plank",
-    "obj_rope"
+    "obj_rope",
+    "obj_window"
    ]
   },
   "themePark": {

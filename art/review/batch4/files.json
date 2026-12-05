@@ -402,5 +402,22 @@
  "obj_spinach": "first500Words",
  "obj_sweet_potato": "first500Words",
  "obj_yoghurt": "alphabetVillage",
- "obj_zucchini": "alphabetVillage"
+ "obj_zucchini": "alphabetVillage",
+ "obj_bin": "first500Words",
+ "obj_book": "first500Words",
+ "obj_bookshelf": "first500Words",
+ "obj_bowl": "first500Words",
+ "obj_candle": "first500Words",
+ "obj_chair": "first500Words",
+ "obj_clock": "first500Words",
+ "obj_compost_bin": "first500Words",
+ "obj_cot": "first500Words",
+ "obj_food_bowl": "first500Words",
+ "obj_lamp": "first500Words",
+ "obj_mirror": "first500Words",
+ "obj_phone": "first500Words",
+ "obj_radio": "first500Words",
+ "obj_table": "first500Words",
+ "obj_television": "first500Words",
+ "obj_window": "first500Words"
 }

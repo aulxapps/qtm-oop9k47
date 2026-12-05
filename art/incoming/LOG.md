@@ -2893,3 +2893,54 @@
 
 **obj_zucchini.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 649,828 bytes, sha256 `8ae664ead8c4a7ec2339403fdb8a4c0443266c0f66b828c7151b86ae6c6d21fa`
 - ✅ `obj_zucchini` → Art/Objects/obj_zucchini.png 880×801 RGBA (subject fills 63% of its box)
+
+**obj_bin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,405 bytes, sha256 `84ecef7691daac18616ce65fc3aed1074642d6f14b24f5d31f24e562c8192fae`
+- ✅ `obj_bin` → Art/Objects/obj_bin.png 679×754 RGBA (subject fills 83% of its box)
+
+**obj_book.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,047 bytes, sha256 `589c9210a17db09a29e03209bd741625b2547ddf4c2342f5f3d6ad5547de40d1`
+- ✅ `obj_book` → Art/Objects/obj_book.png 681×731 RGBA (subject fills 94% of its box)
+
+**obj_bookshelf.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 101,154 bytes, sha256 `4a63df7d6aa6ba641b51643a55cc2549253149b5125e96921bc410869e0b35ac`
+- ✅ `obj_bookshelf` → Art/Objects/obj_bookshelf.png 726×768 RGBA (subject fills 97% of its box)
+
+**obj_bowl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,912 bytes, sha256 `f58a6fa7f8a0d79d3d75a73832a285b079227b91723620d1605e7ea802f860a0`
+- ✅ `obj_bowl` → Art/Objects/obj_bowl.png 748×590 RGBA (subject fills 82% of its box)
+
+**obj_candle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,722 bytes, sha256 `a221697bb159f6ef2ce8ba1c913e5274408026c9f559d0256d5beb90f7d987a8`
+- ✅ `obj_candle` → Art/Objects/obj_candle.png 417×763 RGBA (subject fills 76% of its box)
+
+**obj_chair.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,074 bytes, sha256 `a3643b30bd638e440f3d73f6aaf484f3f15267305fc13c6a04f45e05cfcc8d6f`
+- ✅ `obj_chair` → Art/Objects/obj_chair.png 637×785 RGBA (subject fills 75% of its box)
+
+**obj_clock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 82,661 bytes, sha256 `5f8fe2922020c8496636d4fa2d017c61feafa98ce64b417d564628af78ae42c0`
+- ✅ `obj_clock` → Art/Objects/obj_clock.png 751×750 RGBA (subject fills 76% of its box)
+
+**obj_compost_bin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,982 bytes, sha256 `e9320f841f224aaf494048f4e8ae3074a6b49ce8d74b7b7b479754b2d1c0d790`
+- ✅ `obj_compost_bin` → Art/Objects/obj_compost_bin.png 679×754 RGBA (subject fills 82% of its box)
+
+**obj_cot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,940 bytes, sha256 `916d5625c1d426be9d8ec0129ec0950edf56c353000f9aed1058096f4ba6bc48`
+- ✅ `obj_cot` → Art/Objects/obj_cot.png 795×591 RGBA (subject fills 91% of its box)
+
+**obj_food_bowl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,601 bytes, sha256 `424e60dd7b20d1dc95a1fd8f77bad3be052350149f9ecf33b0fa258d7e399296`
+- ✅ `obj_food_bowl` → Art/Objects/obj_food_bowl.png 748×590 RGBA (subject fills 81% of its box)
+
+**obj_lamp.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 56,100 bytes, sha256 `5764080842f8f01c8d324f281ce644ad473c56ad2816d462a206ac5cea88f3d0`
+- ✅ `obj_lamp` → Art/Objects/obj_lamp.png 720×726 RGBA (subject fills 65% of its box)
+
+**obj_mirror.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,543 bytes, sha256 `71540c8ff6b14c03fb2e28f14c9035a0b283acbb46214dd7f87ae2873794e57c`
+- ✅ `obj_mirror` → Art/Objects/obj_mirror.png 613×797 RGBA (subject fills 71% of its box)
+
+**obj_phone.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,077 bytes, sha256 `7919497fde57330cef489999a622b89d596cb3d4d1a2dda9177a039b823717d2`
+- ✅ `obj_phone` → Art/Objects/obj_phone.png 473×830 RGBA (subject fills 94% of its box)
+
+**obj_radio.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,595 bytes, sha256 `8de5894350960c0d0dd2f44a119c1c3cc6d65022a0290ca12faa60c2687aa227`
+- ✅ `obj_radio` → Art/Objects/obj_radio.png 759×734 RGBA (subject fills 73% of its box)
+
+**obj_table.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,779 bytes, sha256 `4ca63edf1e7efe6821f60720f8cee975f38a728dbb6add7d88f12b67582e5a9c`
+- ✅ `obj_table` → Art/Objects/obj_table.png 795×662 RGBA (subject fills 66% of its box)
+
+**obj_television.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 54,641 bytes, sha256 `bbbf8dd75d9aa44f6eb3e4e12284a3befb41b5119682282a5c960cdf7606d97e`
+- ✅ `obj_television` → Art/Objects/obj_television.png 718×731 RGBA (subject fills 85% of its box)
+
+**obj_window.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,911 bytes, sha256 `98a8caefb9797b75bbeb27c8c6be35eef4097250c6299afe9af23c0ed839ccac`
+- ✅ `obj_window` → Art/Objects/obj_window.png 720×720 RGBA (subject fills 96% of its box)
