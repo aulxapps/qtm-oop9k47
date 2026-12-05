@@ -147,3 +147,25 @@ Near-black is mostly the dark brown hair and eyes on these children: a warm mid-
 | `obj_fork` | cut-out keeps 26% of its box: thin diagonal. Draw it chunkier and closer to horizontal or vertical |
 | `obj_hairbrush` | cut-out keeps 41% of its box: diagonal handle. Draw it shorter, chunkier and less diagonal |
 Thin diagonal objects lose most of their box: for supplied pictures the cut-out must fill at least half of its bounding box, so lay slim tools flatter and draw them chunkier.
+
+## Round of 5 Dec 2026, 18:26/18:27: household 74-78 + three corrections (54), 37 accepted
+| file | reason |
+|---|---|
+| `obj_jug` | palette: 29% strong red. Recolour to turquoise, lavender or golden |
+| `obj_lawnmower` | cut-out keeps 47% of its box (needs 50%) |
+| `obj_lead` | cut-out keeps 46% of its box (needs 50%); outline overlap 95% (needs 95%) |
+| `obj_letterbox` | palette: 26% strong red. Recolour the box to sky, lavender or golden |
+| `obj_rake` | cut-out keeps 26% of its box (needs 50%) |
+| `obj_scissors` | cut-out keeps 41% of its box (needs 50%) |
+| `obj_shovel` | cut-out keeps 31% of its box (needs 50%) |
+| `obj_skipping_rope` | cut-out keeps 24% of its box (needs 50%); outline overlap 90% (needs 95%) |
+| `obj_spanner` | cut-out keeps 29% of its box (needs 50%) |
+| `obj_stick` | cut-out keeps 30% of its box (needs 50%) |
+| `obj_streamer` | cut-out keeps 33% of its box (needs 50%) |
+| `obj_swing` | cut-out keeps 39% of its box (needs 50%); outline overlap 92% (needs 95%) |
+| `obj_tongs` | cut-out keeps 36% of its box (needs 50%) |
+| `obj_vacuum` | cut-out keeps 45% of its box (needs 50%) |
+| `obj_wheelbarrow` | cut-out keeps 44% of its box (needs 50%) |
+| `obj_whisk` | cut-out keeps 28% of its box (needs 50%); outline overlap 94% (needs 95%) |
+| `village_door` | palette: 23% strong red (orange-red door). Recolour to coral-peach, lavender or turquoise |
+Fill: a supplied picture's cut-out must cover at least half of its own bounding box. Long tools and ropes drawn on a diagonal leave most of the box empty: draw them chunkier, shorter, and close to horizontal or vertical, or group them with something solid (a rope coiled in a loop, a rake head large and the handle short).
