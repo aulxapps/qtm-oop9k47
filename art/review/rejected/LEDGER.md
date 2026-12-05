@@ -60,3 +60,8 @@ Accepted (pending): `next_frog`, `wildlife_frog`, brighter `cover_iceCreamFactor
 ## Round of 5 Dec 2026, 16:35: 22 First 500 Words animals, 19 accepted
 Accepted (pending): bilby, budgie, clownfish, crocodile, dingo, dragonfly, eagle, galah, goldfish, grasshopper, hamster, lizard, pelican, quokka, sloth, spider, tortoise, wallaby, worm.
 Rejected (cut-out gate): `obj_goanna` 43% of its box (long thin body and tail: curl the tail round or make the pose more compact); `obj_lyrebird` outline 93% (the fine lacy tail feathers: fewer, broader tail plumes); `obj_magpie` 42% of its box (thin legs and beak with lots of empty space: a rounder, more compact bird, legs shorter).
+
+## Round of 5 Dec 2026, 16:43: 19 First 500 Words people, 16 accepted; 41 more teaching facts
+Accepted (pending): brother, builder, chef, dad, doctor, farmer, firefighter, friend, grandma, grandpa, mum, nurse, pilot, teacher, uncle, vet.
+Refused at inspection (near-black share of the subject, limit 6%): `obj_aunty` 8%, `obj_cousin` 6%, `obj_sister` 7%: in each, the dark curly hair. Fix without changing who they are: the same hair in a warm dark brown that stays above the near-black line (lightness over about 45), as in the accepted mum and teacher.
+VocabularyFacts.json: 41 entries added (96 in all), none replaced.

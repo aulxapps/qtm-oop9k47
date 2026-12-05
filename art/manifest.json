@@ -3214,7 +3214,23 @@
     "obj_spider",
     "obj_tortoise",
     "obj_wallaby",
-    "obj_worm"
+    "obj_worm",
+    "obj_brother",
+    "obj_builder",
+    "obj_chef",
+    "obj_dad",
+    "obj_doctor",
+    "obj_farmer",
+    "obj_firefighter",
+    "obj_friend",
+    "obj_grandma",
+    "obj_grandpa",
+    "obj_mum",
+    "obj_nurse",
+    "obj_pilot",
+    "obj_teacher",
+    "obj_uncle",
+    "obj_vet"
    ]
   },
   "livingStorybooks": {

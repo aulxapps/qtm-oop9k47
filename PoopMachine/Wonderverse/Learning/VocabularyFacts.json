@@ -1,62 +1,487 @@
 {
   "schema": 1,
   "language": "en",
-  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics.",
+  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways.",
   "entries": [
-    {"id":"obj_baby","word":"baby","fact":"A baby is a very young child."},
-    {"id":"obj_bat","word":"bat","fact":"A bat is a mammal that can fly."},
-    {"id":"obj_bee","word":"bee","fact":"A bee visits flowers."},
-    {"id":"obj_bird","word":"bird","fact":"A bird has feathers and a beak."},
-    {"id":"obj_calf","word":"calf","fact":"A calf is a baby cow."},
-    {"id":"obj_caterpillar","word":"caterpillar","fact":"A caterpillar crawls and can grow into a butterfly or moth."},
-    {"id":"obj_chick","word":"chick","fact":"A chick is a baby chicken."},
-    {"id":"obj_cockatoo","word":"cockatoo","fact":"A cockatoo is a bird with a crest of feathers."},
-    {"id":"obj_deer","word":"deer","fact":"A deer has hooves and often lives in forests or grasslands."},
-    {"id":"obj_dinosaur","word":"dinosaur","fact":"Dinosaurs lived long, long ago."},
-    {"id":"obj_dog","word":"dog","fact":"A dog is an animal that may bark."},
-    {"id":"obj_donkey","word":"donkey","fact":"A donkey has long ears and strong hooves."},
-    {"id":"obj_echidna","word":"echidna","fact":"An echidna has spines and a long snout."},
-    {"id":"obj_emu","word":"emu","fact":"An emu is a tall Australian bird that cannot fly."},
-    {"id":"obj_flamingo","word":"flamingo","fact":"A flamingo is a pink bird with long legs."},
-    {"id":"obj_goat","word":"goat","fact":"A goat has hooves and loves to climb."},
-    {"id":"obj_goose","word":"goose","fact":"A goose is a bird that can swim."},
-    {"id":"obj_gorilla","word":"gorilla","fact":"A gorilla is a large ape."},
-    {"id":"obj_guinea_pig","word":"guinea pig","fact":"A guinea pig is a small furry animal."},
-    {"id":"obj_hedgehog","word":"hedgehog","fact":"A hedgehog has little spines on its back."},
-    {"id":"obj_hippo","word":"hippo","fact":"A hippo is a large animal that spends time in water."},
-    {"id":"obj_horse","word":"horse","fact":"A horse has a mane and four hooves."},
-    {"id":"obj_jelly","word":"jelly","fact":"Jelly is a soft food that wobbles."},
-    {"id":"obj_jellyfish","word":"jellyfish","fact":"A jellyfish floats in the sea."},
-    {"id":"obj_kitten","word":"kitten","fact":"A kitten is a baby cat."},
-    {"id":"obj_kookaburra","word":"kookaburra","fact":"A kookaburra is an Australian bird with a laughing call."},
-    {"id":"obj_ladybird","word":"ladybird","fact":"A ladybird is a little beetle, often with spots."},
-    {"id":"obj_lamb","word":"lamb","fact":"A lamb is a baby sheep."},
-    {"id":"obj_leopard","word":"leopard","fact":"A leopard is a big cat with spotted fur."},
-    {"id":"obj_lobster","word":"lobster","fact":"A lobster lives in the sea and has claws."},
-    {"id":"obj_otter","word":"otter","fact":"An otter is a furry animal that swims."},
-    {"id":"obj_peacock","word":"peacock","fact":"A peacock can spread its colourful tail feathers."},
-    {"id":"obj_platypus","word":"platypus","fact":"A platypus has a flat bill and webbed feet."},
-    {"id":"obj_pony","word":"pony","fact":"A pony is a small horse."},
-    {"id":"obj_possum","word":"possum","fact":"Many Australian possums climb trees."},
-    {"id":"obj_puppy","word":"puppy","fact":"A puppy is a baby dog."},
-    {"id":"obj_rhino","word":"rhino","fact":"A rhino has thick skin and a horn on its nose."},
-    {"id":"obj_robot","word":"robot","fact":"A robot is a machine that can do tasks."},
-    {"id":"obj_rooster","word":"rooster","fact":"A rooster is a male chicken that can crow."},
-    {"id":"obj_rubber_duck","word":"rubber duck","fact":"A rubber duck is a toy that can float in the bath."},
-    {"id":"obj_seahorse","word":"seahorse","fact":"A seahorse is a fish with a curly tail."},
-    {"id":"obj_seal","word":"seal","fact":"A seal swims with flippers."},
-    {"id":"obj_shark","word":"shark","fact":"A shark is a fish that lives in water."},
-    {"id":"obj_sheep","word":"sheep","fact":"A sheep often has a thick woolly coat."},
-    {"id":"obj_snail","word":"snail","fact":"A snail moves slowly and many have a shell."},
-    {"id":"obj_snake","word":"snake","fact":"A snake moves without legs."},
-    {"id":"obj_squirrel","word":"squirrel","fact":"Many squirrels have bushy tails and climb trees."},
-    {"id":"obj_starfish","word":"starfish","fact":"A starfish is a sea animal shaped like a star."},
-    {"id":"obj_swan","word":"swan","fact":"A swan is a bird with a long neck."},
-    {"id":"obj_trex","word":"T. rex","fact":"T. rex was a dinosaur with a big head and little arms."},
-    {"id":"obj_turkey","word":"turkey","fact":"A turkey is a bird that can spread its tail feathers."},
-    {"id":"obj_unicorn","word":"unicorn","fact":"A unicorn is a make-believe animal with one horn."},
-    {"id":"obj_wolf","word":"wolf","fact":"A wolf is a wild animal related to dogs."},
-    {"id":"obj_wombat","word":"wombat","fact":"A wombat is an Australian animal that digs burrows."},
-    {"id":"obj_yak","word":"yak","fact":"A yak has long shaggy hair and lives in cold mountain areas."}
+    {
+      "id": "obj_baby",
+      "word": "baby",
+      "fact": "A baby is a very young child."
+    },
+    {
+      "id": "obj_bat",
+      "word": "bat",
+      "fact": "A bat is a mammal that can fly."
+    },
+    {
+      "id": "obj_bee",
+      "word": "bee",
+      "fact": "A bee visits flowers."
+    },
+    {
+      "id": "obj_bird",
+      "word": "bird",
+      "fact": "A bird has feathers and a beak."
+    },
+    {
+      "id": "obj_calf",
+      "word": "calf",
+      "fact": "A calf is a baby cow."
+    },
+    {
+      "id": "obj_caterpillar",
+      "word": "caterpillar",
+      "fact": "A caterpillar crawls and can grow into a butterfly or moth."
+    },
+    {
+      "id": "obj_chick",
+      "word": "chick",
+      "fact": "A chick is a baby chicken."
+    },
+    {
+      "id": "obj_cockatoo",
+      "word": "cockatoo",
+      "fact": "A cockatoo is a bird with a crest of feathers."
+    },
+    {
+      "id": "obj_deer",
+      "word": "deer",
+      "fact": "A deer has hooves and often lives in forests or grasslands."
+    },
+    {
+      "id": "obj_dinosaur",
+      "word": "dinosaur",
+      "fact": "Dinosaurs lived long, long ago."
+    },
+    {
+      "id": "obj_dog",
+      "word": "dog",
+      "fact": "A dog is an animal that may bark."
+    },
+    {
+      "id": "obj_donkey",
+      "word": "donkey",
+      "fact": "A donkey has long ears and strong hooves."
+    },
+    {
+      "id": "obj_echidna",
+      "word": "echidna",
+      "fact": "An echidna has spines and a long snout."
+    },
+    {
+      "id": "obj_emu",
+      "word": "emu",
+      "fact": "An emu is a tall Australian bird that cannot fly."
+    },
+    {
+      "id": "obj_flamingo",
+      "word": "flamingo",
+      "fact": "A flamingo is a pink bird with long legs."
+    },
+    {
+      "id": "obj_goat",
+      "word": "goat",
+      "fact": "A goat has hooves and loves to climb."
+    },
+    {
+      "id": "obj_goose",
+      "word": "goose",
+      "fact": "A goose is a bird that can swim."
+    },
+    {
+      "id": "obj_gorilla",
+      "word": "gorilla",
+      "fact": "A gorilla is a large ape."
+    },
+    {
+      "id": "obj_guinea_pig",
+      "word": "guinea pig",
+      "fact": "A guinea pig is a small furry animal."
+    },
+    {
+      "id": "obj_hedgehog",
+      "word": "hedgehog",
+      "fact": "A hedgehog has little spines on its back."
+    },
+    {
+      "id": "obj_hippo",
+      "word": "hippo",
+      "fact": "A hippo is a large animal that spends time in water."
+    },
+    {
+      "id": "obj_horse",
+      "word": "horse",
+      "fact": "A horse has a mane and four hooves."
+    },
+    {
+      "id": "obj_jelly",
+      "word": "jelly",
+      "fact": "Jelly is a soft food that wobbles."
+    },
+    {
+      "id": "obj_jellyfish",
+      "word": "jellyfish",
+      "fact": "A jellyfish floats in the sea."
+    },
+    {
+      "id": "obj_kitten",
+      "word": "kitten",
+      "fact": "A kitten is a baby cat."
+    },
+    {
+      "id": "obj_kookaburra",
+      "word": "kookaburra",
+      "fact": "A kookaburra is an Australian bird with a laughing call."
+    },
+    {
+      "id": "obj_ladybird",
+      "word": "ladybird",
+      "fact": "A ladybird is a little beetle, often with spots."
+    },
+    {
+      "id": "obj_lamb",
+      "word": "lamb",
+      "fact": "A lamb is a baby sheep."
+    },
+    {
+      "id": "obj_leopard",
+      "word": "leopard",
+      "fact": "A leopard is a big cat with spotted fur."
+    },
+    {
+      "id": "obj_lobster",
+      "word": "lobster",
+      "fact": "A lobster lives in the sea and has claws."
+    },
+    {
+      "id": "obj_otter",
+      "word": "otter",
+      "fact": "An otter is a furry animal that swims."
+    },
+    {
+      "id": "obj_peacock",
+      "word": "peacock",
+      "fact": "A peacock can spread its colourful tail feathers."
+    },
+    {
+      "id": "obj_platypus",
+      "word": "platypus",
+      "fact": "A platypus has a flat bill and webbed feet."
+    },
+    {
+      "id": "obj_pony",
+      "word": "pony",
+      "fact": "A pony is a small horse."
+    },
+    {
+      "id": "obj_possum",
+      "word": "possum",
+      "fact": "Many Australian possums climb trees."
+    },
+    {
+      "id": "obj_puppy",
+      "word": "puppy",
+      "fact": "A puppy is a baby dog."
+    },
+    {
+      "id": "obj_rhino",
+      "word": "rhino",
+      "fact": "A rhino has thick skin and a horn on its nose."
+    },
+    {
+      "id": "obj_robot",
+      "word": "robot",
+      "fact": "A robot is a machine that can do tasks."
+    },
+    {
+      "id": "obj_rooster",
+      "word": "rooster",
+      "fact": "A rooster is a male chicken that can crow."
+    },
+    {
+      "id": "obj_rubber_duck",
+      "word": "rubber duck",
+      "fact": "A rubber duck is a toy that can float in the bath."
+    },
+    {
+      "id": "obj_seahorse",
+      "word": "seahorse",
+      "fact": "A seahorse is a fish with a curly tail."
+    },
+    {
+      "id": "obj_seal",
+      "word": "seal",
+      "fact": "A seal swims with flippers."
+    },
+    {
+      "id": "obj_shark",
+      "word": "shark",
+      "fact": "A shark is a fish that lives in water."
+    },
+    {
+      "id": "obj_sheep",
+      "word": "sheep",
+      "fact": "A sheep often has a thick woolly coat."
+    },
+    {
+      "id": "obj_snail",
+      "word": "snail",
+      "fact": "A snail moves slowly and many have a shell."
+    },
+    {
+      "id": "obj_snake",
+      "word": "snake",
+      "fact": "A snake moves without legs."
+    },
+    {
+      "id": "obj_squirrel",
+      "word": "squirrel",
+      "fact": "Many squirrels have bushy tails and climb trees."
+    },
+    {
+      "id": "obj_starfish",
+      "word": "starfish",
+      "fact": "A starfish is a sea animal shaped like a star."
+    },
+    {
+      "id": "obj_swan",
+      "word": "swan",
+      "fact": "A swan is a bird with a long neck."
+    },
+    {
+      "id": "obj_trex",
+      "word": "T. rex",
+      "fact": "T. rex was a dinosaur with a big head and little arms."
+    },
+    {
+      "id": "obj_turkey",
+      "word": "turkey",
+      "fact": "A turkey is a bird that can spread its tail feathers."
+    },
+    {
+      "id": "obj_unicorn",
+      "word": "unicorn",
+      "fact": "A unicorn is a make-believe animal with one horn."
+    },
+    {
+      "id": "obj_wolf",
+      "word": "wolf",
+      "fact": "A wolf is a wild animal related to dogs."
+    },
+    {
+      "id": "obj_wombat",
+      "word": "wombat",
+      "fact": "A wombat is an Australian animal that digs burrows."
+    },
+    {
+      "id": "obj_yak",
+      "word": "yak",
+      "fact": "A yak has long shaggy hair and lives in cold mountain areas."
+    },
+    {
+      "id": "obj_bilby",
+      "word": "bilby",
+      "fact": "A bilby is an Australian animal with big ears and a long nose."
+    },
+    {
+      "id": "obj_budgie",
+      "word": "budgie",
+      "fact": "A budgie is a small parrot."
+    },
+    {
+      "id": "obj_clownfish",
+      "word": "clownfish",
+      "fact": "A clownfish often has orange and white stripes."
+    },
+    {
+      "id": "obj_crocodile",
+      "word": "crocodile",
+      "fact": "A crocodile is a reptile that spends time near water."
+    },
+    {
+      "id": "obj_dingo",
+      "word": "dingo",
+      "fact": "A dingo is a wild dog that lives in Australia."
+    },
+    {
+      "id": "obj_dragonfly",
+      "word": "dragonfly",
+      "fact": "A dragonfly has two pairs of wings."
+    },
+    {
+      "id": "obj_eagle",
+      "word": "eagle",
+      "fact": "An eagle is a bird with strong wings and sharp eyesight."
+    },
+    {
+      "id": "obj_galah",
+      "word": "galah",
+      "fact": "A galah is an Australian cockatoo with pink and grey feathers."
+    },
+    {
+      "id": "obj_goanna",
+      "word": "goanna",
+      "fact": "A goanna is a large Australian lizard."
+    },
+    {
+      "id": "obj_goldfish",
+      "word": "goldfish",
+      "fact": "A goldfish is a fish that swims with fins."
+    },
+    {
+      "id": "obj_grasshopper",
+      "word": "grasshopper",
+      "fact": "A grasshopper has strong back legs for jumping."
+    },
+    {
+      "id": "obj_hamster",
+      "word": "hamster",
+      "fact": "A hamster is a little furry animal with round cheeks."
+    },
+    {
+      "id": "obj_lizard",
+      "word": "lizard",
+      "fact": "A lizard is a reptile with scales."
+    },
+    {
+      "id": "obj_lyrebird",
+      "word": "lyrebird",
+      "fact": "A lyrebird can copy many sounds."
+    },
+    {
+      "id": "obj_magpie",
+      "word": "magpie",
+      "fact": "An Australian magpie has black and white feathers."
+    },
+    {
+      "id": "obj_pelican",
+      "word": "pelican",
+      "fact": "A pelican has a big bill with a pouch."
+    },
+    {
+      "id": "obj_quokka",
+      "word": "quokka",
+      "fact": "A quokka is a small Australian marsupial."
+    },
+    {
+      "id": "obj_sloth",
+      "word": "sloth",
+      "fact": "A sloth moves slowly and spends lots of time in trees."
+    },
+    {
+      "id": "obj_spider",
+      "word": "spider",
+      "fact": "A spider has eight legs."
+    },
+    {
+      "id": "obj_tortoise",
+      "word": "tortoise",
+      "fact": "A tortoise has a hard shell and lives on land."
+    },
+    {
+      "id": "obj_wallaby",
+      "word": "wallaby",
+      "fact": "A wallaby is an animal that hops on its strong back legs."
+    },
+    {
+      "id": "obj_worm",
+      "word": "worm",
+      "fact": "An earthworm has a soft body and moves through soil."
+    },
+    {
+      "id": "obj_aunty",
+      "word": "aunty",
+      "fact": "An aunty is someone you may call part of your family."
+    },
+    {
+      "id": "obj_brother",
+      "word": "brother",
+      "fact": "A brother is a boy or man who is your sibling."
+    },
+    {
+      "id": "obj_cousin",
+      "word": "cousin",
+      "fact": "A cousin is one of your family members."
+    },
+    {
+      "id": "obj_dad",
+      "word": "dad",
+      "fact": "A dad is a parent in some families."
+    },
+    {
+      "id": "obj_grandma",
+      "word": "grandma",
+      "fact": "A grandma is a grandparent."
+    },
+    {
+      "id": "obj_grandpa",
+      "word": "grandpa",
+      "fact": "A grandpa is a grandparent."
+    },
+    {
+      "id": "obj_mum",
+      "word": "mum",
+      "fact": "A mum is a parent in some families."
+    },
+    {
+      "id": "obj_sister",
+      "word": "sister",
+      "fact": "A sister is a girl or woman who is your sibling."
+    },
+    {
+      "id": "obj_uncle",
+      "word": "uncle",
+      "fact": "An uncle is someone you may call part of your family."
+    },
+    {
+      "id": "obj_friend",
+      "word": "friend",
+      "fact": "A friend is someone you enjoy spending time with."
+    },
+    {
+      "id": "obj_builder",
+      "word": "builder",
+      "fact": "A builder helps make houses and other buildings."
+    },
+    {
+      "id": "obj_chef",
+      "word": "chef",
+      "fact": "A chef prepares and cooks food."
+    },
+    {
+      "id": "obj_doctor",
+      "word": "doctor",
+      "fact": "A doctor helps people who are hurt or unwell."
+    },
+    {
+      "id": "obj_farmer",
+      "word": "farmer",
+      "fact": "A farmer grows food or looks after farm animals."
+    },
+    {
+      "id": "obj_firefighter",
+      "word": "firefighter",
+      "fact": "A firefighter helps keep people safe when there is a fire."
+    },
+    {
+      "id": "obj_nurse",
+      "word": "nurse",
+      "fact": "A nurse helps care for people who need medical help."
+    },
+    {
+      "id": "obj_pilot",
+      "word": "pilot",
+      "fact": "A pilot flies an aircraft."
+    },
+    {
+      "id": "obj_teacher",
+      "word": "teacher",
+      "fact": "A teacher helps people learn new things."
+    },
+    {
+      "id": "obj_vet",
+      "word": "vet",
+      "fact": "A vet helps look after animals when they are sick or hurt."
+    }
   ]
 }

@@ -2260,3 +2260,51 @@
 
 **words_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 6,917 bytes, sha256 `5965138d9e5d3a020652b891c732d56f46be0bd11c3da5a1a68ab09bbc643d0e`
 - ✅ `words_bg` → Art/Scenes/words_bg.jpg 1024×1536
+
+**obj_brother.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 354,458 bytes, sha256 `782223f7c1770d44e9593521553a11f4f58e647108d56c452a31093dce0d9aa6`
+- ✅ `obj_brother` → Art/Objects/obj_brother.png 454×900 RGBA (subject fills 60% of its box)
+
+**obj_builder.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 359,099 bytes, sha256 `bdbe42b7dc92033ba2c69970a155ada416cdb233656ef95c62a0b943fa348c07`
+- ✅ `obj_builder` → Art/Objects/obj_builder.png 389×900 RGBA (subject fills 69% of its box)
+
+**obj_chef.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 372,065 bytes, sha256 `fd435707babccde791622a52491403d9f0cf36df0c533ea312828e348e2e83d0`
+- ✅ `obj_chef` → Art/Objects/obj_chef.png 429×900 RGBA (subject fills 67% of its box)
+
+**obj_dad.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 354,209 bytes, sha256 `1b61a8b720c3a25ada789c539a11d5a4eab22b74451c801cde69c64b17e4fec1`
+- ✅ `obj_dad` → Art/Objects/obj_dad.png 488×890 RGBA (subject fills 60% of its box)
+
+**obj_doctor.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 373,833 bytes, sha256 `4f71ae00c269fb8f8660215bfea5b1007e78f63a8a762c5f6bfab79f8dd6c648`
+- ✅ `obj_doctor` → Art/Objects/obj_doctor.png 389×900 RGBA (subject fills 72% of its box)
+
+**obj_farmer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 411,048 bytes, sha256 `cfc52eaeb76fa7c37248e869ff33d9365a64afb1effae5b332c7a6f425c891e3`
+- ✅ `obj_farmer` → Art/Objects/obj_farmer.png 447×900 RGBA (subject fills 66% of its box)
+
+**obj_firefighter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 372,127 bytes, sha256 `8968746f2e987e451c780ce032978c522c953ca2f4bf2047c45d8d02cb075b43`
+- ✅ `obj_firefighter` → Art/Objects/obj_firefighter.png 405×900 RGBA (subject fills 70% of its box)
+
+**obj_friend.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 660,970 bytes, sha256 `40a9ca36ca01a700d5e58a0b55378fe07b71509c885c40491c21de281d2cea28`
+- ✅ `obj_friend` → Art/Objects/obj_friend.png 776×863 RGBA (subject fills 68% of its box)
+
+**obj_grandma.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 436,878 bytes, sha256 `eedfc16861c43f0ca6ad5add17a84762ae05f16912adb1ba3cb4f8c3c9d84a18`
+- ✅ `obj_grandma` → Art/Objects/obj_grandma.png 503×887 RGBA (subject fills 67% of its box)
+
+**obj_grandpa.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 399,019 bytes, sha256 `9f94846f29df807ab3b5c8d3520ac8b5cf0ba35275498cb582d47916d80fa27b`
+- ✅ `obj_grandpa` → Art/Objects/obj_grandpa.png 516×900 RGBA (subject fills 62% of its box)
+
+**obj_mum.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 401,119 bytes, sha256 `efebb26212b94d50db0b84f53ea0630f861b8ff7244ca78724f5443b883b23ae`
+- ✅ `obj_mum` → Art/Objects/obj_mum.png 468×900 RGBA (subject fills 65% of its box)
+
+**obj_nurse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 350,039 bytes, sha256 `dbd5867cb4bb9d19da01001000caef10043391e8888c645315fe302bd27354ac`
+- ✅ `obj_nurse` → Art/Objects/obj_nurse.png 400×900 RGBA (subject fills 67% of its box)
+
+**obj_pilot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 352,373 bytes, sha256 `d0d9d42d917ca2951c5a90d1a3b4e6b6f76082acbd817dac149bf44b673c29d2`
+- ✅ `obj_pilot` → Art/Objects/obj_pilot.png 340×900 RGBA (subject fills 74% of its box)
+
+**obj_teacher.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 390,248 bytes, sha256 `3f6c1085634e69886487a44f2dbdf9549cb2f866b5dc2350c1c00397cbd01eca`
+- ✅ `obj_teacher` → Art/Objects/obj_teacher.png 446×900 RGBA (subject fills 64% of its box)
+
+**obj_uncle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 355,707 bytes, sha256 `880d43d32c9a793291b49b2deb349e7d126cb52bb57ecd8955d7cf3f381db7d5`
+- ✅ `obj_uncle` → Art/Objects/obj_uncle.png 497×872 RGBA (subject fills 60% of its box)
+
+**obj_vet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 342,616 bytes, sha256 `1ac910e1bed8ca38521fe8e6d2d8162927fe2e01926c76c05d746de3c2d7302c`
+- ✅ `obj_vet` → Art/Objects/obj_vet.png 380×900 RGBA (subject fills 68% of its box)

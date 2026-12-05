@@ -169,5 +169,21 @@
  "obj_spider": "first500Words",
  "obj_tortoise": "first500Words",
  "obj_wallaby": "first500Words",
- "obj_worm": "first500Words"
+ "obj_worm": "first500Words",
+ "obj_brother": "first500Words",
+ "obj_builder": "first500Words",
+ "obj_chef": "first500Words",
+ "obj_dad": "first500Words",
+ "obj_doctor": "first500Words",
+ "obj_farmer": "first500Words",
+ "obj_firefighter": "first500Words",
+ "obj_friend": "first500Words",
+ "obj_grandma": "first500Words",
+ "obj_grandpa": "first500Words",
+ "obj_mum": "first500Words",
+ "obj_nurse": "first500Words",
+ "obj_pilot": "first500Words",
+ "obj_teacher": "first500Words",
+ "obj_uncle": "first500Words",
+ "obj_vet": "first500Words"
 }

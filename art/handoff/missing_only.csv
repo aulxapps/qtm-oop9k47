@@ -1,0 +1,448 @@
+status,file,size,character,kind,games,bundled_as,description,brief
+missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
+missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
+missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
+missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
+missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
+missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
+missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
+missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
+missing,bakery_oven.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Friendly toy oven, front view, big rounded glass door glowing warm amber, small cream knobs.",littleBakery-art.md
+missing,bakery_spoon.png,512×512 on mint,no,sprite,littleBakery,Art/Sprites,"Wooden spoon, diagonal (handle to the top right). It follows the child's finger while stirring.",littleBakery-art.md
+missing,bakery_treat_biscuit.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,A plate of plain round biscuits.,littleBakery-art.md
+missing,bakery_treat_bread.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,One golden loaf on a board.,littleBakery-art.md
+missing,bakery_treat_cake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"One round plain sponge cake on a stand, flat top.",littleBakery-art.md
+missing,bakery_treat_cupcake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"Three plain cupcakes on a small tray, **un-iced and plain on top** (toppings are added in the game).",littleBakery-art.md
+missing,construction_bridge.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
+missing,construction_brush.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
+missing,construction_crane.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
+missing,construction_digger.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
+missing,construction_hammer.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
+missing,construction_house.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
+missing,construction_tower.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
+missing,feelings_balloon.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a frog as a balloon bursts into confetti.,feelingsVillage-art.md
+missing,feelings_bedtime.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,"Scene: a kitten in pyjamas beside a bed, moon in the window.",feelingsVillage-art.md
+missing,feelings_birthday.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a mouse with a birthday cake and candles.,feelingsVillage-art.md
+missing,feelings_broken.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a bear looking at a toy car with a wheel off.,feelingsVillage-art.md
+missing,feelings_gift.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a bunny holding a wrapped present.,feelingsVillage-art.md
+missing,feelings_hug.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a duckling being hugged by a big duck.,feelingsVillage-art.md
+missing,feelings_jackbox.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a puppy as a jack-in-the-box pops up.,feelingsVillage-art.md
+missing,feelings_lost.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,"Scene: a bunny looking under a bed, teddy nowhere to be seen.",feelingsVillage-art.md
+missing,feelings_rainpicnic.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a fox at a picnic rug as rain starts.,feelingsVillage-art.md
+missing,feelings_yawn.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: an owl yawning on a branch at dusk.,feelingsVillage-art.md
+missing,icecream_bell.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a golden service bell.,iceCreamFactory-art.md
+missing,icecream_churn.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a toy ice cream churn with a handle.,iceCreamFactory-art.md
+missing,icecream_cone.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A plain wafer cone in a little stand, **empty**.",iceCreamFactory-art.md
+missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a snowflake on a little freezer door.,iceCreamFactory-art.md
+missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
+missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
+missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
+missing,next_blownout.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: the cake with candles out, small curls of smoke.",whatHappensNext-art.md
+missing,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a golden loaf on the tray.,whatHappensNext-art.md
+missing,next_candles.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a cake with three lit candles.,whatHappensNext-art.md
+missing,next_clean.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same puppy clean and fluffy in a towel.,whatHappensNext-art.md
+missing,next_dough.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a ball of dough on a tray at an open toy oven.,whatHappensNext-art.md
+missing,next_icecube.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an ice cube on a plate in sunshine.,whatHappensNext-art.md
+missing,next_melted.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: a puddle with the snowman's hat, scarf and carrot.",whatHappensNext-art.md
+missing,next_muddy.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a puppy with muddy paws beside a bubble bath.,whatHappensNext-art.md
+missing,next_night.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same hill under a lilac night sky with moon and stars.,whatHappensNext-art.md
+missing,next_puddle.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same path with puddles and rain.,whatHappensNext-art.md
+missing,next_raincloud.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a lavender-grey cloud over a dry path.,whatHappensNext-art.md
+missing,next_snowman.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a snowman under a bright sun.,whatHappensNext-art.md
+missing,next_sunset.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"Before: the sun half-way below a hill, peach sky.",whatHappensNext-art.md
+missing,next_tadpole.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a tadpole with two small legs.,whatHappensNext-art.md
+missing,next_water.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a little pool of water on the plate.,whatHappensNext-art.md
+missing,obj_airport.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ambulance.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_apricot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_apron.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_arm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_arrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_aunty.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_avocado.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_back.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bakery.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_barn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bath.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bathers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_beach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_beanie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bed.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_beetle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_beetroot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bike.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bird_cage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_birdbath.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_biscuit.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_blocks.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_blueberry.png,1024×1024 on mint,no,sprite,first500Words iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
+missing,obj_bone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_book.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bookshelf.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bowl.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_brick.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
+missing,obj_bridge.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_broccoli.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_broom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_brother.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bubbles.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_builder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bunting.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_bus.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_butter.png,1024×1024 on mint,no,sprite,first500Words littleBakery,Art/Objects,Block of butter on a little dish.,littleBakery-art.md
+missing,obj_cafe.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cake.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_candle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_capsicum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_car.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_card.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_castanets.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cave.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_celery.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cereal.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_chair.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_chef.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cherry.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
+missing,obj_chin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cinema.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_circle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_clock.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cloud.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_coconut.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_collar.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_comb.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_compost_bin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_confetti.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_coral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_couch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cousin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_crane.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_crayon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_crescent.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cross.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cube.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cucumber.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cupcake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cylinder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_cymbals.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_dad.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_daisy.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_diamond.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_digger.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_doctor.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_doll.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_donut.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_door.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
+missing,obj_dot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_dress.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ears.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_eggplant.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_eyes.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fairy_bread.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fan.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_farm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_farmer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fence.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ferry.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fingers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fire_engine.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_firefighter.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fish_tank.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_flour.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Paper flour bag with a wheat picture (no words).,littleBakery-art.md
+missing,obj_flowerpot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fog.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_food_bowl.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_foot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_forest.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fork.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_fridge.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_friend.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_frost.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_garden_gnome.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_garlic.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_gate.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_gloves.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_glue.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_goanna.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_grandma.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_grandpa.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_grass.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_gum_tree.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_gumboots.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hair.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hairbrush.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hammer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hand.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hard_hat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_harmonica.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_harp.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_head.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_heart.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_heartmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
+missing,obj_heater.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_helicopter.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_hexagon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hill.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hospital.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_house.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_hutch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ice_cream.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_icing.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,"One soft swirl of pink icing (a single dollop, seen from the front).",littleBakery-art.md
+missing,obj_iguana.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_insect.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_jacket.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_jeep.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_jug.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_juice.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_jumper.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_kennel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_kettle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_kindy.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_knee.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ladder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lamington.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lamp.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lawnmower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_leg.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_letterbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lettuce.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_library.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lighthouse.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lightning.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lime.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_log.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lolly.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lunchbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_lyrebird.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_magnet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_magpie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_maracas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mask.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_microphone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mirror.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_motorbike.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mountain.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mouth.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mud.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_museum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_mushroom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_music_box.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_nail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_nappy.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_neck.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_night_light.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_nose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_nurse.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_nuts.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_onion.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_oval.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_oven.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_oyster.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_paint.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pan.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pancake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_park.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_party_hat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_passionfruit.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pasta.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_paw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_peach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pear.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_peas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pentagon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_phone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_piano.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pilot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pineapple.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pizza.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_planet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_plank.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
+missing,obj_playdough.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_playground.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_plum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pool.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_popcorn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_post_office.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_potty.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_prawn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_present.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_puddle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pumpkin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_puzzle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pyjamas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_pyramid.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_quail.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_queens_crown.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_radio.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rain.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rainbow.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_raincoat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rake.png,1024×1024 on mint,no,sprite,first500Words kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
+missing,obj_recorder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rectangle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rice.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rice_ball.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_river.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rocket.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_rockmelon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_roller.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
+missing,obj_roof.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
+missing,obj_rope.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
+missing,obj_rose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_rug.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sand.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sandals.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sandwich.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sausage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_saw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_saxophone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_scarecrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_school.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_scissors.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_scooter.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_screw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_screwdriver.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_seed.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shadow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shampoo.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shed.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shellmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
+missing,obj_ship.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shirt.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shoes.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shop.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shorts.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shoulders.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_shovel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sink.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sister.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_skipping_rope.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_skirt.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sky.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_snow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_snowman.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_socks.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_soup.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_spanner.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sphere.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_spinach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_spiral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sprinkles.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
+missing,obj_square.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_squid.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_stairs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_starmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
+missing,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_stingray.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_storm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_streamer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sugar.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Sugar bowl with a scoop.,littleBakery-art.md
+missing,obj_sun.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_sunflower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sunrise.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sunset.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_supermarket.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_sweet_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_swing.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_table.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tambourine.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tap.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tape_measure.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tea_towel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_teacher.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_teeth.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_television.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_thongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_toaster.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_toes.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_toilet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tongue.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_toolbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_torch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tow_truck.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_toy_car.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tractor.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_train.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_train_set.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_train_station.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tram.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tree.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_triangle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_truck.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_tummy.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ufo.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_ukulele.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_uncle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_ute.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_vacuum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_van.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_vanilla.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
+missing,obj_vegetable_patch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_vet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_volcano.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_wafer.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
+missing,obj_watering_can.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_wattle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_wave.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_wheelbarrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_whisk.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_whiskers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_whistle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_wind.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_window.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
+missing,obj_xylophone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_yacht.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+missing,obj_yoghurt.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_yoyo.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,obj_zigzag.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_zoo.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_zucchini.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+missing,opposites_asleep.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same cat curled up asleep.,oppositesAdventure-art.md
+missing,opposites_awake.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A cat sitting with wide eyes.,oppositesAdventure-art.md
+missing,opposites_big.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A big elephant filling the frame.,oppositesAdventure-art.md
+missing,opposites_closed.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same gift box with its lid on.,oppositesAdventure-art.md
+missing,opposites_cold.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,An ice lolly with frost sparkles.,oppositesAdventure-art.md
+missing,opposites_day.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A hill under a sunny sky.,oppositesAdventure-art.md
+missing,opposites_down.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same balloon resting on the grass.,oppositesAdventure-art.md
+missing,opposites_dry.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same duckling fluffy and dry.,oppositesAdventure-art.md
+missing,opposites_empty.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,"The same glass, empty.",oppositesAdventure-art.md
+missing,opposites_fast.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A rabbit running with speed lines.,oppositesAdventure-art.md
+missing,opposites_full.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A glass full of milk.,oppositesAdventure-art.md
+missing,opposites_hot.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A steaming bowl of soup.,oppositesAdventure-art.md
+missing,opposites_long.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A very long striped scarf.,oppositesAdventure-art.md
+missing,opposites_night.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same hill under a lilac night sky with a moon.,oppositesAdventure-art.md
+missing,opposites_open.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A gift box with its lid off.,oppositesAdventure-art.md
+missing,opposites_short.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A very short striped scarf of the same pattern.,oppositesAdventure-art.md
+missing,opposites_slow.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A snail.,oppositesAdventure-art.md
+missing,opposites_small.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,"A tiny mouse, small in the frame.",oppositesAdventure-art.md
+missing,opposites_up.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A balloon high in the sky above a tiny hill.,oppositesAdventure-art.md
+missing,opposites_wet.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A duckling dripping with water drops.,oppositesAdventure-art.md
+missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
+missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
+missing,sand_heap.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with a soft cone-shaped heap of peach play sand.,kineticSand-art.md
+missing,sand_pour.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: sand pouring from a cup.,kineticSand-art.md
+missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand pressing down.,kineticSand-art.md
+missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
+missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
+missing,sand_tray.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,"A shallow tray of soft lilac play sand, flat, seen at a slight angle.",kineticSand-art.md
+missing,village_door.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,village_house_0.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,village_house_1.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,village_house_2.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,village_house_3.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,village_house_4.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,village_house_5.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
+missing,words_basket.png,1024×1024 on mint,no,sprite,first500Words,Art/Sprites,,
