@@ -1687,3 +1687,33 @@
 
 **cover_puppetTheatre.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,814,940 bytes, sha256 `aa0a7d8e10a1026730758c3588e9db0105c7c034e631646cb1c890b6d244680d`
 - ✅ `cover_puppetTheatre` → Art/Covers/cover_puppetTheatre.jpg 1024×1024
+
+**monster_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 52,248 bytes, sha256 `78117a0f187b1252d69f68d9e3044bbf2eb60f2b8a897ed0bbcd4df22e95e337`
+- ✅ `monster_bg` → Art/Scenes/monster_bg.jpg 1024×1536
+
+**monster_hand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,826 bytes, sha256 `f4c8b95d08b2140712dc7c433ffa337c7e65cb45c8601ce72370cf1a87e1bdb9`
+- ✅ `monster_hand` → Art/Sprites/monster_hand.png 655×811 RGBA (subject fills 62% of its box)
+
+**monster_feather.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 143,418 bytes, sha256 `76ad18a1ac2bccf87a5a544ffbccbb1e13108bab38f77741e29e2cd01163f1f3`
+- ✅ `monster_feather` → Art/Sprites/monster_feather.png 590×844 RGBA (subject fills 64% of its box)
+
+**monster_spring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 122,083 bytes, sha256 `ceb066382b53c93278df5db95cdee4d30e5d73c6d2d30292f6dbe0997d2afa53`
+- ✅ `monster_spring` → Art/Sprites/monster_spring.png 455×761 RGBA (subject fills 63% of its box)
+
+**monster_hug.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 100,655 bytes, sha256 `8a9240cbd1c5185e51d329c97eb9646021dd6a95bb5a8b7991c0468dfacd2318`
+- ✅ `monster_hug` → Art/Sprites/monster_hug.png 861×780 RGBA (subject fills 50% of its box)
+
+**obj_cookie.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 97,228 bytes, sha256 `8825e4afbeb475cfe37819c31afdf51c21a5e3deaa63311e14dbb9af6a0f4a47`
+- ✅ `obj_cookie` → Art/Objects/obj_cookie.png 787×775 RGBA (subject fills 75% of its box)
+
+**obj_pudding.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,349 bytes, sha256 `47594045c991dc364ba69bb59432a68f58ac2e541525a2130ed2eddfe8d66e61`
+- ✅ `obj_pudding` → Art/Objects/obj_pudding.png 811×687 RGBA (subject fills 55% of its box)
+
+**monster_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 52,291 bytes, sha256 `289a3e702978254f92d71fc51014ac4856bbe9571ded8122ff4ba6a1db67e4a8`
+- ✅ `monster_bg` → Art/Scenes/monster_bg.jpg 1024×1536
+
+**monster_spring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 114,632 bytes, sha256 `e5f37b23e4f625a442afb7301283cf30a7f38f4acb9b56e0d34086cb71db4c26`
+- ✅ `monster_spring` → Art/Sprites/monster_spring.png 455×761 RGBA (subject fills 88% of its box)
+
+**monster_spring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 113,738 bytes, sha256 `fcb47a924c17bf5c5d3bf90dc8cfbff2434d125603f2c78dc5b1d8eff818e7ea`
+- ✅ `monster_spring` → Art/Sprites/monster_spring.png 455×761 RGBA (subject fills 89% of its box)

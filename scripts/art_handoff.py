@@ -26,7 +26,7 @@ for g in m:
         r = rows.setdefault(name, dict(file=name + '.png', kind=kind, games=[], status='missing' if name in missing else ('candidate' if name in pending else 'approved')))
         r['games'].append(g)
 ANIMALS = set('puppy kitten bunny rabbit cat dog bear cub cow pig sheep horse goat hen hens rooster goose turkey donkey lamb calf chick duck duckling fish dolphin turtle octopus crab whale penguin seal owl fox mouse lion tiger elephant zebra giraffe monkey parrot koala kangaroo wombat platypus kookaburra emu echidna possum cockatoo dragon unicorn robot monster blob jelly fluff panda baby teddy bee butterfly caterpillar ladybird snail squirrel hedgehog deer hippo camel snake dinosaur trex longneck triceratops bird chicken jellyfish shark starfish lobster swan flamingo peacock bat wolf gorilla leopard rhino yak pony seahorse otter guinea cats frogs bears walker roller helper dancer sleepy squeaky'.split())
-NOT_CHARACTER = {'bakery_spoon', 'obj_antenna', 'obj_bird_cage', 'obj_fish_tank', 'obj_wheels', 'obj_roller'}  # reviewed: objects only
+NOT_CHARACTER = {'monster_hand', 'farm_hand', 'bakery_spoon', 'obj_antenna', 'obj_bird_cage', 'obj_fish_tank', 'obj_wheels', 'obj_roller'}  # reviewed: objects only
 def is_character(name, kind, desc):
     if name in NOT_CHARACTER: return False
     if kind in ('cover', 'background') or name.endswith('_bg'): return False

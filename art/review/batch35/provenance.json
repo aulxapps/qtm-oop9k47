@@ -1,0 +1,63 @@
+{
+ "batch": "batch35",
+ "script": "scripts/compose_art_batch35.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "monster_bg": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "289a3e702978254f92d71fc51014ac4856bbe9571ded8122ff4ba6a1db67e4a8",
+   "bundled": "PoopMachine/Art/Scenes/monster_bg.jpg",
+   "bundled_sha256": "a524554da9be0bed196f6e4f4dd268286463bf21cafc8eee20de36c59b076d7f",
+   "bundled_bytes": 25525,
+   "made_from": "drawn entirely in the script (bubble-gum sky, round jelly hills in the top third, plain floor, plain strip)"
+  },
+  "monster_hand": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "f4c8b95d08b2140712dc7c433ffa337c7e65cb45c8601ce72370cf1a87e1bdb9",
+   "bundled": "PoopMachine/Art/Sprites/monster_hand.png",
+   "bundled_sha256": "fe7dbe155f3dccf6bec95ed2a6cad022223a0b4bd8893131b82cbc2c8a382a6c",
+   "bundled_bytes": 65575,
+   "made_from": "drawn entirely in the script (reuses the open-hand drawing of batch 20) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "monster_feather": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "76ad18a1ac2bccf87a5a544ffbccbb1e13108bab38f77741e29e2cd01163f1f3",
+   "bundled": "PoopMachine/Art/Sprites/monster_feather.png",
+   "bundled_sha256": "bc483051fc840e4f1d4063c89c21d2f42126b4b1a93c082f0b709a3c37c5c934",
+   "bundled_bytes": 152816,
+   "made_from": "drawn entirely in the script (reuses the feather drawing of batch 18) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "monster_spring": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "fcb47a924c17bf5c5d3bf90dc8cfbff2434d125603f2c78dc5b1d8eff818e7ea",
+   "bundled": "PoopMachine/Art/Sprites/monster_spring.png",
+   "bundled_sha256": "7e5509ce2493161140fef17df8ff588bbd5ba0e3ffd9211d51bd6e376f5fc66a",
+   "bundled_bytes": 116486,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "monster_hug": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "8a9240cbd1c5185e51d329c97eb9646021dd6a95bb5a8b7991c0468dfacd2318",
+   "bundled": "PoopMachine/Art/Sprites/monster_hug.png",
+   "bundled_sha256": "a7cb3390755994a632cb184941bf4c345ab56c31a3a8e3e068e52012d2824f0a",
+   "bundled_bytes": 111075,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_cookie": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "8825e4afbeb475cfe37819c31afdf51c21a5e3deaa63311e14dbb9af6a0f4a47",
+   "bundled": "PoopMachine/Art/Objects/obj_cookie.png",
+   "bundled_sha256": "69c09a47dcdf78c5e3f95b376f6f62d6b4dc314710bb373f43790cce41a8cb41",
+   "bundled_bytes": 104589,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_pudding": {
+   "game": "squishyMonsterLand",
+   "source_sha256": "47594045c991dc364ba69bb59432a68f58ac2e541525a2130ed2eddfe8d66e61",
+   "bundled": "PoopMachine/Art/Objects/obj_pudding.png",
+   "bundled_sha256": "34bf1866957d6ddea0b95f9b456b4d5682f5f4687a13da104fb566313dfdc0cf",
+   "bundled_bytes": 78797,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

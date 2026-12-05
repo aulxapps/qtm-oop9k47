@@ -5328,7 +5328,14 @@
     "monster_blob",
     "monster_jelly",
     "monster_fluff",
-    "cover_squishyMonsterLand"
+    "cover_squishyMonsterLand",
+    "monster_bg",
+    "monster_hand",
+    "monster_feather",
+    "monster_spring",
+    "monster_hug",
+    "obj_cookie",
+    "obj_pudding"
    ]
   },
   "snowWonderland": {

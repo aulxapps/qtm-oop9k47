@@ -1,10 +1,8 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,farm_hand.png,512×512 on mint,yes,sprite,happyFarm,Art/Sprites,Button picture: an open child's hand.,happyFarm-art.md
 missing,feelings_happy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: a round cream face with a big smile and curved happy eyes.,feelingsVillage-art.md
 missing,feelings_sad.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with a small frown and one tear.,feelingsVillage-art.md
 missing,feelings_sleepy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with closed eyes and a little yawn.,feelingsVillage-art.md
 missing,feelings_surprised.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with wide eyes and a round open mouth.,feelingsVillage-art.md
-missing,monster_hand.png,512×512 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,Button picture: an open child's hand.,squishyMonsterLand-art.md
 missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 missing,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
@@ -133,6 +131,7 @@ missing,construction_tower.png,1024×1024 on mint,no,sprite,constructionParadise
 missing,farm_bg.png,1024×1536 RGB,no,background,happyFarm,Art/Scenes (jpg),"A sunny farmyard: barn, fence and rolling fields in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",happyFarm-art.md
 missing,farm_can.png,512×512 on mint,no,sprite,happyFarm,Art/Sprites,Button picture: a small watering can.,happyFarm-art.md
 missing,farm_field.png,1024×1024 on mint,no,sprite,happyFarm,Art/Sprites,A small ploughed vegetable patch with a scarecrow-free fence.,happyFarm-art.md
+missing,farm_hand.png,512×512 on mint,no,sprite,happyFarm,Art/Sprites,Button picture: an open child's hand.,happyFarm-art.md
 missing,farm_milking.png,512×512 on mint,no,sprite,happyFarm,Art/Sprites,Button picture: a milk pail with a drop.,happyFarm-art.md
 missing,farm_nest.png,512×512 on mint,no,sprite,happyFarm,Art/Sprites,Button picture: a straw nest.,happyFarm-art.md
 missing,farm_sun.png,512×512 on mint,no,sprite,happyFarm,Art/Sprites,Button picture: a warm smiling sun.,happyFarm-art.md
@@ -155,10 +154,6 @@ missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Spri
 missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
 missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
 missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,monster_bg.png,1024×1536 RGB,no,background,squishyMonsterLand,Art/Scenes (jpg),"A candy-coloured monster meadow: jelly hills and a bubble-gum sky in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",squishyMonsterLand-art.md
-missing,monster_feather.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a tickling feather.,squishyMonsterLand-art.md
-missing,monster_hug.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: two arms hugging a heart.,squishyMonsterLand-art.md
-missing,monster_spring.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a bouncy spring.,squishyMonsterLand-art.md
 missing,next_bg.png,1024×1536 RGB,no,background,whatHappensNext,Art/Scenes (jpg),"A storyteller's corner: bunting and a round window in the top half with a plain easel in the middle (the ""before"" picture is shown on it), a rug below for the cards. No text.",whatHappensNext-art.md
 missing,next_blownout.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: the cake with candles out, small curls of smoke.",whatHappensNext-art.md
 missing,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a golden loaf on the tray.,whatHappensNext-art.md
@@ -248,7 +243,6 @@ missing,obj_comb.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_compost_bin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_cone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_confetti.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_cookie.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Objects,"Monster things: a tiny top hat, round glasses, a cookie, a wobbly pudding, a star, a ball.",squishyMonsterLand-art.md
 missing,obj_coral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_cot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_couch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -427,7 +421,6 @@ missing,obj_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_potty.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_prawn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_present.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pudding.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Objects,"Monster things: a tiny top hat, round glasses, a cookie, a wobbly pudding, a star, a ball.",squishyMonsterLand-art.md
 missing,obj_puddle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pumpkin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_puzzle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -861,6 +854,11 @@ candidate,market_bg.png,1024×1536 RGB,no,background,littleSupermarket,Art/Scene
 candidate,market_till.png,512×512 on mint,no,sprite,littleSupermarket,Art/Sprites,"A friendly toy cash register (rounded, lavender, one big golden button). Shown small inside a round white button, so bold and simple.",littleSupermarket-art.md
 candidate,memory_bg.png,1024×1536 RGB,no,background,memoryMansion,Art/Scenes (jpg),"A mansion hallway: wallpaper and a chandelier in the top half with a plain arched alcove in the middle (picture and door are shown there), a chequered floor below for the cards. No text.",memoryMansion-art.md
 candidate,memory_door.png,512×512 on mint,no,sprite,memoryMansion,Art/Sprites,"A friendly round-topped mansion door, front view, closed, lavender with a golden knob, filling the frame (1024×1024 is fine).",memoryMansion-art.md
+candidate,monster_bg.png,1024×1536 RGB,no,background,squishyMonsterLand,Art/Scenes (jpg),"A candy-coloured monster meadow: jelly hills and a bubble-gum sky in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",squishyMonsterLand-art.md
+candidate,monster_feather.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a tickling feather.,squishyMonsterLand-art.md
+candidate,monster_hand.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: an open child's hand.,squishyMonsterLand-art.md
+candidate,monster_hug.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: two arms hugging a heart.,squishyMonsterLand-art.md
+candidate,monster_spring.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a bouncy spring.,squishyMonsterLand-art.md
 candidate,numcon_bg.png,1024×1536 RGB,no,background,numberConstruction,Art/Scenes (jpg),"Toy building site: pale sky and a low fence in the top half with a **plain, level sandy strip across rows 420–620** (the digger and its row of up to six blocks sit there); calm sand below for the number cards. No blocks, vehicles or signs painted in.",numberConstruction-art.md
 candidate,numcon_block.png,512×512 on mint,no,sprite,numberConstruction,Art/Sprites,"One building block, front view, square with soft corners, golden yellow, plain (no letter, number or dots). Up to six are shown in a row, touching, so the sides must be straight.",numberConstruction-art.md
 candidate,numcon_digger.png,1024×1024 on mint,no,sprite,numberConstruction,Art/Sprites,"Toy digger, side view, facing right (towards the blocks), turquoise with a coral bucket, wheels on the bottom edge.",numberConstruction-art.md
@@ -890,6 +888,7 @@ candidate,obj_cape.png,1024×1024 on mint,no,sprite,animalFashionStudio fantasyC
 candidate,obj_carrot.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket animalDoctor healthyHabits myLittleDragon snowWonderland ultimatePoopMachine happyFarm,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
 candidate,obj_cheese.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket ultimatePoopMachine,Art/Objects,"Dinner list: a carrot with its green top, a tomato, a corn cob, a wedge of cheese.",littleSupermarket-art.md
 candidate,obj_coin.png,1024×1024 on mint,no,sprite,oceanLab pirateIsland,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
+candidate,obj_cookie.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Objects,"Monster things: a tiny top hat, round glasses, a cookie, a wobbly pudding, a star, a ball.",squishyMonsterLand-art.md
 candidate,obj_core.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_corn.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket ultimatePoopMachine happyFarm,Art/Objects,"Farm things: a hay bundle, a bucket, a corn cob, an egg, a basket, a seed packet (picture only), a carrot. Several are shared with other games.",happyFarm-art.md
 candidate,obj_cotton.png,1024×1024 on mint,no,sprite,animalDoctor,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
@@ -945,6 +944,7 @@ candidate,obj_peel.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,
 candidate,obj_pillow.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_plate.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_polish_cloth.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
+candidate,obj_pudding.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Objects,"Monster things: a tiny top hat, round glasses, a cookie, a wobbly pudding, a star, a ball.",squishyMonsterLand-art.md
 candidate,obj_ramp.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_rock.png,1024×1024 on mint,no,sprite,first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_scarf.png,1024×1024 on mint,no,sprite,first500Words snowWonderland animalFashionStudio,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
