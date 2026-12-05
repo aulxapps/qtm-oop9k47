@@ -40,6 +40,9 @@ for pack, t in prov:
     for p in (f'PoopMachine/Audio/OopsyMusic/oopsy_loop_{t["filename"]}', f'audio/review/{pack}/{t["filename"]}'):
         check(os.path.exists(os.path.join(ROOT, p)) and hashlib.sha256(open(os.path.join(ROOT, p), 'rb').read()).hexdigest() == t['sha256'], f'{p} missing or changed')
 facts = json.load(open(os.path.join(ROOT, 'PoopMachine/Wonderverse/Learning/VocabularyFacts.json')))['entries']
+import csv
+words500 = {r['file'][:-4] for r in csv.DictReader(open(os.path.join(ROOT, 'art/handoff/pending_art.csv'), encoding='utf-8')) if r['file'].startswith('obj_') and 'first500Words' in r['games'].split()}
+check(words500 <= {e['id'] for e in facts}, f'First 500 Words without a teaching fact: {sorted(words500 - {e["id"] for e in facts})[:5]}')
 check(len({e['id'] for e in facts}) == len(facts) and all(len(e['fact'].split()) <= 14 for e in facts), 'vocabulary facts repeat or are too long for a toddler')
 check('VocabularyFacts.fact(w)' in kit, 'the teaching step does not read the fact after the word')
 ip = json.load(open(os.path.join(ROOT, 'audio/review/oopsy-instrument-preview/instrument-provenance.json')))

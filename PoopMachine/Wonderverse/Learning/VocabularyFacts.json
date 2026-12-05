@@ -1437,6 +1437,1191 @@
       "id": "obj_juice",
       "word": "juice",
       "fact": "Juice is liquid from fruit or vegetables."
+    },
+    {
+      "id": "obj_apron",
+      "word": "apron",
+      "fact": "An apron helps protect clothes while cooking or making things."
+    },
+    {
+      "id": "obj_bath",
+      "word": "bath",
+      "fact": "A bath is a tub where you can wash with a grown-up helping."
+    },
+    {
+      "id": "obj_bathers",
+      "word": "bathers",
+      "fact": "Bathers are clothes for swimming."
+    },
+    {
+      "id": "obj_beanie",
+      "word": "beanie",
+      "fact": "A beanie is a soft hat that helps keep your head warm."
+    },
+    {
+      "id": "obj_bed",
+      "word": "bed",
+      "fact": "A bed is a place to rest and sleep."
+    },
+    {
+      "id": "obj_bin",
+      "word": "bin",
+      "fact": "A bin holds things we need to throw away."
+    },
+    {
+      "id": "obj_bird_cage",
+      "word": "bird cage",
+      "fact": "A bird cage is a special enclosure for a pet bird."
+    },
+    {
+      "id": "obj_birdbath",
+      "word": "birdbath",
+      "fact": "A birdbath holds water where birds can drink or wash."
+    },
+    {
+      "id": "obj_bone",
+      "word": "bone",
+      "fact": "A bone is a hard part inside many animals that helps support the body."
+    },
+    {
+      "id": "obj_book",
+      "word": "book",
+      "fact": "A book has pages with pictures or words."
+    },
+    {
+      "id": "obj_bookshelf",
+      "word": "bookshelf",
+      "fact": "A bookshelf holds books."
+    },
+    {
+      "id": "obj_bowl",
+      "word": "bowl",
+      "fact": "A bowl is a round container that can hold food."
+    },
+    {
+      "id": "obj_broom",
+      "word": "broom",
+      "fact": "A broom helps sweep the floor."
+    },
+    {
+      "id": "obj_bubbles",
+      "word": "bubbles",
+      "fact": "Bubbles are little pockets of air surrounded by a thin film of liquid."
+    },
+    {
+      "id": "obj_bunting",
+      "word": "bunting",
+      "fact": "Bunting is a string of small flags used for decoration."
+    },
+    {
+      "id": "obj_candle",
+      "word": "candle",
+      "fact": "A candle can give light when a grown-up lights it."
+    },
+    {
+      "id": "obj_card",
+      "word": "card",
+      "fact": "A card is thick paper that can hold a picture or message."
+    },
+    {
+      "id": "obj_chair",
+      "word": "chair",
+      "fact": "A chair is something you can sit on."
+    },
+    {
+      "id": "obj_clock",
+      "word": "clock",
+      "fact": "A clock helps us tell the time."
+    },
+    {
+      "id": "obj_collar",
+      "word": "collar",
+      "fact": "A collar can go around a pet's neck."
+    },
+    {
+      "id": "obj_comb",
+      "word": "comb",
+      "fact": "A comb helps tidy hair."
+    },
+    {
+      "id": "obj_compost_bin",
+      "word": "compost bin",
+      "fact": "A compost bin holds food scraps and plant material that can break down."
+    },
+    {
+      "id": "obj_confetti",
+      "word": "confetti",
+      "fact": "Confetti is made of little colourful pieces used for celebrations."
+    },
+    {
+      "id": "obj_cot",
+      "word": "cot",
+      "fact": "A cot is a small bed for a baby."
+    },
+    {
+      "id": "obj_couch",
+      "word": "couch",
+      "fact": "A couch is a soft seat that can fit more than one person."
+    },
+    {
+      "id": "obj_crayon",
+      "word": "crayon",
+      "fact": "A crayon is a coloured stick for drawing."
+    },
+    {
+      "id": "obj_door",
+      "word": "door",
+      "fact": "A door opens and closes an entrance."
+    },
+    {
+      "id": "obj_dress",
+      "word": "dress",
+      "fact": "A dress is a piece of clothing that hangs down from the shoulders."
+    },
+    {
+      "id": "obj_fan",
+      "word": "fan",
+      "fact": "A fan moves air around."
+    },
+    {
+      "id": "obj_fence",
+      "word": "fence",
+      "fact": "A fence makes a boundary around an area."
+    },
+    {
+      "id": "obj_fish_tank",
+      "word": "fish tank",
+      "fact": "A fish tank is a container with water for fish to live in."
+    },
+    {
+      "id": "obj_flour",
+      "word": "flour",
+      "fact": "Flour is a fine powder made from grains, often used in baking."
+    },
+    {
+      "id": "obj_food_bowl",
+      "word": "food bowl",
+      "fact": "A food bowl holds food, including food for a pet."
+    },
+    {
+      "id": "obj_fork",
+      "word": "fork",
+      "fact": "A fork has little prongs that help pick up food."
+    },
+    {
+      "id": "obj_fridge",
+      "word": "fridge",
+      "fact": "A fridge keeps food cool."
+    },
+    {
+      "id": "obj_gate",
+      "word": "gate",
+      "fact": "A gate opens and closes a gap in a fence."
+    },
+    {
+      "id": "obj_gloves",
+      "word": "gloves",
+      "fact": "Gloves cover your hands."
+    },
+    {
+      "id": "obj_glue",
+      "word": "glue",
+      "fact": "Glue helps stick things together."
+    },
+    {
+      "id": "obj_gumboots",
+      "word": "gumboots",
+      "fact": "Gumboots help keep your feet dry in wet weather."
+    },
+    {
+      "id": "obj_hairbrush",
+      "word": "hairbrush",
+      "fact": "A hairbrush helps tidy hair."
+    },
+    {
+      "id": "obj_heartmould",
+      "word": "heartmould",
+      "fact": "A heart mould makes a heart shape in soft play material."
+    },
+    {
+      "id": "obj_heater",
+      "word": "heater",
+      "fact": "A heater makes a space warmer."
+    },
+    {
+      "id": "obj_hose",
+      "word": "hose",
+      "fact": "A hose is a long tube that carries water."
+    },
+    {
+      "id": "obj_hutch",
+      "word": "hutch",
+      "fact": "A hutch is a sheltered home for some small pets."
+    },
+    {
+      "id": "obj_icing",
+      "word": "icing",
+      "fact": "Icing is a sweet topping for cakes."
+    },
+    {
+      "id": "obj_jacket",
+      "word": "jacket",
+      "fact": "A jacket is a piece of clothing worn over other clothes."
+    },
+    {
+      "id": "obj_jug",
+      "word": "jug",
+      "fact": "A jug has a handle and is used for pouring."
+    },
+    {
+      "id": "obj_jumper",
+      "word": "jumper",
+      "fact": "A jumper is a warm piece of clothing for your upper body."
+    },
+    {
+      "id": "obj_kennel",
+      "word": "kennel",
+      "fact": "A kennel is a small shelter for a dog."
+    },
+    {
+      "id": "obj_kettle",
+      "word": "kettle",
+      "fact": "A kettle heats water. Let a grown-up use it."
+    },
+    {
+      "id": "obj_lamp",
+      "word": "lamp",
+      "fact": "A lamp gives us light."
+    },
+    {
+      "id": "obj_lawnmower",
+      "word": "lawnmower",
+      "fact": "A lawnmower cuts grass. It is a grown-up tool."
+    },
+    {
+      "id": "obj_lead",
+      "word": "lead",
+      "fact": "A lead helps a grown-up guide a pet safely."
+    },
+    {
+      "id": "obj_letterbox",
+      "word": "letterbox",
+      "fact": "A letterbox holds letters and other mail."
+    },
+    {
+      "id": "obj_lunchbox",
+      "word": "lunchbox",
+      "fact": "A lunchbox holds food to take with you."
+    },
+    {
+      "id": "obj_magnet",
+      "word": "magnet",
+      "fact": "A magnet can attract some kinds of metal."
+    },
+    {
+      "id": "obj_mask",
+      "word": "mask",
+      "fact": "A mask covers part or all of the face."
+    },
+    {
+      "id": "obj_mirror",
+      "word": "mirror",
+      "fact": "A mirror shows a reflection."
+    },
+    {
+      "id": "obj_nappy",
+      "word": "nappy",
+      "fact": "A nappy helps keep a baby clean and dry."
+    },
+    {
+      "id": "obj_night_light",
+      "word": "night light",
+      "fact": "A night light gives a gentle light in the dark."
+    },
+    {
+      "id": "obj_oven",
+      "word": "oven",
+      "fact": "An oven cooks food with heat. A grown-up uses it safely."
+    },
+    {
+      "id": "obj_paint",
+      "word": "paint",
+      "fact": "Paint adds colour to a surface."
+    },
+    {
+      "id": "obj_pan",
+      "word": "pan",
+      "fact": "A pan holds food while a grown-up cooks it."
+    },
+    {
+      "id": "obj_party_hat",
+      "word": "party hat",
+      "fact": "A party hat is a fun hat for a celebration."
+    },
+    {
+      "id": "obj_phone",
+      "word": "phone",
+      "fact": "A phone helps people talk to each other from far away."
+    },
+    {
+      "id": "obj_playdough",
+      "word": "playdough",
+      "fact": "Playdough is soft material you can shape and squish."
+    },
+    {
+      "id": "obj_pot",
+      "word": "pot",
+      "fact": "A pot is a container used for cooking or growing plants."
+    },
+    {
+      "id": "obj_potty",
+      "word": "potty",
+      "fact": "A potty is a small toilet for young children learning to use one."
+    },
+    {
+      "id": "obj_present",
+      "word": "present",
+      "fact": "A present is something someone gives to another person."
+    },
+    {
+      "id": "obj_pyjamas",
+      "word": "pyjamas",
+      "fact": "Pyjamas are clothes for resting or sleeping."
+    },
+    {
+      "id": "obj_queens_crown",
+      "word": "queens crown",
+      "fact": "A crown is a special headpiece a queen or king may wear."
+    },
+    {
+      "id": "obj_radio",
+      "word": "radio",
+      "fact": "A radio plays sounds such as music and people talking."
+    },
+    {
+      "id": "obj_raincoat",
+      "word": "raincoat",
+      "fact": "A raincoat helps keep your clothes dry in rain."
+    },
+    {
+      "id": "obj_rake",
+      "word": "rake",
+      "fact": "A rake has prongs that help gather leaves or smooth soil."
+    },
+    {
+      "id": "obj_roller",
+      "word": "roller",
+      "fact": "A roller can help make soft play material flat."
+    },
+    {
+      "id": "obj_rug",
+      "word": "rug",
+      "fact": "A rug is a soft covering for part of a floor."
+    },
+    {
+      "id": "obj_sandals",
+      "word": "sandals",
+      "fact": "Sandals are open shoes that have straps."
+    },
+    {
+      "id": "obj_saw",
+      "word": "saw",
+      "fact": "A saw is a grown-up tool for cutting things."
+    },
+    {
+      "id": "obj_scissors",
+      "word": "scissors",
+      "fact": "Scissors have two blades for cutting. Use child-safe scissors with a grown-up."
+    },
+    {
+      "id": "obj_shampoo",
+      "word": "shampoo",
+      "fact": "Shampoo helps wash hair."
+    },
+    {
+      "id": "obj_shellmould",
+      "word": "shellmould",
+      "fact": "A shell mould makes a shell shape in soft play material."
+    },
+    {
+      "id": "obj_shirt",
+      "word": "shirt",
+      "fact": "A shirt is a piece of clothing for the upper body."
+    },
+    {
+      "id": "obj_shoes",
+      "word": "shoes",
+      "fact": "Shoes cover and protect your feet."
+    },
+    {
+      "id": "obj_shorts",
+      "word": "shorts",
+      "fact": "Shorts are trousers that end above or near the knees."
+    },
+    {
+      "id": "obj_shovel",
+      "word": "shovel",
+      "fact": "A shovel helps move soil or sand."
+    },
+    {
+      "id": "obj_sink",
+      "word": "sink",
+      "fact": "A sink holds water for washing hands or things."
+    },
+    {
+      "id": "obj_skipping_rope",
+      "word": "skipping rope",
+      "fact": "A skipping rope is a rope used for jumping and play."
+    },
+    {
+      "id": "obj_skirt",
+      "word": "skirt",
+      "fact": "A skirt is a piece of clothing that hangs from the waist."
+    },
+    {
+      "id": "obj_socks",
+      "word": "socks",
+      "fact": "Socks are soft clothes for your feet."
+    },
+    {
+      "id": "obj_spanner",
+      "word": "spanner",
+      "fact": "A spanner is a grown-up tool for turning nuts and bolts."
+    },
+    {
+      "id": "obj_sprinkles",
+      "word": "sprinkles",
+      "fact": "Sprinkles are tiny colourful pieces used to decorate sweet foods."
+    },
+    {
+      "id": "obj_stairs",
+      "word": "stairs",
+      "fact": "Stairs are steps that lead up or down."
+    },
+    {
+      "id": "obj_starmould",
+      "word": "starmould",
+      "fact": "A star mould makes a star shape in soft play material."
+    },
+    {
+      "id": "obj_stick",
+      "word": "stick",
+      "fact": "A stick is a small piece of wood from a tree or plant."
+    },
+    {
+      "id": "obj_streamer",
+      "word": "streamer",
+      "fact": "A streamer is a long strip of colourful decoration."
+    },
+    {
+      "id": "obj_sugar",
+      "word": "sugar",
+      "fact": "Sugar is a sweet ingredient used in some foods."
+    },
+    {
+      "id": "obj_swing",
+      "word": "swing",
+      "fact": "A swing is a seat that moves back and forth."
+    },
+    {
+      "id": "obj_table",
+      "word": "table",
+      "fact": "A table has a flat top for putting things on."
+    },
+    {
+      "id": "obj_tap",
+      "word": "tap",
+      "fact": "A tap lets water flow from a pipe."
+    },
+    {
+      "id": "obj_tea_towel",
+      "word": "tea towel",
+      "fact": "A tea towel is a cloth for drying dishes."
+    },
+    {
+      "id": "obj_television",
+      "word": "television",
+      "fact": "A television shows pictures and plays sounds."
+    },
+    {
+      "id": "obj_thongs",
+      "word": "thongs",
+      "fact": "Thongs are open shoes with a strap between the toes."
+    },
+    {
+      "id": "obj_toaster",
+      "word": "toaster",
+      "fact": "A toaster warms and browns bread. Let a grown-up use it."
+    },
+    {
+      "id": "obj_toilet",
+      "word": "toilet",
+      "fact": "A toilet is a place to use when you need to wee or poo."
+    },
+    {
+      "id": "obj_tongs",
+      "word": "tongs",
+      "fact": "Tongs help pick up things by squeezing their two sides."
+    },
+    {
+      "id": "obj_torch",
+      "word": "torch",
+      "fact": "A torch gives portable light."
+    },
+    {
+      "id": "obj_vacuum",
+      "word": "vacuum",
+      "fact": "A vacuum cleaner helps pick up dust and dirt."
+    },
+    {
+      "id": "obj_vanilla",
+      "word": "vanilla",
+      "fact": "Vanilla is a flavour that comes from a plant."
+    },
+    {
+      "id": "obj_wafer",
+      "word": "wafer",
+      "fact": "A wafer is a thin, light, crisp food."
+    },
+    {
+      "id": "obj_watering_can",
+      "word": "watering can",
+      "fact": "A watering can holds water for plants."
+    },
+    {
+      "id": "obj_wheelbarrow",
+      "word": "wheelbarrow",
+      "fact": "A wheelbarrow has a wheel and handles for carrying things."
+    },
+    {
+      "id": "obj_whisk",
+      "word": "whisk",
+      "fact": "A whisk helps mix ingredients together."
+    },
+    {
+      "id": "obj_window",
+      "word": "window",
+      "fact": "A window lets light into a building."
+    },
+    {
+      "id": "obj_brick",
+      "word": "brick",
+      "fact": "A brick is a hard block used to build things."
+    },
+    {
+      "id": "obj_plank",
+      "word": "plank",
+      "fact": "A plank is a long flat piece of wood."
+    },
+    {
+      "id": "obj_roof",
+      "word": "roof",
+      "fact": "A roof covers the top of a building."
+    },
+    {
+      "id": "obj_rope",
+      "word": "rope",
+      "fact": "A rope is made of strong strands twisted or woven together."
+    },
+    {
+      "id": "obj_hammer",
+      "word": "hammer",
+      "fact": "A hammer is a grown-up tool that can tap things into place."
+    },
+    {
+      "id": "obj_screwdriver",
+      "word": "screwdriver",
+      "fact": "A screwdriver is a grown-up tool for turning screws."
+    },
+    {
+      "id": "obj_screw",
+      "word": "screw",
+      "fact": "A screw is a small fastener with a spiral ridge."
+    },
+    {
+      "id": "obj_nail",
+      "word": "nail",
+      "fact": "A nail is a small pointed fastener used to join things."
+    },
+    {
+      "id": "obj_tape_measure",
+      "word": "tape measure",
+      "fact": "A tape measure helps measure how long something is."
+    },
+    {
+      "id": "obj_toolbox",
+      "word": "toolbox",
+      "fact": "A toolbox holds tools."
+    },
+    {
+      "id": "obj_hard_hat",
+      "word": "hard hat",
+      "fact": "A hard hat helps protect a grown-up's head at a work site."
+    },
+    {
+      "id": "obj_ladder",
+      "word": "ladder",
+      "fact": "A ladder has steps for climbing. Children need a grown-up nearby."
+    },
+    {
+      "id": "obj_arrow",
+      "word": "arrow",
+      "fact": "An arrow points in a direction."
+    },
+    {
+      "id": "obj_circle",
+      "word": "circle",
+      "fact": "A circle is round and has no corners."
+    },
+    {
+      "id": "obj_cone",
+      "word": "cone",
+      "fact": "A cone has a round base and a point at the top."
+    },
+    {
+      "id": "obj_crescent",
+      "word": "crescent",
+      "fact": "A crescent is a curved shape like a thin moon."
+    },
+    {
+      "id": "obj_cross",
+      "word": "cross",
+      "fact": "A cross has two lines or bars that meet across each other."
+    },
+    {
+      "id": "obj_cube",
+      "word": "cube",
+      "fact": "A cube has six square faces."
+    },
+    {
+      "id": "obj_cylinder",
+      "word": "cylinder",
+      "fact": "A cylinder has two round flat ends and a curved side."
+    },
+    {
+      "id": "obj_diamond",
+      "word": "diamond",
+      "fact": "A diamond shape has four sides and often looks like a tilted square."
+    },
+    {
+      "id": "obj_dot",
+      "word": "dot",
+      "fact": "A dot is a small round mark."
+    },
+    {
+      "id": "obj_heart",
+      "word": "heart",
+      "fact": "A heart shape has two round bumps on top and a point below."
+    },
+    {
+      "id": "obj_hexagon",
+      "word": "hexagon",
+      "fact": "A hexagon is a shape with six sides."
+    },
+    {
+      "id": "obj_oval",
+      "word": "oval",
+      "fact": "An oval is a rounded shape that is longer in one direction."
+    },
+    {
+      "id": "obj_pentagon",
+      "word": "pentagon",
+      "fact": "A pentagon is a shape with five sides."
+    },
+    {
+      "id": "obj_pyramid",
+      "word": "pyramid",
+      "fact": "A pyramid has a flat base and sides that meet at a point."
+    },
+    {
+      "id": "obj_rectangle",
+      "word": "rectangle",
+      "fact": "A rectangle has four sides and four square corners."
+    },
+    {
+      "id": "obj_sphere",
+      "word": "sphere",
+      "fact": "A sphere is a round solid shape like a ball."
+    },
+    {
+      "id": "obj_spiral",
+      "word": "spiral",
+      "fact": "A spiral is a curve that winds around a centre."
+    },
+    {
+      "id": "obj_square",
+      "word": "square",
+      "fact": "A square has four equal sides and four square corners."
+    },
+    {
+      "id": "obj_triangle",
+      "word": "triangle",
+      "fact": "A triangle has three sides and three corners."
+    },
+    {
+      "id": "obj_zigzag",
+      "word": "zigzag",
+      "fact": "A zigzag is a line that turns one way and then the other."
+    },
+    {
+      "id": "obj_bear",
+      "word": "bear",
+      "fact": "A bear is a large furry animal with strong paws."
+    },
+    {
+      "id": "obj_butterfly",
+      "word": "butterfly",
+      "fact": "A butterfly has wings and starts life as a tiny egg."
+    },
+    {
+      "id": "obj_camel",
+      "word": "camel",
+      "fact": "A camel has one or two humps on its back."
+    },
+    {
+      "id": "obj_cat",
+      "word": "cat",
+      "fact": "A cat is an animal that can purr."
+    },
+    {
+      "id": "obj_cow",
+      "word": "cow",
+      "fact": "A cow is a large farm animal that can moo."
+    },
+    {
+      "id": "obj_crab",
+      "word": "crab",
+      "fact": "A crab has a hard shell and claws."
+    },
+    {
+      "id": "obj_dolphin",
+      "word": "dolphin",
+      "fact": "A dolphin is a mammal that swims in water and breathes air."
+    },
+    {
+      "id": "obj_duck",
+      "word": "duck",
+      "fact": "A duck is a bird with a flat bill and webbed feet."
+    },
+    {
+      "id": "obj_elephant",
+      "word": "elephant",
+      "fact": "An elephant has a long trunk and large ears."
+    },
+    {
+      "id": "obj_fish",
+      "word": "fish",
+      "fact": "A fish lives in water and usually swims with fins."
+    },
+    {
+      "id": "obj_fox",
+      "word": "fox",
+      "fact": "A fox has a pointed nose and a bushy tail."
+    },
+    {
+      "id": "obj_frog",
+      "word": "frog",
+      "fact": "A frog is an animal that often hops and lives near water."
+    },
+    {
+      "id": "obj_giraffe",
+      "word": "giraffe",
+      "fact": "A giraffe is a tall animal with a very long neck."
+    },
+    {
+      "id": "obj_hen",
+      "word": "hen",
+      "fact": "A hen is an adult female chicken."
+    },
+    {
+      "id": "obj_kangaroo",
+      "word": "kangaroo",
+      "fact": "A kangaroo hops with strong back legs."
+    },
+    {
+      "id": "obj_koala",
+      "word": "koala",
+      "fact": "A koala is an Australian animal that eats eucalyptus leaves."
+    },
+    {
+      "id": "obj_lion",
+      "word": "lion",
+      "fact": "A lion is a large cat."
+    },
+    {
+      "id": "obj_monkey",
+      "word": "monkey",
+      "fact": "A monkey is a clever animal that often climbs trees."
+    },
+    {
+      "id": "obj_mouse",
+      "word": "mouse",
+      "fact": "A mouse is a small furry animal with whiskers."
+    },
+    {
+      "id": "obj_octopus",
+      "word": "octopus",
+      "fact": "An octopus lives in the sea and has eight arms."
+    },
+    {
+      "id": "obj_owl",
+      "word": "owl",
+      "fact": "An owl is a bird with big eyes. Many owls are active at night."
+    },
+    {
+      "id": "obj_panda",
+      "word": "panda",
+      "fact": "A giant panda is a bear that eats lots of bamboo."
+    },
+    {
+      "id": "obj_parrot",
+      "word": "parrot",
+      "fact": "A parrot is a bird with a curved beak; some copy sounds."
+    },
+    {
+      "id": "obj_penguin",
+      "word": "penguin",
+      "fact": "A penguin is a bird that swims but cannot fly."
+    },
+    {
+      "id": "obj_pig",
+      "word": "pig",
+      "fact": "A pig is an animal with a round snout."
+    },
+    {
+      "id": "obj_rabbit",
+      "word": "rabbit",
+      "fact": "A rabbit has long ears and hops on its back legs."
+    },
+    {
+      "id": "obj_teddy",
+      "word": "teddy",
+      "fact": "A teddy is a soft toy bear."
+    },
+    {
+      "id": "obj_tiger",
+      "word": "tiger",
+      "fact": "A tiger is a big cat with stripes."
+    },
+    {
+      "id": "obj_turtle",
+      "word": "turtle",
+      "fact": "A turtle has a hard shell that helps protect its body."
+    },
+    {
+      "id": "obj_whale",
+      "word": "whale",
+      "fact": "A whale is a large mammal that lives in water and breathes air."
+    },
+    {
+      "id": "obj_zebra",
+      "word": "zebra",
+      "fact": "A zebra is an African animal with black and white stripes."
+    },
+    {
+      "id": "obj_backpack",
+      "word": "backpack",
+      "fact": "A backpack is a bag you can carry on your back."
+    },
+    {
+      "id": "obj_ball",
+      "word": "ball",
+      "fact": "A ball is a round object that can roll."
+    },
+    {
+      "id": "obj_balloon",
+      "word": "balloon",
+      "fact": "A balloon is a stretchy object that can be filled with air."
+    },
+    {
+      "id": "obj_banana",
+      "word": "banana",
+      "fact": "A banana is a curved fruit with a peel."
+    },
+    {
+      "id": "obj_bell",
+      "word": "bell",
+      "fact": "A bell makes a ringing sound."
+    },
+    {
+      "id": "obj_blanket",
+      "word": "blanket",
+      "fact": "A blanket is a soft covering that can help keep you warm."
+    },
+    {
+      "id": "obj_boat",
+      "word": "boat",
+      "fact": "A boat travels on water."
+    },
+    {
+      "id": "obj_bottle",
+      "word": "bottle",
+      "fact": "A bottle is a container that can hold liquid."
+    },
+    {
+      "id": "obj_bread",
+      "word": "bread",
+      "fact": "Bread is a food often made from flour and baked."
+    },
+    {
+      "id": "obj_bucket",
+      "word": "bucket",
+      "fact": "A bucket is a container with a handle."
+    },
+    {
+      "id": "obj_carrot",
+      "word": "carrot",
+      "fact": "A carrot is a root vegetable that is often orange."
+    },
+    {
+      "id": "obj_cheese",
+      "word": "cheese",
+      "fact": "Cheese is a food made from milk."
+    },
+    {
+      "id": "obj_corn",
+      "word": "corn",
+      "fact": "Corn is a plant with rows of kernels on a cob."
+    },
+    {
+      "id": "obj_crown",
+      "word": "crown",
+      "fact": "A crown is a special headpiece a king or queen may wear."
+    },
+    {
+      "id": "obj_cup",
+      "word": "cup",
+      "fact": "A cup is a small container used for drinking."
+    },
+    {
+      "id": "obj_drum",
+      "word": "drum",
+      "fact": "A drum makes a sound when its surface is tapped."
+    },
+    {
+      "id": "obj_egg",
+      "word": "egg",
+      "fact": "An egg has a protective shell or covering."
+    },
+    {
+      "id": "obj_flower",
+      "word": "flower",
+      "fact": "A flower is a part of a plant that can have colourful petals."
+    },
+    {
+      "id": "obj_flute",
+      "word": "flute",
+      "fact": "A flute makes music when air is blown across or into it."
+    },
+    {
+      "id": "obj_grapes",
+      "word": "grapes",
+      "fact": "Grapes are small juicy fruits that grow in bunches."
+    },
+    {
+      "id": "obj_guitar",
+      "word": "guitar",
+      "fact": "A guitar is a musical instrument with strings."
+    },
+    {
+      "id": "obj_hat",
+      "word": "hat",
+      "fact": "A hat is something you wear on your head."
+    },
+    {
+      "id": "obj_hay",
+      "word": "hay",
+      "fact": "Hay is dried grass or other plants used for animal feed."
+    },
+    {
+      "id": "obj_honey",
+      "word": "honey",
+      "fact": "Honey is a sweet food made by bees."
+    },
+    {
+      "id": "obj_key",
+      "word": "key",
+      "fact": "A key can open or lock something."
+    },
+    {
+      "id": "obj_kite",
+      "word": "kite",
+      "fact": "A kite can fly in the wind while held by a string."
+    },
+    {
+      "id": "obj_kiwi_fruit",
+      "word": "kiwi fruit",
+      "fact": "A kiwi fruit has fuzzy brown skin and soft flesh with tiny seeds."
+    },
+    {
+      "id": "obj_lantern",
+      "word": "lantern",
+      "fact": "A lantern holds or makes light."
+    },
+    {
+      "id": "obj_leaf",
+      "word": "leaf",
+      "fact": "A leaf is part of a plant that uses sunlight to help it grow."
+    },
+    {
+      "id": "obj_lemon",
+      "word": "lemon",
+      "fact": "A lemon is a yellow citrus fruit that tastes sour."
+    },
+    {
+      "id": "obj_mango",
+      "word": "mango",
+      "fact": "A mango is a juicy fruit with a big seed inside."
+    },
+    {
+      "id": "obj_milk",
+      "word": "milk",
+      "fact": "Milk is a liquid food."
+    },
+    {
+      "id": "obj_moon",
+      "word": "moon",
+      "fact": "The moon travels around the Earth and reflects sunlight."
+    },
+    {
+      "id": "obj_nest",
+      "word": "nest",
+      "fact": "A nest is a place some animals make to keep their eggs safe."
+    },
+    {
+      "id": "obj_orange",
+      "word": "orange",
+      "fact": "An orange is a round citrus fruit with a peel."
+    },
+    {
+      "id": "obj_paintbrush",
+      "word": "paintbrush",
+      "fact": "A paintbrush helps put paint on a surface."
+    },
+    {
+      "id": "obj_pillow",
+      "word": "pillow",
+      "fact": "A pillow is soft and can support your head when resting."
+    },
+    {
+      "id": "obj_plate",
+      "word": "plate",
+      "fact": "A plate is a flat dish that holds food."
+    },
+    {
+      "id": "obj_ribbon",
+      "word": "ribbon",
+      "fact": "A ribbon is a long narrow strip of fabric or material."
+    },
+    {
+      "id": "obj_rock",
+      "word": "rock",
+      "fact": "A rock is a solid piece of natural material from the Earth."
+    },
+    {
+      "id": "obj_scarf",
+      "word": "scarf",
+      "fact": "A scarf is a cloth worn around the neck or head."
+    },
+    {
+      "id": "obj_shell",
+      "word": "shell",
+      "fact": "A shell is a hard covering that protects some animals."
+    },
+    {
+      "id": "obj_soap",
+      "word": "soap",
+      "fact": "Soap helps us wash away dirt."
+    },
+    {
+      "id": "obj_spade",
+      "word": "spade",
+      "fact": "A spade is a tool for digging soil or sand."
+    },
+    {
+      "id": "obj_sponge",
+      "word": "sponge",
+      "fact": "A sponge has small holes that can soak up water."
+    },
+    {
+      "id": "obj_spoon",
+      "word": "spoon",
+      "fact": "A spoon has a rounded end that helps scoop food."
+    },
+    {
+      "id": "obj_star",
+      "word": "star",
+      "fact": "A star is a huge ball of hot gas that gives light."
+    },
+    {
+      "id": "obj_strawberry",
+      "word": "strawberry",
+      "fact": "A strawberry is a red fruit with tiny seeds on its outside."
+    },
+    {
+      "id": "obj_tomato",
+      "word": "tomato",
+      "fact": "A tomato is a juicy fruit often used as a vegetable."
+    },
+    {
+      "id": "obj_toothbrush",
+      "word": "toothbrush",
+      "fact": "A toothbrush helps clean your teeth."
+    },
+    {
+      "id": "obj_toothpaste",
+      "word": "toothpaste",
+      "fact": "Toothpaste helps clean teeth. A grown-up can help you use it."
+    },
+    {
+      "id": "obj_towel",
+      "word": "towel",
+      "fact": "A towel is a cloth used to dry things."
+    },
+    {
+      "id": "obj_trumpet",
+      "word": "trumpet",
+      "fact": "A trumpet makes music when someone blows into its mouthpiece."
+    },
+    {
+      "id": "obj_umbrella",
+      "word": "umbrella",
+      "fact": "An umbrella helps shield us from rain or sun."
+    },
+    {
+      "id": "obj_violin",
+      "word": "violin",
+      "fact": "A violin makes music when its strings are played with a bow."
+    },
+    {
+      "id": "obj_wand",
+      "word": "wand",
+      "fact": "A wand is a little stick used in pretend magic play."
+    },
+    {
+      "id": "obj_watermelon",
+      "word": "watermelon",
+      "fact": "A watermelon is a large juicy fruit with a thick rind."
+    },
+    {
+      "id": "obj_wheel",
+      "word": "wheel",
+      "fact": "A wheel is a round part that turns to help things move."
+    },
+    {
+      "id": "obj_apple",
+      "word": "apple",
+      "fact": "An apple is a round crunchy fruit with seeds inside."
+    },
+    {
+      "id": "obj_aeroplane",
+      "word": "aeroplane",
+      "fact": "An aeroplane has wings that help it fly through the air."
+    },
+    {
+      "id": "obj_ant",
+      "word": "ant",
+      "fact": "An ant is a small insect that often lives with many other ants."
     }
   ]
 }
