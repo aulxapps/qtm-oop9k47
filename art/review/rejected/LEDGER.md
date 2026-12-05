@@ -169,3 +169,9 @@ Thin diagonal objects lose most of their box: for supplied pictures the cut-out 
 | `obj_whisk` | cut-out keeps 28% of its box (needs 50%); outline overlap 94% (needs 95%) |
 | `village_door` | palette: 23% strong red (orange-red door). Recolour to coral-peach, lavender or turquoise |
 Fill: a supplied picture's cut-out must cover at least half of its own bounding box. Long tools and ropes drawn on a diagonal leave most of the box empty: draw them chunkier, shorter, and close to horizontal or vertical, or group them with something solid (a rope coiled in a loop, a rake head large and the handle short).
+
+## Round of 5 Dec 2026, 18:33: household 82/83 (17; magnet and toaster already accepted, skipped untouched), 13 accepted
+| file | reason |
+|---|---|
+| `obj_broom` | cut-out keeps 39% of its box (needs 50%): the long thin handle above the bristles leaves the box mostly empty. Shorten the handle to about the bristle height and thicken it, or tilt the whole broom so the bristle fan fills the box |
+| `obj_bunting` | cut-out keeps 44% of its box (needs 50%): the gaps between flags and below the string. Make the flags larger so neighbours touch, and drop the string sag |

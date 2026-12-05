@@ -508,7 +508,8 @@
     "village_house_2",
     "village_house_3",
     "village_house_4",
-    "village_house_5"
+    "village_house_5",
+    "village_door"
    ]
   },
   "numberIsland": {
@@ -3557,7 +3558,19 @@
     "obj_toilet",
     "obj_torch",
     "obj_watering_can",
-    "words_basket"
+    "words_basket",
+    "obj_bath",
+    "obj_bird_cage",
+    "obj_collar",
+    "obj_comb",
+    "obj_crayon",
+    "obj_fan",
+    "obj_fork",
+    "obj_gate",
+    "obj_hairbrush",
+    "obj_heater",
+    "obj_jug",
+    "obj_letterbox"
    ]
   },
   "livingStorybooks": {

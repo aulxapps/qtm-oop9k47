@@ -23,8 +23,10 @@ def normalise(name):
         res = Image.new('RGB', (1024, 1024), tuple(int(v) for v in MINT)); cx, cy = (xs.min() + xs.max()) / 2 * k, (ys.min() + ys.max()) / 2 * k; res.paste(small, (round(512 - cx), round(512 - cy)))
     res.save(os.path.join(OUT, name + '.png'), optimize=True); print('wrote', name, 'backdrop was', bg.round().tolist(), 'margin', int(margin))
 def contact_sheet():
-    names = list(FILES); sheet = Image.new('RGB', (len(names) * 420 + 20, 460), (255, 248, 238))
-    for i, n in enumerate(names): sheet.paste(Image.open(os.path.join(OUT, n + '.png')).resize((400, 400), Image.LANCZOS), (20 + i * 420, 30))
+    """A grid of 160 px thumbnails, 24 per row (the old single 400 px row had grown past 50 MB, near GitHub's file cap)."""
+    names = list(FILES); cols = 24; rows = (len(names) + cols - 1) // cols
+    sheet = Image.new('RGB', (cols * 170 + 10, max(rows, 1) * 170 + 10), (255, 248, 238))
+    for i, n in enumerate(names): sheet.paste(Image.open(os.path.join(OUT, n + '.png')).convert('RGB').resize((160, 160), Image.LANCZOS), (10 + (i % cols) * 170, 10 + (i // cols) * 170))
     sheet.save(os.path.join(OUT, 'contact_sheet.png'), optimize=True)
 if __name__ == '__main__':
     for n in FILES: normalise(n)

@@ -13,23 +13,11 @@ missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Spri
 missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
 missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
 missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,obj_bath.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_bird_cage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_broom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bunting.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_collar.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_comb.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_crayon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_fan.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_fork.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_gate.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_hairbrush.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_heartmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_heater.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_jug.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lawnmower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_letterbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rake.png,1024×1024 on mint,no,sprite,first500Words kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_roller.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_scissors.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -55,4 +43,3 @@ missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button
 missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
 missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
 missing,sand_tray.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,"A shallow tray of soft lilac play sand, flat, seen at a slight angle.",kineticSand-art.md
-missing,village_door.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,

@@ -503,5 +503,18 @@
  "village_house_3": "alphabetVillage",
  "village_house_4": "alphabetVillage",
  "village_house_5": "alphabetVillage",
- "words_basket": "first500Words"
+ "words_basket": "first500Words",
+ "obj_bath": "first500Words",
+ "obj_bird_cage": "first500Words",
+ "obj_collar": "first500Words",
+ "obj_comb": "first500Words",
+ "obj_crayon": "first500Words",
+ "obj_fan": "first500Words",
+ "obj_fork": "first500Words",
+ "obj_gate": "first500Words",
+ "obj_hairbrush": "first500Words",
+ "obj_heater": "first500Words",
+ "obj_jug": "first500Words",
+ "obj_letterbox": "first500Words",
+ "village_door": "alphabetVillage"
 }
