@@ -81,7 +81,7 @@
    "bundled": "PoopMachine/Art/Sprites/paint_brush.png",
    "bundled_sha256": "948d5145d48ef593eb2d62ec7654a26bf53733432e39fdc764b0ca5106651ab1",
    "bundled_bytes": 44612,
-   "made_from": "drawn entirely in the script (the same brush as toyshop_brush) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "paint_pencil": {
    "game": "paintStudio",
@@ -117,11 +117,11 @@
   },
   "toyshop_brush": {
    "game": "toyWorkshop",
-   "source_sha256": "2aebab44566e3896740aa5905ac782f58437cf9b38fcc0941877bb200d71506c",
+   "source_sha256": "aaec671ad6e4ce885409c1850f5c04e18c20f817d10886d8ad4b673ef97ae39c",
    "bundled": "PoopMachine/Art/Sprites/toyshop_brush.png",
-   "bundled_sha256": "948d5145d48ef593eb2d62ec7654a26bf53733432e39fdc764b0ca5106651ab1",
-   "bundled_bytes": 44612,
-   "made_from": "drawn entirely in the script (the same brush as paint_brush) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "bundled_sha256": "7818a68d58d015b85f4e43b893895cf6024f4e4ac523dc1eabb6e1078bbd9e29",
+   "bundled_bytes": 58800,
+   "made_from": "drawn entirely in the script (the brush with turquoise paint; paint_brush has pink) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "toyshop_fluff": {
    "game": "toyWorkshop",
@@ -141,11 +141,11 @@
   },
   "toyshop_hug": {
    "game": "toyWorkshop",
-   "source_sha256": "8a9240cbd1c5185e51d329c97eb9646021dd6a95bb5a8b7991c0468dfacd2318",
+   "source_sha256": "dc2913e55b38b91f081e807a467b8dcaddba91e748b81c65d368ee63462adf2e",
    "bundled": "PoopMachine/Art/Sprites/toyshop_hug.png",
-   "bundled_sha256": "a7cb3390755994a632cb184941bf4c345ab56c31a3a8e3e068e52012d2824f0a",
-   "bundled_bytes": 111075,
-   "made_from": "drawn entirely in the script (the hug drawing of batch 35) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "bundled_sha256": "4aee08ed37a3a9f70d9d19035baa8cb0a7652c29b36945a947751ab1282e046c",
+   "bundled_bytes": 118146,
+   "made_from": "drawn entirely in the script (the batch 35 hug with a lavender heart) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "toyshop_sandpaper": {
    "game": "toyWorkshop",

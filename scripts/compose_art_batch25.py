@@ -117,11 +117,16 @@ def pirate_bg():
     B.finish(img, w, h, 'pirate_bg')
 
 D = 'drawn entirely in the script'; BIG = ' (1024×1024 source, not the 512 of the brief: the pipeline needs 1024)'
+def pirate_digging_L():
+    """The batch 20 spade lifting sand, with a gold coin turning up in it (Pirate Island's own; the beach has none)."""
+    L = B20.digging_L()
+    shape(L, PAL['golden'], lambda d: ell(d, 560, 470, 90, 90), depth=16, **GOLD); shape(L, mix(PAL['golden'], PAL['amber'], 0.4), lambda d: ell(d, 560, 470, 56, 56), depth=6, **GOLD)
+    return L
 THINGS = {'pirate_ship': ship_L, 'pirate_island': island_L, 'pirate_chest': chest_L, 'pirate_wind': wind_L, 'pirate_oar': oars_L,
-          'pirate_digging': B20.digging_L, 'pirate_cheer': popper_L, 'obj_map': map_L, 'obj_telescope': telescope_L, 'obj_gem': gem_L}
+          'pirate_digging': pirate_digging_L, 'pirate_cheer': popper_L, 'obj_map': map_L, 'obj_telescope': telescope_L, 'obj_gem': gem_L}
 BUTTONS = ('pirate_wind', 'pirate_oar', 'pirate_digging', 'pirate_cheer')
 FILES = {'pirate_bg': ('pirateIsland', D + ' (pale sky, two clouds, far islands, gentle waves at the horizon, plain sea, plain sand strip)')}
-FILES |= {n: ('pirateIsland', D + (BIG if n in BUTTONS else '') + (' (the same spade-lifting-sand drawing as beach_digging, compose_art_batch20.digging_L)' if n == 'pirate_digging' else '')) for n in THINGS}
+FILES |= {n: ('pirateIsland', D + (BIG if n in BUTTONS else '') + (' (the batch 20 spade lifting sand, with a gold coin in it)' if n == 'pirate_digging' else '')) for n in THINGS}
 def contact_sheet():
     names = list(FILES); cols = 6; cell = 300; sheet = Image.new('RGB', (cols * cell + 20, 40 + 2 * (cell + 170)), PAL['ivory']); d = ImageDraw.Draw(sheet)
     d.text((12, 12), 'Artwork batch 25 - CANDIDATES, not owner-approved - drawn locally by scripts/compose_art_batch25.py', fill=PAL['purple'])

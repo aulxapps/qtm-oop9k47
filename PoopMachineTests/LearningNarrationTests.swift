@@ -73,6 +73,10 @@ final class LearningNarrationTests: XCTestCase {
         for g in ["alphabetVillage", "phonicsExpress", "first500Words", "animalDoctor", "pottyAdventure", "healthyHabits"] { XCTAssertNil(GameMusic.loop(for: g), g) }
         XCTAssertEqual(GameMusic.loop(for: "paintStudio"), .artCreativity)
         XCTAssertEqual(GameMusic.loop(for: "pirateIsland"), .adventureExplorer)
+        XCTAssertEqual(GameMusic.loop(for: "oceanLab"), .oceanBubbles)
+        XCTAssertEqual(GameMusic.loop(for: "spaceStation"), .spaceStarlight)
+        XCTAssertEqual(GameMusic.loop(for: "puzzleKingdom"), .puzzleCuriosity)
+        XCTAssertEqual(OopsyLoop.allCases.count, 10)
         XCTAssertEqual(GameMusic.loop(for: "feelingsVillage"), .calmCare)
         XCTAssertNil(GameMusic.loop(for: "notAGame"))
         let all = GameMusic.byLoop.values.flatMap { $0 }

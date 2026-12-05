@@ -31,11 +31,13 @@ cat = R('PoopMachine/Wonderverse/GameCatalog.swift'); ids = set(re.findall(r'id:
 mapped = set(re.findall(r'"(\w+)"', mus.split('static let silent')[1].split('/// The loop for a game')[0]))
 check(not (ids - mapped), f'games with no music decision: {sorted(ids - mapped)}')
 loops = {m: len(re.findall(r'"\w+"', b)) for m, b in re.findall(r'\.(\w+): \[([^\]]*)\]', mus)}
-check(len(loops) == 5 and max(loops.values()) < len(ids) / 2, 'one loop is used for most games')
+check(len(loops) == 10 and max(loops.values()) <= 12, 'too few themes, or one loop is used for too many games')
 # the five loops are bundled byte-for-byte as supplied
-prov = json.load(open(os.path.join(ROOT, 'audio/review/oopsy-music-preview/music-provenance.json')))['tracks']
-for t in prov:
-    for p in (f'PoopMachine/Audio/OopsyMusic/oopsy_loop_{t["filename"]}', f'audio/review/oopsy-music-preview/{t["filename"]}'):
+prov = []
+for pack in ('oopsy-music-preview', 'oopsy-music-preview-2'):
+    prov += [(pack, t) for t in json.load(open(os.path.join(ROOT, f'audio/review/{pack}/music-provenance.json')))['tracks']]
+for pack, t in prov:
+    for p in (f'PoopMachine/Audio/OopsyMusic/oopsy_loop_{t["filename"]}', f'audio/review/{pack}/{t["filename"]}'):
         check(os.path.exists(os.path.join(ROOT, p)) and hashlib.sha256(open(os.path.join(ROOT, p), 'rb').read()).hexdigest() == t['sha256'], f'{p} missing or changed')
 facts = json.load(open(os.path.join(ROOT, 'PoopMachine/Wonderverse/Learning/VocabularyFacts.json')))['entries']
 check(len({e['id'] for e in facts}) == len(facts) and all(len(e['fact'].split()) <= 14 for e in facts), 'vocabulary facts repeat or are too long for a toddler')

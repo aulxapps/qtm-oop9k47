@@ -46,8 +46,8 @@ def oilcan_L():
     shape(L, PAL['golden'], lambda d: rr(d, 410, 380, 530, 470, 30), depth=12, **GOLD)                                        # cap
     m, d = new_mask(1024, 1024); d.arc(P(110, 470, 330, 850), 90, 270, fill=255, width=50 * S); L.alpha_composite(toy(m, METAL2, depth=12))   # handle
     shape(L, PAL['golden'], lambda d: ell(d, 905, 250, 34, 46), depth=6, **GOLD); return L                                    # one oil drop on the tip
-def button_L():
-    L = layer(); shape(L, METAL2, lambda d: ell(d, 512, 540, 400, 400), depth=40, shade=0.25)                                   # the rim
+def button_L(rim=None):
+    L = layer(); shape(L, rim or METAL2, lambda d: ell(d, 512, 540, 400, 400), depth=40, shade=0.25)                                   # the rim
     shape(L, mix(PAL['golden'], PAL['ivory'], 0.25), lambda d: ell(d, 512, 520, 300, 300), depth=60, light=0.6, shade=0.25, shade_colour=PAL['amber'])   # glowing button
     m, d = new_mask(1024, 1024); d.arc(P(362, 370, 662, 670), 300, 600, fill=255, width=46 * S); rr(d, 489, 330, 535, 520, 23)
     L.alpha_composite(toy(m, PAL['amber'], depth=6, shade=0.15)); return L                                                    # the power symbol (no words)
@@ -111,11 +111,11 @@ def robot_bg():
 
 D = 'drawn entirely in the script'; BIG = ' (1024×1024 source, not the 512 of the brief: the pipeline needs 1024)'
 THINGS = {'obj_antenna': antenna_L, 'obj_wheels': wheels_L, 'robot_blueprint': blueprint_L, 'robot_button': button_L, 'robot_spanner': spanner_L,
-          'obj_bulb': bulb_L, 'obj_oilcan': oilcan_L, 'obj_spring': spring_L, 'obj_wheel': wheel_L,
-          'workshop_button': button_L, 'workshop_cloth': cloth_L, 'workshop_music': music_L, 'workshop_screwdriver': screwdriver_L}
+          'obj_bulb': bulb_L, 'obj_oilcan': oilcan_L, 'obj_spring': lambda: spring_L(METAL, METAL2, METAL2), 'obj_wheel': wheel_L,
+          'workshop_button': lambda: button_L(PAL['turquoise']), 'workshop_cloth': cloth_L, 'workshop_music': lambda: music_L(mix(PAL['sky'], PAL['ivory'], 0.35)), 'workshop_screwdriver': screwdriver_L}
 BUTTONS = ('robot_blueprint', 'robot_button', 'robot_spanner', 'workshop_button', 'workshop_cloth', 'workshop_music', 'workshop_screwdriver')
 GAME = {n: ('buildARobot' if n in ('obj_antenna', 'obj_wheels') or n.startswith('robot_') else 'robotWorkshop') for n in THINGS}
-NOTE = {'robot_button': ' (the same power button as workshop_button)', 'workshop_button': ' (the same power button as robot_button)', 'obj_spring': ' (the spring drawing of batch 35)', 'workshop_music': ' (the music-note drawing of batch 37)'}
+NOTE = {'workshop_button': ' (the power button with a turquoise rim, robot_button has the lavender one)', 'obj_spring': ' (the batch 35 spring in silver metal)', 'workshop_music': ' (the batch 37 notes on a sky-blue pill)'}
 FILES = {'robot_bg': ('buildARobot', D + ' (pegboard with tool outlines and a window in the top third, plain workbench, plain drawers strip)'),
          'workshop_bg': ('robotWorkshop', D + ' (shelves of spare-part boxes and a round window in the top third, plain floor, plain strip)')}
 FILES |= {n: (GAME[n], D + NOTE.get(n, '') + (BIG if n in BUTTONS else '')) for n in THINGS}

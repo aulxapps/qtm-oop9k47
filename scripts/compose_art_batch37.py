@@ -67,8 +67,8 @@ def clap_L():
     for x, y, a in ((260, 200, -30), (764, 200, 30), (512, 120, 0)): shape(L, PAL['golden'], lambda d: poly(d, star_pts(x, y, 46)), depth=6, **GOLD)
     shape(L, PAL['golden'], lambda d: (rr(d, 270, 200, 300, 330, 14), rr(d, 724, 200, 754, 330, 14), rr(d, 498, 120, 526, 330, 14)), depth=4, **GOLD)   # joined sparkle lines
     return L
-def music_L():
-    L = layer(); shape(L, mix(PAL['lavender'], PAL['ivory'], 0.45), lambda d: rr(d, 110, 330, 914, 880, 150), depth=40, shade=0.2)   # one soft pill holding the notes
+def music_L(pill=None):
+    L = layer(); shape(L, pill or mix(PAL['lavender'], PAL['ivory'], 0.45), lambda d: rr(d, 110, 330, 914, 880, 150), depth=40, shade=0.2)   # one soft pill holding the notes
     note(L, 290, 700, 1.3, PAL['golden']); note(L, 520, 640, 1.3, mix(BLUE, PAL['purple'], 0.15)); note(L, 740, 720, 1.2, PINK); return L
 def lamp_L():
     L = layer(); shape(L, mix(PAL['golden'], PAL['ivory'], 0.55), lambda d: poly(d, [(560, 380), (930, 830), (560, 900)]), depth=6, light=0.3, shade=0.05)   # the soft beam

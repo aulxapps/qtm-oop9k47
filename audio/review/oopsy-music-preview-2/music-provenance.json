@@ -1,0 +1,53 @@
+{
+  "provenance": "Original note sequences and synthesized waveforms created locally for Oopsy. No borrowed melodies, recordings, samples, or paid APIs.",
+  "sample_rate": 24000,
+  "channels": 1,
+  "tracks": [
+    {
+      "filename": "ocean_bubbles.wav",
+      "sha256": "8c93c26780de543b6f288ce9607299e0c4207fc453d56a8ed93baf93b3c4ac37",
+      "bpm": 76,
+      "seconds": 12.63,
+      "peak_dBFS": -15.92,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "space_starlight.wav",
+      "sha256": "35c8822d47bb019cb30c68e804d0eef3dccd9d5fe8b1aee36349c33188453aa7",
+      "bpm": 68,
+      "seconds": 14.12,
+      "peak_dBFS": -17.67,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "vehicle_parade.wav",
+      "sha256": "4785affb16df8309a6a191fda7decb139e0036b748fa5b72b9e6e7ee3f2c532e",
+      "bpm": 104,
+      "seconds": 9.23,
+      "peak_dBFS": -16.06,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "wildlife_forest.wav",
+      "sha256": "7071a89f6b2a70004c632bf47ec9b08bd307ff2b3a675cffadb0b8f189fffc6d",
+      "bpm": 88,
+      "seconds": 10.91,
+      "peak_dBFS": -15.92,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "puzzle_curiosity.wav",
+      "sha256": "e87565bc1268bc9db362a442acd713ac67760e5e76e6cbee93dcf2e4b7311f17",
+      "bpm": 82,
+      "seconds": 11.71,
+      "peak_dBFS": -15.92,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    }
+  ],
+  "playback_policy": "Optional music only. Default gentle gain. Fade transitions; stop on backgrounding, respect master/music controls and duck or pause for all narration, phonics and learning prompts. No music during sensitive/quiet care tasks when it would distract."
+}

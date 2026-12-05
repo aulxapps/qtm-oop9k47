@@ -11,7 +11,7 @@ Every file was produced by `python3 scripts/compose_art_batch36.py` (Pillow + nu
 | `farm_milking` | `happyFarm` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `9591f32857c2a941…` | `PoopMachine/Art/Sprites/farm_milking.png` | 64,825 |
 | `farm_hand` | `happyFarm` | drawn entirely in the script (the open-hand drawing of batch 20, tilted) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `bb0720dcd3ad1275…` | `PoopMachine/Art/Sprites/farm_hand.png` | 145,726 |
 | `farm_nest` | `happyFarm` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `a85cff25ba1fcd16…` | `PoopMachine/Art/Sprites/farm_nest.png` | 59,514 |
-| `farm_can` | `happyFarm` | drawn entirely in the script (reuses the watering-can drawing of batch 27) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `68d67bf4108d01ec…` | `PoopMachine/Art/Sprites/farm_can.png` | 93,750 |
+| `farm_can` | `happyFarm` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `4b5f32bebd38dbf7…` | `PoopMachine/Art/Sprites/farm_can.png` | 144,608 |
 | `farm_sun` | `happyFarm` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `8e5f0646c5c00fac…` | `PoopMachine/Art/Sprites/farm_sun.png` | 148,616 |
 | `obj_hay` | `happyFarm` | drawn entirely in the script | `493591093f47053d…` | `PoopMachine/Art/Objects/obj_hay.png` | 44,622 |
 | `obj_basket` | `happyFarm` | drawn entirely in the script | `871741f43c6c7938…` | `PoopMachine/Art/Objects/obj_basket.png` | 80,745 |

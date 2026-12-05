@@ -3840,98 +3840,7 @@
    "missing": []
   }
  },
- "identical_pictures_across_games": [
-  {
-   "files": [
-    "paint_brush",
-    "toyshop_brush"
-   ],
-   "games": [
-    "paintStudio",
-    "toyWorkshop"
-   ]
-  },
-  {
-   "files": [
-    "monster_hug",
-    "toyshop_hug"
-   ],
-   "games": [
-    "squishyMonsterLand",
-    "toyWorkshop"
-   ]
-  },
-  {
-   "files": [
-    "puppet_music",
-    "workshop_music"
-   ],
-   "games": [
-    "puppetTheatre",
-    "robotWorkshop"
-   ]
-  },
-  {
-   "files": [
-    "monster_spring",
-    "obj_spring"
-   ],
-   "games": [
-    "robotWorkshop",
-    "squishyMonsterLand"
-   ]
-  },
-  {
-   "files": [
-    "robot_button",
-    "workshop_button"
-   ],
-   "games": [
-    "buildARobot",
-    "robotWorkshop"
-   ]
-  },
-  {
-   "files": [
-    "beach_hand",
-    "monster_hand"
-   ],
-   "games": [
-    "magicalBeach",
-    "squishyMonsterLand"
-   ]
-  },
-  {
-   "files": [
-    "beach_digging",
-    "pirate_digging"
-   ],
-   "games": [
-    "magicalBeach",
-    "pirateIsland"
-   ]
-  },
-  {
-   "files": [
-    "castle_can",
-    "farm_can"
-   ],
-   "games": [
-    "fantasyCastle",
-    "happyFarm"
-   ]
-  },
-  {
-   "files": [
-    "monster_feather",
-    "obj_feather"
-   ],
-   "games": [
-    "oceanLab",
-    "squishyMonsterLand"
-   ]
-  }
- ],
+ "identical_pictures_across_games": [],
  "look_alike": [
   {
    "kind": "scene",
@@ -4202,7 +4111,7 @@
   "games": 63,
   "with_cover": 58,
   "with_scene": 52,
-  "identical_pairs": 9,
+  "identical_pairs": 0,
   "look_alike": 31
  }
 }

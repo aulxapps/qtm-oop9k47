@@ -45,11 +45,11 @@
   },
   "farm_can": {
    "game": "happyFarm",
-   "source_sha256": "68d67bf4108d01eca17f8b2113cbb8d0dca7186713c27f11411787f91571c2ce",
+   "source_sha256": "4b5f32bebd38dbf767dbfb22961192451104947b48225e9593e69c445bf7dcdf",
    "bundled": "PoopMachine/Art/Sprites/farm_can.png",
-   "bundled_sha256": "576c02f1323379cdd5870e86a87fbdbf8ef3a7f5ec691f809bdef4f3ed02d2f7",
-   "bundled_bytes": 93750,
-   "made_from": "drawn entirely in the script (reuses the watering-can drawing of batch 27) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "bundled_sha256": "ecf14948561e0b5fe9f30cfc52a7e35426f1860a7b19e36b2803942fccfd1105",
+   "bundled_bytes": 144608,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "farm_sun": {
    "game": "happyFarm",

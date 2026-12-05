@@ -15,15 +15,15 @@ Every file was produced by `python3 scripts/compose_art_batch39.py` (Pillow + nu
 | `obj_greenpaint` | `paintStudio` | drawn entirely in the script | `515b2f9f5878ed8d…` | `PoopMachine/Art/Objects/obj_greenpaint.png` | 55,820 |
 | `obj_glitter` | `paintStudio` | drawn entirely in the script | `34c813b72b807e67…` | `PoopMachine/Art/Objects/obj_glitter.png` | 54,316 |
 | `obj_frame` | `paintStudio` | drawn entirely in the script | `6b1522c6e81e0cdd…` | `PoopMachine/Art/Objects/obj_frame.png` | 40,504 |
-| `paint_brush` | `paintStudio` | drawn entirely in the script (the same brush as toyshop_brush) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `2aebab44566e3896…` | `PoopMachine/Art/Sprites/paint_brush.png` | 44,612 |
+| `paint_brush` | `paintStudio` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `2aebab44566e3896…` | `PoopMachine/Art/Sprites/paint_brush.png` | 44,612 |
 | `paint_pencil` | `paintStudio` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `2322353f9420b7ee…` | `PoopMachine/Art/Sprites/paint_pencil.png` | 92,701 |
 | `paint_wand` | `paintStudio` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `8268e3d2d9797c6e…` | `PoopMachine/Art/Sprites/paint_wand.png` | 59,858 |
 | `toyshop_car` | `toyWorkshop` | drawn entirely in the script (on the shared bench; reference art/handoff/reference_bench.png) | `b144ee0217744575…` | `PoopMachine/Art/Sprites/toyshop_car.png` | 58,737 |
 | `toyshop_boat` | `toyWorkshop` | drawn entirely in the script (on the shared bench) | `bb821bae71a1ce43…` | `PoopMachine/Art/Sprites/toyshop_boat.png` | 55,501 |
-| `toyshop_brush` | `toyWorkshop` | drawn entirely in the script (the same brush as paint_brush) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `2aebab44566e3896…` | `PoopMachine/Art/Sprites/toyshop_brush.png` | 44,612 |
+| `toyshop_brush` | `toyWorkshop` | drawn entirely in the script (the brush with turquoise paint; paint_brush has pink) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `aaec671ad6e4ce88…` | `PoopMachine/Art/Sprites/toyshop_brush.png` | 58,800 |
 | `toyshop_fluff` | `toyWorkshop` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `e2853b6b8aa372f3…` | `PoopMachine/Art/Sprites/toyshop_fluff.png` | 55,188 |
 | `toyshop_hammer` | `toyWorkshop` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `41b5512ae68cbb88…` | `PoopMachine/Art/Sprites/toyshop_hammer.png` | 120,121 |
-| `toyshop_hug` | `toyWorkshop` | drawn entirely in the script (the hug drawing of batch 35) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `8a9240cbd1c5185e…` | `PoopMachine/Art/Sprites/toyshop_hug.png` | 111,075 |
+| `toyshop_hug` | `toyWorkshop` | drawn entirely in the script (the batch 35 hug with a lavender heart) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `dc2913e55b38b91f…` | `PoopMachine/Art/Sprites/toyshop_hug.png` | 118,146 |
 | `toyshop_sandpaper` | `toyWorkshop` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `0c5bb4dc5614ea59…` | `PoopMachine/Art/Sprites/toyshop_sandpaper.png` | 43,330 |
 | `obj_buttons` | `toyWorkshop` | drawn entirely in the script | `6473473fe1eb2243…` | `PoopMachine/Art/Objects/obj_buttons.png` | 97,000 |
 | `obj_ribbon` | `toyWorkshop` | drawn entirely in the script | `35cd8288b0afa94a…` | `PoopMachine/Art/Objects/obj_ribbon.png` | 86,072 |

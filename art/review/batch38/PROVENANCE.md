@@ -11,15 +11,15 @@ Every file was produced by `python3 scripts/compose_art_batch38.py` (Pillow + nu
 | `obj_antenna` | `buildARobot` | drawn entirely in the script | `a775dbac53b1ccf7…` | `PoopMachine/Art/Objects/obj_antenna.png` | 46,314 |
 | `obj_wheels` | `buildARobot` | drawn entirely in the script | `8a45782b03b110e7…` | `PoopMachine/Art/Objects/obj_wheels.png` | 112,116 |
 | `robot_blueprint` | `buildARobot` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `54639c636ad0eb04…` | `PoopMachine/Art/Sprites/robot_blueprint.png` | 48,279 |
-| `robot_button` | `buildARobot` | drawn entirely in the script (the same power button as workshop_button) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `26066cfc62d27878…` | `PoopMachine/Art/Sprites/robot_button.png` | 132,006 |
+| `robot_button` | `buildARobot` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `26066cfc62d27878…` | `PoopMachine/Art/Sprites/robot_button.png` | 132,006 |
 | `robot_spanner` | `buildARobot` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `63ebc1c959b20fa7…` | `PoopMachine/Art/Sprites/robot_spanner.png` | 92,199 |
 | `obj_bulb` | `robotWorkshop` | drawn entirely in the script | `6002d11c2364a2e6…` | `PoopMachine/Art/Objects/obj_bulb.png` | 86,462 |
 | `obj_oilcan` | `robotWorkshop` | drawn entirely in the script | `c34cc800fd210055…` | `PoopMachine/Art/Objects/obj_oilcan.png` | 88,397 |
-| `obj_spring` | `robotWorkshop` | drawn entirely in the script (the spring drawing of batch 35) | `fcb47a924c17bf5c…` | `PoopMachine/Art/Objects/obj_spring.png` | 116,486 |
+| `obj_spring` | `robotWorkshop` | drawn entirely in the script (the batch 35 spring in silver metal) | `9961cd9e4d451ddf…` | `PoopMachine/Art/Objects/obj_spring.png` | 112,162 |
 | `obj_wheel` | `robotWorkshop` | drawn entirely in the script | `c8397c4483067451…` | `PoopMachine/Art/Objects/obj_wheel.png` | 107,924 |
-| `workshop_button` | `robotWorkshop` | drawn entirely in the script (the same power button as robot_button) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `26066cfc62d27878…` | `PoopMachine/Art/Sprites/workshop_button.png` | 132,006 |
+| `workshop_button` | `robotWorkshop` | drawn entirely in the script (the power button with a turquoise rim, robot_button has the lavender one) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `e4b5fbedfcf68a49…` | `PoopMachine/Art/Sprites/workshop_button.png` | 163,594 |
 | `workshop_cloth` | `robotWorkshop` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `e07fe7b18d1af381…` | `PoopMachine/Art/Sprites/workshop_cloth.png` | 71,952 |
-| `workshop_music` | `robotWorkshop` | drawn entirely in the script (the music-note drawing of batch 37) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `b2fd9b880c3bc8e4…` | `PoopMachine/Art/Sprites/workshop_music.png` | 86,862 |
+| `workshop_music` | `robotWorkshop` | drawn entirely in the script (the batch 37 notes on a sky-blue pill) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `92dd243d3a7f442c…` | `PoopMachine/Art/Sprites/workshop_music.png` | 87,666 |
 | `workshop_screwdriver` | `robotWorkshop` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `bd6bdfbaa7b622d6…` | `PoopMachine/Art/Sprites/workshop_screwdriver.png` | 60,044 |
 
 ## Reversing

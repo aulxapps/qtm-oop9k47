@@ -49,7 +49,7 @@
    "bundled": "PoopMachine/Art/Sprites/robot_button.png",
    "bundled_sha256": "7c891a23ad859cffafea22c55feb4ee960938c0859ded3edae7399114187465a",
    "bundled_bytes": 132006,
-   "made_from": "drawn entirely in the script (the same power button as workshop_button) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "robot_spanner": {
    "game": "buildARobot",
@@ -77,11 +77,11 @@
   },
   "obj_spring": {
    "game": "robotWorkshop",
-   "source_sha256": "fcb47a924c17bf5c5d3bf90dc8cfbff2434d125603f2c78dc5b1d8eff818e7ea",
+   "source_sha256": "9961cd9e4d451ddfcec4b4a6413a0594dea9b9d3a085ca3dccd15a8a85162716",
    "bundled": "PoopMachine/Art/Objects/obj_spring.png",
-   "bundled_sha256": "7e5509ce2493161140fef17df8ff588bbd5ba0e3ffd9211d51bd6e376f5fc66a",
-   "bundled_bytes": 116486,
-   "made_from": "drawn entirely in the script (the spring drawing of batch 35)"
+   "bundled_sha256": "a05726c258e634e6056cbd14601f10c2eb4e3c9dc60566d680751e6296edf9cd",
+   "bundled_bytes": 112162,
+   "made_from": "drawn entirely in the script (the batch 35 spring in silver metal)"
   },
   "obj_wheel": {
    "game": "robotWorkshop",
@@ -93,11 +93,11 @@
   },
   "workshop_button": {
    "game": "robotWorkshop",
-   "source_sha256": "26066cfc62d2787823d3cbff35cb9a84bc64d7fff3c428ec8a14923ca8c4c9eb",
+   "source_sha256": "e4b5fbedfcf68a494ce168603432d62f7841983ab4850e0781d8af9a8988917c",
    "bundled": "PoopMachine/Art/Sprites/workshop_button.png",
-   "bundled_sha256": "7c891a23ad859cffafea22c55feb4ee960938c0859ded3edae7399114187465a",
-   "bundled_bytes": 132006,
-   "made_from": "drawn entirely in the script (the same power button as robot_button) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "bundled_sha256": "8d84871fc67f028150576a6207617903ad253e7c456a2544afc2b655d7fd38af",
+   "bundled_bytes": 163594,
+   "made_from": "drawn entirely in the script (the power button with a turquoise rim, robot_button has the lavender one) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "workshop_cloth": {
    "game": "robotWorkshop",
@@ -109,11 +109,11 @@
   },
   "workshop_music": {
    "game": "robotWorkshop",
-   "source_sha256": "b2fd9b880c3bc8e4a1ad30d3b52abba7ff87c0ada2b1ca544c7a7f42e5133715",
+   "source_sha256": "92dd243d3a7f442c2b96752650cadd5f032cdade5b81915df8d3f256cbd8ecd0",
    "bundled": "PoopMachine/Art/Sprites/workshop_music.png",
-   "bundled_sha256": "fe6a9af03586e50b64d4abad0ca3255c1c8c37d007f98d064f07bf18aa5706c2",
-   "bundled_bytes": 86862,
-   "made_from": "drawn entirely in the script (the music-note drawing of batch 37) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+   "bundled_sha256": "c11493cd95fc590bce6836bd92428b825b17af5a9029f996b997b926e9d0162e",
+   "bundled_bytes": 87666,
+   "made_from": "drawn entirely in the script (the batch 37 notes on a sky-blue pill) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "workshop_screwdriver": {
    "game": "robotWorkshop",

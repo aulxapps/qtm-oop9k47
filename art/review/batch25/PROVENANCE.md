@@ -12,7 +12,7 @@ Every file was produced by `python3 scripts/compose_art_batch25.py` (Pillow + nu
 | `pirate_chest` | `pirateIsland` | drawn entirely in the script | `71d42b5138e391eb…` | `PoopMachine/Art/Sprites/pirate_chest.png` | 75,431 |
 | `pirate_wind` | `pirateIsland` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `1d41edb6eeb7678f…` | `PoopMachine/Art/Sprites/pirate_wind.png` | 55,388 |
 | `pirate_oar` | `pirateIsland` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `75b16334ff7c7552…` | `PoopMachine/Art/Sprites/pirate_oar.png` | 158,236 |
-| `pirate_digging` | `pirateIsland` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) (the same spade-lifting-sand drawing as beach_digging, compose_art_batch20.digging_L) | `c46af5da3b92ba86…` | `PoopMachine/Art/Sprites/pirate_digging.png` | 141,306 |
+| `pirate_digging` | `pirateIsland` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) (the batch 20 spade lifting sand, with a gold coin in it) | `35c4882d62eddd5a…` | `PoopMachine/Art/Sprites/pirate_digging.png` | 139,861 |
 | `pirate_cheer` | `pirateIsland` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `64f272e7318a428f…` | `PoopMachine/Art/Sprites/pirate_cheer.png` | 134,747 |
 | `obj_map` | `pirateIsland` | drawn entirely in the script | `0321278bfeb57634…` | `PoopMachine/Art/Objects/obj_map.png` | 54,245 |
 | `obj_telescope` | `pirateIsland` | drawn entirely in the script | `be823745e9cd4294…` | `PoopMachine/Art/Objects/obj_telescope.png` | 103,247 |

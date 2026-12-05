@@ -1,7 +1,7 @@
 import AVFoundation
 import UIKit
 
-/// Optional background music for games (owner direction, 5 Dec 2026): five ORIGINAL instrumental loops supplied by the
+/// Optional background music for games (owner direction, 5 Dec 2026): ten ORIGINAL instrumental loops (two packs) supplied by the
 /// owner (composed and synthesised locally, no borrowed melodies or samples; originals and hashes in
 /// audio/review/oopsy-music-preview/). Chosen per game BY ACTIVITY, never one loop for everything, and silence where
 /// teaching narration or a quiet care task needs the child's attention. Developer preview only, like every Oopsy sound.
@@ -15,6 +15,12 @@ enum OopsyLoop: String, CaseIterable {
     case artCreativity = "art_and_creativity"
     case adventureExplorer = "adventure_explorer"
     case calmCare = "calm_care_and_bedtime"
+    // second pack (owner, 5 Dec 2026; audio/review/oopsy-music-preview-2/): one theme each, so similar games stay distinct
+    case oceanBubbles = "ocean_bubbles"
+    case spaceStarlight = "space_starlight"
+    case vehicleParade = "vehicle_parade"
+    case wildlifeForest = "wildlife_forest"
+    case puzzleCuriosity = "puzzle_curiosity"
 
     var resource: String { "oopsy_loop_\(rawValue)" }
     var url: URL? { Bundle.main.url(forResource: resource, withExtension: "wav") }
@@ -27,15 +33,17 @@ enum GameMusic {
                                       "animalDoctor", "pottyAdventure", "healthyHabits",
                                       "animalOrchestra", "musicalRainbow", "musicalWaterPark"]
     static let byLoop: [OopsyLoop: [String]] = [
-        .learningGarden: ["numberIsland", "colourLab", "shapeFactory", "littleSupermarket", "patternRailway", "bigSmallWorld", "numberConstruction",
-                          "puzzleKingdom", "weatherScientist", "seedToFlower", "recyclingCentre", "whatHappensNext", "oppositesAdventure",
-                          "memoryMansion", "roadSafetyTown"],
-        .adventureExplorer: ["discoverUniverse", "wildlifeDiscovery", "oceanLab", "aroundTheWorld", "pirateIsland", "spaceStation", "fantasyCastle",
-                             "miniatureAirport", "magicalBeach", "snowWonderland", "trainJourney", "dinoNursery", "animalKingdom", "oceanParadise"],
+        .learningGarden: ["numberIsland", "colourLab", "littleSupermarket", "bigSmallWorld", "numberConstruction", "weatherScientist", "seedToFlower",
+                          "recyclingCentre"],
+        .puzzleCuriosity: ["puzzleKingdom", "patternRailway", "memoryMansion", "shapeFactory", "whatHappensNext", "oppositesAdventure"],
+        .adventureExplorer: ["aroundTheWorld", "pirateIsland", "fantasyCastle", "snowWonderland"],
+        .oceanBubbles: ["oceanLab", "oceanParadise", "magicalBeach"],
+        .spaceStarlight: ["spaceStation", "discoverUniverse"],
+        .vehicleParade: ["carWash", "trainJourney", "miniatureAirport", "roadSafetyTown"],
+        .wildlifeForest: ["wildlifeDiscovery", "animalKingdom", "dinoNursery"],
         .artCreativity: ["paintStudio", "toyWorkshop", "buildARobot", "robotWorkshop", "constructionParadise", "animalFashionStudio",
                          "interactiveDollhouse", "iceCreamFactory", "littleBakery", "kineticSand", "puppetTheatre", "wonderMachine"],
-        .funPlayground: ["carWash", "themePark", "bubbleUniverse", "squishyMonsterLand", "surpriseEggKingdom", "ultimatePoopMachine", "happyFarm",
-                         "myLittleDragon"],
+        .funPlayground: ["themePark", "bubbleUniverse", "squishyMonsterLand", "surpriseEggKingdom", "ultimatePoopMachine", "happyFarm", "myLittleDragon"],
         .calmCare: ["feelingsVillage", "animalSpa", "shadowTheatre"],
     ]
     /// The loop for a game, or nil for silence (also for any game not listed, so nothing new gets music by accident).

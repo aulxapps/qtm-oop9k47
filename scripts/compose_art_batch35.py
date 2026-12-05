@@ -20,17 +20,17 @@ OUT = os.path.join(B.ROOT, 'art/review/batch35'); NO = lambda *a, **k: None
 PINK = (246, 150, 170); BUBBLE = mix(PINK, PAL['ivory'], 0.55); BLUE = (112, 184, 240); SKIN = dict(shade=0.24, shade_colour=PAL['coral'])
 def rot(L, deg): return L.rotate(deg, resample=Image.BICUBIC, center=P(512, 512))
 
-def spring_L():
-    L = layer(); c = mix(PAL['lavender'], BLUE, 0.35)
-    shape(L, PAL['golden'], lambda d: rr(d, 290, 820, 734, 900, 36), depth=20, shade=0.25, shade_colour=PAL['amber'])          # base plate
+def spring_L(c=None, top=None, base=None):
+    L = layer(); c = c or mix(PAL['lavender'], BLUE, 0.35); top = top or PINK; base = base or PAL['golden']
+    shape(L, base, lambda d: rr(d, 290, 820, 734, 900, 36), depth=20, shade=0.25, shade_colour=PAL['amber'])          # base plate
     shape(L, mix(c, PAL['purple'], 0.3), lambda d: rr(d, 330, 200, 694, 820, 60), depth=10, light=0.1, shade=0.15)            # the coil's shadowed inside, so no gaps
     for i in range(6):                                                                                                         # the coil, bottom to top, each ring touching the next
         y = 780 - i * 100; shape(L, c, lambda d: ell(d, 512, y, 210, 62), depth=16, light=0.45, shade=0.25); shape(L, mix(c, PAL['purple'], 0.25), lambda d: ell(d, 512, y, 150, 30), depth=6, light=0.15, shade=0.1)   # solid ring, darker inside
         if i < 5: shape(L, c, lambda d: rr(d, 680, y - 110, 726, y + 10, 22), depth=8, shade=0.2)
-    shape(L, PINK, lambda d: rr(d, 290, 150, 734, 230, 36), depth=20, shade=0.25, shade_colour=PAL['coral'])                   # top plate
+    shape(L, top, lambda d: rr(d, 290, 150, 734, 230, 36), depth=20, shade=0.25, shade_colour=PAL['coral'])                   # top plate
     return L
-def hug_L():
-    L = layer(); shape(L, PINK, lambda d: poly(d, heart_pts(512, 420, 300)), depth=50, light=0.45, shade=0.3, shade_colour=PAL['coral'])
+def hug_L(heart=None):
+    L = layer(); shape(L, heart or PINK, lambda d: poly(d, heart_pts(512, 420, 300)), depth=50, light=0.45, shade=0.3, shade_colour=PAL['coral'])
     shape(L, PAL['ivory'], lambda d: ell(d, 400, 300, 56, 34), depth=4, shade=0.0)
     for sx in (-1, 1):                                                                                                         # two arms coming up from below and folding round the heart
         m, d = new_mask(1024, 1024); d.line([P(512 + sx * 360, 900), P(512 + sx * 330, 640), P(512 + sx * 120, 560)], fill=255, width=130 * S, joint='curve')
@@ -65,7 +65,15 @@ def monster_bg():
     B.finish(img, w, h, 'monster_bg')
 
 D = 'drawn entirely in the script'; BIG = ' (1024×1024 source, not the 512 of the brief: the pipeline needs 1024)'
-THINGS = {'monster_hand': hand_L, 'monster_feather': feather_L, 'monster_spring': spring_L, 'monster_hug': hug_L, 'obj_cookie': cookie_L, 'obj_pudding': pudding_L}
+def monster_hand_L():
+    L = hand_L(); shape(L, PINK, lambda d: rr(d, 290, 860, 740, 960, 46), depth=20, shade=0.25, shade_colour=PAL['coral']); return L   # a pink monster-land cuff
+def hue(L, deg):
+    """The same drawing in other colours (hue turned by deg), alpha untouched."""
+    import numpy as np
+    a = np.asarray(L).astype(np.float32); rgb = Image.fromarray(a[..., :3].astype(np.uint8)).convert('HSV'); h = np.asarray(rgb).copy()
+    h[..., 0] = (h[..., 0].astype(int) + round(deg / 360 * 255)) % 256; out = np.asarray(Image.fromarray(h, 'HSV').convert('RGB'))
+    return Image.fromarray(np.dstack([out, a[..., 3].astype(np.uint8)]), 'RGBA')
+THINGS = {'monster_hand': monster_hand_L, 'monster_feather': lambda: hue(feather_L(), 70), 'monster_spring': spring_L, 'monster_hug': hug_L, 'obj_cookie': cookie_L, 'obj_pudding': pudding_L}
 BUTTONS = ('monster_hand', 'monster_feather', 'monster_spring', 'monster_hug')
 FILES = {'monster_bg': ('squishyMonsterLand', D + ' (bubble-gum sky, round jelly hills in the top third, plain floor, plain strip)')}
 FILES |= {n: ('squishyMonsterLand', D + (' (reuses the open-hand drawing of batch 20)' if n == 'monster_hand' else ' (reuses the feather drawing of batch 18)' if n == 'monster_feather' else '') + (BIG if n in BUTTONS else '')) for n in THINGS}

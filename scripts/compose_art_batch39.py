@@ -70,10 +70,10 @@ def frame_L():
     shape(L, mix(PAL['ivory'], PAL['lavender'], 0.1), lambda d: rr(d, 280, 280, 744, 744, 16), depth=14, light=0.2, shade=0.2, shade_colour=PAL['lavender'])   # empty (a plain card, not a hole)
     for x, y in ((170, 170), (854, 170), (170, 854), (854, 854)): shape(L, mix(PAL['golden'], PAL['amber'], 0.4), lambda d: ell(d, x, y, 60, 60), depth=10, **GOLD)
     return L
-def brush_L():
+def brush_L(tip=None):
     L = layer(); shape(L, TIMBER, lambda d: rr(d, 380, 90, 644, 560, 120), depth=24, shade=0.25)                               # a chunky handle
     shape(L, mix(PAL['lavender'], PAL['ivory'], 0.3), lambda d: rr(d, 360, 540, 664, 680, 40), depth=16, shade=0.2)            # ferrule
-    shape(L, PINK, lambda d: poly(d, [(360, 670), (664, 670), (650, 830), (512, 940), (374, 830)]), depth=30, shade=0.25, shade_colour=PAL['coral'])   # paint on the tip
+    shape(L, tip or PINK, lambda d: poly(d, [(360, 670), (664, 670), (650, 830), (512, 940), (374, 830)]), depth=30, shade=0.25, shade_colour=PAL['coral'])   # paint on the tip
     return L
 def pencil_L():
     L = layer(); body = PAL['golden']
@@ -151,12 +151,12 @@ def toyshop_bg():
 D = 'drawn entirely in the script'; BIG = ' (1024×1024 source, not the 512 of the brief: the pipeline needs 1024)'
 PAINT = {'paint_flower': on(easel, flower_painting), 'obj_pinkpaint': pot_L(PINK), 'obj_yellowpaint': pot_L(PAL['golden']), 'obj_bluepaint': pot_L(BLUE), 'obj_greenpaint': pot_L(LEAF),
          'obj_glitter': glitter_L, 'obj_frame': frame_L, 'paint_brush': brush_L, 'paint_pencil': pencil_L, 'paint_wand': wand_L}
-TOYS = {'toyshop_car': on(bench, car), 'toyshop_boat': on(bench, boat), 'toyshop_brush': brush_L, 'toyshop_fluff': fluff_L, 'toyshop_hammer': hammer_L,
-        'toyshop_hug': hug_L, 'toyshop_sandpaper': sandpaper_L, 'obj_buttons': buttons_L, 'obj_ribbon': ribbon_L, 'obj_sail': sail_L}
+TOYS = {'toyshop_car': on(bench, car), 'toyshop_boat': on(bench, boat), 'toyshop_brush': lambda: brush_L(PAL['turquoise']), 'toyshop_fluff': fluff_L, 'toyshop_hammer': hammer_L,
+        'toyshop_hug': lambda: hug_L(PAL['lavender']), 'toyshop_sandpaper': sandpaper_L, 'obj_buttons': buttons_L, 'obj_ribbon': ribbon_L, 'obj_sail': sail_L}
 THINGS = PAINT | TOYS
 BUTTONS = ('paint_brush', 'paint_pencil', 'paint_wand', 'toyshop_brush', 'toyshop_fluff', 'toyshop_hammer', 'toyshop_hug', 'toyshop_sandpaper')
 NOTE = {'paint_flower': ' (on the shared easel; reference art/handoff/reference_easel.png)', 'toyshop_car': ' (on the shared bench; reference art/handoff/reference_bench.png)', 'toyshop_boat': ' (on the shared bench)',
-        'toyshop_brush': ' (the same brush as paint_brush)', 'paint_brush': ' (the same brush as toyshop_brush)', 'toyshop_hug': ' (the hug drawing of batch 35)'}
+        'toyshop_brush': ' (the brush with turquoise paint; paint_brush has pink)', 'toyshop_hug': ' (the batch 35 hug with a lavender heart)'}
 FILES = {'paint_bg': ('paintStudio', D + ' (big window and shelves of paint jars in the top third, two tidy splashes, plain floor, plain strip)'),
          'toyshop_bg': ('toyWorkshop', D + ' (shelves of finished toys and a round window in the top third, plain floor, plain strip)')}
 FILES |= {n: ('paintStudio' if n in PAINT else 'toyWorkshop', D + NOTE.get(n, '') + (BIG if n in BUTTONS else '')) for n in THINGS}

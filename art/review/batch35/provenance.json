@@ -13,18 +13,18 @@
   },
   "monster_hand": {
    "game": "squishyMonsterLand",
-   "source_sha256": "f4c8b95d08b2140712dc7c433ffa337c7e65cb45c8601ce72370cf1a87e1bdb9",
+   "source_sha256": "9c14f59b7dd6d0c0b30b85b3782f6f0bc6d130cd40e27a2d4f150871ea2dbf8c",
    "bundled": "PoopMachine/Art/Sprites/monster_hand.png",
-   "bundled_sha256": "fe7dbe155f3dccf6bec95ed2a6cad022223a0b4bd8893131b82cbc2c8a382a6c",
-   "bundled_bytes": 65575,
+   "bundled_sha256": "f7574cd431f9ce688d6a887d95f57c7702792fd23cdf929b22767c71ae790302",
+   "bundled_bytes": 69714,
    "made_from": "drawn entirely in the script (reuses the open-hand drawing of batch 20) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "monster_feather": {
    "game": "squishyMonsterLand",
-   "source_sha256": "76ad18a1ac2bccf87a5a544ffbccbb1e13108bab38f77741e29e2cd01163f1f3",
+   "source_sha256": "57523d5a64482c91bf1de95aa687108e6ef6dc4032a645d49f33e187cd3a458a",
    "bundled": "PoopMachine/Art/Sprites/monster_feather.png",
-   "bundled_sha256": "bc483051fc840e4f1d4063c89c21d2f42126b4b1a93c082f0b709a3c37c5c934",
-   "bundled_bytes": 152816,
+   "bundled_sha256": "a4090985bdba2be64bb8a3336c47a65113604641c5ef1662f535944bc7b0da2d",
+   "bundled_bytes": 173501,
    "made_from": "drawn entirely in the script (reuses the feather drawing of batch 18) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
   },
   "monster_spring": {

@@ -7,8 +7,8 @@ Every file was produced by `python3 scripts/compose_art_batch35.py` (Pillow + nu
 | File | Game | Made from | Source PNG sha256 | Bundled as | Bytes |
 |---|---|---|---|---|---|
 | `monster_bg` | `squishyMonsterLand` | drawn entirely in the script (bubble-gum sky, round jelly hills in the top third, plain floor, plain strip) | `289a3e702978254f…` | `PoopMachine/Art/Scenes/monster_bg.jpg` | 25,525 |
-| `monster_hand` | `squishyMonsterLand` | drawn entirely in the script (reuses the open-hand drawing of batch 20) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `f4c8b95d08b21407…` | `PoopMachine/Art/Sprites/monster_hand.png` | 65,575 |
-| `monster_feather` | `squishyMonsterLand` | drawn entirely in the script (reuses the feather drawing of batch 18) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `76ad18a1ac2bccf8…` | `PoopMachine/Art/Sprites/monster_feather.png` | 152,816 |
+| `monster_hand` | `squishyMonsterLand` | drawn entirely in the script (reuses the open-hand drawing of batch 20) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `9c14f59b7dd6d0c0…` | `PoopMachine/Art/Sprites/monster_hand.png` | 69,714 |
+| `monster_feather` | `squishyMonsterLand` | drawn entirely in the script (reuses the feather drawing of batch 18) (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `57523d5a64482c91…` | `PoopMachine/Art/Sprites/monster_feather.png` | 173,501 |
 | `monster_spring` | `squishyMonsterLand` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `fcb47a924c17bf5c…` | `PoopMachine/Art/Sprites/monster_spring.png` | 116,486 |
 | `monster_hug` | `squishyMonsterLand` | drawn entirely in the script (1024×1024 source, not the 512 of the brief: the pipeline needs 1024) | `8a9240cbd1c5185e…` | `PoopMachine/Art/Sprites/monster_hug.png` | 111,075 |
 | `obj_cookie` | `squishyMonsterLand` | drawn entirely in the script | `8825e4afbeb475cf…` | `PoopMachine/Art/Objects/obj_cookie.png` | 104,589 |

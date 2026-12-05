@@ -20,14 +20,19 @@ Letters (`teachLetter`) say the letter name, then its **sound** from IPA (`Phoni
 Behind the parental gate (Settings → "Learning voice (preview)", developer preview only): an optional first name or nickname (letters, spaces, hyphen, apostrophe; up to 20), a switch "Use the name in praise" (**off** until turned on), and "Clear name". Stored in this device's UserDefaults only: never synced, sent, logged or used for analytics; no surname, birthday or account. Without a name, every line reads naturally.
 
 ## Background music by activity
-Five original loops (owner pack, hashes in `audio/review/oopsy-music-preview/`), chosen per game in `GameMusic`:
+Ten original loops (two owner packs, hashes in `audio/review/oopsy-music-preview/` and `-2/`), chosen per game in `GameMusic`:
 
 | Loop | Games |
 |---|---|
-| Learning garden | number, colour, shape, pattern, puzzle, sorting and science-discovery games |
-| Adventure explorer | space, ocean, wildlife, world travel, pirates, castle, airport, beach, snow, trains, dinosaurs |
+| Learning garden | numbers, colours, sizes, shopping, weather, plants, recycling |
+| Puzzle curiosity | puzzles, patterns, memory, shapes, sequences, opposites |
+| Adventure explorer | world travel, pirates, castle, snow |
+| Ocean bubbles | ocean lab, ocean paradise, beach |
+| Space starlight | space station, universe |
+| Vehicle parade | car wash, trains, airport, road safety |
+| Wildlife forest | Australian wildlife, animal kingdom, dinosaurs |
 | Art & creativity | paint, toy, robot building, construction, fashion, dollhouse, ice cream, bakery, sand, puppets |
-| Fun playground | car wash, theme park, bubbles, monsters, surprise eggs, Poop Machine, farm, dragon |
+| Fun playground | theme park, bubbles, monsters, surprise eggs, Poop Machine, farm, dragon |
 | Calm care & bedtime | Feelings Village, Animal Spa, Shadow Theatre |
 | **Silence** | phonics and word teaching (Alphabet Village, Phonics Express, Writing Garden, First 500 Words), read-aloud stories, quiet care routines (Animal Doctor, Potty Adventure, Healthy Habits) and games with their own music |
 

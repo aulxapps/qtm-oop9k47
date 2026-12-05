@@ -20,6 +20,14 @@ OUT = os.path.join(B.ROOT, 'art/review/batch36'); NO = lambda *a, **k: None
 BLUE = (112, 184, 240); STRAW = mix(PAL['golden'], PAL['cream'], 0.3); STRAW2 = mix(PAL['golden'], PAL['wood'], 0.35)
 def rot(L, deg): return L.rotate(deg, resample=Image.BICUBIC, center=P(512, 512))
 
+def farm_can_L():
+    """Happy Farm's own watering can: turquoise with a little flower (not the castle's lavender can with a star)."""
+    L = layer(); c = PAL['turquoise']
+    shape(L, c, lambda d: poly(d, [(680, 520), (900, 280), (940, 320), (720, 600)]), depth=20, shade=0.25)
+    shape(L, mix(c, PAL['ivory'], 0.4), lambda d: ell(d, 920, 300, 50, 70), depth=12, shade=0.2)
+    shape(L, c, lambda d: rr(d, 220, 380, 740, 880, 90), depth=50, shade=0.25)
+    m, d = new_mask(1024, 1024); d.arc(P(260, 160, 700, 560), 180, 360, fill=255, width=50 * S); L.alpha_composite(toy(m, mix(c, PAL['purple'], 0.2), depth=12))
+    bloom(L, 480, 630, 0.9); return L
 def field_L():
     L = layer(); shape(L, SOIL, lambda d: rr(d, 100, 290, 924, 910, 40), depth=40, shade=0.25)                                # one ploughed patch
     for y in (470, 600, 730): shape(L, mix(SOIL, PAL['wood'], 0.35), lambda d: rr(d, 170, y, 854, y + 50, 25), depth=10, light=0.2, shade=0.2)   # furrows
@@ -82,10 +90,10 @@ def farm_bg():
     B.finish(img, w, h, 'farm_bg')
 
 D = 'drawn entirely in the script'; BIG = ' (1024×1024 source, not the 512 of the brief: the pipeline needs 1024)'
-THINGS = {'farm_field': field_L, 'farm_milking': milking_L, 'farm_hand': lambda: rot(hand_L(), -10), 'farm_nest': nest_L, 'farm_can': can_L,
+THINGS = {'farm_field': field_L, 'farm_milking': milking_L, 'farm_hand': lambda: rot(hand_L(), -10), 'farm_nest': nest_L, 'farm_can': farm_can_L,
           'farm_sun': sun_L, 'obj_hay': hay_L, 'obj_basket': basket_L, 'obj_seeds': seeds_L}
 BUTTONS = ('farm_milking', 'farm_hand', 'farm_nest', 'farm_can', 'farm_sun')
-NOTE = {'farm_hand': ' (the open-hand drawing of batch 20, tilted)', 'farm_can': ' (reuses the watering-can drawing of batch 27)'}
+NOTE = {'farm_hand': ' (the open-hand drawing of batch 20, tilted)'}
 FILES = {'farm_bg': ('happyFarm', D + ' (sky, soft coral barn, fence and rolling fields in the top third, plain grassy floor, plain strip)')}
 FILES |= {n: ('happyFarm', D + NOTE.get(n, '') + (BIG if n in BUTTONS else '')) for n in THINGS}
 def contact_sheet():

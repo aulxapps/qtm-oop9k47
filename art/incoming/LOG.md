@@ -2143,3 +2143,30 @@
 
 **road_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 55,593 bytes, sha256 `96ec786973a644653f202da039e96be7dcd3d96789c11bbbd06a52c962eeba2b`
 - ✅ `road_bg` → Art/Scenes/road_bg.jpg 1024×1536
+
+**pirate_digging.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 127,523 bytes, sha256 `35c4882d62eddd5ab3aa4b1d1a7ce5cec9be4d436c91f022f1855459a0d82f5c`
+- ✅ `pirate_digging` → Art/Sprites/pirate_digging.png 637×813 RGBA (subject fills 46% of its box)
+
+**monster_hand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,264 bytes, sha256 `9c14f59b7dd6d0c0b30b85b3782f6f0bc6d130cd40e27a2d4f150871ea2dbf8c`
+- ✅ `monster_hand` → Art/Sprites/monster_hand.png 665×841 RGBA (subject fills 62% of its box)
+
+**monster_feather.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 162,311 bytes, sha256 `57523d5a64482c91bf1de95aa687108e6ef6dc4032a645d49f33e187cd3a458a`
+- ✅ `monster_feather` → Art/Sprites/monster_feather.png 590×844 RGBA (subject fills 64% of its box)
+
+**farm_can.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 113,870 bytes, sha256 `4b5f32bebd38dbf767dbfb22961192451104947b48225e9593e69c445bf7dcdf`
+- ✅ `farm_can` → Art/Sprites/farm_can.png 761×731 RGBA (subject fills 56% of its box)
+
+**obj_spring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 110,546 bytes, sha256 `9961cd9e4d451ddfcec4b4a6413a0594dea9b9d3a085ca3dccd15a8a85162716`
+- ✅ `obj_spring` → Art/Objects/obj_spring.png 455×761 RGBA (subject fills 89% of its box)
+
+**workshop_button.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 130,678 bytes, sha256 `e4b5fbedfcf68a494ce168603432d62f7841983ab4850e0781d8af9a8988917c`
+- ✅ `workshop_button` → Art/Sprites/workshop_button.png 811×811 RGBA (subject fills 76% of its box)
+
+**workshop_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,936 bytes, sha256 `92dd243d3a7f442c2b96752650cadd5f032cdade5b81915df8d3f256cbd8ecd0`
+- ✅ `workshop_music` → Art/Sprites/workshop_music.png 821×561 RGBA (subject fills 92% of its box)
+
+**toyshop_brush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,416 bytes, sha256 `aaec671ad6e4ce885409c1850f5c04e18c20f817d10886d8ad4b673ef97ae39c`
+- ✅ `toyshop_brush` → Art/Sprites/toyshop_brush.png 315×860 RGBA (subject fills 78% of its box)
+
+**toyshop_hug.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 106,482 bytes, sha256 `dc2913e55b38b91f081e807a467b8dcaddba91e748b81c65d368ee63462adf2e`
+- ✅ `toyshop_hug` → Art/Sprites/toyshop_hug.png 861×780 RGBA (subject fills 50% of its box)

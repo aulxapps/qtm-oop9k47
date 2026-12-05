@@ -53,11 +53,11 @@
   },
   "pirate_digging": {
    "game": "pirateIsland",
-   "source_sha256": "c46af5da3b92ba866da6774449be9d6f620876769a035535d85e3197b0514a59",
+   "source_sha256": "35c4882d62eddd5ab3aa4b1d1a7ce5cec9be4d436c91f022f1855459a0d82f5c",
    "bundled": "PoopMachine/Art/Sprites/pirate_digging.png",
-   "bundled_sha256": "ae90d53cbde156b1e676ae63d84d2a53f0e24972668a6a9d30707d5d0fc97377",
-   "bundled_bytes": 141306,
-   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024) (the same spade-lifting-sand drawing as beach_digging, compose_art_batch20.digging_L)"
+   "bundled_sha256": "7d8f0be2cd5515af7bf66836d23e3b59cd03f6d8c53e951bf1da113571c54235",
+   "bundled_bytes": 139861,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024) (the batch 20 spade lifting sand, with a gold coin in it)"
   },
   "pirate_cheer": {
    "game": "pirateIsland",
