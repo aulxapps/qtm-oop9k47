@@ -7,7 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
-| (this commit) | batch51: all 16 Ice Cream Factory + Construction Paradise props drawn; intake household 16 (13 accepted; lead near-black, tongs overlap, stick reads as log) and Kinetic Sand 12 (7 accepted incl. 3 matched tray states and 4 toys; 5 action icons supplied at 512 px, need 1024) | Reaction SFX staging; 89-route audio/animation matrix |
+| 3fc22ac | batch51: all 16 Ice Cream Factory + Construction Paradise props drawn; intake household 16 (13 accepted; lead near-black, tongs overlap, stick reads as log) and Kinetic Sand 12 (7 accepted incl. 3 matched tray states and 4 toys; 5 action icons supplied at 512 px, need 1024) | Reaction SFX staging; 89-route audio/animation matrix |
 | 5e7c5ea | Intake household 82/83: 13 of 15 still-missing accepted (collar, gate, heater, bath, cage, comb, crayon, fan, fork, hairbrush, jug, letterbox, village door); broom/bunting fill 39/44%; batch4 contact sheet rebuilt as a 160 px grid (51 MB single row was near GitHub's file cap, now 10.8 MB) | Ice Cream Factory, Kinetic Sand, Construction props |
 | df073ca | Intake household 74-78 + 3 corrections (54): 37 accepted incl. fingers, night light, scooter, 6 village houses, words basket; 17 refused (3 strong red, 14 thin cut-outs under 50% box fill) | Ice Cream Factory, Kinetic Sand, Construction props |
 | 581a374 | Intake household 72/73: 16 already-accepted files skipped untouched; 8 of 20 missing accepted (birdbath, bone, card, door, fence, fish tank, fridge, glue); 12 refused (3 strong red, 2 too small, 7 thin/gappy cut-outs) | Ice Cream Factory, Kinetic Sand, Construction props |
