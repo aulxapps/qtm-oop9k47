@@ -1,12 +1,4 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_tongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
-missing,sand_pour.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: sand pouring from a cup.,kineticSand-art.md
-missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand pressing down.,kineticSand-art.md
-missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
-missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
 candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Button picture: an open child's hand.,magicalBeach-art.md
 candidate,doctor_bunny.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A bunny on the same table, ears up.",animalDoctor-art.md
 candidate,doctor_kitten.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,A kitten on the same table holding up one paw.,animalDoctor-art.md
@@ -640,6 +632,7 @@ candidate,obj_lamington.png,1024×1024 on mint,no,sprite,first500Words,Art/Objec
 candidate,obj_lamp.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lantern.png,1024×1024 on mint,no,sprite,first500Words snowWonderland fantasyCastle,Art/Objects,"Castle things: a golden key, a flag, a lantern, a crown, a cape, a flower. Several are shared with other games.",fantasyCastle-art.md
 candidate,obj_lawnmower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_leaf.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_leaves.png,1024×1024 on mint,no,sprite,dinoNursery recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_lemon.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
@@ -823,6 +816,7 @@ candidate,obj_star.png,1024×1024 on mint,no,sprite,first500Words bubbleUniverse
 candidate,obj_starmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 candidate,obj_station_sign.png,1024×1024 on mint,no,sprite,trainJourney,Art/Objects,A station sign with a blank board; a chunky lever.,trainJourney-art.md
 candidate,obj_stethoscope.png,1024×1024 on mint,no,sprite,animalDoctor,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
+candidate,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_stingray.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_stool.png,1024×1024 on mint,no,sprite,pottyAdventure,Art/Objects,"Bathroom things: a roll of toilet paper, a bar of soap, a hand towel, a small step stool. `obj_soap` and `obj_towel` are shared with other games.",pottyAdventure-art.md
 candidate,obj_storm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -853,6 +847,7 @@ candidate,obj_ticket.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Objec
 candidate,obj_toaster.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_toilet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_tomato.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words littleSupermarket,Art/Objects,"Dinner list: a carrot with its green top, a tomato, a corn cob, a wedge of cheese.",littleSupermarket-art.md
+candidate,obj_tongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_toolbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_toothbrush.png,1024×1024 on mint,no,sprite,first500Words healthyHabits,Art/Objects,"Habit things: toothbrush, toothpaste tube (no words), rinsing cup, soap, towel, apple (approved), carrot, a glass or drop of water.",healthyHabits-art.md
 candidate,obj_toothpaste.png,1024×1024 on mint,no,sprite,first500Words healthyHabits,Art/Objects,"Habit things: toothbrush, toothpaste tube (no words), rinsing cup, soap, towel, apple (approved), carrot, a glass or drop of water.",healthyHabits-art.md
@@ -976,7 +971,12 @@ candidate,robot_button.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Bu
 candidate,robot_spanner.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a toy spanner on a bolt.,buildARobot-art.md
 candidate,sand_bg.png,1024×1536 RGB,no,background,kineticSand,Art/Scenes (jpg),"A calm craft table by a window: jars of pastel sand on a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",kineticSand-art.md
 candidate,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
+candidate,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
 candidate,sand_heap.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with a soft cone-shaped heap of peach play sand.,kineticSand-art.md
+candidate,sand_pour.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: sand pouring from a cup.,kineticSand-art.md
+candidate,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand pressing down.,kineticSand-art.md
+candidate,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
+candidate,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
 candidate,sand_tray.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,"A shallow tray of soft lilac play sand, flat, seen at a slight angle.",kineticSand-art.md
 candidate,seed_bg.png,1024×1536 RGB,no,background,seedToFlower,Art/Scenes (jpg),"A sunny potting bench: garden and pale sky through an open shed window in the top half (the plant picture sits in front of it), the wooden bench front below for the cards. No text.",seedToFlower-art.md
 candidate,seed_bud.png,1024×1024 on mint,no,sprite,seedToFlower,Art/Sprites,A taller stem with leaves and a closed bud.,seedToFlower-art.md

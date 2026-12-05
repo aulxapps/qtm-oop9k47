@@ -1,0 +1,87 @@
+{
+  "scope": "Original offline nonverbal cartoon SFX candidates; not final approved voice or genuine animal recordings",
+  "sample_rate": 24000,
+  "channels": 1,
+  "files": [
+    {
+      "file": "oopsy_giggle_signature.wav",
+      "description": "Signature little creature laugh: two rising chuckles ending in a falling squeaky laugh",
+      "sha256": "ee4bdebe1880d3314fdc0911dfc0aa76eabaa55780132f5d8d55c58dd25ee829",
+      "seconds": 0.86,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "oopsy_giggle_shy.wav",
+      "description": "Quieter shy giggle for a silly mistake",
+      "sha256": "b0304b65ce5c70bc7e8d0bb1a700a0f9e711202d8cbb94c137aad6c690f97baa",
+      "seconds": 0.86,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "oopsy_giggle_delight.wav",
+      "description": "Happy excited giggle for a celebration",
+      "sha256": "0fcf3cfd9b297ababf4d2445f2717df4803857ae3f75f6f851e26ff5f84969c6",
+      "seconds": 0.86,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "bunny_nose_squeak.wav",
+      "description": "Soft playful bunny reaction, not a real animal recording",
+      "sha256": "66c98b4f9b033d74f1d2d6dbde26fe8a1fa320955d914d5a79636ed436d9b1e5",
+      "seconds": 0.42,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "elephant_trumpet_soft.wav",
+      "description": "Gentle cartoon elephant reaction, not a real animal sound",
+      "sha256": "08f45c9cd4cd0d880646d27f21d0bdd7411d498df11c06d6af012f308c23c0d9",
+      "seconds": 0.58,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "monkey_cheeky_chuckle.wav",
+      "description": "Playful monkey chuckle, created from synthesis",
+      "sha256": "f3055e50933b52baa926442e749c9270ff2c51106077603317b8c3b6d0a4050a",
+      "seconds": 0.52,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "penguin_happy_chirp.wav",
+      "description": "Bright little penguin reaction",
+      "sha256": "670c246bb70fc2f8552be72844f328fdcfdb0530f82dc702d598b537c429f7f6",
+      "seconds": 0.43,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "lion_cub_purr.wav",
+      "description": "Soft friendly cub purr, not a growl",
+      "sha256": "2eac26c0793ef94028141b5b9427f2e98011a8527369a464e9ef1001c62ee000",
+      "seconds": 0.68,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "teddy_comfort_hum.wav",
+      "description": "Warm teddy hum",
+      "sha256": "f8212a90b5eb8108d8bf22e9d91455d0d343dacece3eb56249783874eaab21cb",
+      "seconds": 0.65,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    },
+    {
+      "file": "oopsy_pratfall_giggle.wav",
+      "description": "Gentle cartoon tumble with a short laugh",
+      "sha256": "3251de278e77a6900f2b74ab0877826463f06f9e5b22cc791871f88f60305baf",
+      "seconds": 0.76,
+      "approval": "candidate; audio listening and device approval pending",
+      "source": "original procedural synthesis; no third-party clips or voice recording"
+    }
+  ]
+}

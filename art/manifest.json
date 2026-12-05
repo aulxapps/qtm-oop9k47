@@ -3583,7 +3583,10 @@
     "obj_swing",
     "obj_vacuum",
     "obj_wheelbarrow",
-    "obj_whisk"
+    "obj_whisk",
+    "obj_lead",
+    "obj_stick",
+    "obj_tongs"
    ]
   },
   "livingStorybooks": {
@@ -6876,7 +6879,12 @@
     "obj_starmould",
     "sand_block",
     "sand_heap",
-    "sand_tray"
+    "sand_tray",
+    "sand_cutter",
+    "sand_pour",
+    "sand_press",
+    "sand_rolling",
+    "sand_squish"
    ]
   },
   "spaceStation": {

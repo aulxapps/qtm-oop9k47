@@ -536,5 +536,13 @@
  "obj_starmould": "kineticSand",
  "sand_block": "kineticSand",
  "sand_heap": "kineticSand",
- "sand_tray": "kineticSand"
+ "sand_tray": "kineticSand",
+ "sand_cutter": "kineticSand",
+ "sand_pour": "kineticSand",
+ "sand_press": "kineticSand",
+ "sand_rolling": "kineticSand",
+ "sand_squish": "kineticSand",
+ "obj_lead": "first500Words",
+ "obj_stick": "first500Words",
+ "obj_tongs": "first500Words"
 }

@@ -1188,6 +1188,7 @@
     "obj_pony",
     "obj_tortoise",
     "obj_kennel",
+    "obj_lead",
     "obj_collar",
     "obj_food_bowl",
     "obj_fish_tank",
@@ -1342,6 +1343,7 @@
     "obj_bowl",
     "obj_spoon",
     "obj_fork",
+    "obj_tongs",
     "obj_bottle",
     "obj_jug",
     "obj_pot",
@@ -1420,6 +1422,7 @@
     "obj_flower",
     "obj_grass",
     "obj_leaf",
+    "obj_stick",
     "obj_rock",
     "obj_sand",
     "obj_mud",
@@ -1576,11 +1579,7 @@
     "obj_scissors",
     "obj_crane"
    ],
-   "missing": [
-    "obj_lead",
-    "obj_tongs",
-    "obj_stick"
-   ]
+   "missing": []
   },
   "happyFarm": {
    "cover": "cover_happyFarm",
@@ -1867,19 +1866,18 @@
     "sand_tray",
     "sand_block",
     "sand_heap",
+    "sand_press",
+    "sand_squish",
+    "sand_rolling",
+    "sand_cutter",
+    "sand_pour",
     "obj_starmould",
     "obj_shellmould",
     "obj_heartmould",
     "obj_rake",
     "obj_roller"
    ],
-   "missing": [
-    "sand_press",
-    "sand_squish",
-    "sand_rolling",
-    "sand_cutter",
-    "sand_pour"
-   ]
+   "missing": []
   },
   "littleBakery": {
    "cover": "cover_littleBakery",

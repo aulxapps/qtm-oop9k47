@@ -127,6 +127,12 @@ if sorted(os.listdir(_pd)) != sorted('oopsy_preview_' + f['filename'] for f in _
 for _f in _man['files']:
     for _p in (os.path.join(_pd, 'oopsy_preview_' + _f['filename']), os.path.join(_rd, _f['filename'])):
         if not os.path.exists(_p) or _h.sha256(open(_p, 'rb').read()).hexdigest() != _f['sha256']: FAILS.append(f'oopsy preview sounds: {_p} missing or changed')
+_rx = _j.load(open(os.path.join(ROOT, 'audio/oopsy_audio_manifest.json')))['reaction_candidates']
+for _f in _rx['files']:
+    _p = os.path.join(ROOT, _rx['folder'], _f['filename'])
+    if not os.path.exists(_p) or _h.sha256(open(_p, 'rb').read()).hexdigest() != _f['sha256']: FAILS.append(f'oopsy reaction candidates: {_p} missing or changed')
+    if any(_f['filename'] in fs or ('oopsy_preview_' + _f['filename']) in fs for _, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine'))): FAILS.append(f'oopsy reaction candidates: {_f["filename"]} is bundled before the owner chose it')
+if len(_rx['files']) != 10 or not _rx['status'].startswith('awaiting'): FAILS.append('oopsy reaction candidates: expected 10 files awaiting review')
 if len(_man['files']) != 14 or not _man['status'].startswith('awaiting'): FAILS.append('oopsy preview sounds: expected 14 pending files')
 _aud = R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift')
 if 'static var enabled: Bool { OopsyBrand.showsOopsyHome }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')

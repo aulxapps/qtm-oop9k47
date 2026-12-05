@@ -1,9 +1,1 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_tongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
-missing,sand_pour.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: sand pouring from a cup.,kineticSand-art.md
-missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand pressing down.,kineticSand-art.md
-missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
-missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md

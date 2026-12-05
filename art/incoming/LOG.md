@@ -3070,3 +3070,27 @@
 
 **sand_tray.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 799,712 bytes, sha256 `9243b0d38bfed34deb05641519e29a13f6a2ab581df6fee054e21987d9c9dcdd`
 - ✅ `sand_tray` → Art/Sprites/sand_tray.png 900×567 RGBA (subject fills 85% of its box)
+
+**sand_cutter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 780,532 bytes, sha256 `400b95e8aa6c63909b883f157d199c910bee884d1fe60f47d1ba00584fbc170b`
+- ✅ `sand_cutter` → Art/Sprites/sand_cutter.png 894×886 RGBA (subject fills 65% of its box)
+
+**sand_pour.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 702,573 bytes, sha256 `283ef94422b95ac5fb5e2551ac588a375615897da2488a5e97a97a7a05534f96`
+- ✅ `sand_pour` → Art/Sprites/sand_pour.png 757×830 RGBA (subject fills 69% of its box)
+
+**sand_press.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 640,919 bytes, sha256 `4e7b4c0df42c79f52a0614ce04c922828e912e7eadcb02b26e71064d6d28df1b`
+- ✅ `sand_press` → Art/Sprites/sand_press.png 647×798 RGBA (subject fills 66% of its box)
+
+**sand_rolling.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 699,067 bytes, sha256 `061b6ff2fd1f8ee29a55df55cdd0a3fe1a4bcd9a8116611796b885e80c801c36`
+- ✅ `sand_rolling` → Art/Sprites/sand_rolling.png 900×803 RGBA (subject fills 59% of its box)
+
+**sand_squish.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 437,769 bytes, sha256 `5a6a39c51e1b9f1640b0fe667282b0c7667c0d78dd233784873760bbd40c465c`
+- ✅ `sand_squish` → Art/Sprites/sand_squish.png 529×745 RGBA (subject fills 69% of its box)
+
+**obj_lead.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 478,005 bytes, sha256 `3278196148410cc944292c59d7e992a36e910173408b961340aa6c85cad44a2c`
+- ✅ `obj_lead` → Art/Objects/obj_lead.png 886×831 RGBA (subject fills 55% of its box)
+
+**obj_stick.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 346,342 bytes, sha256 `d8df998c9227b804fa68b9bc5e5917ce130126cff193b51b1030fb15cc655a4f`
+- ✅ `obj_stick` → Art/Objects/obj_stick.png 900×307 RGBA (subject fills 58% of its box)
+
+**obj_tongs.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 157,681 bytes, sha256 `acb648723b4f436d89eeff44b78848913cdd768a8f97613550d7cc4e79079b5e`
+- ✅ `obj_tongs` → Art/Objects/obj_tongs.png 900×273 RGBA (subject fills 65% of its box)

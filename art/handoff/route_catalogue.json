@@ -1,0 +1,360 @@
+{
+ "routes": [
+  {
+   "id": "alphabetVillage",
+   "group": "premium"
+  },
+  {
+   "id": "phonicsExpress",
+   "group": "premium"
+  },
+  {
+   "id": "first500Words",
+   "group": "premium"
+  },
+  {
+   "id": "writingGarden",
+   "group": "premium"
+  },
+  {
+   "id": "livingStorybooks",
+   "group": "premium"
+  },
+  {
+   "id": "numberIsland",
+   "group": "premium"
+  },
+  {
+   "id": "littleSupermarket",
+   "group": "premium"
+  },
+  {
+   "id": "shapeFactory",
+   "group": "premium"
+  },
+  {
+   "id": "patternRailway",
+   "group": "premium"
+  },
+  {
+   "id": "bigSmallWorld",
+   "group": "premium"
+  },
+  {
+   "id": "numberConstruction",
+   "group": "premium"
+  },
+  {
+   "id": "puzzleKingdom",
+   "group": "premium"
+  },
+  {
+   "id": "colourLab",
+   "group": "premium"
+  },
+  {
+   "id": "weatherScientist",
+   "group": "premium"
+  },
+  {
+   "id": "discoverUniverse",
+   "group": "premium"
+  },
+  {
+   "id": "seedToFlower",
+   "group": "premium"
+  },
+  {
+   "id": "wildlifeDiscovery",
+   "group": "premium"
+  },
+  {
+   "id": "oceanLab",
+   "group": "premium"
+  },
+  {
+   "id": "feelingsVillage",
+   "group": "premium"
+  },
+  {
+   "id": "animalDoctor",
+   "group": "premium"
+  },
+  {
+   "id": "pottyAdventure",
+   "group": "premium"
+  },
+  {
+   "id": "healthyHabits",
+   "group": "premium"
+  },
+  {
+   "id": "roadSafetyTown",
+   "group": "premium"
+  },
+  {
+   "id": "recyclingCentre",
+   "group": "premium"
+  },
+  {
+   "id": "memoryMansion",
+   "group": "premium"
+  },
+  {
+   "id": "shadowTheatre",
+   "group": "premium"
+  },
+  {
+   "id": "animalOrchestra",
+   "group": "premium"
+  },
+  {
+   "id": "musicalRainbow",
+   "group": "premium"
+  },
+  {
+   "id": "buildARobot",
+   "group": "premium"
+  },
+  {
+   "id": "whatHappensNext",
+   "group": "premium"
+  },
+  {
+   "id": "oppositesAdventure",
+   "group": "premium"
+  },
+  {
+   "id": "aroundTheWorld",
+   "group": "premium"
+  },
+  {
+   "id": "carWash",
+   "group": "premium"
+  },
+  {
+   "id": "wonderMachine",
+   "group": "premium"
+  },
+  {
+   "id": "oceanParadise",
+   "group": "premium"
+  },
+  {
+   "id": "dinoNursery",
+   "group": "premium"
+  },
+  {
+   "id": "trainJourney",
+   "group": "premium"
+  },
+  {
+   "id": "littleBakery",
+   "group": "premium"
+  },
+  {
+   "id": "myLittleDragon",
+   "group": "premium"
+  },
+  {
+   "id": "constructionParadise",
+   "group": "premium"
+  },
+  {
+   "id": "themePark",
+   "group": "premium"
+  },
+  {
+   "id": "iceCreamFactory",
+   "group": "premium"
+  },
+  {
+   "id": "animalSpa",
+   "group": "premium"
+  },
+  {
+   "id": "bubbleUniverse",
+   "group": "premium"
+  },
+  {
+   "id": "squishyMonsterLand",
+   "group": "premium"
+  },
+  {
+   "id": "snowWonderland",
+   "group": "premium"
+  },
+  {
+   "id": "surpriseEggKingdom",
+   "group": "premium"
+  },
+  {
+   "id": "ultimatePoopMachine",
+   "group": "premium"
+  },
+  {
+   "id": "miniatureAirport",
+   "group": "premium"
+  },
+  {
+   "id": "interactiveDollhouse",
+   "group": "premium"
+  },
+  {
+   "id": "magicalBeach",
+   "group": "premium"
+  },
+  {
+   "id": "puppetTheatre",
+   "group": "premium"
+  },
+  {
+   "id": "animalFashionStudio",
+   "group": "premium"
+  },
+  {
+   "id": "robotWorkshop",
+   "group": "premium"
+  },
+  {
+   "id": "pirateIsland",
+   "group": "premium"
+  },
+  {
+   "id": "kineticSand",
+   "group": "premium"
+  },
+  {
+   "id": "spaceStation",
+   "group": "premium"
+  },
+  {
+   "id": "fantasyCastle",
+   "group": "premium"
+  },
+  {
+   "id": "happyFarm",
+   "group": "premium"
+  },
+  {
+   "id": "musicalWaterPark",
+   "group": "premium"
+  },
+  {
+   "id": "animalKingdom",
+   "group": "premium"
+  },
+  {
+   "id": "toyWorkshop",
+   "group": "premium"
+  },
+  {
+   "id": "paintStudio",
+   "group": "premium"
+  },
+  {
+   "id": "abc",
+   "group": "original"
+  },
+  {
+   "id": "traceLetters",
+   "group": "original"
+  },
+  {
+   "id": "counting",
+   "group": "original"
+  },
+  {
+   "id": "colorsShapes",
+   "group": "original"
+  },
+  {
+   "id": "colorSort",
+   "group": "original"
+  },
+  {
+   "id": "shadowMatch",
+   "group": "original"
+  },
+  {
+   "id": "bodyParts",
+   "group": "original"
+  },
+  {
+   "id": "feelings",
+   "group": "original"
+  },
+  {
+   "id": "animalSafari",
+   "group": "original"
+  },
+  {
+   "id": "bubblePop",
+   "group": "original"
+  },
+  {
+   "id": "flush",
+   "group": "original"
+  },
+  {
+   "id": "bath",
+   "group": "original"
+  },
+  {
+   "id": "dinoStomp",
+   "group": "original"
+  },
+  {
+   "id": "piano",
+   "group": "original"
+  },
+  {
+   "id": "soundboard",
+   "group": "original"
+  },
+  {
+   "id": "fingerPaint",
+   "group": "original"
+  },
+  {
+   "id": "balloon",
+   "group": "original"
+  },
+  {
+   "id": "fireworks",
+   "group": "original"
+  },
+  {
+   "id": "monster",
+   "group": "original"
+  },
+  {
+   "id": "jelly",
+   "group": "original"
+  },
+  {
+   "id": "peekaboo",
+   "group": "original"
+  },
+  {
+   "id": "chainPop",
+   "group": "original"
+  },
+  {
+   "id": "spaceZoom",
+   "group": "original"
+  },
+  {
+   "id": "shapeCatcher",
+   "group": "original"
+  },
+  {
+   "id": "spinningWheel",
+   "group": "original"
+  },
+  {
+   "id": "kaleidoscope",
+   "group": "original"
+  }
+ ]
+}
