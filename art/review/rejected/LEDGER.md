@@ -97,3 +97,9 @@ Accepted (pending): arm, chin, crane (pale tyres), ears, foot, head, knee, leg, 
 | `obj_whiskers` | subject touches the frame edge |
 | `obj_scooter` | not taken in on meaning: reads as a small ride-on toy, not a standing kick scooter (needs the tall handlebar) |
 Near-black is mostly the dark brown hair and eyes on these children: a warm mid-brown (lightness over about 45) passes, as on the accepted head, ears and neck. Edge refusals: keep at least a clear mint margin all round (crop the limb or hand inside the frame).
+
+## Round of 5 Dec 2026, 17:14/17:16: 10 Feelings scenes, 11 opposites/next, 3 instrument/garden fixes; 22 accepted
+| file | reason |
+|---|---|
+| `feelings_balloon` | cut-out overlap 82% (needs 95%): the confetti and burst balloon pieces float apart from the frog. Keep the burst balloon touching a paw or the string, and let the confetti land touching the frog or a single ground patch |
+| `opposites_fast` | cut-out overlap 84%: the three speed lines float free of the rabbit. Join them to the body (or drop them and show speed with a dust puff touching the back foot) |

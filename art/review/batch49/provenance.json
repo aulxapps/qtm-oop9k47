@@ -1,0 +1,199 @@
+{
+ "batch": "batch49",
+ "script": "scripts/compose_art_batch49.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "opposites_closed": {
+   "game": "oppositesAdventure",
+   "source_sha256": "f30b5e9041847f0d2f9bfbf29feff441df4d4da1d46b80a7d9a2c25b62244d7b",
+   "bundled": "PoopMachine/Art/Sprites/opposites_closed.png",
+   "bundled_sha256": "2d907770c873b793872a28a4e2d6d16cb371bb3f83c479b87a473aebda1a065d",
+   "bundled_bytes": 42840,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_open": {
+   "game": "oppositesAdventure",
+   "source_sha256": "44afb5e19406285301a871bf5b10cfc1af2a2435d8191265227a9854cd2b9797",
+   "bundled": "PoopMachine/Art/Sprites/opposites_open.png",
+   "bundled_sha256": "c711f2ae65f05dac85c9412cf526553cf5643a60079700b1407def257c5dd8a8",
+   "bundled_bytes": 48756,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_cold": {
+   "game": "oppositesAdventure",
+   "source_sha256": "bcb10b694e173a033d7ccc4045c9ed10224e9ab8e75b4b7eabc7bd811bd2359a",
+   "bundled": "PoopMachine/Art/Sprites/opposites_cold.png",
+   "bundled_sha256": "6728c812a4e31899c7f56ece78536befff5b5a5c7cca98e1893dfcfe7afb7147",
+   "bundled_bytes": 46063,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_hot": {
+   "game": "oppositesAdventure",
+   "source_sha256": "934722c911105453eb840da7080e7b1edf1c7927ed86374bdd5e8c51bf5d4397",
+   "bundled": "PoopMachine/Art/Sprites/opposites_hot.png",
+   "bundled_sha256": "0437d4ac73948a5f886260d0af1e9ea208a00aa36f615e8bcccceb44d3c5839d",
+   "bundled_bytes": 60889,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_day": {
+   "game": "oppositesAdventure",
+   "source_sha256": "87d8b88e0e74225d2a263cd1da9a9d2e7271652cbe7170aa197c09ca41ae1cdc",
+   "bundled": "PoopMachine/Art/Sprites/opposites_day.png",
+   "bundled_sha256": "ce603526e7ce1bf76558b67c11517d9293bf40406bf5559a86137cb38bb428b4",
+   "bundled_bytes": 59364,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_night": {
+   "game": "oppositesAdventure",
+   "source_sha256": "e89b471fe6f0c33c500db8cf6b99e21836933085fe27bf1b20372828aaf1e628",
+   "bundled": "PoopMachine/Art/Sprites/opposites_night.png",
+   "bundled_sha256": "e21bb686e2731338ba7b6c14405abfff850be728bb0866fe561c351213d9e34c",
+   "bundled_bytes": 60583,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_up": {
+   "game": "oppositesAdventure",
+   "source_sha256": "94ed7fbc18f94e6088c67f09dd7850b05e576d3e4f147006b0a6195ee6d81b3c",
+   "bundled": "PoopMachine/Art/Sprites/opposites_up.png",
+   "bundled_sha256": "8e9cef1978f3ebb473529cb2ed6106d873fc6803f0b153740af2c3d28065d4bb",
+   "bundled_bytes": 67775,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_down": {
+   "game": "oppositesAdventure",
+   "source_sha256": "a4794a17682725f226576cfca9382ec955454735563eab4b63f8328c5ee7681e",
+   "bundled": "PoopMachine/Art/Sprites/opposites_down.png",
+   "bundled_sha256": "4749937f25c31afecf026fc6b6f7a36566ff4a23a2f14f6452dfa22ed60fd800",
+   "bundled_bytes": 74492,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_empty": {
+   "game": "oppositesAdventure",
+   "source_sha256": "7693eaf2d96ef5c0da13e9d15cf5e6ed455cf8aa143639289834d45a55b7da24",
+   "bundled": "PoopMachine/Art/Sprites/opposites_empty.png",
+   "bundled_sha256": "4392b2cdf08bac4e6392e11355c9c440c4926329ce7bcc7a8ae40cff46bece1e",
+   "bundled_bytes": 22663,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_full": {
+   "game": "oppositesAdventure",
+   "source_sha256": "c90d15e49331c0e408134f9b4e67797cee91c26803ccc5cc642fd6aa42bec11f",
+   "bundled": "PoopMachine/Art/Sprites/opposites_full.png",
+   "bundled_sha256": "3e5c2a68ac5cf1234d9c275cc7e3a5fbaafecda4115ac23a7a49fb79da9d5f08",
+   "bundled_bytes": 18686,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_long": {
+   "game": "oppositesAdventure",
+   "source_sha256": "9d8e07d575a83cbca4b945beeeafaa7a5c911a85da8e135ce4d77835cb10073b",
+   "bundled": "PoopMachine/Art/Sprites/opposites_long.png",
+   "bundled_sha256": "0f70c092e35bba1a0695f80085cfa79e9541d479a1e12303538a7d147cf57fe3",
+   "bundled_bytes": 23158,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "opposites_short": {
+   "game": "oppositesAdventure",
+   "source_sha256": "ea3f0e2dea391fc71a1034b59d34d8d52b1fc2064f6352485a7b58a818a8481d",
+   "bundled": "PoopMachine/Art/Sprites/opposites_short.png",
+   "bundled_sha256": "ac9c23ff4138e65174cf2d08de09d452d7151acb83a8a722525007477db683f3",
+   "bundled_bytes": 21821,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_candles": {
+   "game": "whatHappensNext",
+   "source_sha256": "5240021162598a53bcb3c38d63976be298b157861d4c0009774abe19fa58a146",
+   "bundled": "PoopMachine/Art/Sprites/next_candles.png",
+   "bundled_sha256": "d9b0a65df2c602c6cc5be81f4ff91a5db197e0a3e287979c0ec659622f28d56c",
+   "bundled_bytes": 43582,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_blownout": {
+   "game": "whatHappensNext",
+   "source_sha256": "95d168e5cdbff74320a2a90ff4b0a868493bb027b27c44e257a8c572b03d36c7",
+   "bundled": "PoopMachine/Art/Sprites/next_blownout.png",
+   "bundled_sha256": "7de35519a308fb814df675055da8f3ee650153499827a3fc2a078fa0e40eb8d5",
+   "bundled_bytes": 41485,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_dough": {
+   "game": "whatHappensNext",
+   "source_sha256": "81ce763425b2a40e988b5ea305c97bcdf9e10f4ac446e2cc066edde5b8fce942",
+   "bundled": "PoopMachine/Art/Sprites/next_dough.png",
+   "bundled_sha256": "9d1f842779dca9accb5b85e1e3583ab3c5ab3d9b7524f3df0a540256426abeef",
+   "bundled_bytes": 47854,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_bread": {
+   "game": "whatHappensNext",
+   "source_sha256": "db457e6216caf9270e0ff259890c0299a99d36a9e35651b27817be80586c9516",
+   "bundled": "PoopMachine/Art/Sprites/next_bread.png",
+   "bundled_sha256": "e3221cd95b4885db3505077f33088fb1d8d56b29ead577a1fee5cbcf19465f29",
+   "bundled_bytes": 54423,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_icecube": {
+   "game": "whatHappensNext",
+   "source_sha256": "bbeb61fc4d0012a2c5ecff724930c0e200fc1a5d7cd39a9d1e425b505d00d494",
+   "bundled": "PoopMachine/Art/Sprites/next_icecube.png",
+   "bundled_sha256": "60c187df465a311c5f2d2505bc7f268c58d4b5c55b6ab65683459cdf0ed4732b",
+   "bundled_bytes": 63626,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_water": {
+   "game": "whatHappensNext",
+   "source_sha256": "673aef77cfdc1806ccca0bd6a2ba81865330728ccabf455166201ee2f1a8c2d6",
+   "bundled": "PoopMachine/Art/Sprites/next_water.png",
+   "bundled_sha256": "2602d1532efb6c02a2f710c307f527fb407559b175cc8b5fc7ea8dc062648bf4",
+   "bundled_bytes": 64230,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_snowman": {
+   "game": "whatHappensNext",
+   "source_sha256": "e9b1bf062c20380c77e4b68065db949bc4cfa19498fc7541a69dd32d284681c2",
+   "bundled": "PoopMachine/Art/Sprites/next_snowman.png",
+   "bundled_sha256": "01cacdbe327c31bee82bb6a9a63ec6bc854959e84a9670133416fd1f32d35e7a",
+   "bundled_bytes": 78545,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_melted": {
+   "game": "whatHappensNext",
+   "source_sha256": "310c33dedb2a4d7e271025f9fe270ac481e10c15ddfb0ac8fe97ef77fcce5503",
+   "bundled": "PoopMachine/Art/Sprites/next_melted.png",
+   "bundled_sha256": "d397481c2f17868b6c087f9184da717b87084719973bddee6c25b46db7d35f97",
+   "bundled_bytes": 64773,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_raincloud": {
+   "game": "whatHappensNext",
+   "source_sha256": "e0f333728c75793fc58a818a8cc0c7fe53ec39e83e40473ce1a22ba2552ee42c",
+   "bundled": "PoopMachine/Art/Sprites/next_raincloud.png",
+   "bundled_sha256": "f389fee08c3a5542b7b33f8b5ac4c11a7c25a02029b208c1b6ab16336d6ab070",
+   "bundled_bytes": 46313,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_puddle": {
+   "game": "whatHappensNext",
+   "source_sha256": "affabb13a9df3535d877ced88207bda2bf342fa1fc2005414bd0a69510b3e7ed",
+   "bundled": "PoopMachine/Art/Sprites/next_puddle.png",
+   "bundled_sha256": "04ee7f01ad4819826fea93c5d9026f58932b4f9287c3bfe3d70285e9fa9de6ee",
+   "bundled_bytes": 64433,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_sunset": {
+   "game": "whatHappensNext",
+   "source_sha256": "9024cf2e7605b5257c268afaa12e3029e15609df15df3081d52aafa31b9f66c1",
+   "bundled": "PoopMachine/Art/Sprites/next_sunset.png",
+   "bundled_sha256": "b5578b1dd400a54bc5ebe7a6777fe528ea639c0b2016480bf940d5c3aa411ca5",
+   "bundled_bytes": 33537,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  },
+  "next_night": {
+   "game": "whatHappensNext",
+   "source_sha256": "c9b56a3d2de4f9c256a998b0f424df0689f46f5237dd47c3742c2ace3ab5ceda",
+   "bundled": "PoopMachine/Art/Sprites/next_night.png",
+   "bundled_sha256": "b288fec8cffc01f907ac7f78fd0457bfae4f805c97208101dcc0130f066ce263",
+   "bundled_bytes": 43419,
+   "made_from": "drawn entirely in the script (one of a matching pair drawn from the same base)"
+  }
+ }
+}

@@ -2467,3 +2467,102 @@
 
 **obj_tail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 752,459 bytes, sha256 `fe39c45cc5ae46c61e99f17682c18935c1121056f6e98ca9ffbb72131d1030cd`
 - ✅ `obj_tail` → Art/Objects/obj_tail.png 837×900 RGBA (subject fills 66% of its box)
+
+**next_blownout.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,709 bytes, sha256 `95d168e5cdbff74320a2a90ff4b0a868493bb027b27c44e257a8c572b03d36c7`
+- ✅ `next_blownout` → Art/Sprites/next_blownout.png 731×705 RGBA (subject fills 49% of its box)
+
+**next_bread.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,996 bytes, sha256 `db457e6216caf9270e0ff259890c0299a99d36a9e35651b27817be80586c9516`
+- ✅ `next_bread` → Art/Sprites/next_bread.png 795×651 RGBA (subject fills 97% of its box)
+
+**next_candles.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,561 bytes, sha256 `5240021162598a53bcb3c38d63976be298b157861d4c0009774abe19fa58a146`
+- ✅ `next_candles` → Art/Sprites/next_candles.png 731×681 RGBA (subject fills 52% of its box)
+
+**next_dough.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 47,260 bytes, sha256 `81ce763425b2a40e988b5ea305c97bcdf9e10f4ac446e2cc066edde5b8fce942`
+- ✅ `next_dough` → Art/Sprites/next_dough.png 795×651 RGBA (subject fills 97% of its box)
+
+**next_icecube.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,620 bytes, sha256 `bbeb61fc4d0012a2c5ecff724930c0e200fc1a5d7cd39a9d1e425b505d00d494`
+- ✅ `next_icecube` → Art/Sprites/next_icecube.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_melted.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,981 bytes, sha256 `310c33dedb2a4d7e271025f9fe270ac481e10c15ddfb0ac8fe97ef77fcce5503`
+- ✅ `next_melted` → Art/Sprites/next_melted.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_night.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 41,102 bytes, sha256 `c9b56a3d2de4f9c256a998b0f424df0689f46f5237dd47c3742c2ace3ab5ceda`
+- ✅ `next_night` → Art/Sprites/next_night.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_puddle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,034 bytes, sha256 `affabb13a9df3535d877ced88207bda2bf342fa1fc2005414bd0a69510b3e7ed`
+- ✅ `next_puddle` → Art/Sprites/next_puddle.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_raincloud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,772 bytes, sha256 `e0f333728c75793fc58a818a8cc0c7fe53ec39e83e40473ce1a22ba2552ee42c`
+- ✅ `next_raincloud` → Art/Sprites/next_raincloud.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_snowman.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 75,880 bytes, sha256 `e9b1bf062c20380c77e4b68065db949bc4cfa19498fc7541a69dd32d284681c2`
+- ✅ `next_snowman` → Art/Sprites/next_snowman.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_sunset.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 32,295 bytes, sha256 `9024cf2e7605b5257c268afaa12e3029e15609df15df3081d52aafa31b9f66c1`
+- ✅ `next_sunset` → Art/Sprites/next_sunset.png 815×731 RGBA (subject fills 96% of its box)
+
+**next_water.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,898 bytes, sha256 `673aef77cfdc1806ccca0bd6a2ba81865330728ccabf455166201ee2f1a8c2d6`
+- ✅ `next_water` → Art/Sprites/next_water.png 815×731 RGBA (subject fills 96% of its box)
+
+**opposites_closed.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,229 bytes, sha256 `f30b5e9041847f0d2f9bfbf29feff441df4d4da1d46b80a7d9a2c25b62244d7b`
+- ✅ `opposites_closed` → Art/Sprites/opposites_closed.png 635×611 RGBA (subject fills 83% of its box)
+
+**opposites_cold.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 44,229 bytes, sha256 `bcb10b694e173a033d7ccc4045c9ed10224e9ab8e75b4b7eabc7bd811bd2359a`
+- ✅ `opposites_cold` → Art/Sprites/opposites_cold.png 513×791 RGBA (subject fills 53% of its box)
+
+**opposites_day.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 56,525 bytes, sha256 `87d8b88e0e74225d2a263cd1da9a9d2e7271652cbe7170aa197c09ca41ae1cdc`
+- ✅ `opposites_day` → Art/Sprites/opposites_day.png 815×731 RGBA (subject fills 96% of its box)
+
+**opposites_down.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,279 bytes, sha256 `a4794a17682725f226576cfca9382ec955454735563eab4b63f8328c5ee7681e`
+- ✅ `opposites_down` → Art/Sprites/opposites_down.png 811×566 RGBA (subject fills 47% of its box)
+
+**opposites_empty.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,653 bytes, sha256 `7693eaf2d96ef5c0da13e9d15cf5e6ed455cf8aa143639289834d45a55b7da24`
+- ✅ `opposites_empty` → Art/Sprites/opposites_empty.png 395×751 RGBA (subject fills 86% of its box)
+
+**opposites_full.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 19,639 bytes, sha256 `c90d15e49331c0e408134f9b4e67797cee91c26803ccc5cc642fd6aa42bec11f`
+- ✅ `opposites_full` → Art/Sprites/opposites_full.png 395×751 RGBA (subject fills 86% of its box)
+
+**opposites_hot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,154 bytes, sha256 `934722c911105453eb840da7080e7b1edf1c7927ed86374bdd5e8c51bf5d4397`
+- ✅ `opposites_hot` → Art/Sprites/opposites_hot.png 755×709 RGBA (subject fills 47% of its box)
+
+**opposites_long.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 20,053 bytes, sha256 `dff4b8ce712656c0919de5eba0de468b6cbaaf6d552b1ac4fa0b2e3c1abcd3a8`
+- ✅ `opposites_long` → Art/Sprites/opposites_long.png 855×191 RGBA (subject fills 92% of its box)
+
+**opposites_night.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,160 bytes, sha256 `e89b471fe6f0c33c500db8cf6b99e21836933085fe27bf1b20372828aaf1e628`
+- ✅ `opposites_night` → Art/Sprites/opposites_night.png 815×731 RGBA (subject fills 96% of its box)
+
+**opposites_open.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 44,182 bytes, sha256 `44afb5e19406285301a871bf5b10cfc1af2a2435d8191265227a9854cd2b9797`
+- ✅ `opposites_open` → Art/Sprites/opposites_open.png 741×641 RGBA (subject fills 58% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 19,012 bytes, sha256 `9eff57ad795659a4b1ad742facf373e50e5d0ac6b2f3ab1867bb4d8584b55dbc`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 279×271 RGBA (subject fills 62% of its box)
+
+**opposites_up.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 66,681 bytes, sha256 `94ed7fbc18f94e6088c67f09dd7850b05e576d3e4f147006b0a6195ee6d81b3c`
+- ✅ `opposites_up` → Art/Sprites/opposites_up.png 391×881 RGBA (subject fills 47% of its box)
+
+**opposites_long.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 21,695 bytes, sha256 `947850146eaec8a00c6756db9c7389709b83bac056f50f4a37889ed724e784e3`
+- ✅ `opposites_long` → Art/Sprites/opposites_long.png 855×281 RGBA (subject fills 68% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 20,653 bytes, sha256 `7266ed68f9c424ec2a703d630bb4e1e6e3f39fc8049929b4ec5f2f22ba38e7f1`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 255×281 RGBA (subject fills 75% of its box)
+
+**opposites_long.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,487 bytes, sha256 `9d8e07d575a83cbca4b945beeeafaa7a5c911a85da8e135ce4d77835cb10073b`
+- ✅ `opposites_long` → Art/Sprites/opposites_long.png 855×391 RGBA (subject fills 75% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 22,552 bytes, sha256 `c426e0885a4b40fd6744ee546dcee664d15eea63745e277a61a5993c811fe281`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 291×391 RGBA (subject fills 82% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,012 bytes, sha256 `fa90c638b0ec80476901462bf821ba3b4bfb5d7336463c7fa17757639cb65495`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 371×391 RGBA (subject fills 80% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,187 bytes, sha256 `09bdd410dc48aec3620ca03e258175d0cb624b4809dfc8d3b0f9eebf144e4972`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 491×391 RGBA (subject fills 78% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,019 bytes, sha256 `8c7376a764179eae5062d2d2bb6b394988dc5c181f43536880df194094889c95`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 591×391 RGBA (subject fills 77% of its box)
+
+**opposites_long.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,487 bytes, sha256 `9d8e07d575a83cbca4b945beeeafaa7a5c911a85da8e135ce4d77835cb10073b`
+- ✅ `opposites_long` → Art/Sprites/opposites_long.png 855×391 RGBA (subject fills 75% of its box)
+
+**opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,014 bytes, sha256 `ea3f0e2dea391fc71a1034b59d34d8d52b1fc2064f6352485a7b58a818a8481d`
+- ✅ `opposites_short` → Art/Sprites/opposites_short.png 511×511 RGBA (subject fills 82% of its box)

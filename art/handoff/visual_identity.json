@@ -1027,9 +1027,7 @@
     "feelings_happy",
     "feelings_sad",
     "feelings_sleepy",
-    "feelings_surprised"
-   ],
-   "missing": [
+    "feelings_surprised",
     "feelings_gift",
     "feelings_broken",
     "feelings_bedtime",
@@ -1038,8 +1036,10 @@
     "feelings_birthday",
     "feelings_rainpicnic",
     "feelings_yawn",
-    "feelings_balloon",
     "feelings_lost"
+   ],
+   "missing": [
+    "feelings_balloon"
    ]
   },
   "first500Words": {
@@ -1292,6 +1292,7 @@
     "obj_umbrella",
     "obj_nest",
     "obj_shed",
+    "obj_vegetable_patch",
     "obj_circle",
     "obj_square",
     "obj_triangle",
@@ -1346,6 +1347,8 @@
     "obj_ukulele",
     "obj_cymbals",
     "obj_harp",
+    "obj_saxophone",
+    "obj_recorder",
     "obj_castanets",
     "obj_microphone",
     "obj_music_box",
@@ -1547,9 +1550,6 @@
     "obj_letterbox",
     "obj_lawnmower",
     "obj_compost_bin",
-    "obj_vegetable_patch",
-    "obj_saxophone",
-    "obj_recorder",
     "obj_radio",
     "obj_present",
     "obj_candle",
@@ -2618,9 +2618,7 @@
    ],
    "shown": [
     "cover_oppositesAdventure",
-    "opposites_bg"
-   ],
-   "missing": [
+    "opposites_bg",
     "opposites_hot",
     "opposites_cold",
     "opposites_big",
@@ -2635,12 +2633,14 @@
     "opposites_empty",
     "opposites_wet",
     "opposites_dry",
-    "opposites_fast",
     "opposites_slow",
     "opposites_long",
     "opposites_short",
     "opposites_awake",
     "opposites_asleep"
+   ],
+   "missing": [
+    "opposites_fast"
    ]
   },
   "paintStudio": {
@@ -3901,28 +3901,27 @@
     "cover_whatHappensNext",
     "next_bg",
     "next_egg",
-    "next_caterpillar",
-    "next_chick",
-    "next_butterfly",
-    "next_frog"
-   ],
-   "missing": [
     "next_raincloud",
     "next_icecube",
+    "next_caterpillar",
     "next_dough",
     "next_tadpole",
     "next_snowman",
     "next_candles",
     "next_muddy",
     "next_sunset",
+    "next_chick",
     "next_puddle",
     "next_water",
+    "next_butterfly",
     "next_bread",
+    "next_frog",
     "next_melted",
     "next_blownout",
     "next_clean",
     "next_night"
-   ]
+   ],
+   "missing": []
   },
   "wildlifeDiscovery": {
    "cover": "cover_wildlifeDiscovery",

@@ -3335,7 +3335,10 @@
     "obj_neck",
     "obj_nose",
     "obj_paw",
-    "obj_tail"
+    "obj_tail",
+    "obj_recorder",
+    "obj_saxophone",
+    "obj_vegetable_patch"
    ]
   },
   "livingStorybooks": {
@@ -4041,7 +4044,16 @@
     "feelings_sleepy",
     "feelings_surprised",
     "cover_feelingsVillage",
-    "feelings_bg"
+    "feelings_bg",
+    "feelings_bedtime",
+    "feelings_birthday",
+    "feelings_broken",
+    "feelings_gift",
+    "feelings_hug",
+    "feelings_jackbox",
+    "feelings_lost",
+    "feelings_rainpicnic",
+    "feelings_yawn"
    ]
   },
   "animalDoctor": {
@@ -4800,7 +4812,22 @@
     "next_caterpillar",
     "next_butterfly",
     "next_frog",
-    "next_bg"
+    "next_bg",
+    "next_clean",
+    "next_muddy",
+    "next_tadpole",
+    "next_candles",
+    "next_blownout",
+    "next_dough",
+    "next_bread",
+    "next_icecube",
+    "next_water",
+    "next_snowman",
+    "next_melted",
+    "next_raincloud",
+    "next_puddle",
+    "next_sunset",
+    "next_night"
    ]
   },
   "oppositesAdventure": {
@@ -4898,7 +4925,26 @@
    ],
    "pendingApproval": [
     "cover_oppositesAdventure",
-    "opposites_bg"
+    "opposites_bg",
+    "opposites_asleep",
+    "opposites_awake",
+    "opposites_big",
+    "opposites_dry",
+    "opposites_slow",
+    "opposites_small",
+    "opposites_wet",
+    "opposites_closed",
+    "opposites_open",
+    "opposites_cold",
+    "opposites_hot",
+    "opposites_day",
+    "opposites_night",
+    "opposites_up",
+    "opposites_down",
+    "opposites_empty",
+    "opposites_full",
+    "opposites_long",
+    "opposites_short"
    ]
   },
   "aroundTheWorld": {

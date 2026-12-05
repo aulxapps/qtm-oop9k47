@@ -1,17 +1,5 @@
 status,file,size,character,kind,games,bundled_as,description,brief
 missing,feelings_balloon.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a frog as a balloon bursts into confetti.,feelingsVillage-art.md
-missing,feelings_bedtime.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,"Scene: a kitten in pyjamas beside a bed, moon in the window.",feelingsVillage-art.md
-missing,feelings_birthday.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a mouse with a birthday cake and candles.,feelingsVillage-art.md
-missing,feelings_broken.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a bear looking at a toy car with a wheel off.,feelingsVillage-art.md
-missing,feelings_gift.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a bunny holding a wrapped present.,feelingsVillage-art.md
-missing,feelings_hug.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a duckling being hugged by a big duck.,feelingsVillage-art.md
-missing,feelings_jackbox.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a puppy as a jack-in-the-box pops up.,feelingsVillage-art.md
-missing,feelings_lost.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,"Scene: a bunny looking under a bed, teddy nowhere to be seen.",feelingsVillage-art.md
-missing,feelings_rainpicnic.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a fox at a picnic rug as rain starts.,feelingsVillage-art.md
-missing,feelings_yawn.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: an owl yawning on a branch at dusk.,feelingsVillage-art.md
-missing,next_clean.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: the same puppy clean and fluffy in a towel.,whatHappensNext-art.md
-missing,next_muddy.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,Before: a puppy with muddy paws beside a bubble bath.,whatHappensNext-art.md
-missing,next_tadpole.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,Before: a tadpole with two small legs.,whatHappensNext-art.md
 missing,obj_back.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_eyes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_fingers.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -22,14 +10,7 @@ missing,obj_teeth.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_toes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_tongue.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_tummy.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,opposites_asleep.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,The same cat curled up asleep.,oppositesAdventure-art.md
-missing,opposites_awake.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A cat sitting with wide eyes.,oppositesAdventure-art.md
-missing,opposites_big.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A big elephant filling the frame.,oppositesAdventure-art.md
-missing,opposites_dry.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,The same duckling fluffy and dry.,oppositesAdventure-art.md
 missing,opposites_fast.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A rabbit running with speed lines.,oppositesAdventure-art.md
-missing,opposites_slow.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A snail.,oppositesAdventure-art.md
-missing,opposites_small.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,"A tiny mouse, small in the frame.",oppositesAdventure-art.md
-missing,opposites_wet.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A duckling dripping with water drops.,oppositesAdventure-art.md
 missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
 missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
 missing,bakery_oven.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Friendly toy oven, front view, big rounded glass door glowing warm amber, small cream knobs.",littleBakery-art.md
@@ -52,18 +33,6 @@ missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Spri
 missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
 missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
 missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,next_blownout.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: the cake with candles out, small curls of smoke.",whatHappensNext-art.md
-missing,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a golden loaf on the tray.,whatHappensNext-art.md
-missing,next_candles.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a cake with three lit candles.,whatHappensNext-art.md
-missing,next_dough.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a ball of dough on a tray at an open toy oven.,whatHappensNext-art.md
-missing,next_icecube.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an ice cube on a plate in sunshine.,whatHappensNext-art.md
-missing,next_melted.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: a puddle with the snowman's hat, scarf and carrot.",whatHappensNext-art.md
-missing,next_night.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same hill under a lilac night sky with moon and stars.,whatHappensNext-art.md
-missing,next_puddle.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same path with puddles and rain.,whatHappensNext-art.md
-missing,next_raincloud.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a lavender-grey cloud over a dry path.,whatHappensNext-art.md
-missing,next_snowman.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a snowman under a bright sun.,whatHappensNext-art.md
-missing,next_sunset.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"Before: the sun half-way below a hill, peach sky.",whatHappensNext-art.md
-missing,next_water.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a little pool of water on the plate.,whatHappensNext-art.md
 missing,obj_apricot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_apron.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_avocado.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -213,7 +182,6 @@ missing,obj_rain.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rainbow.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_raincoat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rake.png,1024×1024 on mint,no,sprite,first500Words kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_recorder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rice.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rice_ball.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 missing,obj_rockmelon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -227,7 +195,6 @@ missing,obj_sandals.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sandwich.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sausage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_saw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_saxophone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_scarecrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_scissors.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_scooter.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -281,7 +248,6 @@ missing,obj_tree.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_ufo.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 missing,obj_vacuum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_vanilla.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
-missing,obj_vegetable_patch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_volcano.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 missing,obj_wafer.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 missing,obj_watering_can.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -296,18 +262,6 @@ missing,obj_yacht.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 missing,obj_yoghurt.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_yoyo.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_zucchini.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,opposites_closed.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same gift box with its lid on.,oppositesAdventure-art.md
-missing,opposites_cold.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,An ice lolly with frost sparkles.,oppositesAdventure-art.md
-missing,opposites_day.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A hill under a sunny sky.,oppositesAdventure-art.md
-missing,opposites_down.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same balloon resting on the grass.,oppositesAdventure-art.md
-missing,opposites_empty.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,"The same glass, empty.",oppositesAdventure-art.md
-missing,opposites_full.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A glass full of milk.,oppositesAdventure-art.md
-missing,opposites_hot.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A steaming bowl of soup.,oppositesAdventure-art.md
-missing,opposites_long.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A very long striped scarf.,oppositesAdventure-art.md
-missing,opposites_night.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same hill under a lilac night sky with a moon.,oppositesAdventure-art.md
-missing,opposites_open.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A gift box with its lid off.,oppositesAdventure-art.md
-missing,opposites_short.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A very short striped scarf of the same pattern.,oppositesAdventure-art.md
-missing,opposites_up.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A balloon high in the sky above a tiny hill.,oppositesAdventure-art.md
 missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
 missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
 missing,sand_heap.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with a soft cone-shaped heap of peach play sand.,kineticSand-art.md
@@ -342,10 +296,19 @@ candidate,farm_hens.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,Two 
 candidate,fashion_bunny.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A bunny standing on the same platform, plain.",animalFashionStudio-art.md
 candidate,fashion_cat.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A cat standing like a model on a little round platform, plain (no clothes).",animalFashionStudio-art.md
 candidate,fashion_puppy.png,1024×1024 on mint,yes,sprite,animalFashionStudio,Art/Sprites,"A puppy standing on the same platform, plain.",animalFashionStudio-art.md
+candidate,feelings_bedtime.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,"Scene: a kitten in pyjamas beside a bed, moon in the window.",feelingsVillage-art.md
+candidate,feelings_birthday.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a mouse with a birthday cake and candles.,feelingsVillage-art.md
+candidate,feelings_broken.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a bear looking at a toy car with a wheel off.,feelingsVillage-art.md
+candidate,feelings_gift.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a bunny holding a wrapped present.,feelingsVillage-art.md
 candidate,feelings_happy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: a round cream face with a big smile and curved happy eyes.,feelingsVillage-art.md
+candidate,feelings_hug.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a duckling being hugged by a big duck.,feelingsVillage-art.md
+candidate,feelings_jackbox.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a puppy as a jack-in-the-box pops up.,feelingsVillage-art.md
+candidate,feelings_lost.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,"Scene: a bunny looking under a bed, teddy nowhere to be seen.",feelingsVillage-art.md
+candidate,feelings_rainpicnic.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a fox at a picnic rug as rain starts.,feelingsVillage-art.md
 candidate,feelings_sad.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with a small frown and one tear.,feelingsVillage-art.md
 candidate,feelings_sleepy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with closed eyes and a little yawn.,feelingsVillage-art.md
 candidate,feelings_surprised.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with wide eyes and a round open mouth.,feelingsVillage-art.md
+candidate,feelings_yawn.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: an owl yawning on a branch at dusk.,feelingsVillage-art.md
 candidate,habits_plate.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A child's plate and cup on a placemat, **empty**.",healthyHabits-art.md
 candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A big friendly smile showing clean rounded teeth (a mouth only, no face needed).",healthyHabits-art.md
 candidate,monster_blob.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A soft round lilac monster with one big friendly eye and a wide smile, like a jelly.",squishyMonsterLand-art.md
@@ -354,7 +317,10 @@ candidate,monster_jelly.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art
 candidate,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 candidate,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 candidate,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
+candidate,next_clean.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: the same puppy clean and fluffy in a towel.,whatHappensNext-art.md
 candidate,next_frog.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
+candidate,next_muddy.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,Before: a puppy with muddy paws beside a bubble bath.,whatHappensNext-art.md
+candidate,next_tadpole.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,Before: a tadpole with two small legs.,whatHappensNext-art.md
 candidate,obj_arm.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
@@ -464,6 +430,13 @@ candidate,obj_wolf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_wombat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_yak.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_zebra.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
+candidate,opposites_asleep.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,The same cat curled up asleep.,oppositesAdventure-art.md
+candidate,opposites_awake.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A cat sitting with wide eyes.,oppositesAdventure-art.md
+candidate,opposites_big.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A big elephant filling the frame.,oppositesAdventure-art.md
+candidate,opposites_dry.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,The same duckling fluffy and dry.,oppositesAdventure-art.md
+candidate,opposites_slow.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A snail.,oppositesAdventure-art.md
+candidate,opposites_small.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,"A tiny mouse, small in the frame.",oppositesAdventure-art.md
+candidate,opposites_wet.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A duckling dripping with water drops.,oppositesAdventure-art.md
 candidate,orchestra_bears.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three bear cubs on the same bandstand, hands ready.",animalOrchestra-art.md
 candidate,orchestra_cats.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three cats on a little bandstand, paws out ready to hold instruments (no instruments drawn).",animalOrchestra-art.md
 candidate,orchestra_frogs.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Two frogs on the same bandstand, hands ready.",animalOrchestra-art.md
@@ -664,7 +637,19 @@ candidate,monster_hand.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Spr
 candidate,monster_hug.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: two arms hugging a heart.,squishyMonsterLand-art.md
 candidate,monster_spring.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a bouncy spring.,squishyMonsterLand-art.md
 candidate,next_bg.png,1024×1536 RGB,no,background,whatHappensNext,Art/Scenes (jpg),"A storyteller's corner: bunting and a round window in the top half with a plain easel in the middle (the ""before"" picture is shown on it), a rug below for the cards. No text.",whatHappensNext-art.md
+candidate,next_blownout.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: the cake with candles out, small curls of smoke.",whatHappensNext-art.md
+candidate,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a golden loaf on the tray.,whatHappensNext-art.md
+candidate,next_candles.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a cake with three lit candles.,whatHappensNext-art.md
+candidate,next_dough.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a ball of dough on a tray at an open toy oven.,whatHappensNext-art.md
 candidate,next_egg.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an egg with a small crack.,whatHappensNext-art.md
+candidate,next_icecube.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an ice cube on a plate in sunshine.,whatHappensNext-art.md
+candidate,next_melted.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: a puddle with the snowman's hat, scarf and carrot.",whatHappensNext-art.md
+candidate,next_night.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same hill under a lilac night sky with moon and stars.,whatHappensNext-art.md
+candidate,next_puddle.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same path with puddles and rain.,whatHappensNext-art.md
+candidate,next_raincloud.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a lavender-grey cloud over a dry path.,whatHappensNext-art.md
+candidate,next_snowman.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a snowman under a bright sun.,whatHappensNext-art.md
+candidate,next_sunset.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"Before: the sun half-way below a hill, peach sky.",whatHappensNext-art.md
+candidate,next_water.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a little pool of water on the plate.,whatHappensNext-art.md
 candidate,numcon_bg.png,1024×1536 RGB,no,background,numberConstruction,Art/Scenes (jpg),"Toy building site: pale sky and a low fence in the top half with a **plain, level sandy strip across rows 420–620** (the digger and its row of up to six blocks sit there); calm sand below for the number cards. No blocks, vehicles or signs painted in.",numberConstruction-art.md
 candidate,numcon_block.png,512×512 on mint,no,sprite,numberConstruction,Art/Sprites,"One building block, front view, square with soft corners, golden yellow, plain (no letter, number or dots). Up to six are shown in a row, touching, so the sides must be straight.",numberConstruction-art.md
 candidate,numcon_digger.png,1024×1024 on mint,no,sprite,numberConstruction,Art/Sprites,"Toy digger, side view, facing right (towards the blocks), turquoise with a coral bucket, wheels on the bottom edge.",numberConstruction-art.md
@@ -850,12 +835,14 @@ candidate,obj_pudding.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Ob
 candidate,obj_pyramid.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_quokka.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_ramp.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
+candidate,obj_recorder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_rectangle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_ribbon.png,1024×1024 on mint,no,sprite,first500Words toyWorkshop,Art/Objects,"Toy parts: a wheel, a building block, a bow, a small sail, a card of buttons, a ribbon. Several are shared with other games.",toyWorkshop-art.md
 candidate,obj_river.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_rock.png,1024×1024 on mint,no,sprite,first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_rocket.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_sail.png,1024×1024 on mint,no,sprite,toyWorkshop,Art/Objects,"Toy parts: a wheel, a building block, a bow, a small sail, a card of buttons, a ribbon. Several are shared with other games.",toyWorkshop-art.md
+candidate,obj_saxophone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_scarf.png,1024×1024 on mint,no,sprite,first500Words snowWonderland animalFashionStudio,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
 candidate,obj_school.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_seeds.png,1024×1024 on mint,no,sprite,happyFarm,Art/Objects,"Farm things: a hay bundle, a bucket, a corn cob, an egg, a basket, a seed packet (picture only), a carrot. Several are shared with other games.",happyFarm-art.md
@@ -918,6 +905,7 @@ candidate,obj_umbrella.png,1024×1024 on mint,no,sprite,alphabetVillage first500
 candidate,obj_uncle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_ute.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_van.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_vegetable_patch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_vet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_violin.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words animalOrchestra,Art/Objects,"Instruments: toy drum with sticks, toy trumpet, small guitar, small violin with bow, a flute or recorder.",animalOrchestra-art.md
 candidate,obj_wallaby.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -937,6 +925,18 @@ candidate,oceanlab_bg.png,1024×1536 RGB,no,background,oceanLab,Art/Scenes (jpg)
 candidate,oceanlab_float.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,Answer picture: a glass tank of water with a golden ring floating **on top** and an arrow-free wavy surface line.,oceanLab-art.md
 candidate,oceanlab_sink.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,"Answer picture: the same tank with the golden ring resting **on the bottom**, a few bubbles rising.",oceanLab-art.md
 candidate,opposites_bg.png,1024×1536 RGB,no,background,oppositesAdventure,Art/Scenes (jpg),"A winding adventure path: hills and sky in the top half with a plain signpost-free clearing in the middle (the first picture is shown there), a meadow below for the cards. No text.",oppositesAdventure-art.md
+candidate,opposites_closed.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same gift box with its lid on.,oppositesAdventure-art.md
+candidate,opposites_cold.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,An ice lolly with frost sparkles.,oppositesAdventure-art.md
+candidate,opposites_day.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A hill under a sunny sky.,oppositesAdventure-art.md
+candidate,opposites_down.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same balloon resting on the grass.,oppositesAdventure-art.md
+candidate,opposites_empty.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,"The same glass, empty.",oppositesAdventure-art.md
+candidate,opposites_full.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A glass full of milk.,oppositesAdventure-art.md
+candidate,opposites_hot.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A steaming bowl of soup.,oppositesAdventure-art.md
+candidate,opposites_long.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A very long striped scarf.,oppositesAdventure-art.md
+candidate,opposites_night.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same hill under a lilac night sky with a moon.,oppositesAdventure-art.md
+candidate,opposites_open.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A gift box with its lid off.,oppositesAdventure-art.md
+candidate,opposites_short.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A very short striped scarf of the same pattern.,oppositesAdventure-art.md
+candidate,opposites_up.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A balloon high in the sky above a tiny hill.,oppositesAdventure-art.md
 candidate,orchestra_baton.png,512×512 on mint,no,sprite,animalOrchestra,Art/Sprites,Button picture: a conductor's baton with two music notes.,animalOrchestra-art.md
 candidate,orchestra_bg.png,1024×1536 RGB,no,background,animalOrchestra,Art/Scenes (jpg),"A park bandstand at golden hour: trees and bunting in the top third, the empty bandstand floor across rows 300–950 (the players stand there), lawn below for the tray. No text.",animalOrchestra-art.md
 candidate,paint_bg.png,1024×1536 RGB,no,background,paintStudio,Art/Scenes (jpg),"A sunny art studio: big window, shelves of jars and a paint-splashed (tidy) floor in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",paintStudio-art.md
