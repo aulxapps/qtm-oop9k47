@@ -60,12 +60,18 @@ struct WonderverseRootView: View {
         ZStack {
             switch nav.screen {
             case .home:
-                HomeView()
-                    .transition(.opacity)
+                if OopsyBrand.showsOopsyHome {
+                    OopsyHomeView()                   // developer-only Oopsy home, pending the owner's review
+                        .transition(.opacity)
+                } else {
+                    HomeView()
+                        .transition(.opacity)
+                }
             case .library(let world):
                 LibraryView(world: world)
                     .id(world)
                     .transition(.asymmetric(insertion: .scale(scale: 1.08).combined(with: .opacity), removal: .opacity))
+                    .overlay { if OopsyBrand.showsOopsyHome { OopsyWelcomeBanner() } }
             case .game(let id):
                 if let entry = GameCatalog.entry(id: id) {
                     GamePlayerView(entry: entry)

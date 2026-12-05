@@ -1,0 +1,166 @@
+# Oopsy’s Fun & Learning World: developer preview
+
+This follows Deep's owner direction of 5 Dec 2026:
+- **Name:** Oopsy’s Fun & Learning World
+- **Mascot:** Oopsy
+- **Tagline:** “Oops! I’m Learning!”
+- **Signature line:** “Oopsy! Let’s try again!”
+
+Everything here is **developer-only and pending Deep's review**.
+- The approved home stays the default.
+- No game, approval, stable ID, price or purchase identifier changed.
+- The bundle display name, bundle IDs, App Store name and release settings are unchanged. Renaming the shipped app is a separate step for Deep, together with App Store Connect.
+
+**Turn it on:** `-devGames YES -devOopsyHome YES` (with `-skipWelcome YES` for quick checks).
+
+## What is built
+
+Code is in `PoopMachine/Wonderverse/Oopsy/`.
+
+**Home**
+- A bright garden with Oopsy peeking between two big arched doors:
+  - the orange and gold **FUN** door (controller and play symbol) opens the existing FUN library;
+  - the blue **LEARNING** door (book, “ABC 123” and play symbol) opens the existing LEARN library.
+- **Corner buttons:** Grown-ups (top left) and Settings (top right). Each uses the existing 3-second hold and then the existing parental gate.
+
+**Door entrance**
+- **Hinge:** the tapped door's leaf swings open on its hinge over 0.6 s.
+- **Camera:** after 0.45 s the view moves forward through the doorway (scale about the door's centre, easing in, 0.9 s), about **1.4 s** in total.
+- **Reduce Motion:** a 0.35 s fade replaces the movement.
+- **Double taps:** further taps are ignored while a door opens.
+- **Welcome:** “Welcome to Oopsy’s Fun World!” or “Welcome to Oopsy’s Learning World!” is spoken, shown as a heading and announced to VoiceOver.
+  - The heading never takes touches, so the library's back button works at once.
+- **Library:** shows every accessible game in that world from the current catalogue. Games launch and return to their own library, and the library returns home, exactly as before.
+
+**Personality, stage 1**
+- Tapping Oopsy cycles harmless funny moments without repeating: giggle, dance, sneeze, tumble, shoe on his head, upside-down book.
+- Kind “try again” and “thank you for helping” lines.
+- Costumes earned by finishing learning games: after 3, 6, 10, 15 and 20 games. They are never sold or advertised.
+- Original alphabet and counting song words.
+
+**Motion and sound**
+- All motion follows Reduce Motion: every reaction becomes a gentle hop.
+- All sound follows the parent's switches (see Audio).
+
+**Layout**
+- Pure geometry (`OopsyHomeLayout`), mirrored by `scripts/check_oopsy.py` and proved on 14 window shapes: iPhone portrait and landscape, iPhone SE, iPad, Split View, Slide Over, Stage Manager, and iPhone Duo outer, inner and split.
+- Doors are 118–340 pt wide and never sit under the corner buttons or title.
+
+**Tests**
+- `PoopMachineTests/OopsyHomeTests.swift` (unit).
+- `PoopMachineUITests/OopsyHomeUITests.swift` (UI): each door leads into its library, and a second tap during the entrance is ignored.
+- Native build and test are still pending: hosted runs cannot start on the account right now.
+
+Until painted layers arrive, every layer below is drawn by the app as a stand-in. When a file with the exact name is bundled, the app uses it instead.
+
+## Artwork layers for the animated entrance (exact specs)
+
+**Common rules**
+- PNG, sRGB.
+- **RGBA with real transparency** for every layer except backgrounds. A flat-mint (`#8ED5A8`) version is also accepted, and the intake cuts it out.
+- Soft 3D toy look and soft top-left light, matching the Oopsy reference.
+- No text except the logo and the door words FUN and LEARNING.
+- Each layer is a separate file, so the app can animate them independently.
+
+| File | Size (px) | What it is | Notes for the animation |
+|---|---|---|---|
+| `oopsy_logo.png` | 1600×560 RGBA | Wordmark “Oopsy’s Fun & Learning World” with the tagline “Oops! I’m Learning!” below it, rounded friendly letters, purple and gold | Shown in the title band (aspect about 2.86:1); must read at 280 pt wide |
+| `oopsy_home_bg.png` | 2732×2732 RGB | The bright 3D fantasy garden: sky, soft hills, flowers, a path leading to where the doors stand. No doors, no Oopsy, no text | Filled to every window. Keep the busy detail in the outer 20 %; the centre band (where the doors stand) calm and evenly lit |
+| `oopsy_peek.png` | 1200×1320 RGBA | Oopsy peeking: head, shoulders and hands, looking at the child, smiling. Fluffy purple, big blue eyes, golden horns, amber aviator goggles on his forehead | Sits behind the doors in the gap between them. The bottom edge is cut flat (hidden by the door edges); hands may rest on the door edges |
+| `oopsy_doorframe_fun.png`, `oopsy_doorframe_learning.png` | 1000×1450 RGBA | The fixed arched frame: stone or wood with gold trim, a round top (the arch radius is half the width), standing on a small step | The outer arch touches all four canvas edges. The doorway opening is inset 70 px at the sides and top; leave it opaque (the doorway layer covers it) |
+| `oopsy_doorway_fun.png`, `oopsy_doorway_learning.png` | 1290×2070 RGB(A), arch-shaped | The world glimpsed through the open door. FUN: warm playground lights, balloons, confetti glow. LEARNING: a soft magical library, floating letters and numbers, a gentle blue-gold glow | Seen as the leaf swings open, then enlarged about 3.4× as the camera moves through, so it is drawn at 1.5× the opening size and must stay soft and calm when enlarged |
+| `oopsy_doorleaf_fun.png` | 860×1380 RGBA, arch-shaped | Orange and gold door leaf: a big game controller and play symbol, the word FUN, a round golden handle on the right | Hinged on its **left** edge (it swings open towards the left). Keep the hinge side plain for 40 px |
+| `oopsy_doorleaf_learning.png` | 860×1380 RGBA, arch-shaped | Soft sky-blue door leaf: an open book with “ABC” and “123” and a play symbol, the word LEARNING, a round golden handle on the left | Hinged on its **right** edge |
+| `oopsy_library_fun_bg.png`, `oopsy_library_learning_bg.png` | 2048×2732 RGB | The inside of each world, behind the game tiles. FUN: a playful room beyond the door. LEARNING: a cosy magical library | Optional; it would replace the library backdrop **only in the Oopsy preview**. The approved `library_learn` and `library_fun` plates stay untouched. The middle 80 % holds tiles: keep it plain and light |
+
+**For the personality stages** (each 1200×1320 RGBA, same canvas and scale as `oopsy_peek`, so they swap without jumping):
+- `oopsy_peek_giggle`
+- `oopsy_peek_sneeze`
+- `oopsy_peek_shoe` (a shoe on his head)
+- `oopsy_peek_book` (holding a book upside down)
+- `oopsy_peek_wave`
+
+**Costume overlays** (800×600 RGBA, sitting on his head between the horns):
+- `oopsy_costume_star_cap`
+- `oopsy_costume_rainbow_scarf` (900×500, at the neck)
+- `oopsy_costume_explorer_hat`
+- `oopsy_costume_music_bow`
+- `oopsy_costume_space_helmet`
+
+**Reference:** `art/review/oopsy/source/oopsy_reference_front.png` (pending owner approval; see its `PROVENANCE.md`). It is not bundled.
+
+## Audio: manifest and playback plan
+
+`audio/oopsy_audio_manifest.json` lists every cue, its category, file names, length, words and status. `OopsyAudio` plays them.
+
+**Offline only**
+- Bundled files only; no cloud voice and no network.
+- No recordings of children.
+
+**Approval gate**
+- A file plays only if it is bundled **and** its name is in `OopsyAudioManifest.approved`. That set is **empty**: nothing is locked until Deep chooses.
+- Until then, each cue falls back to the app's existing offline sounds:
+  - boing and giggle for the FUN door;
+  - sparkle and chime for the LEARNING door;
+  - a giggle for Oopsy;
+  - the device's own speech for spoken lines;
+  - the jingle stays silent.
+
+**Switches**
+- The master sound switch, plus three independent switches: music (`musicEnabled`), voice (`voiceEnabled`) and sound effects (`sfxEnabled`, a new key that defaults to on).
+- The parent toggle for sound effects is added when Deep approves.
+
+**Playback**
+- One voice line at a time (a new line stops the last), so narration never overlaps.
+- Every cue plays at one gentle level, under the parent's volume.
+
+**Clear teaching speech stays separate**
+- Letter sounds, numbers and words keep using the clear `Phonics` voice, never a playful character voice.
+- Playful reactions use the Oopsy cues.
+
+**Languages:** files live in `Audio/Oopsy/<locale>/`. A new language adds a folder with the same names.
+
+**Supporting voices** (bunny, elephant, monkey, duck, teddy, penguin, lion cub)
+- Auditions only: none integrated or locked until Deep selects.
+- Naming: `friend_<animal>_<cue>_<n>.m4a`.
+
+**Wiring now**
+- Home opens: jingle, then greeting (once per launch).
+- FUN door: boing and “hehehe”.
+- LEARNING door: magical chime.
+- After entering a door: the welcome.
+- Oopsy tapped: a giggle, then his funny-moment line.
+
+**Next**
+- The cues `correct` (“Yippity yay!” and varied affirmations), `incorrect` (“Oopsy daisy!”, “Oopsy! Let’s try again!”) and `completed` (“Woohoo! We did it!”) are ready. They join the shared game helpers once Deep approves the voice, so all 63 games pick them up in one place.
+
+**Approval flow**
+1. Files land in `audio/incoming/<locale>/`.
+2. Deep listens and approves.
+3. The approved names are added to `OopsyAudioManifest.approved`.
+4. The files are copied to `PoopMachine/Audio/Oopsy/<locale>/` as a folder resource. That is a one-line project change made at that point, not before.
+
+## Personality stages
+
+1. **Built:** the funny moments on tap, the signature and try-again lines, earned costumes (data and storage), and original song words.
+2. **Painted Oopsy poses and costume overlays:** these swap the drawn stand-in in.
+3. **Animal friends** (bunny, elephant, monkey, duck, teddy, penguin, lion cub) introduce games in the library, each with one short original line. Their voices come after Deep chooses.
+4. **Sung alphabet and counting songs:** original melodies, with words from `OopsySongs`, played under the music switch.
+5. **“Help Oopsy find it” moments in learning games:** Oopsy makes a harmless mistake and the child helps, using the `correct`, `incorrect` and `completed` cues.
+
+## App Store screenshot plan (8 screens)
+
+Sizes: iPhone 6.9″ 1320×2868 and iPad 13″ 2064×2752. Each screen has a headline in the top 18 % and the real app screen below. The screens are captured from the developer preview only after Deep approves it.
+
+| # | Headline | What the screen shows |
+|---|---|---|
+| 1 | Little Minds. Big Adventures. | The Oopsy home: garden, both doors, Oopsy peeking |
+| 2 | Oops! Learning Is Fun! | Oopsy mid-mistake (shoe on his head) with the “Oopsy! Let’s try again!” bubble |
+| 3 | Discover ABC & 123 | Alphabet Village and a counting game side by side |
+| 4 | Explore Colours & Shapes | Colour Lab and a shapes game |
+| 5 | Meet Adorable Animal Friends | Animal Kingdom with the friendly animals |
+| 6 | Play, Think & Discover | The FUN library grid with covers |
+| 7 | Giggles in Every Game | A playful moment (Bubble Universe or Ultimate Poop Machine) |
+| 8 | Made for Little Learners | The parent view: parental gate, sound switches, no ads, offline |
+
+No screen shows a price or purchase prompt to children. All text is real, and the screens show real gameplay.
