@@ -1543,3 +1543,9 @@
 
 **cover_pirateIsland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,126,897 bytes, sha256 `c008d3f0317227a24ab78ae68eb747193dca82e1717fa18f13fff293c68a1e7c`
 - ✅ `cover_pirateIsland` → Art/Covers/cover_pirateIsland.jpg 1024×1024
+
+**cover_animalDoctor.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,477,095 bytes, sha256 `758788ad42366f11dbd70ced45e22fe5996f727acf3487df341fac3ec34664cb`
+- ✅ `cover_animalDoctor` → Art/Covers/cover_animalDoctor.jpg 1024×1024
+
+**cover_animalFashionStudio.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,443,845 bytes, sha256 `f4f06e3461f6faec0372c48f79c8c530a105a0f6383ee6862f85b7a7d79295c0`
+- ✅ `cover_animalFashionStudio` → Art/Covers/cover_animalFashionStudio.jpg 1024×1024

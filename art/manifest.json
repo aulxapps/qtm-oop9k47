@@ -5967,7 +5967,8 @@
     "obj_glasses",
     "obj_crown",
     "obj_cape",
-    "obj_boots"
+    "obj_boots",
+    "cover_animalFashionStudio"
    ]
   },
   "robotWorkshop": {

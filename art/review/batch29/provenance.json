@@ -1,0 +1,15 @@
+{
+ "batch": "batch29",
+ "script": "scripts/compose_art_batch29.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_animalFashionStudio": {
+   "game": "animalFashionStudio",
+   "source_sha256": "f4f06e3461f6faec0372c48f79c8c530a105a0f6383ee6862f85b7a7d79295c0",
+   "bundled": "PoopMachine/Art/Covers/cover_animalFashionStudio.jpg",
+   "bundled_sha256": "0b1ec273c6d30ba1a867d83ba9ca1c68fd872a3ace577ba69df4df2099915fbb",
+   "bundled_bytes": 211254,
+   "made_from": "supplied original (sha256 415ba92fcf46409ae5f59a579efc5b2e5f08b05fe770296e5351f1a899272203), resized 1254\u21921024 with Lanczos, nothing redrawn"
+  }
+ }
+}

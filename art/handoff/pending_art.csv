@@ -115,7 +115,6 @@ missing,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Spri
 missing,workshop_sleepy.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot sitting with closed screen-eyes and drooping arms, turquoise.",robotWorkshop-art.md
 missing,workshop_squeaky.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A slightly dusty robot on one wheel, one wheel missing, coral.",robotWorkshop-art.md
 missing,cover_animalDoctor.png,1024×1024 RGB,no,cover,animalDoctor,Art/Covers (jpg),"Cover: a child-sized vet bag, a stethoscope and a puppy with a small plaster on its paw, smiling. No text.",animalDoctor-art.md
-missing,cover_animalFashionStudio.png,1024×1024 RGB,no,cover,animalFashionStudio,Art/Covers (jpg),Cover: a cat in a hat and scarf posing on a tiny catwalk while a puppy holds a toy camera. No text.,animalFashionStudio-art.md
 missing,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
@@ -760,6 +759,7 @@ candidate,spa_bunny.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A b
 candidate,spa_kitten.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A calm kitten sitting in the same tub, lilac-grey with a white tummy.",animalSpa-art.md
 candidate,spa_puppy.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A happy puppy sitting in a low round tub, front view, cream with one coral ear.",animalSpa-art.md
 candidate,universe_astronaut.png,1024×1024 on mint,yes,sprite,discoverUniverse,Art/Sprites,"A small friendly astronaut in a white suit, waving.",discoverUniverse-art.md
+candidate,cover_animalFashionStudio.png,1024×1024 RGB,no,cover,animalFashionStudio,Art/Covers (jpg),Cover: a cat in a hat and scarf posing on a tiny catwalk while a puppy holds a toy camera. No text.,animalFashionStudio-art.md
 candidate,cover_animalKingdom.png,1024×1024 RGB,no,cover,animalKingdom,Art/Covers (jpg),"Cover: a cliff with a waterfall and pool, two bushes, sun. No text.",animalKingdom-art.md
 candidate,cover_animalOrchestra.png,1024×1024 RGB,no,cover,animalOrchestra,Art/Covers (jpg),"Cover: a cat with a drum, a frog with a violin and a bear with a trumpet on a tiny bandstand, notes in the air. No text.",animalOrchestra-art.md
 candidate,cover_animalSpa.png,1024×1024 RGB,no,cover,animalSpa,Art/Covers (jpg),"Cover: a puppy in a bubble bath wearing a towel turban, a rubber duck beside it. No text.",animalSpa-art.md
