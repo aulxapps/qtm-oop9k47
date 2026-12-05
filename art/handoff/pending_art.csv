@@ -4,13 +4,7 @@ missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/S
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
 missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
 missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
-missing,road_car.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a child sitting in a car seat, door open.",roadSafetyTown-art.md
-missing,road_chase.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child stepping off the kerb after the ball (the unsafe choice, no cars near).",roadSafetyTown-art.md
-missing,road_crossing.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a quiet street seen from the footpath, a child and grown-up deciding where to cross.",roadSafetyTown-art.md
-missing,road_dark.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child and grown-up on a footpath at dusk.,roadSafetyTown-art.md
-missing,road_redlight.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a pedestrian light showing the red standing person, a child and grown-up at the kerb.",roadSafetyTown-art.md
 missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
-missing,road_scooter.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a scooter.,roadSafetyTown-art.md
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
@@ -633,6 +627,12 @@ candidate,potty_big.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites
 candidate,potty_little.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites,"A small child's potty, front view, turquoise with a smiling star on it.",pottyAdventure-art.md
 candidate,potty_sit.png,512×512 on mint,yes,sprite,pottyAdventure,Art/Sprites,Button picture: a simple child figure sitting down.,pottyAdventure-art.md
 candidate,railway_engine.png,1024×1024 on mint,yes,sprite,patternRailway,Art/Sprites,"Toy steam engine, exact side view, **facing left**, wheels resting on the bottom edge of the artwork (row ≈ 940), rounded and friendly, turquoise body with coral and gold trim, small puff-free funnel (no smoke painted in). No face needed; if it has one, eyes on the cab side.",patternRailway-art.md
+candidate,road_car.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a child sitting in a car seat, door open.",roadSafetyTown-art.md
+candidate,road_chase.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child stepping off the kerb after the ball (the unsafe choice, no cars near).",roadSafetyTown-art.md
+candidate,road_crossing.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a quiet street seen from the footpath, a child and grown-up deciding where to cross.",roadSafetyTown-art.md
+candidate,road_dark.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child and grown-up on a footpath at dusk.,roadSafetyTown-art.md
+candidate,road_redlight.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a pedestrian light showing the red standing person, a child and grown-up at the kerb.",roadSafetyTown-art.md
+candidate,road_scooter.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a scooter.,roadSafetyTown-art.md
 candidate,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
 candidate,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
 candidate,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md

@@ -2899,27 +2899,27 @@
    "shown": [
     "cover_roadSafetyTown",
     "road_bg",
+    "road_redlight",
     "road_greenlight",
+    "road_crossing",
+    "road_car",
+    "road_scooter",
+    "road_dark",
     "road_zebra",
     "road_road",
     "road_helmet",
     "road_seatbelt",
     "road_cap",
+    "road_chase",
     "road_bright"
    ],
    "missing": [
-    "road_redlight",
-    "road_crossing",
     "road_bike",
-    "road_car",
     "road_ballroad",
-    "road_scooter",
-    "road_dark",
     "road_stop",
     "road_walk",
     "road_run",
-    "road_ask",
-    "road_chase"
+    "road_ask"
    ]
   },
   "robotWorkshop": {

@@ -4215,7 +4215,13 @@
     "road_helmet",
     "road_seatbelt",
     "road_cap",
-    "road_bright"
+    "road_bright",
+    "road_car",
+    "road_chase",
+    "road_crossing",
+    "road_dark",
+    "road_redlight",
+    "road_scooter"
    ]
   },
   "recyclingCentre": {

@@ -140,5 +140,11 @@
  "wildlife_platypus": "wildlifeDiscovery",
  "wildlife_possum": "wildlifeDiscovery",
  "wildlife_wombat": "wildlifeDiscovery",
- "workshop_dancer": "robotWorkshop"
+ "workshop_dancer": "robotWorkshop",
+ "road_car": "roadSafetyTown",
+ "road_chase": "roadSafetyTown",
+ "road_crossing": "roadSafetyTown",
+ "road_dark": "roadSafetyTown",
+ "road_redlight": "roadSafetyTown",
+ "road_scooter": "roadSafetyTown"
 }

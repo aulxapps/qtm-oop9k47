@@ -31,3 +31,7 @@ Thresholds were never changed. Rejected and refused originals are kept unchanged
 
 ## Round of 5 Dec 2026, 16:09: 28 supplied, 26 accepted
 Accepted (pending): obj_deer, obj_dinosaur, obj_emu, obj_flamingo, obj_gorilla, obj_horse, obj_ladybird, obj_possum, workshop_dancer, toyshop_bear, the seven Build a Robot files (obj_robohead, obj_robobody, obj_roboarms, obj_robolegs, robot_walker, robot_roller, robot_helper) and the nine animal-only wildlife cards. The twig reference was too long and thin for the 50% fill rule (my reference's fault): it is now compact, and `reference_twig_with_cocoon_size.png` shows a cream cocoon that fills 60% of the box.
+
+## Round of 5 Dec 2026, 16:15: 12 road cards, 6 accepted
+Rejected (outline overlap below 95%: the child's mint-green T-shirt, about RGB 151,211,153, is the backdrop colour, so the cut-out keys it away): `road_ask` 94%, `road_ballroad` 95% (just under), `road_bike` 94%, `road_run` 94%, `road_stop` 94%, `road_walk` 94%.
+Accepted (pending): `road_car`, `road_chase`, `road_crossing`, `road_dark`, `road_redlight`, `road_scooter`. Note: in `road_car` (1.7%), `road_chase` (1.1%) and `road_scooter` (1.9%) part of the same shirt is see-through in the cut-out; they pass the gate but should be replaced together with the six rejected cards by one consistent set with a shirt colour far from mint (for example sky blue, peach or yellow).
