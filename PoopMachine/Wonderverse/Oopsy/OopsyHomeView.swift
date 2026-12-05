@@ -104,7 +104,7 @@ struct OopsyDrawnHome: View {
         guard opening == nil else { return }
         let m = cycle.next(); moment = m; reactTick += 1
         Haptics.tap()
-        OopsyAudio.shared.play(.mascotGiggle)      // a cute giggle (sound effects switch)
+        OopsyAudio.shared.playMoment(m)      // a funny sound or the giggle (sound effects switch)
         if OopsyAudio.allowed(.voice) { OopsyAudio.shared.stopVoice(); Phonics.shared.say(m.line) }
     }
 

@@ -1,0 +1,192 @@
+{
+  "voice_model": {
+    "name": "Kokoro-82M v1.0 ONNX",
+    "model_card": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "model_license": "Apache-2.0 (model card)",
+    "runtime": "kokoro-onnx 0.6.1",
+    "runtime_license": "MIT",
+    "runtime_source": "https://github.com/thewh1teagle/kokoro-onnx",
+    "commercial_distribution_status": "Pending final provenance and attribution review; no release clearance implied."
+  },
+  "voice_candidates": [
+    {
+      "filename": "A.wav",
+      "sha256": "1003bb7057e2fac9c336a64ef2eb0322a7227714a31d196a9d78096e62454b08",
+      "channels": 1,
+      "sample_rate": 24000,
+      "duration_seconds": 9.397,
+      "approval": "pending"
+    },
+    {
+      "filename": "B.wav",
+      "sha256": "7ea154264afd7f013dbaeec38ac1bd75be5bab1444957d817d029638bc02ace1",
+      "channels": 1,
+      "sample_rate": 24000,
+      "duration_seconds": 9.499,
+      "approval": "pending"
+    },
+    {
+      "filename": "C.wav",
+      "sha256": "1c776bc0aaadd7250da724899ccc19255cc75439e9053b03b5bfcd2d55f92517",
+      "channels": 1,
+      "sample_rate": 24000,
+      "duration_seconds": 8.589,
+      "approval": "pending"
+    },
+    {
+      "filename": "D.wav",
+      "sha256": "d435ecae59606d897870050ed9a8e2abe15623a24060bc3bf1f49d73a7ca846b",
+      "channels": 1,
+      "sample_rate": 24000,
+      "duration_seconds": 10.241,
+      "approval": "pending"
+    },
+    {
+      "filename": "E.wav",
+      "sha256": "38b139373ee718778b08a4a28b0d81d6b60150c1695c8248ac2fba9e3f4043b2",
+      "channels": 1,
+      "sample_rate": 24000,
+      "duration_seconds": 8.425,
+      "approval": "pending"
+    }
+  ],
+  "original_sfx_and_jingle": {
+    "method": "Original waveform synthesis and musical note sequence generated locally with NumPy; no samples or third-party melody imported. Instrumental jingle only; voice approval pending.",
+    "files": [
+      {
+        "filename": "bubble_pop.wav",
+        "sha256": "119bf4fca0b048e9dce68cc46a806d965d88855ec8823e58128ecc0efccc3ec6",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.2,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "cartoon_hiccup.wav",
+        "sha256": "304056c4ceb5c13e131dab93230f1c49c1daa9ae4faf78e3bd0af7fb90b1f3e1",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.35,
+        "peak_dBFS": -13.16,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "cartoon_sneeze.wav",
+        "sha256": "029c930544706e897c353c0a33643f08d262323ca2952581d0fba143501a62e4",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.58,
+        "peak_dBFS": -14.48,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "celebration.wav",
+        "sha256": "1ff5d6950b17ecc7c45c2fbfbb5ad0fd9f27264e96124a14dc6b7a1c49ad56a3",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 1.5,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "door_magic.wav",
+        "sha256": "88d871b03a4be660bb68f7a75185bb2ed1512156c8372a16605fc739c8e9c639",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.85,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "duck_quack_cartoon.wav",
+        "sha256": "79f7c91db957a63d8b3d01b0edfef83158d61307001ae175b103a396425a757d",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.46,
+        "peak_dBFS": -15.1,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "fun_boing.wav",
+        "sha256": "7b0ccb67131838a78a83cb41f555cb69bc4ccacf12338cf66e8aaadaf51dd0f7",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.55,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "gentle_whoosh.wav",
+        "sha256": "4d5169a2f3745958597d8e140e878daaef2add99a0c1641c02e8b43cf6e8fff0",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.5,
+        "peak_dBFS": -16.51,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "learning_chime.wav",
+        "sha256": "3833cfd4f73c4b75b4bff6b31c9848cfaefee5ff85827feabd416a74a4cadd55",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 1.1,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "oopsy_jingle_instrumental_v1.wav",
+        "sha256": "07dc1da6d0267011da70411a1f05328b5ea6b7db4d84972454e85ba2d155ffb4",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 4.65,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "soft_tumble.wav",
+        "sha256": "6a2b2ad0036eb8d725482d345a0f6adc685fcacac9eedf873ba4ee2eb01720cb",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.62,
+        "peak_dBFS": -17.09,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "squeak.wav",
+        "sha256": "558e26adeca6b3028caafec50905c00b8b06aeafee0e2702b4750aa5e8f8072f",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.4,
+        "peak_dBFS": -15.88,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "star_sparkle.wav",
+        "sha256": "423ebf04beefaa8ecf51d35444d5d22a82518ae0790197b7ad3fc1b89004b2eb",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.7,
+        "peak_dBFS": -12.77,
+        "approval": "preview only; final device QA pending"
+      },
+      {
+        "filename": "tiny_footsteps.wav",
+        "sha256": "3119b3a5eedd50d0f2c2dc93a6ad7053969ab7d472c8a4565c0558ae3281fde5",
+        "channels": 1,
+        "sample_rate": 24000,
+        "duration_seconds": 0.6,
+        "peak_dBFS": -17.3,
+        "approval": "preview only; final device QA pending"
+      }
+    ]
+  },
+  "privacy": "All audio generated locally. No children’s voices, personal information, or recordings collected.",
+  "production_gates": [
+    "Owner selects a character voice and final laugh",
+    "Confirm full model/data attribution and distribution terms",
+    "Device listening QA, clipping/overlap tests and independent music/voice/SFX control",
+    "Native build and unit/UI tests",
+    "No release or recurring API costs without authorization."
+  ]
+}

@@ -1,0 +1,2 @@
+# Oopsy audio candidates
+Original waveform synthesis and musical composition, generated from scratch for Oopsy using NumPy. No samples, external music, or AI API were used. These are drafts for audition, not approved final masters. Jingle duration 4.65 s; instrumental only until vocalist approval. Mono PCM WAV, 24 kHz, peak at or below 0.23 FS (~-12.8 dBFS); validate device listening levels and accessibility before release. Candidate files should remain gated.

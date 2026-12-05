@@ -187,3 +187,17 @@ Sizes: iPhone 6.9″ 1320×2868 and iPad 13″ 2064×2752. Each screen has a hea
 | 8 | Made for Little Learners | The parent view: parental gate, sound switches, no ads, offline |
 
 No screen shows a price or purchase prompt to children. All text is real, and the screens show real gameplay.
+
+## Preview sounds (owner pack, 5 Dec 2026)
+
+Fourteen original sounds supplied by the owner (locally synthesised, no samples, no AI service, no voices) are bundled byte-for-byte as `PoopMachine/Audio/OopsyPreview/oopsy_preview_<name>.wav`; the ZIP, originals and provenance are kept in `audio/review/oopsy-original-preview/`. They play **only in the developer Oopsy preview** (`OopsyPreviewAudio.enabled` = the same switch as the Oopsy home), at a gentler gain (0.55) than approved cues, and each follows its own switch under the master sound switch (jingle: music; everything else: sound effects).
+
+| Moment | Preview sound |
+|---|---|
+| Home opens | instrumental jingle draft (4.65 s); a voice line waits until it ends, any new narration fades it out |
+| Fun door | boing, then magic door |
+| Learning door | chime, then magic door |
+| Correct / try again / finished | star sparkle / cartoon hiccup / celebration (the spoken line still uses the device voice) |
+| Oopsy's mistakes | giggle: bubble pop or quack; dance: tiny footsteps; sneeze: cartoon sneeze; tumble: soft tumble; shoe on head: squeak; upside-down book: whoosh |
+
+At most two effects play at once. No voice cue uses a preview file: the five audition voices, the sung jingle and the signature laugh stay unchosen, and `OopsyAudioManifest.approved` stays empty. Gates before release: owner approval, device listening QA, native build and tests.

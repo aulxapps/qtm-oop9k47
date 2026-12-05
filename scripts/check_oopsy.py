@@ -119,3 +119,22 @@ _fd = os.path.join(ROOT, 'art/review/oopsy/friends'); _fp = _j.load(open(os.path
 for _n, _s in _fp.items():
     if _h.sha256(open(os.path.join(_fd, _n + '.png'), 'rb').read()).hexdigest() != _s: FAILS.append(f'oopsy friends: {_n} changed')
     if _g.glob(os.path.join(ROOT, 'PoopMachine', '**', _n + '.*'), recursive=True): FAILS.append(f'oopsy friends: {_n} is bundled but still pending review')
+
+# Oopsy preview sounds (owner-supplied originals): bundled bytes match, developer-only, never a voice
+_man = _j.load(open(os.path.join(ROOT, 'audio/oopsy_audio_manifest.json')))['preview_candidates']
+_pd = os.path.join(ROOT, 'PoopMachine/Audio/OopsyPreview'); _rd = os.path.join(ROOT, 'audio/review/oopsy-original-preview')
+if sorted(os.listdir(_pd)) != sorted('oopsy_preview_' + f['filename'] for f in _man['files']): FAILS.append('oopsy preview sounds: bundled files differ from the manifest')
+for _f in _man['files']:
+    for _p in (os.path.join(_pd, 'oopsy_preview_' + _f['filename']), os.path.join(_rd, _f['filename'])):
+        if not os.path.exists(_p) or _h.sha256(open(_p, 'rb').read()).hexdigest() != _f['sha256']: FAILS.append(f'oopsy preview sounds: {_p} missing or changed')
+if len(_man['files']) != 14 or not _man['status'].startswith('awaiting'): FAILS.append('oopsy preview sounds: expected 14 pending files')
+_aud = R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift')
+if 'static var enabled: Bool { OopsyBrand.showsOopsyHome }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')
+if re.search(r'case \.(homeGreeting|welcomeFun|welcomeLearning|mascotGiggle|signatureLaugh): return \[\(', _aud): FAILS.append('oopsy preview sounds stand in for a voice cue')
+if 'musicEnds > Date()' not in _aud or 'maxEffects' not in _aud: FAILS.append('oopsy preview: narration could overlap the jingle or effects could pile up')
+for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
+    for _x in _fs:
+        if _x in ('A.wav', 'B.wav', 'C.wav', 'D.wav', 'E.wav') or 'kokoro' in _x.lower(): FAILS.append(f'oopsy: audition voice {_x} is bundled')
+for _x in ('playMoment(m)',):
+    for _v in ('OopsyHomeView.swift', 'OopsyPlate.swift'):
+        if _x not in R('PoopMachine/Wonderverse/Oopsy/' + _v): FAILS.append(f'oopsy: {_v} does not play moment sounds through the audio layer')

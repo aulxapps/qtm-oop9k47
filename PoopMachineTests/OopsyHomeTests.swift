@@ -85,4 +85,22 @@ final class OopsyHomeTests: XCTestCase {
             XCTAssertGreaterThanOrEqual(L.corner(OopsyPlate.grownUps).width, 48)
         }
     }
+
+    func testPreviewSoundsAreBundledGatedAndNeverAVoice() {
+        XCTAssertEqual(OopsyPreviewSound.allCases.count, 14)
+        for s in OopsyPreviewSound.allCases { XCTAssertNotNil(s.url, "\(s.resource).wav is not bundled") }
+        XCTAssertEqual(OopsyPreviewSound.jingle.category, .music)
+        XCTAssertTrue(OopsyPreviewSound.allCases.filter { $0 != .jingle }.allSatisfy { $0.category == .sfx })
+        // voice cues get no preview file: no character voice, sung jingle or signature laugh is chosen
+        for c in OopsyCue.allCases where c.category == .voice {
+            XCTAssertTrue(OopsyPreviewAudio.sounds(for: c).allSatisfy { $0.0.category == .sfx }, "\(c) would play a voice")
+        }
+        XCTAssertTrue(OopsyPreviewAudio.sounds(for: .homeGreeting).isEmpty)
+        XCTAssertTrue(OopsyPreviewAudio.sounds(for: .signatureLaugh).isEmpty)
+        for m in OopsyMoment.allCases { XCTAssertEqual(OopsyPreviewAudio.sound(for: m, turn: 1).category, .sfx) }
+        XCTAssertLessThanOrEqual(OopsyPreviewAudio.gain, OopsyAudioManifest.gain)
+        UserDefaults.standard.removeObject(forKey: "devOopsyHome")
+        XCTAssertFalse(OopsyPreviewAudio.enabled, "preview sounds must be off unless the developer preview is on")
+        XCTAssertTrue(OopsyAudioManifest.approved.isEmpty)
+    }
 }

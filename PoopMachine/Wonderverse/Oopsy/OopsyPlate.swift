@@ -177,7 +177,7 @@ struct OopsyPlateHome: View {
         guard opening == nil else { return }
         let m = cycle.next(); moment = m
         Haptics.tap()
-        OopsyAudio.shared.play(.mascotGiggle)
+        OopsyAudio.shared.playMoment(m)
         if OopsyAudio.allowed(.voice) { OopsyAudio.shared.stopVoice(); Phonics.shared.say(m.line) }
         DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) { if moment == m { moment = nil } }
     }

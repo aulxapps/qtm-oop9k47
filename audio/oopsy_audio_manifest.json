@@ -1,21 +1,267 @@
 {
  "about": "Oopsy audio cues (owner direction, 5 Dec 2026). Producers: deliver files with these exact names; nothing is bundled or played until Deep approves it and its name is added to OopsyAudioManifest.approved. Offline only, no cloud voices, no recordings of children.",
- "format": {"container": "m4a (AAC-LC)", "sample_rate": 44100, "voice_and_sfx": "mono 128 kbps", "music": "stereo 192 kbps", "loudness": "-16 LUFS integrated, true peak -1 dBTP, 50 ms fade in/out, no silence over 150 ms at either end"},
- "folders": {"bundle": "PoopMachine/Audio/Oopsy/<locale>/", "incoming": "audio/incoming/<locale>/", "locales": ["en-AU"], "future": "a new language adds a folder with the same cue names"},
- "switches": {"music": "AppSettings.musicEnabled", "voice": "AppSettings.voiceEnabled", "sfx": "sfxEnabled (new key, defaults on; parent toggle added on approval)", "master": "AppSettings.soundEnabled"},
- "rules": ["one voice line at a time (a new line stops the last)", "teaching pronunciation stays clear and separate from playful voices", "same gentle level for every cue", "Reduce Motion never affects audio; sound switches never affect visuals"],
- "cues": [
-  {"cue": "homeJingle", "category": "music", "files": ["oopsy_homeJingle_1.m4a"], "length_s": "3-5", "words": "Oopsy, Oopsy, hip hip hooray! Let’s learn something new today!", "status": "awaiting audition and approval"},
-  {"cue": "homeGreeting", "category": "voice", "files": ["oopsy_homeGreeting_1.m4a"], "length_s": "2-3", "words": "Hi friend! It’s me, Oopsy! Which door shall we open?", "status": "awaiting Oopsy voice selection"},
-  {"cue": "funDoor", "category": "sfx", "files": ["oopsy_funDoor_1.m4a"], "length_s": "0.8-1.2", "words": "boing, then a short ‘hehehe’", "status": "awaiting approval"},
-  {"cue": "learningDoor", "category": "sfx", "files": ["oopsy_learningDoor_1.m4a"], "length_s": "0.8-1.2", "words": "a soft magical chime", "status": "awaiting approval"},
-  {"cue": "welcomeFun", "category": "voice", "files": ["oopsy_welcomeFun_1.m4a"], "length_s": "1.5-2.5", "words": "Welcome to Oopsy’s Fun World!", "status": "awaiting Oopsy voice selection"},
-  {"cue": "welcomeLearning", "category": "voice", "files": ["oopsy_welcomeLearning_1.m4a"], "length_s": "1.5-2.5", "words": "Welcome to Oopsy’s Learning World!", "status": "awaiting Oopsy voice selection"},
-  {"cue": "correct", "category": "voice", "files": ["oopsy_correct_1.m4a", "oopsy_correct_2.m4a", "oopsy_correct_3.m4a", "oopsy_correct_4.m4a", "oopsy_correct_5.m4a"], "length_s": "0.8-1.8", "words": ["Yippity yay!", "You did it!", "Super clever!", "Hooray for you!", "That’s right, well done!"], "status": "awaiting Oopsy voice selection"},
-  {"cue": "incorrect", "category": "voice", "files": ["oopsy_incorrect_1.m4a", "oopsy_incorrect_2.m4a", "oopsy_incorrect_3.m4a"], "length_s": "1-2", "words": ["Oopsy daisy! Let’s try again!", "Oopsy! Let’s try again!", "Almost! You can do it!"], "status": "awaiting Oopsy voice selection"},
-  {"cue": "completed", "category": "voice", "files": ["oopsy_completed_1.m4a"], "length_s": "1-2", "words": "Woohoo! We did it!", "status": "awaiting Oopsy voice selection"},
-  {"cue": "mascotGiggle", "category": "voice", "files": ["oopsy_mascotGiggle_1.m4a", "oopsy_mascotGiggle_2.m4a", "oopsy_mascotGiggle_3.m4a", "oopsy_mascotGiggle_4.m4a"], "length_s": "0.5-1.2", "words": "short cute giggles, all different", "status": "awaiting Oopsy voice selection"},
-  {"cue": "signatureLaugh", "category": "voice", "files": ["oopsy_signatureLaugh_1.m4a"], "length_s": "1-2", "words": "Oopsy’s original signature laugh", "status": "awaiting Oopsy voice selection"}
+ "format": {
+  "container": "m4a (AAC-LC)",
+  "sample_rate": 44100,
+  "voice_and_sfx": "mono 128 kbps",
+  "music": "stereo 192 kbps",
+  "loudness": "-16 LUFS integrated, true peak -1 dBTP, 50 ms fade in/out, no silence over 150 ms at either end"
+ },
+ "folders": {
+  "bundle": "PoopMachine/Audio/Oopsy/<locale>/",
+  "incoming": "audio/incoming/<locale>/",
+  "locales": [
+   "en-AU"
+  ],
+  "future": "a new language adds a folder with the same cue names"
+ },
+ "switches": {
+  "music": "AppSettings.musicEnabled",
+  "voice": "AppSettings.voiceEnabled",
+  "sfx": "sfxEnabled (new key, defaults on; parent toggle added on approval)",
+  "master": "AppSettings.soundEnabled"
+ },
+ "rules": [
+  "one voice line at a time (a new line stops the last)",
+  "teaching pronunciation stays clear and separate from playful voices",
+  "same gentle level for every cue",
+  "Reduce Motion never affects audio; sound switches never affect visuals"
  ],
- "supporting_voices": {"characters": ["bunny", "elephant", "monkey", "duck", "teddy", "penguin", "lion cub"], "status": "auditions only; none integrated or locked until Deep selects", "naming": "friend_<animal>_<cue>_<n>.m4a"}
+ "cues": [
+  {
+   "cue": "homeJingle",
+   "category": "music",
+   "files": [
+    "oopsy_homeJingle_1.m4a"
+   ],
+   "length_s": "3-5",
+   "words": "Oopsy, Oopsy, hip hip hooray! Let’s learn something new today!",
+   "status": "awaiting audition and approval"
+  },
+  {
+   "cue": "homeGreeting",
+   "category": "voice",
+   "files": [
+    "oopsy_homeGreeting_1.m4a"
+   ],
+   "length_s": "2-3",
+   "words": "Hi friend! It’s me, Oopsy! Which door shall we open?",
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "funDoor",
+   "category": "sfx",
+   "files": [
+    "oopsy_funDoor_1.m4a"
+   ],
+   "length_s": "0.8-1.2",
+   "words": "boing, then a short ‘hehehe’",
+   "status": "awaiting approval"
+  },
+  {
+   "cue": "learningDoor",
+   "category": "sfx",
+   "files": [
+    "oopsy_learningDoor_1.m4a"
+   ],
+   "length_s": "0.8-1.2",
+   "words": "a soft magical chime",
+   "status": "awaiting approval"
+  },
+  {
+   "cue": "welcomeFun",
+   "category": "voice",
+   "files": [
+    "oopsy_welcomeFun_1.m4a"
+   ],
+   "length_s": "1.5-2.5",
+   "words": "Welcome to Oopsy’s Fun World!",
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "welcomeLearning",
+   "category": "voice",
+   "files": [
+    "oopsy_welcomeLearning_1.m4a"
+   ],
+   "length_s": "1.5-2.5",
+   "words": "Welcome to Oopsy’s Learning World!",
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "correct",
+   "category": "voice",
+   "files": [
+    "oopsy_correct_1.m4a",
+    "oopsy_correct_2.m4a",
+    "oopsy_correct_3.m4a",
+    "oopsy_correct_4.m4a",
+    "oopsy_correct_5.m4a"
+   ],
+   "length_s": "0.8-1.8",
+   "words": [
+    "Yippity yay!",
+    "You did it!",
+    "Super clever!",
+    "Hooray for you!",
+    "That’s right, well done!"
+   ],
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "incorrect",
+   "category": "voice",
+   "files": [
+    "oopsy_incorrect_1.m4a",
+    "oopsy_incorrect_2.m4a",
+    "oopsy_incorrect_3.m4a"
+   ],
+   "length_s": "1-2",
+   "words": [
+    "Oopsy daisy! Let’s try again!",
+    "Oopsy! Let’s try again!",
+    "Almost! You can do it!"
+   ],
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "completed",
+   "category": "voice",
+   "files": [
+    "oopsy_completed_1.m4a"
+   ],
+   "length_s": "1-2",
+   "words": "Woohoo! We did it!",
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "mascotGiggle",
+   "category": "voice",
+   "files": [
+    "oopsy_mascotGiggle_1.m4a",
+    "oopsy_mascotGiggle_2.m4a",
+    "oopsy_mascotGiggle_3.m4a",
+    "oopsy_mascotGiggle_4.m4a"
+   ],
+   "length_s": "0.5-1.2",
+   "words": "short cute giggles, all different",
+   "status": "awaiting Oopsy voice selection"
+  },
+  {
+   "cue": "signatureLaugh",
+   "category": "voice",
+   "files": [
+    "oopsy_signatureLaugh_1.m4a"
+   ],
+   "length_s": "1-2",
+   "words": "Oopsy’s original signature laugh",
+   "status": "awaiting Oopsy voice selection"
+  }
+ ],
+ "supporting_voices": {
+  "characters": [
+   "bunny",
+   "elephant",
+   "monkey",
+   "duck",
+   "teddy",
+   "penguin",
+   "lion cub"
+  ],
+  "status": "auditions only; none integrated or locked until Deep selects",
+  "naming": "friend_<animal>_<cue>_<n>.m4a"
+ },
+ "preview_candidates": {
+  "status": "awaiting approval: developer Oopsy preview only (-devGames + -devOopsyHome), never heard by children, not approved",
+  "source": "owner-supplied original pack, 5 Dec 2026: synthesised locally with NumPy, no samples, no third-party melody, no AI service, no voices",
+  "originals": "audio/review/oopsy-original-preview/ (ZIP, WAVs, README, audio-provenance.json)",
+  "bundled_as": "PoopMachine/Audio/OopsyPreview/oopsy_preview_<name>.wav (bytes unchanged)",
+  "not_included": "the five audition voices (A–E), the sung jingle and the signature laugh: none chosen",
+  "files": [
+   {
+    "filename": "bubble_pop.wav",
+    "sha256": "119bf4fca0b048e9dce68cc46a806d965d88855ec8823e58128ecc0efccc3ec6",
+    "duration_seconds": 0.2,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "cartoon_hiccup.wav",
+    "sha256": "304056c4ceb5c13e131dab93230f1c49c1daa9ae4faf78e3bd0af7fb90b1f3e1",
+    "duration_seconds": 0.35,
+    "peak_dBFS": -13.16
+   },
+   {
+    "filename": "cartoon_sneeze.wav",
+    "sha256": "029c930544706e897c353c0a33643f08d262323ca2952581d0fba143501a62e4",
+    "duration_seconds": 0.58,
+    "peak_dBFS": -14.48
+   },
+   {
+    "filename": "celebration.wav",
+    "sha256": "1ff5d6950b17ecc7c45c2fbfbb5ad0fd9f27264e96124a14dc6b7a1c49ad56a3",
+    "duration_seconds": 1.5,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "door_magic.wav",
+    "sha256": "88d871b03a4be660bb68f7a75185bb2ed1512156c8372a16605fc739c8e9c639",
+    "duration_seconds": 0.85,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "duck_quack_cartoon.wav",
+    "sha256": "79f7c91db957a63d8b3d01b0edfef83158d61307001ae175b103a396425a757d",
+    "duration_seconds": 0.46,
+    "peak_dBFS": -15.1
+   },
+   {
+    "filename": "fun_boing.wav",
+    "sha256": "7b0ccb67131838a78a83cb41f555cb69bc4ccacf12338cf66e8aaadaf51dd0f7",
+    "duration_seconds": 0.55,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "gentle_whoosh.wav",
+    "sha256": "4d5169a2f3745958597d8e140e878daaef2add99a0c1641c02e8b43cf6e8fff0",
+    "duration_seconds": 0.5,
+    "peak_dBFS": -16.51
+   },
+   {
+    "filename": "learning_chime.wav",
+    "sha256": "3833cfd4f73c4b75b4bff6b31c9848cfaefee5ff85827feabd416a74a4cadd55",
+    "duration_seconds": 1.1,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "oopsy_jingle_instrumental_v1.wav",
+    "sha256": "07dc1da6d0267011da70411a1f05328b5ea6b7db4d84972454e85ba2d155ffb4",
+    "duration_seconds": 4.65,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "soft_tumble.wav",
+    "sha256": "6a2b2ad0036eb8d725482d345a0f6adc685fcacac9eedf873ba4ee2eb01720cb",
+    "duration_seconds": 0.62,
+    "peak_dBFS": -17.09
+   },
+   {
+    "filename": "squeak.wav",
+    "sha256": "558e26adeca6b3028caafec50905c00b8b06aeafee0e2702b4750aa5e8f8072f",
+    "duration_seconds": 0.4,
+    "peak_dBFS": -15.88
+   },
+   {
+    "filename": "star_sparkle.wav",
+    "sha256": "423ebf04beefaa8ecf51d35444d5d22a82518ae0790197b7ad3fc1b89004b2eb",
+    "duration_seconds": 0.7,
+    "peak_dBFS": -12.77
+   },
+   {
+    "filename": "tiny_footsteps.wav",
+    "sha256": "3119b3a5eedd50d0f2c2dc93a6ad7053969ab7d472c8a4565c0558ae3281fde5",
+    "duration_seconds": 0.6,
+    "peak_dBFS": -17.3
+   }
+  ]
+ }
 }
