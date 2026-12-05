@@ -6,7 +6,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.ins
 batch = sys.argv[1]; FILES = importlib.import_module(f'compose_art_{batch}').FILES; B = os.path.join(ROOT, 'art/review', batch)
 sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 mp = os.path.join(ROOT, 'art/manifest.json'); m = json.load(open(mp)); prov = {}
+_sp = os.path.join(ROOT, 'art/review/superseded.json'); SUP = json.load(open(_sp))['files'] if os.path.exists(_sp) else {}
 for n, (g, made) in FILES.items():
+    if n in SUP and SUP[n]['now_batch'] != batch: continue                                     # replaced by a later batch; the old record stays for rollback
     bundled = next((os.path.relpath(os.path.join(d, f), ROOT) for d, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine/Art')) for f in fs if os.path.splitext(f)[0] == n), None)
     assert bundled, f'{n} is not bundled: run art/tools/process_incoming.py on it first'
     # a candidate is pending under EVERY game that shows it, not only the intake game, so no game can show it unapproved

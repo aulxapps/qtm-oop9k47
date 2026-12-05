@@ -75,3 +75,10 @@ Assessment:
 - **Palette notes for Deep.** The shoe in `oopsy_peek_shoe` is red, a colour the palette usually avoids.
   `oopsy_peek_book` is a curious reading pose, not upside down: the "upside-down book" moment line stays unpaired
   until a matching picture exists, or Deep chooses to use it as a reading moment.
+
+## Final home candidate received again (5 Dec 2026, 21:22)
+`received-final-2026-12-05/` keeps the supplied package (integration notes, HTML animation reference, manifest, the two world scenes and the original ZIP). Checked against what the developer preview already uses:
+- `home.png` (1254×1254, SHA-256 `e6bcc8492b1e82b0d1b57d02c5c62890b59ef932447fb755eaa75d9ba3df439d`) is **byte-identical** to the recorded plate source `source/oopsy_home_plate.png`, which the preview bundles as `oopsy_home_plate.jpg` (purple Oopsy, luminous FUN door on the left, LEARNING on the right).
+- `fun_boing.wav` and `learning_chime.wav` are byte-identical to the bundled preview sounds `oopsy_preview_fun_boing.wav` / `oopsy_preview_learning_chime.wav`.
+- `fun.png` / `learning.png` (1024×1536) are the same world paintings the preview already uses as the library backgrounds (`oopsy_library_fun_bg.jpg` / `oopsy_library_learning_bg.jpg`, 2048×2732, same scenes at a portrait-library size).
+So the native preview already shows this exact homepage: `-devGames YES -devOopsyHome YES` shows the plate home, the approved home stays the default and fallback, the square plate is fitted inside the safe area (never stretched or cropped), transparent touch areas sit over the painted doors and corner buttons (FUN opens the Fun library, LEARNING the Learning library, both corner buttons go through the existing 3-second hold and parental gate), double taps are blocked, the glow and stars stop under Reduce Motion, and the opening door is cut from the plate itself. `scripts/check_oopsy.py` checks all of this on 14 window shapes. Not native-verified (no simulator run yet).

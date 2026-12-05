@@ -1,0 +1,29 @@
+[
+  {
+    "file": "learning.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGB",
+    "sha256": "815ea5ae132e6445c68c09967c6e38ff180ff899c0705bf6769c1041646f26c1"
+  },
+  {
+    "file": "fun.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGB",
+    "sha256": "4b11b7e5823481056f79804a1a29b0e3d43ccfff092846cd0341fa842b171796"
+  },
+  {
+    "file": "home.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "e6bcc8492b1e82b0d1b57d02c5c62890b59ef932447fb755eaa75d9ba3df439d"
+  }
+]

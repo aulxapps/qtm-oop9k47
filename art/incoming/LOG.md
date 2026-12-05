@@ -3094,3 +3094,39 @@
 
 **obj_tongs.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 157,681 bytes, sha256 `acb648723b4f436d89eeff44b78848913cdd768a8f97613550d7cc4e79079b5e`
 - ✅ `obj_tongs` → Art/Objects/obj_tongs.png 900×273 RGBA (subject fills 65% of its box)
+
+**bubbles_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 24,855 bytes, sha256 `d13529707b7b159fcb29a296a63e5be0ca2c5e75b0672662c1313738c775b19c`
+- ✅ `bubbles_bg` → Art/Scenes/bubbles_bg.jpg 1024×1536
+
+**colourlab_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 31,365 bytes, sha256 `adc492e5e2c2dc33f4b5a10a460c34494520c749e74a1115aba9b383e5b14c60`
+- ✅ `colourlab_bg` → Art/Scenes/colourlab_bg.jpg 1024×1536
+
+**cover_patternRailway.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 140,384 bytes, sha256 `36eea0cf0af9e2d9acb1ab0fbff10150c5c3194c5fbb64ed231a5c72eb9dedb9`
+- ✅ `cover_patternRailway` → Art/Covers/cover_patternRailway.jpg 1024×1024
+
+**cover_phonicsExpress.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,632 bytes, sha256 `078edb4298340639ebe0019b38ee125d519992a9b7798553eafc14e31d9538b1`
+- ✅ `cover_phonicsExpress` → Art/Covers/cover_phonicsExpress.jpg 1024×1024
+
+**cover_trainJourney.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 83,016 bytes, sha256 `a19085061753cc42c85edf7164ba0700b50f792dd01a9b07f9efa6118d537ae3`
+- ✅ `cover_trainJourney` → Art/Covers/cover_trainJourney.jpg 1024×1024
+
+**garden_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 45,402 bytes, sha256 `ac378582e447d04732046a3f1ff9a18bc34d61b03471d7281c5c806e3ade09cb`
+- ✅ `garden_bg` → Art/Scenes/garden_bg.jpg 1024×1536
+
+**phonics_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 30,094 bytes, sha256 `4ae9ef41f0bde5ae98b581c629d7c1c06bc13b2a80c551e4aa0877a6ad1f5a7c`
+- ✅ `phonics_bg` → Art/Scenes/phonics_bg.jpg 1024×1536
+
+**poopmachine_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 18,111 bytes, sha256 `58557f9d45e7685c7f4cfd03632a01d74f809591ebfab1957820389efce4cb7b`
+- ✅ `poopmachine_bg` → Art/Scenes/poopmachine_bg.jpg 1024×1536
+
+**potty_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 25,176 bytes, sha256 `96fde40d172b2b68129f9645d70c0e7991311a234e5e1d66837b6164e9fd7306`
+- ✅ `potty_bg` → Art/Scenes/potty_bg.jpg 1024×1536
+
+**railway_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 58,985 bytes, sha256 `64f2ac84bb8043e77d63f03e10c680a9db8419e12e66be4eae804fbcd5a30aaf`
+- ✅ `railway_bg` → Art/Scenes/railway_bg.jpg 1024×1536
+
+**spa_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 22,571 bytes, sha256 `6c9576fc24b63f86d0c5351a41826adffeede8cb077540ac20a3a5c6f6b300d3`
+- ✅ `spa_bg` → Art/Scenes/spa_bg.jpg 1024×1536
+
+**train_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 44,283 bytes, sha256 `057dfc3bc782991a9b522f4df77a3c1ea6d2a8d3906a7ea2db65a16ee9dc27a0`
+- ✅ `train_bg` → Art/Scenes/train_bg.jpg 1024×1536

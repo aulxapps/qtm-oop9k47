@@ -7,6 +7,7 @@ rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 |---|---|---|
 | `cover_ultimatePoopMachine.png` | 1024×1024 RGB | Cover: the Poop Machine mid-rumble with an apple dropping into its funnel and the original Plop waving from the chute. No text. |
 | `machine_bg.png` | 1024×1536 RGB | A bright silly laboratory: pastel pipes and bubbling jars in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text. |
+| `poopmachine_bg.png` | 1024×1536 RGB | Ultimate Poop Machine's OWN scene (5 Dec 2026; `machine_bg` stays the Wonder Machine's): a warm turquoise-and-cream "factory of fun" with two long pipes and golden clamps up top, a round porthole, an open floor across rows 330–930, a conveyor rail and a plain warm floor below for the tray. No text. |
 | `machine_classic.png` | 1024×1024 on mint | The Poop Machine: a silly friendly contraption, front view, with a funnel on top, a round window tummy, a crank on the side and a chute at the bottom. Turquoise, cream and gold. |
 | `machine_turbo.png` | 1024×1024 on mint | The same machine with extra pipes, a pressure dial without numbers and a wobbly spring on top. |
 | `machine_rainbow.png` | 1024×1024 on mint | The same machine painted in rainbow bands with star stickers. |

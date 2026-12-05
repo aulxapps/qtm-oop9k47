@@ -150,9 +150,14 @@ for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
             if re.search(r'(?<!Ultimate )Poop Machine|POOP MACHINE|Fun & Learning World', _lit) or _lit in ('POOP', 'MACHINE'): FAILS.append(f'brand: {_f} still shows "{_lit[:60]}"')
 if re.search(r'(?<!Ultimate )Poop Machine', open(os.path.join(ROOT, 'appstore/metadata.json'), encoding='utf-8').read()): FAILS.append('brand: store metadata still says Poop Machine')
 # Supporting-cast voice auditions: audition only, never bundled
-_vc = os.path.join(ROOT, 'audio/review/voice-cast-auditions')
-if os.path.isdir(_vc):
-    _vn = {f for f in os.listdir(_vc) if f.endswith('.wav')}
+_va = _j.load(open(os.path.join(ROOT, 'audio/oopsy_audio_manifest.json')))['voice_auditions']
+_vn = set()
+for _set in _va.values():
+    if not _set['status'].startswith('awaiting'): FAILS.append(f'voice auditions: {_set["folder"]} is marked as more than an audition')
+    for _f in _set['files']:
+        _p = os.path.join(ROOT, _set['folder'], _f['file']); _vn.add(_f['file'])
+        if not os.path.exists(_p) or _h.sha256(open(_p, 'rb').read()).hexdigest() != _f['sha256']: FAILS.append(f'voice auditions: {_p} missing or changed')
+if True:
     for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
         for _f in _fs:
             if _f in _vn: FAILS.append(f'voice auditions: {_f} is bundled before the owner chose it and its rights were cleared')

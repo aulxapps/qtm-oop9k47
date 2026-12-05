@@ -6,7 +6,7 @@ def body(check):
     src = G.read('PoopMachine/Wonderverse/Logic/PoopMachineGame.swift'); plans = G.parse_plans(src)
     table = lambda name: dict(re.findall(r'"(\w+)": "([^"]*)"', re.search(rf'static let {name}: \[String: String\] = \[(.*?)\]', src, re.S).group(1)))
     lines, tools, stand = table('lines'), table('tools'), table('toolStandIns')
-    ev = G.steps_game(check, 'ultimatePoopMachine', 'UltimatePoopMachineScene', 'fun', 'PoopMachineGame.swift', ('cover_ultimatePoopMachine', 'machine_bg', 'machine_classic', 'machine_turbo', 'machine_rainbow', 'machine_crank', 'machine_plop', 'machine_flush'), ('machine_bg', 'machine_classic', 'machine_turbo', 'machine_rainbow'), ('PoopMachineGame.lines[step.id]', '"machine_\\(key)"'))
+    ev = G.steps_game(check, 'ultimatePoopMachine', 'UltimatePoopMachineScene', 'fun', 'PoopMachineGame.swift', ('cover_ultimatePoopMachine', 'poopmachine_bg', 'machine_classic', 'machine_turbo', 'machine_rainbow', 'machine_crank', 'machine_plop', 'machine_flush'), ('poopmachine_bg', 'machine_classic', 'machine_turbo', 'machine_rainbow'), ('PoopMachineGame.lines[step.id]', '"machine_\\(key)"'))
     check(len(plans) == 3, 'one stage picture per plan')
     for p in plans:
         for kind, sid, arg in p:

@@ -1,0 +1,152 @@
+{
+  "model": "en_US-ljspeech-medium",
+  "model_sha256": "6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22",
+  "config_sha256": "141d612cc0a95ed7efc1ca936b845c2364967f2e9217c5dbfcf69fc4d6c65860",
+  "runtime": "piper-tts 1.9.0",
+  "clips": [
+    {
+      "file": "welcome.wav",
+      "text": "Hello, little explorer! Let\u2019s learn together.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.33,
+      "sha256": "139b597321aedece38b08f9659acf468517e4e4d0cc2778c8c784910d363ba8e",
+      "status": "audition_only"
+    },
+    {
+      "file": "animal.wav",
+      "text": "This is a rabbit. Rabbit. A rabbit has long ears.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 4.64,
+      "sha256": "c1d371f2ba5604e25ccf5c6227af407752599579117478326b2805fbaa9a9a2e",
+      "status": "audition_only"
+    },
+    {
+      "file": "count.wav",
+      "text": "Let\u2019s count the stars. One, two, three.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.38,
+      "sha256": "8f1d3a1f77e9fea74b9cce1a35ce1074add8eea5ba628e11bda1c757a6a70100",
+      "status": "audition_only"
+    },
+    {
+      "file": "colour.wav",
+      "text": "This is blue. Blue like the sky.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.51,
+      "sha256": "910e42632e57e0cb6ad1c085e77bf89e92736c991776d676443f89802be16d5c",
+      "status": "audition_only"
+    },
+    {
+      "file": "shape.wav",
+      "text": "This is a circle. A circle is round.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.7,
+      "sha256": "c94b2462d71f7ac407a43ea384034865e50b1bd938eae39cd555eb3cfd6ce5ce",
+      "status": "audition_only"
+    },
+    {
+      "file": "food.wav",
+      "text": "This is a banana. Banana.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.1,
+      "sha256": "7e0fbd7069c289b1a1072aeee667cfa12aa32ba3ceed15bfed1024205e3ac8a1",
+      "status": "audition_only"
+    },
+    {
+      "file": "vehicle.wav",
+      "text": "This is a train. A train travels on tracks.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.38,
+      "sha256": "a2e1b7e1d580d7a9292579c678e29d1d020f363cc808d0e12b45ff2240df73b2",
+      "status": "audition_only"
+    },
+    {
+      "file": "object.wav",
+      "text": "This is a spoon. We can eat soup with a spoon.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.56,
+      "sha256": "b6a4499cc6a3cc08f30eaaaf3d1ab027da40fc510517c59e2f170bd2417fa313",
+      "status": "audition_only"
+    },
+    {
+      "file": "body.wav",
+      "text": "These are your hands. You can clap your hands.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.56,
+      "sha256": "f0a3219e7d001cd4d4d4c747b8e6c83ae11566f8a7ac6091eebd0984d304ad8e",
+      "status": "audition_only"
+    },
+    {
+      "file": "opposite.wav",
+      "text": "Big and small. Can you find something big?",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.2,
+      "sha256": "20d9913c654ee6a49cf7b435dd74c34533d69aa437efa0a3bcdfe3b520ae3c58",
+      "status": "audition_only"
+    },
+    {
+      "file": "instrument.wav",
+      "text": "This is a drum. We can tap a drum.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.58,
+      "sha256": "86d1a7920582bae8451e5ec0c5dec753b7962cf5b19795addd7bf552d5c9df1f",
+      "status": "audition_only"
+    },
+    {
+      "file": "habit.wav",
+      "text": "Let\u2019s wash our hands with soap and water.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.98,
+      "sha256": "74cb13df59681c6836d405405b1a8990ec55af1afdd81ecb787a3633698db4aa",
+      "status": "audition_only"
+    },
+    {
+      "file": "ask.wav",
+      "text": "Can you find the rabbit?",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 1.56,
+      "sha256": "fb3ac163a251835aca7df32fe589f99c8967b527fa27ac2992313b9dabd94f32",
+      "status": "audition_only"
+    },
+    {
+      "file": "praise.wav",
+      "text": "Good job! You are doing really well!",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.48,
+      "sha256": "a905800bfbd547bd1f2a35712e05fad14b823ac849609d854b0e46e41fcb23cc",
+      "status": "audition_only"
+    },
+    {
+      "file": "retry.wav",
+      "text": "That\u2019s okay. Let\u2019s try together.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 2.46,
+      "sha256": "6f0e8e6d84a7e75fb84897cef672c80325308aa4391558b9acd6ad3ef0e3d730",
+      "status": "audition_only"
+    },
+    {
+      "file": "complete.wav",
+      "text": "Wonderful work! We learned something new today.",
+      "peak_dbfs": -4.15,
+      "sample_rate": 22050,
+      "duration": 3.16,
+      "sha256": "39a80bd57fc2cade33455d3f62e402b841cef279963be59ff4d83548c0b8d9b7",
+      "status": "audition_only"
+    }
+  ]
+}

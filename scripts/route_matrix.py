@@ -105,6 +105,7 @@ for g in legacy:
         row[k] = s or 'pending'; ev.append(e or f'{k}: not found in source (original game, unchanged)')
     for k, (st, why) in ORIGINAL_AUDIT.get(g['id'], {}).items():
         if row[k] == 'source-confirmed' and st != 'source-confirmed': pass                              # keep a found pattern only if the audit agrees
+        if k == 'replay' and st == 'gap': why += ' [a DEBUG-only preview exists behind -previewClassicInstructionReplay (owner review); production unchanged, so still a gap]'
         row[k] = st; ev = [x for x in ev if not x.startswith(k + ':')] + [f'{k} (hand-traced): {why}']
         if st == 'not-applicable': row['not_applicable_reason'] = '; '.join(x for x in (row['not_applicable_reason'], f'{k}: {why}') if x)
     if engine: row['music'] = 'source-confirmed'; ev.append("music: MiniGame generative background music in the card's key, on the game's own tick (music switch respected; no Oopsy loop, so never two musics at once)")

@@ -98,6 +98,31 @@ struct ClassicGameHost: View {
         ZStack {
             GameCanvasView(game: model.game, paused: paused)
             DirectTouchView(game: model.game)
+            #if DEBUG
+            if ProcessInfo.processInfo.arguments.contains("-previewClassicInstructionReplay"),
+               model.game.supportsInstructionReplay, !paused {
+                VStack {
+                    HStack {
+                        Spacer()
+                        Button {
+                            model.game.replayCurrentInstruction()
+                        } label: {
+                            Image(systemName: "speaker.wave.2.fill")
+                                .font(.system(size: 25, weight: .bold))
+                                .foregroundStyle(.purple)
+                                .frame(width: 64, height: 64)
+                                .background(.white.opacity(0.94), in: Circle())
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("Repeat instructions")
+                        .accessibilityIdentifier("classicInstructionReplay")
+                    }
+                    Spacer()
+                }
+                .padding(.trailing, 14 + SafeArea.trailing)   // the right-hand safe inset (the notch side in landscape)
+                .padding(.top, 10 + SafeArea.top)
+            }
+            #endif
         }
     }
 }

@@ -391,20 +391,20 @@
    ],
    "scene_palette": [
     [
-     "#d0d0f0",
-     0.41
+     "#d0f0f0",
+     0.91
     ],
     [
-     "#d0b090",
-     0.2
+     "#f0f0f0",
+     0.05
     ],
     [
-     "#f0d0f0",
-     0.11
+     "#b0d0f0",
+     0.02
     ],
     [
-     "#f0b090",
-     0.08
+     "#f0d0d0",
+     0.0
     ]
    ],
    "shown": [
@@ -561,20 +561,20 @@
    ],
    "scene_palette": [
     [
-     "#b0d0b0",
-     0.81
+     "#b0d0f0",
+     0.4
     ],
     [
-     "#d0d0f0",
-     0.07
+     "#f0d0b0",
+     0.35
     ],
     [
-     "#f0f0f0",
-     0.06
+     "#b0f0f0",
+     0.21
     ],
     [
      "#d0f0f0",
-     0.04
+     0.02
     ]
    ],
    "shown": [
@@ -729,20 +729,20 @@
    ],
    "scene_palette": [
     [
-     "#f0d0f0",
-     0.3
-    ],
-    [
-     "#d0b090",
-     0.24
-    ],
-    [
      "#d0d0f0",
-     0.23
+     0.57
     ],
     [
-     "#f0b090",
-     0.1
+     "#b0f0d0",
+     0.36
+    ],
+    [
+     "#f0f0f0",
+     0.01
+    ],
+    [
+     "#90d0d0",
+     0.01
     ]
    ],
    "shown": [
@@ -2697,38 +2697,38 @@
    "scene": "railway_bg",
    "cover_palette": [
     [
-     "#b0d0b0",
-     0.27
+     "#f0d0b0",
+     0.35
     ],
     [
-     "#d0f0f0",
+     "#f0d0d0",
      0.26
     ],
     [
-     "#b0d0f0",
-     0.13
+     "#f0f0d0",
+     0.14
     ],
     [
-     "#f0f0f0",
+     "#d0d070",
      0.08
     ]
    ],
    "scene_palette": [
     [
-     "#b0d0b0",
-     0.68
+     "#f0d0d0",
+     0.66
     ],
     [
-     "#d0f0f0",
-     0.12
+     "#f0d0b0",
+     0.11
     ],
     [
-     "#b0d0f0",
-     0.05
+     "#f0f0d0",
+     0.08
     ],
     [
-     "#d0f0b0",
-     0.03
+     "#d0d0b0",
+     0.07
     ]
    ],
    "shown": [
@@ -2748,37 +2748,37 @@
    "scene": "phonics_bg",
    "cover_palette": [
     [
-     "#b0d0b0",
-     0.27
-    ],
-    [
      "#d0f0f0",
-     0.27
+     0.37
     ],
     [
-     "#b0d0f0",
+     "#f0f0f0",
+     0.22
+    ],
+    [
+     "#d0d0f0",
      0.11
     ],
     [
-     "#d0f0b0",
-     0.07
+     "#b0d0f0",
+     0.06
     ]
    ],
    "scene_palette": [
     [
-     "#b0d0b0",
-     0.73
+     "#f0f0f0",
+     0.7
     ],
     [
      "#d0f0f0",
-     0.12
+     0.16
     ],
     [
-     "#b0d0f0",
-     0.05
+     "#d0d0f0",
+     0.08
     ],
     [
-     "#d0f0b0",
+     "#b0b0f0",
      0.03
     ]
    ],
@@ -2871,20 +2871,20 @@
    ],
    "scene_palette": [
     [
-     "#d0d0f0",
-     0.36
-    ],
-    [
-     "#d0b090",
-     0.21
+     "#f0d0d0",
+     0.44
     ],
     [
      "#d0f0f0",
-     0.17
+     0.34
     ],
     [
-     "#f0b090",
-     0.09
+     "#f0d0b0",
+     0.14
+    ],
+    [
+     "#b0d0f0",
+     0.05
     ]
    ],
    "shown": [
@@ -3691,37 +3691,37 @@
    "scene": "train_bg",
    "cover_palette": [
     [
-     "#b0d0b0",
-     0.26
+     "#f0f0d0",
+     0.31
     ],
     [
-     "#d0f0f0",
-     0.25
-    ],
-    [
-     "#b0d0f0",
-     0.13
+     "#f0f0b0",
+     0.24
     ],
     [
      "#f0f0f0",
-     0.07
+     0.23
+    ],
+    [
+     "#f0d0b0",
+     0.1
     ]
    ],
    "scene_palette": [
     [
-     "#b0d0b0",
-     0.72
+     "#f0f0d0",
+     0.8
     ],
     [
-     "#d0f0f0",
-     0.11
+     "#f0f0b0",
+     0.08
     ],
     [
-     "#b0d0f0",
-     0.05
+     "#f0d0b0",
+     0.06
     ],
     [
-     "#d0d0f0",
+     "#f0f090",
      0.03
     ]
    ],
@@ -3741,7 +3741,7 @@
   },
   "ultimatePoopMachine": {
    "cover": "cover_ultimatePoopMachine",
-   "scene": "machine_bg",
+   "scene": "poopmachine_bg",
    "cover_palette": [
     [
      "#d0d0f0",
@@ -3762,25 +3762,25 @@
    ],
    "scene_palette": [
     [
-     "#d0d0f0",
-     0.79
+     "#d0f0d0",
+     0.49
+    ],
+    [
+     "#f0b090",
+     0.35
     ],
     [
      "#d0f0f0",
-     0.1
-    ],
-    [
-     "#f0d0d0",
-     0.02
+     0.06
     ],
     [
      "#b0d0d0",
-     0.01
+     0.03
     ]
    ],
    "shown": [
     "cover_ultimatePoopMachine",
-    "machine_bg",
+    "poopmachine_bg",
     "machine_classic",
     "machine_turbo",
     "machine_rainbow",
@@ -4053,20 +4053,20 @@
    ],
    "scene_palette": [
     [
-     "#b0d0b0",
-     0.77
+     "#d0d0f0",
+     0.59
     ],
     [
-     "#d0f0f0",
-     0.1
+     "#f0d0b0",
+     0.11
     ],
     [
-     "#b0d0f0",
-     0.05
+     "#f0d090",
+     0.09
     ],
     [
-     "#d0f0b0",
-     0.02
+     "#b090f0",
+     0.07
     ]
    ],
    "shown": [
@@ -4091,50 +4091,10 @@
   {
    "kind": "scene",
    "games": [
-    "animalSpa",
-    "colourLab"
-   ],
-   "distance": 5.4
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "animalSpa",
-    "pottyAdventure"
-   ],
-   "distance": 4.5
-  },
-  {
-   "kind": "scene",
-   "games": [
     "aroundTheWorld",
     "buildARobot"
    ],
    "distance": 5.6
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "bubbleUniverse",
-    "patternRailway"
-   ],
-   "distance": 4.7
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "bubbleUniverse",
-    "phonicsExpress"
-   ],
-   "distance": 5.5
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "bubbleUniverse",
-    "writingGarden"
-   ],
-   "distance": 4.2
   },
   {
    "kind": "scene",
@@ -4219,46 +4179,6 @@
   {
    "kind": "scene",
    "games": [
-    "patternRailway",
-    "phonicsExpress"
-   ],
-   "distance": 2.1
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "patternRailway",
-    "trainJourney"
-   ],
-   "distance": 2.2
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "patternRailway",
-    "writingGarden"
-   ],
-   "distance": 4.3
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "phonicsExpress",
-    "trainJourney"
-   ],
-   "distance": 2.0
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "phonicsExpress",
-    "writingGarden"
-   ],
-   "distance": 4.5
-  },
-  {
-   "kind": "scene",
-   "games": [
     "puzzleKingdom",
     "roadSafetyTown"
    ],
@@ -4268,25 +4188,9 @@
    "kind": "scene",
    "games": [
     "spaceStation",
-    "ultimatePoopMachine"
-   ],
-   "distance": 3.4
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "spaceStation",
     "wonderMachine"
    ],
    "distance": 3.4
-  },
-  {
-   "kind": "scene",
-   "games": [
-    "ultimatePoopMachine",
-    "wonderMachine"
-   ],
-   "distance": 0.0
   },
   {
    "kind": "cover",
@@ -4319,72 +4223,9 @@
     "themePark"
    ],
    "distance": 1.6
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "patternRailway",
-    "phonicsExpress"
-   ],
-   "distance": 3.2
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "patternRailway",
-    "trainJourney"
-   ],
-   "distance": 4.5
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "patternRailway",
-    "weatherScientist"
-   ],
-   "distance": 3.6
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "phonicsExpress",
-    "trainJourney"
-   ],
-   "distance": 3.9
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "phonicsExpress",
-    "weatherScientist"
-   ],
-   "distance": 2.8
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "trainJourney",
-    "weatherScientist"
-   ],
-   "distance": 5.6
-  },
-  {
-   "kind": "cover",
-   "games": [
-    "trainJourney",
-    "writingGarden"
-   ],
-   "distance": 3.9
   }
  ],
  "shared_non_vocabulary": [
-  [
-   "machine_bg",
-   [
-    "ultimatePoopMachine",
-    "wonderMachine"
-   ]
-  ],
   [
    "village_interior",
    [
@@ -4398,6 +4239,6 @@
   "with_cover": 63,
   "with_scene": 62,
   "identical_pairs": 0,
-  "look_alike": 37
+  "look_alike": 18
  }
 }

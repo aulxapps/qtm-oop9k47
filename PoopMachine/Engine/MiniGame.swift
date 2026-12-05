@@ -104,6 +104,21 @@ class MiniGame {
     /// Where the idle "touch me" hand points.
     var idleHintPoint: CGPoint { CGPoint(x: width * 0.5, y: height * 0.55) }
 
+    #if DEBUG
+    // Optional owner-review preview; absent from production builds.
+    var supportsInstructionReplay: Bool { false }
+    func currentReplayInstruction() -> String? { nil }
+    private var lastInstructionReplay: Double = -100
+    final func replayCurrentInstruction() {
+        guard supportsInstructionReplay, time > 0.6,
+              !FunnyVoice.suppressed, AppSettings.soundEnabled, AppSettings.voiceEnabled,
+              time - lastInstructionReplay >= 0.8,
+              let instruction = currentReplayInstruction() else { return }
+        lastInstructionReplay = time
+        FunnyVoice.shared.teach(instruction)
+    }
+    #endif
+
     // MARK: Frame loop (called by GameCanvasView)
 
     final func step(to timestamp: Double, size screenSize: CGSize) {

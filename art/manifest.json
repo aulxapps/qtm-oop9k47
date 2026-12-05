@@ -6141,7 +6141,7 @@
      "cover"
     ],
     [
-     "machine_bg",
+     "poopmachine_bg",
      "background"
     ],
     [
@@ -6198,7 +6198,6 @@
     ]
    ],
    "pendingApproval": [
-    "machine_bg",
     "obj_banana",
     "obj_paper",
     "obj_soap",
@@ -6211,7 +6210,8 @@
     "machine_rainbow",
     "machine_crank",
     "machine_flush",
-    "machine_plop"
+    "machine_plop",
+    "poopmachine_bg"
    ]
   },
   "miniatureAirport": {

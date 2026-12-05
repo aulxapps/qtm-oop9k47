@@ -7,6 +7,15 @@ import SwiftUI
 /// track lights up with a rising note, and finishing the shape pops out its picture and says
 /// "A! A is for Apple!". Covers A, C, L, O, T, U, V, W, Z and the numbers 1, 2 and 7.
 final class TraceGame: MiniGame {
+    #if DEBUG
+    override var supportsInstructionReplay: Bool { true }
+    override func currentReplayInstruction() -> String? {
+        guard introduced, doneAt == nil, !checkpoints.isEmpty else { return nil }
+        let kind = glyph.label.first?.isNumber == true ? "number" : "letter"
+        return "Trace the \(kind) \(glyph.label)!"
+    }
+    #endif
+
     private struct Glyph { let label: String; let say: String; let emoji: String; let strokes: [[CGPoint]] }
     private struct Checkpoint { let p: CGPoint; let stroke: Int; var hit: Bool }
 
@@ -645,6 +654,14 @@ final class ColorSortGame: MiniGame {
 /// Every part does something silly when touched (the nose honks, ears wiggle, hair springs, eyes
 /// blink, the mouth pokes out its tongue) and the voice names it, so there's no wrong answer.
 final class BodyPartsGame: MiniGame {
+    #if DEBUG
+    override var supportsInstructionReplay: Bool { true }
+    override func currentReplayInstruction() -> String? {
+        guard let target else { return nil }
+        return question(target)
+    }
+    #endif
+
     private enum Part: Int, CaseIterable {
         case eyes, ears, nose, mouth, hair
         var name: String { ["eyes", "ears", "nose", "mouth", "hair"][rawValue] }
@@ -857,6 +874,15 @@ final class BodyPartsGame: MiniGame {
 /// one has its own effect: tears, steam, a jump, floating Zzz, hearts. Tickling the face makes it
 /// giggle. Now and then it asks "Can you make me happy?" and cheers when the child picks it.
 final class FeelingsGame: MiniGame {
+    #if DEBUG
+    override var supportsInstructionReplay: Bool { true }
+    override func currentReplayInstruction() -> String? {
+        guard introduced else { return nil }
+        if let t = askTarget { return "Can you make me \(Self.moods[t].name)?" }
+        return "How do I feel? Tap a face!"
+    }
+    #endif
+
     private struct Mood {
         let name: String; let emoji: String; let line: String; let sound: Sound
         let mouth: CGFloat; let open: CGFloat; let tilt: CGFloat; let lift: CGFloat; let eye: CGFloat; let hue: Double

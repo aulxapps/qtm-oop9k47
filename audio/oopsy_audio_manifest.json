@@ -329,5 +329,598 @@
         "description": "Gentle cartoon tumble with a short laugh"
       }
     ]
+  },
+  "voice_auditions": {
+    "codex_kokoro_supporting_and_oopsy_events": {
+      "folder": "audio/review/voice-auditions-codex-supporting",
+      "status": "awaiting owner listening and rights review; NOT bundled",
+      "count": 63,
+      "files": [
+        {
+          "file": "bunny_1.wav",
+          "sha256": "b4111bc45a4694366cb9bf06339dee7c99288491c9e07f50a7a9d4733a713a44",
+          "sample_rate": 24000,
+          "seconds": 2.36
+        },
+        {
+          "file": "bunny_2.wav",
+          "sha256": "69c20ce09b98c09b6e20e332b3be26ded4c14636977714e645144a2bc16c1118",
+          "sample_rate": 24000,
+          "seconds": 1.38
+        },
+        {
+          "file": "bunny_3.wav",
+          "sha256": "e74bf9dab7694d7778ce198bc97d4b6ca46ae80a7ba1e4f6c83b720be71f9dbd",
+          "sample_rate": 24000,
+          "seconds": 1.7
+        },
+        {
+          "file": "bunny_4.wav",
+          "sha256": "efee713a093bfc4f3400482ba6af3ca49e5cc6dcc918c1c7c40dda503657b0a6",
+          "sample_rate": 24000,
+          "seconds": 1.95
+        },
+        {
+          "file": "duck_1.wav",
+          "sha256": "9ebdc45a998dbcbaf28790f5ee5d8aea9f93cc026a7db5c2cff06be4be49d2dc",
+          "sample_rate": 24000,
+          "seconds": 2.34
+        },
+        {
+          "file": "duck_2.wav",
+          "sha256": "1625f0908bd0648964332b0c732fcc8c4e3a974f781a53fe0aff0af60a324e78",
+          "sample_rate": 24000,
+          "seconds": 1.59
+        },
+        {
+          "file": "duck_3.wav",
+          "sha256": "575015817a3c9b078ee2e2ee7f91bb21f3f3d071b2b7ebbf6963f81d52c65e51",
+          "sample_rate": 24000,
+          "seconds": 1.13
+        },
+        {
+          "file": "duck_4.wav",
+          "sha256": "ca52237d4eecf562c1c0c5484ec761164cc960942f73a1c32c938666d092f317",
+          "sample_rate": 24000,
+          "seconds": 1.6
+        },
+        {
+          "file": "elephant_1.wav",
+          "sha256": "03c5e3e378bb5bef16b1b312a302f9383eb403831676ade49348dbf7674ae133",
+          "sample_rate": 24000,
+          "seconds": 3.11
+        },
+        {
+          "file": "elephant_2.wav",
+          "sha256": "c71acb76e1da50e97aafa67d5ec88d01b02d013ff3500fdea6ced0d90bb32eb6",
+          "sample_rate": 24000,
+          "seconds": 2.8
+        },
+        {
+          "file": "elephant_3.wav",
+          "sha256": "04cdc0766d0731c0bc8067fc43244d37754cbaed00e12f184013173e8b750c36",
+          "sample_rate": 24000,
+          "seconds": 1.79
+        },
+        {
+          "file": "elephant_4.wav",
+          "sha256": "ce4760c7f19e5d3b4cac093ea7e13d7000079bb35ae368c93b641400c8998947",
+          "sample_rate": 24000,
+          "seconds": 2.14
+        },
+        {
+          "file": "lion_cub_1.wav",
+          "sha256": "d1751aa88f372ed0e7e03c215418b573abc0d84f8403f3463a3211e4b4f47ad4",
+          "sample_rate": 24000,
+          "seconds": 2.85
+        },
+        {
+          "file": "lion_cub_2.wav",
+          "sha256": "dac4b33370c9ec7945c1824ac14d3716d05bdd3e6007fc1f3218c11cb6ad95f1",
+          "sample_rate": 24000,
+          "seconds": 2.18
+        },
+        {
+          "file": "lion_cub_3.wav",
+          "sha256": "c517b49f6b10580de10418a8092316085d4d928f370ca4583ca43962c617bf36",
+          "sample_rate": 24000,
+          "seconds": 1.33
+        },
+        {
+          "file": "lion_cub_4.wav",
+          "sha256": "7b92d1d7972cbf3d2448a1bb76e282d5b8b6b279ebd8f5ea4c660dc5ff6e838b",
+          "sample_rate": 24000,
+          "seconds": 1.69
+        },
+        {
+          "file": "monkey_1.wav",
+          "sha256": "69f3650e7fb1c712ed9c4c1ae43bbb10cf5479a9f0a8ca6a9f910859da044256",
+          "sample_rate": 24000,
+          "seconds": 2.45
+        },
+        {
+          "file": "monkey_2.wav",
+          "sha256": "46ed1873c53858a2875593c038789b1009ba7e5187b6dcb157a522d4c75da71b",
+          "sample_rate": 24000,
+          "seconds": 1.85
+        },
+        {
+          "file": "monkey_3.wav",
+          "sha256": "044441121605f8035584364a7b55ba8cf9baced02f8bd0296167610f034e16ef",
+          "sample_rate": 24000,
+          "seconds": 1.14
+        },
+        {
+          "file": "monkey_4.wav",
+          "sha256": "c9671becc2dc7a16c0b39f0a7910b9c1e4fd0fcd40bef6e0796f742a5c491c22",
+          "sample_rate": 24000,
+          "seconds": 1.56
+        },
+        {
+          "file": "oopsy_complete_1.wav",
+          "sha256": "879a142b8fc0472d1a440662d703847fd2a61d5dc769c17a51a032f563fe782b",
+          "sample_rate": 24000,
+          "seconds": 1.82
+        },
+        {
+          "file": "oopsy_complete_2.wav",
+          "sha256": "f3e638d45696ec98ae4295dbb53726765ac58b22f549b64094a8fa24d776e14c",
+          "sample_rate": 24000,
+          "seconds": 1.73
+        },
+        {
+          "file": "oopsy_correct_1.wav",
+          "sha256": "58797338ba14d627ed55c16011b91b865129cb2c257ab2426b8f9161c2a4b361",
+          "sample_rate": 24000,
+          "seconds": 1.07
+        },
+        {
+          "file": "oopsy_correct_10.wav",
+          "sha256": "2f369bf03b420a5ee1d5e5017ce12f25a0558b3854b7a1e11f59e00b7f032531",
+          "sample_rate": 24000,
+          "seconds": 1.16
+        },
+        {
+          "file": "oopsy_correct_2.wav",
+          "sha256": "e721cef415e44b54c486d3da0fd1eeea9375b8fa0b260420de824ae1fc3937df",
+          "sample_rate": 24000,
+          "seconds": 1.2
+        },
+        {
+          "file": "oopsy_correct_3.wav",
+          "sha256": "17dc3a01895fe3bb85598c1d981cb61ca66eae0c29113e67501fb3ff9fe652f9",
+          "sample_rate": 24000,
+          "seconds": 1.22
+        },
+        {
+          "file": "oopsy_correct_4.wav",
+          "sha256": "a3e572ab9932badb916bd21ce06faddd0e2226c616b7f71391b3344c2241cc5e",
+          "sample_rate": 24000,
+          "seconds": 1.33
+        },
+        {
+          "file": "oopsy_correct_5.wav",
+          "sha256": "37609ac28dbf59a94024e246dc23ec9dd061915c463154748d348730970cda2e",
+          "sample_rate": 24000,
+          "seconds": 1.68
+        },
+        {
+          "file": "oopsy_correct_6.wav",
+          "sha256": "bbab373820101941e86a2d35143556bb3fbd9a9697f82407028686e4b0d40e42",
+          "sample_rate": 24000,
+          "seconds": 1.25
+        },
+        {
+          "file": "oopsy_correct_7.wav",
+          "sha256": "af77ec663556aa1b62ffbd5c7f01a33aeec63fc0ba6d3e063a093e975bfa5b34",
+          "sample_rate": 24000,
+          "seconds": 1.25
+        },
+        {
+          "file": "oopsy_correct_8.wav",
+          "sha256": "a08d0e7898844f8ede6af7cfd87c967eeb0f4d98de61bf5e87472a3a9fbaedc2",
+          "sample_rate": 24000,
+          "seconds": 1.2
+        },
+        {
+          "file": "oopsy_correct_9.wav",
+          "sha256": "147b5d751e192b9b780b72ac7413e147a888ea8db9e34edf99ad12117c001b04",
+          "sample_rate": 24000,
+          "seconds": 1.38
+        },
+        {
+          "file": "oopsy_fun_1.wav",
+          "sha256": "68d8173dd0ed41117defe751cbffc01eb063b7785f38867c5d5bdd1209434862",
+          "sample_rate": 24000,
+          "seconds": 1.91
+        },
+        {
+          "file": "oopsy_fun_2.wav",
+          "sha256": "1ddfa04c88c1699e32b06f18ac487da97b615160d1f2bd4177c172f03065d2be",
+          "sample_rate": 24000,
+          "seconds": 2.12
+        },
+        {
+          "file": "oopsy_fun_3.wav",
+          "sha256": "65a8904dedaffbc96fd8dc35fd95c8921409cb65feb7295f06c2d60cda6639ce",
+          "sample_rate": 24000,
+          "seconds": 1.76
+        },
+        {
+          "file": "oopsy_fun_4.wav",
+          "sha256": "6dc0adf8062e6192c8a1001505094dde93cd23d142acbe10abdbbbe13335e5eb",
+          "sample_rate": 24000,
+          "seconds": 2.1
+        },
+        {
+          "file": "oopsy_learning_1.wav",
+          "sha256": "dc644c37e3486e8fcc00e11d4f577fcc6c3eeaf1f089b270e2326ace7ebbaa28",
+          "sample_rate": 24000,
+          "seconds": 2.56
+        },
+        {
+          "file": "oopsy_learning_2.wav",
+          "sha256": "691bd2dec9e91a84b1bce52f291832e8f897ca91c7d83e563fd37dc7e33c5ff9",
+          "sample_rate": 24000,
+          "seconds": 2.26
+        },
+        {
+          "file": "oopsy_learning_3.wav",
+          "sha256": "6b19bcb949d5b6cc50b876e7cfd65ac8202404523118b3644f423ab53c514628",
+          "sample_rate": 24000,
+          "seconds": 1.51
+        },
+        {
+          "file": "oopsy_learning_4.wav",
+          "sha256": "03ee33c9f7f143db417d7db12090125c015ebf29e606f30c7f38155953be332b",
+          "sample_rate": 24000,
+          "seconds": 2.28
+        },
+        {
+          "file": "oopsy_mistake_1.wav",
+          "sha256": "af2061a25817d8b948e5bd2cbc52f274a1170a07924b25dd8fe10b1aada5b375",
+          "sample_rate": 24000,
+          "seconds": 2.21
+        },
+        {
+          "file": "oopsy_mistake_2.wav",
+          "sha256": "935c5d17b227c32a0df0307a4e96d84591a54cd1f6f67f9d5ecd445ea4aed592",
+          "sample_rate": 24000,
+          "seconds": 2.97
+        },
+        {
+          "file": "oopsy_mistake_3.wav",
+          "sha256": "7f11f73c415513ebc3aa1ca346eb755f9a8541b35f19132b03ed233ecd0db83e",
+          "sample_rate": 24000,
+          "seconds": 2.38
+        },
+        {
+          "file": "oopsy_retry_1.wav",
+          "sha256": "f1a7329d39ea89bf9c8e9012c74640b75c6d0afe0a3c301bd419adff81a5bf1f",
+          "sample_rate": 24000,
+          "seconds": 2.11
+        },
+        {
+          "file": "oopsy_retry_2.wav",
+          "sha256": "30383390fe3287b677ca8edb13256bcd4ae50f215e75bc5bdfe53a68894e5ffa",
+          "sample_rate": 24000,
+          "seconds": 2.16
+        },
+        {
+          "file": "oopsy_retry_3.wav",
+          "sha256": "f1456b1c1c27f5d14de4785c23aa9b6fce1fb84c5f93ae666b6bd18f074bd9ae",
+          "sample_rate": 24000,
+          "seconds": 1.3
+        },
+        {
+          "file": "oopsy_retry_4.wav",
+          "sha256": "39b5278d53f675b2712b9873be27572c1df56a167032c8a65762e098a6a340ce",
+          "sample_rate": 24000,
+          "seconds": 2.53
+        },
+        {
+          "file": "oopsy_retry_5.wav",
+          "sha256": "9d35fc1df071e8cc3764a937d4e56227ff8b25929b914b3f83a02068ec469c9f",
+          "sample_rate": 24000,
+          "seconds": 2.04
+        },
+        {
+          "file": "oopsy_retry_6.wav",
+          "sha256": "3ff7a6f1a19963a696f23563128ee574563f111ea2b20717b4456e00a721d587",
+          "sample_rate": 24000,
+          "seconds": 1.35
+        },
+        {
+          "file": "oopsy_retry_7.wav",
+          "sha256": "d81812f90a8d4cba106a8a2740190783f9958a59bc73318aec2f038979b616e5",
+          "sample_rate": 24000,
+          "seconds": 1.57
+        },
+        {
+          "file": "oopsy_welcome_1.wav",
+          "sha256": "b0917048b04bc4ffaed1caa4af118120c1a31760c5d0f724430e472abbf6c73d",
+          "sample_rate": 24000,
+          "seconds": 1.75
+        },
+        {
+          "file": "oopsy_welcome_2.wav",
+          "sha256": "a564162c8ad7341161a67154e8aff4d665d2b2a89d53b168ef6dc526286d5867",
+          "sample_rate": 24000,
+          "seconds": 1.48
+        },
+        {
+          "file": "oopsy_welcome_3.wav",
+          "sha256": "b7d10d4b0a32e88ae37d4f59afd1ca3937fedcb95532152052143fd707d490ed",
+          "sample_rate": 24000,
+          "seconds": 1.7
+        },
+        {
+          "file": "oopsy_welcome_4.wav",
+          "sha256": "8561b6c45d94471ca4c4dc9330ba402171840f0b0f80f994ff72c05ab351bcae",
+          "sample_rate": 24000,
+          "seconds": 2.3
+        },
+        {
+          "file": "oopsy_welcome_5.wav",
+          "sha256": "df1497d56eb427fdd896b4166618091d0b6d852e03661118fdb866349a9809b4",
+          "sample_rate": 24000,
+          "seconds": 2.66
+        },
+        {
+          "file": "penguin_1.wav",
+          "sha256": "c3ae565adab9dab4bdcd4fdb666262ff48a1374cf395856d09e2444daf723476",
+          "sample_rate": 24000,
+          "seconds": 2.73
+        },
+        {
+          "file": "penguin_2.wav",
+          "sha256": "cc29d02150ac4225673ffcbcf12e02000ad198eee7f3edfb6e5913a18fd5a514",
+          "sample_rate": 24000,
+          "seconds": 2.67
+        },
+        {
+          "file": "penguin_3.wav",
+          "sha256": "93528e26fb6878816322117cf8fcff4a388cca4e32daf625da015ff86309fe07",
+          "sample_rate": 24000,
+          "seconds": 1.37
+        },
+        {
+          "file": "penguin_4.wav",
+          "sha256": "a9fd3d249859f1559838187f8066bb2b01c3c7fc3ffeb3a9f09234e376330b96",
+          "sample_rate": 24000,
+          "seconds": 2.18
+        },
+        {
+          "file": "teddy_1.wav",
+          "sha256": "671bee34ce7e134a63dc0ced4a3b6772c2120cdf4b57e542e4bf28de7e2e0e13",
+          "sample_rate": 24000,
+          "seconds": 2.95
+        },
+        {
+          "file": "teddy_2.wav",
+          "sha256": "e0eb5e8fe7f9be52daa1f5d0a6fa0c4ba5ef307fee1389e5cc559e308e37651e",
+          "sample_rate": 24000,
+          "seconds": 2.93
+        },
+        {
+          "file": "teddy_3.wav",
+          "sha256": "39c62ea627790891b53784cb9822ab0f611ea68e1a59a9fb55a87c86f431267b",
+          "sample_rate": 24000,
+          "seconds": 2.11
+        },
+        {
+          "file": "teddy_4.wav",
+          "sha256": "11e09ccc9818cc862fa2b5df2b599fb45d676131726d304cc33a1481144f089a",
+          "sample_rate": 24000,
+          "seconds": 2.46
+        }
+      ]
+    },
+    "codex_piper_ljspeech_teacher": {
+      "folder": "audio/review/voice-auditions-piper-teacher",
+      "status": "awaiting owner listening and rights review; NOT bundled",
+      "count": 16,
+      "files": [
+        {
+          "file": "animal.wav",
+          "sha256": "c1d371f2ba5604e25ccf5c6227af407752599579117478326b2805fbaa9a9a2e",
+          "sample_rate": 22050,
+          "seconds": 4.64
+        },
+        {
+          "file": "ask.wav",
+          "sha256": "fb3ac163a251835aca7df32fe589f99c8967b527fa27ac2992313b9dabd94f32",
+          "sample_rate": 22050,
+          "seconds": 1.56
+        },
+        {
+          "file": "body.wav",
+          "sha256": "f0a3219e7d001cd4d4d4c747b8e6c83ae11566f8a7ac6091eebd0984d304ad8e",
+          "sample_rate": 22050,
+          "seconds": 3.56
+        },
+        {
+          "file": "colour.wav",
+          "sha256": "910e42632e57e0cb6ad1c085e77bf89e92736c991776d676443f89802be16d5c",
+          "sample_rate": 22050,
+          "seconds": 2.51
+        },
+        {
+          "file": "complete.wav",
+          "sha256": "39a80bd57fc2cade33455d3f62e402b841cef279963be59ff4d83548c0b8d9b7",
+          "sample_rate": 22050,
+          "seconds": 3.16
+        },
+        {
+          "file": "count.wav",
+          "sha256": "8f1d3a1f77e9fea74b9cce1a35ce1074add8eea5ba628e11bda1c757a6a70100",
+          "sample_rate": 22050,
+          "seconds": 3.38
+        },
+        {
+          "file": "food.wav",
+          "sha256": "7e0fbd7069c289b1a1072aeee667cfa12aa32ba3ceed15bfed1024205e3ac8a1",
+          "sample_rate": 22050,
+          "seconds": 2.1
+        },
+        {
+          "file": "habit.wav",
+          "sha256": "74cb13df59681c6836d405405b1a8990ec55af1afdd81ecb787a3633698db4aa",
+          "sample_rate": 22050,
+          "seconds": 2.98
+        },
+        {
+          "file": "instrument.wav",
+          "sha256": "86d1a7920582bae8451e5ec0c5dec753b7962cf5b19795addd7bf552d5c9df1f",
+          "sample_rate": 22050,
+          "seconds": 2.58
+        },
+        {
+          "file": "object.wav",
+          "sha256": "b6a4499cc6a3cc08f30eaaaf3d1ab027da40fc510517c59e2f170bd2417fa313",
+          "sample_rate": 22050,
+          "seconds": 3.56
+        },
+        {
+          "file": "opposite.wav",
+          "sha256": "20d9913c654ee6a49cf7b435dd74c34533d69aa437efa0a3bcdfe3b520ae3c58",
+          "sample_rate": 22050,
+          "seconds": 3.2
+        },
+        {
+          "file": "praise.wav",
+          "sha256": "a905800bfbd547bd1f2a35712e05fad14b823ac849609d854b0e46e41fcb23cc",
+          "sample_rate": 22050,
+          "seconds": 2.48
+        },
+        {
+          "file": "retry.wav",
+          "sha256": "6f0e8e6d84a7e75fb84897cef672c80325308aa4391558b9acd6ad3ef0e3d730",
+          "sample_rate": 22050,
+          "seconds": 2.46
+        },
+        {
+          "file": "shape.wav",
+          "sha256": "c94b2462d71f7ac407a43ea384034865e50b1bd938eae39cd555eb3cfd6ce5ce",
+          "sample_rate": 22050,
+          "seconds": 2.7
+        },
+        {
+          "file": "vehicle.wav",
+          "sha256": "a2e1b7e1d580d7a9292579c678e29d1d020f363cc808d0e12b45ff2240df73b2",
+          "sample_rate": 22050,
+          "seconds": 3.38
+        },
+        {
+          "file": "welcome.wav",
+          "sha256": "139b597321aedece38b08f9659acf468517e4e4d0cc2778c8c784910d363ba8e",
+          "sample_rate": 22050,
+          "seconds": 3.33
+        }
+      ]
+    },
+    "claude_kokoro_supporting_cast": {
+      "folder": "audio/review/voice-cast-auditions",
+      "status": "awaiting owner listening and rights review; NOT bundled",
+      "count": 16,
+      "files": [
+        {
+          "file": "captain_guide_A.wav",
+          "sha256": "4d6393da9cbb3fe7aaf1e94a8f265b5adf398ee3f7127eb5209c2340cea654cb",
+          "sample_rate": 24000,
+          "seconds": 6.77
+        },
+        {
+          "file": "captain_guide_B.wav",
+          "sha256": "0d8edd2f75bd9ffddaf9cb9bba6585940d5c990bd5af1dfc164324bf30a83d6d",
+          "sample_rate": 24000,
+          "seconds": 6.9
+        },
+        {
+          "file": "doctor_helper_A.wav",
+          "sha256": "4ed6798009ba067279b0852f8ecfc1b15b9ae44c742b6d68344ce4ca4bc52637",
+          "sample_rate": 24000,
+          "seconds": 9.67
+        },
+        {
+          "file": "doctor_helper_B.wav",
+          "sha256": "1a93f2fd39b75663a8a78be1213be53b1fdac12b771aee91e9063f86e691a73c",
+          "sample_rate": 24000,
+          "seconds": 8.77
+        },
+        {
+          "file": "gentle_creature_A.wav",
+          "sha256": "615a9ccf1682fcf41f7551cb808c6eb51b80444cad28d9f85fd1f0a24729ce7c",
+          "sample_rate": 24000,
+          "seconds": 7.49
+        },
+        {
+          "file": "gentle_creature_B.wav",
+          "sha256": "b2cc28e53df3633472ba5cbd78e83a194efb1bcd6d5982400a1fc88d49d7c605",
+          "sample_rate": 24000,
+          "seconds": 7.47
+        },
+        {
+          "file": "nature_guide_A.wav",
+          "sha256": "60f3369968dd3cb9b2a14cd7e12b2edb98987e795cd458c7968aa92b9fe5fc5f",
+          "sample_rate": 24000,
+          "seconds": 9.33
+        },
+        {
+          "file": "nature_guide_B.wav",
+          "sha256": "bdaa2d4c1208c84e0917665c8aec91f8dc20ee98f42db3572b55ddbc0a9c44b2",
+          "sample_rate": 24000,
+          "seconds": 8.65
+        },
+        {
+          "file": "robot_friend_A.wav",
+          "sha256": "b0290ddc80060b0e26cd5c6ae501954d29ceed09f7b1675178e077c5589ec13a",
+          "sample_rate": 24000,
+          "seconds": 6.9
+        },
+        {
+          "file": "robot_friend_B.wav",
+          "sha256": "69848fb829a83d04566370e4f44cb6288973b7e8a90eed8bc453e09d17fc722f",
+          "sample_rate": 24000,
+          "seconds": 7.22
+        },
+        {
+          "file": "shop_baker_A.wav",
+          "sha256": "21650b3fa5687abf162717d98048c35e94d58ddde80a24e0ab008dff9cf71bc9",
+          "sample_rate": 24000,
+          "seconds": 8.48
+        },
+        {
+          "file": "shop_baker_B.wav",
+          "sha256": "5aa8a9039560ffd7adc51676f681947e7a48a6ec81ca66295c1932cc8c68ca46",
+          "sample_rate": 24000,
+          "seconds": 8.22
+        },
+        {
+          "file": "storyteller_A.wav",
+          "sha256": "2cb92d67aecff2df19812757d55469eebff9cdc46e56a91fa7173eb714b28920",
+          "sample_rate": 24000,
+          "seconds": 9.69
+        },
+        {
+          "file": "storyteller_B.wav",
+          "sha256": "31a7a339a30e0c2f4f56e1fb7eaa99d9246995ca262d762f05d00eb22c780796",
+          "sample_rate": 24000,
+          "seconds": 10.84
+        },
+        {
+          "file": "teacher_narrator_A.wav",
+          "sha256": "06c58d649b0bcc6e012c27e77bcecced75a4016eca19442b28606855b8b1e29b",
+          "sample_rate": 24000,
+          "seconds": 12.27
+        },
+        {
+          "file": "teacher_narrator_B.wav",
+          "sha256": "c9126eee809de7a42cb5c0c0dafa11fe7274eb6138ca2138e9e70e90f1cf0154",
+          "sample_rate": 24000,
+          "seconds": 10.14
+        }
+      ]
+    }
   }
 }

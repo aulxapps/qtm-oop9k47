@@ -1,0 +1,126 @@
+{
+ "note": "Candidates replaced by visual-differentiation alternatives. The previous files are kept here and in their batch folders; to roll back one name: copy previous_bundled_copy back to its bundled path, delete its entry here and from batch52, and re-run scripts/art_record.py for both batches.",
+ "files": {
+  "cover_phonicsExpress": {
+   "previous_batch": "batch11",
+   "previous_source": "art/review/batch11/cover_phonicsExpress.png",
+   "previous_source_sha256": "922c2f31bfef8d451dafb9aecb726cf01188b99e6b493493316ad2491d5a2bbf",
+   "previous_bundled_copy": "art/review/superseded/cover_phonicsExpress_previous.jpg",
+   "previous_bundled_sha256": "2a588ae4255959941791841076f46f7c2ad42d7d218d467a7d3c85dec1a9cc16",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/cover_phonicsExpress_v2.png",
+   "from_alternative_sha256": "078edb4298340639ebe0019b38ee125d519992a9b7798553eafc14e31d9538b1",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "railway_bg": {
+   "previous_batch": "batch11",
+   "previous_source": "art/review/batch11/railway_bg.png",
+   "previous_source_sha256": "59157e9d1ad8ec29faea6447225dadb2c48478f801eb35f0d1be1306b7fd7def",
+   "previous_bundled_copy": "art/review/superseded/railway_bg_previous.jpg",
+   "previous_bundled_sha256": "449aed13d04161aedafe47222331f17d40c2d31722e3f6cd6b0a2bdfa6aa4684",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/railway_bg_v2.png",
+   "from_alternative_sha256": "64f2ac84bb8043e77d63f03e10c680a9db8419e12e66be4eae804fbcd5a30aaf",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "cover_patternRailway": {
+   "previous_batch": "batch11",
+   "previous_source": "art/review/batch11/cover_patternRailway.png",
+   "previous_source_sha256": "236153edc5eb04b8fbd4687a3e39fe6815091570264a5e461bd91039438ea245",
+   "previous_bundled_copy": "art/review/superseded/cover_patternRailway_previous.jpg",
+   "previous_bundled_sha256": "44ae5df524f4d75f063a854fd2d71e4f4cbdc3d71b7ec465dfa7a8edfbd7b011",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/cover_patternRailway_v2.png",
+   "from_alternative_sha256": "36eea0cf0af9e2d9acb1ab0fbff10150c5c3194c5fbb64ed231a5c72eb9dedb9",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "phonics_bg": {
+   "previous_batch": "batch11",
+   "previous_source": "art/review/batch11/phonics_bg.png",
+   "previous_source_sha256": "a8a43c9d989ff31a1e6e806c78b0944a4e161dcadaa04380063d725cb1f0b71c",
+   "previous_bundled_copy": "art/review/superseded/phonics_bg_previous.jpg",
+   "previous_bundled_sha256": "ea47d12502237da8ae64d0c363884fec211e3848ec4cbc5355bd2100967864a4",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/phonics_bg_v2.png",
+   "from_alternative_sha256": "4ae9ef41f0bde5ae98b581c629d7c1c06bc13b2a80c551e4aa0877a6ad1f5a7c",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "spa_bg": {
+   "previous_batch": "batch20",
+   "previous_source": "art/review/batch20/spa_bg.png",
+   "previous_source_sha256": "e98015b450c8e4a7698dd17227a5a393c2171d5caaface04b0c7caeb59e1ff16",
+   "previous_bundled_copy": "art/review/superseded/spa_bg_previous.jpg",
+   "previous_bundled_sha256": "6e368a04ca35efcdb4cd508dca9e3f39143fc9e9a854cc21e4b8615b548b325b",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/spa_bg_v2.png",
+   "from_alternative_sha256": "6c9576fc24b63f86d0c5351a41826adffeede8cb077540ac20a3a5c6f6b300d3",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "cover_trainJourney": {
+   "previous_batch": "batch15",
+   "previous_source": "art/review/batch15/cover_trainJourney.png",
+   "previous_source_sha256": "a03547283731d1e0c4ce043cddca85a91584f2fe12c592f5ddee793790793388",
+   "previous_bundled_copy": "art/review/superseded/cover_trainJourney_previous.jpg",
+   "previous_bundled_sha256": "b5e5505a468644c71248ec3ebe96742c5d8effd857281641f4b674665aaa8678",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/cover_trainJourney_v2.png",
+   "from_alternative_sha256": "a19085061753cc42c85edf7164ba0700b50f792dd01a9b07f9efa6118d537ae3",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "train_bg": {
+   "previous_batch": "batch15",
+   "previous_source": "art/review/batch15/train_bg.png",
+   "previous_source_sha256": "a08e6492751e669221ebbba364092c799e613052972c3efa80055025aa41691a",
+   "previous_bundled_copy": "art/review/superseded/train_bg_previous.jpg",
+   "previous_bundled_sha256": "bee15327966f2d0e9f8f0c470dade19e2529b7d095a43e468cdd146ce6089f2f",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/train_bg_v2.png",
+   "from_alternative_sha256": "057dfc3bc782991a9b522f4df77a3c1ea6d2a8d3906a7ea2db65a16ee9dc27a0",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "potty_bg": {
+   "previous_batch": "batch18",
+   "previous_source": "art/review/batch18/potty_bg.png",
+   "previous_source_sha256": "323d389f2656837a4a0eccd54e05841c06acbda84f40b18f33e80749eadda3df",
+   "previous_bundled_copy": "art/review/superseded/potty_bg_previous.jpg",
+   "previous_bundled_sha256": "79bf4085873d88cc9726344ccb5917ffc0557cbea3ca0cf875ec3ea34a2df0d6",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/potty_bg_v2.png",
+   "from_alternative_sha256": "96fde40d172b2b68129f9645d70c0e7991311a234e5e1d66837b6164e9fd7306",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "bubbles_bg": {
+   "previous_batch": "batch19",
+   "previous_source": "art/review/batch19/bubbles_bg.png",
+   "previous_source_sha256": "ed0ce5f43c63825a4d7a809e181b623a04c8a335f7a7d35778aa7efdb7e479c8",
+   "previous_bundled_copy": "art/review/superseded/bubbles_bg_previous.jpg",
+   "previous_bundled_sha256": "65f28a79e34b22f3df55f9cba117510e749bfc24f5b7aef035ac8bfaf0907a8c",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/bubbles_bg_v2.png",
+   "from_alternative_sha256": "d13529707b7b159fcb29a296a63e5be0ca2c5e75b0672662c1313738c775b19c",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "garden_bg": {
+   "previous_batch": "batch10",
+   "previous_source": "art/review/batch10/garden_bg.png",
+   "previous_source_sha256": "ca956369d200bf15844c944a64f42fe634a8f9976cf2ea8e33ca967570495aac",
+   "previous_bundled_copy": "art/review/superseded/garden_bg_previous.jpg",
+   "previous_bundled_sha256": "c3b8150502f688e3704a61be3f89045d3a1ee565fea5dcd119771d746323ed47",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/garden_bg_v2.png",
+   "from_alternative_sha256": "ac378582e447d04732046a3f1ff9a18bc34d61b03471d7281c5c806e3ade09cb",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  },
+  "colourlab_bg": {
+   "previous_batch": "batch10",
+   "previous_source": "art/review/batch10/colourlab_bg.png",
+   "previous_source_sha256": "b83e9ac5af2fadb2541514f945f081bec520edba3ac2d35dcfdc0bdd04ff2ae8",
+   "previous_bundled_copy": "art/review/superseded/colourlab_bg_previous.jpg",
+   "previous_bundled_sha256": "83c99042c2e3706380c13e2a3b0fb3faa8316a4ac5aba77cda97bbed9f6a8c84",
+   "now_batch": "batch52",
+   "from_alternative": "art/review/optional/variants/colourlab_bg_v2.png",
+   "from_alternative_sha256": "adc492e5e2c2dc33f4b5a10a460c34494520c749e74a1115aba9b383e5b14c60",
+   "reason": "visual differentiation (owner direction 5 Dec 2026): development candidate, not approved"
+  }
+ }
+}

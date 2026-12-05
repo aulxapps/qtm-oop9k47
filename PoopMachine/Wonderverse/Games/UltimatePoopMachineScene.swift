@@ -7,7 +7,7 @@ final class UltimatePoopMachineScene: StepsGameScene {
     override var plans: [[MakeStep]] { PoopMachineGame.plans }
     override var standIns: [String: String] { PoopMachineGame.standIns }
     override var tripsKey: String { "ultimatePoopMachine.rounds" }
-    override var backdropArt: String { "machine_bg" }
+    override var backdropArt: String { "poopmachine_bg" }   // its own factory scene (machine_bg stays the Wonder Machine's)
     override var welcomeLine: String { "Welcome to the Ultimate Poop Machine!" }
     override var doneLine: String { "Plop! Whoosh! All gone! Again!" }
     override var heroArt: [(art: String, standIn: String)] { [("machine_classic", "🏭"), ("machine_turbo", "🎰"), ("machine_rainbow", "🌈")] }

@@ -1,0 +1,506 @@
+[
+  {
+    "file": "bunny_1.wav",
+    "duration": 2.36,
+    "peak_dbfs": -5.2,
+    "rms_dbfs": -22.32,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "bunny_2.wav",
+    "duration": 1.38,
+    "peak_dbfs": -8.28,
+    "rms_dbfs": -22.62,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "bunny_3.wav",
+    "duration": 1.7,
+    "peak_dbfs": -6.08,
+    "rms_dbfs": -22.48,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "bunny_4.wav",
+    "duration": 1.95,
+    "peak_dbfs": -4.18,
+    "rms_dbfs": -22.41,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "elephant_1.wav",
+    "duration": 3.11,
+    "peak_dbfs": -6.27,
+    "rms_dbfs": -22.23,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "elephant_2.wav",
+    "duration": 2.8,
+    "peak_dbfs": -5.86,
+    "rms_dbfs": -22.26,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "elephant_3.wav",
+    "duration": 1.79,
+    "peak_dbfs": -6.39,
+    "rms_dbfs": -22.45,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "elephant_4.wav",
+    "duration": 2.14,
+    "peak_dbfs": -7.23,
+    "rms_dbfs": -22.36,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "monkey_1.wav",
+    "duration": 2.45,
+    "peak_dbfs": -5.27,
+    "rms_dbfs": -22.31,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "monkey_2.wav",
+    "duration": 1.85,
+    "peak_dbfs": -6.44,
+    "rms_dbfs": -22.44,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "monkey_3.wav",
+    "duration": 1.14,
+    "peak_dbfs": -6.75,
+    "rms_dbfs": -22.77,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "monkey_4.wav",
+    "duration": 1.56,
+    "peak_dbfs": -6.11,
+    "rms_dbfs": -22.53,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "duck_1.wav",
+    "duration": 2.34,
+    "peak_dbfs": -4.39,
+    "rms_dbfs": -22.33,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "duck_2.wav",
+    "duration": 1.59,
+    "peak_dbfs": -3.79,
+    "rms_dbfs": -22.52,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "duck_3.wav",
+    "duration": 1.13,
+    "peak_dbfs": -6.07,
+    "rms_dbfs": -22.79,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "duck_4.wav",
+    "duration": 1.6,
+    "peak_dbfs": -3.93,
+    "rms_dbfs": -22.52,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "teddy_1.wav",
+    "duration": 2.95,
+    "peak_dbfs": -6.26,
+    "rms_dbfs": -22.24,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "teddy_2.wav",
+    "duration": 2.93,
+    "peak_dbfs": -5.63,
+    "rms_dbfs": -22.25,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "teddy_3.wav",
+    "duration": 2.11,
+    "peak_dbfs": -8.24,
+    "rms_dbfs": -22.37,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "teddy_4.wav",
+    "duration": 2.46,
+    "peak_dbfs": -6.04,
+    "rms_dbfs": -22.31,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "penguin_1.wav",
+    "duration": 2.73,
+    "peak_dbfs": -7.68,
+    "rms_dbfs": -22.27,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "penguin_2.wav",
+    "duration": 2.67,
+    "peak_dbfs": -5.09,
+    "rms_dbfs": -22.28,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "penguin_3.wav",
+    "duration": 1.37,
+    "peak_dbfs": -8.52,
+    "rms_dbfs": -22.62,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "penguin_4.wav",
+    "duration": 2.18,
+    "peak_dbfs": -5.59,
+    "rms_dbfs": -22.36,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "lion_cub_1.wav",
+    "duration": 2.85,
+    "peak_dbfs": -5.65,
+    "rms_dbfs": -22.25,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "lion_cub_2.wav",
+    "duration": 2.18,
+    "peak_dbfs": -5.55,
+    "rms_dbfs": -22.36,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "lion_cub_3.wav",
+    "duration": 1.33,
+    "peak_dbfs": -5.22,
+    "rms_dbfs": -22.64,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "lion_cub_4.wav",
+    "duration": 1.69,
+    "peak_dbfs": -5.09,
+    "rms_dbfs": -22.49,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_welcome_1.wav",
+    "duration": 1.75,
+    "peak_dbfs": -6.25,
+    "rms_dbfs": -22.46,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_welcome_2.wav",
+    "duration": 1.48,
+    "peak_dbfs": -5.44,
+    "rms_dbfs": -22.57,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_welcome_3.wav",
+    "duration": 1.7,
+    "peak_dbfs": -5.07,
+    "rms_dbfs": -22.48,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_welcome_4.wav",
+    "duration": 2.3,
+    "peak_dbfs": -3.1,
+    "rms_dbfs": -23.3,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_welcome_5.wav",
+    "duration": 2.66,
+    "peak_dbfs": -6.66,
+    "rms_dbfs": -22.28,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_fun_1.wav",
+    "duration": 1.91,
+    "peak_dbfs": -4.49,
+    "rms_dbfs": -22.42,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_fun_2.wav",
+    "duration": 2.12,
+    "peak_dbfs": -5.65,
+    "rms_dbfs": -22.37,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_fun_3.wav",
+    "duration": 1.76,
+    "peak_dbfs": -3.6,
+    "rms_dbfs": -22.46,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_fun_4.wav",
+    "duration": 2.1,
+    "peak_dbfs": -4.68,
+    "rms_dbfs": -22.37,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_learning_1.wav",
+    "duration": 2.56,
+    "peak_dbfs": -4.56,
+    "rms_dbfs": -22.29,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_learning_2.wav",
+    "duration": 2.26,
+    "peak_dbfs": -5.18,
+    "rms_dbfs": -22.34,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_learning_3.wav",
+    "duration": 1.51,
+    "peak_dbfs": -3.56,
+    "rms_dbfs": -22.56,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_learning_4.wav",
+    "duration": 2.28,
+    "peak_dbfs": -4.52,
+    "rms_dbfs": -22.34,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_1.wav",
+    "duration": 1.07,
+    "peak_dbfs": -6.47,
+    "rms_dbfs": -22.83,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_2.wav",
+    "duration": 1.2,
+    "peak_dbfs": -8.84,
+    "rms_dbfs": -22.73,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_3.wav",
+    "duration": 1.22,
+    "peak_dbfs": -3.59,
+    "rms_dbfs": -22.71,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_4.wav",
+    "duration": 1.33,
+    "peak_dbfs": -6.89,
+    "rms_dbfs": -22.65,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_5.wav",
+    "duration": 1.68,
+    "peak_dbfs": -6.07,
+    "rms_dbfs": -22.49,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_6.wav",
+    "duration": 1.25,
+    "peak_dbfs": -5.93,
+    "rms_dbfs": -22.7,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_7.wav",
+    "duration": 1.25,
+    "peak_dbfs": -6.95,
+    "rms_dbfs": -22.7,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_8.wav",
+    "duration": 1.2,
+    "peak_dbfs": -6.34,
+    "rms_dbfs": -22.73,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_9.wav",
+    "duration": 1.38,
+    "peak_dbfs": -6.4,
+    "rms_dbfs": -22.62,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_correct_10.wav",
+    "duration": 1.16,
+    "peak_dbfs": -7.97,
+    "rms_dbfs": -22.76,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_1.wav",
+    "duration": 2.11,
+    "peak_dbfs": -4.34,
+    "rms_dbfs": -22.37,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_2.wav",
+    "duration": 2.16,
+    "peak_dbfs": -3.1,
+    "rms_dbfs": -22.36,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_3.wav",
+    "duration": 1.3,
+    "peak_dbfs": -5.86,
+    "rms_dbfs": -22.67,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_4.wav",
+    "duration": 2.53,
+    "peak_dbfs": -4.49,
+    "rms_dbfs": -22.3,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_5.wav",
+    "duration": 2.04,
+    "peak_dbfs": -6.79,
+    "rms_dbfs": -22.39,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_6.wav",
+    "duration": 1.35,
+    "peak_dbfs": -5.43,
+    "rms_dbfs": -22.63,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_retry_7.wav",
+    "duration": 1.57,
+    "peak_dbfs": -6.15,
+    "rms_dbfs": -22.53,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_complete_1.wav",
+    "duration": 1.82,
+    "peak_dbfs": -5.79,
+    "rms_dbfs": -22.44,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_complete_2.wav",
+    "duration": 1.73,
+    "peak_dbfs": -6.77,
+    "rms_dbfs": -22.47,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_mistake_1.wav",
+    "duration": 2.21,
+    "peak_dbfs": -6.1,
+    "rms_dbfs": -22.35,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_mistake_2.wav",
+    "duration": 2.97,
+    "peak_dbfs": -5.34,
+    "rms_dbfs": -22.24,
+    "clipped": false,
+    "sample_rate": 24000
+  },
+  {
+    "file": "oopsy_mistake_3.wav",
+    "duration": 2.38,
+    "peak_dbfs": -5.07,
+    "rms_dbfs": -22.32,
+    "clipped": false,
+    "sample_rate": 24000
+  }
+]

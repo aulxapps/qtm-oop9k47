@@ -1,0 +1,103 @@
+{
+ "batch": "batch52",
+ "script": "scripts/compose_art_batch52.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "railway_bg": {
+   "game": "patternRailway",
+   "source_sha256": "64f2ac84bb8043e77d63f03e10c680a9db8419e12e66be4eae804fbcd5a30aaf",
+   "bundled": "PoopMachine/Art/Scenes/railway_bg.jpg",
+   "bundled_sha256": "5c7e5a295a1580185915c07b5ef7fd530d0abb719d54df1cad11b197ca914586",
+   "bundled_bytes": 46952,
+   "made_from": "drawn in scripts/compose_art_variants1.py as railway_bg_v2 (visual differentiation alternative)"
+  },
+  "cover_patternRailway": {
+   "game": "patternRailway",
+   "source_sha256": "36eea0cf0af9e2d9acb1ab0fbff10150c5c3194c5fbb64ed231a5c72eb9dedb9",
+   "bundled": "PoopMachine/Art/Covers/cover_patternRailway.jpg",
+   "bundled_sha256": "ee843cb18d629d0b6532a72d038dd4ba1ba449ebce85ab6c926a2f779f5ead8f",
+   "bundled_bytes": 64553,
+   "made_from": "drawn in scripts/compose_art_variants1.py as cover_patternRailway_v2 (visual differentiation alternative)"
+  },
+  "phonics_bg": {
+   "game": "phonicsExpress",
+   "source_sha256": "4ae9ef41f0bde5ae98b581c629d7c1c06bc13b2a80c551e4aa0877a6ad1f5a7c",
+   "bundled": "PoopMachine/Art/Scenes/phonics_bg.jpg",
+   "bundled_sha256": "6b70fc419f009cbf90775f72bb502a0c9b4f547a5b20925d11a46df3e6606ddb",
+   "bundled_bytes": 36842,
+   "made_from": "drawn in scripts/compose_art_variants1.py as phonics_bg_v2 (visual differentiation alternative)"
+  },
+  "cover_phonicsExpress": {
+   "game": "phonicsExpress",
+   "source_sha256": "078edb4298340639ebe0019b38ee125d519992a9b7798553eafc14e31d9538b1",
+   "bundled": "PoopMachine/Art/Covers/cover_phonicsExpress.jpg",
+   "bundled_sha256": "6abcb71fbfd39c7472e58e9fa2dc7591b27bc921b79625719bda1eed940de5f9",
+   "bundled_bytes": 61983,
+   "made_from": "drawn in scripts/compose_art_variants1.py as cover_phonicsExpress_v2 (visual differentiation alternative)"
+  },
+  "train_bg": {
+   "game": "trainJourney",
+   "source_sha256": "057dfc3bc782991a9b522f4df77a3c1ea6d2a8d3906a7ea2db65a16ee9dc27a0",
+   "bundled": "PoopMachine/Art/Scenes/train_bg.jpg",
+   "bundled_sha256": "3dbe177d1c3463057155a98d61b7e85acde54b7218c1429bc8decf76fa686bb2",
+   "bundled_bytes": 25742,
+   "made_from": "drawn in scripts/compose_art_variants1.py as train_bg_v2 (visual differentiation alternative)"
+  },
+  "cover_trainJourney": {
+   "game": "trainJourney",
+   "source_sha256": "a19085061753cc42c85edf7164ba0700b50f792dd01a9b07f9efa6118d537ae3",
+   "bundled": "PoopMachine/Art/Covers/cover_trainJourney.jpg",
+   "bundled_sha256": "23618656184e334a794fa6fe483882df4013808368ea3588b4a78aa561413cf4",
+   "bundled_bytes": 41867,
+   "made_from": "drawn in scripts/compose_art_variants1.py as cover_trainJourney_v2 (visual differentiation alternative)"
+  },
+  "bubbles_bg": {
+   "game": "bubbleUniverse",
+   "source_sha256": "d13529707b7b159fcb29a296a63e5be0ca2c5e75b0672662c1313738c775b19c",
+   "bundled": "PoopMachine/Art/Scenes/bubbles_bg.jpg",
+   "bundled_sha256": "784cdb31f98adc7aa4b8d73a3b4ea3d13a8b50d6b2d0df1eee463be940904378",
+   "bundled_bytes": 24083,
+   "made_from": "drawn in scripts/compose_art_variants2.py as bubbles_bg_v2 (visual differentiation alternative)"
+  },
+  "garden_bg": {
+   "game": "writingGarden",
+   "source_sha256": "ac378582e447d04732046a3f1ff9a18bc34d61b03471d7281c5c806e3ade09cb",
+   "bundled": "PoopMachine/Art/Scenes/garden_bg.jpg",
+   "bundled_sha256": "6d5977ac742b3bdd533d45c2417d5db0db4d81bda6ab4701147846228c538b11",
+   "bundled_bytes": 46800,
+   "made_from": "drawn in scripts/compose_art_variants2.py as garden_bg_v2 (visual differentiation alternative)"
+  },
+  "spa_bg": {
+   "game": "animalSpa",
+   "source_sha256": "6c9576fc24b63f86d0c5351a41826adffeede8cb077540ac20a3a5c6f6b300d3",
+   "bundled": "PoopMachine/Art/Scenes/spa_bg.jpg",
+   "bundled_sha256": "92081c4e7441046ff6bd2cc76e8c917707516f2dc16dd174a025b25d401be762",
+   "bundled_bytes": 34891,
+   "made_from": "drawn in scripts/compose_art_variants2.py as spa_bg_v2 (visual differentiation alternative)"
+  },
+  "colourlab_bg": {
+   "game": "colourLab",
+   "source_sha256": "adc492e5e2c2dc33f4b5a10a460c34494520c749e74a1115aba9b383e5b14c60",
+   "bundled": "PoopMachine/Art/Scenes/colourlab_bg.jpg",
+   "bundled_sha256": "9cc70a5159a10739d66b16af37328dd9959b69e22100725c1c9836e34fe57f63",
+   "bundled_bytes": 26099,
+   "made_from": "drawn in scripts/compose_art_variants2.py as colourlab_bg_v2 (visual differentiation alternative)"
+  },
+  "potty_bg": {
+   "game": "pottyAdventure",
+   "source_sha256": "96fde40d172b2b68129f9645d70c0e7991311a234e5e1d66837b6164e9fd7306",
+   "bundled": "PoopMachine/Art/Scenes/potty_bg.jpg",
+   "bundled_sha256": "312b6bafe8ab9b664392f61dee8d7d59f8e66ffb34a823aff6fa70f95a49d601",
+   "bundled_bytes": 25169,
+   "made_from": "drawn in scripts/compose_art_variants2.py as potty_bg_v2 (visual differentiation alternative)"
+  },
+  "poopmachine_bg": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "58557f9d45e7685c7f4cfd03632a01d74f809591ebfab1957820389efce4cb7b",
+   "bundled": "PoopMachine/Art/Scenes/poopmachine_bg.jpg",
+   "bundled_sha256": "33c82ceef3479f6b9a4a425789eb429b50e3190e302efcddcf97bb0c67aba262",
+   "bundled_bytes": 26911,
+   "made_from": "drawn in scripts/compose_art_variants1.py as poopmachine_bg (visual differentiation alternative)"
+  }
+ }
+}

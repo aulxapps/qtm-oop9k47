@@ -1,0 +1,366 @@
+[
+  {
+    "role": "bunny",
+    "file": "bunny_1.wav",
+    "text": "Hello, little explorer! I am Bunny.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_bella",
+      "af_heart",
+      0.8
+    ],
+    "speed": 1.08
+  },
+  {
+    "role": "bunny",
+    "file": "bunny_2.wav",
+    "text": "Hop along with me!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_bella",
+      "af_heart",
+      0.8
+    ],
+    "speed": 1.08
+  },
+  {
+    "role": "bunny",
+    "file": "bunny_3.wav",
+    "text": "Yippee! You did it!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_bella",
+      "af_heart",
+      0.8
+    ],
+    "speed": 1.08
+  },
+  {
+    "role": "bunny",
+    "file": "bunny_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_bella",
+      "af_heart",
+      0.8
+    ],
+    "speed": 1.08
+  },
+  {
+    "role": "elephant",
+    "file": "elephant_1.wav",
+    "text": "Hello, little explorer! I am Elephant.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "bf_emma",
+      0.9
+    ],
+    "speed": 0.78
+  },
+  {
+    "role": "elephant",
+    "file": "elephant_2.wav",
+    "text": "Let\u2019s count together, nice and slow.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "bf_emma",
+      0.9
+    ],
+    "speed": 0.78
+  },
+  {
+    "role": "elephant",
+    "file": "elephant_3.wav",
+    "text": "That was wonderful!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "bf_emma",
+      0.9
+    ],
+    "speed": 0.78
+  },
+  {
+    "role": "elephant",
+    "file": "elephant_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "bf_emma",
+      0.9
+    ],
+    "speed": 0.78
+  },
+  {
+    "role": "monkey",
+    "file": "monkey_1.wav",
+    "text": "Hello, little explorer! I am Monkey.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_bella",
+      0.7
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "monkey",
+    "file": "monkey_2.wav",
+    "text": "Who put this banana on my head?",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_bella",
+      0.7
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "monkey",
+    "file": "monkey_3.wav",
+    "text": "Yippity yay!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_bella",
+      0.7
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "monkey",
+    "file": "monkey_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_bella",
+      0.7
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "duck",
+    "file": "duck_1.wav",
+    "text": "Hello, little explorer! I am Duck.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_sarah",
+      "am_puck",
+      0.55
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "duck",
+    "file": "duck_2.wav",
+    "text": "Quack quack! Let\u2019s play!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_sarah",
+      "am_puck",
+      0.55
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "duck",
+    "file": "duck_3.wav",
+    "text": "You did it!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_sarah",
+      "am_puck",
+      0.55
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "duck",
+    "file": "duck_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "af_sarah",
+      "am_puck",
+      0.55
+    ],
+    "speed": 1.12
+  },
+  {
+    "role": "teddy",
+    "file": "teddy_1.wav",
+    "text": "Hello, little explorer! I am Teddy.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_emma",
+      "af_sarah",
+      0.65
+    ],
+    "speed": 0.83
+  },
+  {
+    "role": "teddy",
+    "file": "teddy_2.wav",
+    "text": "Take your time. We can do it together.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_emma",
+      "af_sarah",
+      0.65
+    ],
+    "speed": 0.83
+  },
+  {
+    "role": "teddy",
+    "file": "teddy_3.wav",
+    "text": "I am so happy for you!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_emma",
+      "af_sarah",
+      0.65
+    ],
+    "speed": 0.83
+  },
+  {
+    "role": "teddy",
+    "file": "teddy_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_emma",
+      "af_sarah",
+      0.65
+    ],
+    "speed": 0.83
+  },
+  {
+    "role": "penguin",
+    "file": "penguin_1.wav",
+    "text": "Hello, little explorer! I am Penguin.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_isabella",
+      "af_bella",
+      0.65
+    ],
+    "speed": 1.01
+  },
+  {
+    "role": "penguin",
+    "file": "penguin_2.wav",
+    "text": "Waddle with me! What can we discover?",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_isabella",
+      "af_bella",
+      0.65
+    ],
+    "speed": 1.01
+  },
+  {
+    "role": "penguin",
+    "file": "penguin_3.wav",
+    "text": "High five!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_isabella",
+      "af_bella",
+      0.65
+    ],
+    "speed": 1.01
+  },
+  {
+    "role": "penguin",
+    "file": "penguin_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "bf_isabella",
+      "af_bella",
+      0.65
+    ],
+    "speed": 1.01
+  },
+  {
+    "role": "lion_cub",
+    "file": "lion_cub_1.wav",
+    "text": "Hello, little explorer! I am Lion Cub.",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_heart",
+      0.53
+    ],
+    "speed": 0.98
+  },
+  {
+    "role": "lion_cub",
+    "file": "lion_cub_2.wav",
+    "text": "Tiny roar! Big adventure!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_heart",
+      0.53
+    ],
+    "speed": 0.98
+  },
+  {
+    "role": "lion_cub",
+    "file": "lion_cub_3.wav",
+    "text": "Super duper!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_heart",
+      0.53
+    ],
+    "speed": 0.98
+  },
+  {
+    "role": "lion_cub",
+    "file": "lion_cub_4.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "model": "Kokoro-82M",
+    "status": "audition_only",
+    "style": [
+      "am_puck",
+      "af_heart",
+      0.53
+    ],
+    "speed": 0.98
+  }
+]

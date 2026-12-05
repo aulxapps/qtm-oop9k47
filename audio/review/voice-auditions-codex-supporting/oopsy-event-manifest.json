@@ -1,0 +1,247 @@
+[
+  {
+    "role": "oopsy",
+    "event": "welcome",
+    "file": "oopsy_welcome_1.wav",
+    "text": "Helloooo, little explorer!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "welcome",
+    "file": "oopsy_welcome_2.wav",
+    "text": "It's me, Oopsy!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "welcome",
+    "file": "oopsy_welcome_3.wav",
+    "text": "Ready for some giggles?",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "welcome",
+    "file": "oopsy_welcome_4.wav",
+    "text": "Fun or learning? You choose!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "welcome",
+    "file": "oopsy_welcome_5.wav",
+    "text": "Which magical door shall we open today?",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "fun",
+    "file": "oopsy_fun_1.wav",
+    "text": "Yippee! Let\u2019s play!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "fun",
+    "file": "oopsy_fun_2.wav",
+    "text": "Woohoo! It\u2019s giggle time!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "fun",
+    "file": "oopsy_fun_3.wav",
+    "text": "Ready, steady, FUN!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "fun",
+    "file": "oopsy_fun_4.wav",
+    "text": "Welcome to Oopsy\u2019s Fun World!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "learning",
+    "file": "oopsy_learning_1.wav",
+    "text": "Come on! Let\u2019s discover something new!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "learning",
+    "file": "oopsy_learning_2.wav",
+    "text": "Little brains, big adventures!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "learning",
+    "file": "oopsy_learning_3.wav",
+    "text": "Oops! I\u2019m learning!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "learning",
+    "file": "oopsy_learning_4.wav",
+    "text": "Welcome to Oopsy\u2019s Learning World!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_1.wav",
+    "text": "Woohoo!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_2.wav",
+    "text": "You did it!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_3.wav",
+    "text": "Wowzers!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_4.wav",
+    "text": "Super duper!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_5.wav",
+    "text": "You\u2019re a little superstar!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_6.wav",
+    "text": "High five!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_7.wav",
+    "text": "Yippity yay!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_8.wav",
+    "text": "Look at you!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_9.wav",
+    "text": "Oh my giggles!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "correct",
+    "file": "oopsy_correct_10.wav",
+    "text": "We did it!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_1.wav",
+    "text": "Oopsy! Let\u2019s try again!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_2.wav",
+    "text": "Hehe! That was a silly one!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_3.wav",
+    "text": "Almost there!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_4.wav",
+    "text": "Hmm... let\u2019s have another go!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_5.wav",
+    "text": "That\u2019s okay! We\u2019re learning!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_6.wav",
+    "text": "Oopsie daisy!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "retry",
+    "file": "oopsy_retry_7.wav",
+    "text": "Let\u2019s do it together!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "complete",
+    "file": "oopsy_complete_1.wav",
+    "text": "Woohoo! We did it!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "complete",
+    "file": "oopsy_complete_2.wav",
+    "text": "You are doing really well!",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "mistake",
+    "file": "oopsy_mistake_1.wav",
+    "text": "Oh no! Is this shoe a hat?",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "mistake",
+    "file": "oopsy_mistake_2.wav",
+    "text": "Hee hee! I got it wrong. Can you help me?",
+    "status": "audition_only"
+  },
+  {
+    "role": "oopsy",
+    "event": "mistake",
+    "file": "oopsy_mistake_3.wav",
+    "text": "Oopsy! Let\u2019s try again together!",
+    "status": "audition_only"
+  }
+]

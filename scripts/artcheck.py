@@ -15,7 +15,10 @@ def run(batch, calm, complete_games=(), min_fill=0.7, min_overlap=0.95):
     def check(c, m):
         if not c: FAILS.append(f'art {batch}: ' + m)
     R = lambda p: os.path.join(G.ROOT, p); sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
-    prov = json.load(open(R(f'art/review/{batch}/provenance.json')))['files']; manifest = json.load(open(R('art/manifest.json')))['games']; cat = G.read('PoopMachine/Wonderverse/GameCatalog.swift')
+    prov = json.load(open(R(f'art/review/{batch}/provenance.json')))['files']
+    sup = json.load(open(R('art/review/superseded.json')))['files'] if os.path.exists(R('art/review/superseded.json')) else {}
+    prov = {n: p for n, p in prov.items() if n not in sup or sup[n]['now_batch'] == batch}      # a superseded candidate is checked in its new batch only (old record kept for rollback)
+    manifest = json.load(open(R('art/manifest.json')))['games']; cat = G.read('PoopMachine/Wonderverse/GameCatalog.swift')
     total = 0; worst_card = worst_ink = 9.0; n_calm = n_cut = 0; games = sorted({p['game'] for p in prov.values()})
     for name, p in prov.items():
         game = p['game']; path = R(p['bundled']); src = R(f'art/review/{batch}/{name}.png')

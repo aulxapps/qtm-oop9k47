@@ -145,6 +145,14 @@ final class ABCGame: MiniGame {
 /// while each one jumps and gets its number. Finish and it says "Five ducks!" with a celebration,
 /// then the next round has one more.
 final class CountingGame: MiniGame {
+    #if DEBUG
+    override var supportsInstructionReplay: Bool { true }
+    override func currentReplayInstruction() -> String? {
+        guard introduced, doneAt == nil else { return nil }
+        return "Let's count the \(thing.plural)!"
+    }
+    #endif
+
     private static let things: [(emoji: String, plural: String)] = [
         ("🍎", "apples"), ("🦆", "ducks"), ("⭐️", "stars"), ("🐶", "puppies"), ("🍓", "strawberries"), ("🚗", "cars"),
         ("🐸", "frogs"), ("🎈", "balloons"), ("🍌", "bananas"), ("🐱", "kitties"), ("💩", "poops"), ("🐟", "fish"),
@@ -289,6 +297,14 @@ final class CountingGame: MiniGame {
 /// seconds the voice asks "Can you find the red heart?". Finding it earns cheers; any other tap
 /// just names that shape, so there are no "wrong" answers.
 final class ColorsShapesGame: MiniGame {
+    #if DEBUG
+    override var supportsInstructionReplay: Bool { true }
+    override func currentReplayInstruction() -> String? {
+        guard foundAt < 0, let i = askIndex, items.indices.contains(i) else { return nil }
+        return "Can you find the \(name(items[i]))?"
+    }
+    #endif
+
     private static let colors: [(name: String, hue: Double, sat: Double, bri: Double)] = [
         ("red", 0.0, 0.85, 0.95), ("orange", 0.08, 0.9, 1), ("yellow", 0.15, 0.85, 1), ("green", 0.33, 0.75, 0.8),
         ("blue", 0.6, 0.8, 0.95), ("purple", 0.78, 0.6, 0.85), ("pink", 0.92, 0.5, 1),
