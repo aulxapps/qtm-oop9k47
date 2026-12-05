@@ -44,5 +44,11 @@
  "obj_mango": "alphabetVillage",
  "obj_moon": "alphabetVillage",
  "obj_nest": "alphabetVillage",
- "obj_noodles": "alphabetVillage"
+ "obj_noodles": "alphabetVillage",
+ "obj_lion": "animalKingdom",
+ "obj_elephant": "animalKingdom",
+ "obj_zebra": "animalKingdom",
+ "obj_parrot": "animalKingdom",
+ "obj_tiger": "animalKingdom",
+ "obj_bear": "animalKingdom"
 }

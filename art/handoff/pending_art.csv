@@ -21,7 +21,6 @@ missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/S
 missing,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
 missing,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_bat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_bear.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_bee.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_bird.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_calf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -33,7 +32,6 @@ missing,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects
 missing,obj_dog.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
@@ -51,12 +49,10 @@ missing,obj_kookaburra.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objec
 missing,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_lamb.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_lion.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words puppetTheatre,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_lobster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_mouse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 missing,obj_otter.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 missing,obj_owl.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
-missing,obj_parrot.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_peacock.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_platypus.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_pony.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -80,14 +76,12 @@ missing,obj_snake.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,
 missing,obj_squirrel.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_starfish.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_swan.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_tiger.png,1024×1024 on mint,yes,sprite,animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_trex.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 missing,obj_turkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_unicorn.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 missing,obj_wolf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_wombat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_yak.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
-missing,obj_zebra.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,paint_butterfly.png,1024×1024 on mint,yes,sprite,paintStudio,Art/Sprites,"A finished painting on an easel: a butterfly in pink, yellow and blue.",paintStudio-art.md
 missing,paint_fish.png,1024×1024 on mint,yes,sprite,paintStudio,Art/Sprites,"A finished painting on the same easel: a fish in blue, pink and green.",paintStudio-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
@@ -132,7 +126,6 @@ missing,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jp
 missing,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
 missing,cover_oppositesAdventure.png,1024×1024 RGB,no,cover,oppositesAdventure,Art/Covers (jpg),"Cover: a big elephant and a tiny mouse on a see-saw, the mouse up and the elephant down. No text.",oppositesAdventure-art.md
 missing,cover_paintStudio.png,1024×1024 RGB,no,cover,paintStudio,Art/Covers (jpg),"Cover: an easel with a bright butterfly painting, pots of paint and a brush leaving a rainbow stroke. No text.",paintStudio-art.md
-missing,cover_pirateIsland.png,1024×1024 RGB,no,cover,pirateIsland,Art/Covers (jpg),"Cover: a little pirate ship sailing towards an island with a palm tree, a friendly parrot on the mast. No text.",pirateIsland-art.md
 missing,cover_puppetTheatre.png,1024×1024 RGB,no,cover,puppetTheatre,Art/Covers (jpg),Cover: a small puppet theatre with a lion and a mouse puppet peeking over the stage. No text.,puppetTheatre-art.md
 missing,cover_roadSafetyTown.png,1024×1024 RGB,no,cover,roadSafetyTown,Art/Covers (jpg),"Cover: a toy town street with a zebra crossing, a pedestrian light and a child holding a grown-up's hand. No text.",roadSafetyTown-art.md
 missing,cover_robotWorkshop.png,1024×1024 RGB,no,cover,robotWorkshop,Art/Covers (jpg),"Cover: a friendly robot on a workbench being polished, a battery and a spring beside it. No text.",robotWorkshop-art.md
@@ -720,6 +713,7 @@ candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprit
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_trex.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_triceratops.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
+candidate,obj_bear.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_bunny.png,1024×1024 on mint,yes,sprite,themePark snowWonderland miniatureAirport puppetTheatre,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_butterfly.png,1024×1024 on mint,yes,sprite,alphabetVillage writingGarden first500Words,Art/Objects,"One toy flower, one toy butterfly.",writingGarden-art.md
 candidate,obj_camel.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
@@ -729,6 +723,7 @@ candidate,obj_cow.png,1024×1024 on mint,yes,sprite,alphabetVillage trainJourney
 candidate,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_dolphin.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_duck.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words oceanLab themePark miniatureAirport interactiveDollhouse magicalBeach musicalWaterPark,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_fish_food.png,1024×1024 on mint,yes,sprite,oceanParadise,Art/Objects,"A shaker tub with coloured flakes on its label, no words.",oceanParadise-art.md
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
@@ -737,17 +732,21 @@ candidate,obj_hen.png,1024×1024 on mint,yes,sprite,trainJourney first500Words,A
 candidate,obj_kangaroo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_koala.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_letter_block.png,1024×1024 on mint,yes,sprite,phonicsExpress,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
+candidate,obj_lion.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words puppetTheatre,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_locomotive.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_monkey.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_octopus.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_panda.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_parrot.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_penguin.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_pig.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland trainJourney first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_polarbear.png,1024×1024 on mint,yes,sprite,aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_rabbit.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland trainJourney first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_teddy.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words myLittleDragon themePark snowWonderland miniatureAirport interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_tiger.png,1024×1024 on mint,yes,sprite,animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_turtle.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_whale.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_zebra.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,orchestra_bears.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three bear cubs on the same bandstand, hands ready.",animalOrchestra-art.md
 candidate,orchestra_cats.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three cats on a little bandstand, paws out ready to hold instruments (no instruments drawn).",animalOrchestra-art.md
 candidate,orchestra_frogs.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Two frogs on the same bandstand, hands ready.",animalOrchestra-art.md
@@ -787,6 +786,7 @@ candidate,cover_oceanLab.png,1024×1024 RGB,no,cover,oceanLab,Art/Covers (jpg),"
 candidate,cover_oceanParadise.png,1024×1024 RGB,no,cover,oceanParadise,Art/Covers (jpg),"Cover: an open treasure chest on the sea floor, corals, seaweed, bubbles, fish food. No text.",oceanParadise-art.md
 candidate,cover_patternRailway.png,1024×1024 RGB,no,cover,patternRailway,Art/Covers (jpg),"Cover: a little toy train seen from the side, travelling left, three open wagons carrying apple, ant, apple (a pattern you can read at a glance). Soft hills behind. No text.",patternRailway-art.md
 candidate,cover_phonicsExpress.png,1024×1024 RGB,no,cover,phonicsExpress,Art/Covers (jpg),"Cover: a toy engine pulling three wagons, a blank toy block on each, soft sound curves from the engine. No letters.",phonicsExpress-art.md
+candidate,cover_pirateIsland.png,1024×1024 RGB,no,cover,pirateIsland,Art/Covers (jpg),"Cover: a little pirate ship sailing towards an island with a palm tree, a friendly parrot on the mast. No text.",pirateIsland-art.md
 candidate,cover_pottyAdventure.png,1024×1024 RGB,no,cover,pottyAdventure,Art/Covers (jpg),Cover: a cheerful little potty with a gold star above it and a roll of paper beside it. No text.,pottyAdventure-art.md
 candidate,cover_puzzleKingdom.png,1024×1024 RGB,no,cover,puzzleKingdom,Art/Covers (jpg),"Cover: a little castle made of four big jigsaw-like squares, one square floating in to complete it, a gold crown on top. No text.",puzzleKingdom-art.md
 candidate,cover_recyclingCentre.png,1024×1024 RGB,no,cover,recyclingCentre,Art/Covers (jpg),"Cover: three smiling bins in a row with a newspaper, a bottle and an apple core hopping towards them. No text.",recyclingCentre-art.md

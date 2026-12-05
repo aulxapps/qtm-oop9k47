@@ -1,0 +1,15 @@
+{
+ "batch": "batch28",
+ "script": "scripts/compose_art_batch28.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_pirateIsland": {
+   "game": "pirateIsland",
+   "source_sha256": "c008d3f0317227a24ab78ae68eb747193dca82e1717fa18f13fff293c68a1e7c",
+   "bundled": "PoopMachine/Art/Covers/cover_pirateIsland.jpg",
+   "bundled_sha256": "26fd58d702b39ee88db6ad53583287ca9e0984ec7e4af3784a987bc62e830fb6",
+   "bundled_bytes": 142448,
+   "made_from": "supplied original (sha256 dde8e864899d94512a3099e67f9edf09e07706fefe42d136fbf37dbcc2531e06), resized 1254\u21921024 with Lanczos, nothing redrawn"
+  }
+ }
+}

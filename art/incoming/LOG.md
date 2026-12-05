@@ -1522,3 +1522,24 @@
 
 **castle_dance.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 102,796 bytes, sha256 `4d6b1353ad2f1ccaecd370183059b81ad1f68cbadd5acb205bb0c0c532bbbd77`
 - ✅ `castle_dance` → Art/Sprites/castle_dance.png 719×430 RGBA (subject fills 65% of its box)
+
+**obj_lion.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 617,648 bytes, sha256 `95285a3b91e011cb646c7d923243879bb0e2be1a0094c6b57c148910ad12da6d`
+- ✅ `obj_lion` → Art/Objects/obj_lion.png 708×898 RGBA (subject fills 77% of its box)
+
+**obj_elephant.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 634,901 bytes, sha256 `b6d74c50e268ae7eaaddd72c52d5fd627d00fd39ba94206691a90fbfe2b683f0`
+- ✅ `obj_elephant` → Art/Objects/obj_elephant.png 885×851 RGBA (subject fills 69% of its box)
+
+**obj_zebra.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 573,872 bytes, sha256 `7cc3e112af7c4804f39494d961c47c8d59c46a2163272e1f3363e52618e882fa`
+- ✅ `obj_zebra` → Art/Objects/obj_zebra.png 608×900 RGBA (subject fills 69% of its box)
+
+**obj_parrot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 566,202 bytes, sha256 `2a882909ebe32d0de824758e0cdf3b6f55d4bf22d795df61cd586c47a96e1fd7`
+- ✅ `obj_parrot` → Art/Objects/obj_parrot.png 681×900 RGBA (subject fills 59% of its box)
+
+**obj_tiger.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 738,718 bytes, sha256 `963414e86d0faa97ad3007744abb5eab5fef08ae9ac19bb5f22188fec3971777`
+- ✅ `obj_tiger` → Art/Objects/obj_tiger.png 689×900 RGBA (subject fills 74% of its box)
+
+**obj_bear.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 611,577 bytes, sha256 `82861fe325a77882399359c242272271fe1c46c01c8b3f345c108d1ef15c587f`
+- ✅ `obj_bear` → Art/Objects/obj_bear.png 727×841 RGBA (subject fills 74% of its box)
+
+**cover_pirateIsland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,126,897 bytes, sha256 `c008d3f0317227a24ab78ae68eb747193dca82e1717fa18f13fff293c68a1e7c`
+- ✅ `cover_pirateIsland` → Art/Covers/cover_pirateIsland.jpg 1024×1024
