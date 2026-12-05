@@ -133,6 +133,11 @@ for _f in _rx['files']:
     if not os.path.exists(_p) or _h.sha256(open(_p, 'rb').read()).hexdigest() != _f['sha256']: FAILS.append(f'oopsy reaction candidates: {_p} missing or changed')
     if any(_f['filename'] in fs or ('oopsy_preview_' + _f['filename']) in fs for _, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine'))): FAILS.append(f'oopsy reaction candidates: {_f["filename"]} is bundled before the owner chose it')
 if len(_rx['files']) != 10 or not _rx['status'].startswith('awaiting'): FAILS.append('oopsy reaction candidates: expected 10 files awaiting review')
+# Voice rights (docs/voice-rights-review-2026-12-05): audition only. No speech model, style archive or runtime may be bundled.
+for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
+    for _f in _fs:
+        if _f.endswith(('.onnx', '.bin')) or 'kokoro' in _f.lower(): FAILS.append(f'voice rights: {_f} is bundled before the owner chose a voice and its rights were reviewed')
+if any('kokoro' in open(os.path.join(_d, _f), encoding='utf-8', errors='ignore').read().lower() for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for _f in _fs if _f.endswith('.swift')): FAILS.append('voice rights: app code refers to the audition speech model')
 if len(_man['files']) != 14 or not _man['status'].startswith('awaiting'): FAILS.append('oopsy preview sounds: expected 14 pending files')
 _aud = R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift')
 if 'static var enabled: Bool { OopsyBrand.showsOopsyHome }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')
