@@ -57,3 +57,8 @@ summary = dict(files=len(out), missing=count(status='missing'), candidate=count(
                missing_characters=len(missing_chars), complete_games=sum(1 for n, _ in games_by_missing if n == 0))
 json.dump(summary, open(R('art/handoff/summary.json'), 'w'), indent=1)
 print('art hand-off:', summary)
+# the two short lists contributors work from are always regenerated with the full ledger, so they can never go stale
+_rows = list(csv.DictReader(open(R('art/handoff/pending_art.csv'), encoding='utf-8')))
+for _p, _keep in (('art/handoff/missing_only.csv', lambda x: x['status'] == 'missing'), ('art/handoff/missing_characters.csv', lambda x: x['status'] == 'missing' and x['character'] == 'yes')):
+    with open(R(_p), 'w', newline='', encoding='utf-8') as _f:
+        _w = csv.DictWriter(_f, fieldnames=list(_rows[0].keys())); _w.writeheader(); _w.writerows(x for x in _rows if _keep(x))

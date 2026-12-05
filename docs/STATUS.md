@@ -7,6 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this commit) | art_handoff now regenerates missing_only.csv and missing_characters.csv on every run (were stale at 338/older) | Game props: Little Bakery, Kinetic Sand, Construction, Ice Cream; clothes and household |
 | 2c9d956 | Intake 63 supplied (60 accepted: 31 weather/nature, 10 procedural tools, 19 extras; doll near-black, roof and screwdriver refused on meaning); 51 facts merged (236 total; cloud/frost/scarecrow/volcano trimmed to 14 words); Codex ledger comparer integrated (13 helper tests) | Game props: Little Bakery, Kinetic Sand, Construction; clothes and household |
 | c6f58cd | Intake 24 supplied (22 accepted: 9 Feelings scenes, 10 opposites/next incl. matched cat/duckling/puppy pairs, recorder/sax/vegetable patch; balloon and fast refused on floating parts); batch49 24 non-character opposite/next pairs drawn; Codex preflight helper integrated with floating-parts estimate (8 tests) | Codex weather/nature 31 + tools 12 intake; food/clothes/household props |
 | b3d77e1 | Body words and transport fixes: 13 accepted (pending): arm, chin, crane, ears, foot, head, knee, leg, mouth, neck, nose, paw, tail; 11 refused at inspection (near-black hair/eyes, or touching the frame edge), scooter not taken in (reads as a ride-on toy); 23 facts merged (185). | non-character opposites and What Happens Next pairs; simple objects |

@@ -1,41 +1,13 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
-missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
-missing,obj_deer.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_horse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_possum.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_roboarms.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robobody.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robohead.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robolegs.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
-missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
-missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
-missing,road_car.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a child sitting in a car seat, door open.",roadSafetyTown-art.md
-missing,road_chase.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child stepping off the kerb after the ball (the unsafe choice, no cars near).",roadSafetyTown-art.md
-missing,road_crossing.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a quiet street seen from the footpath, a child and grown-up deciding where to cross.",roadSafetyTown-art.md
-missing,road_dark.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child and grown-up on a footpath at dusk.,roadSafetyTown-art.md
-missing,road_redlight.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a pedestrian light showing the red standing person, a child and grown-up at the kerb.",roadSafetyTown-art.md
-missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
-missing,road_scooter.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a scooter.,roadSafetyTown-art.md
-missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
-missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
-missing,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
-missing,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
-missing,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
-missing,toyshop_bear.png,1024×1024 on mint,yes,sprite,toyWorkshop,Art/Sprites,"A teddy bear sitting on the same bench, finished, cream with a lavender tummy.",toyWorkshop-art.md
-missing,wildlife_cockatoo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A white cockatoo with a yellow crest.,wildlifeDiscovery-art.md
-missing,wildlife_echidna.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,An echidna with soft rounded spines.,wildlifeDiscovery-art.md
-missing,wildlife_emu.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"An emu, side view, friendly.",wildlifeDiscovery-art.md
-missing,wildlife_kangaroo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A kangaroo with a joey peeking from the pouch.,wildlifeDiscovery-art.md
-missing,wildlife_koala.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A koala holding on, front view.",wildlifeDiscovery-art.md
-missing,wildlife_kookaburra.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A kookaburra, beak open in a laugh.",wildlifeDiscovery-art.md
-missing,wildlife_platypus.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A platypus with its flat bill, swimming pose.",wildlifeDiscovery-art.md
-missing,wildlife_possum.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A ringtail possum with big eyes.,wildlifeDiscovery-art.md
-missing,wildlife_wombat.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A round wombat, side view.",wildlifeDiscovery-art.md
-missing,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot with springy legs in a ready-to-dance pose, lavender.",robotWorkshop-art.md
+missing,feelings_balloon.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Scene: a frog as a balloon bursts into confetti.,feelingsVillage-art.md
+missing,obj_back.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_eyes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_fingers.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_hair.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_hand.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_shoulders.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_teeth.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_toes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_tongue.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,obj_tummy.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+missing,opposites_fast.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A rabbit running with speed lines.,oppositesAdventure-art.md
