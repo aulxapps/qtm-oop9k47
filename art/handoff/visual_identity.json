@@ -3692,7 +3692,7 @@
   },
   "wildlifeDiscovery": {
    "cover": "cover_wildlifeDiscovery",
-   "scene": null,
+   "scene": "wildlife_bg",
    "cover_palette": [
     [
      "#b0f0f0",
@@ -3711,9 +3711,27 @@
      0.02
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0f0b0",
+     0.27
+    ],
+    [
+     "#f0d0b0",
+     0.24
+    ],
+    [
+     "#d0f0f0",
+     0.18
+    ],
+    [
+     "#d0d0d0",
+     0.11
+    ]
+   ],
    "shown": [
     "cover_wildlifeDiscovery",
+    "wildlife_bg",
     "wildlife_koala",
     "wildlife_wombat",
     "wildlife_platypus",
@@ -3722,11 +3740,7 @@
     "wildlife_emu",
     "wildlife_echidna",
     "wildlife_possum",
-    "wildlife_cockatoo"
-   ],
-   "missing": [
-    "wildlife_bg",
-    "wildlife_frog",
+    "wildlife_cockatoo",
     "wildlife_gumtree",
     "wildlife_burrow",
     "wildlife_creek",
@@ -3734,6 +3748,9 @@
     "wildlife_branch",
     "wildlife_log",
     "wildlife_hollow"
+   ],
+   "missing": [
+    "wildlife_frog"
    ]
   },
   "wonderMachine": {
@@ -4107,7 +4124,7 @@
  "summary": {
   "games": 63,
   "with_cover": 58,
-  "with_scene": 52,
+  "with_scene": 53,
   "identical_pairs": 0,
   "look_alike": 31
  }

@@ -1,12 +1,14 @@
 status,file,size,character,kind,games,bundled_as,description,brief
 missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
+missing,next_frog.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
 missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
 missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
 missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
+missing,wildlife_frog.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A green tree frog.,wildlifeDiscovery-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
@@ -54,7 +56,6 @@ missing,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,
 missing,next_candles.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a cake with three lit candles.,whatHappensNext-art.md
 missing,next_clean.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same puppy clean and fluffy in a towel.,whatHappensNext-art.md
 missing,next_dough.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a ball of dough on a tray at an open toy oven.,whatHappensNext-art.md
-missing,next_frog.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
 missing,next_icecube.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an ice cube on a plate in sunshine.,whatHappensNext-art.md
 missing,next_melted.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: a puddle with the snowman's hat, scarf and carrot.",whatHappensNext-art.md
 missing,next_muddy.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a puppy with muddy paws beside a bubble bath.,whatHappensNext-art.md
@@ -480,15 +481,6 @@ missing,village_house_2.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Spr
 missing,village_house_3.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
 missing,village_house_4.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
 missing,village_house_5.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
-missing,wildlife_bg.png,1024×1536 RGB,no,background,wildlifeDiscovery,Art/Scenes (jpg),"The Australian bush: gum trees and a warm sky in the top half (the animal stands there on a plain sandy patch), dry grass below for the cards. No text.",wildlifeDiscovery-art.md
-missing,wildlife_branch.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: one bare gum branch against the sky.,wildlifeDiscovery-art.md
-missing,wildlife_burrow.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a grassy bank with a round burrow entrance.,wildlifeDiscovery-art.md
-missing,wildlife_creek.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a shady creek with smooth stones.,wildlifeDiscovery-art.md
-missing,wildlife_frog.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,A green tree frog.,wildlifeDiscovery-art.md
-missing,wildlife_grassland.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: an open golden grassy plain.,wildlifeDiscovery-art.md
-missing,wildlife_gumtree.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a gum tree with a forked trunk and long leaves.,wildlifeDiscovery-art.md
-missing,wildlife_hollow.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a round hollow high in a tree trunk.,wildlifeDiscovery-art.md
-missing,wildlife_log.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a hollow log on the ground.,wildlifeDiscovery-art.md
 missing,words_basket.png,1024×1024 on mint,no,sprite,first500Words,Art/Sprites,,
 missing,words_bg.png,1024×1536 RGB,no,background,first500Words,Art/Scenes (jpg),,
 candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Button picture: an open child's hand.,magicalBeach-art.md
@@ -1064,6 +1056,14 @@ candidate,weather_rainy.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sp
 candidate,weather_snowy.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sprites,"Weather picture: snow falling, the same hill white, a small snowman.",weatherScientist-art.md
 candidate,weather_sunny.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sprites,Weather picture: a big smiling sun in a clear pale-blue sky over a small green hill.,weatherScientist-art.md
 candidate,weather_windy.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sprites,"Weather picture: a bent little tree and swirling leaves on the same hill, wind lines.",weatherScientist-art.md
+candidate,wildlife_bg.png,1024×1536 RGB,no,background,wildlifeDiscovery,Art/Scenes (jpg),"The Australian bush: gum trees and a warm sky in the top half (the animal stands there on a plain sandy patch), dry grass below for the cards. No text.",wildlifeDiscovery-art.md
+candidate,wildlife_branch.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: one bare gum branch against the sky.,wildlifeDiscovery-art.md
+candidate,wildlife_burrow.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a grassy bank with a round burrow entrance.,wildlifeDiscovery-art.md
+candidate,wildlife_creek.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a shady creek with smooth stones.,wildlifeDiscovery-art.md
+candidate,wildlife_grassland.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: an open golden grassy plain.,wildlifeDiscovery-art.md
+candidate,wildlife_gumtree.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a gum tree with a forked trunk and long leaves.,wildlifeDiscovery-art.md
+candidate,wildlife_hollow.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a round hollow high in a tree trunk.,wildlifeDiscovery-art.md
+candidate,wildlife_log.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a hollow log on the ground.,wildlifeDiscovery-art.md
 candidate,workshop_bg.png,1024×1536 RGB,no,background,robotWorkshop,Art/Scenes (jpg),"A robot repair shop: shelves of spare parts and a round window in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",robotWorkshop-art.md
 candidate,workshop_button.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a big round glowing power button.,robotWorkshop-art.md
 candidate,workshop_cloth.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a polishing cloth with a shine star.,robotWorkshop-art.md

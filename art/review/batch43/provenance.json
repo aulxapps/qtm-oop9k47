@@ -1,0 +1,71 @@
+{
+ "batch": "batch43",
+ "script": "scripts/compose_art_batch43.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "wildlife_bg": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "84698716b7038698c6cc488b609c4911818f37882ff884914809b9419660aba2",
+   "bundled": "PoopMachine/Art/Scenes/wildlife_bg.jpg",
+   "bundled_sha256": "088c3af724d804c80afa68950100cb4d55c1e0a5f57fc3cf1bc1e279c18824fd",
+   "bundled_bytes": 37749,
+   "made_from": "drawn entirely in the script (warm sky and gum trees in the top half, plain sandy patch, dry grass strip)"
+  },
+  "wildlife_gumtree": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "3d9e3ea878cb83f65d267b24539eb79fa15f22b2ac76f0bda01625e1ecd2dd57",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_gumtree.png",
+   "bundled_sha256": "db92b77f17e9e62fd070cff68e658899d9fe6222c5cf289486b4d73f402ffef8",
+   "bundled_bytes": 119682,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  },
+  "wildlife_burrow": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "57f0942e0ec3a6df45c724775a6bcad49a206bb98cd70ed17f84c26a5df28291",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_burrow.png",
+   "bundled_sha256": "24498e728737f5ce534ee1240c458545485af6ca2e6bbb231b2285a83e99f0b7",
+   "bundled_bytes": 79137,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  },
+  "wildlife_creek": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "82e99064d478a933b8de047c219b85707f9f42767051e84c59ff7b4bac512f36",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_creek.png",
+   "bundled_sha256": "08cc772500935c2085a4023f6fec443c511b01a7e243b5822b45ef8f82c76c93",
+   "bundled_bytes": 59390,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  },
+  "wildlife_grassland": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "e538f15012a001a5715985000ea1222ee8a85eb8183ce7548f37a5de0baf1c13",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_grassland.png",
+   "bundled_sha256": "153f239ee344472449496c5b67ea9dd3246f4f492b4cda4ce7ba673dda0fa4d9",
+   "bundled_bytes": 59838,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  },
+  "wildlife_branch": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "0fabf866a8032f3e7040e8f766ee7166aeadab97e616b3b429acf9aee9c1f0bb",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_branch.png",
+   "bundled_sha256": "ec5b79aecc8a2b47035073f884ac8abe5ea7fd8645fd6b12bdcbb934fdb6b954",
+   "bundled_bytes": 63227,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  },
+  "wildlife_log": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "9e731a22c7460ef835caa6c428f820736b7112701ff7ce8dae4ec8bacb66262c",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_log.png",
+   "bundled_sha256": "1ebed68b03394948df2bb1d04369cd552b7be4f2d56fb6c8ec6b38cf26352d28",
+   "bundled_bytes": 70856,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  },
+  "wildlife_hollow": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "9f9220f5455607c47680a1ac3241fd9151a8e14108681eea9847900560c1fc43",
+   "bundled": "PoopMachine/Art/Sprites/wildlife_hollow.png",
+   "bundled_sha256": "31aeb82e89129cc2a7bbf2b5a8cbf283c7e82dd7411bceefbcc53421883a1a79",
+   "bundled_bytes": 50244,
+   "made_from": "drawn entirely in the script (a home only, no animal)"
+  }
+ }
+}

@@ -3731,7 +3731,15 @@
     "wildlife_kookaburra",
     "wildlife_platypus",
     "wildlife_possum",
-    "wildlife_wombat"
+    "wildlife_wombat",
+    "wildlife_bg",
+    "wildlife_gumtree",
+    "wildlife_burrow",
+    "wildlife_creek",
+    "wildlife_grassland",
+    "wildlife_branch",
+    "wildlife_log",
+    "wildlife_hollow"
    ]
   },
   "oceanLab": {

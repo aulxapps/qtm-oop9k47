@@ -2170,3 +2170,30 @@
 
 **toyshop_hug.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 106,482 bytes, sha256 `dc2913e55b38b91f081e807a467b8dcaddba91e748b81c65d368ee63462adf2e`
 - ✅ `toyshop_hug` → Art/Sprites/toyshop_hug.png 861×780 RGBA (subject fills 50% of its box)
+
+**wildlife_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 65,876 bytes, sha256 `84698716b7038698c6cc488b609c4911818f37882ff884914809b9419660aba2`
+- ✅ `wildlife_bg` → Art/Scenes/wildlife_bg.jpg 1024×1536
+
+**wildlife_gumtree.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 105,733 bytes, sha256 `3d9e3ea878cb83f65d267b24539eb79fa15f22b2ac76f0bda01625e1ecd2dd57`
+- ✅ `wildlife_gumtree` → Art/Sprites/wildlife_gumtree.png 811×861 RGBA (subject fills 41% of its box)
+
+**wildlife_burrow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,329 bytes, sha256 `57f0942e0ec3a6df45c724775a6bcad49a206bb98cd70ed17f84c26a5df28291`
+- ✅ `wildlife_burrow` → Art/Sprites/wildlife_burrow.png 851×538 RGBA (subject fills 83% of its box)
+
+**wildlife_creek.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 56,511 bytes, sha256 `82e99064d478a933b8de047c219b85707f9f42767051e84c59ff7b4bac512f36`
+- ✅ `wildlife_creek` → Art/Sprites/wildlife_creek.png 855×491 RGBA (subject fills 94% of its box)
+
+**wildlife_grassland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,194 bytes, sha256 `8e031b7cdd54d10f3d6f1ab9f2afeb0c7863922b27a733b9d92c1c493d6cc48a`
+- ✅ `wildlife_grassland` → Art/Sprites/wildlife_grassland.png 855×595 RGBA (subject fills 71% of its box)
+
+**wildlife_branch.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 34,104 bytes, sha256 `0fabf866a8032f3e7040e8f766ee7166aeadab97e616b3b429acf9aee9c1f0bb`
+- ✅ `wildlife_branch` → Art/Sprites/wildlife_branch.png 900×367 RGBA (subject fills 27% of its box)
+
+**wildlife_log.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,687 bytes, sha256 `9e731a22c7460ef835caa6c428f820736b7112701ff7ce8dae4ec8bacb66262c`
+- ✅ `wildlife_log` → Art/Sprites/wildlife_log.png 829×431 RGBA (subject fills 85% of its box)
+
+**wildlife_hollow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,696 bytes, sha256 `9f9220f5455607c47680a1ac3241fd9151a8e14108681eea9847900560c1fc43`
+- ✅ `wildlife_hollow` → Art/Sprites/wildlife_hollow.png 375×861 RGBA (subject fills 92% of its box)
+
+**wildlife_grassland.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,119 bytes, sha256 `e538f15012a001a5715985000ea1222ee8a85eb8183ce7548f37a5de0baf1c13`
+- ✅ `wildlife_grassland` → Art/Sprites/wildlife_grassland.png 863×550 RGBA (subject fills 76% of its box)
