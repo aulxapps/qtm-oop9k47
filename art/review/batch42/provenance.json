@@ -1,0 +1,71 @@
+{
+ "batch": "batch42",
+ "script": "scripts/compose_art_batch42.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "road_bg": {
+   "game": "roadSafetyTown",
+   "source_sha256": "96ec786973a644653f202da039e96be7dcd3d96789c11bbbd06a52c962eeba2b",
+   "bundled": "PoopMachine/Art/Scenes/road_bg.jpg",
+   "bundled_sha256": "9166d9a40a5ff685bbba9dced2a77996d5e134747ae3c708053c37247bbe958a",
+   "bundled_bytes": 38618,
+   "made_from": "drawn entirely in the script (little shops and sky in the top band, plain footpath, softly paved strip)"
+  },
+  "road_greenlight": {
+   "game": "roadSafetyTown",
+   "source_sha256": "189439a6f15a9b18b388f14ba0a70e0ce9845dea677261fa7dfa25a7c3d64b74",
+   "bundled": "PoopMachine/Art/Sprites/road_greenlight.png",
+   "bundled_sha256": "bba6ab083d366d264314798b11d469cc32c4c94b9678b9aa43cc43c2a07e28aa",
+   "bundled_bytes": 62101,
+   "made_from": "drawn entirely in the script (the same light as art/handoff/reference_pedlight.png)"
+  },
+  "road_zebra": {
+   "game": "roadSafetyTown",
+   "source_sha256": "726f572c09dcd575e3450552be14d017d7bd3f294d17209912aa0cec56562229",
+   "bundled": "PoopMachine/Art/Sprites/road_zebra.png",
+   "bundled_sha256": "1d4fb7876e64b634a039ec2cce8c85b1d18d7041de9588b243a2a5a092453dcf",
+   "bundled_bytes": 19842,
+   "made_from": "drawn entirely in the script"
+  },
+  "road_road": {
+   "game": "roadSafetyTown",
+   "source_sha256": "9b397439dd93445a56cb8b599b49b37bab244295ebceb867b6c6e82483a5f23d",
+   "bundled": "PoopMachine/Art/Sprites/road_road.png",
+   "bundled_sha256": "83f213b8dbe57d8b878700e6ba09441c2f154478eb7fc2b28695ebbc9f9a5762",
+   "bundled_bytes": 74479,
+   "made_from": "drawn entirely in the script"
+  },
+  "road_helmet": {
+   "game": "roadSafetyTown",
+   "source_sha256": "9fbadfe5f8c880124855c5c7153b993f95f22070823f9bfb6787b464c3f0e04a",
+   "bundled": "PoopMachine/Art/Sprites/road_helmet.png",
+   "bundled_sha256": "015f7387b36a03d14f3dd2aa957632009fd4f94b364d70f91ce9a558b4588237",
+   "bundled_bytes": 97991,
+   "made_from": "drawn entirely in the script"
+  },
+  "road_seatbelt": {
+   "game": "roadSafetyTown",
+   "source_sha256": "2c0d9508cfa031d3896bd5837d7fb09f1d7054e1a594a0835dd97d855ce275ec",
+   "bundled": "PoopMachine/Art/Sprites/road_seatbelt.png",
+   "bundled_sha256": "a301bd6ed1bbb35e4c1146c5eed3d5f28d007bf75a8f90082e6ab5d6b062df8a",
+   "bundled_bytes": 69866,
+   "made_from": "drawn entirely in the script"
+  },
+  "road_cap": {
+   "game": "roadSafetyTown",
+   "source_sha256": "eece44c391f11e127b4a2f5c4266aad350bb95e63bb821677bce2353ab537bc0",
+   "bundled": "PoopMachine/Art/Sprites/road_cap.png",
+   "bundled_sha256": "13a4b74aef884dcf6c89baaa014f86461f3037a158230612d360f45258dc9735",
+   "bundled_bytes": 39129,
+   "made_from": "drawn entirely in the script"
+  },
+  "road_bright": {
+   "game": "roadSafetyTown",
+   "source_sha256": "7cd826939a1a07ae3dfeea0c1ae5a1d14ef29e81fc8d59895dcc970367b37531",
+   "bundled": "PoopMachine/Art/Sprites/road_bright.png",
+   "bundled_sha256": "bb5428ddfbceff26603cd89eb94b5c5d0cd73f691bf61b82beb1b725ae5e9ec3",
+   "bundled_bytes": 64946,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

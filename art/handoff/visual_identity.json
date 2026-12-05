@@ -2860,7 +2860,7 @@
   },
   "roadSafetyTown": {
    "cover": "cover_roadSafetyTown",
-   "scene": null,
+   "scene": "road_bg",
    "cover_palette": [
     [
      "#b0f0f0",
@@ -2879,14 +2879,37 @@
      0.03
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.46
+    ],
+    [
+     "#f0d0b0",
+     0.27
+    ],
+    [
+     "#b0d0f0",
+     0.08
+    ],
+    [
+     "#f0d0d0",
+     0.08
+    ]
+   ],
    "shown": [
-    "cover_roadSafetyTown"
+    "cover_roadSafetyTown",
+    "road_bg",
+    "road_greenlight",
+    "road_zebra",
+    "road_road",
+    "road_helmet",
+    "road_seatbelt",
+    "road_cap",
+    "road_bright"
    ],
    "missing": [
-    "road_bg",
     "road_redlight",
-    "road_greenlight",
     "road_crossing",
     "road_bike",
     "road_car",
@@ -2896,14 +2919,8 @@
     "road_stop",
     "road_walk",
     "road_run",
-    "road_zebra",
-    "road_road",
-    "road_helmet",
-    "road_seatbelt",
-    "road_cap",
     "road_ask",
-    "road_chase",
-    "road_bright"
+    "road_chase"
    ]
   },
   "robotWorkshop": {
@@ -3999,6 +4016,14 @@
   {
    "kind": "scene",
    "games": [
+    "memoryMansion",
+    "roadSafetyTown"
+   ],
+   "distance": 4.7
+  },
+  {
+   "kind": "scene",
+   "games": [
     "patternRailway",
     "phonicsExpress"
    ],
@@ -4035,6 +4060,14 @@
     "writingGarden"
    ],
    "distance": 4.5
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "puzzleKingdom",
+    "roadSafetyTown"
+   ],
+   "distance": 4.3
   },
   {
    "kind": "scene",
@@ -4168,8 +4201,8 @@
  "summary": {
   "games": 63,
   "with_cover": 58,
-  "with_scene": 51,
+  "with_scene": 52,
   "identical_pairs": 9,
-  "look_alike": 29
+  "look_alike": 31
  }
 }

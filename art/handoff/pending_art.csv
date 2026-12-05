@@ -25,7 +25,6 @@ missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"A
 missing,road_scooter.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a scooter.,roadSafetyTown-art.md
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
-missing,road_zebra.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: a zebra crossing with its stripes.,roadSafetyTown-art.md
 missing,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
 missing,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
 missing,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
@@ -496,13 +495,6 @@ missing,opposites_slow.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/S
 missing,opposites_small.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,"A tiny mouse, small in the frame.",oppositesAdventure-art.md
 missing,opposites_up.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A balloon high in the sky above a tiny hill.,oppositesAdventure-art.md
 missing,opposites_wet.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A duckling dripping with water drops.,oppositesAdventure-art.md
-missing,road_bg.png,1024×1536 RGB,no,background,roadSafetyTown,Art/Scenes (jpg),"A toy town: little shops and sky in the top half with a plain footpath in the middle (the scene picture is shown there), a patterned pavement below for the cards. No text.",roadSafetyTown-art.md
-missing,road_bright.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a bright vest with shiny stripes.,roadSafetyTown-art.md
-missing,road_cap.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a soft cap (not a helmet).,roadSafetyTown-art.md
-missing,road_greenlight.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Scene: the same light showing the green walking person.,roadSafetyTown-art.md
-missing,road_helmet.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a bike helmet.,roadSafetyTown-art.md
-missing,road_road.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a gap between two parked cars (the unsafe choice).,roadSafetyTown-art.md
-missing,road_seatbelt.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a seatbelt being clicked in.,roadSafetyTown-art.md
 missing,sand_bg.png,1024×1536 RGB,no,background,kineticSand,Art/Scenes (jpg),"A calm craft table by a window: jars of pastel sand on a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",kineticSand-art.md
 missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
 missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
@@ -992,6 +984,14 @@ candidate,recycling_bg.png,1024×1536 RGB,no,background,recyclingCentre,Art/Scen
 candidate,recycling_bottles.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Sprites,"Bin: the same bin with a **picture of a bottle and a can**, golden-yellow lid.",recyclingCentre-art.md
 candidate,recycling_food.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Sprites,"Bin: the same bin with a **picture of an apple core and a leaf**, green lid.",recyclingCentre-art.md
 candidate,recycling_paper.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Sprites,"Bin: a friendly wheelie bin with a **picture of a sheet of paper** on the front, lilac-blue lid.",recyclingCentre-art.md
+candidate,road_bg.png,1024×1536 RGB,no,background,roadSafetyTown,Art/Scenes (jpg),"A toy town: little shops and sky in the top half with a plain footpath in the middle (the scene picture is shown there), a patterned pavement below for the cards. No text.",roadSafetyTown-art.md
+candidate,road_bright.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a bright vest with shiny stripes.,roadSafetyTown-art.md
+candidate,road_cap.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a soft cap (not a helmet).,roadSafetyTown-art.md
+candidate,road_greenlight.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Scene: the same light showing the green walking person.,roadSafetyTown-art.md
+candidate,road_helmet.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a bike helmet.,roadSafetyTown-art.md
+candidate,road_road.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a gap between two parked cars (the unsafe choice).,roadSafetyTown-art.md
+candidate,road_seatbelt.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a seatbelt being clicked in.,roadSafetyTown-art.md
+candidate,road_zebra.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a zebra crossing with its stripes.,roadSafetyTown-art.md
 candidate,robot_bg.png,1024×1536 RGB,no,background,buildARobot,Art/Scenes (jpg),"A tidy workshop: pegboard with tool outlines and a window in the top third, a workbench across rows 300–950 (the robot stands there), drawers below for the tray. No text.",buildARobot-art.md
 candidate,robot_blueprint.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a rolled plan with a simple robot outline.,buildARobot-art.md
 candidate,robot_button.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a big round glowing power button.,buildARobot-art.md

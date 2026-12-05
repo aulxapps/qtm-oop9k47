@@ -2116,3 +2116,30 @@
 
 **next_egg.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,705 bytes, sha256 `a1fbe19eb70b2dd2c9fca0da139fc027615c1cdb80a10242efdfa5dabd8bbb98`
 - ✅ `next_egg` → Art/Sprites/next_egg.png 695×811 RGBA (subject fills 60% of its box)
+
+**road_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 55,565 bytes, sha256 `2e722984507c77cb26c28ce0868aef4ce35d229360b5a5d8e03ed397036c64e7`
+- ✅ `road_bg` → Art/Scenes/road_bg.jpg 1024×1536
+
+**road_greenlight.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 64,055 bytes, sha256 `189439a6f15a9b18b388f14ba0a70e0ce9845dea677261fa7dfa25a7c3d64b74`
+- ✅ `road_greenlight` → Art/Sprites/road_greenlight.png 331×861 RGBA (subject fills 67% of its box)
+
+**road_zebra.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 19,209 bytes, sha256 `726f572c09dcd575e3450552be14d017d7bd3f294d17209912aa0cec56562229`
+- ✅ `road_zebra` → Art/Sprites/road_zebra.png 855×611 RGBA (subject fills 97% of its box)
+
+**road_road.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,652 bytes, sha256 `9b397439dd93445a56cb8b599b49b37bab244295ebceb867b6c6e82483a5f23d`
+- ✅ `road_road` → Art/Sprites/road_road.png 900×385 RGBA (subject fills 76% of its box)
+
+**road_helmet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,402 bytes, sha256 `9fbadfe5f8c880124855c5c7153b993f95f22070823f9bfb6787b464c3f0e04a`
+- ✅ `road_helmet` → Art/Sprites/road_helmet.png 735×627 RGBA (subject fills 52% of its box)
+
+**road_seatbelt.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,694 bytes, sha256 `2c0d9508cfa031d3896bd5837d7fb09f1d7054e1a594a0835dd97d855ce275ec`
+- ✅ `road_seatbelt` → Art/Sprites/road_seatbelt.png 805×651 RGBA (subject fills 34% of its box)
+
+**road_cap.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 41,202 bytes, sha256 `eece44c391f11e127b4a2f5c4266aad350bb95e63bb821677bce2353ab537bc0`
+- ✅ `road_cap` → Art/Sprites/road_cap.png 721×374 RGBA (subject fills 63% of its box)
+
+**road_bright.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,998 bytes, sha256 `7cd826939a1a07ae3dfeea0c1ae5a1d14ef29e81fc8d59895dcc970367b37531`
+- ✅ `road_bright` → Art/Sprites/road_bright.png 707×751 RGBA (subject fills 85% of its box)
+
+**road_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 55,593 bytes, sha256 `96ec786973a644653f202da039e96be7dcd3d96789c11bbbd06a52c962eeba2b`
+- ✅ `road_bg` → Art/Scenes/road_bg.jpg 1024×1536

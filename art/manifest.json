@@ -4188,7 +4188,15 @@
     ]
    ],
    "pendingApproval": [
-    "cover_roadSafetyTown"
+    "cover_roadSafetyTown",
+    "road_bg",
+    "road_greenlight",
+    "road_zebra",
+    "road_road",
+    "road_helmet",
+    "road_seatbelt",
+    "road_cap",
+    "road_bright"
    ]
   },
   "recyclingCentre": {
