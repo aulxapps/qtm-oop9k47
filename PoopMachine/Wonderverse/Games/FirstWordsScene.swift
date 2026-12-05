@@ -143,6 +143,7 @@ final class FirstWordsScene: PlaygroundScene {
     }
 
     private func clearObjects() {
+        if LearningNarration.enabled { LearningNarrator.shared.stop() }
         removeAllActions()
         playground?.cancelAllTouches()
         basketTarget?.clear()
@@ -165,9 +166,22 @@ final class FirstWordsScene: PlaygroundScene {
 
     // MARK: Play
 
-    private func hear(_ o: PlayObject) {
+    /// A deliberate tap teaches the word and its short fact; a basket drop says
+    /// just the word so automatic page advance never needs to wait for a fact.
+    /// The existing developer narration gate preserves the shipped behaviour.
+    private func vocabularyLines(_ word: String, includeFact: Bool) -> [(String, (() -> Void)?)] {
+        var lines: [(String, (() -> Void)?)] = [(word, nil)]
+        if includeFact, let fact = VocabularyFacts.fact(word) { lines.append((fact, nil)) }
+        return lines
+    }
+
+    private func hear(_ o: PlayObject, includeFact: Bool = true) {
         let id = ObjectIdentifier(o)
-        if AlphabetLoop.shouldSpeak(now: t, lastSpoken: lastSpoken[id]) { Phonics.shared.say(o.word); lastSpoken[id] = t }
+        if AlphabetLoop.shouldSpeak(now: t, lastSpoken: lastSpoken[id]) {
+            if LearningNarration.enabled { LearningNarrator.shared.say(vocabularyLines(o.word, includeFact: includeFact)) }
+            else { Phonics.shared.say(o.word) }
+            lastSpoken[id] = t
+        }
         if progress.hear(o.word) { progress.save(); refreshProgress() }
     }
 
@@ -178,7 +192,7 @@ final class FirstWordsScene: PlaygroundScene {
 
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
         guard target === basketTarget, let c = category, !advancing else { return }
-        hear(o)
+        hear(o, includeFact: false)
         Sfx.chime(76 + basketTarget.contents.count * 2)
         Burst.emit(.sparkles, at: basket.position, in: self, count: 8)
         guard WordBook.pageComplete(category: c, page: page, inBasket: basketTarget.contents.map(\.word)) else { return }
@@ -221,7 +235,10 @@ final class FirstWordsScene: PlaygroundScene {
         case "Open this group": open(cursor)
         case "Say the words":
             for o in pageObjects { if progress.hear(o.word) { progress.save() } }
-            Phonics.shared.say(pageObjects.map(\.word).joined(separator: ". "))
+            if LearningNarration.enabled {
+                let lines = pageObjects.flatMap { vocabularyLines($0.word, includeFact: true) }
+                LearningNarrator.shared.say(lines)
+            } else { Phonics.shared.say(pageObjects.map(\.word).joined(separator: ". ")) }
         case "Next page": if !advancing { advance() }
         default: showShelf()
         }

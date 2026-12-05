@@ -94,6 +94,7 @@ final class LearningNarrationTests: XCTestCase {
         XCTAssertEqual(VocabularyFacts.fact("lion"), nil, "words without a reviewed fact are just named")
         XCTAssertEqual(VocabularyFacts.fact("Calf"), "A calf is a baby cow.")
         XCTAssertEqual(VocabularyFacts.byWord.count, 524)
+        XCTAssertNotNil(VocabularyFacts.fact("yo-yo"))   // looked up by the word the First 500 Words card shows
         for f in VocabularyFacts.byWord.values { XCTAssertLessThanOrEqual(f.split(separator: " ").count, 14, f) }
     }
 

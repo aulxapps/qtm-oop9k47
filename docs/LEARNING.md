@@ -43,3 +43,6 @@ One loop at a time (the old one fades out fully before the next fades in), gentl
 
 ## Instrument sounds (developer preview)
 Thirteen short synthetic approximations (owner pack, not real recordings; hashes in `audio/review/oopsy-instrument-preview/`). After an instrument is taught, the child can tap the question to hear the teaching again; the instrument's sound then plays once, after the voice has finished. Never automatic, never over a voice, sound-effects switch respected. No sound for the microphone, which is not an instrument and must never suggest recording.
+
+## First 500 Words facts (5 Dec 2026)
+With developer narration on, a deliberate tap on a First 500 Words card says the word and then its one short fact through the shared narrator; a basket drop says only the word (so the page can move on), "Say the words" reads each word with its fact, and clearing a page stops the narrator. With narration off the scene keeps the old Phonics word. Facts are looked up by the word the card shows (lowercased). `scripts/check_fact_lookup.py` (Codex) parses `WordBook.swift` and fails if any of the 500 shown words has no fact (500/500 now; `yo-yo` was the one miss), and `scripts/check_preflight.py` also fails if the scene stops speaking facts or loses the developer gate. Patch by Codex; not compiled here — native build and VoiceOver checks are still owed.
