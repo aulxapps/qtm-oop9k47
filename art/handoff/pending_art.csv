@@ -64,7 +64,6 @@ missing,obj_robobody.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"
 missing,obj_robohead.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_robolegs.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_robot.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_roller.png,1024×1024 on mint,yes,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_rooster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_rubber_duck.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_seahorse.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -131,7 +130,6 @@ missing,cover_robotWorkshop.png,1024×1024 RGB,no,cover,robotWorkshop,Art/Covers
 missing,cover_spaceStation.png,1024×1024 RGB,no,cover,spaceStation,Art/Covers (jpg),"Cover: a toy rocket flying towards a round space station, the moon behind it. No text.",spaceStation-art.md
 missing,cover_squishyMonsterLand.png,1024×1024 RGB,no,cover,squishyMonsterLand,Art/Covers (jpg),"Cover: three squishy monsters squashed together in a hug, one wearing a tiny hat. No text.",squishyMonsterLand-art.md
 missing,cover_toyWorkshop.png,1024×1024 RGB,no,cover,toyWorkshop,Art/Covers (jpg),"Cover: a cosy toymaker's bench with a half-painted toy car, a teddy and curls of wood shavings. No text.",toyWorkshop-art.md
-missing,cover_ultimatePoopMachine.png,1024×1024 RGB,no,cover,ultimatePoopMachine,Art/Covers (jpg),Cover: the Poop Machine mid-rumble with an apple dropping into its funnel and the original Plop waving from the chute. No text.,ultimatePoopMachine-art.md
 missing,cover_whatHappensNext.png,1024×1024 RGB,no,cover,whatHappensNext,Art/Covers (jpg),"Cover: two picture cards side by side with a gold arrow-free path of dots between them: an egg, then a chick. No text.",whatHappensNext-art.md
 missing,cover_wildlifeDiscovery.png,1024×1024 RGB,no,cover,wildlifeDiscovery,Art/Covers (jpg),"Cover: a koala in a gum tree, a kangaroo with a joey and a kookaburra on a branch. No text.",wildlifeDiscovery-art.md
 missing,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
@@ -176,12 +174,6 @@ missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Spri
 missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
 missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
 missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,machine_classic.png,1024×1024 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,"The Poop Machine: a silly friendly contraption, front view, with a funnel on top, a round window tummy, a crank on the side and a chute at the bottom. Turquoise, cream and gold.",ultimatePoopMachine-art.md
-missing,machine_crank.png,512×512 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,Button picture: a crank handle with a turning arrow-free swirl.,ultimatePoopMachine-art.md
-missing,machine_flush.png,512×512 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,Button picture: a round flush button with a water swirl.,ultimatePoopMachine-art.md
-missing,machine_plop.png,512×512 on mint,"PLOP: reuse the approved Plop, never redraw",sprite,ultimatePoopMachine,Art/Sprites,"Button picture: the original homepage Plop, smiling (reuse the approved Plop artwork).",ultimatePoopMachine-art.md
-missing,machine_rainbow.png,1024×1024 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,The same machine painted in rainbow bands with star stickers.,ultimatePoopMachine-art.md
-missing,machine_turbo.png,1024×1024 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,"The same machine with extra pipes, a pressure dial without numbers and a wobbly spring on top.",ultimatePoopMachine-art.md
 missing,monster_bg.png,1024×1536 RGB,no,background,squishyMonsterLand,Art/Scenes (jpg),"A candy-coloured monster meadow: jelly hills and a bubble-gum sky in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",squishyMonsterLand-art.md
 missing,monster_feather.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a tickling feather.,squishyMonsterLand-art.md
 missing,monster_hug.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: two arms hugging a heart.,squishyMonsterLand-art.md
@@ -477,6 +469,7 @@ missing,obj_rice_ball.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objec
 missing,obj_river.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rocket.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_rockmelon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+missing,obj_roller.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_roof.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 missing,obj_rope.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 missing,obj_rose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -797,6 +790,7 @@ candidate,cover_snowWonderland.png,1024×1024 RGB,no,cover,snowWonderland,Art/Co
 candidate,cover_surpriseEggKingdom.png,1024×1024 RGB,no,cover,surpriseEggKingdom,Art/Covers (jpg),"Cover: a giant golden egg with a crack and a tiny crown on top, sparkles peeking out. No text.",surpriseEggKingdom-art.md
 candidate,cover_themePark.png,1024×1024 RGB,no,cover,themePark,Art/Covers (jpg),"Cover: a toy carousel with a teddy and a bunny riding, balloons, bunting. No text.",themePark-art.md
 candidate,cover_trainJourney.png,1024×1024 RGB,no,cover,trainJourney,Art/Covers (jpg),"Cover: a toy engine and a coach on a track, a blank station sign, far-off mountains. No text.",trainJourney-art.md
+candidate,cover_ultimatePoopMachine.png,1024×1024 RGB,no,cover,ultimatePoopMachine,Art/Covers (jpg),Cover: the Poop Machine mid-rumble with an apple dropping into its funnel and the original Plop waving from the chute. No text.,ultimatePoopMachine-art.md
 candidate,cover_weatherScientist.png,1024×1024 RGB,no,cover,weatherScientist,Art/Covers (jpg),"Cover: a child-sized weather station: a sun peeking from behind a cloud, an umbrella and a kite. No text.",weatherScientist-art.md
 candidate,cover_wonderMachine.png,1024×1024 RGB,no,cover,wonderMachine,Art/Covers (jpg),"Cover: a marble run: hopper, two ramps, paddle wheel, gear, bell, bucket, marbles. No text.",wonderMachine-art.md
 candidate,cover_writingGarden.png,1024×1024 RGB,no,cover,writingGarden,Art/Covers (jpg),"Cover: a traced wavy line with flowers growing along it, a toy pencil, a butterfly. No letters.",writingGarden-art.md
@@ -867,6 +861,12 @@ candidate,habits_munch.png,512×512 on mint,no,sprite,healthyHabits,Art/Sprites,
 candidate,island_bg.png,1024×1536 RGB,no,background,numberIsland,Art/Scenes (jpg),"Sky, a far-off islet, one calm sea. The scene adds its own island and boat.",numberIsland-art.md
 candidate,kingdom_bg.png,1024×1536 RGB,no,background,animalKingdom,Art/Scenes (jpg),"Sky, a plain meadow on the left for the bushes and animals, a plain cliff on the right for the game's waterfall.",animalKingdom-art.md
 candidate,machine_bg.png,1024×1536 RGB,no,background,wonderMachine ultimatePoopMachine,Art/Scenes (jpg),"A bright silly laboratory: pastel pipes and bubbling jars in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",ultimatePoopMachine-art.md
+candidate,machine_classic.png,1024×1024 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,"The Poop Machine: a silly friendly contraption, front view, with a funnel on top, a round window tummy, a crank on the side and a chute at the bottom. Turquoise, cream and gold.",ultimatePoopMachine-art.md
+candidate,machine_crank.png,512×512 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,Button picture: a crank handle with a turning arrow-free swirl.,ultimatePoopMachine-art.md
+candidate,machine_flush.png,512×512 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,Button picture: a round flush button with a water swirl.,ultimatePoopMachine-art.md
+candidate,machine_plop.png,512×512 on mint,"PLOP: reuse the approved Plop, never redraw",sprite,ultimatePoopMachine,Art/Sprites,"Button picture: the original homepage Plop, smiling (reuse the approved Plop artwork).",ultimatePoopMachine-art.md
+candidate,machine_rainbow.png,1024×1024 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,The same machine painted in rainbow bands with star stickers.,ultimatePoopMachine-art.md
+candidate,machine_turbo.png,1024×1024 on mint,no,sprite,ultimatePoopMachine,Art/Sprites,"The same machine with extra pipes, a pressure dial without numbers and a wobbly spring on top.",ultimatePoopMachine-art.md
 candidate,market_basket.png,1024×614 on mint,no,sprite,littleSupermarket,Art/Sprites,"Shopping basket, front view, wide and low, open top, turquoise with a cream handle folded down. Things are dropped onto it and shown inside.",littleSupermarket-art.md
 candidate,market_bg.png,1024×1536 RGB,no,background,littleSupermarket,Art/Scenes (jpg),"Toy supermarket: soft shelves running across the middle third (rows 450–1000) that are **empty and plain** (the things are placed on them), cream wall above, mint-and-cream floor below (floor line near row 1150). No products, signs or text painted in.",littleSupermarket-art.md
 candidate,market_till.png,512×512 on mint,no,sprite,littleSupermarket,Art/Sprites,"A friendly toy cash register (rounded, lavender, one big golden button). Shown small inside a round white button, so bold and simple.",littleSupermarket-art.md

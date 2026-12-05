@@ -1549,3 +1549,42 @@
 
 **cover_animalFashionStudio.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,443,845 bytes, sha256 `f4f06e3461f6faec0372c48f79c8c530a105a0f6383ee6862f85b7a7d79295c0`
 - ✅ `cover_animalFashionStudio` → Art/Covers/cover_animalFashionStudio.jpg 1024×1024
+
+**cover_ultimatePoopMachine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 215,700 bytes, sha256 `b0cc2beec37bc84742d41e9e264851079d53d5e8e39c64a37bb993478144e231`
+- ✅ `cover_ultimatePoopMachine` → Art/Covers/cover_ultimatePoopMachine.jpg 1024×1024
+
+**machine_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 29,493 bytes, sha256 `74137304ec70f6a77c6275f178ed54e59a605f738587a1112374a658dbee24f5`
+- ✅ `machine_bg` → Art/Scenes/machine_bg.jpg 1024×1536
+
+**machine_classic.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 97,653 bytes, sha256 `3301beb7417a3cae560216158c64f812372486d9ccfa58cbd01ae1b0ceb374ff`
+- ✅ `machine_classic` → Art/Sprites/machine_classic.png 701×820 RGBA (subject fills 63% of its box)
+
+**machine_crank.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 83,060 bytes, sha256 `b6d055ad0099ec09443563134492c26550c4192343c1c3159d8791d38d248860`
+- ✅ `machine_crank` → Art/Sprites/machine_crank.png 577×625 RGBA (subject fills 39% of its box)
+
+**machine_flush.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 100,520 bytes, sha256 `e482b16c00353dc47a39941fc5931b16954d4cfd4a5bd28f1adbedfa36696abc`
+- ✅ `machine_flush` → Art/Sprites/machine_flush.png 771×771 RGBA (subject fills 76% of its box)
+
+**machine_plop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 355,573 bytes, sha256 `dd0d083ee8088e3d3741cc7adb10cec24a6c3519d3ff233b61bcdda85f271e8c`
+- ✅ `machine_plop` → Art/Sprites/machine_plop.png 861×634 RGBA (subject fills 60% of its box)
+
+**machine_rainbow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 98,533 bytes, sha256 `fbd8f34a00b29cfd4e43beae10c2e43a6b4505b25b88746bb525f057cd62de30`
+- ✅ `machine_rainbow` → Art/Sprites/machine_rainbow.png 701×820 RGBA (subject fills 63% of its box)
+
+**machine_turbo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 125,112 bytes, sha256 `e2d31965f56185f166400184e9fe61dcc4f02ae65a3310f2d8221268fd7eeddc`
+- ✅ `machine_turbo` → Art/Sprites/machine_turbo.png 832×900 RGBA (subject fills 51% of its box)
+
+**machine_turbo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,109 bytes, sha256 `1500bfffda6581aaca7a63ea10fdde21723e81d40dd73beac05e461cea3a9d4b`
+- ✅ `machine_turbo` → Art/Sprites/machine_turbo.png 855×879 RGBA (subject fills 53% of its box)
+
+**machine_crank.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,688 bytes, sha256 `93fb3bae91af1e762f527494fe064851aa6de50305d63ddc32098f8798991f91`
+- ✅ `machine_crank` → Art/Sprites/machine_crank.png 519×595 RGBA (subject fills 58% of its box)
+
+**cover_ultimatePoopMachine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 215,700 bytes, sha256 `b0cc2beec37bc84742d41e9e264851079d53d5e8e39c64a37bb993478144e231`
+- ✅ `cover_ultimatePoopMachine` → Art/Covers/cover_ultimatePoopMachine.jpg 1024×1024
+
+**machine_crank.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 104,460 bytes, sha256 `b7cde50157a61809a12cd6321c210d6859bbf4c1867003917e51f169c8be4819`
+- ✅ `machine_crank` → Art/Sprites/machine_crank.png 731×731 RGBA (subject fills 76% of its box)
+
+**cover_ultimatePoopMachine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 215,700 bytes, sha256 `b0cc2beec37bc84742d41e9e264851079d53d5e8e39c64a37bb993478144e231`
+- ✅ `cover_ultimatePoopMachine` → Art/Covers/cover_ultimatePoopMachine.jpg 1024×1024

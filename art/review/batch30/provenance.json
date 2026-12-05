@@ -1,0 +1,63 @@
+{
+ "batch": "batch30",
+ "script": "scripts/compose_art_batch30.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_ultimatePoopMachine": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "b0cc2beec37bc84742d41e9e264851079d53d5e8e39c64a37bb993478144e231",
+   "bundled": "PoopMachine/Art/Covers/cover_ultimatePoopMachine.jpg",
+   "bundled_sha256": "3ef507f8579a2d4c3d686313996372749b11311c423277daf9c1313c01aeeb68",
+   "bundled_bytes": 56384,
+   "made_from": "drawn entirely in the script (the machine, the approved obj_apple dropping in, the approved homepage Plop at the chute, scaled only)"
+  },
+  "machine_classic": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "3301beb7417a3cae560216158c64f812372486d9ccfa58cbd01ae1b0ceb374ff",
+   "bundled": "PoopMachine/Art/Sprites/machine_classic.png",
+   "bundled_sha256": "62798c6a46976bddf667900618b32129719b53a68ad7e4f19bcd38ac50d46f31",
+   "bundled_bytes": 105102,
+   "made_from": "drawn entirely in the script"
+  },
+  "machine_turbo": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "1500bfffda6581aaca7a63ea10fdde21723e81d40dd73beac05e461cea3a9d4b",
+   "bundled": "PoopMachine/Art/Sprites/machine_turbo.png",
+   "bundled_sha256": "9c24775b81f94db40c6bdef446475d7820b6946fcc1f8adf1d08e4886279e535",
+   "bundled_bytes": 137409,
+   "made_from": "drawn entirely in the script"
+  },
+  "machine_rainbow": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "fbd8f34a00b29cfd4e43beae10c2e43a6b4505b25b88746bb525f057cd62de30",
+   "bundled": "PoopMachine/Art/Sprites/machine_rainbow.png",
+   "bundled_sha256": "d32fa1451b733b374770e0a789ada2d9831c0d89133ff6042977bc9a1e13521e",
+   "bundled_bytes": 104776,
+   "made_from": "drawn entirely in the script"
+  },
+  "machine_crank": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "b7cde50157a61809a12cd6321c210d6859bbf4c1867003917e51f169c8be4819",
+   "bundled": "PoopMachine/Art/Sprites/machine_crank.png",
+   "bundled_sha256": "cd2272168d7a0dd82ac540097c6ed2024b6127dbfd55c67c6d41a0e760f3cb69",
+   "bundled_bytes": 108304,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "machine_flush": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "e482b16c00353dc47a39941fc5931b16954d4cfd4a5bd28f1adbedfa36696abc",
+   "bundled": "PoopMachine/Art/Sprites/machine_flush.png",
+   "bundled_sha256": "90814cbdcbee2391add9a7240f82c5f3b2a70a121659d9b3cba5c100a65b089d",
+   "bundled_bytes": 106394,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "machine_plop": {
+   "game": "ultimatePoopMachine",
+   "source_sha256": "dd0d083ee8088e3d3741cc7adb10cec24a6c3519d3ff233b61bcdda85f271e8c",
+   "bundled": "PoopMachine/Art/Sprites/machine_plop.png",
+   "bundled_sha256": "ca6295a254190c6292d38e5956019520a8f3395b8380372b4b2a319f933e65d8",
+   "bundled_bytes": 402581,
+   "made_from": "the approved homepage Plop (PoopMachine/Art/Home/home_poop.png), scaled only, placed on mint; not redrawn (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  }
+ }
+}

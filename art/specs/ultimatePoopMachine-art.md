@@ -1,6 +1,6 @@
 # Art for Ultimate Poop Machine (`ultimatePoopMachine`)
 
-Status: gameplay built, developer-only. 1 of 15 files present (`obj_apple`, approved).  Stand-ins are shown under the developer switch only. Style, palette and the mint cut-out
+Status: gameplay built, developer-only. Every file present: obj_apple approved, the rest candidates awaiting owner approval (batch 30 reuses the approved homepage Plop for machine_plop and the cover, unchanged).  Stand-ins are shown under the developer switch only. Style, palette and the mint cut-out
 rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 
 | File | Size | What it is |

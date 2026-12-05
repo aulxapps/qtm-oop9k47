@@ -5547,7 +5547,14 @@
     "obj_soap",
     "obj_carrot",
     "obj_corn",
-    "obj_cheese"
+    "obj_cheese",
+    "cover_ultimatePoopMachine",
+    "machine_classic",
+    "machine_turbo",
+    "machine_rainbow",
+    "machine_crank",
+    "machine_flush",
+    "machine_plop"
    ]
   },
   "miniatureAirport": {
