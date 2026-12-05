@@ -445,7 +445,9 @@
     "obj_grapes",
     "obj_honey",
     "obj_orange",
-    "obj_tomato"
+    "obj_tomato",
+    "obj_fish",
+    "obj_octopus"
    ]
   },
   "numberIsland": {
@@ -936,7 +938,11 @@
     "ocean_bg",
     "obj_treasure_chest",
     "obj_treasure_chest_open",
-    "obj_fish_food"
+    "obj_fish_food",
+    "obj_fish",
+    "obj_crab",
+    "obj_dolphin",
+    "obj_octopus"
    ]
   },
   "trainJourney": {
@@ -3077,7 +3083,11 @@
     "obj_honey",
     "obj_hat",
     "obj_scarf",
-    "obj_lantern"
+    "obj_lantern",
+    "obj_fish",
+    "obj_crab",
+    "obj_dolphin",
+    "obj_octopus"
    ]
   },
   "livingStorybooks": {
@@ -5180,7 +5190,8 @@
     "bubbles_pop",
     "obj_water",
     "obj_wand",
-    "obj_star"
+    "obj_star",
+    "obj_fish"
    ]
   },
   "squishyMonsterLand": {
@@ -5409,7 +5420,10 @@
     "eggs_striped",
     "eggs_knock",
     "eggs_crack",
-    "obj_blanket"
+    "obj_blanket",
+    "eggs_toy0",
+    "eggs_toy1",
+    "eggs_toy2"
    ]
   },
   "ultimatePoopMachine": {

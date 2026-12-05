@@ -9,8 +9,11 @@ mp = os.path.join(ROOT, 'art/manifest.json'); m = json.load(open(mp)); prov = {}
 for n, (g, made) in FILES.items():
     bundled = next((os.path.relpath(os.path.join(d, f), ROOT) for d, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine/Art')) for f in fs if os.path.splitext(f)[0] == n), None)
     assert bundled, f'{n} is not bundled: run art/tools/process_incoming.py on it first'
-    pend = m['games'][g].setdefault('pendingApproval', [])
-    if n not in pend: pend.append(n)
+    # a candidate is pending under EVERY game that shows it, not only the intake game, so no game can show it unapproved
+    for gg, v in m['games'].items():
+        if gg == g or any(a[0] == n for a in v['assets']):
+            pend = v.setdefault('pendingApproval', [])
+            if n not in pend: pend.append(n)
     prov[n] = dict(game=g, source_sha256=sha(os.path.join(B, n + '.png')), bundled=bundled, bundled_sha256=sha(os.path.join(ROOT, bundled)), bundled_bytes=os.path.getsize(os.path.join(ROOT, bundled)), made_from=made)
 open(mp, 'w').write(json.dumps(m, indent=1, ensure_ascii=False) + '\n')
 json.dump(dict(batch=batch, script=f'scripts/compose_art_{batch}.py', status='candidate, not owner-approved', files=prov), open(os.path.join(B, 'provenance.json'), 'w'), indent=1)

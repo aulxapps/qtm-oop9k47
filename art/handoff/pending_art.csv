@@ -8,9 +8,6 @@ missing,dragon_shy.png,"1024×1536 on mint (one shared canvas, scale and foot li
 missing,dragon_sleepy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,The nap (shown under soft lavender light),myLittleDragon-art.md
 missing,dragon_surprised.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Each bite of food,myLittleDragon-art.md
 missing,dragon_wave.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Waking up for a new day,myLittleDragon-art.md
-missing,eggs_toy0.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a duckling wearing a tiny crown, arms up.",surpriseEggKingdom-art.md
-missing,eggs_toy1.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a little wind-up robot, arms up.",surpriseEggKingdom-art.md
-missing,eggs_toy2.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a baby unicorn, sitting, smiling.",surpriseEggKingdom-art.md
 missing,farm_cow.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,"A friendly cow standing beside a small barn door, side view.",happyFarm-art.md
 missing,farm_hand.png,512×512 on mint,yes,sprite,happyFarm,Art/Sprites,Button picture: an open child's hand.,happyFarm-art.md
 missing,farm_hens.png,1024×1024 on mint,yes,sprite,happyFarm,Art/Sprites,Two hens in front of a little hen house with nest boxes.,happyFarm-art.md
@@ -37,16 +34,13 @@ missing,obj_calf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_caterpillar.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_chick.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_cockatoo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 missing,obj_deer.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_dog.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_dolphin.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 missing,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 missing,obj_goat.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
@@ -66,7 +60,6 @@ missing,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,
 missing,obj_lion.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words puppetTheatre,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 missing,obj_lobster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_mouse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
-missing,obj_octopus.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 missing,obj_otter.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 missing,obj_owl.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 missing,obj_parrot.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
@@ -780,6 +773,9 @@ missing,workshop_cloth.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,
 missing,workshop_music.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: three music notes.,robotWorkshop-art.md
 missing,workshop_screwdriver.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a toy screwdriver on a screw.,robotWorkshop-art.md
 candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Button picture: an open child's hand.,magicalBeach-art.md
+candidate,eggs_toy0.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a duckling wearing a tiny crown, arms up.",surpriseEggKingdom-art.md
+candidate,eggs_toy1.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a little wind-up robot, arms up.",surpriseEggKingdom-art.md
+candidate,eggs_toy2.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a baby unicorn, sitting, smiling.",surpriseEggKingdom-art.md
 candidate,habits_plate.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A child's plate and cup on a placemat, **empty**.",healthyHabits-art.md
 candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprites,"A big friendly smile showing clean rounded teeth (a mouth only, no face needed).",healthyHabits-art.md
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
@@ -791,7 +787,10 @@ candidate,obj_camel.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWor
 candidate,obj_carriage.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_cat.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_cow.png,1024×1024 on mint,yes,sprite,alphabetVillage trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
+candidate,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
+candidate,obj_dolphin.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_duck.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words oceanLab themePark miniatureAirport interactiveDollhouse magicalBeach musicalWaterPark,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_fish_food.png,1024×1024 on mint,yes,sprite,oceanParadise,Art/Objects,"A shaker tub with coloured flakes on its label, no words.",oceanParadise-art.md
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_giraffe.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
@@ -801,6 +800,7 @@ candidate,obj_koala.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsla
 candidate,obj_letter_block.png,1024×1024 on mint,yes,sprite,phonicsExpress,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_locomotive.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_monkey.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_octopus.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_panda.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_penguin.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_pig.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland trainJourney first500Words,Art/Objects,Characters.,numberIsland-art.md

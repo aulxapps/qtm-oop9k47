@@ -19,5 +19,12 @@
  "obj_baby_triceratops": "dinoNursery",
  "obj_frog": "numberIsland",
  "obj_cat": "numberIsland",
- "obj_koala": "numberIsland"
+ "obj_koala": "numberIsland",
+ "obj_fish": "oceanParadise",
+ "obj_crab": "oceanParadise",
+ "obj_dolphin": "oceanParadise",
+ "obj_octopus": "oceanParadise",
+ "eggs_toy0": "surpriseEggKingdom",
+ "eggs_toy1": "surpriseEggKingdom",
+ "eggs_toy2": "surpriseEggKingdom"
 }

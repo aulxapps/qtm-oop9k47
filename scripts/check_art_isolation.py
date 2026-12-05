@@ -48,6 +48,9 @@ for n in cands:
     shared[n] = sorted(users)
     for gid in users: check(re.search(rf'id: "{gid}".*inDevelopment: true', cat) is not None, f'{n} would show in {gid}, which is not developer-only')
 check(cat.count('inDevelopment: true') == len(re.findall(r'kind: \.premium\(', cat)), 'every premium game must be developer-only while any candidate art is bundled')
+_mm = json.load(open(R('art/manifest.json')))['games']; _pend = {n for v in _mm.values() for n in v.get('pendingApproval', [])}
+_gap = sorted({(a[0], g) for g, v in _mm.items() for a in v['assets'] if a[0] in _pend and a[0] not in v.get('pendingApproval', [])})
+check(not _gap, f'a pending candidate is shown by a game that does not list it as pending: {_gap[:5]}')
 print(f'Art isolation: {len(cands)} candidate files in {len(glob.glob(R("art/review/*/provenance.json")))} batches; original games and Home ask for pictures only as {prefixes or "nothing"} '
       f'and no candidate has such a name; none is named in original code; none sits in the Home or character folders; {len(base)} approved files unchanged (byte-for-byte); '
       f'shared picture names and the developer-only games that would show them: ' + '; '.join(f'{n} → {", ".join(u) or "no game yet"}' for n, u in shared.items()))

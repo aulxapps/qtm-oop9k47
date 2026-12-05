@@ -1255,3 +1255,24 @@
 
 - ℹ️ **Artwork batch 22** (2026-12-05): five pictures of `myLittleDragon` (`cover_myLittleDragon`, `dragon_bg`, `dragon_box`, `dragon_moon`, `obj_block`) and twelve of `littleSupermarket` (`cover_littleSupermarket`, `market_bg`, `market_basket`, `market_till`, `obj_orange`, `obj_grapes`, `obj_bread`, `obj_milk`, `obj_honey`, `obj_tomato`, `obj_corn`, `obj_cheese`) were **drawn locally** by `scripts/compose_art_batch22.py` (the covers also place the approved `obj_apple` and the approved Panda pose `panda_wave`, read only); where a name appears more than once above, the last entry is the bundled one. `market_bg` was redrawn with a deeper wall after failing the unchanged white-card check. Pending approval, developer-only. Not drawn: the six `dragon_*` poses (the game's character).
 - ℹ️ **Artwork batch 23** (2026-12-05): twelve pictures of `snowWonderland` (`cover_snowWonderland`, `snow_bg`, `snow_snowman`, `snow_sledge`, `snow_igloo`, `snow_snowball`, `snow_cloud`, `snow_push`, `snow_block`, `obj_hat`, `obj_scarf`, `obj_lantern`) were **drawn locally** by `scripts/compose_art_batch23.py`. Pending approval, developer-only.
+
+**obj_fish.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 803,130 bytes, sha256 `84e7caccc59d4a828926002a728d9526471a4f3ffd6ad682837f64950ee4cb4c`
+- ✅ `obj_fish` → Art/Objects/obj_fish.png 873×774 RGBA (subject fills 65% of its box)
+
+**obj_crab.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 983,907 bytes, sha256 `612dbb05bb7b89e4e40d3f4683fae5e0186189d6b2286b2eaa7e2c98f6e05791`
+- ✅ `obj_crab` → Art/Objects/obj_crab.png 900×767 RGBA (subject fills 72% of its box)
+
+**obj_dolphin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 597,576 bytes, sha256 `0da17bc780e54d22ceb11810f93c23f49085892c45d1aa7873e4c31ee104a426`
+- ✅ `obj_dolphin` → Art/Objects/obj_dolphin.png 822×628 RGBA (subject fills 60% of its box)
+
+**obj_octopus.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 710,821 bytes, sha256 `361e56cbcfdb04f9f8ebec5ca1309207767225e457ce027d3c233b93f46ccdcc`
+- ✅ `obj_octopus` → Art/Objects/obj_octopus.png 850×679 RGBA (subject fills 67% of its box)
+
+**eggs_toy0.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 473,911 bytes, sha256 `57035df78e8e9aec071387f86d67b31364554943f384110011875ab08e855e0e`
+- ✅ `eggs_toy0` → Art/Sprites/eggs_toy0.png 620×790 RGBA (subject fills 61% of its box)
+
+**eggs_toy1.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 549,575 bytes, sha256 `d2f49bfe442c20244dff963df123b08c299f2b2e3e0b9eed07b0efb55abd538e`
+- ✅ `eggs_toy1` → Art/Sprites/eggs_toy1.png 576×800 RGBA (subject fills 62% of its box)
+
+**eggs_toy2.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 553,033 bytes, sha256 `2dc585002a0aa088d9be7eeaca6aa7ba8ed9a7869b6dc8419d46447ce14b9dbc`
+- ✅ `eggs_toy2` → Art/Sprites/eggs_toy2.png 661×774 RGBA (subject fills 64% of its box)
