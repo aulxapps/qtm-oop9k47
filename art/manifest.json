@@ -3475,7 +3475,44 @@
     "obj_table",
     "obj_television",
     "obj_window",
-    "obj_sprinkles"
+    "obj_sprinkles",
+    "obj_apron",
+    "obj_bathers",
+    "obj_beanie",
+    "obj_dress",
+    "obj_gloves",
+    "obj_gumboots",
+    "obj_jacket",
+    "obj_jumper",
+    "obj_mask",
+    "obj_nappy",
+    "obj_party_hat",
+    "obj_pyjamas",
+    "obj_raincoat",
+    "obj_sandals",
+    "obj_shirt",
+    "obj_shoes",
+    "obj_shorts",
+    "obj_skirt",
+    "obj_socks",
+    "obj_thongs",
+    "obj_back",
+    "obj_bed",
+    "obj_beetroot",
+    "obj_couch",
+    "obj_doll",
+    "obj_eyes",
+    "obj_hair",
+    "obj_hand",
+    "obj_passionfruit",
+    "obj_roof",
+    "obj_screwdriver",
+    "obj_shoulders",
+    "obj_teeth",
+    "obj_toes",
+    "obj_tongue",
+    "obj_tummy",
+    "obj_whiskers"
    ]
   },
   "livingStorybooks": {
@@ -4190,7 +4227,8 @@
     "feelings_jackbox",
     "feelings_lost",
     "feelings_rainpicnic",
-    "feelings_yawn"
+    "feelings_yawn",
+    "feelings_balloon"
    ]
   },
   "animalDoctor": {
@@ -5081,7 +5119,8 @@
     "opposites_empty",
     "opposites_full",
     "opposites_long",
-    "opposites_short"
+    "opposites_short",
+    "opposites_fast"
    ]
   },
   "aroundTheWorld": {
@@ -5476,7 +5515,8 @@
     "obj_brick",
     "obj_plank",
     "obj_rope",
-    "obj_window"
+    "obj_window",
+    "obj_roof"
    ]
   },
   "themePark": {

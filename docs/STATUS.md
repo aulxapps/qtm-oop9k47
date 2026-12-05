@@ -7,6 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this commit) | Intake 42 Codex corrections + clothes (39 accepted incl. 20 clothes, toes, back, eyes, hair, hand, teeth, tongue, tummy, whiskers, balloon, fast, doll, beetroot, passionfruit, roof, screwdriver, bed, couch; fingers duplicate of hand, night light glow overlap 94%, scooter fill 32% refused) | Ice Cream Factory, Kinetic Sand, Construction props |
 | bf640de | batch50: all 12 Little Bakery props drawn (bowl/batter pair from one base, turquoise oven, spoon, 4 plain treats, flour, icing rosette, sugar, sprinkles) | Ice Cream Factory props, then Kinetic Sand, Construction |
 | ba07727 | Codex fact-lookup check integrated (500/500 after yo-yo key fix, red-green); First 500 Words now speaks word + fact on tap and Say the words (developer-gated, word only on drop, stops on page clear); scene guard red-green; 36 helper tests | Game props batch50: Little Bakery, then Ice Cream, Kinetic Sand, Construction |
 | 07cb3e0 | Intake 20 procedural household pictures (17 accepted; bed, couch and night light refused on meaning); fact-lookup source files sent to Codex | Game props batch50: Little Bakery, then Ice Cream, Kinetic Sand, Construction |

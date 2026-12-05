@@ -123,3 +123,10 @@ Near-black is mostly the dark brown hair and eyes on these children: a warm mid-
 | `obj_bed` | not taken in on meaning: a front-on box with a blanket reads as a framed picture. Show a side-on bed with legs, a pillow and a turned-down blanket |
 | `obj_couch` | not taken in on meaning: reads as a one-seat armchair (the fact says it fits more than one person). Make it at least twice as wide with two or three seat cushions |
 | `obj_night_light` | not taken in on meaning: a yellow blob on a base does not read as a light. Use a small plug-in moon or star lamp with a soft glow ring |
+
+## Round of 5 Dec 2026, 18:14: 22 corrections + 20 clothes, 39 accepted
+| file | reason |
+|---|---|
+| `obj_fingers` | not taken in on meaning: an open hand, nearly the same picture as the accepted `obj_hand`. Show fingers on their own idea, e.g. a hand counting with three fingers up, or five fingertips wiggling in a close-up |
+| `obj_night_light` | cut-out overlap 94% (needs 95%): the soft glow halo fades into the mint and is lost in the cut. Make the glow a solid pale-gold ring touching the lamp, no soft fade |
+| `obj_scooter` | cut-out keeps only 32% of its box (needs 50% for supplied characters): the tall thin stem and deck leave the box mostly empty. Thicken the stem, deck and handlebar to about twice the width and shorten the stem a little; it now reads correctly as a kick scooter |
