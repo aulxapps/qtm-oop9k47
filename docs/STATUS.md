@@ -7,7 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
-| (this commit) | batch50: all 12 Little Bakery props drawn (bowl/batter pair from one base, turquoise oven, spoon, 4 plain treats, flour, icing rosette, sugar, sprinkles) | Ice Cream Factory props, then Kinetic Sand, Construction |
+| bf640de | batch50: all 12 Little Bakery props drawn (bowl/batter pair from one base, turquoise oven, spoon, 4 plain treats, flour, icing rosette, sugar, sprinkles) | Ice Cream Factory props, then Kinetic Sand, Construction |
 | ba07727 | Codex fact-lookup check integrated (500/500 after yo-yo key fix, red-green); First 500 Words now speaks word + fact on tap and Say the words (developer-gated, word only on drop, stops on page clear); scene guard red-green; 36 helper tests | Game props batch50: Little Bakery, then Ice Cream, Kinetic Sand, Construction |
 | 07cb3e0 | Intake 20 procedural household pictures (17 accepted; bed, couch and night light refused on meaning); fact-lookup source files sent to Codex | Game props batch50: Little Bakery, then Ice Cream, Kinetic Sand, Construction |
 | 1c5df06 | Facts packs 10+11 merged: 237 new IDs (524 total; 9 trimmed/normalised), all 500 First 500 Words now have a teaching fact (new check, red-green proven); Codex fact-pack validator integrated, validates bundled JSON (26 helper tests) | Game props: Little Bakery, Kinetic Sand, Construction, Ice Cream; clothes and household |
