@@ -1750,3 +1750,42 @@
 
 **farm_field.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,264 bytes, sha256 `a8c4670145f2c95e666316421200cd9750621203cb9e744f4461faecfd71412e`
 - ✅ `farm_field` → Art/Sprites/farm_field.png 855×721 RGBA (subject fills 90% of its box)
+
+**puppet_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 60,340 bytes, sha256 `12d033b5b6cbd2d9f90a754a254c89bd1bdb9851f09fcce664196d458dcc6f79`
+- ✅ `puppet_bg` → Art/Scenes/puppet_bg.jpg 1024×1536
+
+**puppet_stage.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,853 bytes, sha256 `a301d7304f2804fb63d665871cb3b9b6ce6da57d4fbc0e0301a6607d90f073dc`
+- ✅ `puppet_stage` → Art/Sprites/puppet_stage.png 855×821 RGBA (subject fills 97% of its box)
+
+**puppet_woods.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 107,444 bytes, sha256 `83f7148e2cda5b2b19163dd043a140fa0c655b7420a28d9d4b00777872afae8a`
+- ✅ `puppet_woods` → Art/Sprites/puppet_woods.png 855×821 RGBA (subject fills 94% of its box)
+
+**puppet_night.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 80,713 bytes, sha256 `af50e531f74111c49fffae5fcfac8974f48cf9523570b756935f1795fead563a`
+- ✅ `puppet_night` → Art/Sprites/puppet_night.png 855×821 RGBA (subject fills 97% of its box)
+
+**puppet_curtain.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 41,758 bytes, sha256 `5b5f9454f346e7b59570ce67db2e42bd8eb0f4098b2302dde6e0f47d145a7927`
+- ✅ `puppet_curtain` → Art/Sprites/puppet_curtain.png 810×741 RGBA (subject fills 48% of its box)
+
+**puppet_dance.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 85,221 bytes, sha256 `6c889093d13d333d584cc30c7e416dfd544961ee3faeac6222e026e92412a674`
+- ✅ `puppet_dance` → Art/Sprites/puppet_dance.png 900×338 RGBA (subject fills 45% of its box)
+
+**puppet_clap.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 159,781 bytes, sha256 `cf15771c4cb337328d1237042833ae51a8c4ea0ccd3ae1e9f5db0b8321ba948a`
+- ✅ `puppet_clap` → Art/Sprites/puppet_clap.png 773×803 RGBA (subject fills 53% of its box)
+
+**puppet_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,245 bytes, sha256 `33279a9aad3a5b66453c8acedbb1f7141377c438e8034a6e6394851e288d7b7c`
+- ✅ `puppet_music` → Art/Sprites/puppet_music.png 816×518 RGBA (subject fills 33% of its box)
+
+**puppet_lamp.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 54,785 bytes, sha256 `cdba0de6969b0334a8dd910cfb1ac5d36fafd84bdc5f877dd0a48f5935ae3750`
+- ✅ `puppet_lamp` → Art/Sprites/puppet_lamp.png 720×681 RGBA (subject fills 44% of its box)
+
+**puppet_curtain.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 41,881 bytes, sha256 `f794f75579dfc0e3c6320ad67bbc26bedac09870c94bac735c992d752a3aec1a`
+- ✅ `puppet_curtain` → Art/Sprites/puppet_curtain.png 810×741 RGBA (subject fills 49% of its box)
+
+**puppet_dance.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,498 bytes, sha256 `7c017fd8e153267a50c6dea514534b46c10db473ac75979bfc25dd8a70f67db3`
+- ✅ `puppet_dance` → Art/Sprites/puppet_dance.png 895×338 RGBA (subject fills 51% of its box)
+
+**puppet_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,323 bytes, sha256 `55965d88748445f7f0c2309ae4c6c6bb70ec462ecd51ab7252f3827c62cc240f`
+- ✅ `puppet_music` → Art/Sprites/puppet_music.png 816×358 RGBA (subject fills 47% of its box)
+
+**puppet_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,338 bytes, sha256 `b2fd9b880c3bc8e4a1ad30d3b52abba7ff87c0ada2b1ca544c7a7f42e5133715`
+- ✅ `puppet_music` → Art/Sprites/puppet_music.png 821×561 RGBA (subject fills 92% of its box)

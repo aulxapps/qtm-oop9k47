@@ -1,0 +1,79 @@
+{
+ "batch": "batch37",
+ "script": "scripts/compose_art_batch37.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "puppet_bg": {
+   "game": "puppetTheatre",
+   "source_sha256": "12d033b5b6cbd2d9f90a754a254c89bd1bdb9851f09fcce664196d458dcc6f79",
+   "bundled": "PoopMachine/Art/Scenes/puppet_bg.jpg",
+   "bundled_sha256": "ae14e4533f52a117d99cd34c33fa39f09e95ef4276ff08123fe6410d4952e0b5",
+   "bundled_bytes": 34744,
+   "made_from": "drawn entirely in the script (playroom corner: bunting and floor cushions in the top third, plain floor, plain strip)"
+  },
+  "puppet_stage": {
+   "game": "puppetTheatre",
+   "source_sha256": "a301d7304f2804fb63d665871cb3b9b6ce6da57d4fbc0e0301a6607d90f073dc",
+   "bundled": "PoopMachine/Art/Sprites/puppet_stage.png",
+   "bundled_sha256": "fc895e00dabed5b2a41c3348627f66c10ea1c1fe4af0950a6871d0c27f147d8e",
+   "bundled_bytes": 68916,
+   "made_from": "drawn entirely in the script (no puppets)"
+  },
+  "puppet_woods": {
+   "game": "puppetTheatre",
+   "source_sha256": "83f7148e2cda5b2b19163dd043a140fa0c655b7420a28d9d4b00777872afae8a",
+   "bundled": "PoopMachine/Art/Sprites/puppet_woods.png",
+   "bundled_sha256": "96d3297b36b314a26d77cfc4361277c6785dac50daf2511ae0d8bf986dde91ba",
+   "bundled_bytes": 118399,
+   "made_from": "drawn entirely in the script (no puppets)"
+  },
+  "puppet_night": {
+   "game": "puppetTheatre",
+   "source_sha256": "af50e531f74111c49fffae5fcfac8974f48cf9523570b756935f1795fead563a",
+   "bundled": "PoopMachine/Art/Sprites/puppet_night.png",
+   "bundled_sha256": "daf1f03415df4c3761197a033145f27d31916c7d8c3125c6e9d802549da5a23e",
+   "bundled_bytes": 84819,
+   "made_from": "drawn entirely in the script (no puppets)"
+  },
+  "puppet_curtain": {
+   "game": "puppetTheatre",
+   "source_sha256": "f794f75579dfc0e3c6320ad67bbc26bedac09870c94bac735c992d752a3aec1a",
+   "bundled": "PoopMachine/Art/Sprites/puppet_curtain.png",
+   "bundled_sha256": "0ad66d58c22e46daa8868d2b11f95616bd7493b3aa672d51545a9114cfa18e8c",
+   "bundled_bytes": 46582,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "puppet_dance": {
+   "game": "puppetTheatre",
+   "source_sha256": "7c017fd8e153267a50c6dea514534b46c10db473ac75979bfc25dd8a70f67db3",
+   "bundled": "PoopMachine/Art/Sprites/puppet_dance.png",
+   "bundled_sha256": "c19961e4659a7c2fe780cc6273e6a55fd6e3b25ad8dbd34fc0df253ea133ee36",
+   "bundled_bytes": 84774,
+   "made_from": "drawn entirely in the script (reuses the shoe drawing of batch 27) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "puppet_clap": {
+   "game": "puppetTheatre",
+   "source_sha256": "cf15771c4cb337328d1237042833ae51a8c4ea0ccd3ae1e9f5db0b8321ba948a",
+   "bundled": "PoopMachine/Art/Sprites/puppet_clap.png",
+   "bundled_sha256": "f1620da9d7b46c5940c171a601ad0b2b493568cec4bb79dc767401b1c9956c18",
+   "bundled_bytes": 187377,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "puppet_music": {
+   "game": "puppetTheatre",
+   "source_sha256": "b2fd9b880c3bc8e4a1ad30d3b52abba7ff87c0ada2b1ca544c7a7f42e5133715",
+   "bundled": "PoopMachine/Art/Sprites/puppet_music.png",
+   "bundled_sha256": "fe6a9af03586e50b64d4abad0ca3255c1c8c37d007f98d064f07bf18aa5706c2",
+   "bundled_bytes": 86862,
+   "made_from": "drawn entirely in the script (reuses the note drawing of batch 17) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "puppet_lamp": {
+   "game": "puppetTheatre",
+   "source_sha256": "cdba0de6969b0334a8dd910cfb1ac5d36fafd84bdc5f877dd0a48f5935ae3750",
+   "bundled": "PoopMachine/Art/Sprites/puppet_lamp.png",
+   "bundled_sha256": "4538a1eb651724670444c6f94fbd84dc9368507764274aab08ff290e5bcb3157",
+   "bundled_bytes": 57539,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  }
+ }
+}

@@ -583,15 +583,6 @@ missing,paint_brush.png,512×512 on mint,no,sprite,paintStudio,Art/Sprites,Butto
 missing,paint_flower.png,1024×1024 on mint,no,sprite,paintStudio,Art/Sprites,A finished painting on the same easel: a flower in green and yellow.,paintStudio-art.md
 missing,paint_pencil.png,512×512 on mint,no,sprite,paintStudio,Art/Sprites,Button picture: a chunky pencil.,paintStudio-art.md
 missing,paint_wand.png,512×512 on mint,no,sprite,paintStudio,Art/Sprites,Button picture: a star wand.,paintStudio-art.md
-missing,puppet_bg.png,1024×1536 RGB,no,background,puppetTheatre,Art/Scenes (jpg),"A playroom corner with bunting and floor cushions (the audience side) in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",puppetTheatre-art.md
-missing,puppet_clap.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: two clapping hands.,puppetTheatre-art.md
-missing,puppet_curtain.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: a stage curtain being pulled.,puppetTheatre-art.md
-missing,puppet_dance.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: two dancing shoes with motion marks.,puppetTheatre-art.md
-missing,puppet_lamp.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: a stage light.,puppetTheatre-art.md
-missing,puppet_music.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: three music notes.,puppetTheatre-art.md
-missing,puppet_night.png,1024×1024 on mint,no,sprite,puppetTheatre,Art/Sprites,The same stage with a starry backdrop and two small footlights.,puppetTheatre-art.md
-missing,puppet_stage.png,1024×1024 on mint,no,sprite,puppetTheatre,Art/Sprites,"A toy puppet stage, curtains open, plain backdrop, **no puppets**.",puppetTheatre-art.md
-missing,puppet_woods.png,1024×1024 on mint,no,sprite,puppetTheatre,Art/Sprites,The same stage with a woodland backdrop.,puppetTheatre-art.md
 missing,road_bg.png,1024×1536 RGB,no,background,roadSafetyTown,Art/Scenes (jpg),"A toy town: little shops and sky in the top half with a plain footpath in the middle (the scene picture is shown there), a patterned pavement below for the cards. No text.",roadSafetyTown-art.md
 missing,road_bright.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a bright vest with shiny stripes.,roadSafetyTown-art.md
 missing,road_cap.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a soft cap (not a helmet).,roadSafetyTown-art.md
@@ -1001,6 +992,15 @@ candidate,pirate_wind.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Bu
 candidate,potty_bg.png,1024×1536 RGB,no,background,pottyAdventure,Art/Scenes (jpg),"A bright bathroom: tiles and a small window in the top third, a bath mat across rows 300–950 (potty or toilet stands there), a cabinet front below for the tray. No text.",pottyAdventure-art.md
 candidate,potty_flush.png,512×512 on mint,no,sprite,pottyAdventure,Art/Sprites,Button picture: a round flush button with a water swirl.,pottyAdventure-art.md
 candidate,potty_wait.png,512×512 on mint,no,sprite,pottyAdventure,Art/Sprites,Button picture: a soft cloud with three dots (waiting).,pottyAdventure-art.md
+candidate,puppet_bg.png,1024×1536 RGB,no,background,puppetTheatre,Art/Scenes (jpg),"A playroom corner with bunting and floor cushions (the audience side) in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",puppetTheatre-art.md
+candidate,puppet_clap.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: two clapping hands.,puppetTheatre-art.md
+candidate,puppet_curtain.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: a stage curtain being pulled.,puppetTheatre-art.md
+candidate,puppet_dance.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: two dancing shoes with motion marks.,puppetTheatre-art.md
+candidate,puppet_lamp.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: a stage light.,puppetTheatre-art.md
+candidate,puppet_music.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: three music notes.,puppetTheatre-art.md
+candidate,puppet_night.png,1024×1024 on mint,no,sprite,puppetTheatre,Art/Sprites,The same stage with a starry backdrop and two small footlights.,puppetTheatre-art.md
+candidate,puppet_stage.png,1024×1024 on mint,no,sprite,puppetTheatre,Art/Sprites,"A toy puppet stage, curtains open, plain backdrop, **no puppets**.",puppetTheatre-art.md
+candidate,puppet_woods.png,1024×1024 on mint,no,sprite,puppetTheatre,Art/Sprites,The same stage with a woodland backdrop.,puppetTheatre-art.md
 candidate,puzzle_bg.png,1024×1536 RGB,no,background,puzzleKingdom,Art/Scenes (jpg),"A soft castle playroom: lavender-and-cream wall with one arched window high up, plain pale floor. The centre (rows 250–800) stays empty for the puzzle board, the bottom third for the piece cards. No text.",puzzleKingdom-art.md
 candidate,railway_bg.png,1024×1536 RGB,no,background,patternRailway,Art/Scenes (jpg),"Toy countryside: pale sky and soft hills in the top third, **one straight level track across the full width with its rail top on row 520**, plain grass or a cream platform below it (rows 600–1536 stay calm and uncluttered: the three choices sit there). No train, station signs or text painted in.",patternRailway-art.md
 candidate,railway_carriage.png,1024×1024 on mint,no,sprite,patternRailway,Art/Sprites,"One open-topped toy wagon, exact side view, same wheel height and baseline as the engine (row ≈ 940), low flat bed with its top edge near row 560 so a picture can stand on it, lavender with cream rim. **Empty**: the app puts the load on it. Couplings short, on both ends.",patternRailway-art.md

@@ -5921,7 +5921,16 @@
     "obj_mouse",
     "obj_fox",
     "obj_owl",
-    "cover_puppetTheatre"
+    "cover_puppetTheatre",
+    "puppet_bg",
+    "puppet_stage",
+    "puppet_woods",
+    "puppet_night",
+    "puppet_curtain",
+    "puppet_dance",
+    "puppet_clap",
+    "puppet_music",
+    "puppet_lamp"
    ]
   },
   "animalFashionStudio": {
