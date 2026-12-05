@@ -7,6 +7,7 @@ route verified). Native checks and internal TestFlight happen **once**, after th
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this commit) | Art batch 48: the 20 First 500 Words shape cards (circle to dot, including cube, cone, sphere, cylinder, pyramid) drawn locally; crescent, spiral and zigzag thickened after the outline check (thresholds unchanged); pending. Refreshed missing_only.csv sent. | simple First 500 Words food, clothes and household objects |
 | b538260 | First 500 Words: 23 of 25 accepted (20 vehicles, aunty/cousin/sister hair fixes); crane refused (7% near-black), scooter rejected (46% fill); 22 vehicle teaching facts merged (118 total). | simple First 500 Words objects (shapes, food, clothes, household) |
 | ef2adbd | Road Safety Town: the full 12-card set (golden shirt, lavender car) accepted in one transaction, replacing the six earlier pending cards; enclosed gaps verified as real backdrop (97-100% mint in the source). Revised goanna, lyrebird, magpie accepted (pending). Road Safety Town now has every file. | three people revisions; vehicle vocabulary from the art contributor; simple First 500 Words objects |
 | c9be03a | First 500 Words people: 16 of 19 accepted (pending); aunty, cousin, sister refused at inspection (near-black 6-8%, the dark curly hair; fix: warm dark brown). 41 more reviewed teaching facts merged into VocabularyFacts.json (96 total, none replaced). | road_car and three animals from the art contributor; simple First 500 Words objects |

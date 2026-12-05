@@ -2353,3 +2353,78 @@
 
 **obj_magpie.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 654,409 bytes, sha256 `2d0e1b519a1d29ce57f30aa893ba1fb833177e5de1fe632ef9b6e521e83af1e0`
 - ✅ `obj_magpie` → Art/Objects/obj_magpie.png 748×752 RGBA (subject fills 69% of its box)
+
+**obj_arrow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 37,637 bytes, sha256 `7ddb1284a6a8741a4d5ccb0b6cedbc9f11141ab558af01427ab6753ee024da32`
+- ✅ `obj_arrow` → Art/Objects/obj_arrow.png 791×555 RGBA (subject fills 40% of its box)
+
+**obj_circle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 63,423 bytes, sha256 `db57661df63f6c44352d55473f8e531d5432ad0ad624b4e2006f275d03d9b4fb`
+- ✅ `obj_circle` → Art/Objects/obj_circle.png 771×771 RGBA (subject fills 77% of its box)
+
+**obj_cone.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 50,286 bytes, sha256 `a59606abcf93e72a181a4c6165eb333a37d5baa8edb5177513e6c1eba2cc559d`
+- ✅ `obj_cone` → Art/Objects/obj_cone.png 587×721 RGBA (subject fills 52% of its box)
+
+**obj_crescent.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 56,786 bytes, sha256 `20065f190e9f78852c45dc52a11e7f7459195a039f3a464f619de3367efa8621`
+- ✅ `obj_crescent` → Art/Objects/obj_crescent.png 697×731 RGBA (subject fills 34% of its box)
+
+**obj_cross.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 68,559 bytes, sha256 `d97f8f2824b8e28e837aacf85ff2fb431b2e95ca9587054f2d0b6784870bd0f1`
+- ✅ `obj_cross` → Art/Objects/obj_cross.png 755×755 RGBA (subject fills 45% of its box)
+
+**obj_cube.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 20,683 bytes, sha256 `e00d771729700f923568f4046ea68bb4d891f34e1825b156b8b8a3206c16ee7c`
+- ✅ `obj_cube` → Art/Objects/obj_cube.png 627×670 RGBA (subject fills 76% of its box)
+
+**obj_cylinder.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,254 bytes, sha256 `c84e02a19f239a7b749b4bad5f261f7b16ae681539f286a7376682a88fec57a9`
+- ✅ `obj_cylinder` → Art/Objects/obj_cylinder.png 511×731 RGBA (subject fills 92% of its box)
+
+**obj_diamond.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 66,157 bytes, sha256 `190b870fa74fe24e584ba0cac5073aa9b7ddccd4689d8b2a7daed0be6c1873e5`
+- ✅ `obj_diamond` → Art/Objects/obj_diamond.png 686×834 RGBA (subject fills 49% of its box)
+
+**obj_dot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 54,983 bytes, sha256 `af2ad7452421aceca599972da8390dabc44b2437bc3f223937edb162a0059da0`
+- ✅ `obj_dot` → Art/Objects/obj_dot.png 611×611 RGBA (subject fills 76% of its box)
+
+**obj_heart.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,075 bytes, sha256 `5a095275aa69643da2877043707aac4e0df4f5bdf69c35516bf0cb877812b703`
+- ✅ `obj_heart` → Art/Objects/obj_heart.png 771×698 RGBA (subject fills 59% of its box)
+
+**obj_hexagon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 68,480 bytes, sha256 `2763fd85fc0ce7c7ad5883d1a2b28d319c46743a251c41842a69a3d223121e6a`
+- ✅ `obj_hexagon` → Art/Objects/obj_hexagon.png 791×686 RGBA (subject fills 73% of its box)
+
+**obj_oval.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,594 bytes, sha256 `0625795fa06d7befbe19edc3662b2f1a6c510fcd7315015e0417d60d309453e2`
+- ✅ `obj_oval` → Art/Objects/obj_oval.png 811×531 RGBA (subject fills 76% of its box)
+
+**obj_pentagon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,393 bytes, sha256 `24c999a3e29eba16ad8076bbe12d2a0d4a91c21777d291bf07ac5d48c3f203f0`
+- ✅ `obj_pentagon` → Art/Objects/obj_pentagon.png 772×734 RGBA (subject fills 67% of its box)
+
+**obj_pyramid.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 35,994 bytes, sha256 `c0a794de9a89766d9acc82fee46e33778a8539a113a9d16b3ce950b48e9ad047`
+- ✅ `obj_pyramid` → Art/Objects/obj_pyramid.png 650×751 RGBA (subject fills 49% of its box)
+
+**obj_rectangle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 25,538 bytes, sha256 `fa2e9845d420a783dedfc32addc9e97d0fa951fb23a95ef81490228112889e78`
+- ✅ `obj_rectangle` → Art/Objects/obj_rectangle.png 835×455 RGBA (subject fills 96% of its box)
+
+**obj_sphere.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 83,652 bytes, sha256 `fe65b41eca0cc4c686e320f755ff0d76671fff35b3786ef49532abbb18785d90`
+- ✅ `obj_sphere` → Art/Objects/obj_sphere.png 731×731 RGBA (subject fills 76% of its box)
+
+**obj_spiral.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 125,412 bytes, sha256 `024cce5b65a3173398657411cd0b8613346155b08a1b73ed74ea2207fbf24ca2`
+- ✅ `obj_spiral` → Art/Objects/obj_spiral.png 764×694 RGBA (subject fills 44% of its box)
+
+**obj_square.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 25,824 bytes, sha256 `29b024bbc0868658a2d21edcf97271f63459cab74ad5471bde2d0f973e8c5d01`
+- ✅ `obj_square` → Art/Objects/obj_square.png 711×711 RGBA (subject fills 97% of its box)
+
+**obj_triangle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 63,725 bytes, sha256 `6080969d6a4f9100cb0e6bfb22f91407cee67c202abb5f7eabf3f4b0122058ba`
+- ✅ `obj_triangle` → Art/Objects/obj_triangle.png 786×721 RGBA (subject fills 49% of its box)
+
+**obj_zigzag.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,948 bytes, sha256 `d6339786684e5362ce1617bc427cf865bb86c6af2c5c89ce0467d5a858848d6e`
+- ✅ `obj_zigzag` → Art/Objects/obj_zigzag.png 885×381 RGBA (subject fills 44% of its box)
+
+**obj_crescent.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,907 bytes, sha256 `3c99a33dd72da5c1f2e363e9f4674b55ba796ce4c16c80a0b0384eba76fbcd75`
+- ✅ `obj_crescent` → Art/Objects/obj_crescent.png 693×731 RGBA (subject fills 36% of its box)
+
+**obj_spiral.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 107,822 bytes, sha256 `2aa05c7ba128156c5382f643e53745179b1f2c5e824499a7ae163417115220c1`
+- ✅ `obj_spiral` → Art/Objects/obj_spiral.png 749×646 RGBA (subject fills 57% of its box)
+
+**obj_zigzag.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,539 bytes, sha256 `aa05121ea33c7e7806f0274d842045801424a24537e79fb8a0ba9c3b4c23c7c2`
+- ✅ `obj_zigzag` → Art/Objects/obj_zigzag.png 900×410 RGBA (subject fills 52% of its box)
+
+**obj_crescent.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 62,826 bytes, sha256 `7fd029ce107c87652c73578c7c1928f974ba90f1b7238cad07cb73c0d1b23f6b`
+- ✅ `obj_crescent` → Art/Objects/obj_crescent.png 706×731 RGBA (subject fills 48% of its box)
+
+**obj_spiral.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 89,282 bytes, sha256 `88f17ca4a091d5a2cb3e4702ba05babcb7f59d1c14473c8e707d26d85a98a5e9`
+- ✅ `obj_spiral` → Art/Objects/obj_spiral.png 664×682 RGBA (subject fills 64% of its box)

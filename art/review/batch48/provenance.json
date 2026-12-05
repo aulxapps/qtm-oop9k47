@@ -1,0 +1,167 @@
+{
+ "batch": "batch48",
+ "script": "scripts/compose_art_batch48.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "obj_circle": {
+   "game": "first500Words",
+   "source_sha256": "db57661df63f6c44352d55473f8e531d5432ad0ad624b4e2006f275d03d9b4fb",
+   "bundled": "PoopMachine/Art/Objects/obj_circle.png",
+   "bundled_sha256": "3c718b6e953bda6287c13b7ae1761d4f88061fbb1decb32a9b3e992e1ceae429",
+   "bundled_bytes": 65239,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_square": {
+   "game": "first500Words",
+   "source_sha256": "29b024bbc0868658a2d21edcf97271f63459cab74ad5471bde2d0f973e8c5d01",
+   "bundled": "PoopMachine/Art/Objects/obj_square.png",
+   "bundled_sha256": "be5cfc3da19969a6b09aea722cf6d8e0b60770d73e15fc91110696cf86e649e8",
+   "bundled_bytes": 25474,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_triangle": {
+   "game": "first500Words",
+   "source_sha256": "6080969d6a4f9100cb0e6bfb22f91407cee67c202abb5f7eabf3f4b0122058ba",
+   "bundled": "PoopMachine/Art/Objects/obj_triangle.png",
+   "bundled_sha256": "4f45b52485172ab77374f75563a1bb01e86729a4985f9457fc2f2e9251138327",
+   "bundled_bytes": 70277,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_rectangle": {
+   "game": "first500Words",
+   "source_sha256": "fa2e9845d420a783dedfc32addc9e97d0fa951fb23a95ef81490228112889e78",
+   "bundled": "PoopMachine/Art/Objects/obj_rectangle.png",
+   "bundled_sha256": "16745debc5f67ad4b7689fec6b4c37bb03a4e10b4643642141d2a954d4aea575",
+   "bundled_bytes": 24419,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_oval": {
+   "game": "first500Words",
+   "source_sha256": "0625795fa06d7befbe19edc3662b2f1a6c510fcd7315015e0417d60d309453e2",
+   "bundled": "PoopMachine/Art/Objects/obj_oval.png",
+   "bundled_sha256": "775254ab2e23038d502fd66a75caeab30e44b420ed8922dfe3683bfe8ff3b20c",
+   "bundled_bytes": 54575,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_heart": {
+   "game": "first500Words",
+   "source_sha256": "5a095275aa69643da2877043707aac4e0df4f5bdf69c35516bf0cb877812b703",
+   "bundled": "PoopMachine/Art/Objects/obj_heart.png",
+   "bundled_sha256": "37e3eb504c20b3c7801f051b9cd17a2fc29eb6848ea821341b0256948a0cad62",
+   "bundled_bytes": 68124,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_diamond": {
+   "game": "first500Words",
+   "source_sha256": "190b870fa74fe24e584ba0cac5073aa9b7ddccd4689d8b2a7daed0be6c1873e5",
+   "bundled": "PoopMachine/Art/Objects/obj_diamond.png",
+   "bundled_sha256": "e59254f8420f5cb3ce5911bf57f3d4d77629a79074e0cfc2e1617ae7dc2c07e5",
+   "bundled_bytes": 83537,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_crescent": {
+   "game": "first500Words",
+   "source_sha256": "7fd029ce107c87652c73578c7c1928f974ba90f1b7238cad07cb73c0d1b23f6b",
+   "bundled": "PoopMachine/Art/Objects/obj_crescent.png",
+   "bundled_sha256": "7abba6284a94ad385f557d5d48eedeb4b52adbd5810afb641ee8acdb6cc48764",
+   "bundled_bytes": 66524,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_cross": {
+   "game": "first500Words",
+   "source_sha256": "d97f8f2824b8e28e837aacf85ff2fb431b2e95ca9587054f2d0b6784870bd0f1",
+   "bundled": "PoopMachine/Art/Objects/obj_cross.png",
+   "bundled_sha256": "eee337c332ad33cf2b210cac8eaedbec132614b4003169b6b31ef8fe0f4c7e89",
+   "bundled_bytes": 69379,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_arrow": {
+   "game": "first500Words",
+   "source_sha256": "7ddb1284a6a8741a4d5ccb0b6cedbc9f11141ab558af01427ab6753ee024da32",
+   "bundled": "PoopMachine/Art/Objects/obj_arrow.png",
+   "bundled_sha256": "0842019dee223f3456c5f20e91b3106b2fe88a189d0877acf049919b47e6ae58",
+   "bundled_bytes": 37725,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_hexagon": {
+   "game": "first500Words",
+   "source_sha256": "2763fd85fc0ce7c7ad5883d1a2b28d319c46743a251c41842a69a3d223121e6a",
+   "bundled": "PoopMachine/Art/Objects/obj_hexagon.png",
+   "bundled_sha256": "a49e236677146300f43083f4ca1d6332f9b11a18fa3b525645cd682510641a1b",
+   "bundled_bytes": 73947,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_pentagon": {
+   "game": "first500Words",
+   "source_sha256": "24c999a3e29eba16ad8076bbe12d2a0d4a91c21777d291bf07ac5d48c3f203f0",
+   "bundled": "PoopMachine/Art/Objects/obj_pentagon.png",
+   "bundled_sha256": "191a6a150ed3e7ac9cea41ed18c4b924ce5456475fda910552484f720c3ab93d",
+   "bundled_bytes": 59978,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_cube": {
+   "game": "first500Words",
+   "source_sha256": "e00d771729700f923568f4046ea68bb4d891f34e1825b156b8b8a3206c16ee7c",
+   "bundled": "PoopMachine/Art/Objects/obj_cube.png",
+   "bundled_sha256": "072676e18e093f4904cd50813618a19ed9366310a6bf7b2d00942d7e721dbfdb",
+   "bundled_bytes": 20822,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_cone": {
+   "game": "first500Words",
+   "source_sha256": "a59606abcf93e72a181a4c6165eb333a37d5baa8edb5177513e6c1eba2cc559d",
+   "bundled": "PoopMachine/Art/Objects/obj_cone.png",
+   "bundled_sha256": "a2520cf3ea270ad631d5167b7e2e29ce3deca649d2925d1788d877f9831158f6",
+   "bundled_bytes": 48962,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_sphere": {
+   "game": "first500Words",
+   "source_sha256": "fe65b41eca0cc4c686e320f755ff0d76671fff35b3786ef49532abbb18785d90",
+   "bundled": "PoopMachine/Art/Objects/obj_sphere.png",
+   "bundled_sha256": "5c72270446d762975908d621970694e5123b6ca382ed1ceedb9829e8f2a3904a",
+   "bundled_bytes": 84922,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_cylinder": {
+   "game": "first500Words",
+   "source_sha256": "c84e02a19f239a7b749b4bad5f261f7b16ae681539f286a7376682a88fec57a9",
+   "bundled": "PoopMachine/Art/Objects/obj_cylinder.png",
+   "bundled_sha256": "1a002538fb656ca80a8cde2c12bd5d44cca644675c807857dd048c3a2628885a",
+   "bundled_bytes": 37443,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_pyramid": {
+   "game": "first500Words",
+   "source_sha256": "c0a794de9a89766d9acc82fee46e33778a8539a113a9d16b3ce950b48e9ad047",
+   "bundled": "PoopMachine/Art/Objects/obj_pyramid.png",
+   "bundled_sha256": "16ad1c9aa2d24d1ad5502ab1966d2f052914eac94eb7357a18035f5495b93213",
+   "bundled_bytes": 37194,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_spiral": {
+   "game": "first500Words",
+   "source_sha256": "88f17ca4a091d5a2cb3e4702ba05babcb7f59d1c14473c8e707d26d85a98a5e9",
+   "bundled": "PoopMachine/Art/Objects/obj_spiral.png",
+   "bundled_sha256": "88be2899506dfde3b5cececea052f4e28e01b7ec7636702b2c1cd9fa1eaf0fbe",
+   "bundled_bytes": 93982,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_zigzag": {
+   "game": "first500Words",
+   "source_sha256": "aa05121ea33c7e7806f0274d842045801424a24537e79fb8a0ba9c3b4c23c7c2",
+   "bundled": "PoopMachine/Art/Objects/obj_zigzag.png",
+   "bundled_sha256": "0755dbe27a5b027d920b95e59b3c1830e1dea8daa824576d45ec96256aae2de7",
+   "bundled_bytes": 95108,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  },
+  "obj_dot": {
+   "game": "first500Words",
+   "source_sha256": "af2ad7452421aceca599972da8390dabc44b2437bc3f223937edb162a0059da0",
+   "bundled": "PoopMachine/Art/Objects/obj_dot.png",
+   "bundled_sha256": "0baae69df3da8aa5e11fc64c752dfa50bc6666bd9cee627c7b8f6609ea889dd9",
+   "bundled_bytes": 55187,
+   "made_from": "drawn entirely in the script (one bold shape)"
+  }
+ }
+}

@@ -3261,7 +3261,27 @@
     "obj_tram",
     "obj_truck",
     "obj_ute",
-    "obj_van"
+    "obj_van",
+    "obj_circle",
+    "obj_square",
+    "obj_triangle",
+    "obj_rectangle",
+    "obj_oval",
+    "obj_heart",
+    "obj_diamond",
+    "obj_crescent",
+    "obj_cross",
+    "obj_arrow",
+    "obj_hexagon",
+    "obj_pentagon",
+    "obj_cube",
+    "obj_cone",
+    "obj_sphere",
+    "obj_cylinder",
+    "obj_pyramid",
+    "obj_spiral",
+    "obj_zigzag",
+    "obj_dot"
    ]
   },
   "livingStorybooks": {
