@@ -103,3 +103,10 @@ Near-black is mostly the dark brown hair and eyes on these children: a warm mid-
 |---|---|
 | `feelings_balloon` | cut-out overlap 82% (needs 95%): the confetti and burst balloon pieces float apart from the frog. Keep the burst balloon touching a paw or the string, and let the confetti land touching the frog or a single ground patch |
 | `opposites_fast` | cut-out overlap 84%: the three speed lines float free of the rabbit. Join them to the body (or drop them and show speed with a dust puff touching the back foot) |
+
+## Round of 5 Dec 2026, 17:23-17:36: 31 weather/nature, 12 procedural tools, 20 extras; 60 accepted
+| file | reason |
+|---|---|
+| `obj_doll` | 9.8% near-black (dark curly hair; limit 6% at lightness < 45). A warm mid-brown hair passes |
+| `obj_roof` | not taken in on meaning: a plain brown triangle does not read as a roof. Needs tiles or shingle rows and a gable edge (or a small house front under it) |
+| `obj_screwdriver` | not taken in on meaning: the short stub reads as a plug or brush. Needs a long thin metal shaft with a flat tip and a chunky handle, laid diagonally |

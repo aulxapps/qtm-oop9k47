@@ -927,6 +927,261 @@
       "id": "obj_paw",
       "word": "paw",
       "fact": "A paw is the foot of an animal like a cat or dog."
+    },
+    {
+      "id": "obj_cloud",
+      "word": "cloud",
+      "fact": "A cloud is made of tiny drops of water or ice in the sky."
+    },
+    {
+      "id": "obj_fog",
+      "word": "fog",
+      "fact": "Fog is like a low cloud that makes it harder to see far away."
+    },
+    {
+      "id": "obj_frost",
+      "word": "frost",
+      "fact": "Frost is a thin layer of ice that forms when it is very cold."
+    },
+    {
+      "id": "obj_hail",
+      "word": "hail",
+      "fact": "Hail is little pieces of ice that fall from clouds."
+    },
+    {
+      "id": "obj_hill",
+      "word": "hill",
+      "fact": "A hill is a raised part of the land."
+    },
+    {
+      "id": "obj_lightning",
+      "word": "lightning",
+      "fact": "Lightning is a bright flash in the sky during some storms."
+    },
+    {
+      "id": "obj_mud",
+      "word": "mud",
+      "fact": "Mud is soil mixed with water."
+    },
+    {
+      "id": "obj_puddle",
+      "word": "puddle",
+      "fact": "A puddle is a small pool of water on the ground."
+    },
+    {
+      "id": "obj_rain",
+      "word": "rain",
+      "fact": "Rain is water that falls from clouds."
+    },
+    {
+      "id": "obj_rainbow",
+      "word": "rainbow",
+      "fact": "A rainbow can appear when sunlight shines through drops of water."
+    },
+    {
+      "id": "obj_shadow",
+      "word": "shadow",
+      "fact": "A shadow appears when something blocks light."
+    },
+    {
+      "id": "obj_sky",
+      "word": "sky",
+      "fact": "The sky is the space above us where we see clouds and stars."
+    },
+    {
+      "id": "obj_snow",
+      "word": "snow",
+      "fact": "Snow is made of tiny ice crystals that fall from clouds."
+    },
+    {
+      "id": "obj_storm",
+      "word": "storm",
+      "fact": "A storm can bring strong wind, rain or thunder."
+    },
+    {
+      "id": "obj_sun",
+      "word": "sun",
+      "fact": "The sun gives us light and warmth."
+    },
+    {
+      "id": "obj_coral",
+      "word": "coral",
+      "fact": "Coral is made by tiny animals that live in the sea."
+    },
+    {
+      "id": "obj_grass",
+      "word": "grass",
+      "fact": "Grass is a plant with narrow leaves that often grows on the ground."
+    },
+    {
+      "id": "obj_gum_tree",
+      "word": "gum tree",
+      "fact": "A gum tree is a kind of eucalyptus tree."
+    },
+    {
+      "id": "obj_log",
+      "word": "log",
+      "fact": "A log is a piece of a tree trunk or large branch."
+    },
+    {
+      "id": "obj_sand",
+      "word": "sand",
+      "fact": "Sand is made of many tiny grains."
+    },
+    {
+      "id": "obj_seed",
+      "word": "seed",
+      "fact": "A seed can grow into a new plant."
+    },
+    {
+      "id": "obj_sunflower",
+      "word": "sunflower",
+      "fact": "A sunflower has a large flower that is often yellow."
+    },
+    {
+      "id": "obj_sunrise",
+      "word": "sunrise",
+      "fact": "Sunrise is when the sun appears in the morning."
+    },
+    {
+      "id": "obj_sunset",
+      "word": "sunset",
+      "fact": "Sunset is when the sun goes down in the evening."
+    },
+    {
+      "id": "obj_tree",
+      "word": "tree",
+      "fact": "A tree has a trunk, branches and leaves or needles."
+    },
+    {
+      "id": "obj_wattle",
+      "word": "wattle",
+      "fact": "Wattle is an Australian plant that often has little yellow flowers."
+    },
+    {
+      "id": "obj_wave",
+      "word": "wave",
+      "fact": "A wave is water moving up and down."
+    },
+    {
+      "id": "obj_wind",
+      "word": "wind",
+      "fact": "Wind is air moving around us."
+    },
+    {
+      "id": "obj_daisy",
+      "word": "daisy",
+      "fact": "A daisy is a flower that often has petals around a yellow centre."
+    },
+    {
+      "id": "obj_flowerpot",
+      "word": "flowerpot",
+      "fact": "A flowerpot holds soil and a plant."
+    },
+    {
+      "id": "obj_rose",
+      "word": "rose",
+      "fact": "A rose is a flower that can have many colours."
+    },
+    {
+      "id": "obj_beetle",
+      "word": "beetle",
+      "fact": "A beetle is an insect with a hard pair of outer wings."
+    },
+    {
+      "id": "obj_iguana",
+      "word": "iguana",
+      "fact": "An iguana is a large lizard with scales."
+    },
+    {
+      "id": "obj_insect",
+      "word": "insect",
+      "fact": "An insect has six legs."
+    },
+    {
+      "id": "obj_quail",
+      "word": "quail",
+      "fact": "A quail is a small round bird."
+    },
+    {
+      "id": "obj_squid",
+      "word": "squid",
+      "fact": "A squid is a sea animal with arms and two longer tentacles."
+    },
+    {
+      "id": "obj_stingray",
+      "word": "stingray",
+      "fact": "A stingray is a flat fish that swims with wide fins."
+    },
+    {
+      "id": "obj_prawn",
+      "word": "prawn",
+      "fact": "A prawn is a small animal with a curved body and shell."
+    },
+    {
+      "id": "obj_oyster",
+      "word": "oyster",
+      "fact": "An oyster lives in water inside a hard shell."
+    },
+    {
+      "id": "obj_garden_gnome",
+      "word": "garden gnome",
+      "fact": "A garden gnome is a small figure that decorates a garden."
+    },
+    {
+      "id": "obj_scarecrow",
+      "word": "scarecrow",
+      "fact": "A scarecrow is a figure that helps keep birds away from a garden."
+    },
+    {
+      "id": "obj_doll",
+      "word": "doll",
+      "fact": "A doll is a toy shaped like a person."
+    },
+    {
+      "id": "obj_jeep",
+      "word": "jeep",
+      "fact": "A jeep is a type of vehicle that can travel on rough ground."
+    },
+    {
+      "id": "obj_ufo",
+      "word": "ufo",
+      "fact": "UFO means an object in the sky that has not been identified."
+    },
+    {
+      "id": "obj_yacht",
+      "word": "yacht",
+      "fact": "A yacht is a boat that people may use for fun or sport."
+    },
+    {
+      "id": "obj_planet",
+      "word": "planet",
+      "fact": "A planet is a large round object that travels around a star."
+    },
+    {
+      "id": "obj_volcano",
+      "word": "volcano",
+      "fact": "A volcano is an opening in the Earth where hot melted rock comes out."
+    },
+    {
+      "id": "obj_snowman",
+      "word": "snowman",
+      "fact": "A snowman is a figure made from snow."
+    },
+    {
+      "id": "obj_puzzle",
+      "word": "puzzle",
+      "fact": "A puzzle has pieces or clues you put together."
+    },
+    {
+      "id": "obj_yoyo",
+      "word": "yoyo",
+      "fact": "A yo-yo is a toy that goes up and down on a string."
+    },
+    {
+      "id": "obj_blocks",
+      "word": "blocks",
+      "fact": "Blocks are toys you can stack and build with."
     }
   ]
 }

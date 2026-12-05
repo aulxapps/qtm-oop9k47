@@ -2566,3 +2566,183 @@
 
 **opposites_short.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 23,014 bytes, sha256 `ea3f0e2dea391fc71a1034b59d34d8d52b1fc2064f6352485a7b58a818a8481d`
 - ✅ `opposites_short` → Art/Sprites/opposites_short.png 511×511 RGBA (subject fills 82% of its box)
+
+**obj_beetle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 625,225 bytes, sha256 `af568b43922ac5bed6351590c208f0a40c21325763fd93fdfee7862177f39f2f`
+- ✅ `obj_beetle` → Art/Objects/obj_beetle.png 900×721 RGBA (subject fills 63% of its box)
+
+**obj_blocks.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 578,217 bytes, sha256 `f45fe9281faab539085522aed1dc63dc9124cdd8a3d443a4fb41eaafed954959`
+- ✅ `obj_blocks` → Art/Objects/obj_blocks.png 775×890 RGBA (subject fills 68% of its box)
+
+**obj_garden_gnome.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 543,516 bytes, sha256 `0e9dcf6d88b5984ad883d347c9d0197f5991b13f72eb472bb1d2efd4dc38eac3`
+- ✅ `obj_garden_gnome` → Art/Objects/obj_garden_gnome.png 657×900 RGBA (subject fills 58% of its box)
+
+**obj_iguana.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 658,967 bytes, sha256 `0766cd2240454c2b91a08a01d7fc9d2ced123fbdc81d5d0f27a29c6e3e7ec1e1`
+- ✅ `obj_iguana` → Art/Objects/obj_iguana.png 900×680 RGBA (subject fills 67% of its box)
+
+**obj_insect.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 654,657 bytes, sha256 `ae02fe02d625b16d9d564c0015f1b2f61ef360a71ba5c1d78bacb704d467853c`
+- ✅ `obj_insect` → Art/Objects/obj_insect.png 900×710 RGBA (subject fills 66% of its box)
+
+**obj_jeep.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 590,383 bytes, sha256 `9fa1da859092ba2ef28b361ff24ebeea35936ec98d6717c9e582a8a1ddad908b`
+- ✅ `obj_jeep` → Art/Objects/obj_jeep.png 900×798 RGBA (subject fills 61% of its box)
+
+**obj_oyster.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 712,240 bytes, sha256 `f91b2c47fd562322ab2c4b0465ecc5d9fd715c64495e9d9f47a3756bf6e2eada`
+- ✅ `obj_oyster` → Art/Objects/obj_oyster.png 848×900 RGBA (subject fills 71% of its box)
+
+**obj_planet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 513,258 bytes, sha256 `6342fedc8c4c38ceefa9b0fc306083ee8fa60b6b7bfeb48b3c3973f673c61210`
+- ✅ `obj_planet` → Art/Objects/obj_planet.png 900×704 RGBA (subject fills 64% of its box)
+
+**obj_prawn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 605,689 bytes, sha256 `1f6f8782f300234c00ea69de5ce3c43fa2d11e7c02d23d92a9e6217475c133e8`
+- ✅ `obj_prawn` → Art/Objects/obj_prawn.png 859×900 RGBA (subject fills 59% of its box)
+
+**obj_puzzle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 556,792 bytes, sha256 `ad4b504b8fd5632677fcf748fbc7ac12670b832d19b942d846fc0845480ea02e`
+- ✅ `obj_puzzle` → Art/Objects/obj_puzzle.png 845×879 RGBA (subject fills 84% of its box)
+
+**obj_quail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 633,071 bytes, sha256 `08857b74b9a3f8d3a9d75f14397a3ebbb19eb30194c7897fcbd86d91beaa284c`
+- ✅ `obj_quail` → Art/Objects/obj_quail.png 739×900 RGBA (subject fills 56% of its box)
+
+**obj_scarecrow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 689,618 bytes, sha256 `44e64e8be843b7de17d44f66b059ec6db4e464ab4f2087e4b9ac4dc21bf21713`
+- ✅ `obj_scarecrow` → Art/Objects/obj_scarecrow.png 610×900 RGBA (subject fills 64% of its box)
+
+**obj_snowman.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 512,463 bytes, sha256 `f1aa481543e251bb44d5a61a28b4e456eb0c0b9b21ccb86fa61730157175031f`
+- ✅ `obj_snowman` → Art/Objects/obj_snowman.png 645×900 RGBA (subject fills 61% of its box)
+
+**obj_squid.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 550,727 bytes, sha256 `0d6e46533f5450d45aee3fc9c2931fc1d078608ff104e4003b4589c5818388f7`
+- ✅ `obj_squid` → Art/Objects/obj_squid.png 803×900 RGBA (subject fills 61% of its box)
+
+**obj_stingray.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 400,865 bytes, sha256 `08802210ccbe0cce3efbd188fdf1782c0cedb9ecfbe4cb2c4a03cdc1a64e4f6c`
+- ✅ `obj_stingray` → Art/Objects/obj_stingray.png 900×580 RGBA (subject fills 60% of its box)
+
+**obj_ufo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 440,197 bytes, sha256 `32507e4c9e433da3c20876db5fa84a3fc47e4e93c0e1fa7b32c4624f6d66259c`
+- ✅ `obj_ufo` → Art/Objects/obj_ufo.png 900×679 RGBA (subject fills 60% of its box)
+
+**obj_volcano.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 541,025 bytes, sha256 `6d3ad86ee188ec8962e889696008db8ef9cd46be88d582a0979c5bb509789bd6`
+- ✅ `obj_volcano` → Art/Objects/obj_volcano.png 900×867 RGBA (subject fills 57% of its box)
+
+**obj_yacht.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 490,053 bytes, sha256 `d71df5a4a786187090dfa5af6a94b8750be4ce3bcc22ae802dcfca470e2c8293`
+- ✅ `obj_yacht` → Art/Objects/obj_yacht.png 845×900 RGBA (subject fills 54% of its box)
+
+**obj_yoyo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 499,552 bytes, sha256 `1a83dc3de3c8f4efa91293728196ef375acee57b7406513353e46adc7d4475cf`
+- ✅ `obj_yoyo` → Art/Objects/obj_yoyo.png 861×769 RGBA (subject fills 65% of its box)
+
+**obj_cloud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 391,847 bytes, sha256 `7e7868cdd09a0a5ba4b999048a987048d8b52d31ebd3d73c711a547b0607cb8a`
+- ✅ `obj_cloud` → Art/Objects/obj_cloud.png 900×659 RGBA (subject fills 68% of its box)
+
+**obj_coral.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 689,571 bytes, sha256 `8e45d4bdf2755968971b4bd90dc3c793439c90798915d53ea32171d7e48dceea`
+- ✅ `obj_coral` → Art/Objects/obj_coral.png 900×899 RGBA (subject fills 60% of its box)
+
+**obj_daisy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 604,468 bytes, sha256 `bb579d77803cf90105a14084639ac455e1a7daa79fbcd8a23f77b46c4b07bfe6`
+- ✅ `obj_daisy` → Art/Objects/obj_daisy.png 811×900 RGBA (subject fills 68% of its box)
+
+**obj_flowerpot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 512,010 bytes, sha256 `593108a0bb1d43faa76389d9d0df3e14c41186dc5438ba14673875eb2935131a`
+- ✅ `obj_flowerpot` → Art/Objects/obj_flowerpot.png 627×900 RGBA (subject fills 66% of its box)
+
+**obj_fog.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 649,227 bytes, sha256 `f5d44666022630edf0e66ef8c03f31fb0afff946749abafc29cf399ca179a12a`
+- ✅ `obj_fog` → Art/Objects/obj_fog.png 900×822 RGBA (subject fills 81% of its box)
+
+**obj_frost.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 961,341 bytes, sha256 `dd1053de713e982772a5a86f207ff3b7ac892d3b3dc378a62b01c5092f50ca22`
+- ✅ `obj_frost` → Art/Objects/obj_frost.png 878×900 RGBA (subject fills 64% of its box)
+
+**obj_grass.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 674,649 bytes, sha256 `4e47adc5d3a699c5762c7c0105caa2d7d96042323324d470da0e1a0dcab0c167`
+- ✅ `obj_grass` → Art/Objects/obj_grass.png 900×774 RGBA (subject fills 71% of its box)
+
+**obj_gum_tree.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 765,463 bytes, sha256 `14414a541d3ef0aca8b5fad702539313c7f6fc7eaa8548bd567b51e8747ac5b5`
+- ✅ `obj_gum_tree` → Art/Objects/obj_gum_tree.png 887×900 RGBA (subject fills 57% of its box)
+
+**obj_hail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 508,702 bytes, sha256 `dd3368b841a3a136f8cff93de4224a769cdcd17852d0a6538bf60bfc8081a05e`
+- ✅ `obj_hail` → Art/Objects/obj_hail.png 858×900 RGBA (subject fills 58% of its box)
+
+**obj_hill.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 526,585 bytes, sha256 `46c2f222616753108471d0bc6970e8d949a99a51289d818841a6239c4abc12b4`
+- ✅ `obj_hill` → Art/Objects/obj_hill.png 900×580 RGBA (subject fills 74% of its box)
+
+**obj_lightning.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 316,244 bytes, sha256 `708d4a60b9a4db02f2357f166e6dd8fc309cc288d81675ce4dc52284a094f90e`
+- ✅ `obj_lightning` → Art/Objects/obj_lightning.png 640×879 RGBA (subject fills 56% of its box)
+
+**obj_log.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 750,971 bytes, sha256 `2a2864fce44340b7310181a66b50dc74a7c5fb2d3a7f54ba6d8f39901a5f272b`
+- ✅ `obj_log` → Art/Objects/obj_log.png 900×766 RGBA (subject fills 71% of its box)
+
+**obj_mud.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 727,834 bytes, sha256 `6b0d50cc10c73ba8881c836ce6d3241ca8030ec562199f5aa55c85e6a6d8c837`
+- ✅ `obj_mud` → Art/Objects/obj_mud.png 900×839 RGBA (subject fills 89% of its box)
+
+**obj_puddle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 412,347 bytes, sha256 `17cfe868ee777b88bae0b38d9cf814d34d78f9ad031513b2c2e85e593be01227`
+- ✅ `obj_puddle` → Art/Objects/obj_puddle.png 900×612 RGBA (subject fills 73% of its box)
+
+**obj_rain.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 497,143 bytes, sha256 `e0da0e877945135ce30e84a740014d36e9ad7957be97457417a864e19e81682d`
+- ✅ `obj_rain` → Art/Objects/obj_rain.png 872×900 RGBA (subject fills 61% of its box)
+
+**obj_rainbow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 524,236 bytes, sha256 `0b6b3852f3530b1eca07e759d0b6c5392007edfbd66c9241d6742eca028199cf`
+- ✅ `obj_rainbow` → Art/Objects/obj_rainbow.png 900×704 RGBA (subject fills 67% of its box)
+
+**obj_rose.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 594,553 bytes, sha256 `be05dbfd4687b2ba12efbf7961d687a87989c4208d2153c1f229413e4de236f2`
+- ✅ `obj_rose` → Art/Objects/obj_rose.png 768×900 RGBA (subject fills 66% of its box)
+
+**obj_sand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 772,881 bytes, sha256 `c38a61ec351feb290ceec7527bd754f8f79476ca2c5c52524aa76f37914f0178`
+- ✅ `obj_sand` → Art/Objects/obj_sand.png 900×700 RGBA (subject fills 68% of its box)
+
+**obj_seed.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 613,040 bytes, sha256 `f6436f2a666ffda917427192347926eba11fa142af09f8b1b4e8bbfa73860e06`
+- ✅ `obj_seed` → Art/Objects/obj_seed.png 899×791 RGBA (subject fills 71% of its box)
+
+**obj_shadow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 521,960 bytes, sha256 `e557fefb17b5fb9240ab3909024c2a06ef6d7c3b2ad0cb55e0778839401234f6`
+- ✅ `obj_shadow` → Art/Objects/obj_shadow.png 741×900 RGBA (subject fills 65% of its box)
+
+**obj_sky.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 704,354 bytes, sha256 `a479bba477dd0d7f4468e4c47a85a2cedbeeb2810e53cc611e68491c00334a29`
+- ✅ `obj_sky` → Art/Objects/obj_sky.png 759×900 RGBA (subject fills 95% of its box)
+
+**obj_snow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 456,183 bytes, sha256 `379a5e5bc1b035792119bfd224029d367f3c1eb3243f1fb4ab7195cfa0710741`
+- ✅ `obj_snow` → Art/Objects/obj_snow.png 750×900 RGBA (subject fills 57% of its box)
+
+**obj_storm.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 484,282 bytes, sha256 `cee16ac17d07908bc3e58698de554f75c371a93538c64da4bbad553f7f0c8c97`
+- ✅ `obj_storm` → Art/Objects/obj_storm.png 847×900 RGBA (subject fills 57% of its box)
+
+**obj_sun.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 500,509 bytes, sha256 `07055326cbfc467c35a1e54576320833284f92ffe5b0d36105b15638b399f630`
+- ✅ `obj_sun` → Art/Objects/obj_sun.png 900×894 RGBA (subject fills 54% of its box)
+
+**obj_sunflower.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 580,557 bytes, sha256 `dc66e23c348e64c16bd8599675c0dc09fae295b62d0a7104232844df75cedb4d`
+- ✅ `obj_sunflower` → Art/Objects/obj_sunflower.png 743×900 RGBA (subject fills 64% of its box)
+
+**obj_sunrise.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 797,361 bytes, sha256 `e8136a525b1d65ce12902df48d318c6147fe9c6f98c487562c75bcc7afbd1c9b`
+- ✅ `obj_sunrise` → Art/Objects/obj_sunrise.png 895×883 RGBA (subject fills 93% of its box)
+
+**obj_sunset.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 761,417 bytes, sha256 `16265091ae16cf2d2fc9f462ada1c4780c9511cce6c34ae985096d7fc622dd49`
+- ✅ `obj_sunset` → Art/Objects/obj_sunset.png 893×883 RGBA (subject fills 94% of its box)
+
+**obj_tree.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 527,346 bytes, sha256 `3f29ddee8bb7f5f7617cb2761baed6fc2193da4a8b65e1565be3c73831533423`
+- ✅ `obj_tree` → Art/Objects/obj_tree.png 900×880 RGBA (subject fills 58% of its box)
+
+**obj_wattle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 721,189 bytes, sha256 `bd9328e511f5ecf1a691f73948da0bd119759ea08a4a278145b06bdb43b3f420`
+- ✅ `obj_wattle` → Art/Objects/obj_wattle.png 888×900 RGBA (subject fills 59% of its box)
+
+**obj_wave.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 549,819 bytes, sha256 `b7cb3940ddf2ed9f137b24abff412c9e79d654754ece0e6b1038a002f9fe14b8`
+- ✅ `obj_wave` → Art/Objects/obj_wave.png 887×863 RGBA (subject fills 73% of its box)
+
+**obj_wind.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 489,141 bytes, sha256 `a7bde5789db7f9686d80f1df18746c491617f5b714b856c2b96d0b6069fbbba5`
+- ✅ `obj_wind` → Art/Objects/obj_wind.png 882×855 RGBA (subject fills 63% of its box)
+
+**obj_brick.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,167 bytes, sha256 `56550e2873470e85f585f4369b21ed000c6fc2788a83edca0d1d4539efe07465`
+- ✅ `obj_brick` → Art/Objects/obj_brick.png 797×529 RGBA (subject fills 82% of its box)
+
+**obj_hammer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 52,586 bytes, sha256 `22ee773419193d1c67df5059695181886c62dea3e35cba21ae5ebeea882a166d`
+- ✅ `obj_hammer` → Art/Objects/obj_hammer.png 699×699 RGBA (subject fills 54% of its box)
+
+**obj_hard_hat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 74,285 bytes, sha256 `a3e5a82cd87e2adf343b147ce93c3409aa68015c6f47de719edf0c1a53eff0ec`
+- ✅ `obj_hard_hat` → Art/Objects/obj_hard_hat.png 807×680 RGBA (subject fills 78% of its box)
+
+**obj_ladder.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 63,451 bytes, sha256 `94c4d81003eeea61589d2a39d4a5590997a959df7fca90068305019766a16999`
+- ✅ `obj_ladder` → Art/Objects/obj_ladder.png 646×815 RGBA (subject fills 79% of its box)
+
+**obj_nail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 40,292 bytes, sha256 `8f6a6b0208f5879c0f079b176b8e63c505bb5285b7402396e55566f8b0436726`
+- ✅ `obj_nail` → Art/Objects/obj_nail.png 436×863 RGBA (subject fills 56% of its box)
+
+**obj_plank.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,749 bytes, sha256 `d9eb05f4007e6125c9793195f6d0c030cbde847ed216fc2e9cf99a9598fde962`
+- ✅ `obj_plank` → Art/Objects/obj_plank.png 790×350 RGBA (subject fills 76% of its box)
+
+**obj_rope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 92,941 bytes, sha256 `ef142b6ceb440d225fadedc9a3a49ad25089c6c8037bca2afd457689d8099135`
+- ✅ `obj_rope` → Art/Objects/obj_rope.png 794×610 RGBA (subject fills 70% of its box)
+
+**obj_screw.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,705 bytes, sha256 `869920bfebd2da378ca407b570035dd230a209d5328a4069e6fa3b5c23c5870a`
+- ✅ `obj_screw` → Art/Objects/obj_screw.png 524×850 RGBA (subject fills 52% of its box)
+
+**obj_tape_measure.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,075 bytes, sha256 `525be47550ba43515510c1b1e5d012dc4853ecf1ad2b30b28f9aad3b38d5d46b`
+- ✅ `obj_tape_measure` → Art/Objects/obj_tape_measure.png 731×633 RGBA (subject fills 83% of its box)
+
+**obj_toolbox.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,860 bytes, sha256 `166398cea38283a1a8c6dddfc9abd4b789ec3449fc4898fab707870e47fc6934`
+- ✅ `obj_toolbox` → Art/Objects/obj_toolbox.png 781×733 RGBA (subject fills 82% of its box)

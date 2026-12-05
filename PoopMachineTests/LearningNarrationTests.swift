@@ -93,7 +93,7 @@ final class LearningNarrationTests: XCTestCase {
     func testVocabularyFactsAreBundledShortAndKind() {
         XCTAssertEqual(VocabularyFacts.fact("lion"), nil, "words without a reviewed fact are just named")
         XCTAssertEqual(VocabularyFacts.fact("Calf"), "A calf is a baby cow.")
-        XCTAssertEqual(VocabularyFacts.byWord.count, 185)
+        XCTAssertEqual(VocabularyFacts.byWord.count, 236)
         for f in VocabularyFacts.byWord.values { XCTAssertLessThanOrEqual(f.split(separator: " ").count, 14, f) }
     }
 
