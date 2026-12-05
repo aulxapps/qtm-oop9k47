@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "language": "en",
-  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways.",
+  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways. Third set (22 vehicles) added 5 Dec 2026.",
   "entries": [
     {
       "id": "obj_baby",
@@ -482,6 +482,116 @@
       "id": "obj_vet",
       "word": "vet",
       "fact": "A vet helps look after animals when they are sick or hurt."
+    },
+    {
+      "id": "obj_ambulance",
+      "word": "ambulance",
+      "fact": "An ambulance carries people who need medical help."
+    },
+    {
+      "id": "obj_bike",
+      "word": "bike",
+      "fact": "A bike has pedals and two wheels."
+    },
+    {
+      "id": "obj_bus",
+      "word": "bus",
+      "fact": "A bus carries people from place to place."
+    },
+    {
+      "id": "obj_car",
+      "word": "car",
+      "fact": "A car takes people from one place to another."
+    },
+    {
+      "id": "obj_crane",
+      "word": "crane",
+      "fact": "A crane lifts heavy things."
+    },
+    {
+      "id": "obj_digger",
+      "word": "digger",
+      "fact": "A digger uses a bucket to move dirt."
+    },
+    {
+      "id": "obj_ferry",
+      "word": "ferry",
+      "fact": "A ferry carries people across water."
+    },
+    {
+      "id": "obj_fire_engine",
+      "word": "fire engine",
+      "fact": "A fire engine carries firefighters and their equipment."
+    },
+    {
+      "id": "obj_helicopter",
+      "word": "helicopter",
+      "fact": "A helicopter has spinning blades that help it fly."
+    },
+    {
+      "id": "obj_motorbike",
+      "word": "motorbike",
+      "fact": "A motorbike has two wheels and a motor."
+    },
+    {
+      "id": "obj_rocket",
+      "word": "rocket",
+      "fact": "A rocket can travel up into space."
+    },
+    {
+      "id": "obj_scooter",
+      "word": "scooter",
+      "fact": "A kick scooter has a handlebar and a place to stand."
+    },
+    {
+      "id": "obj_ship",
+      "word": "ship",
+      "fact": "A ship is a large boat that travels on water."
+    },
+    {
+      "id": "obj_tow_truck",
+      "word": "tow truck",
+      "fact": "A tow truck helps move a car that cannot drive."
+    },
+    {
+      "id": "obj_toy_car",
+      "word": "toy car",
+      "fact": "A toy car is a small car to play with."
+    },
+    {
+      "id": "obj_tractor",
+      "word": "tractor",
+      "fact": "A tractor helps farmers do jobs on a farm."
+    },
+    {
+      "id": "obj_train",
+      "word": "train",
+      "fact": "A train travels along railway tracks."
+    },
+    {
+      "id": "obj_train_set",
+      "word": "train set",
+      "fact": "A train set is a toy railway with little trains."
+    },
+    {
+      "id": "obj_tram",
+      "word": "tram",
+      "fact": "A tram carries people along tracks in a town or city."
+    },
+    {
+      "id": "obj_truck",
+      "word": "truck",
+      "fact": "A truck carries things from one place to another."
+    },
+    {
+      "id": "obj_ute",
+      "word": "ute",
+      "fact": "A ute has an open space at the back for carrying things."
+    },
+    {
+      "id": "obj_van",
+      "word": "van",
+      "fact": "A van is a vehicle with room for people or things."
     }
   ]
 }

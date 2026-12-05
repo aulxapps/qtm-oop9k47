@@ -69,3 +69,8 @@ VocabularyFacts.json: 41 entries added (96 in all), none replaced.
 ## Round of 5 Dec 2026, 16:45
 Road set with the lavender car, one transaction: all 12 passed; the six earlier pending road candidates were replaced by the consistent golden-shirt set (none was owner-approved). Enclosed transparent areas in the cut-outs (0–6%) were checked against the source: 97–100% of those pixels were backdrop mint (real gaps between arms, legs and bodies), so nothing of the shirt or car shows through.
 Accepted (pending): revised `obj_goanna`, `obj_lyrebird`, `obj_magpie`.
+
+## Round of 5 Dec 2026, 16:49: 22 vehicles + 3 people hair fixes, 23 accepted; 22 vehicle facts
+Accepted (pending): aunty, cousin, sister (hair fixes), ambulance, bike, bus, car, digger, ferry, fire engine, helicopter, motorbike, rocket, ship, tow truck, toy car, tractor, train, train set, tram, truck, ute, van.
+Refused: `obj_crane` 7% near-black (limit 6%: the dark tyres and boom details; lighter grey-lavender tyres would pass). Rejected: `obj_scooter` cut-out kept 46% of its box (limit 50%: the thin upright and deck leave empty space; a chunkier, more compact scooter would pass).
+VocabularyFacts.json: 22 vehicle entries added (118 in all), none replaced.

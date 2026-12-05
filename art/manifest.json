@@ -477,7 +477,12 @@
     "obj_ladybird",
     "village_bg",
     "obj_eagle",
-    "obj_worm"
+    "obj_worm",
+    "obj_car",
+    "obj_helicopter",
+    "obj_rocket",
+    "obj_train",
+    "obj_van"
    ]
   },
   "numberIsland": {
@@ -3233,7 +3238,30 @@
     "obj_vet",
     "obj_goanna",
     "obj_lyrebird",
-    "obj_magpie"
+    "obj_magpie",
+    "obj_ambulance",
+    "obj_aunty",
+    "obj_bike",
+    "obj_bus",
+    "obj_car",
+    "obj_cousin",
+    "obj_digger",
+    "obj_ferry",
+    "obj_fire_engine",
+    "obj_helicopter",
+    "obj_motorbike",
+    "obj_rocket",
+    "obj_ship",
+    "obj_sister",
+    "obj_tow_truck",
+    "obj_toy_car",
+    "obj_tractor",
+    "obj_train",
+    "obj_train_set",
+    "obj_tram",
+    "obj_truck",
+    "obj_ute",
+    "obj_van"
    ]
   },
   "livingStorybooks": {
