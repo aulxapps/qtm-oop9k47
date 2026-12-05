@@ -8,6 +8,8 @@ final class FunnyVoice {
     /// Set while a game is being run off-screen (e.g. to snapshot a library cover).
     static var suppressed = false
     private let synth = AVSpeechSynthesizer()
+    /// True while this voice is talking (background music ducks under it).
+    var isSpeaking: Bool { synth.isSpeaking }
     private var lastSpoke: CFTimeInterval = 0
     private lazy var voice: AVSpeechSynthesisVoice? = {
         AVSpeechSynthesisVoice(language: "en-AU") ?? AVSpeechSynthesisVoice(language: "en-US")

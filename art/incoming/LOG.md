@@ -2026,3 +2026,93 @@
 
 **workshop_squeaky.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 756,448 bytes, sha256 `95bff858c3b21c15871d20adda6226133285cb44e6e42f303a73a5e95838fc5c`
 - ✅ `workshop_squeaky` → Art/Sprites/workshop_squeaky.png 690×900 RGBA (subject fills 76% of its box)
+
+**obj_pony.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 425,724 bytes, sha256 `a3ffbcbe1081d09d631fc62b2055c71be13853ba38de9b8cb5befc7e7311b228`
+- ✅ `obj_pony` → Art/Objects/obj_pony.png 591×825 RGBA (subject fills 61% of its box)
+
+**obj_peacock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 815,035 bytes, sha256 `eebd308b0530fd9898a430a8195b3ef4d3f0de0cc973c62e02c06684cc78617b`
+- ✅ `obj_peacock` → Art/Objects/obj_peacock.png 894×861 RGBA (subject fills 65% of its box)
+
+**obj_puppy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 625,488 bytes, sha256 `a8a2f6239a8b565697384634ce3423f4a92bbb919be50f68d1338396251e65d9`
+- ✅ `obj_puppy` → Art/Objects/obj_puppy.png 615×853 RGBA (subject fills 72% of its box)
+
+**obj_rooster.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 535,535 bytes, sha256 `d2ca795dc69c9b11eca59b52812c97b4d8338f09e655c70fa150b5c37d7a6585`
+- ✅ `obj_rooster` → Art/Objects/obj_rooster.png 688×900 RGBA (subject fills 53% of its box)
+
+**obj_robot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 355,253 bytes, sha256 `50a49d17c8c1eabea3a32ea34365085437d131636bf233acd8a431e27966ebab`
+- ✅ `obj_robot` → Art/Objects/obj_robot.png 602×869 RGBA (subject fills 58% of its box)
+
+**obj_platypus.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 584,895 bytes, sha256 `0802b103b78acc7ecfacaa00167288b41703c05577295e0652afa52426e1326d`
+- ✅ `obj_platypus` → Art/Objects/obj_platypus.png 900×594 RGBA (subject fills 57% of its box)
+
+**obj_rubber_duck.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 400,019 bytes, sha256 `4ebdd560f7062e06e133174c028ba6c6972b78e30c98b6f4aa2d44f2a432c70f`
+- ✅ `obj_rubber_duck` → Art/Objects/obj_rubber_duck.png 650×747 RGBA (subject fills 71% of its box)
+
+**obj_rhino.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 522,273 bytes, sha256 `44d2630c75e84c63b35e78d68c6d99e454f0839c1bea3f56856050ad0c12b8f4`
+- ✅ `obj_rhino` → Art/Objects/obj_rhino.png 718×812 RGBA (subject fills 61% of its box)
+
+**obj_shark.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 438,039 bytes, sha256 `33fe53005a8dbd147bd7bcbbf220ce5104d35db9d51e91bd709c2ba6d48613d4`
+- ✅ `obj_shark` → Art/Objects/obj_shark.png 841×687 RGBA (subject fills 56% of its box)
+
+**obj_wolf.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 685,077 bytes, sha256 `20f0fdb5b7c9b2f86ec70ba932de164bc154d7e1369024828279a52ffd6cb8c0`
+- ✅ `obj_wolf` → Art/Objects/obj_wolf.png 649×900 RGBA (subject fills 67% of its box)
+
+**obj_seahorse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 319,917 bytes, sha256 `b382cf2d9eb189e4e2af58451fec0500648ba6827a9466cf434b478ddad47ddd`
+- ✅ `obj_seahorse` → Art/Objects/obj_seahorse.png 448×866 RGBA (subject fills 58% of its box)
+
+**obj_turkey.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 645,698 bytes, sha256 `e9c32db1375910906b9d5563c03a6b3264f81af87a200acd660c58203365a597`
+- ✅ `obj_turkey` → Art/Objects/obj_turkey.png 821×886 RGBA (subject fills 62% of its box)
+
+**obj_wombat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 918,604 bytes, sha256 `5440106416571db396a40dfbf9079c595c30188ce98297bab3aa09ba20387062`
+- ✅ `obj_wombat` → Art/Objects/obj_wombat.png 846×761 RGBA (subject fills 72% of its box)
+
+**obj_seal.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 561,934 bytes, sha256 `eb394d7d320d159a23f013f0edcc951d5e696332db21f0b719b898415e9953b9`
+- ✅ `obj_seal` → Art/Objects/obj_seal.png 900×617 RGBA (subject fills 55% of its box)
+
+**obj_swan.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 362,855 bytes, sha256 `2a9198011c51ea9a82fe94954a8c3b22abeb92d5113a81c9e80f289a93257565`
+- ✅ `obj_swan` → Art/Objects/obj_swan.png 644×775 RGBA (subject fills 59% of its box)
+
+**obj_sheep.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 684,138 bytes, sha256 `47a270d4bdbdfad7f5aecc38be5c099a9cfc21331ca8481c4011b9ff1bfbbe1b`
+- ✅ `obj_sheep` → Art/Objects/obj_sheep.png 820×896 RGBA (subject fills 60% of its box)
+
+**obj_squirrel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 716,649 bytes, sha256 `9841bb1c79ab9c10c26406a4e2d16d7e75505423887a5b789f4c160ba9ec14b1`
+- ✅ `obj_squirrel` → Art/Objects/obj_squirrel.png 735×805 RGBA (subject fills 69% of its box)
+
+**obj_cockatoo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 601,105 bytes, sha256 `5295b7164d883d8c2a32162f5b1bbf6879ee53b63e36e090165f1beb31f308a0`
+- ✅ `obj_cockatoo` → Art/Objects/obj_cockatoo.png 734×900 RGBA (subject fills 74% of its box)
+
+**obj_goose.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 592,358 bytes, sha256 `22e11b5ec0ec8e91ea2d238dee87a6a9c81f52f51d6506c516075edec3b44a2f`
+- ✅ `obj_goose` → Art/Objects/obj_goose.png 900×871 RGBA (subject fills 69% of its box)
+
+**obj_jelly.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 589,171 bytes, sha256 `46c21579e917cda9ecaa2546e8572fea4b8c7cd6525a4a75ac50ae58a4ff6c2a`
+- ✅ `obj_jelly` → Art/Objects/obj_jelly.png 900×773 RGBA (subject fills 74% of its box)
+
+**cover_buildARobot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,031,019 bytes, sha256 `1ab406e60c49c88eb134c772f62b1447e6016dff2da4549d6b24f6c3a35e0fde`
+- ✅ `cover_buildARobot` → Art/Covers/cover_buildARobot.jpg 1024×1024
+
+**cover_robotWorkshop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,138,477 bytes, sha256 `2a9f32da0e1255dde6a2b39255a9f9ff3d2bb4f696683a0b743f9b5f3b83c2ce`
+- ✅ `cover_robotWorkshop` → Art/Covers/cover_robotWorkshop.jpg 1024×1024
+
+**cover_paintStudio.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,206,780 bytes, sha256 `1dae3aa9c06d430ad7a70fcdbbdbdcc6c361b79bb62878d161f830aabf3d537c`
+- ✅ `cover_paintStudio` → Art/Covers/cover_paintStudio.jpg 1024×1024
+
+**cover_toyWorkshop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,333,462 bytes, sha256 `270151e3507a6132daea5c7e6cac1927741002de0f3ff063ed90759648f1aeec`
+- ✅ `cover_toyWorkshop` → Art/Covers/cover_toyWorkshop.jpg 1024×1024
+
+**cover_feelingsVillage.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,048,337 bytes, sha256 `2f3f323f32dfe63e40bde25afe85a366daa6ca680ccb83859678e329c658becf`
+- ✅ `cover_feelingsVillage` → Art/Covers/cover_feelingsVillage.jpg 1024×1024
+
+**cover_whatHappensNext.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 889,962 bytes, sha256 `c0fc032f6c26ac34c8f5814de78ba60c508fe82dab52d9d6e2aecaa165f9c91d`
+- ✅ `cover_whatHappensNext` → Art/Covers/cover_whatHappensNext.jpg 1024×1024
+
+**cover_wildlifeDiscovery.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,477,140 bytes, sha256 `404778db10329f6c71b038ba78e4f2ae36c13471e2f4ab94e43f735554f3bd8a`
+- ✅ `cover_wildlifeDiscovery` → Art/Covers/cover_wildlifeDiscovery.jpg 1024×1024
+
+**cover_oppositesAdventure.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,083,406 bytes, sha256 `c8d5f83c5e441b09f19d8745089868369a95ebd34c210142f119d3e80721db43`
+- ✅ `cover_oppositesAdventure` → Art/Covers/cover_oppositesAdventure.jpg 1024×1024
+
+**cover_roadSafetyTown.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,349,886 bytes, sha256 `9d8cf87ec779a6dfd7103a098f09208db20842c74424a5cd0a6ec307456e97ba`
+- ✅ `cover_roadSafetyTown` → Art/Covers/cover_roadSafetyTown.jpg 1024×1024
+
+**next_egg.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,705 bytes, sha256 `a1fbe19eb70b2dd2c9fca0da139fc027615c1cdb80a10242efdfa5dabd8bbb98`
+- ✅ `next_egg` → Art/Sprites/next_egg.png 695×811 RGBA (subject fills 60% of its box)

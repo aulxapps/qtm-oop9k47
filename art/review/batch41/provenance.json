@@ -1,0 +1,15 @@
+{
+ "batch": "batch41",
+ "script": "scripts/compose_art_batch41.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "next_egg": {
+   "game": "whatHappensNext",
+   "source_sha256": "a1fbe19eb70b2dd2c9fca0da139fc027615c1cdb80a10242efdfa5dabd8bbb98",
+   "bundled": "PoopMachine/Art/Sprites/next_egg.png",
+   "bundled_sha256": "7b6f6da1b80079920d116c082b53a9a952bb40a61fbc095033d05a07c20adba0",
+   "bundled_bytes": 67392,
+   "made_from": "drawn entirely in the script (an egg with a small crack in a straw nest)"
+  }
+ }
+}

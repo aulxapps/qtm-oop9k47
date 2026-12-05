@@ -26,7 +26,9 @@ struct GamePlayerView: View {
             }
         }
         .ignoresSafeArea()
-        .onAppear { FunnyVoice.shared.teach(entry.spokenName) }
+        .onAppear { FunnyVoice.shared.teach(entry.spokenName); OopsyMusic.shared.enter(entry.id) }   // music: developer preview only
+        .onDisappear { OopsyMusic.shared.leave(); LearningNarrator.shared.stop() }
+        .onChange(of: paused) { _, p in OopsyMusic.shared.setPaused(p) }
     }
 }
 

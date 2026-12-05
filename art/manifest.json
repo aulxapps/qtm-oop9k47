@@ -3157,7 +3157,27 @@
     "obj_bat",
     "obj_bee",
     "obj_bird",
-    "obj_calf"
+    "obj_calf",
+    "obj_pony",
+    "obj_peacock",
+    "obj_puppy",
+    "obj_rooster",
+    "obj_robot",
+    "obj_platypus",
+    "obj_rubber_duck",
+    "obj_rhino",
+    "obj_shark",
+    "obj_wolf",
+    "obj_seahorse",
+    "obj_turkey",
+    "obj_wombat",
+    "obj_seal",
+    "obj_swan",
+    "obj_sheep",
+    "obj_squirrel",
+    "obj_cockatoo",
+    "obj_goose",
+    "obj_jelly"
    ]
   },
   "livingStorybooks": {
@@ -3687,6 +3707,9 @@
      "wildlife_hollow",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_wildlifeDiscovery"
    ]
   },
   "oceanLab": {
@@ -3840,7 +3863,8 @@
     "feelings_happy",
     "feelings_sad",
     "feelings_sleepy",
-    "feelings_surprised"
+    "feelings_surprised",
+    "cover_feelingsVillage"
    ]
   },
   "animalDoctor": {
@@ -4159,6 +4183,9 @@
      "road_bright",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_roadSafetyTown"
    ]
   },
   "recyclingCentre": {
@@ -4465,7 +4492,8 @@
     "obj_wheels",
     "robot_blueprint",
     "robot_button",
-    "robot_spanner"
+    "robot_spanner",
+    "cover_buildARobot"
    ]
   },
   "whatHappensNext": {
@@ -4560,6 +4588,10 @@
      "next_night",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_whatHappensNext",
+    "next_egg"
    ]
   },
   "oppositesAdventure": {
@@ -4654,6 +4686,9 @@
      "opposites_asleep",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "cover_oppositesAdventure"
    ]
   },
   "aroundTheWorld": {
@@ -6135,7 +6170,8 @@
     "workshop_music",
     "workshop_screwdriver",
     "workshop_sleepy",
-    "workshop_squeaky"
+    "workshop_squeaky",
+    "cover_robotWorkshop"
    ]
   },
   "pirateIsland": {
@@ -6697,7 +6733,8 @@
     "toyshop_sandpaper",
     "obj_buttons",
     "obj_ribbon",
-    "obj_sail"
+    "obj_sail",
+    "cover_toyWorkshop"
    ]
   },
   "paintStudio": {
@@ -6772,7 +6809,8 @@
     "obj_frame",
     "paint_brush",
     "paint_pencil",
-    "paint_wand"
+    "paint_wand",
+    "cover_paintStudio"
    ]
   }
  }

@@ -1,0 +1,53 @@
+{
+  "provenance": "Original note sequences and synthesized waveforms created locally for Oopsy. No borrowed melodies, recordings, samples, or paid APIs.",
+  "sample_rate": 24000,
+  "channels": 1,
+  "tracks": [
+    {
+      "filename": "fun_playground.wav",
+      "sha256": "58913d0397b26b800b2e79335063a02f2ca1cb0b305909af86f28a3a331fced1",
+      "bpm": 100,
+      "seconds": 9.6,
+      "peak_dBFS": -15.92,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "learning_garden.wav",
+      "sha256": "6013cca666a7eb539e7bc8c74b37c2a6119220408d78e10059e54a94c7000034",
+      "bpm": 84,
+      "seconds": 11.43,
+      "peak_dBFS": -15.92,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "art_and_creativity.wav",
+      "sha256": "98fd7f65fd866d9826f197b153f8dee7c96afac5feeffd0d451f6f34bbd66e95",
+      "bpm": 92,
+      "seconds": 10.43,
+      "peak_dBFS": -15.96,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "adventure_explorer.wav",
+      "sha256": "73981d66e41f1921087ae7c03bbdb42c469dc1a301e8d1066431d2e3b91caafd",
+      "bpm": 108,
+      "seconds": 8.89,
+      "peak_dBFS": -15.92,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    },
+    {
+      "filename": "calm_care_and_bedtime.wav",
+      "sha256": "166995a87059d1c72daf800239656a3b89852a81e8c0abcfa5f2435cf32f217f",
+      "bpm": 70,
+      "seconds": 13.71,
+      "peak_dBFS": -17.64,
+      "loop": "soft boundary fade; device QA pending",
+      "approval": "developer preview only"
+    }
+  ],
+  "playback_policy": "Optional music only. Default gentle gain. Fade transitions; stop on backgrounding, respect master/music controls and duck or pause for all narration, phonics and learning prompts. No music during sensitive/quiet care tasks when it would distract."
+}

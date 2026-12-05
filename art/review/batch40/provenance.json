@@ -1,0 +1,79 @@
+{
+ "batch": "batch40",
+ "script": "scripts/compose_art_batch40.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_buildARobot": {
+   "game": "buildARobot",
+   "source_sha256": "1ab406e60c49c88eb134c772f62b1447e6016dff2da4549d6b24f6c3a35e0fde",
+   "bundled": "PoopMachine/Art/Covers/cover_buildARobot.jpg",
+   "bundled_sha256": "c8b444f5438dc6688bca072bf6ce835d9240f1d4afa2cfa5186358956a7f8d98",
+   "bundled_bytes": 125090,
+   "made_from": "supplied original (sha256 1ab406e60c49c88eb134c772f62b1447e6016dff2da4549d6b24f6c3a35e0fde), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_robotWorkshop": {
+   "game": "robotWorkshop",
+   "source_sha256": "2a9f32da0e1255dde6a2b39255a9f9ff3d2bb4f696683a0b743f9b5f3b83c2ce",
+   "bundled": "PoopMachine/Art/Covers/cover_robotWorkshop.jpg",
+   "bundled_sha256": "f679cb15464d7a17add7c221dab1a3302ddbde7b5f6b9b68c406381f26b2135d",
+   "bundled_bytes": 143056,
+   "made_from": "supplied original (sha256 2a9f32da0e1255dde6a2b39255a9f9ff3d2bb4f696683a0b743f9b5f3b83c2ce), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_paintStudio": {
+   "game": "paintStudio",
+   "source_sha256": "1dae3aa9c06d430ad7a70fcdbbdbdcc6c361b79bb62878d161f830aabf3d537c",
+   "bundled": "PoopMachine/Art/Covers/cover_paintStudio.jpg",
+   "bundled_sha256": "3da45cc4818afdf8689a0a06863db06aa83bf9ae37bfa7c7af6c91b347fa6437",
+   "bundled_bytes": 167704,
+   "made_from": "supplied original (sha256 1dae3aa9c06d430ad7a70fcdbbdbdcc6c361b79bb62878d161f830aabf3d537c), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_toyWorkshop": {
+   "game": "toyWorkshop",
+   "source_sha256": "270151e3507a6132daea5c7e6cac1927741002de0f3ff063ed90759648f1aeec",
+   "bundled": "PoopMachine/Art/Covers/cover_toyWorkshop.jpg",
+   "bundled_sha256": "061d9a325ced7e7be739ea47b55f7a46b8389d2b401472f40861cde38eed801f",
+   "bundled_bytes": 192264,
+   "made_from": "supplied original (sha256 270151e3507a6132daea5c7e6cac1927741002de0f3ff063ed90759648f1aeec), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_feelingsVillage": {
+   "game": "feelingsVillage",
+   "source_sha256": "2f3f323f32dfe63e40bde25afe85a366daa6ca680ccb83859678e329c658becf",
+   "bundled": "PoopMachine/Art/Covers/cover_feelingsVillage.jpg",
+   "bundled_sha256": "9ad4a9d69b2193dcc531d05fcc696bb73ce41900bb38f568ed6dc24b54943394",
+   "bundled_bytes": 138100,
+   "made_from": "supplied original (sha256 2f3f323f32dfe63e40bde25afe85a366daa6ca680ccb83859678e329c658becf), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_whatHappensNext": {
+   "game": "whatHappensNext",
+   "source_sha256": "c0fc032f6c26ac34c8f5814de78ba60c508fe82dab52d9d6e2aecaa165f9c91d",
+   "bundled": "PoopMachine/Art/Covers/cover_whatHappensNext.jpg",
+   "bundled_sha256": "590de37c5ee581fe0aefcd0d3d9f42394033807503b8a9baecc4c00a5a8f205b",
+   "bundled_bytes": 71304,
+   "made_from": "supplied original (sha256 c0fc032f6c26ac34c8f5814de78ba60c508fe82dab52d9d6e2aecaa165f9c91d), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_wildlifeDiscovery": {
+   "game": "wildlifeDiscovery",
+   "source_sha256": "404778db10329f6c71b038ba78e4f2ae36c13471e2f4ab94e43f735554f3bd8a",
+   "bundled": "PoopMachine/Art/Covers/cover_wildlifeDiscovery.jpg",
+   "bundled_sha256": "fb283293921a04efc9c8f018cf47d33d392a8ce4a0108d82ac5ca4a17d902911",
+   "bundled_bytes": 231857,
+   "made_from": "supplied original (sha256 404778db10329f6c71b038ba78e4f2ae36c13471e2f4ab94e43f735554f3bd8a), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_oppositesAdventure": {
+   "game": "oppositesAdventure",
+   "source_sha256": "c8d5f83c5e441b09f19d8745089868369a95ebd34c210142f119d3e80721db43",
+   "bundled": "PoopMachine/Art/Covers/cover_oppositesAdventure.jpg",
+   "bundled_sha256": "61e8833b9b5dcdf8652ce2d9b04de29f73b3351e5f39cb00ea03299d40aa910f",
+   "bundled_bytes": 116265,
+   "made_from": "supplied original (sha256 c8d5f83c5e441b09f19d8745089868369a95ebd34c210142f119d3e80721db43), already 1024\u00d71024, copied unchanged"
+  },
+  "cover_roadSafetyTown": {
+   "game": "roadSafetyTown",
+   "source_sha256": "9d8cf87ec779a6dfd7103a098f09208db20842c74424a5cd0a6ec307456e97ba",
+   "bundled": "PoopMachine/Art/Covers/cover_roadSafetyTown.jpg",
+   "bundled_sha256": "fbc86838d31d62a01e0a0bfc918eb4468cba669f3d2f22af2980e24bab4c361b",
+   "bundled_bytes": 195126,
+   "made_from": "supplied original (sha256 9d8cf87ec779a6dfd7103a098f09208db20842c74424a5cd0a6ec307456e97ba), already 1024\u00d71024, copied unchanged"
+  }
+ }
+}

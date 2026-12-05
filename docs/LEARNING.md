@@ -1,0 +1,37 @@
+# Learning narration, child name and game music (developer preview)
+
+Owner direction, 5 Dec 2026. Everything here is **developer-only** (`-devGames`); children hear none of it until the owner approves. Voice selection (five auditions) is untouched: no recorded or generated character voice is used.
+
+## Teach before asking (shared choice-game base)
+`ChoiceGameScene` (PlayHelpers.swift) is the base of every "choose one" learning game (`QuizGameScene` and its 16 games, plus Big and Small World). With narration on, each round:
+1. **Teaches** every word the child has not met this session: "This is a lion." then, slower, "Lion!", then one short true fact when there is a reviewed one (`VocabularyFacts.json`, 55 words). The card being named gently bounces in time (a gold outline only under Reduce Motion).
+2. **Asks** the question.
+3. **Right answer:** the game's own praise; now and then (every third right answer) a supportive line with the child's name, if a grown-up set one: "Good job, Alex! You're doing really well!"
+4. **Wrong answer:** "Nearly! This one is the lion." while the right card bounces, then "Let's try again." Nothing is lost; no "wrong", "no" or "bad".
+5. **Replay:** tapping the question repeats the last teaching at any time.
+
+Letters (`teachLetter`) say the letter name, then its **sound** from IPA (`Phonics.ipa`, e.g. M → /mː/), never the name twice. Numbers count with the things ("one, two, three. Three apples!"). Colours and shapes are shown and named ("This colour is red. Red!").
+
+**One voice at a time:** the narrator stops Phonics, the Oopsy voice and itself before every line; any Oopsy voice stops the narrator. Background music ducks to silence while anyone speaks.
+
+**Teaching voice:** the device's own offline Australian English voice, preferring a clear female voice when installed; warm pace (0.42), single words slower (0.34). It is an original setting of the system voice and imitates no real person. Oopsy's playful reactions stay separate.
+
+## Child's first name (grown-ups only)
+Behind the parental gate (Settings → "Learning voice (preview)", developer preview only): an optional first name or nickname (letters, spaces, hyphen, apostrophe; up to 20), a switch "Use the name in praise" (**off** until turned on), and "Clear name". Stored in this device's UserDefaults only: never synced, sent, logged or used for analytics; no surname, birthday or account. Without a name, every line reads naturally.
+
+## Background music by activity
+Five original loops (owner pack, hashes in `audio/review/oopsy-music-preview/`), chosen per game in `GameMusic`:
+
+| Loop | Games |
+|---|---|
+| Learning garden | number, colour, shape, pattern, puzzle, sorting and science-discovery games |
+| Adventure explorer | space, ocean, wildlife, world travel, pirates, castle, airport, beach, snow, trains, dinosaurs |
+| Art & creativity | paint, toy, robot building, construction, fashion, dollhouse, ice cream, bakery, sand, puppets |
+| Fun playground | car wash, theme park, bubbles, monsters, surprise eggs, Poop Machine, farm, dragon |
+| Calm care & bedtime | Feelings Village, Animal Spa, Shadow Theatre |
+| **Silence** | phonics and word teaching (Alphabet Village, Phonics Express, Writing Garden, First 500 Words), read-aloud stories, quiet care routines (Animal Doctor, Potty Adventure, Healthy Habits) and games with their own music |
+
+One loop at a time (the old one fades out fully before the next fades in), gentle level (0.35 × parent volume), follows the master sound and music switches live, pauses with the game (parent sheet, rest time), stops when the app goes to the background. Any game not listed stays silent.
+
+## Tests
+`PoopMachineTests/LearningNarrationTests.swift` (name cleaning, opt-in, local storage and clearing, developer gate, teaching lines, phonics sounds, praise frequency, warm modelling, music mapping, bundled loops, facts) and `PoopMachineUITests/LearningNarrationUITests.swift` (the grown-ups' name controls). `scripts/check_learning.py` checks the same promises on every check run. Native runs are unverified while GitHub Actions cannot start.

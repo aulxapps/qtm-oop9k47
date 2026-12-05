@@ -5,6 +5,8 @@ import AVFoundation
 final class Phonics {
     static let shared = Phonics()
     private let synth = AVSpeechSynthesizer()
+    /// True while this voice is talking (background music ducks under it).
+    var isSpeaking: Bool { synth.isSpeaking }
     private lazy var voice: AVSpeechSynthesisVoice? = {
         let au = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-AU" }
         return au.max { $0.quality.rawValue < $1.quality.rawValue } ?? AVSpeechSynthesisVoice(language: "en-AU")

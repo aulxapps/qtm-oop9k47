@@ -3,40 +3,20 @@ missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Spr
 missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 missing,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
 missing,obj_caterpillar.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_cockatoo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_deer.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_goose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_horse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_jelly.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_lobster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_peacock.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_platypus.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_pony.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_possum.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_puppy.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_rhino.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_roboarms.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_robobody.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_robohead.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_robolegs.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robot.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_rooster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_rubber_duck.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_seahorse.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_seal.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_shark.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_sheep.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_squirrel.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_starfish.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_swan.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_turkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_wolf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_wombat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,paint_butterfly.png,1024×1024 on mint,yes,sprite,paintStudio,Art/Sprites,"A finished painting on an easel: a butterfly in pink, yellow and blue.",paintStudio-art.md
 missing,paint_fish.png,1024×1024 on mint,yes,sprite,paintStudio,Art/Sprites,"A finished painting on the same easel: a fish in blue, pink and green.",paintStudio-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
@@ -66,20 +46,11 @@ missing,wildlife_platypus.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Ar
 missing,wildlife_possum.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A ringtail possum with big eyes.,wildlifeDiscovery-art.md
 missing,wildlife_wombat.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A round wombat, side view.",wildlifeDiscovery-art.md
 missing,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot with springy legs in a ready-to-dance pose, lavender.",robotWorkshop-art.md
-missing,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
-missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
 missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
 missing,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jpg),Cover: a tray of pastel play sand with a star shape pressed out and a little roller. No text.,kineticSand-art.md
 missing,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
-missing,cover_oppositesAdventure.png,1024×1024 RGB,no,cover,oppositesAdventure,Art/Covers (jpg),"Cover: a big elephant and a tiny mouse on a see-saw, the mouse up and the elephant down. No text.",oppositesAdventure-art.md
-missing,cover_paintStudio.png,1024×1024 RGB,no,cover,paintStudio,Art/Covers (jpg),"Cover: an easel with a bright butterfly painting, pots of paint and a brush leaving a rainbow stroke. No text.",paintStudio-art.md
-missing,cover_roadSafetyTown.png,1024×1024 RGB,no,cover,roadSafetyTown,Art/Covers (jpg),"Cover: a toy town street with a zebra crossing, a pedestrian light and a child holding a grown-up's hand. No text.",roadSafetyTown-art.md
-missing,cover_robotWorkshop.png,1024×1024 RGB,no,cover,robotWorkshop,Art/Covers (jpg),"Cover: a friendly robot on a workbench being polished, a battery and a spring beside it. No text.",robotWorkshop-art.md
-missing,cover_toyWorkshop.png,1024×1024 RGB,no,cover,toyWorkshop,Art/Covers (jpg),"Cover: a cosy toymaker's bench with a half-painted toy car, a teddy and curls of wood shavings. No text.",toyWorkshop-art.md
-missing,cover_whatHappensNext.png,1024×1024 RGB,no,cover,whatHappensNext,Art/Covers (jpg),"Cover: two picture cards side by side with a gold arrow-free path of dots between them: an egg, then a chick. No text.",whatHappensNext-art.md
-missing,cover_wildlifeDiscovery.png,1024×1024 RGB,no,cover,wildlifeDiscovery,Art/Covers (jpg),"Cover: a koala in a gum tree, a kangaroo with a joey and a kookaburra on a branch. No text.",wildlifeDiscovery-art.md
 missing,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
 missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
 missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
@@ -122,7 +93,6 @@ missing,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,
 missing,next_candles.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a cake with three lit candles.,whatHappensNext-art.md
 missing,next_clean.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: the same puppy clean and fluffy in a towel.,whatHappensNext-art.md
 missing,next_dough.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a ball of dough on a tray at an open toy oven.,whatHappensNext-art.md
-missing,next_egg.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an egg with a small crack.,whatHappensNext-art.md
 missing,next_frog.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
 missing,next_icecube.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an ice cube on a plate in sunshine.,whatHappensNext-art.md
 missing,next_melted.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: a puddle with the snowman's hat, scarf and carrot.",whatHappensNext-art.md
@@ -609,6 +579,7 @@ candidate,obj_camel.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWor
 candidate,obj_carriage.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_cat.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_chick.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_cockatoo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_cow.png,1024×1024 on mint,yes,sprite,alphabetVillage trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_dog.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
@@ -623,10 +594,12 @@ candidate,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Word
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_giraffe.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_goat.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_goose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_guinea_pig.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hedgehog.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hen.png,1024×1024 on mint,yes,sprite,trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_hippo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_jelly.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_jellyfish.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_kangaroo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_kitten.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -644,18 +617,35 @@ candidate,obj_otter.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Object
 candidate,obj_owl.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 candidate,obj_panda.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_parrot.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
+candidate,obj_peacock.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_penguin.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_pig.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland trainJourney first500Words,Art/Objects,Characters.,numberIsland-art.md
+candidate,obj_platypus.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_polarbear.png,1024×1024 on mint,yes,sprite,aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_pony.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_puppy.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_rabbit.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland trainJourney first500Words,Art/Objects,Characters.,numberIsland-art.md
+candidate,obj_rhino.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_robot.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_rooster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_rubber_duck.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_seahorse.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_seal.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_shark.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_sheep.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_snail.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_snake.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
+candidate,obj_squirrel.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_swan.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_teddy.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words myLittleDragon themePark snowWonderland miniatureAirport interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_tiger.png,1024×1024 on mint,yes,sprite,animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_trex.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
+candidate,obj_turkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_turtle.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_unicorn.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_whale.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_wolf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_wombat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_yak.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_zebra.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,orchestra_bears.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three bear cubs on the same bandstand, hands ready.",animalOrchestra-art.md
@@ -681,10 +671,12 @@ candidate,cover_animalSpa.png,1024×1024 RGB,no,cover,animalSpa,Art/Covers (jpg)
 candidate,cover_aroundTheWorld.png,1024×1024 RGB,no,cover,aroundTheWorld,Art/Covers (jpg),"Cover: a little globe with a penguin, a kangaroo and a giraffe standing around it, a tiny aeroplane circling. No text.",aroundTheWorld-art.md
 candidate,cover_bigSmallWorld.png,1024×1024 RGB,no,cover,bigSmallWorld,Art/Covers (jpg),"Cover: Panda between a very big apple and a very small apple, arms showing ""big"". No text.",bigSmallWorld-art.md
 candidate,cover_bubbleUniverse.png,1024×1024 RGB,no,cover,bubbleUniverse,Art/Covers (jpg),"Cover: shiny soap bubbles of many sizes drifting over a bowl, one with a tiny star inside. No text.",bubbleUniverse-art.md
+candidate,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 candidate,cover_colourLab.png,1024×1024 RGB,no,cover,colourLab,Art/Covers (jpg),"Cover: red, yellow and blue flasks on a shelf, a mixing bowl and a paintbrush on a bench. No text.",colourLab-art.md
 candidate,cover_dinoNursery.png,1024×1024 RGB,no,cover,dinoNursery,Art/Covers (jpg),"Cover: a nest with a whole egg and a cracked egg, a melon slice, a sleepy volcano. No text.",dinoNursery-art.md
 candidate,cover_discoverUniverse.png,1024×1024 RGB,no,cover,discoverUniverse,Art/Covers (jpg),"Cover: a toy telescope under a sky with a moon, a ringed planet and a little rocket. No text.",discoverUniverse-art.md
 candidate,cover_fantasyCastle.png,1024×1024 RGB,no,cover,fantasyCastle,Art/Covers (jpg),Cover: a pastel storybook castle on a hill with flags flying and a rainbow path to its gate. No text.,fantasyCastle-art.md
+candidate,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
 candidate,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
 candidate,cover_healthyHabits.png,1024×1024 RGB,no,cover,healthyHabits,Art/Covers (jpg),"Cover: a toothbrush, a bar of soap and an apple standing together like friends, sparkles around them. No text.",healthyHabits-art.md
 candidate,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
@@ -700,6 +692,8 @@ candidate,cover_numberConstruction.png,1024×1024 RGB,no,cover,numberConstructio
 candidate,cover_numberIsland.png,1024×1024 RGB,no,cover,numberIsland,Art/Covers (jpg),"Cover: an island with a palm, a boat, three fruits to count. No numerals.",numberIsland-art.md
 candidate,cover_oceanLab.png,1024×1024 RGB,no,cover,oceanLab,Art/Covers (jpg),"Cover: a clear water tank with a toy duck floating and a pebble on the bottom, a little crab watching. No text.",oceanLab-art.md
 candidate,cover_oceanParadise.png,1024×1024 RGB,no,cover,oceanParadise,Art/Covers (jpg),"Cover: an open treasure chest on the sea floor, corals, seaweed, bubbles, fish food. No text.",oceanParadise-art.md
+candidate,cover_oppositesAdventure.png,1024×1024 RGB,no,cover,oppositesAdventure,Art/Covers (jpg),"Cover: a big elephant and a tiny mouse on a see-saw, the mouse up and the elephant down. No text.",oppositesAdventure-art.md
+candidate,cover_paintStudio.png,1024×1024 RGB,no,cover,paintStudio,Art/Covers (jpg),"Cover: an easel with a bright butterfly painting, pots of paint and a brush leaving a rainbow stroke. No text.",paintStudio-art.md
 candidate,cover_patternRailway.png,1024×1024 RGB,no,cover,patternRailway,Art/Covers (jpg),"Cover: a little toy train seen from the side, travelling left, three open wagons carrying apple, ant, apple (a pattern you can read at a glance). Soft hills behind. No text.",patternRailway-art.md
 candidate,cover_phonicsExpress.png,1024×1024 RGB,no,cover,phonicsExpress,Art/Covers (jpg),"Cover: a toy engine pulling three wagons, a blank toy block on each, soft sound curves from the engine. No letters.",phonicsExpress-art.md
 candidate,cover_pirateIsland.png,1024×1024 RGB,no,cover,pirateIsland,Art/Covers (jpg),"Cover: a little pirate ship sailing towards an island with a palm tree, a friendly parrot on the mast. No text.",pirateIsland-art.md
@@ -707,6 +701,8 @@ candidate,cover_pottyAdventure.png,1024×1024 RGB,no,cover,pottyAdventure,Art/Co
 candidate,cover_puppetTheatre.png,1024×1024 RGB,no,cover,puppetTheatre,Art/Covers (jpg),Cover: a small puppet theatre with a lion and a mouse puppet peeking over the stage. No text.,puppetTheatre-art.md
 candidate,cover_puzzleKingdom.png,1024×1024 RGB,no,cover,puzzleKingdom,Art/Covers (jpg),"Cover: a little castle made of four big jigsaw-like squares, one square floating in to complete it, a gold crown on top. No text.",puzzleKingdom-art.md
 candidate,cover_recyclingCentre.png,1024×1024 RGB,no,cover,recyclingCentre,Art/Covers (jpg),"Cover: three smiling bins in a row with a newspaper, a bottle and an apple core hopping towards them. No text.",recyclingCentre-art.md
+candidate,cover_roadSafetyTown.png,1024×1024 RGB,no,cover,roadSafetyTown,Art/Covers (jpg),"Cover: a toy town street with a zebra crossing, a pedestrian light and a child holding a grown-up's hand. No text.",roadSafetyTown-art.md
+candidate,cover_robotWorkshop.png,1024×1024 RGB,no,cover,robotWorkshop,Art/Covers (jpg),"Cover: a friendly robot on a workbench being polished, a battery and a spring beside it. No text.",robotWorkshop-art.md
 candidate,cover_seedToFlower.png,1024×1024 RGB,no,cover,seedToFlower,Art/Covers (jpg),"Cover: a row of four pots showing seed, sprout, bud and open flower, a bee above the last. No text.",seedToFlower-art.md
 candidate,cover_shadowTheatre.png,1024×1024 RGB,no,cover,shadowTheatre,Art/Covers (jpg),"Cover: a small puppet-theatre screen glowing warm cream with the shadow of an apple on it, curtains at the sides. No text.",shadowTheatre-art.md
 candidate,cover_shapeFactory.png,1024×1024 RGB,no,cover,shapeFactory,Art/Covers (jpg),"Cover: shapes riding a toy factory belt, gears behind. No text.",shapeFactory-art.md
@@ -715,9 +711,12 @@ candidate,cover_spaceStation.png,1024×1024 RGB,no,cover,spaceStation,Art/Covers
 candidate,cover_squishyMonsterLand.png,1024×1024 RGB,no,cover,squishyMonsterLand,Art/Covers (jpg),"Cover: three squishy monsters squashed together in a hug, one wearing a tiny hat. No text.",squishyMonsterLand-art.md
 candidate,cover_surpriseEggKingdom.png,1024×1024 RGB,no,cover,surpriseEggKingdom,Art/Covers (jpg),"Cover: a giant golden egg with a crack and a tiny crown on top, sparkles peeking out. No text.",surpriseEggKingdom-art.md
 candidate,cover_themePark.png,1024×1024 RGB,no,cover,themePark,Art/Covers (jpg),"Cover: a toy carousel with a teddy and a bunny riding, balloons, bunting. No text.",themePark-art.md
+candidate,cover_toyWorkshop.png,1024×1024 RGB,no,cover,toyWorkshop,Art/Covers (jpg),"Cover: a cosy toymaker's bench with a half-painted toy car, a teddy and curls of wood shavings. No text.",toyWorkshop-art.md
 candidate,cover_trainJourney.png,1024×1024 RGB,no,cover,trainJourney,Art/Covers (jpg),"Cover: a toy engine and a coach on a track, a blank station sign, far-off mountains. No text.",trainJourney-art.md
 candidate,cover_ultimatePoopMachine.png,1024×1024 RGB,no,cover,ultimatePoopMachine,Art/Covers (jpg),Cover: the Poop Machine mid-rumble with an apple dropping into its funnel and the original Plop waving from the chute. No text.,ultimatePoopMachine-art.md
 candidate,cover_weatherScientist.png,1024×1024 RGB,no,cover,weatherScientist,Art/Covers (jpg),"Cover: a child-sized weather station: a sun peeking from behind a cloud, an umbrella and a kite. No text.",weatherScientist-art.md
+candidate,cover_whatHappensNext.png,1024×1024 RGB,no,cover,whatHappensNext,Art/Covers (jpg),"Cover: two picture cards side by side with a gold arrow-free path of dots between them: an egg, then a chick. No text.",whatHappensNext-art.md
+candidate,cover_wildlifeDiscovery.png,1024×1024 RGB,no,cover,wildlifeDiscovery,Art/Covers (jpg),"Cover: a koala in a gum tree, a kangaroo with a joey and a kookaburra on a branch. No text.",wildlifeDiscovery-art.md
 candidate,cover_wonderMachine.png,1024×1024 RGB,no,cover,wonderMachine,Art/Covers (jpg),"Cover: a marble run: hopper, two ramps, paddle wheel, gear, bell, bucket, marbles. No text.",wonderMachine-art.md
 candidate,cover_writingGarden.png,1024×1024 RGB,no,cover,writingGarden,Art/Covers (jpg),"Cover: a traced wavy line with flowers growing along it, a toy pencil, a butterfly. No letters.",writingGarden-art.md
 candidate,airport_belt.png,512×512 on mint,no,sprite,miniatureAirport,Art/Sprites,Button picture: a suitcase on a conveyor belt.,miniatureAirport-art.md
@@ -810,6 +809,7 @@ candidate,monster_feather.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/
 candidate,monster_hand.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: an open child's hand.,squishyMonsterLand-art.md
 candidate,monster_hug.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: two arms hugging a heart.,squishyMonsterLand-art.md
 candidate,monster_spring.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a bouncy spring.,squishyMonsterLand-art.md
+candidate,next_egg.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an egg with a small crack.,whatHappensNext-art.md
 candidate,numcon_bg.png,1024×1536 RGB,no,background,numberConstruction,Art/Scenes (jpg),"Toy building site: pale sky and a low fence in the top half with a **plain, level sandy strip across rows 420–620** (the digger and its row of up to six blocks sit there); calm sand below for the number cards. No blocks, vehicles or signs painted in.",numberConstruction-art.md
 candidate,numcon_block.png,512×512 on mint,no,sprite,numberConstruction,Art/Sprites,"One building block, front view, square with soft corners, golden yellow, plain (no letter, number or dots). Up to six are shown in a row, touching, so the sides must be straight.",numberConstruction-art.md
 candidate,numcon_digger.png,1024×1024 on mint,no,sprite,numberConstruction,Art/Sprites,"Toy digger, side view, facing right (towards the blocks), turquoise with a coral bucket, wheels on the bottom edge.",numberConstruction-art.md

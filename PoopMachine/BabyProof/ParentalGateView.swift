@@ -218,6 +218,8 @@ struct ParentSettingsView: View {
                     Text("Sound & feel")
                 }
 
+                if GameCatalog.showsInDevelopment { ChildNameSection() }   // developer preview only
+
                 Section {
                     Toggle(isOn: $keepAwake) { Label("Keep screen awake while playing", systemImage: "sun.max.fill") }
                     Picker(selection: $sessionLimit) {

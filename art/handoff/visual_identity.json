@@ -1,0 +1,4176 @@
+{
+ "games": {
+  "alphabetVillage": {
+   "cover": "cover_alphabetVillage",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#f0d0d0",
+     0.03
+    ],
+    [
+     "#f0b090",
+     0.03
+    ],
+    [
+     "#f0d0b0",
+     0.02
+    ],
+    [
+     "#503030",
+     0.02
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_alphabetVillage",
+    "village_interior",
+    "obj_apple",
+    "obj_aeroplane",
+    "obj_ant",
+    "obj_alligator",
+    "obj_banana",
+    "obj_bear",
+    "obj_ball",
+    "obj_butterfly",
+    "obj_cow",
+    "obj_cat",
+    "obj_dog",
+    "obj_duck",
+    "obj_drum",
+    "obj_elephant",
+    "obj_egg",
+    "obj_frog",
+    "obj_fish",
+    "obj_flower",
+    "obj_fox",
+    "obj_grapes",
+    "obj_goat",
+    "obj_giraffe",
+    "obj_guitar",
+    "obj_honey",
+    "obj_hippo",
+    "obj_jellyfish",
+    "obj_kiwi_fruit",
+    "obj_koala",
+    "obj_kangaroo",
+    "obj_kite",
+    "obj_lemon",
+    "obj_lion",
+    "obj_leaf",
+    "obj_mango",
+    "obj_monkey",
+    "obj_mouse",
+    "obj_moon",
+    "obj_nest",
+    "obj_noodles",
+    "obj_orange",
+    "obj_otter",
+    "obj_octopus",
+    "obj_owl",
+    "obj_pig",
+    "obj_penguin",
+    "obj_parrot",
+    "obj_rabbit",
+    "obj_strawberry",
+    "obj_snake",
+    "obj_snail",
+    "obj_tomato",
+    "obj_turtle",
+    "obj_teddy",
+    "obj_umbrella",
+    "obj_unicorn",
+    "obj_violin",
+    "obj_watermelon",
+    "obj_whale",
+    "obj_box",
+    "obj_trex",
+    "obj_yak",
+    "obj_zebra",
+    "obj_chick"
+   ],
+   "missing": [
+    "village_bg",
+    "village_house_0",
+    "village_house_1",
+    "village_house_2",
+    "village_house_3",
+    "village_house_4",
+    "village_house_5",
+    "village_door",
+    "obj_cake",
+    "obj_car",
+    "obj_donut",
+    "obj_eagle",
+    "obj_helicopter",
+    "obj_horse",
+    "obj_ice_cream",
+    "obj_iguana",
+    "obj_insect",
+    "obj_juice",
+    "obj_jeep",
+    "obj_ladybird",
+    "obj_nuts",
+    "obj_pear",
+    "obj_queens_crown",
+    "obj_quail",
+    "obj_rice_ball",
+    "obj_rocket",
+    "obj_rainbow",
+    "obj_sun",
+    "obj_train",
+    "obj_ufo",
+    "obj_van",
+    "obj_volcano",
+    "obj_worm",
+    "obj_yoghurt",
+    "obj_yoyo",
+    "obj_yacht",
+    "obj_zucchini"
+   ]
+  },
+  "animalDoctor": {
+   "cover": "cover_animalDoctor",
+   "scene": "doctor_bg",
+   "cover_palette": [
+    [
+     "#b0d0f0",
+     0.61
+    ],
+    [
+     "#d0b0f0",
+     0.03
+    ],
+    [
+     "#f0b0f0",
+     0.03
+    ],
+    [
+     "#f0f0f0",
+     0.03
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0d0",
+     0.44
+    ],
+    [
+     "#f0d0f0",
+     0.34
+    ],
+    [
+     "#d0f0f0",
+     0.13
+    ],
+    [
+     "#f0f0f0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_animalDoctor",
+    "doctor_bg",
+    "doctor_puppy",
+    "doctor_kitten",
+    "doctor_bunny",
+    "doctor_heart",
+    "doctor_hug",
+    "doctor_torch",
+    "obj_stethoscope",
+    "obj_thermometer",
+    "obj_bandage",
+    "obj_cotton",
+    "obj_water",
+    "obj_carrot"
+   ],
+   "missing": []
+  },
+  "animalFashionStudio": {
+   "cover": "cover_animalFashionStudio",
+   "scene": "fashion_bg",
+   "cover_palette": [
+    [
+     "#f0d0b0",
+     0.1
+    ],
+    [
+     "#f0b0b0",
+     0.09
+    ],
+    [
+     "#f0b090",
+     0.08
+    ],
+    [
+     "#d09090",
+     0.06
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0f0d0",
+     0.45
+    ],
+    [
+     "#f0d0f0",
+     0.37
+    ],
+    [
+     "#f0d0d0",
+     0.1
+    ],
+    [
+     "#f0f0f0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_animalFashionStudio",
+    "fashion_bg",
+    "fashion_cat",
+    "fashion_puppy",
+    "fashion_bunny",
+    "fashion_twirl",
+    "fashion_camera",
+    "fashion_mirror",
+    "obj_hat",
+    "obj_glasses",
+    "obj_scarf",
+    "obj_bow",
+    "obj_crown",
+    "obj_cape",
+    "obj_boots"
+   ],
+   "missing": []
+  },
+  "animalKingdom": {
+   "cover": "cover_animalKingdom",
+   "scene": "kingdom_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.21
+    ],
+    [
+     "#b0d0b0",
+     0.2
+    ],
+    [
+     "#b0d0f0",
+     0.16
+    ],
+    [
+     "#f0d0d0",
+     0.1
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.54
+    ],
+    [
+     "#f0d0d0",
+     0.21
+    ],
+    [
+     "#d0f0f0",
+     0.13
+    ],
+    [
+     "#b0d0f0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_animalKingdom",
+    "kingdom_bg",
+    "obj_lion",
+    "obj_elephant",
+    "obj_giraffe",
+    "obj_monkey",
+    "obj_zebra",
+    "obj_parrot",
+    "obj_tiger",
+    "obj_bear",
+    "obj_bush"
+   ],
+   "missing": []
+  },
+  "animalOrchestra": {
+   "cover": "cover_animalOrchestra",
+   "scene": "orchestra_bg",
+   "cover_palette": [
+    [
+     "#f0f0d0",
+     0.39
+    ],
+    [
+     "#b0d0b0",
+     0.17
+    ],
+    [
+     "#f0d0b0",
+     0.07
+    ],
+    [
+     "#f0d090",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d090",
+     0.4
+    ],
+    [
+     "#b0d0b0",
+     0.34
+    ],
+    [
+     "#f0f0d0",
+     0.08
+    ],
+    [
+     "#d09070",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_animalOrchestra",
+    "orchestra_bg",
+    "orchestra_cats",
+    "orchestra_frogs",
+    "orchestra_bears",
+    "orchestra_baton",
+    "obj_drum",
+    "obj_trumpet",
+    "obj_guitar",
+    "obj_violin",
+    "obj_flute"
+   ],
+   "missing": []
+  },
+  "animalSpa": {
+   "cover": "cover_animalSpa",
+   "scene": "spa_bg",
+   "cover_palette": [
+    [
+     "#f0f0f0",
+     0.34
+    ],
+    [
+     "#d0d0f0",
+     0.25
+    ],
+    [
+     "#f0d0f0",
+     0.16
+    ],
+    [
+     "#d0f0f0",
+     0.05
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.41
+    ],
+    [
+     "#d0b090",
+     0.2
+    ],
+    [
+     "#f0d0f0",
+     0.11
+    ],
+    [
+     "#f0b090",
+     0.08
+    ]
+   ],
+   "shown": [
+    "cover_animalSpa",
+    "spa_bg",
+    "spa_puppy",
+    "spa_kitten",
+    "spa_bunny",
+    "spa_shower",
+    "spa_dryer",
+    "spa_comb",
+    "obj_towel",
+    "obj_brush",
+    "obj_bow",
+    "obj_soap",
+    "obj_sponge"
+   ],
+   "missing": []
+  },
+  "aroundTheWorld": {
+   "cover": "cover_aroundTheWorld",
+   "scene": "world_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.21
+    ],
+    [
+     "#b0d0f0",
+     0.12
+    ],
+    [
+     "#f0f0f0",
+     0.1
+    ],
+    [
+     "#70d070",
+     0.1
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.41
+    ],
+    [
+     "#f0f0f0",
+     0.11
+    ],
+    [
+     "#b0d0f0",
+     0.09
+    ],
+    [
+     "#f0f0d0",
+     0.07
+    ]
+   ],
+   "shown": [
+    "cover_aroundTheWorld",
+    "world_bg",
+    "world_snow",
+    "world_desert",
+    "world_jungle",
+    "world_ocean",
+    "world_savanna",
+    "world_bamboo",
+    "world_river",
+    "world_outback",
+    "world_arctic",
+    "world_reef",
+    "obj_penguin",
+    "obj_camel",
+    "obj_monkey",
+    "obj_whale",
+    "obj_giraffe",
+    "obj_panda",
+    "obj_alligator",
+    "obj_kangaroo",
+    "obj_polarbear",
+    "obj_turtle"
+   ],
+   "missing": []
+  },
+  "bigSmallWorld": {
+   "cover": "cover_bigSmallWorld",
+   "scene": "bigsmall_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.31
+    ],
+    [
+     "#90d0b0",
+     0.15
+    ],
+    [
+     "#b0d0f0",
+     0.09
+    ],
+    [
+     "#f0f0f0",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.33
+    ],
+    [
+     "#90d0b0",
+     0.33
+    ],
+    [
+     "#b0d0b0",
+     0.08
+    ],
+    [
+     "#f0f0f0",
+     0.08
+    ]
+   ],
+   "shown": [
+    "cover_bigSmallWorld",
+    "bigsmall_bg",
+    "obj_apple",
+    "obj_ant",
+    "obj_aeroplane",
+    "obj_alligator"
+   ],
+   "missing": []
+  },
+  "bubbleUniverse": {
+   "cover": "cover_bubbleUniverse",
+   "scene": "bubbles_bg",
+   "cover_palette": [
+    [
+     "#f0f0f0",
+     0.3
+    ],
+    [
+     "#b0d0b0",
+     0.21
+    ],
+    [
+     "#d0f0f0",
+     0.19
+    ],
+    [
+     "#d0d0f0",
+     0.19
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.81
+    ],
+    [
+     "#d0d0f0",
+     0.07
+    ],
+    [
+     "#f0f0f0",
+     0.06
+    ],
+    [
+     "#d0f0f0",
+     0.04
+    ]
+   ],
+   "shown": [
+    "cover_bubbleUniverse",
+    "bubbles_bg",
+    "bubbles_bowl",
+    "bubbles_giant",
+    "bubbles_machine",
+    "bubbles_blow",
+    "bubbles_pop",
+    "obj_soap",
+    "obj_water",
+    "obj_wand",
+    "obj_star",
+    "obj_fish"
+   ],
+   "missing": []
+  },
+  "buildARobot": {
+   "cover": "cover_buildARobot",
+   "scene": "robot_bg",
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.47
+    ],
+    [
+     "#f09050",
+     0.04
+    ],
+    [
+     "#f0d0d0",
+     0.03
+    ],
+    [
+     "#f0b090",
+     0.03
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0d0",
+     0.49
+    ],
+    [
+     "#f0d0b0",
+     0.41
+    ],
+    [
+     "#f0f0d0",
+     0.04
+    ],
+    [
+     "#b0d0f0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_buildARobot",
+    "robot_bg",
+    "robot_spanner",
+    "robot_button",
+    "robot_blueprint",
+    "obj_antenna",
+    "obj_wheels"
+   ],
+   "missing": [
+    "robot_walker",
+    "robot_roller",
+    "robot_helper",
+    "obj_robohead",
+    "obj_robobody",
+    "obj_roboarms",
+    "obj_robolegs"
+   ]
+  },
+  "carWash": {
+   "cover": "cover_carWash",
+   "scene": "carwash_bg",
+   "cover_palette": [
+    [
+     "#f0b090",
+     0.05
+    ],
+    [
+     "#f0f0f0",
+     0.04
+    ],
+    [
+     "#b05010",
+     0.04
+    ],
+    [
+     "#d07030",
+     0.04
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0b090",
+     0.33
+    ],
+    [
+     "#d090d0",
+     0.07
+    ],
+    [
+     "#b070b0",
+     0.04
+    ],
+    [
+     "#b05030",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_carWash",
+    "carwash_bg",
+    "obj_soap_bottle",
+    "obj_sponge",
+    "obj_hose_nozzle",
+    "obj_blower",
+    "obj_polish_cloth",
+    "obj_paint_bucket"
+   ],
+   "missing": [
+    "vehicle_0",
+    "vehicle_1",
+    "vehicle_2",
+    "vehicle_3"
+   ]
+  },
+  "colourLab": {
+   "cover": "cover_colourLab",
+   "scene": "colourlab_bg",
+   "cover_palette": [
+    [
+     "#d0d0f0",
+     0.31
+    ],
+    [
+     "#f0d0f0",
+     0.25
+    ],
+    [
+     "#d0b090",
+     0.18
+    ],
+    [
+     "#f0b090",
+     0.06
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0f0",
+     0.3
+    ],
+    [
+     "#d0b090",
+     0.24
+    ],
+    [
+     "#d0d0f0",
+     0.23
+    ],
+    [
+     "#f0b090",
+     0.1
+    ]
+   ],
+   "shown": [
+    "cover_colourLab",
+    "colourlab_bg",
+    "obj_flask",
+    "obj_mixing_bowl",
+    "obj_paintbrush"
+   ],
+   "missing": []
+  },
+  "constructionParadise": {
+   "cover": null,
+   "scene": null,
+   "cover_palette": null,
+   "scene_palette": null,
+   "shown": [
+    "obj_block",
+    "obj_flag"
+   ],
+   "missing": [
+    "cover_constructionParadise",
+    "construction_bg",
+    "construction_house",
+    "construction_tower",
+    "construction_bridge",
+    "construction_crane",
+    "construction_brush",
+    "construction_digger",
+    "construction_hammer",
+    "obj_brick",
+    "obj_plank",
+    "obj_window",
+    "obj_roof",
+    "obj_door",
+    "obj_rope"
+   ]
+  },
+  "dinoNursery": {
+   "cover": "cover_dinoNursery",
+   "scene": "dinonursery_bg",
+   "cover_palette": [
+    [
+     "#f0f0d0",
+     0.45
+    ],
+    [
+     "#b0d0b0",
+     0.18
+    ],
+    [
+     "#d0b090",
+     0.09
+    ],
+    [
+     "#f0d0b0",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.72
+    ],
+    [
+     "#f0f0d0",
+     0.2
+    ],
+    [
+     "#f0d0b0",
+     0.02
+    ],
+    [
+     "#d0f0b0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_dinoNursery",
+    "dinonursery_bg",
+    "obj_egg",
+    "obj_egg_cracked",
+    "obj_baby_longneck",
+    "obj_baby_trex",
+    "obj_baby_triceratops",
+    "obj_leaves",
+    "obj_melon",
+    "obj_bubble_tub"
+   ],
+   "missing": []
+  },
+  "discoverUniverse": {
+   "cover": "cover_discoverUniverse",
+   "scene": "universe_bg",
+   "cover_palette": [
+    [
+     "#d0b0f0",
+     0.3
+    ],
+    [
+     "#b090f0",
+     0.15
+    ],
+    [
+     "#70d070",
+     0.11
+    ],
+    [
+     "#d0d0f0",
+     0.09
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#70d070",
+     0.42
+    ],
+    [
+     "#d0b0f0",
+     0.37
+    ],
+    [
+     "#b090f0",
+     0.07
+    ],
+    [
+     "#b090d0",
+     0.04
+    ]
+   ],
+   "shown": [
+    "cover_discoverUniverse",
+    "universe_bg",
+    "universe_sun",
+    "universe_moon",
+    "universe_earth",
+    "universe_star",
+    "universe_rocket",
+    "universe_saturn",
+    "universe_comet",
+    "universe_astronaut",
+    "universe_telescope"
+   ],
+   "missing": []
+  },
+  "fantasyCastle": {
+   "cover": "cover_fantasyCastle",
+   "scene": "castle_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.31
+    ],
+    [
+     "#90d0b0",
+     0.17
+    ],
+    [
+     "#b0d0f0",
+     0.17
+    ],
+    [
+     "#d0d0f0",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0d0",
+     0.45
+    ],
+    [
+     "#f0d0f0",
+     0.34
+    ],
+    [
+     "#d0f0f0",
+     0.05
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_fantasyCastle",
+    "castle_bg",
+    "castle_gatehouse",
+    "castle_hall",
+    "castle_garden",
+    "castle_gate",
+    "castle_horn",
+    "castle_dance",
+    "castle_can",
+    "castle_wand",
+    "obj_key",
+    "obj_flag",
+    "obj_lantern",
+    "obj_crown",
+    "obj_cape",
+    "obj_flower"
+   ],
+   "missing": []
+  },
+  "feelingsVillage": {
+   "cover": "cover_feelingsVillage",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.37
+    ],
+    [
+     "#f0d0b0",
+     0.06
+    ],
+    [
+     "#f0f0b0",
+     0.04
+    ],
+    [
+     "#f0d090",
+     0.03
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_feelingsVillage",
+    "feelings_happy",
+    "feelings_sad",
+    "feelings_sleepy",
+    "feelings_surprised"
+   ],
+   "missing": [
+    "feelings_bg",
+    "feelings_gift",
+    "feelings_broken",
+    "feelings_bedtime",
+    "feelings_jackbox",
+    "feelings_hug",
+    "feelings_birthday",
+    "feelings_rainpicnic",
+    "feelings_yawn",
+    "feelings_balloon",
+    "feelings_lost"
+   ]
+  },
+  "first500Words": {
+   "cover": null,
+   "scene": null,
+   "cover_palette": null,
+   "scene_palette": null,
+   "shown": [
+    "obj_cow",
+    "obj_pig",
+    "obj_sheep",
+    "obj_goat",
+    "obj_hen",
+    "obj_rooster",
+    "obj_duck",
+    "obj_goose",
+    "obj_turkey",
+    "obj_donkey",
+    "obj_lamb",
+    "obj_calf",
+    "obj_chick",
+    "obj_puppy",
+    "obj_kitten",
+    "obj_hay",
+    "obj_lion",
+    "obj_tiger",
+    "obj_elephant",
+    "obj_giraffe",
+    "obj_zebra",
+    "obj_monkey",
+    "obj_hippo",
+    "obj_rhino",
+    "obj_bear",
+    "obj_panda",
+    "obj_wolf",
+    "obj_fox",
+    "obj_camel",
+    "obj_leopard",
+    "obj_squirrel",
+    "obj_hedgehog",
+    "obj_bat",
+    "obj_kangaroo",
+    "obj_koala",
+    "obj_wombat",
+    "obj_platypus",
+    "obj_echidna",
+    "obj_kookaburra",
+    "obj_cockatoo",
+    "obj_fish",
+    "obj_shark",
+    "obj_whale",
+    "obj_dolphin",
+    "obj_octopus",
+    "obj_crab",
+    "obj_jellyfish",
+    "obj_seahorse",
+    "obj_turtle",
+    "obj_seal",
+    "obj_penguin",
+    "obj_shell",
+    "obj_bird",
+    "obj_owl",
+    "obj_parrot",
+    "obj_swan",
+    "obj_peacock",
+    "obj_butterfly",
+    "obj_bee",
+    "obj_ant",
+    "obj_snail",
+    "obj_frog",
+    "obj_mouse",
+    "obj_dog",
+    "obj_cat",
+    "obj_rabbit",
+    "obj_guinea_pig",
+    "obj_pony",
+    "obj_apple",
+    "obj_banana",
+    "obj_orange",
+    "obj_grapes",
+    "obj_strawberry",
+    "obj_watermelon",
+    "obj_mango",
+    "obj_lemon",
+    "obj_kiwi_fruit",
+    "obj_carrot",
+    "obj_tomato",
+    "obj_corn",
+    "obj_bread",
+    "obj_cheese",
+    "obj_egg",
+    "obj_milk",
+    "obj_honey",
+    "obj_hat",
+    "obj_scarf",
+    "obj_backpack",
+    "obj_baby",
+    "obj_key",
+    "obj_cup",
+    "obj_plate",
+    "obj_spoon",
+    "obj_bottle",
+    "obj_pillow",
+    "obj_blanket",
+    "obj_teddy",
+    "obj_towel",
+    "obj_soap",
+    "obj_toothbrush",
+    "obj_toothpaste",
+    "obj_sponge",
+    "obj_rubber_duck",
+    "obj_ball",
+    "obj_kite",
+    "obj_balloon",
+    "obj_drum",
+    "obj_robot",
+    "obj_bucket",
+    "obj_spade",
+    "obj_boat",
+    "obj_aeroplane",
+    "obj_flower",
+    "obj_leaf",
+    "obj_rock",
+    "obj_moon",
+    "obj_star",
+    "obj_umbrella",
+    "obj_nest",
+    "obj_guitar",
+    "obj_violin",
+    "obj_trumpet",
+    "obj_flute",
+    "obj_bell",
+    "obj_jelly",
+    "obj_ribbon",
+    "obj_wand",
+    "obj_crown",
+    "obj_lantern",
+    "obj_paintbrush",
+    "obj_wheel"
+   ],
+   "missing": [
+    "cover_first500Words",
+    "words_bg",
+    "words_basket",
+    "obj_horse",
+    "obj_tractor",
+    "obj_barn",
+    "obj_scarecrow",
+    "obj_gorilla",
+    "obj_deer",
+    "obj_sloth",
+    "obj_emu",
+    "obj_crocodile",
+    "obj_dingo",
+    "obj_possum",
+    "obj_wallaby",
+    "obj_quokka",
+    "obj_bilby",
+    "obj_galah",
+    "obj_lyrebird",
+    "obj_magpie",
+    "obj_pelican",
+    "obj_goanna",
+    "obj_lizard",
+    "obj_lobster",
+    "obj_prawn",
+    "obj_starfish",
+    "obj_squid",
+    "obj_coral",
+    "obj_stingray",
+    "obj_clownfish",
+    "obj_oyster",
+    "obj_eagle",
+    "obj_flamingo",
+    "obj_ladybird",
+    "obj_spider",
+    "obj_worm",
+    "obj_caterpillar",
+    "obj_grasshopper",
+    "obj_dragonfly",
+    "obj_beetle",
+    "obj_hamster",
+    "obj_goldfish",
+    "obj_budgie",
+    "obj_tortoise",
+    "obj_kennel",
+    "obj_lead",
+    "obj_collar",
+    "obj_food_bowl",
+    "obj_fish_tank",
+    "obj_bird_cage",
+    "obj_hutch",
+    "obj_bone",
+    "obj_paw",
+    "obj_tail",
+    "obj_whiskers",
+    "obj_pear",
+    "obj_pineapple",
+    "obj_cherry",
+    "obj_peach",
+    "obj_blueberry",
+    "obj_coconut",
+    "obj_plum",
+    "obj_apricot",
+    "obj_passionfruit",
+    "obj_rockmelon",
+    "obj_lime",
+    "obj_potato",
+    "obj_peas",
+    "obj_broccoli",
+    "obj_pumpkin",
+    "obj_cucumber",
+    "obj_capsicum",
+    "obj_onion",
+    "obj_mushroom",
+    "obj_lettuce",
+    "obj_zucchini",
+    "obj_eggplant",
+    "obj_beetroot",
+    "obj_celery",
+    "obj_spinach",
+    "obj_garlic",
+    "obj_sweet_potato",
+    "obj_avocado",
+    "obj_butter",
+    "obj_pasta",
+    "obj_rice",
+    "obj_soup",
+    "obj_sandwich",
+    "obj_pizza",
+    "obj_pancake",
+    "obj_yoghurt",
+    "obj_cake",
+    "obj_biscuit",
+    "obj_ice_cream",
+    "obj_cereal",
+    "obj_sausage",
+    "obj_pie",
+    "obj_juice",
+    "obj_shirt",
+    "obj_shorts",
+    "obj_dress",
+    "obj_skirt",
+    "obj_jumper",
+    "obj_jacket",
+    "obj_raincoat",
+    "obj_beanie",
+    "obj_gloves",
+    "obj_socks",
+    "obj_shoes",
+    "obj_gumboots",
+    "obj_sandals",
+    "obj_thongs",
+    "obj_pyjamas",
+    "obj_bathers",
+    "obj_nappy",
+    "obj_head",
+    "obj_hair",
+    "obj_eyes",
+    "obj_ears",
+    "obj_nose",
+    "obj_mouth",
+    "obj_teeth",
+    "obj_tongue",
+    "obj_chin",
+    "obj_neck",
+    "obj_shoulders",
+    "obj_arm",
+    "obj_hand",
+    "obj_fingers",
+    "obj_tummy",
+    "obj_back",
+    "obj_leg",
+    "obj_knee",
+    "obj_foot",
+    "obj_toes",
+    "obj_mum",
+    "obj_dad",
+    "obj_sister",
+    "obj_brother",
+    "obj_grandma",
+    "obj_grandpa",
+    "obj_aunty",
+    "obj_uncle",
+    "obj_cousin",
+    "obj_friend",
+    "obj_teacher",
+    "obj_doctor",
+    "obj_nurse",
+    "obj_firefighter",
+    "obj_farmer",
+    "obj_chef",
+    "obj_builder",
+    "obj_pilot",
+    "obj_vet",
+    "obj_house",
+    "obj_door",
+    "obj_window",
+    "obj_roof",
+    "obj_stairs",
+    "obj_table",
+    "obj_chair",
+    "obj_couch",
+    "obj_lamp",
+    "obj_clock",
+    "obj_rug",
+    "obj_bookshelf",
+    "obj_television",
+    "obj_phone",
+    "obj_bin",
+    "obj_broom",
+    "obj_vacuum",
+    "obj_fan",
+    "obj_heater",
+    "obj_bowl",
+    "obj_fork",
+    "obj_tongs",
+    "obj_jug",
+    "obj_pot",
+    "obj_pan",
+    "obj_kettle",
+    "obj_toaster",
+    "obj_fridge",
+    "obj_oven",
+    "obj_sink",
+    "obj_tap",
+    "obj_lunchbox",
+    "obj_tea_towel",
+    "obj_apron",
+    "obj_whisk",
+    "obj_bed",
+    "obj_cot",
+    "obj_night_light",
+    "obj_book",
+    "obj_bath",
+    "obj_shampoo",
+    "obj_comb",
+    "obj_hairbrush",
+    "obj_mirror",
+    "obj_potty",
+    "obj_toilet",
+    "obj_blocks",
+    "obj_doll",
+    "obj_puzzle",
+    "obj_yoyo",
+    "obj_dinosaur",
+    "obj_toy_car",
+    "obj_train_set",
+    "obj_skipping_rope",
+    "obj_bubbles",
+    "obj_crayon",
+    "obj_paint",
+    "obj_playdough",
+    "obj_swing",
+    "obj_car",
+    "obj_bus",
+    "obj_truck",
+    "obj_van",
+    "obj_ute",
+    "obj_train",
+    "obj_tram",
+    "obj_bike",
+    "obj_scooter",
+    "obj_motorbike",
+    "obj_ship",
+    "obj_ferry",
+    "obj_helicopter",
+    "obj_rocket",
+    "obj_fire_engine",
+    "obj_ambulance",
+    "obj_digger",
+    "obj_tow_truck",
+    "obj_tree",
+    "obj_grass",
+    "obj_stick",
+    "obj_sand",
+    "obj_mud",
+    "obj_puddle",
+    "obj_river",
+    "obj_lake",
+    "obj_beach",
+    "obj_wave",
+    "obj_mountain",
+    "obj_hill",
+    "obj_cave",
+    "obj_forest",
+    "obj_log",
+    "obj_seed",
+    "obj_gum_tree",
+    "obj_sun",
+    "obj_cloud",
+    "obj_rain",
+    "obj_rainbow",
+    "obj_wind",
+    "obj_snow",
+    "obj_storm",
+    "obj_lightning",
+    "obj_fog",
+    "obj_sky",
+    "obj_sunrise",
+    "obj_sunset",
+    "obj_snowman",
+    "obj_shadow",
+    "obj_frost",
+    "obj_hail",
+    "obj_planet",
+    "obj_sunflower",
+    "obj_rose",
+    "obj_daisy",
+    "obj_wattle",
+    "obj_watering_can",
+    "obj_hose",
+    "obj_wheelbarrow",
+    "obj_rake",
+    "obj_shovel",
+    "obj_flowerpot",
+    "obj_fence",
+    "obj_gate",
+    "obj_birdbath",
+    "obj_garden_gnome",
+    "obj_letterbox",
+    "obj_shed",
+    "obj_lawnmower",
+    "obj_compost_bin",
+    "obj_vegetable_patch",
+    "obj_circle",
+    "obj_square",
+    "obj_triangle",
+    "obj_rectangle",
+    "obj_oval",
+    "obj_heart",
+    "obj_diamond",
+    "obj_crescent",
+    "obj_cross",
+    "obj_arrow",
+    "obj_hexagon",
+    "obj_pentagon",
+    "obj_cube",
+    "obj_cone",
+    "obj_sphere",
+    "obj_cylinder",
+    "obj_pyramid",
+    "obj_spiral",
+    "obj_zigzag",
+    "obj_dot",
+    "obj_park",
+    "obj_playground",
+    "obj_shop",
+    "obj_supermarket",
+    "obj_library",
+    "obj_school",
+    "obj_kindy",
+    "obj_hospital",
+    "obj_zoo",
+    "obj_farm",
+    "obj_pool",
+    "obj_cafe",
+    "obj_bakery",
+    "obj_post_office",
+    "obj_train_station",
+    "obj_airport",
+    "obj_museum",
+    "obj_cinema",
+    "obj_bridge",
+    "obj_lighthouse",
+    "obj_piano",
+    "obj_xylophone",
+    "obj_tambourine",
+    "obj_maracas",
+    "obj_whistle",
+    "obj_harmonica",
+    "obj_ukulele",
+    "obj_cymbals",
+    "obj_harp",
+    "obj_saxophone",
+    "obj_recorder",
+    "obj_castanets",
+    "obj_microphone",
+    "obj_radio",
+    "obj_music_box",
+    "obj_present",
+    "obj_candle",
+    "obj_party_hat",
+    "obj_streamer",
+    "obj_lolly",
+    "obj_cupcake",
+    "obj_donut",
+    "obj_popcorn",
+    "obj_lamington",
+    "obj_fairy_bread",
+    "obj_sprinkles",
+    "obj_card",
+    "obj_bunting",
+    "obj_confetti",
+    "obj_mask",
+    "obj_hammer",
+    "obj_spanner",
+    "obj_screwdriver",
+    "obj_saw",
+    "obj_nail",
+    "obj_screw",
+    "obj_ladder",
+    "obj_tape_measure",
+    "obj_hard_hat",
+    "obj_toolbox",
+    "obj_brick",
+    "obj_plank",
+    "obj_rope",
+    "obj_torch",
+    "obj_magnet",
+    "obj_glue",
+    "obj_scissors",
+    "obj_crane"
+   ]
+  },
+  "happyFarm": {
+   "cover": "cover_happyFarm",
+   "scene": "farm_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.27
+    ],
+    [
+     "#b0f0f0",
+     0.2
+    ],
+    [
+     "#f0f0f0",
+     0.06
+    ],
+    [
+     "#f0f0d0",
+     0.05
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d090",
+     0.45
+    ],
+    [
+     "#f0d0b0",
+     0.35
+    ],
+    [
+     "#b0d0f0",
+     0.07
+    ],
+    [
+     "#f0f0d0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_happyFarm",
+    "farm_bg",
+    "farm_cow",
+    "farm_hens",
+    "farm_field",
+    "farm_milking",
+    "farm_hand",
+    "farm_nest",
+    "farm_can",
+    "farm_sun",
+    "obj_hay",
+    "obj_bucket",
+    "obj_corn",
+    "obj_egg",
+    "obj_basket",
+    "obj_seeds",
+    "obj_carrot"
+   ],
+   "missing": []
+  },
+  "healthyHabits": {
+   "cover": "cover_healthyHabits",
+   "scene": "habits_bg",
+   "cover_palette": [
+    [
+     "#f0f0d0",
+     0.56
+    ],
+    [
+     "#d0f0f0",
+     0.28
+    ],
+    [
+     "#f0d0d0",
+     0.02
+    ],
+    [
+     "#f0f0f0",
+     0.02
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.45
+    ],
+    [
+     "#d0b090",
+     0.2
+    ],
+    [
+     "#f0f0d0",
+     0.11
+    ],
+    [
+     "#f0b090",
+     0.08
+    ]
+   ],
+   "shown": [
+    "cover_healthyHabits",
+    "habits_bg",
+    "habits_teeth",
+    "habits_hands",
+    "habits_plate",
+    "habits_brush",
+    "habits_bubbles",
+    "habits_munch",
+    "obj_toothbrush",
+    "obj_toothpaste",
+    "obj_cup",
+    "obj_soap",
+    "obj_towel",
+    "obj_apple",
+    "obj_carrot",
+    "obj_water"
+   ],
+   "missing": []
+  },
+  "iceCreamFactory": {
+   "cover": null,
+   "scene": null,
+   "cover_palette": null,
+   "scene_palette": null,
+   "shown": [
+    "obj_strawberry",
+    "obj_banana"
+   ],
+   "missing": [
+    "cover_iceCreamFactory",
+    "icecream_bg",
+    "icecream_sundae",
+    "icecream_cone",
+    "icecream_lolly",
+    "icecream_churn",
+    "icecream_jug",
+    "icecream_freezer",
+    "icecream_bell",
+    "obj_vanilla",
+    "obj_blueberry",
+    "obj_cherry",
+    "obj_sprinkles",
+    "obj_wafer"
+   ]
+  },
+  "interactiveDollhouse": {
+   "cover": "cover_interactiveDollhouse",
+   "scene": "dollhouse_bg",
+   "cover_palette": [
+    [
+     "#f0d0d0",
+     0.22
+    ],
+    [
+     "#d09070",
+     0.17
+    ],
+    [
+     "#f0d0b0",
+     0.13
+    ],
+    [
+     "#d0b090",
+     0.09
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.46
+    ],
+    [
+     "#f0d0d0",
+     0.35
+    ],
+    [
+     "#d0d0f0",
+     0.08
+    ],
+    [
+     "#f0d0f0",
+     0.06
+    ]
+   ],
+   "shown": [
+    "cover_interactiveDollhouse",
+    "dollhouse_bg",
+    "dollhouse_bedroom",
+    "dollhouse_kitchen",
+    "dollhouse_bathroom",
+    "dollhouse_lamp",
+    "dollhouse_music",
+    "dollhouse_pot",
+    "dollhouse_bell",
+    "dollhouse_splash",
+    "obj_pillow",
+    "obj_blanket",
+    "obj_teddy",
+    "obj_cup",
+    "obj_plate",
+    "obj_spoon",
+    "obj_soap",
+    "obj_towel",
+    "obj_duck"
+   ],
+   "missing": []
+  },
+  "kineticSand": {
+   "cover": null,
+   "scene": null,
+   "cover_palette": null,
+   "scene_palette": null,
+   "shown": [],
+   "missing": [
+    "cover_kineticSand",
+    "sand_bg",
+    "sand_tray",
+    "sand_block",
+    "sand_heap",
+    "sand_press",
+    "sand_squish",
+    "sand_rolling",
+    "sand_cutter",
+    "sand_pour",
+    "obj_starmould",
+    "obj_shellmould",
+    "obj_heartmould",
+    "obj_rake",
+    "obj_roller"
+   ]
+  },
+  "littleBakery": {
+   "cover": null,
+   "scene": null,
+   "cover_palette": null,
+   "scene_palette": null,
+   "shown": [
+    "obj_egg",
+    "obj_milk",
+    "obj_honey",
+    "obj_strawberry"
+   ],
+   "missing": [
+    "cover_littleBakery",
+    "bakery_bg",
+    "bakery_bowl",
+    "bakery_bowl_batter",
+    "bakery_oven",
+    "bakery_spoon",
+    "bakery_treat_cupcake",
+    "bakery_treat_biscuit",
+    "bakery_treat_cake",
+    "bakery_treat_bread",
+    "obj_flour",
+    "obj_butter",
+    "obj_sugar",
+    "obj_icing",
+    "obj_sprinkles",
+    "obj_cherry"
+   ]
+  },
+  "littleSupermarket": {
+   "cover": "cover_littleSupermarket",
+   "scene": "market_bg",
+   "cover_palette": [
+    [
+     "#f0f0d0",
+     0.37
+    ],
+    [
+     "#d0b090",
+     0.19
+    ],
+    [
+     "#f0b090",
+     0.08
+    ],
+    [
+     "#f0f0f0",
+     0.06
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0d0",
+     0.25
+    ],
+    [
+     "#d0d0f0",
+     0.24
+    ],
+    [
+     "#f0f0d0",
+     0.22
+    ],
+    [
+     "#f0d0b0",
+     0.16
+    ]
+   ],
+   "shown": [
+    "cover_littleSupermarket",
+    "market_bg",
+    "market_basket",
+    "market_till",
+    "obj_apple",
+    "obj_banana",
+    "obj_orange",
+    "obj_grapes",
+    "obj_bread",
+    "obj_milk",
+    "obj_egg",
+    "obj_honey",
+    "obj_carrot",
+    "obj_tomato",
+    "obj_corn",
+    "obj_cheese"
+   ],
+   "missing": []
+  },
+  "livingStorybooks": {
+   "cover": "cover_livingStorybooks",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#f0b090",
+     0.1
+    ],
+    [
+     "#f0d0b0",
+     0.06
+    ],
+    [
+     "#d09090",
+     0.05
+    ],
+    [
+     "#f0d090",
+     0.05
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_livingStorybooks",
+    "village_interior",
+    "obj_ant",
+    "obj_apple",
+    "obj_aeroplane",
+    "obj_alligator"
+   ],
+   "missing": []
+  },
+  "magicalBeach": {
+   "cover": "cover_magicalBeach",
+   "scene": "beach_bg",
+   "cover_palette": [
+    [
+     "#f0d0b0",
+     0.33
+    ],
+    [
+     "#d0f0f0",
+     0.18
+    ],
+    [
+     "#f0f0f0",
+     0.13
+    ],
+    [
+     "#f0d090",
+     0.11
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.45
+    ],
+    [
+     "#f0d090",
+     0.34
+    ],
+    [
+     "#d0f0f0",
+     0.06
+    ],
+    [
+     "#90d0d0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_magicalBeach",
+    "beach_bg",
+    "beach_castle",
+    "beach_bay",
+    "beach_hole",
+    "beach_digging",
+    "beach_hand",
+    "beach_wave",
+    "obj_bucket",
+    "obj_spade",
+    "obj_shell",
+    "obj_flag",
+    "obj_boat",
+    "obj_duck",
+    "obj_star"
+   ],
+   "missing": []
+  },
+  "memoryMansion": {
+   "cover": "cover_memoryMansion",
+   "scene": "memory_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.18
+    ],
+    [
+     "#f0f0d0",
+     0.13
+    ],
+    [
+     "#b0d0f0",
+     0.1
+    ],
+    [
+     "#90d0b0",
+     0.1
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0d0",
+     0.29
+    ],
+    [
+     "#d0d0f0",
+     0.29
+    ],
+    [
+     "#f0d0f0",
+     0.19
+    ],
+    [
+     "#f0d0b0",
+     0.14
+    ]
+   ],
+   "shown": [
+    "cover_memoryMansion",
+    "memory_bg",
+    "memory_door",
+    "obj_apple",
+    "obj_ant",
+    "obj_aeroplane",
+    "obj_alligator"
+   ],
+   "missing": []
+  },
+  "miniatureAirport": {
+   "cover": "cover_miniatureAirport",
+   "scene": "airport_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.24
+    ],
+    [
+     "#d0d0f0",
+     0.16
+    ],
+    [
+     "#b0d0f0",
+     0.15
+    ],
+    [
+     "#f0f0f0",
+     0.13
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.56
+    ],
+    [
+     "#f0d0f0",
+     0.21
+    ],
+    [
+     "#d0f0f0",
+     0.07
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_miniatureAirport",
+    "airport_bg",
+    "airport_gate",
+    "airport_runway",
+    "airport_belt",
+    "airport_go",
+    "airport_landing",
+    "airport_wave",
+    "obj_suitcase",
+    "obj_backpack",
+    "obj_teddy",
+    "obj_bunny",
+    "obj_duck",
+    "obj_ticket",
+    "obj_aeroplane"
+   ],
+   "missing": []
+  },
+  "musicalRainbow": {
+   "cover": "cover_musicalRainbow",
+   "scene": "rainbow_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.28
+    ],
+    [
+     "#b0d0f0",
+     0.15
+    ],
+    [
+     "#f0f0f0",
+     0.14
+    ],
+    [
+     "#90d0b0",
+     0.13
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#90d0b0",
+     0.42
+    ],
+    [
+     "#d0f0f0",
+     0.31
+    ],
+    [
+     "#f0f0f0",
+     0.2
+    ],
+    [
+     "#b0f0f0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_musicalRainbow",
+    "rainbow_bg"
+   ],
+   "missing": []
+  },
+  "musicalWaterPark": {
+   "cover": "cover_musicalWaterPark",
+   "scene": "waterpark_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.42
+    ],
+    [
+     "#b0d0f0",
+     0.14
+    ],
+    [
+     "#f0f0f0",
+     0.1
+    ],
+    [
+     "#f0f0d0",
+     0.08
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.48
+    ],
+    [
+     "#d0d0f0",
+     0.35
+    ],
+    [
+     "#b0d0f0",
+     0.04
+    ],
+    [
+     "#f0f0d0",
+     0.04
+    ]
+   ],
+   "shown": [
+    "cover_musicalWaterPark",
+    "waterpark_bg",
+    "waterpark_fountain",
+    "waterpark_slide",
+    "waterpark_pool",
+    "waterpark_drop",
+    "waterpark_go",
+    "waterpark_jet",
+    "obj_duck",
+    "obj_boat",
+    "obj_ball",
+    "obj_floatring"
+   ],
+   "missing": []
+  },
+  "myLittleDragon": {
+   "cover": "cover_myLittleDragon",
+   "scene": "dragon_bg",
+   "cover_palette": [
+    [
+     "#f0f0f0",
+     0.5
+    ],
+    [
+     "#f0b0b0",
+     0.13
+    ],
+    [
+     "#f0f0d0",
+     0.09
+    ],
+    [
+     "#50b0b0",
+     0.03
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0f0f0",
+     0.52
+    ],
+    [
+     "#f0f0d0",
+     0.22
+    ],
+    [
+     "#f0b0b0",
+     0.17
+    ],
+    [
+     "#d0b0f0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_myLittleDragon",
+    "dragon_bg",
+    "dragon_front",
+    "dragon_laugh",
+    "dragon_surprised",
+    "dragon_sleepy",
+    "dragon_wave",
+    "dragon_shy",
+    "dragon_box",
+    "dragon_moon",
+    "obj_apple",
+    "obj_carrot",
+    "obj_banana",
+    "obj_ball",
+    "obj_block",
+    "obj_teddy"
+   ],
+   "missing": []
+  },
+  "numberConstruction": {
+   "cover": "cover_numberConstruction",
+   "scene": "numcon_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.27
+    ],
+    [
+     "#f0d090",
+     0.25
+    ],
+    [
+     "#b0d0f0",
+     0.13
+    ],
+    [
+     "#f0f0f0",
+     0.11
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d090",
+     0.7
+    ],
+    [
+     "#d0f0f0",
+     0.12
+    ],
+    [
+     "#f0f0d0",
+     0.06
+    ],
+    [
+     "#f0f0f0",
+     0.04
+    ]
+   ],
+   "shown": [
+    "cover_numberConstruction",
+    "numcon_bg",
+    "numcon_digger",
+    "numcon_block"
+   ],
+   "missing": []
+  },
+  "numberIsland": {
+   "cover": "cover_numberIsland",
+   "scene": "island_bg",
+   "cover_palette": [
+    [
+     "#b0d0f0",
+     0.25
+    ],
+    [
+     "#d0f0f0",
+     0.23
+    ],
+    [
+     "#f0d0b0",
+     0.21
+    ],
+    [
+     "#f0f0f0",
+     0.1
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0f0",
+     0.72
+    ],
+    [
+     "#d0f0f0",
+     0.15
+    ],
+    [
+     "#f0f0f0",
+     0.09
+    ],
+    [
+     "#90d0f0",
+     0.01
+    ]
+   ],
+   "shown": [
+    "cover_numberIsland",
+    "island_bg",
+    "obj_boat",
+    "obj_frog",
+    "obj_rabbit",
+    "obj_duck",
+    "obj_pig",
+    "obj_cat",
+    "obj_koala",
+    "obj_banana",
+    "obj_strawberry",
+    "obj_watermelon"
+   ],
+   "missing": []
+  },
+  "oceanLab": {
+   "cover": "cover_oceanLab",
+   "scene": "oceanlab_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.38
+    ],
+    [
+     "#d0b090",
+     0.17
+    ],
+    [
+     "#90d0f0",
+     0.13
+    ],
+    [
+     "#f0f0f0",
+     0.12
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.5
+    ],
+    [
+     "#d0b090",
+     0.24
+    ],
+    [
+     "#f0b090",
+     0.1
+    ],
+    [
+     "#f0d0b0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_oceanLab",
+    "oceanlab_bg",
+    "oceanlab_float",
+    "oceanlab_sink",
+    "obj_duck",
+    "obj_rock",
+    "obj_leaf",
+    "obj_key",
+    "obj_boat",
+    "obj_coin",
+    "obj_ball",
+    "obj_spoon",
+    "obj_feather",
+    "obj_anchor"
+   ],
+   "missing": []
+  },
+  "oceanParadise": {
+   "cover": "cover_oceanParadise",
+   "scene": "ocean_bg",
+   "cover_palette": [
+    [
+     "#b0d0f0",
+     0.34
+    ],
+    [
+     "#d0f0f0",
+     0.15
+    ],
+    [
+     "#f0d0b0",
+     0.13
+    ],
+    [
+     "#90d0f0",
+     0.1
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0f0",
+     0.67
+    ],
+    [
+     "#90d0f0",
+     0.21
+    ],
+    [
+     "#d0f0f0",
+     0.07
+    ],
+    [
+     "#b0b0f0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_oceanParadise",
+    "ocean_bg",
+    "obj_fish",
+    "obj_dolphin",
+    "obj_turtle",
+    "obj_octopus",
+    "obj_crab",
+    "obj_treasure_chest",
+    "obj_treasure_chest_open",
+    "obj_fish_food"
+   ],
+   "missing": []
+  },
+  "oppositesAdventure": {
+   "cover": "cover_oppositesAdventure",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.54
+    ],
+    [
+     "#b0b0d0",
+     0.02
+    ],
+    [
+     "#d0d0f0",
+     0.02
+    ],
+    [
+     "#f090b0",
+     0.02
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_oppositesAdventure"
+   ],
+   "missing": [
+    "opposites_bg",
+    "opposites_hot",
+    "opposites_cold",
+    "opposites_big",
+    "opposites_small",
+    "opposites_up",
+    "opposites_down",
+    "opposites_day",
+    "opposites_night",
+    "opposites_open",
+    "opposites_closed",
+    "opposites_full",
+    "opposites_empty",
+    "opposites_wet",
+    "opposites_dry",
+    "opposites_fast",
+    "opposites_slow",
+    "opposites_long",
+    "opposites_short",
+    "opposites_awake",
+    "opposites_asleep"
+   ]
+  },
+  "paintStudio": {
+   "cover": "cover_paintStudio",
+   "scene": "paint_bg",
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.46
+    ],
+    [
+     "#f0f0f0",
+     0.07
+    ],
+    [
+     "#f0d010",
+     0.04
+    ],
+    [
+     "#f0b010",
+     0.03
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0d0",
+     0.45
+    ],
+    [
+     "#f0d0f0",
+     0.35
+    ],
+    [
+     "#d0f0f0",
+     0.09
+    ],
+    [
+     "#f0f0f0",
+     0.04
+    ]
+   ],
+   "shown": [
+    "cover_paintStudio",
+    "paint_bg",
+    "paint_flower",
+    "paint_brush",
+    "paint_wand",
+    "paint_pencil",
+    "obj_pinkpaint",
+    "obj_yellowpaint",
+    "obj_bluepaint",
+    "obj_greenpaint",
+    "obj_glitter",
+    "obj_frame"
+   ],
+   "missing": [
+    "paint_butterfly",
+    "paint_fish"
+   ]
+  },
+  "patternRailway": {
+   "cover": "cover_patternRailway",
+   "scene": "railway_bg",
+   "cover_palette": [
+    [
+     "#b0d0b0",
+     0.27
+    ],
+    [
+     "#d0f0f0",
+     0.26
+    ],
+    [
+     "#b0d0f0",
+     0.13
+    ],
+    [
+     "#f0f0f0",
+     0.08
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.68
+    ],
+    [
+     "#d0f0f0",
+     0.12
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ],
+    [
+     "#d0f0b0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_patternRailway",
+    "railway_bg",
+    "railway_engine",
+    "railway_carriage",
+    "obj_apple",
+    "obj_ant",
+    "obj_aeroplane",
+    "obj_alligator"
+   ],
+   "missing": []
+  },
+  "phonicsExpress": {
+   "cover": "cover_phonicsExpress",
+   "scene": "phonics_bg",
+   "cover_palette": [
+    [
+     "#b0d0b0",
+     0.27
+    ],
+    [
+     "#d0f0f0",
+     0.27
+    ],
+    [
+     "#b0d0f0",
+     0.11
+    ],
+    [
+     "#d0f0b0",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.73
+    ],
+    [
+     "#d0f0f0",
+     0.12
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ],
+    [
+     "#d0f0b0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_phonicsExpress",
+    "phonics_bg",
+    "obj_locomotive",
+    "obj_carriage",
+    "obj_letter_block"
+   ],
+   "missing": []
+  },
+  "pirateIsland": {
+   "cover": "cover_pirateIsland",
+   "scene": "pirate_bg",
+   "cover_palette": [
+    [
+     "#90d0f0",
+     0.2
+    ],
+    [
+     "#b0d0f0",
+     0.18
+    ],
+    [
+     "#50d0d0",
+     0.06
+    ],
+    [
+     "#30d0d0",
+     0.04
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0f0f0",
+     0.47
+    ],
+    [
+     "#f0f0b0",
+     0.34
+    ],
+    [
+     "#d0f0f0",
+     0.1
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_pirateIsland",
+    "pirate_bg",
+    "pirate_ship",
+    "pirate_island",
+    "pirate_chest",
+    "pirate_wind",
+    "pirate_oar",
+    "pirate_digging",
+    "pirate_cheer",
+    "obj_map",
+    "obj_telescope",
+    "obj_spade",
+    "obj_coin",
+    "obj_gem"
+   ],
+   "missing": []
+  },
+  "pottyAdventure": {
+   "cover": "cover_pottyAdventure",
+   "scene": "potty_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.37
+    ],
+    [
+     "#f0f0f0",
+     0.18
+    ],
+    [
+     "#f0f0d0",
+     0.17
+    ],
+    [
+     "#d0d0f0",
+     0.12
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.36
+    ],
+    [
+     "#d0b090",
+     0.21
+    ],
+    [
+     "#d0f0f0",
+     0.17
+    ],
+    [
+     "#f0b090",
+     0.09
+    ]
+   ],
+   "shown": [
+    "cover_pottyAdventure",
+    "potty_bg",
+    "potty_little",
+    "potty_big",
+    "potty_sit",
+    "potty_wait",
+    "potty_flush",
+    "obj_paper",
+    "obj_soap",
+    "obj_towel",
+    "obj_stool"
+   ],
+   "missing": []
+  },
+  "puppetTheatre": {
+   "cover": "cover_puppetTheatre",
+   "scene": "puppet_bg",
+   "cover_palette": [
+    [
+     "#f0d0b0",
+     0.27
+    ],
+    [
+     "#901010",
+     0.11
+    ],
+    [
+     "#b01010",
+     0.08
+    ],
+    [
+     "#701010",
+     0.04
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.45
+    ],
+    [
+     "#f0d0f0",
+     0.34
+    ],
+    [
+     "#f0d0d0",
+     0.08
+    ],
+    [
+     "#f0f0d0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_puppetTheatre",
+    "puppet_bg",
+    "puppet_stage",
+    "puppet_woods",
+    "puppet_night",
+    "puppet_curtain",
+    "puppet_dance",
+    "puppet_clap",
+    "puppet_music",
+    "puppet_lamp",
+    "obj_lion",
+    "obj_mouse",
+    "obj_fox",
+    "obj_owl",
+    "obj_bunny"
+   ],
+   "missing": []
+  },
+  "puzzleKingdom": {
+   "cover": "cover_puzzleKingdom",
+   "scene": "puzzle_bg",
+   "cover_palette": [
+    [
+     "#d0d0f0",
+     0.24
+    ],
+    [
+     "#f0d0f0",
+     0.16
+    ],
+    [
+     "#f0f0d0",
+     0.13
+    ],
+    [
+     "#f0d050",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.49
+    ],
+    [
+     "#f0d0b0",
+     0.32
+    ],
+    [
+     "#f0d0f0",
+     0.16
+    ],
+    [
+     "#d0f0f0",
+     0.01
+    ]
+   ],
+   "shown": [
+    "cover_puzzleKingdom",
+    "puzzle_bg",
+    "obj_apple",
+    "obj_ant",
+    "obj_aeroplane",
+    "obj_alligator"
+   ],
+   "missing": []
+  },
+  "recyclingCentre": {
+   "cover": "cover_recyclingCentre",
+   "scene": "recycling_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.28
+    ],
+    [
+     "#d0d0f0",
+     0.19
+    ],
+    [
+     "#f0f0f0",
+     0.18
+    ],
+    [
+     "#b0d0f0",
+     0.13
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.41
+    ],
+    [
+     "#f0f0d0",
+     0.27
+    ],
+    [
+     "#d0f0f0",
+     0.1
+    ],
+    [
+     "#b0d0f0",
+     0.06
+    ]
+   ],
+   "shown": [
+    "cover_recyclingCentre",
+    "recycling_bg",
+    "recycling_paper",
+    "recycling_bottles",
+    "recycling_food",
+    "obj_newspaper",
+    "obj_bottle",
+    "obj_peel",
+    "obj_box",
+    "obj_jar",
+    "obj_core",
+    "obj_envelope",
+    "obj_can",
+    "obj_leaves",
+    "obj_eggshell"
+   ],
+   "missing": []
+  },
+  "roadSafetyTown": {
+   "cover": "cover_roadSafetyTown",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.21
+    ],
+    [
+     "#f0f0f0",
+     0.08
+    ],
+    [
+     "#70d0f0",
+     0.03
+    ],
+    [
+     "#90d0f0",
+     0.03
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_roadSafetyTown"
+   ],
+   "missing": [
+    "road_bg",
+    "road_redlight",
+    "road_greenlight",
+    "road_crossing",
+    "road_bike",
+    "road_car",
+    "road_ballroad",
+    "road_scooter",
+    "road_dark",
+    "road_stop",
+    "road_walk",
+    "road_run",
+    "road_zebra",
+    "road_road",
+    "road_helmet",
+    "road_seatbelt",
+    "road_cap",
+    "road_ask",
+    "road_chase",
+    "road_bright"
+   ]
+  },
+  "robotWorkshop": {
+   "cover": "cover_robotWorkshop",
+   "scene": "workshop_bg",
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.35
+    ],
+    [
+     "#d0f0f0",
+     0.12
+    ],
+    [
+     "#f0d0f0",
+     0.05
+    ],
+    [
+     "#f09030",
+     0.04
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.45
+    ],
+    [
+     "#f0d0f0",
+     0.44
+    ],
+    [
+     "#f0f0f0",
+     0.03
+    ],
+    [
+     "#b0d0f0",
+     0.01
+    ]
+   ],
+   "shown": [
+    "cover_robotWorkshop",
+    "workshop_bg",
+    "workshop_sleepy",
+    "workshop_squeaky",
+    "workshop_screwdriver",
+    "workshop_button",
+    "workshop_cloth",
+    "workshop_music",
+    "obj_battery",
+    "obj_oilcan",
+    "obj_wheel",
+    "obj_bulb",
+    "obj_spring"
+   ],
+   "missing": [
+    "workshop_dancer"
+   ]
+  },
+  "seedToFlower": {
+   "cover": "cover_seedToFlower",
+   "scene": "seed_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.29
+    ],
+    [
+     "#d0b090",
+     0.16
+    ],
+    [
+     "#b0d0f0",
+     0.12
+    ],
+    [
+     "#f0f0f0",
+     0.11
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0b090",
+     0.28
+    ],
+    [
+     "#f0f0d0",
+     0.22
+    ],
+    [
+     "#d0f0f0",
+     0.13
+    ],
+    [
+     "#f0b090",
+     0.11
+    ]
+   ],
+   "shown": [
+    "cover_seedToFlower",
+    "seed_bg",
+    "seed_seed",
+    "seed_sprout",
+    "seed_bud",
+    "seed_flower",
+    "seed_thirsty",
+    "seed_shade",
+    "seed_pot",
+    "seed_water",
+    "seed_sun",
+    "seed_bee"
+   ],
+   "missing": []
+  },
+  "shadowTheatre": {
+   "cover": "cover_shadowTheatre",
+   "scene": "shadow_bg",
+   "cover_palette": [
+    [
+     "#b090d0",
+     0.17
+    ],
+    [
+     "#d0b0f0",
+     0.16
+    ],
+    [
+     "#b090f0",
+     0.13
+    ],
+    [
+     "#705090",
+     0.08
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0b090",
+     0.26
+    ],
+    [
+     "#f0f0f0",
+     0.22
+    ],
+    [
+     "#f0b090",
+     0.13
+    ],
+    [
+     "#b090d0",
+     0.13
+    ]
+   ],
+   "shown": [
+    "cover_shadowTheatre",
+    "shadow_bg",
+    "obj_apple",
+    "obj_ant",
+    "obj_aeroplane",
+    "obj_alligator"
+   ],
+   "missing": []
+  },
+  "shapeFactory": {
+   "cover": "cover_shapeFactory",
+   "scene": "factory_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.28
+    ],
+    [
+     "#b0d0f0",
+     0.18
+    ],
+    [
+     "#d0d0f0",
+     0.16
+    ],
+    [
+     "#b0f0f0",
+     0.04
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.55
+    ],
+    [
+     "#d0d0f0",
+     0.32
+    ],
+    [
+     "#b0d0f0",
+     0.04
+    ],
+    [
+     "#b0f0f0",
+     0.04
+    ]
+   ],
+   "shown": [
+    "cover_shapeFactory",
+    "factory_bg",
+    "obj_shape_circle",
+    "obj_shape_square",
+    "obj_shape_triangle",
+    "obj_shape_rectangle",
+    "obj_shape_star",
+    "obj_shape_heart"
+   ],
+   "missing": []
+  },
+  "snowWonderland": {
+   "cover": "cover_snowWonderland",
+   "scene": "snow_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.46
+    ],
+    [
+     "#f0f0f0",
+     0.26
+    ],
+    [
+     "#b0d0f0",
+     0.21
+    ],
+    [
+     "#d0d0f0",
+     0.03
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0f0f0",
+     0.47
+    ],
+    [
+     "#d0d0f0",
+     0.34
+    ],
+    [
+     "#b0d0f0",
+     0.09
+    ],
+    [
+     "#f0f0f0",
+     0.09
+    ]
+   ],
+   "shown": [
+    "cover_snowWonderland",
+    "snow_bg",
+    "snow_snowman",
+    "snow_sledge",
+    "snow_igloo",
+    "snow_snowball",
+    "snow_cloud",
+    "snow_push",
+    "snow_block",
+    "obj_carrot",
+    "obj_hat",
+    "obj_scarf",
+    "obj_teddy",
+    "obj_bunny",
+    "obj_flag",
+    "obj_lantern"
+   ],
+   "missing": []
+  },
+  "spaceStation": {
+   "cover": "cover_spaceStation",
+   "scene": "station_bg",
+   "cover_palette": [
+    [
+     "#d0d0f0",
+     0.33
+    ],
+    [
+     "#d0b0f0",
+     0.31
+    ],
+    [
+     "#b090f0",
+     0.21
+    ],
+    [
+     "#b0b0f0",
+     0.05
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0f0",
+     0.44
+    ],
+    [
+     "#d0f0f0",
+     0.34
+    ],
+    [
+     "#b090f0",
+     0.08
+    ],
+    [
+     "#d0b0f0",
+     0.07
+    ]
+   ],
+   "shown": [
+    "cover_spaceStation",
+    "station_bg",
+    "station_rocket",
+    "station_orbit",
+    "station_moon",
+    "station_countdown",
+    "station_launch",
+    "station_dock",
+    "station_float",
+    "station_hop",
+    "obj_spacehelmet",
+    "obj_boots",
+    "obj_battery",
+    "obj_star",
+    "obj_flag"
+   ],
+   "missing": []
+  },
+  "squishyMonsterLand": {
+   "cover": "cover_squishyMonsterLand",
+   "scene": "monster_bg",
+   "cover_palette": [
+    [
+     "#f0d0f0",
+     0.22
+    ],
+    [
+     "#f0b0d0",
+     0.11
+    ],
+    [
+     "#d0b0d0",
+     0.07
+    ],
+    [
+     "#f090b0",
+     0.04
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0d0",
+     0.53
+    ],
+    [
+     "#f0d0f0",
+     0.35
+    ],
+    [
+     "#f0f0f0",
+     0.06
+    ],
+    [
+     "#b0d0d0",
+     0.01
+    ]
+   ],
+   "shown": [
+    "cover_squishyMonsterLand",
+    "monster_bg",
+    "monster_blob",
+    "monster_jelly",
+    "monster_fluff",
+    "monster_hand",
+    "monster_feather",
+    "monster_spring",
+    "monster_hug",
+    "obj_hat",
+    "obj_glasses",
+    "obj_cookie",
+    "obj_pudding",
+    "obj_star",
+    "obj_ball"
+   ],
+   "missing": []
+  },
+  "surpriseEggKingdom": {
+   "cover": "cover_surpriseEggKingdom",
+   "scene": "eggs_bg",
+   "cover_palette": [
+    [
+     "#d0d0f0",
+     0.26
+    ],
+    [
+     "#d0f0f0",
+     0.23
+    ],
+    [
+     "#b0d0f0",
+     0.13
+    ],
+    [
+     "#f0d050",
+     0.09
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.46
+    ],
+    [
+     "#b0d0b0",
+     0.35
+    ],
+    [
+     "#d0f0f0",
+     0.05
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_surpriseEggKingdom",
+    "eggs_bg",
+    "eggs_golden",
+    "eggs_spotted",
+    "eggs_striped",
+    "eggs_knock",
+    "eggs_crack",
+    "eggs_toy0",
+    "eggs_toy1",
+    "eggs_toy2",
+    "obj_blanket",
+    "obj_star",
+    "obj_bow"
+   ],
+   "missing": []
+  },
+  "themePark": {
+   "cover": "cover_themePark",
+   "scene": "themepark_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.2
+    ],
+    [
+     "#d0d0f0",
+     0.14
+    ],
+    [
+     "#b0d0f0",
+     0.13
+    ],
+    [
+     "#b0d0b0",
+     0.08
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.65
+    ],
+    [
+     "#b0d0b0",
+     0.13
+    ],
+    [
+     "#d0f0f0",
+     0.06
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ]
+   ],
+   "shown": [
+    "cover_themePark",
+    "themepark_bg",
+    "themepark_carousel",
+    "themepark_train",
+    "themepark_slide",
+    "themepark_go",
+    "obj_teddy",
+    "obj_bunny",
+    "obj_duck",
+    "obj_balloon"
+   ],
+   "missing": []
+  },
+  "toyWorkshop": {
+   "cover": "cover_toyWorkshop",
+   "scene": "toyshop_bg",
+   "cover_palette": [
+    [
+     "#f0d0f0",
+     0.21
+    ],
+    [
+     "#d07030",
+     0.12
+    ],
+    [
+     "#f0b070",
+     0.06
+    ],
+    [
+     "#f0d090",
+     0.05
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.45
+    ],
+    [
+     "#d0f0f0",
+     0.35
+    ],
+    [
+     "#f0d0d0",
+     0.12
+    ],
+    [
+     "#f0f0f0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_toyWorkshop",
+    "toyshop_bg",
+    "toyshop_car",
+    "toyshop_boat",
+    "toyshop_hammer",
+    "toyshop_brush",
+    "toyshop_sandpaper",
+    "toyshop_fluff",
+    "toyshop_hug",
+    "obj_wheel",
+    "obj_block",
+    "obj_bow",
+    "obj_sail",
+    "obj_buttons",
+    "obj_ribbon"
+   ],
+   "missing": [
+    "toyshop_bear"
+   ]
+  },
+  "trainJourney": {
+   "cover": "cover_trainJourney",
+   "scene": "train_bg",
+   "cover_palette": [
+    [
+     "#b0d0b0",
+     0.26
+    ],
+    [
+     "#d0f0f0",
+     0.25
+    ],
+    [
+     "#b0d0f0",
+     0.13
+    ],
+    [
+     "#f0f0f0",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.72
+    ],
+    [
+     "#d0f0f0",
+     0.11
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ],
+    [
+     "#d0d0f0",
+     0.03
+    ]
+   ],
+   "shown": [
+    "cover_trainJourney",
+    "train_bg",
+    "obj_locomotive",
+    "obj_carriage",
+    "obj_rabbit",
+    "obj_pig",
+    "obj_cow",
+    "obj_hen",
+    "obj_station_sign",
+    "obj_lever"
+   ],
+   "missing": []
+  },
+  "ultimatePoopMachine": {
+   "cover": "cover_ultimatePoopMachine",
+   "scene": "machine_bg",
+   "cover_palette": [
+    [
+     "#d0d0f0",
+     0.54
+    ],
+    [
+     "#d0f0f0",
+     0.2
+    ],
+    [
+     "#50b0d0",
+     0.03
+    ],
+    [
+     "#70d0d0",
+     0.03
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.79
+    ],
+    [
+     "#d0f0f0",
+     0.1
+    ],
+    [
+     "#f0d0d0",
+     0.02
+    ],
+    [
+     "#b0d0d0",
+     0.01
+    ]
+   ],
+   "shown": [
+    "cover_ultimatePoopMachine",
+    "machine_bg",
+    "machine_classic",
+    "machine_turbo",
+    "machine_rainbow",
+    "machine_crank",
+    "machine_plop",
+    "machine_flush",
+    "obj_apple",
+    "obj_banana",
+    "obj_carrot",
+    "obj_corn",
+    "obj_cheese",
+    "obj_paper",
+    "obj_soap"
+   ],
+   "missing": []
+  },
+  "weatherScientist": {
+   "cover": "cover_weatherScientist",
+   "scene": "weather_bg",
+   "cover_palette": [
+    [
+     "#d0f0f0",
+     0.25
+    ],
+    [
+     "#f0f0f0",
+     0.2
+    ],
+    [
+     "#b0d0f0",
+     0.15
+    ],
+    [
+     "#70d070",
+     0.1
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#f0f0d0",
+     0.26
+    ],
+    [
+     "#d0b090",
+     0.26
+    ],
+    [
+     "#d0f0f0",
+     0.17
+    ],
+    [
+     "#f0b090",
+     0.11
+    ]
+   ],
+   "shown": [
+    "cover_weatherScientist",
+    "weather_bg",
+    "weather_sunny",
+    "weather_rainy",
+    "weather_snowy",
+    "weather_windy",
+    "obj_sunhat",
+    "obj_umbrella",
+    "obj_mittens",
+    "obj_kite"
+   ],
+   "missing": []
+  },
+  "whatHappensNext": {
+   "cover": "cover_whatHappensNext",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.59
+    ],
+    [
+     "#90f0f0",
+     0.15
+    ],
+    [
+     "#f0f0d0",
+     0.03
+    ],
+    [
+     "#f0f0b0",
+     0.03
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_whatHappensNext",
+    "next_egg"
+   ],
+   "missing": [
+    "next_bg",
+    "next_raincloud",
+    "next_icecube",
+    "next_caterpillar",
+    "next_dough",
+    "next_tadpole",
+    "next_snowman",
+    "next_candles",
+    "next_muddy",
+    "next_sunset",
+    "next_chick",
+    "next_puddle",
+    "next_water",
+    "next_butterfly",
+    "next_bread",
+    "next_frog",
+    "next_melted",
+    "next_blownout",
+    "next_clean",
+    "next_night"
+   ]
+  },
+  "wildlifeDiscovery": {
+   "cover": "cover_wildlifeDiscovery",
+   "scene": null,
+   "cover_palette": [
+    [
+     "#b0f0f0",
+     0.23
+    ],
+    [
+     "#90d0f0",
+     0.03
+    ],
+    [
+     "#f09050",
+     0.03
+    ],
+    [
+     "#70b0f0",
+     0.02
+    ]
+   ],
+   "scene_palette": null,
+   "shown": [
+    "cover_wildlifeDiscovery"
+   ],
+   "missing": [
+    "wildlife_bg",
+    "wildlife_koala",
+    "wildlife_wombat",
+    "wildlife_platypus",
+    "wildlife_kangaroo",
+    "wildlife_kookaburra",
+    "wildlife_emu",
+    "wildlife_echidna",
+    "wildlife_possum",
+    "wildlife_frog",
+    "wildlife_cockatoo",
+    "wildlife_gumtree",
+    "wildlife_burrow",
+    "wildlife_creek",
+    "wildlife_grassland",
+    "wildlife_branch",
+    "wildlife_log",
+    "wildlife_hollow"
+   ]
+  },
+  "wonderMachine": {
+   "cover": "cover_wonderMachine",
+   "scene": "machine_bg",
+   "cover_palette": [
+    [
+     "#f0f0f0",
+     0.32
+    ],
+    [
+     "#d0f0f0",
+     0.22
+    ],
+    [
+     "#d0d0f0",
+     0.21
+    ],
+    [
+     "#f0d050",
+     0.07
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.79
+    ],
+    [
+     "#d0f0f0",
+     0.1
+    ],
+    [
+     "#f0d0d0",
+     0.02
+    ],
+    [
+     "#b0d0d0",
+     0.01
+    ]
+   ],
+   "shown": [
+    "cover_wonderMachine",
+    "machine_bg",
+    "obj_hopper",
+    "obj_ramp",
+    "obj_paddle_wheel",
+    "obj_gear",
+    "obj_bell",
+    "obj_bucket",
+    "obj_go_button",
+    "obj_marble"
+   ],
+   "missing": []
+  },
+  "writingGarden": {
+   "cover": "cover_writingGarden",
+   "scene": "garden_bg",
+   "cover_palette": [
+    [
+     "#b0d0b0",
+     0.32
+    ],
+    [
+     "#d0f0f0",
+     0.25
+    ],
+    [
+     "#b0d0f0",
+     0.12
+    ],
+    [
+     "#f0f0f0",
+     0.09
+    ]
+   ],
+   "scene_palette": [
+    [
+     "#b0d0b0",
+     0.77
+    ],
+    [
+     "#d0f0f0",
+     0.1
+    ],
+    [
+     "#b0d0f0",
+     0.05
+    ],
+    [
+     "#d0f0b0",
+     0.02
+    ]
+   ],
+   "shown": [
+    "cover_writingGarden",
+    "garden_bg",
+    "obj_flower",
+    "obj_butterfly"
+   ],
+   "missing": []
+  }
+ },
+ "identical_pictures_across_games": [
+  {
+   "files": [
+    "paint_brush",
+    "toyshop_brush"
+   ],
+   "games": [
+    "paintStudio",
+    "toyWorkshop"
+   ]
+  },
+  {
+   "files": [
+    "monster_hug",
+    "toyshop_hug"
+   ],
+   "games": [
+    "squishyMonsterLand",
+    "toyWorkshop"
+   ]
+  },
+  {
+   "files": [
+    "puppet_music",
+    "workshop_music"
+   ],
+   "games": [
+    "puppetTheatre",
+    "robotWorkshop"
+   ]
+  },
+  {
+   "files": [
+    "monster_spring",
+    "obj_spring"
+   ],
+   "games": [
+    "robotWorkshop",
+    "squishyMonsterLand"
+   ]
+  },
+  {
+   "files": [
+    "robot_button",
+    "workshop_button"
+   ],
+   "games": [
+    "buildARobot",
+    "robotWorkshop"
+   ]
+  },
+  {
+   "files": [
+    "beach_hand",
+    "monster_hand"
+   ],
+   "games": [
+    "magicalBeach",
+    "squishyMonsterLand"
+   ]
+  },
+  {
+   "files": [
+    "beach_digging",
+    "pirate_digging"
+   ],
+   "games": [
+    "magicalBeach",
+    "pirateIsland"
+   ]
+  },
+  {
+   "files": [
+    "castle_can",
+    "farm_can"
+   ],
+   "games": [
+    "fantasyCastle",
+    "happyFarm"
+   ]
+  },
+  {
+   "files": [
+    "monster_feather",
+    "obj_feather"
+   ],
+   "games": [
+    "oceanLab",
+    "squishyMonsterLand"
+   ]
+  }
+ ],
+ "look_alike": [
+  {
+   "kind": "scene",
+   "games": [
+    "animalSpa",
+    "colourLab"
+   ],
+   "distance": 5.4
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "animalSpa",
+    "pottyAdventure"
+   ],
+   "distance": 4.5
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "aroundTheWorld",
+    "buildARobot"
+   ],
+   "distance": 5.6
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "bubbleUniverse",
+    "patternRailway"
+   ],
+   "distance": 4.7
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "bubbleUniverse",
+    "phonicsExpress"
+   ],
+   "distance": 5.5
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "bubbleUniverse",
+    "writingGarden"
+   ],
+   "distance": 4.2
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "fantasyCastle",
+    "pirateIsland"
+   ],
+   "distance": 5.1
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "healthyHabits",
+    "oceanLab"
+   ],
+   "distance": 4.9
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "littleSupermarket",
+    "toyWorkshop"
+   ],
+   "distance": 5.3
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "memoryMansion",
+    "puzzleKingdom"
+   ],
+   "distance": 1.8
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "patternRailway",
+    "phonicsExpress"
+   ],
+   "distance": 2.1
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "patternRailway",
+    "trainJourney"
+   ],
+   "distance": 2.2
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "patternRailway",
+    "writingGarden"
+   ],
+   "distance": 4.3
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "phonicsExpress",
+    "trainJourney"
+   ],
+   "distance": 2.0
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "phonicsExpress",
+    "writingGarden"
+   ],
+   "distance": 4.5
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "spaceStation",
+    "ultimatePoopMachine"
+   ],
+   "distance": 3.4
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "spaceStation",
+    "wonderMachine"
+   ],
+   "distance": 3.4
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "ultimatePoopMachine",
+    "wonderMachine"
+   ],
+   "distance": 0.0
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "feelingsVillage",
+    "miniatureAirport"
+   ],
+   "distance": 3.0
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "happyFarm",
+    "paintStudio"
+   ],
+   "distance": 4.7
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "magicalBeach",
+    "numberConstruction"
+   ],
+   "distance": 2.3
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "oceanLab",
+    "themePark"
+   ],
+   "distance": 1.6
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "patternRailway",
+    "phonicsExpress"
+   ],
+   "distance": 3.2
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "patternRailway",
+    "trainJourney"
+   ],
+   "distance": 4.5
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "patternRailway",
+    "weatherScientist"
+   ],
+   "distance": 3.6
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "phonicsExpress",
+    "trainJourney"
+   ],
+   "distance": 3.9
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "phonicsExpress",
+    "weatherScientist"
+   ],
+   "distance": 2.8
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "trainJourney",
+    "weatherScientist"
+   ],
+   "distance": 5.6
+  },
+  {
+   "kind": "cover",
+   "games": [
+    "trainJourney",
+    "writingGarden"
+   ],
+   "distance": 3.9
+  }
+ ],
+ "shared_non_vocabulary": [
+  [
+   "machine_bg",
+   [
+    "ultimatePoopMachine",
+    "wonderMachine"
+   ]
+  ],
+  [
+   "village_interior",
+   [
+    "alphabetVillage",
+    "livingStorybooks"
+   ]
+  ]
+ ],
+ "summary": {
+  "games": 63,
+  "with_cover": 58,
+  "with_scene": 51,
+  "identical_pairs": 9,
+  "look_alike": 29
+ }
+}

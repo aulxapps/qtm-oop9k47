@@ -110,7 +110,35 @@ class ChoiceGameScene: PlaygroundScene {
     private var lastLine: TimeInterval = -9
     private var prefix = ""
 
-    func say(_ line: String) { Phonics.shared.say(line); lastLine = t }
+    func say(_ line: String) {
+        if LearningNarration.enabled { LearningNarrator.shared.say(line) } else { Phonics.shared.say(line) }
+        lastLine = t
+    }
+    /// Words already taught in this session (developer learning narration): each is taught once, then just asked.
+    static var taught: Set<String> = []
+    private var rightAnswers = 0
+    /// Teaches the round's new words, each with its card bouncing in time, then asks the question.
+    private func teachThenAsk(_ question: String) {
+        var lines: [(String, (() -> Void)?)] = []
+        for k in 0..<choiceCount {
+            let w = choiceName(k); guard !w.isEmpty, !Self.taught.contains(w) else { continue }
+            Self.taught.insert(w)
+            let parts = LearningLines.teach(w)
+            lines.append((parts[0], { [weak self] in self?.bounce(k) })); lines += parts.dropFirst().map { ($0, nil) }
+            if let fact = VocabularyFacts.fact(w) { lines.append((fact, nil)) }        // one brief, true fact after the word
+        }
+        lines.append((question, nil))
+        LearningNarrator.shared.say(lines); lastLine = t
+    }
+    /// A gentle bounce on one card (a gold glow only, under Reduce Motion).
+    private func bounce(_ k: Int) {
+        for j in glowing where j != k { plate(j)?.strokeColor = PlayArt.ink.withAlphaComponent(0.25) }; glowing = glowing.filter { $0 == k }
+        plate(k)?.strokeColor = PlayArt.gold
+        if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.1, duration: 0.18), .scale(to: 1, duration: 0.22)])) }
+        glowing.insert(k)
+    }
+    /// Cards outlined while their word is being taught; the outline goes when the narration ends (scene clock, step()).
+    private var glowing: Set<Int> = []
     private var tripsDone: Int { tripsKey.isEmpty ? 0 : UserDefaults.standard.integer(forKey: tripsKey) }
 
     override func setUp() {
@@ -143,7 +171,8 @@ class ChoiceGameScene: PlaygroundScene {
         let ready: () -> Void = { [weak self] in
             guard let self else { return }
             self.moving = false
-            self.say(self.prefix.isEmpty ? self.promptLine : self.prefix + " " + self.promptLine); self.prefix = ""
+            let line = self.prefix.isEmpty ? self.promptLine : self.prefix + " " + self.promptLine; self.prefix = ""
+            if LearningNarration.enabled { self.teachThenAsk(line) } else { self.say(line) }
         }
         moving = true
         if choicesDelay > 0 {                                       // prompt first; the choices follow (a presentation delay, not pacing)
@@ -165,13 +194,23 @@ class ChoiceGameScene: PlaygroundScene {
             card(k)?.removeAllActions(); card(k)?.setScale(1)
             if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.12, duration: 0.14), .scale(to: 1, duration: 0.18)])) }
             Sfx.chime(79 + roundIndex * 2); Burst.emit(.sparkles, at: CL.choices[k], in: self, count: 10)
-            say(praise(k)); celebrate(k)
+            if LearningNarration.enabled {
+                rightAnswers += 1
+                // now and then (every third right answer) a supportive line with the child's name, if a grown-up set one
+                let named = ChildName.forRemarks().flatMap { n in rightAnswers % 3 == 2 ? LearningLines.praise(rightAnswers, name: n) : nil }
+                LearningNarrator.shared.say([(praise(k), nil)] + (named.map { [($0, nil)] } ?? [])); lastLine = t
+            } else { say(praise(k)) }
+            celebrate(k)
         case .tryAgain(let hint):
             Sfx.boing()                                              // calm: nothing is lost, just try another one
             if !CalmMotion.enabled, let c = card(k), c.action(forKey: "no") == nil {
                 c.run(.sequence([.moveBy(x: -7, y: 0, duration: 0.05), .moveBy(x: 14, y: 0, duration: 0.1), .moveBy(x: -7, y: 0, duration: 0.05)]), withKey: "no")
             }
-            if t - lastLine > 2 { say(hint ? promptLine : "Hmm, try another one.") }
+            if LearningNarration.enabled, let right = (0..<choiceCount).first(where: isRight) {
+                // warmly show and say the right one, then the child tries again (no "wrong", no lost progress)
+                LearningNarrator.shared.say(LearningLines.model(choiceName(right)).enumerated().map { ($0.element, $0.offset == 0 ? { [weak self] in self?.bounce(right) } : nil) })
+                lastLine = t
+            } else if t - lastLine > 2 { say(hint ? promptLine : "Hmm, try another one.") }
             if hint { showHint() }
         case .ignored:
             break                                                    // still pausing after the last choice
@@ -189,11 +228,17 @@ class ChoiceGameScene: PlaygroundScene {
 
     override func handleTap(at p: CGPoint) -> Bool {
         if let k = CL.choiceIndex(at: p) { choose(k); return true }
-        if CL.prompt.contains(p) { if !moving, t - lastLine > 0.8 { say(promptLine) }; return true }     // hear it again
+        if CL.prompt.contains(p) {                                                                 // hear it again
+            if !moving, t - lastLine > 0.8 { if LearningNarration.enabled { LearningNarrator.shared.replay(); lastLine = t } else { say(promptLine) } }
+            return true
+        }
         return false
     }
 
     override func step(_ dt: TimeInterval) {
+        if !glowing.isEmpty, !moving, !LearningNarrator.shared.isNarrating {
+            for j in glowing { plate(j)?.strokeColor = PlayArt.ink.withAlphaComponent(0.25) }; glowing = []
+        }
         // a right answer is enjoyed for ChoicePacing.correctPause on the scene's clock, then the next round comes
         guard !moving, pacing.next(at: t) else { return }
         if advanceRound() {
@@ -272,7 +317,35 @@ class StepsGameScene: PlaygroundScene {
             pic.zPosition = 2; node.addChild(pic)
         }
     }
-    func say(_ line: String) { Phonics.shared.say(line); lastLine = t }
+    func say(_ line: String) {
+        if LearningNarration.enabled { LearningNarrator.shared.say(line) } else { Phonics.shared.say(line) }
+        lastLine = t
+    }
+    /// Words already taught in this session (developer learning narration): each is taught once, then just asked.
+    static var taught: Set<String> = []
+    private var rightAnswers = 0
+    /// Teaches the round's new words, each with its card bouncing in time, then asks the question.
+    private func teachThenAsk(_ question: String) {
+        var lines: [(String, (() -> Void)?)] = []
+        for k in 0..<choiceCount {
+            let w = choiceName(k); guard !w.isEmpty, !Self.taught.contains(w) else { continue }
+            Self.taught.insert(w)
+            let parts = LearningLines.teach(w)
+            lines.append((parts[0], { [weak self] in self?.bounce(k) })); lines += parts.dropFirst().map { ($0, nil) }
+            if let fact = VocabularyFacts.fact(w) { lines.append((fact, nil)) }        // one brief, true fact after the word
+        }
+        lines.append((question, nil))
+        LearningNarrator.shared.say(lines); lastLine = t
+    }
+    /// A gentle bounce on one card (a gold glow only, under Reduce Motion).
+    private func bounce(_ k: Int) {
+        for j in glowing where j != k { plate(j)?.strokeColor = PlayArt.ink.withAlphaComponent(0.25) }; glowing = glowing.filter { $0 == k }
+        plate(k)?.strokeColor = PlayArt.gold
+        if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.1, duration: 0.18), .scale(to: 1, duration: 0.22)])) }
+        glowing.insert(k)
+    }
+    /// Cards outlined while their word is being taught; the outline goes when the narration ends (scene clock, step()).
+    private var glowing: Set<Int> = []
     private var roundsSaved: Int { tripsKey.isEmpty ? 0 : UserDefaults.standard.integer(forKey: tripsKey) }
     var heroCentre: CGPoint { CGPoint(x: SL.hero.midX, y: SL.hero.midY) }
 
