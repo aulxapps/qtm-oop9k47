@@ -110,3 +110,9 @@ Near-black is mostly the dark brown hair and eyes on these children: a warm mid-
 | `obj_doll` | 9.8% near-black (dark curly hair; limit 6% at lightness < 45). A warm mid-brown hair passes |
 | `obj_roof` | not taken in on meaning: a plain brown triangle does not read as a roof. Needs tiles or shingle rows and a gable edge (or a small house front under it) |
 | `obj_screwdriver` | not taken in on meaning: the short stub reads as a plug or brush. Needs a long thin metal shaft with a flat tip and a chunky handle, laid diagonally |
+
+## Round of 5 Dec 2026, 17:46: 51 food words, 49 accepted
+| file | reason |
+|---|---|
+| `obj_beetroot` | 9.0% near-black (the deep beetroot red-purple falls under lightness 45). Lift to a brighter magenta-plum |
+| `obj_passionfruit` | 10.8% near-black (dark purple skin and seed pulp). Lift the skin to a mid plum and the pulp to golden with mid-brown seeds |

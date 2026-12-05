@@ -492,7 +492,16 @@
     "obj_yacht",
     "obj_yoyo",
     "obj_rainbow",
-    "obj_sun"
+    "obj_sun",
+    "obj_cake",
+    "obj_donut",
+    "obj_ice_cream",
+    "obj_juice",
+    "obj_nuts",
+    "obj_pear",
+    "obj_rice_ball",
+    "obj_yoghurt",
+    "obj_zucchini"
    ]
   },
   "numberIsland": {
@@ -3401,7 +3410,54 @@
     "obj_rope",
     "obj_screw",
     "obj_tape_measure",
-    "obj_toolbox"
+    "obj_toolbox",
+    "obj_apricot",
+    "obj_avocado",
+    "obj_biscuit",
+    "obj_blueberry",
+    "obj_broccoli",
+    "obj_butter",
+    "obj_cake",
+    "obj_capsicum",
+    "obj_celery",
+    "obj_cereal",
+    "obj_cherry",
+    "obj_coconut",
+    "obj_cucumber",
+    "obj_cupcake",
+    "obj_donut",
+    "obj_eggplant",
+    "obj_fairy_bread",
+    "obj_garlic",
+    "obj_ice_cream",
+    "obj_juice",
+    "obj_lamington",
+    "obj_lettuce",
+    "obj_lime",
+    "obj_lolly",
+    "obj_mushroom",
+    "obj_onion",
+    "obj_pancake",
+    "obj_pasta",
+    "obj_peach",
+    "obj_pear",
+    "obj_peas",
+    "obj_pie",
+    "obj_pineapple",
+    "obj_pizza",
+    "obj_plum",
+    "obj_popcorn",
+    "obj_potato",
+    "obj_pumpkin",
+    "obj_rice",
+    "obj_rockmelon",
+    "obj_sandwich",
+    "obj_sausage",
+    "obj_soup",
+    "obj_spinach",
+    "obj_sweet_potato",
+    "obj_yoghurt",
+    "obj_zucchini"
    ]
   },
   "livingStorybooks": {
@@ -5217,7 +5273,9 @@
     "obj_milk",
     "obj_honey",
     "cover_littleBakery",
-    "bakery_bg"
+    "bakery_bg",
+    "obj_butter",
+    "obj_cherry"
    ]
   },
   "myLittleDragon": {
@@ -5521,7 +5579,9 @@
     "obj_strawberry",
     "obj_banana",
     "cover_iceCreamFactory",
-    "icecream_bg"
+    "icecream_bg",
+    "obj_blueberry",
+    "obj_cherry"
    ]
   },
   "animalSpa": {

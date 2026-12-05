@@ -1182,6 +1182,261 @@
       "id": "obj_blocks",
       "word": "blocks",
       "fact": "Blocks are toys you can stack and build with."
+    },
+    {
+      "id": "obj_apricot",
+      "word": "apricot",
+      "fact": "An apricot is a small orange fruit with a stone inside."
+    },
+    {
+      "id": "obj_avocado",
+      "word": "avocado",
+      "fact": "An avocado has soft flesh and a large seed inside."
+    },
+    {
+      "id": "obj_beetroot",
+      "word": "beetroot",
+      "fact": "Beetroot is a vegetable that grows underground."
+    },
+    {
+      "id": "obj_blueberry",
+      "word": "blueberry",
+      "fact": "Blueberries are small round berries with blue-purple skin."
+    },
+    {
+      "id": "obj_broccoli",
+      "word": "broccoli",
+      "fact": "Broccoli is a vegetable with little clustered florets."
+    },
+    {
+      "id": "obj_capsicum",
+      "word": "capsicum",
+      "fact": "A capsicum is a crunchy vegetable that can be red, green or yellow."
+    },
+    {
+      "id": "obj_celery",
+      "word": "celery",
+      "fact": "Celery has crisp stalks and leaves."
+    },
+    {
+      "id": "obj_cherry",
+      "word": "cherry",
+      "fact": "A cherry is a small round fruit with a stone inside."
+    },
+    {
+      "id": "obj_coconut",
+      "word": "coconut",
+      "fact": "A coconut has a hard shell and white flesh inside."
+    },
+    {
+      "id": "obj_cucumber",
+      "word": "cucumber",
+      "fact": "A cucumber has a long body and juicy pale flesh."
+    },
+    {
+      "id": "obj_eggplant",
+      "word": "eggplant",
+      "fact": "An eggplant is a vegetable that often has purple skin."
+    },
+    {
+      "id": "obj_garlic",
+      "word": "garlic",
+      "fact": "A garlic bulb is made of little pieces called cloves."
+    },
+    {
+      "id": "obj_lettuce",
+      "word": "lettuce",
+      "fact": "Lettuce is a vegetable with lots of leaves."
+    },
+    {
+      "id": "obj_lime",
+      "word": "lime",
+      "fact": "A lime is a small citrus fruit that often has green skin."
+    },
+    {
+      "id": "obj_mushroom",
+      "word": "mushroom",
+      "fact": "A mushroom is a fungus. Never eat wild mushrooms you find."
+    },
+    {
+      "id": "obj_onion",
+      "word": "onion",
+      "fact": "An onion has many layers inside."
+    },
+    {
+      "id": "obj_passionfruit",
+      "word": "passionfruit",
+      "fact": "Passionfruit has a hard outer skin and juicy seeds inside."
+    },
+    {
+      "id": "obj_peach",
+      "word": "peach",
+      "fact": "A peach is a soft juicy fruit with a stone inside."
+    },
+    {
+      "id": "obj_pear",
+      "word": "pear",
+      "fact": "A pear is a fruit that is often wider at the bottom."
+    },
+    {
+      "id": "obj_peas",
+      "word": "peas",
+      "fact": "Peas are little round seeds that grow inside pods."
+    },
+    {
+      "id": "obj_pineapple",
+      "word": "pineapple",
+      "fact": "A pineapple has a tough patterned skin and sweet yellow flesh."
+    },
+    {
+      "id": "obj_plum",
+      "word": "plum",
+      "fact": "A plum is a juicy fruit with a stone inside."
+    },
+    {
+      "id": "obj_potato",
+      "word": "potato",
+      "fact": "A potato grows underground."
+    },
+    {
+      "id": "obj_pumpkin",
+      "word": "pumpkin",
+      "fact": "A pumpkin is a large fruit often used as a vegetable."
+    },
+    {
+      "id": "obj_rockmelon",
+      "word": "rockmelon",
+      "fact": "A rockmelon is a melon with sweet flesh, often orange."
+    },
+    {
+      "id": "obj_spinach",
+      "word": "spinach",
+      "fact": "Spinach is a vegetable with green leaves."
+    },
+    {
+      "id": "obj_sweet_potato",
+      "word": "sweet potato",
+      "fact": "A sweet potato grows underground and can have orange flesh."
+    },
+    {
+      "id": "obj_zucchini",
+      "word": "zucchini",
+      "fact": "A zucchini is a long summer squash."
+    },
+    {
+      "id": "obj_butter",
+      "word": "butter",
+      "fact": "Butter is made by churning cream."
+    },
+    {
+      "id": "obj_biscuit",
+      "word": "biscuit",
+      "fact": "A biscuit is a small baked food that can be crunchy."
+    },
+    {
+      "id": "obj_cereal",
+      "word": "cereal",
+      "fact": "Cereal is a food made from grains."
+    },
+    {
+      "id": "obj_cake",
+      "word": "cake",
+      "fact": "A cake is a baked food often shared at celebrations."
+    },
+    {
+      "id": "obj_cupcake",
+      "word": "cupcake",
+      "fact": "A cupcake is a small cake baked in its own little wrapper."
+    },
+    {
+      "id": "obj_donut",
+      "word": "donut",
+      "fact": "A donut is a sweet baked or fried food, often shaped like a ring."
+    },
+    {
+      "id": "obj_fairy_bread",
+      "word": "fairy bread",
+      "fact": "Fairy bread is bread with butter and colourful sprinkles."
+    },
+    {
+      "id": "obj_ice_cream",
+      "word": "ice cream",
+      "fact": "Ice cream is a cold frozen food."
+    },
+    {
+      "id": "obj_lamington",
+      "word": "lamington",
+      "fact": "A lamington is a sponge cake coated in chocolate and coconut."
+    },
+    {
+      "id": "obj_lolly",
+      "word": "lolly",
+      "fact": "A lolly is a sweet treat."
+    },
+    {
+      "id": "obj_nuts",
+      "word": "nuts",
+      "fact": "Nuts are seeds with hard shells. Ask a grown-up before eating them."
+    },
+    {
+      "id": "obj_pancake",
+      "word": "pancake",
+      "fact": "A pancake is a flat cake cooked in a pan."
+    },
+    {
+      "id": "obj_pasta",
+      "word": "pasta",
+      "fact": "Pasta is a food made into many shapes and cooked in water."
+    },
+    {
+      "id": "obj_pie",
+      "word": "pie",
+      "fact": "A pie has pastry around a filling."
+    },
+    {
+      "id": "obj_pizza",
+      "word": "pizza",
+      "fact": "Pizza is a flat baked bread with toppings."
+    },
+    {
+      "id": "obj_popcorn",
+      "word": "popcorn",
+      "fact": "Popcorn is made when special corn kernels pop."
+    },
+    {
+      "id": "obj_rice",
+      "word": "rice",
+      "fact": "Rice is a grain that people can cook and eat."
+    },
+    {
+      "id": "obj_rice_ball",
+      "word": "rice ball",
+      "fact": "A rice ball is made from rice shaped together."
+    },
+    {
+      "id": "obj_sandwich",
+      "word": "sandwich",
+      "fact": "A sandwich has filling between pieces of bread."
+    },
+    {
+      "id": "obj_sausage",
+      "word": "sausage",
+      "fact": "A sausage is food in a long rounded shape."
+    },
+    {
+      "id": "obj_soup",
+      "word": "soup",
+      "fact": "Soup is food made with liquid and other ingredients."
+    },
+    {
+      "id": "obj_yoghurt",
+      "word": "yoghurt",
+      "fact": "Yoghurt is a soft food made by culturing milk."
+    },
+    {
+      "id": "obj_juice",
+      "word": "juice",
+      "fact": "Juice is liquid from fruit or vegetables."
     }
   ]
 }

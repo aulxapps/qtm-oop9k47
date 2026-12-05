@@ -2746,3 +2746,150 @@
 
 **obj_toolbox.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,860 bytes, sha256 `166398cea38283a1a8c6dddfc9abd4b789ec3449fc4898fab707870e47fc6934`
 - ✅ `obj_toolbox` → Art/Objects/obj_toolbox.png 781×733 RGBA (subject fills 82% of its box)
+
+**obj_apricot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 744,549 bytes, sha256 `af52168da80cf775568a0ec1fbdb501ff0f79f0aab798ebaaaf67856f78b9098`
+- ✅ `obj_apricot` → Art/Objects/obj_apricot.png 900×812 RGBA (subject fills 64% of its box)
+
+**obj_avocado.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 739,052 bytes, sha256 `ec48e1ce278c5187bfd1409ba4bdb6fb3dae44cd8b61e608879cdae302ca5256`
+- ✅ `obj_avocado` → Art/Objects/obj_avocado.png 778×900 RGBA (subject fills 72% of its box)
+
+**obj_biscuit.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 946,679 bytes, sha256 `f5fb0b137e8d52a26e5ae4bfacd2c9dbd99384fd49a5dde905ccb59e574e05d8`
+- ✅ `obj_biscuit` → Art/Objects/obj_biscuit.png 872×860 RGBA (subject fills 76% of its box)
+
+**obj_blueberry.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 955,488 bytes, sha256 `4b8343c00fdd13aafc4d8c8be69875f74b808087392f8c726f3c449bf39b2c8a`
+- ✅ `obj_blueberry` → Art/Objects/obj_blueberry.png 900×846 RGBA (subject fills 80% of its box)
+
+**obj_broccoli.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 707,805 bytes, sha256 `6ba843f7a4281405c1a1e79aadd6f2e3d45e4c9af9acce4e0f0c219138605097`
+- ✅ `obj_broccoli` → Art/Objects/obj_broccoli.png 900×881 RGBA (subject fills 63% of its box)
+
+**obj_butter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 418,708 bytes, sha256 `73b002dd5b4390659fe46d29d3f9475d6a12902d57dcf2162a15905d93afec2e`
+- ✅ `obj_butter` → Art/Objects/obj_butter.png 900×693 RGBA (subject fills 64% of its box)
+
+**obj_cake.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 699,267 bytes, sha256 `5cfc327368c91642f74641005dc7eb805f950515647addacdbc66e0d1f2c0004`
+- ✅ `obj_cake` → Art/Objects/obj_cake.png 842×855 RGBA (subject fills 76% of its box)
+
+**obj_capsicum.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 643,394 bytes, sha256 `29c55d68529f3fe554252febce57c14cd0e947186d985120f1fe8104120cb17b`
+- ✅ `obj_capsicum` → Art/Objects/obj_capsicum.png 771×900 RGBA (subject fills 71% of its box)
+
+**obj_celery.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 613,309 bytes, sha256 `d302e7a38bfc32c70235dca141e8f6ec04331c811d2cc33c24af3633ad98a855`
+- ✅ `obj_celery` → Art/Objects/obj_celery.png 794×900 RGBA (subject fills 60% of its box)
+
+**obj_cereal.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 680,915 bytes, sha256 `499034cd3b2644f2cc9936364465c5cdba7c04449e23bf839c0a93ce90c72b67`
+- ✅ `obj_cereal` → Art/Objects/obj_cereal.png 895×798 RGBA (subject fills 74% of its box)
+
+**obj_cherry.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 545,083 bytes, sha256 `c9a7412b7bd049554fff829714e56872d8703837e68b80684baaee2acc4e58a5`
+- ✅ `obj_cherry` → Art/Objects/obj_cherry.png 870×829 RGBA (subject fills 61% of its box)
+
+**obj_coconut.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 776,099 bytes, sha256 `a82531f74f5602e3d5e1860517e6b0a5512b07823231b41714e589b6107924d2`
+- ✅ `obj_coconut` → Art/Objects/obj_coconut.png 900×771 RGBA (subject fills 68% of its box)
+
+**obj_cucumber.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 722,488 bytes, sha256 `92cdf4da436d9c0e16f95c806cce179a3225884976d7ef27bd1940f9d0525d4c`
+- ✅ `obj_cucumber` → Art/Objects/obj_cucumber.png 891×804 RGBA (subject fills 68% of its box)
+
+**obj_cupcake.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 633,474 bytes, sha256 `d941689453a2a22f2d7b3add3c46e5345364dfdbefe8491e8baa139e213709d0`
+- ✅ `obj_cupcake` → Art/Objects/obj_cupcake.png 733×900 RGBA (subject fills 68% of its box)
+
+**obj_donut.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 665,591 bytes, sha256 `282eb880f44bf741cd44b6f395a5ee1adf73441532c41ed21d6685d8fe11beff`
+- ✅ `obj_donut` → Art/Objects/obj_donut.png 886×891 RGBA (subject fills 71% of its box)
+
+**obj_eggplant.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 487,179 bytes, sha256 `2451c00e56810a4f16053b7956e0bb3181de98fcb8563ddfe92c492b45c1264c`
+- ✅ `obj_eggplant` → Art/Objects/obj_eggplant.png 826×881 RGBA (subject fills 57% of its box)
+
+**obj_fairy_bread.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 806,700 bytes, sha256 `354f6849756bda32ecd2e465b5a71d33de577e2c19059e0e0c5f12916ce6062c`
+- ✅ `obj_fairy_bread` → Art/Objects/obj_fairy_bread.png 893×873 RGBA (subject fills 60% of its box)
+
+**obj_garlic.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 524,078 bytes, sha256 `dbae9e78e95e6578dab33bf4d9562d298b5ed79dd0eda987fbf8fb457ceee9ee`
+- ✅ `obj_garlic` → Art/Objects/obj_garlic.png 897×884 RGBA (subject fills 61% of its box)
+
+**obj_ice_cream.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 426,192 bytes, sha256 `05771ccb4c1798f5f4c2d7dc3fda2a2b56dd01e94d7b257e39fad75fd4c9e0b9`
+- ✅ `obj_ice_cream` → Art/Objects/obj_ice_cream.png 517×900 RGBA (subject fills 65% of its box)
+
+**obj_juice.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 601,897 bytes, sha256 `a9db5dba7023fe281890f5220c17caa4d6e4f88bb6f4230edb2307a5f31aebd9`
+- ✅ `obj_juice` → Art/Objects/obj_juice.png 815×885 RGBA (subject fills 78% of its box)
+
+**obj_lamington.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 960,571 bytes, sha256 `8af4a4a19a67b02bf6ed6140dda43ec3b6318801d029d2866cadbd4bceca4d59`
+- ✅ `obj_lamington` → Art/Objects/obj_lamington.png 894×839 RGBA (subject fills 75% of its box)
+
+**obj_lettuce.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 789,052 bytes, sha256 `b194b4f9926e5b9c2f1037ab87e9b41482656997cade91f8b5c3be6ebf459f0b`
+- ✅ `obj_lettuce` → Art/Objects/obj_lettuce.png 900×884 RGBA (subject fills 73% of its box)
+
+**obj_lime.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 798,767 bytes, sha256 `77e0b6f6590cea3e6e0cfba1b5c6452e4c52f31a47c2d7a7e229231c051d5651`
+- ✅ `obj_lime` → Art/Objects/obj_lime.png 895×835 RGBA (subject fills 68% of its box)
+
+**obj_lolly.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 407,597 bytes, sha256 `bda809ec32326972b5fb31e86885159f019929293984c522df95e4ef745116bb`
+- ✅ `obj_lolly` → Art/Objects/obj_lolly.png 900×491 RGBA (subject fills 69% of its box)
+
+**obj_mushroom.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 616,717 bytes, sha256 `56d12465c2bda1f5bc83a2828dd3f9d5cbe64936436b86acdfd1fc23af8a0187`
+- ✅ `obj_mushroom` → Art/Objects/obj_mushroom.png 900×797 RGBA (subject fills 68% of its box)
+
+**obj_nuts.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 767,119 bytes, sha256 `81c07d012c12e546d0135ed01f8cb10798e8f304a532f682e0087974ae688575`
+- ✅ `obj_nuts` → Art/Objects/obj_nuts.png 854×860 RGBA (subject fills 74% of its box)
+
+**obj_onion.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 664,317 bytes, sha256 `2b5978f89950b9317074679d95d31a6891117af7c5243d1ae2d021f4884931e7`
+- ✅ `obj_onion` → Art/Objects/obj_onion.png 900×833 RGBA (subject fills 61% of its box)
+
+**obj_pancake.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 806,775 bytes, sha256 `d213bb4ae2ba43e12a68961f4395f3a8c16e7d017815a996648ef515876cc2e9`
+- ✅ `obj_pancake` → Art/Objects/obj_pancake.png 857×818 RGBA (subject fills 82% of its box)
+
+**obj_pasta.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 673,061 bytes, sha256 `06472445a2b03ebc8b5eee7029031f2670f5302248655ef1fd84847e5a6b55d7`
+- ✅ `obj_pasta` → Art/Objects/obj_pasta.png 883×754 RGBA (subject fills 76% of its box)
+
+**obj_peach.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 938,311 bytes, sha256 `3ece73abc57a88d939371620b273908bfaea9a3803947d4e1f42999fd5d7917c`
+- ✅ `obj_peach` → Art/Objects/obj_peach.png 813×868 RGBA (subject fills 75% of its box)
+
+**obj_pear.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 490,904 bytes, sha256 `56099a67edc260d61fb98f2b3229a0587ac3948159ae29208bdce7dc0492053b`
+- ✅ `obj_pear` → Art/Objects/obj_pear.png 650×900 RGBA (subject fills 64% of its box)
+
+**obj_peas.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 527,667 bytes, sha256 `fe8dbb6da245bdca4d6504e588eeccfeb2ab55289b92cc332bfed7d0df1c3862`
+- ✅ `obj_peas` → Art/Objects/obj_peas.png 900×571 RGBA (subject fills 73% of its box)
+
+**obj_pie.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 881,729 bytes, sha256 `f6e45c4e8d89d37c89f373d80fbb456ee1b79cb3613d2ec33a392ea66dffd273`
+- ✅ `obj_pie` → Art/Objects/obj_pie.png 900×769 RGBA (subject fills 75% of its box)
+
+**obj_pineapple.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 546,884 bytes, sha256 `0b34a84c38ed6061183eb3e39488f4ab8f78dad715161e5a193b068a3c83f548`
+- ✅ `obj_pineapple` → Art/Objects/obj_pineapple.png 582×900 RGBA (subject fills 74% of its box)
+
+**obj_pizza.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 850,415 bytes, sha256 `26d37e9547830b0d1f8d74b0b2d30466d5dd39737ddb8ba8395eb185c97dc2e1`
+- ✅ `obj_pizza` → Art/Objects/obj_pizza.png 898×833 RGBA (subject fills 72% of its box)
+
+**obj_plum.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 898,199 bytes, sha256 `b8b347ec343e1acae22956302577e6e8362db8c24b25cdd61b1044e9dd380073`
+- ✅ `obj_plum` → Art/Objects/obj_plum.png 900×828 RGBA (subject fills 71% of its box)
+
+**obj_popcorn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 556,066 bytes, sha256 `f9a897f42dd17aac910c115fa24a37c9c595eb78c88a0aa1ebd357d3b2afa17b`
+- ✅ `obj_popcorn` → Art/Objects/obj_popcorn.png 754×900 RGBA (subject fills 72% of its box)
+
+**obj_potato.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 717,533 bytes, sha256 `7cbb887084f697d7e8766d5e8b1a8764a7e01ff11178f57018fc488d4680d05b`
+- ✅ `obj_potato` → Art/Objects/obj_potato.png 900×797 RGBA (subject fills 69% of its box)
+
+**obj_pumpkin.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 723,043 bytes, sha256 `635fcf904c17cdde3f62bd81daa4311d00288c5e78f620a3aaeba3a9ade73cc2`
+- ✅ `obj_pumpkin` → Art/Objects/obj_pumpkin.png 892×890 RGBA (subject fills 70% of its box)
+
+**obj_rice.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 485,429 bytes, sha256 `eeedde899e5f0c890cea58d3ceb00a37a289450f5517143c332b3a6f5e4d8bce`
+- ✅ `obj_rice` → Art/Objects/obj_rice.png 894×761 RGBA (subject fills 70% of its box)
+
+**obj_rice_ball.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 513,339 bytes, sha256 `ecc4d5b4af8fcf1e6ea61107b760e5b8ccf5fa54b5680266283828b4a470824f`
+- ✅ `obj_rice_ball` → Art/Objects/obj_rice_ball.png 837×780 RGBA (subject fills 70% of its box)
+
+**obj_rockmelon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 794,720 bytes, sha256 `52f3922546eeba7735babb269125b2a380fcc55c15c76fa3490558ac0ad67f37`
+- ✅ `obj_rockmelon` → Art/Objects/obj_rockmelon.png 900×822 RGBA (subject fills 68% of its box)
+
+**obj_sandwich.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 695,801 bytes, sha256 `40f439c1779b623f9d29726063d266f592872be47cc1060bcb4029fd8bbe4cf8`
+- ✅ `obj_sandwich` → Art/Objects/obj_sandwich.png 877×789 RGBA (subject fills 78% of its box)
+
+**obj_sausage.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 569,089 bytes, sha256 `5af574327a4a376f0c5f4316470272148c3a49d83e5127a0d4e5478dea41d5f4`
+- ✅ `obj_sausage` → Art/Objects/obj_sausage.png 877×698 RGBA (subject fills 64% of its box)
+
+**obj_soup.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 481,883 bytes, sha256 `10e56c0dd745c176d3e076da06474fe22c7b9b4904c37d2a03636a36fa1ca19e`
+- ✅ `obj_soup` → Art/Objects/obj_soup.png 809×900 RGBA (subject fills 60% of its box)
+
+**obj_spinach.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 744,135 bytes, sha256 `647d9432eac7ad7421bade54d72eff889c68ad32ebf9c225e7323d87911d6a55`
+- ✅ `obj_spinach` → Art/Objects/obj_spinach.png 900×879 RGBA (subject fills 62% of its box)
+
+**obj_sweet_potato.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 811,352 bytes, sha256 `8a964120061e1ba0a3407bee5d475b874df142451ce9c273437ec362e03a3470`
+- ✅ `obj_sweet_potato` → Art/Objects/obj_sweet_potato.png 900×791 RGBA (subject fills 70% of its box)
+
+**obj_yoghurt.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 478,602 bytes, sha256 `e1cad1065628117b316411ef8fb18d281e818b7a6aa5641bcec575396670bd62`
+- ✅ `obj_yoghurt` → Art/Objects/obj_yoghurt.png 828×833 RGBA (subject fills 69% of its box)
+
+**obj_zucchini.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 649,828 bytes, sha256 `8ae664ead8c4a7ec2339403fdb8a4c0443266c0f66b828c7151b86ae6c6d21fa`
+- ✅ `obj_zucchini` → Art/Objects/obj_zucchini.png 880×801 RGBA (subject fills 63% of its box)

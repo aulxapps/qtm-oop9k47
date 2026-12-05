@@ -33,9 +33,7 @@ missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Spri
 missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
 missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
 missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,obj_apricot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_apron.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_avocado.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bath.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bathers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_beanie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -44,27 +42,17 @@ missing,obj_beetroot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 missing,obj_bin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bird_cage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_birdbath.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_biscuit.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_blueberry.png,1024×1024 on mint,no,sprite,first500Words iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 missing,obj_bone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_book.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bookshelf.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bowl.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_broccoli.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_broom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bubbles.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bunting.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_butter.png,1024×1024 on mint,no,sprite,first500Words littleBakery,Art/Objects,Block of butter on a little dish.,littleBakery-art.md
-missing,obj_cake.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_candle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_capsicum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_card.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_celery.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_cereal.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_chair.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_cherry.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 missing,obj_clock.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_coconut.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_collar.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_comb.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_compost_bin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -72,14 +60,9 @@ missing,obj_confetti.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 missing,obj_cot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_couch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_crayon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_cucumber.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_cupcake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_doll.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_donut.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_door.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 missing,obj_dress.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_eggplant.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_fairy_bread.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fan.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fence.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fish_tank.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -87,7 +70,6 @@ missing,obj_flour.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Pape
 missing,obj_food_bowl.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fork.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fridge.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_garlic.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gate.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gloves.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_glue.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -97,67 +79,41 @@ missing,obj_heartmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,
 missing,obj_heater.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_hose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_hutch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_ice_cream.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_icing.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,"One soft swirl of pink icing (a single dollop, seen from the front).",littleBakery-art.md
 missing,obj_jacket.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_jug.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_juice.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_jumper.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_kennel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_kettle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_lamington.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lamp.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lawnmower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lead.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_letterbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_lettuce.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_lime.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_lolly.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lunchbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_magnet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_mask.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_mirror.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_mushroom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_nappy.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_night_light.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_nuts.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
-missing,obj_onion.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_oven.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_paint.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pan.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pancake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_party_hat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_passionfruit.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pasta.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_peach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pear.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_peas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_phone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pineapple.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pizza.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_playdough.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_plum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_popcorn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_potty.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_present.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pumpkin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pyjamas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_queens_crown.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 missing,obj_radio.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_raincoat.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_rake.png,1024×1024 on mint,no,sprite,first500Words kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
-missing,obj_rice.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_rice_ball.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
-missing,obj_rockmelon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_roller.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_roof.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 missing,obj_rug.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sandals.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_sandwich.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_sausage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_saw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_scissors.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_scooter.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -172,16 +128,13 @@ missing,obj_sink.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_skipping_rope.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_skirt.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_socks.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_soup.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_spanner.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_spinach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sprinkles.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 missing,obj_stairs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_starmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_streamer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sugar.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Sugar bowl with a scoop.,littleBakery-art.md
-missing,obj_sweet_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_swing.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_table.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tap.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -200,8 +153,6 @@ missing,obj_wheelbarrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objec
 missing,obj_whisk.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_whiskers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_window.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
-missing,obj_yoghurt.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_zucchini.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
 missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
 missing,sand_heap.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with a soft cone-shaped heap of peach play sand.,kineticSand-art.md
@@ -597,8 +548,10 @@ candidate,obj_airport.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects
 candidate,obj_ambulance.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_anchor.png,1024×1024 on mint,no,sprite,oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_antenna.png,1024×1024 on mint,no,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
+candidate,obj_apricot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_arrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_aunty.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_avocado.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_backpack.png,1024×1024 on mint,no,sprite,first500Words miniatureAirport,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_bakery.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_ball.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words oceanLab myLittleDragon squishyMonsterLand musicalWaterPark,Art/Objects,"Water toys: rubber duck, toy boat, ball (all shared), a float ring.",musicalWaterPark-art.md
@@ -613,10 +566,12 @@ candidate,obj_beetle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 candidate,obj_bell.png,1024×1024 on mint,no,sprite,wonderMachine first500Words,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_bike.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_bilby.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_biscuit.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_blanket.png,1024×1024 on mint,no,sprite,first500Words surpriseEggKingdom interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_block.png,1024×1024 on mint,no,sprite,myLittleDragon constructionParadise toyWorkshop,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 candidate,obj_blocks.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_blower.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
+candidate,obj_blueberry.png,1024×1024 on mint,no,sprite,first500Words iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 candidate,obj_bluepaint.png,1024×1024 on mint,no,sprite,paintStudio,Art/Objects,"Studio things: pots of pink, yellow, blue and green paint, a pot of glitter, an empty picture frame.",paintStudio-art.md
 candidate,obj_boat.png,1024×1024 on mint,no,sprite,numberIsland first500Words oceanLab magicalBeach musicalWaterPark,Art/Objects,"Beach things: bucket, toy spade, shell, flag, toy boat, rubber duck, starfish.",magicalBeach-art.md
 candidate,obj_boots.png,1024×1024 on mint,no,sprite,animalFashionStudio spaceStation,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
@@ -626,6 +581,7 @@ candidate,obj_box.png,1024×1024 on mint,no,sprite,alphabetVillage recyclingCent
 candidate,obj_bread.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket,Art/Objects,"Breakfast list: a loaf, a milk bottle or carton (no words), one whole egg, a honey pot with a dipper.",littleSupermarket-art.md
 candidate,obj_brick.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 candidate,obj_bridge.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_broccoli.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_brother.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_brush.png,1024×1024 on mint,no,sprite,animalSpa,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_bubble_tub.png,1024×1024 on mint,no,sprite,dinoNursery,Art/Objects,A spotted egg; the same egg on the same base with its top lifted along a crack; a melon slice; a tub of foam.,dinoNursery-art.md
@@ -635,20 +591,27 @@ candidate,obj_builder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects
 candidate,obj_bulb.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 candidate,obj_bus.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_bush.png,1024×1024 on mint,no,sprite,animalKingdom,Art/Objects,A round bush in deep greens with a few berries.,animalKingdom-art.md
+candidate,obj_butter.png,1024×1024 on mint,no,sprite,first500Words littleBakery,Art/Objects,Block of butter on a little dish.,littleBakery-art.md
 candidate,obj_buttons.png,1024×1024 on mint,no,sprite,toyWorkshop,Art/Objects,"Toy parts: a wheel, a building block, a bow, a small sail, a card of buttons, a ribbon. Several are shared with other games.",toyWorkshop-art.md
 candidate,obj_cafe.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_cake.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_can.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_cape.png,1024×1024 on mint,no,sprite,animalFashionStudio fantasyCastle,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
+candidate,obj_capsicum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_car.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_carrot.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket animalDoctor healthyHabits myLittleDragon snowWonderland ultimatePoopMachine happyFarm,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
 candidate,obj_castanets.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cave.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_celery.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_cereal.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cheese.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket ultimatePoopMachine,Art/Objects,"Dinner list: a carrot with its green top, a tomato, a corn cob, a wedge of cheese.",littleSupermarket-art.md
 candidate,obj_chef.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_cherry.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 candidate,obj_cinema.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_circle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cloud.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_clownfish.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_coconut.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_coin.png,1024×1024 on mint,no,sprite,oceanLab pirateIsland,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_cone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cookie.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Objects,"Monster things: a tiny top hat, round glasses, a cookie, a wobbly pudding, a star, a ball.",squishyMonsterLand-art.md
@@ -663,7 +626,9 @@ candidate,obj_crocodile.png,1024×1024 on mint,no,sprite,first500Words,Art/Objec
 candidate,obj_cross.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_crown.png,1024×1024 on mint,no,sprite,first500Words animalFashionStudio fantasyCastle,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
 candidate,obj_cube.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_cucumber.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cup.png,1024×1024 on mint,no,sprite,first500Words healthyHabits interactiveDollhouse,Art/Objects,"Habit things: toothbrush, toothpaste tube (no words), rinsing cup, soap, towel, apple (approved), carrot, a glass or drop of water.",healthyHabits-art.md
+candidate,obj_cupcake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cylinder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_cymbals.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_dad.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -672,14 +637,17 @@ candidate,obj_diamond.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects
 candidate,obj_digger.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_dingo.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_doctor.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_donut.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_dot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_dragonfly.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_drum.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words animalOrchestra,Art/Objects,"Instruments: toy drum with sticks, toy trumpet, small guitar, small violin with bow, a flute or recorder.",animalOrchestra-art.md
 candidate,obj_eagle.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_egg.png,1024×1024 on mint,no,sprite,alphabetVillage dinoNursery first500Words littleSupermarket littleBakery happyFarm,Art/Objects,A spotted egg; the same egg on the same base with its top lifted along a crack; a melon slice; a tub of foam.,dinoNursery-art.md
 candidate,obj_egg_cracked.png,1024×1024 on mint,no,sprite,dinoNursery,Art/Objects,A spotted egg; the same egg on the same base with its top lifted along a crack; a melon slice; a tub of foam.,dinoNursery-art.md
+candidate,obj_eggplant.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_eggshell.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_envelope.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
+candidate,obj_fairy_bread.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_farm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_farmer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_feather.png,1024×1024 on mint,no,sprite,oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
@@ -699,6 +667,7 @@ candidate,obj_friend.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 candidate,obj_frost.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_galah.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_garden_gnome.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_garlic.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_gear.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_gem.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 candidate,obj_glasses.png,1024×1024 on mint,no,sprite,squishyMonsterLand animalFashionStudio,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
@@ -731,26 +700,32 @@ candidate,obj_hopper.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,
 candidate,obj_hose_nozzle.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
 candidate,obj_hospital.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_house.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_ice_cream.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_iguana.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_insect.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_jar.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_jeep.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+candidate,obj_juice.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_key.png,1024×1024 on mint,no,sprite,first500Words oceanLab fantasyCastle,Art/Objects,"Castle things: a golden key, a flag, a lantern, a crown, a cape, a flower. Several are shared with other games.",fantasyCastle-art.md
 candidate,obj_kindy.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_kite.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words weatherScientist,Art/Objects,"What we need: a straw sun hat, an open umbrella, a pair of mittens, a diamond kite with a tail. One subject each, about 80% of the frame.",weatherScientist-art.md
 candidate,obj_kiwi_fruit.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_ladder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_lamington.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lantern.png,1024×1024 on mint,no,sprite,first500Words snowWonderland fantasyCastle,Art/Objects,"Castle things: a golden key, a flag, a lantern, a crown, a cape, a flower. Several are shared with other games.",fantasyCastle-art.md
 candidate,obj_leaf.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_leaves.png,1024×1024 on mint,no,sprite,dinoNursery recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_lemon.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_lettuce.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lever.png,1024×1024 on mint,no,sprite,trainJourney,Art/Objects,A station sign with a blank board; a chunky lever.,trainJourney-art.md
 candidate,obj_library.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lighthouse.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lightning.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_lime.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lizard.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_log.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_lolly.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_lyrebird.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_magpie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_mango.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
@@ -768,39 +743,54 @@ candidate,obj_mountain.png,1024×1024 on mint,no,sprite,first500Words,Art/Object
 candidate,obj_mud.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_mum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_museum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_mushroom.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_music_box.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_nail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_nest.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_newspaper.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_noodles.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_nurse.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_nuts.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_oilcan.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
+candidate,obj_onion.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_orange.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words littleSupermarket,Art/Objects,Fruit list (with the approved `obj_apple`).,littleSupermarket-art.md
 candidate,obj_oval.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_oyster.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_paddle_wheel.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_paint_bucket.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
 candidate,obj_paintbrush.png,1024×1024 on mint,no,sprite,colourLab first500Words,Art/Objects,One toy each.,colourLab-art.md
+candidate,obj_pancake.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_paper.png,1024×1024 on mint,no,sprite,pottyAdventure ultimatePoopMachine,Art/Objects,"Bathroom things: a roll of toilet paper, a bar of soap, a hand towel, a small step stool. `obj_soap` and `obj_towel` are shared with other games.",pottyAdventure-art.md
 candidate,obj_park.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_pasta.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_paw.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_peach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_pear.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_peas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_peel.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_pelican.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_pentagon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_piano.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_pie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_pillow.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_pilot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_pineapple.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_pinkpaint.png,1024×1024 on mint,no,sprite,paintStudio,Art/Objects,"Studio things: pots of pink, yellow, blue and green paint, a pot of glitter, an empty picture frame.",paintStudio-art.md
+candidate,obj_pizza.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_planet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_plank.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 candidate,obj_plate.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_playground.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_plum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_polish_cloth.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
 candidate,obj_pool.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_popcorn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_post_office.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_prawn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_pudding.png,1024×1024 on mint,no,sprite,squishyMonsterLand,Art/Objects,"Monster things: a tiny top hat, round glasses, a cookie, a wobbly pudding, a star, a ball.",squishyMonsterLand-art.md
 candidate,obj_puddle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_pumpkin.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_puzzle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_pyramid.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_quail.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
@@ -811,13 +801,18 @@ candidate,obj_ramp.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,On
 candidate,obj_recorder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_rectangle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_ribbon.png,1024×1024 on mint,no,sprite,first500Words toyWorkshop,Art/Objects,"Toy parts: a wheel, a building block, a bow, a small sail, a card of buttons, a ribbon. Several are shared with other games.",toyWorkshop-art.md
+candidate,obj_rice.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_rice_ball.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_river.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_rock.png,1024×1024 on mint,no,sprite,first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_rocket.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_rockmelon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_rope.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 candidate,obj_rose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_sail.png,1024×1024 on mint,no,sprite,toyWorkshop,Art/Objects,"Toy parts: a wheel, a building block, a bow, a small sail, a card of buttons, a ribbon. Several are shared with other games.",toyWorkshop-art.md
 candidate,obj_sand.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_sandwich.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_sausage.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_saxophone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_scarecrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_scarf.png,1024×1024 on mint,no,sprite,first500Words snowWonderland animalFashionStudio,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
@@ -843,10 +838,12 @@ candidate,obj_snow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_snowman.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_soap.png,1024×1024 on mint,no,sprite,first500Words pottyAdventure healthyHabits animalSpa bubbleUniverse ultimatePoopMachine interactiveDollhouse,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_soap_bottle.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
+candidate,obj_soup.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_spacehelmet.png,1024×1024 on mint,no,sprite,spaceStation,Art/Objects,"Space things: an astronaut helmet, moon boots (shared), a battery (shared), a star, a flag.",spaceStation-art.md
 candidate,obj_spade.png,1024×1024 on mint,no,sprite,first500Words magicalBeach pirateIsland,Art/Objects,"Beach things: bucket, toy spade, shell, flag, toy boat, rubber duck, starfish.",magicalBeach-art.md
 candidate,obj_sphere.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_spider.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_spinach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_spiral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_sponge.png,1024×1024 on mint,no,sprite,carWash first500Words animalSpa,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_spoon.png,1024×1024 on mint,no,sprite,first500Words oceanLab interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
@@ -867,6 +864,7 @@ candidate,obj_sunhat.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Objec
 candidate,obj_sunrise.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_sunset.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_supermarket.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_sweet_potato.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_tail.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_tambourine.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_tape_measure.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -917,9 +915,11 @@ candidate,obj_worm.png,1024×1024 on mint,no,sprite,alphabetVillage first500Word
 candidate,obj_xylophone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_yacht.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_yellowpaint.png,1024×1024 on mint,no,sprite,paintStudio,Art/Objects,"Studio things: pots of pink, yellow, blue and green paint, a pot of glitter, an empty picture frame.",paintStudio-art.md
+candidate,obj_yoghurt.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_yoyo.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_zigzag.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_zoo.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_zucchini.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,ocean_bg.png,1024×1536 RGB,no,background,oceanParadise,Art/Scenes (jpg),"Light rays from above, one calm blue, corals in the bottom corners. The scene adds its own sand, weeds and bubbles.",oceanParadise-art.md
 candidate,oceanlab_bg.png,1024×1536 RGB,no,background,oceanLab,Art/Scenes (jpg),"A seaside laboratory: a porthole window and shelves of shells in the top half (the thing to test is shown there on a plain tray), a wooden bench below for the two answer cards. No text.",oceanLab-art.md
 candidate,oceanlab_float.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,Answer picture: a glass tank of water with a golden ring floating **on top** and an arrow-free wavy surface line.,oceanLab-art.md
