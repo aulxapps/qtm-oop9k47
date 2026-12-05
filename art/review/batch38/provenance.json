@@ -1,0 +1,127 @@
+{
+ "batch": "batch38",
+ "script": "scripts/compose_art_batch38.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "robot_bg": {
+   "game": "buildARobot",
+   "source_sha256": "f794b8465845095c4b53f579fa84aae01d638087a588d6b7c87022ac9f2ce8a2",
+   "bundled": "PoopMachine/Art/Scenes/robot_bg.jpg",
+   "bundled_sha256": "7d1d5b93a0195cb180391617ae61de2d55e52254232d35066bb4780d6290baad",
+   "bundled_bytes": 27759,
+   "made_from": "drawn entirely in the script (pegboard with tool outlines and a window in the top third, plain workbench, plain drawers strip)"
+  },
+  "workshop_bg": {
+   "game": "robotWorkshop",
+   "source_sha256": "8ff6350acaf4edbcffb32c19a28f15d24c77494367db6aff5a8b8c913fd3c346",
+   "bundled": "PoopMachine/Art/Scenes/workshop_bg.jpg",
+   "bundled_sha256": "c535668f7f3b449c036d83fc3f2da35a660ca54d4b23e359c27b76c881f84de5",
+   "bundled_bytes": 33354,
+   "made_from": "drawn entirely in the script (shelves of spare-part boxes and a round window in the top third, plain floor, plain strip)"
+  },
+  "obj_antenna": {
+   "game": "buildARobot",
+   "source_sha256": "a775dbac53b1ccf7f244efe5440d5148e44167b6aca980442a660b9b5aeb6ff0",
+   "bundled": "PoopMachine/Art/Objects/obj_antenna.png",
+   "bundled_sha256": "30cac66670e761afd2cd97e0f990bd9e2ef22dedbb128516605ec43288762a71",
+   "bundled_bytes": 46314,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_wheels": {
+   "game": "buildARobot",
+   "source_sha256": "8a45782b03b110e76fedc8a1e649fac3049bf115fe307e45c0e3b107c70d648d",
+   "bundled": "PoopMachine/Art/Objects/obj_wheels.png",
+   "bundled_sha256": "a0a9757373f2d375ff95c6c9011e29a3a6c2b404e7e508d317059f999b740030",
+   "bundled_bytes": 112116,
+   "made_from": "drawn entirely in the script"
+  },
+  "robot_blueprint": {
+   "game": "buildARobot",
+   "source_sha256": "54639c636ad0eb04b12afdb2f0e39c465c0cbd10bfb95747e4de91e27c5f5166",
+   "bundled": "PoopMachine/Art/Sprites/robot_blueprint.png",
+   "bundled_sha256": "bff9a76a7ec6949bfcd0f25f0c62f597aaa147594fc7dcb9a6f7e787b49b5fb2",
+   "bundled_bytes": 48279,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "robot_button": {
+   "game": "buildARobot",
+   "source_sha256": "26066cfc62d2787823d3cbff35cb9a84bc64d7fff3c428ec8a14923ca8c4c9eb",
+   "bundled": "PoopMachine/Art/Sprites/robot_button.png",
+   "bundled_sha256": "7c891a23ad859cffafea22c55feb4ee960938c0859ded3edae7399114187465a",
+   "bundled_bytes": 132006,
+   "made_from": "drawn entirely in the script (the same power button as workshop_button) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "robot_spanner": {
+   "game": "buildARobot",
+   "source_sha256": "63ebc1c959b20fa7890d37c298415eab4a080f450ac874f29871f3a6cce3088b",
+   "bundled": "PoopMachine/Art/Sprites/robot_spanner.png",
+   "bundled_sha256": "263a36e0b8cfc98b0871c6aa968ca27103d455ce73752f8d5fa3eb4d9d72f9cf",
+   "bundled_bytes": 92199,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_bulb": {
+   "game": "robotWorkshop",
+   "source_sha256": "6002d11c2364a2e6f7750029ba9d50fefaf78f89a8af95376fef9ca4984b07e0",
+   "bundled": "PoopMachine/Art/Objects/obj_bulb.png",
+   "bundled_sha256": "0a5d35fca2eee51c85676cab8156a1cf7ea9fdcbbe6abc2431b8d817d94afbc3",
+   "bundled_bytes": 86462,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_oilcan": {
+   "game": "robotWorkshop",
+   "source_sha256": "c34cc800fd2100557749b664f2bf6e2d046d474671838ebc88da932b1f127913",
+   "bundled": "PoopMachine/Art/Objects/obj_oilcan.png",
+   "bundled_sha256": "d658e12fabfe35ad630688fc0a3793fc5f6860ad629fa30bbc14ed3e6a1783cf",
+   "bundled_bytes": 88397,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_spring": {
+   "game": "robotWorkshop",
+   "source_sha256": "fcb47a924c17bf5c5d3bf90dc8cfbff2434d125603f2c78dc5b1d8eff818e7ea",
+   "bundled": "PoopMachine/Art/Objects/obj_spring.png",
+   "bundled_sha256": "7e5509ce2493161140fef17df8ff588bbd5ba0e3ffd9211d51bd6e376f5fc66a",
+   "bundled_bytes": 116486,
+   "made_from": "drawn entirely in the script (the spring drawing of batch 35)"
+  },
+  "obj_wheel": {
+   "game": "robotWorkshop",
+   "source_sha256": "c8397c44830674510e3a91b09dc13b85ba0ecaf7f9ee67cc8f2000b5c1b1e434",
+   "bundled": "PoopMachine/Art/Objects/obj_wheel.png",
+   "bundled_sha256": "161f5be23f40ccf7b464750a497f8c60f1558052f8a6de952c9aac6554c64e4f",
+   "bundled_bytes": 107924,
+   "made_from": "drawn entirely in the script"
+  },
+  "workshop_button": {
+   "game": "robotWorkshop",
+   "source_sha256": "26066cfc62d2787823d3cbff35cb9a84bc64d7fff3c428ec8a14923ca8c4c9eb",
+   "bundled": "PoopMachine/Art/Sprites/workshop_button.png",
+   "bundled_sha256": "7c891a23ad859cffafea22c55feb4ee960938c0859ded3edae7399114187465a",
+   "bundled_bytes": 132006,
+   "made_from": "drawn entirely in the script (the same power button as robot_button) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "workshop_cloth": {
+   "game": "robotWorkshop",
+   "source_sha256": "e07fe7b18d1af381d50c85e43533f540b6f36b9eed5d65a9267631deb878d94c",
+   "bundled": "PoopMachine/Art/Sprites/workshop_cloth.png",
+   "bundled_sha256": "7993e8be70cc7103cb3ef7f1cc0a45186a131ce8d1a2ddd59acde20fb84bdb83",
+   "bundled_bytes": 71952,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "workshop_music": {
+   "game": "robotWorkshop",
+   "source_sha256": "b2fd9b880c3bc8e4a1ad30d3b52abba7ff87c0ada2b1ca544c7a7f42e5133715",
+   "bundled": "PoopMachine/Art/Sprites/workshop_music.png",
+   "bundled_sha256": "fe6a9af03586e50b64d4abad0ca3255c1c8c37d007f98d064f07bf18aa5706c2",
+   "bundled_bytes": 86862,
+   "made_from": "drawn entirely in the script (the music-note drawing of batch 37) (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "workshop_screwdriver": {
+   "game": "robotWorkshop",
+   "source_sha256": "bd6bdfbaa7b622d612981fa717b507284450b6ac2b09282bf57abf34a8b1539d",
+   "bundled": "PoopMachine/Art/Sprites/workshop_screwdriver.png",
+   "bundled_sha256": "d6e59c4b729cb080faec3ae9f1ba7f95f2920058f507eaf998c82a07a3d93e26",
+   "bundled_bytes": 60044,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  }
+ }
+}

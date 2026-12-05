@@ -1789,3 +1789,54 @@
 
 **puppet_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,338 bytes, sha256 `b2fd9b880c3bc8e4a1ad30d3b52abba7ff87c0ada2b1ca544c7a7f42e5133715`
 - ✅ `puppet_music` → Art/Sprites/puppet_music.png 821×561 RGBA (subject fills 92% of its box)
+
+**robot_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 30,116 bytes, sha256 `f794b8465845095c4b53f579fa84aae01d638087a588d6b7c87022ac9f2ce8a2`
+- ✅ `robot_bg` → Art/Scenes/robot_bg.jpg 1024×1536
+
+**workshop_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 57,706 bytes, sha256 `8ff6350acaf4edbcffb32c19a28f15d24c77494367db6aff5a8b8c913fd3c346`
+- ✅ `workshop_bg` → Art/Scenes/workshop_bg.jpg 1024×1536
+
+**obj_antenna.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,228 bytes, sha256 `ceb7806180d3e3ab46b304182d5c0cb8a5d890e6daf3f434d3326f5b0d40fd2c`
+- ✅ `obj_antenna` → Art/Objects/obj_antenna.png 435×791 RGBA (subject fills 37% of its box)
+
+**obj_wheels.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,703 bytes, sha256 `8a45782b03b110e76fedc8a1e649fac3049bf115fe307e45c0e3b107c70d648d`
+- ✅ `obj_wheels` → Art/Objects/obj_wheels.png 900×415 RGBA (subject fills 70% of its box)
+
+**robot_blueprint.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 44,213 bytes, sha256 `54639c636ad0eb04b12afdb2f0e39c465c0cbd10bfb95747e4de91e27c5f5166`
+- ✅ `robot_blueprint` → Art/Sprites/robot_blueprint.png 855×611 RGBA (subject fills 91% of its box)
+
+**robot_button.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 126,233 bytes, sha256 `26066cfc62d2787823d3cbff35cb9a84bc64d7fff3c428ec8a14923ca8c4c9eb`
+- ✅ `robot_button` → Art/Sprites/robot_button.png 811×811 RGBA (subject fills 77% of its box)
+
+**robot_spanner.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 88,060 bytes, sha256 `63ebc1c959b20fa7890d37c298415eab4a080f450ac874f29871f3a6cce3088b`
+- ✅ `robot_spanner` → Art/Sprites/robot_spanner.png 481×830 RGBA (subject fills 39% of its box)
+
+**obj_bulb.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 82,090 bytes, sha256 `6002d11c2364a2e6f7750029ba9d50fefaf78f89a8af95376fef9ca4984b07e0`
+- ✅ `obj_bulb` → Art/Objects/obj_bulb.png 591×861 RGBA (subject fills 65% of its box)
+
+**obj_oilcan.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,336 bytes, sha256 `c34cc800fd2100557749b664f2bf6e2d046d474671838ebc88da932b1f127913`
+- ✅ `obj_oilcan` → Art/Objects/obj_oilcan.png 840×771 RGBA (subject fills 45% of its box)
+
+**obj_spring.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 113,738 bytes, sha256 `fcb47a924c17bf5c5d3bf90dc8cfbff2434d125603f2c78dc5b1d8eff818e7ea`
+- ✅ `obj_spring` → Art/Objects/obj_spring.png 455×761 RGBA (subject fills 89% of its box)
+
+**obj_wheel.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 104,059 bytes, sha256 `c8397c44830674510e3a91b09dc13b85ba0ecaf7f9ee67cc8f2000b5c1b1e434`
+- ✅ `obj_wheel` → Art/Objects/obj_wheel.png 811×811 RGBA (subject fills 77% of its box)
+
+**workshop_button.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 126,233 bytes, sha256 `26066cfc62d2787823d3cbff35cb9a84bc64d7fff3c428ec8a14923ca8c4c9eb`
+- ✅ `workshop_button` → Art/Sprites/workshop_button.png 811×811 RGBA (subject fills 77% of its box)
+
+**workshop_cloth.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,009 bytes, sha256 `e07fe7b18d1af381d50c85e43533f540b6f36b9eed5d65a9267631deb878d94c`
+- ✅ `workshop_cloth` → Art/Sprites/workshop_cloth.png 733×730 RGBA (subject fills 56% of its box)
+
+**workshop_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,338 bytes, sha256 `b2fd9b880c3bc8e4a1ad30d3b52abba7ff87c0ada2b1ca544c7a7f42e5133715`
+- ✅ `workshop_music` → Art/Sprites/workshop_music.png 821×561 RGBA (subject fills 92% of its box)
+
+**workshop_screwdriver.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,360 bytes, sha256 `04c995a60287a1a71a408f9bd379b1b7dc26eac9276a9625b6b3f879de985afc`
+- ✅ `workshop_screwdriver` → Art/Sprites/workshop_screwdriver.png 411×811 RGBA (subject fills 39% of its box)
+
+**obj_antenna.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 45,142 bytes, sha256 `a775dbac53b1ccf7f244efe5440d5148e44167b6aca980442a660b9b5aeb6ff0`
+- ✅ `obj_antenna` → Art/Objects/obj_antenna.png 435×791 RGBA (subject fills 45% of its box)
+
+**workshop_screwdriver.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 48,006 bytes, sha256 `bd6bdfbaa7b622d612981fa717b507284450b6ac2b09282bf57abf34a8b1539d`
+- ✅ `workshop_screwdriver` → Art/Sprites/workshop_screwdriver.png 531×831 RGBA (subject fills 39% of its box)

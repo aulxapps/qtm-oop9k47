@@ -84,7 +84,6 @@ missing,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"
 missing,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
 missing,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
 missing,toyshop_bear.png,1024×1024 on mint,yes,sprite,toyWorkshop,Art/Sprites,"A teddy bear sitting on the same bench, finished, cream with a lavender tummy.",toyWorkshop-art.md
-missing,toyshop_fluff.png,512×512 on mint,yes,sprite,toyWorkshop,Art/Sprites,Button picture: a puff of stuffing.,toyWorkshop-art.md
 missing,wildlife_cockatoo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A white cockatoo with a yellow crest.,wildlifeDiscovery-art.md
 missing,wildlife_echidna.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,An echidna with soft rounded spines.,wildlifeDiscovery-art.md
 missing,wildlife_emu.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"An emu, side view, friendly.",wildlifeDiscovery-art.md
@@ -167,7 +166,6 @@ missing,next_tadpole.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprite
 missing,next_water.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a little pool of water on the plate.,whatHappensNext-art.md
 missing,obj_airport.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_ambulance.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_antenna.png,1024×1024 on mint,no,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_apricot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_apron.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_arm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -205,7 +203,6 @@ missing,obj_brother.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bubbles.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_budgie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_builder.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_bulb.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 missing,obj_bunting.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bus.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_butter.png,1024×1024 on mint,no,sprite,first500Words littleBakery,Art/Objects,Block of butter on a little dish.,littleBakery-art.md
@@ -374,7 +371,6 @@ missing,obj_night_light.png,1024×1024 on mint,no,sprite,first500Words,Art/Objec
 missing,obj_nose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_nurse.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_nuts.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
-missing,obj_oilcan.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 missing,obj_onion.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_oval.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_oven.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -478,7 +474,6 @@ missing,obj_sphere.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_spider.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_spinach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_spiral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_spring.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 missing,obj_sprinkles.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 missing,obj_square.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_squid.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -540,9 +535,7 @@ missing,obj_wallaby.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_watering_can.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_wattle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_wave.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_wheel.png,1024×1024 on mint,no,sprite,first500Words robotWorkshop toyWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 missing,obj_wheelbarrow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_wheels.png,1024×1024 on mint,no,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,obj_whisk.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_whiskers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_whistle.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -590,10 +583,6 @@ missing,road_greenlight.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Spri
 missing,road_helmet.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a bike helmet.,roadSafetyTown-art.md
 missing,road_road.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a gap between two parked cars (the unsafe choice).,roadSafetyTown-art.md
 missing,road_seatbelt.png,1024×1024 on mint,no,sprite,roadSafetyTown,Art/Sprites,Answer: a seatbelt being clicked in.,roadSafetyTown-art.md
-missing,robot_bg.png,1024×1536 RGB,no,background,buildARobot,Art/Scenes (jpg),"A tidy workshop: pegboard with tool outlines and a window in the top third, a workbench across rows 300–950 (the robot stands there), drawers below for the tray. No text.",buildARobot-art.md
-missing,robot_blueprint.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a rolled plan with a simple robot outline.,buildARobot-art.md
-missing,robot_button.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a big round glowing power button.,buildARobot-art.md
-missing,robot_spanner.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a toy spanner on a bolt.,buildARobot-art.md
 missing,sand_bg.png,1024×1536 RGB,no,background,kineticSand,Art/Scenes (jpg),"A calm craft table by a window: jars of pastel sand on a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",kineticSand-art.md
 missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
 missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
@@ -607,6 +596,7 @@ missing,toyshop_bg.png,1024×1536 RGB,no,background,toyWorkshop,Art/Scenes (jpg)
 missing,toyshop_boat.png,1024×1024 on mint,no,sprite,toyWorkshop,Art/Sprites,"A wooden toy boat on the same bench, finished, turquoise.",toyWorkshop-art.md
 missing,toyshop_brush.png,512×512 on mint,no,sprite,toyWorkshop,Art/Sprites,Button picture: a paint brush with paint on it.,toyWorkshop-art.md
 missing,toyshop_car.png,1024×1024 on mint,no,sprite,toyWorkshop,Art/Sprites,"A wooden toy car on a workbench, finished and painted coral.",toyWorkshop-art.md
+missing,toyshop_fluff.png,512×512 on mint,no,sprite,toyWorkshop,Art/Sprites,Button picture: a puff of stuffing.,toyWorkshop-art.md
 missing,toyshop_hammer.png,512×512 on mint,no,sprite,toyWorkshop,Art/Sprites,Button picture: a toy hammer.,toyWorkshop-art.md
 missing,toyshop_hug.png,512×512 on mint,no,sprite,toyWorkshop,Art/Sprites,Button picture: two arms hugging a heart.,toyWorkshop-art.md
 missing,toyshop_sandpaper.png,512×512 on mint,no,sprite,toyWorkshop,Art/Sprites,Button picture: a sanding block.,toyWorkshop-art.md
@@ -629,11 +619,6 @@ missing,wildlife_hollow.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/S
 missing,wildlife_log.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a hollow log on the ground.,wildlifeDiscovery-art.md
 missing,words_basket.png,1024×1024 on mint,no,sprite,first500Words,Art/Sprites,,
 missing,words_bg.png,1024×1536 RGB,no,background,first500Words,Art/Scenes (jpg),,
-missing,workshop_bg.png,1024×1536 RGB,no,background,robotWorkshop,Art/Scenes (jpg),"A robot repair shop: shelves of spare parts and a round window in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",robotWorkshop-art.md
-missing,workshop_button.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a big round glowing power button.,robotWorkshop-art.md
-missing,workshop_cloth.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a polishing cloth with a shine star.,robotWorkshop-art.md
-missing,workshop_music.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: three music notes.,robotWorkshop-art.md
-missing,workshop_screwdriver.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a toy screwdriver on a screw.,robotWorkshop-art.md
 candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Button picture: an open child's hand.,magicalBeach-art.md
 candidate,doctor_bunny.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A bunny on the same table, ears up.",animalDoctor-art.md
 candidate,doctor_kitten.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,A kitten on the same table holding up one paw.,animalDoctor-art.md
@@ -851,6 +836,7 @@ candidate,numcon_bg.png,1024×1536 RGB,no,background,numberConstruction,Art/Scen
 candidate,numcon_block.png,512×512 on mint,no,sprite,numberConstruction,Art/Sprites,"One building block, front view, square with soft corners, golden yellow, plain (no letter, number or dots). Up to six are shown in a row, touching, so the sides must be straight.",numberConstruction-art.md
 candidate,numcon_digger.png,1024×1024 on mint,no,sprite,numberConstruction,Art/Sprites,"Toy digger, side view, facing right (towards the blocks), turquoise with a coral bucket, wheels on the bottom edge.",numberConstruction-art.md
 candidate,obj_anchor.png,1024×1024 on mint,no,sprite,oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
+candidate,obj_antenna.png,1024×1024 on mint,no,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 candidate,obj_backpack.png,1024×1024 on mint,no,sprite,first500Words miniatureAirport,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_ball.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words oceanLab myLittleDragon squishyMonsterLand musicalWaterPark,Art/Objects,"Water toys: rubber duck, toy boat, ball (all shared), a float ring.",musicalWaterPark-art.md
 candidate,obj_balloon.png,1024×1024 on mint,no,sprite,first500Words themePark,Art/Objects,"The riders and the treat: small teddy, toy bunny, toy duck, one balloon on a string. `obj_teddy` is shared with My Little Dragon.",themePark-art.md
@@ -871,6 +857,7 @@ candidate,obj_bread.png,1024×1024 on mint,no,sprite,first500Words littleSuperma
 candidate,obj_brush.png,1024×1024 on mint,no,sprite,animalSpa,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_bubble_tub.png,1024×1024 on mint,no,sprite,dinoNursery,Art/Objects,A spotted egg; the same egg on the same base with its top lifted along a crack; a melon slice; a tub of foam.,dinoNursery-art.md
 candidate,obj_bucket.png,1024×1024 on mint,no,sprite,wonderMachine first500Words magicalBeach happyFarm,Art/Objects,"Farm things: a hay bundle, a bucket, a corn cob, an egg, a basket, a seed packet (picture only), a carrot. Several are shared with other games.",happyFarm-art.md
+candidate,obj_bulb.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 candidate,obj_bush.png,1024×1024 on mint,no,sprite,animalKingdom,Art/Objects,A round bush in deep greens with a few berries.,animalKingdom-art.md
 candidate,obj_can.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_cape.png,1024×1024 on mint,no,sprite,animalFashionStudio fantasyCastle,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
@@ -925,6 +912,7 @@ candidate,obj_moon.png,1024×1024 on mint,no,sprite,alphabetVillage first500Word
 candidate,obj_nest.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_newspaper.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_noodles.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
+candidate,obj_oilcan.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 candidate,obj_orange.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words littleSupermarket,Art/Objects,Fruit list (with the approved `obj_apple`).,littleSupermarket-art.md
 candidate,obj_paddle_wheel.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_paint_bucket.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
@@ -952,6 +940,7 @@ candidate,obj_spacehelmet.png,1024×1024 on mint,no,sprite,spaceStation,Art/Obje
 candidate,obj_spade.png,1024×1024 on mint,no,sprite,first500Words magicalBeach pirateIsland,Art/Objects,"Beach things: bucket, toy spade, shell, flag, toy boat, rubber duck, starfish.",magicalBeach-art.md
 candidate,obj_sponge.png,1024×1024 on mint,no,sprite,carWash first500Words animalSpa,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_spoon.png,1024×1024 on mint,no,sprite,first500Words oceanLab interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_spring.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 candidate,obj_star.png,1024×1024 on mint,no,sprite,first500Words bubbleUniverse squishyMonsterLand surpriseEggKingdom magicalBeach spaceStation,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_station_sign.png,1024×1024 on mint,no,sprite,trainJourney,Art/Objects,A station sign with a blank board; a chunky lever.,trainJourney-art.md
 candidate,obj_stethoscope.png,1024×1024 on mint,no,sprite,animalDoctor,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
@@ -974,6 +963,8 @@ candidate,obj_violin.png,1024×1024 on mint,no,sprite,alphabetVillage first500Wo
 candidate,obj_wand.png,1024×1024 on mint,no,sprite,first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_water.png,1024×1024 on mint,no,sprite,animalDoctor healthyHabits bubbleUniverse,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
 candidate,obj_watermelon.png,1024×1024 on mint,no,sprite,alphabetVillage numberIsland first500Words,Art/Objects,A toy sailboat and three fruits.,numberIsland-art.md
+candidate,obj_wheel.png,1024×1024 on mint,no,sprite,first500Words robotWorkshop toyWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
+candidate,obj_wheels.png,1024×1024 on mint,no,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 candidate,ocean_bg.png,1024×1536 RGB,no,background,oceanParadise,Art/Scenes (jpg),"Light rays from above, one calm blue, corals in the bottom corners. The scene adds its own sand, weeds and bubbles.",oceanParadise-art.md
 candidate,oceanlab_bg.png,1024×1536 RGB,no,background,oceanLab,Art/Scenes (jpg),"A seaside laboratory: a porthole window and shelves of shells in the top half (the thing to test is shown there on a plain tray), a wooden bench below for the two answer cards. No text.",oceanLab-art.md
 candidate,oceanlab_float.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,Answer picture: a glass tank of water with a golden ring floating **on top** and an arrow-free wavy surface line.,oceanLab-art.md
@@ -1009,6 +1000,10 @@ candidate,recycling_bg.png,1024×1536 RGB,no,background,recyclingCentre,Art/Scen
 candidate,recycling_bottles.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Sprites,"Bin: the same bin with a **picture of a bottle and a can**, golden-yellow lid.",recyclingCentre-art.md
 candidate,recycling_food.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Sprites,"Bin: the same bin with a **picture of an apple core and a leaf**, green lid.",recyclingCentre-art.md
 candidate,recycling_paper.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Sprites,"Bin: a friendly wheelie bin with a **picture of a sheet of paper** on the front, lilac-blue lid.",recyclingCentre-art.md
+candidate,robot_bg.png,1024×1536 RGB,no,background,buildARobot,Art/Scenes (jpg),"A tidy workshop: pegboard with tool outlines and a window in the top third, a workbench across rows 300–950 (the robot stands there), drawers below for the tray. No text.",buildARobot-art.md
+candidate,robot_blueprint.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a rolled plan with a simple robot outline.,buildARobot-art.md
+candidate,robot_button.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a big round glowing power button.,buildARobot-art.md
+candidate,robot_spanner.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a toy spanner on a bolt.,buildARobot-art.md
 candidate,seed_bg.png,1024×1536 RGB,no,background,seedToFlower,Art/Scenes (jpg),"A sunny potting bench: garden and pale sky through an open shed window in the top half (the plant picture sits in front of it), the wooden bench front below for the cards. No text.",seedToFlower-art.md
 candidate,seed_bud.png,1024×1024 on mint,no,sprite,seedToFlower,Art/Sprites,A taller stem with leaves and a closed bud.,seedToFlower-art.md
 candidate,seed_flower.png,1024×1024 on mint,no,sprite,seedToFlower,Art/Sprites,"The same plant with an open flower, coral petals, golden centre.",seedToFlower-art.md
@@ -1069,6 +1064,11 @@ candidate,weather_rainy.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sp
 candidate,weather_snowy.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sprites,"Weather picture: snow falling, the same hill white, a small snowman.",weatherScientist-art.md
 candidate,weather_sunny.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sprites,Weather picture: a big smiling sun in a clear pale-blue sky over a small green hill.,weatherScientist-art.md
 candidate,weather_windy.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Sprites,"Weather picture: a bent little tree and swirling leaves on the same hill, wind lines.",weatherScientist-art.md
+candidate,workshop_bg.png,1024×1536 RGB,no,background,robotWorkshop,Art/Scenes (jpg),"A robot repair shop: shelves of spare parts and a round window in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",robotWorkshop-art.md
+candidate,workshop_button.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a big round glowing power button.,robotWorkshop-art.md
+candidate,workshop_cloth.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a polishing cloth with a shine star.,robotWorkshop-art.md
+candidate,workshop_music.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: three music notes.,robotWorkshop-art.md
+candidate,workshop_screwdriver.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a toy screwdriver on a screw.,robotWorkshop-art.md
 candidate,world_arctic.png,1024×1024 on mint,no,sprite,aroundTheWorld,Art/Sprites,Place: floating ice under a pale sky.,aroundTheWorld-art.md
 candidate,world_bamboo.png,1024×1024 on mint,no,sprite,aroundTheWorld,Art/Sprites,Place: tall green bamboo stalks.,aroundTheWorld-art.md
 candidate,world_bg.png,1024×1536 RGB,no,background,aroundTheWorld,Art/Scenes (jpg),"A traveller's map room: a big pastel world map (shapes only, no labels) in the top half with a plain round frame in the middle (the place picture is shown in it), a suitcase-patterned floor below for the cards. No text.",aroundTheWorld-art.md

@@ -3125,7 +3125,8 @@
     "obj_mouse",
     "obj_fox",
     "obj_owl",
-    "obj_hay"
+    "obj_hay",
+    "obj_wheel"
    ]
   },
   "livingStorybooks": {
@@ -4420,6 +4421,14 @@
      "obj_wheels",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "robot_bg",
+    "obj_antenna",
+    "obj_wheels",
+    "robot_blueprint",
+    "robot_button",
+    "robot_spanner"
    ]
   },
   "whatHappensNext": {
@@ -6078,7 +6087,16 @@
     ]
    ],
    "pendingApproval": [
-    "obj_battery"
+    "obj_battery",
+    "workshop_bg",
+    "obj_bulb",
+    "obj_oilcan",
+    "obj_spring",
+    "obj_wheel",
+    "workshop_button",
+    "workshop_cloth",
+    "workshop_music",
+    "workshop_screwdriver"
    ]
   },
   "pirateIsland": {
@@ -6628,7 +6646,8 @@
    ],
    "pendingApproval": [
     "obj_bow",
-    "obj_block"
+    "obj_block",
+    "obj_wheel"
    ]
   },
   "paintStudio": {
