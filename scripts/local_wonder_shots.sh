@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Poop Machine — local iPhone + iPad review on a Mac (no GitHub minutes, A$0).
+# OOPSY — local iPhone + iPad review on a Mac (no GitHub minutes, A$0).
 # Same steps as .github/workflows/wonder-shots.yml.
 #
 # Requirements: macOS with Xcode 26+ (free from the Mac App Store) and Homebrew.

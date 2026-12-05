@@ -125,7 +125,7 @@ if os.environ.get("ATTACH_BUILD"):
             f"{x['attributes']['version']}={x['attributes']['processingState']}" for x in builds))
 
 # ---- App Review contact (copied from the TestFlight beta review details) ---
-REVIEW_NOTES = ("Poop Machine is a toddler game app with no accounts, ads, tracking or network use. "
+REVIEW_NOTES = ("OOPSY — Oops! I’m Learning! is a toddler game app with no accounts, ads, tracking or network use. "
                 "Parent-only areas (settings, purchases, gift-code redemption) sit behind a parental gate: "
                 "press and hold the small lock button in the top corner for 3 seconds, then answer the maths question. "
                 "In-app purchases: 'Free Trial (7 days)' is a free non-consumable that unlocks every game for 7 days; "

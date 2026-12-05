@@ -1,7 +1,7 @@
-# Oopsy’s Fun & Learning World: developer preview
+# OOPSY — Oops! I’m Learning!: developer preview (Oopsy home)
 
 This follows Deep's owner direction of 5 Dec 2026:
-- **Name:** Oopsy’s Fun & Learning World
+- **Name:** OOPSY — Oops! I’m Learning! (renamed 5 Dec 2026 from “Oopsy’s Fun & Learning World”; app icon label “OOPSY”)
 - **Mascot:** Oopsy
 - **Tagline:** “Oops! I’m Learning!”
 - **Signature line:** “Oopsy! Let’s try again!”

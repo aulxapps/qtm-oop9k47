@@ -13,7 +13,7 @@ struct GuidedAccessGuideView: View {
                 VStack(spacing: 10) {
                     Text("🔒💩")
                         .font(.system(size: 56))
-                    Text("Lock Poop Machine on screen")
+                    Text("Lock OOPSY on screen")
                         .font(.title2.bold())
                         .multilineTextAlignment(.center)
                     Text("Little ones love to tap everything, including the gestures that leave an app. iPhone and iPad have a built-in feature called Guided Access that keeps them inside the game until you unlock it.")
@@ -40,7 +40,7 @@ struct GuidedAccessGuideView: View {
                 GuideStep(number: 2, icon: "key.fill", title: "Choose a passcode",
                           detail: "Still in Guided Access, tap Passcode Settings › Set Guided Access Passcode. You can also allow Face ID or Touch ID to end a session.")
                 GuideStep(number: 3, icon: "button.programmable", title: "Start a play session",
-                          detail: "Open Poop Machine, then quickly press the side button three times (the Home button on devices that have one). Tap Start in the top corner.")
+                          detail: "Open OOPSY, then quickly press the side button three times (the Home button on devices that have one). Tap Start in the top corner.")
                 GuideStep(number: 4, icon: "lock.open.fill", title: "Finish playtime",
                           detail: "Triple-press the same button again, enter your passcode (or use Face ID / Touch ID), and tap End.")
 

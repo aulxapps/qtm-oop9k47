@@ -54,7 +54,7 @@ check(re.search(r'struct OopsyWelcomeBanner.*?\.allowsHitTesting\(false\)', home
 check('Welcome to Oopsy’s Fun World!' in brand and 'Welcome to Oopsy’s Learning World!' in brand, 'welcome lines differ from the owner\'s')
 check('OopsyAudio.shared.play(d == .fun ? .welcomeFun : .welcomeLearning)' in home and 'UIAccessibility.post(notification: .announcement' in home, 'the welcome is not spoken through the Oopsy audio layer and announced to VoiceOver')
 check(home.count('NotificationCenter.default.post(name: .wonderOpenParentGate') == 1 and 'minimumDuration: 3' in home, 'corner buttons do not use the 3-second hold and the existing parental gate')
-for t, want in (('appName', 'Oopsy’s Fun & Learning World'), ('mascot', 'Oopsy'), ('tagline', 'Oops! I’m Learning!'), ('signature', 'Oopsy! Let’s try again!')):
+for t, want in (('appName', 'OOPSY'), ('fullName', 'OOPSY — Oops! I’m Learning!'), ('mascot', 'Oopsy'), ('tagline', 'Oops! I’m Learning!'), ('signature', 'Oopsy! Let’s try again!')):
     check(f'static let {t} = "{want}"' in brand, f'brand string {t} differs from the owner\'s')
 check('.accessibilityIdentifier("oopsy.door.\\(door.rawValue)")' in home and "case fun, learning" in brand, 'doors have no accessibility identifiers (oopsy.door.fun / oopsy.door.learning)')
 check('.accessibilityLabel(door.label)' in home and '.accessibilityHint(door.hint)' in home, 'doors are missing VoiceOver labels or hints')
@@ -107,7 +107,9 @@ for n, v in prov.items():
 check(not any(f.startswith('oopsy') for d in ('Home', 'Characters') for f in os.listdir(os.path.join(ROOT, 'PoopMachine/Art', d))), 'an Oopsy file sits in the approved Home or character folders')
 # nothing outside the brief changed: bundle IDs, purchase product IDs, release workflow
 diff = subprocess.run(['git', 'diff', 'HEAD', '--', 'project.yml', 'PoopMachine/Support/Store.swift', '.github/workflows'], cwd=ROOT, capture_output=True, text=True).stdout
-check(diff == '', 'project settings, store identifiers or workflows changed with the Oopsy work')
+_changed = [l for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) and 'CFBundleDisplayName' not in l]   # the owner-approved display-name rename is the one allowed edit
+check(not _changed, 'project settings, store identifiers or workflows changed with the Oopsy work')
+check('PRODUCT_BUNDLE_IDENTIFIER: com.example.poopmachine' in open(os.path.join(ROOT, 'project.yml')).read(), 'bundle identifier changed')
 print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch areas {min(pdoor):.0f}-{max(pdoor):.0f} pt wide), leaves cut from the plate, glow and stars still under Reduce Motion, {len(prov)} pending files match their records; drawn stand-in: layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
       f'never under the corner buttons or title), behind -devGames + -devOopsyHome with the approved home as default, '
       f'doors open the existing libraries, entrance {total:.2f} s (fade under Reduce Motion), double taps blocked, '
@@ -138,6 +140,15 @@ for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
     for _f in _fs:
         if _f.endswith(('.onnx', '.bin')) or 'kokoro' in _f.lower(): FAILS.append(f'voice rights: {_f} is bundled before the owner chose a voice and its rights were reviewed')
 if any('kokoro' in open(os.path.join(_d, _f), encoding='utf-8', errors='ignore').read().lower() for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for _f in _fs if _f.endswith('.swift')): FAILS.append('voice rights: app code refers to the audition speech model')
+# Product name (owner, 5 Dec 2026): OOPSY — Oops! I’m Learning!. No visible string may still call the app "Poop Machine"
+# (the individual game "Ultimate Poop Machine" keeps its name), and the home-screen label is OOPSY.
+if 'CFBundleDisplayName: OOPSY' not in open(os.path.join(ROOT, 'project.yml')).read(): FAILS.append('brand: the home-screen name must be OOPSY')
+for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
+    for _f in _fs:
+        if not _f.endswith('.swift'): continue
+        for _lit in re.findall(r'"((?:[^"\\]|\\.)*)"', open(os.path.join(_d, _f), encoding='utf-8').read()):
+            if re.search(r'(?<!Ultimate )Poop Machine|POOP MACHINE|Fun & Learning World', _lit) or _lit in ('POOP', 'MACHINE'): FAILS.append(f'brand: {_f} still shows "{_lit[:60]}"')
+if re.search(r'(?<!Ultimate )Poop Machine', open(os.path.join(ROOT, 'appstore/metadata.json'), encoding='utf-8').read()): FAILS.append('brand: store metadata still says Poop Machine')
 if len(_man['files']) != 14 or not _man['status'].startswith('awaiting'): FAILS.append('oopsy preview sounds: expected 14 pending files')
 _aud = R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift')
 if 'static var enabled: Bool { OopsyBrand.showsOopsyHome }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')

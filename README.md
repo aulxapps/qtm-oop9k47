@@ -1,4 +1,6 @@
-# 💩 Poop Machine
+# OOPSY — Oops! I’m Learning!
+
+_Formerly “Poop Machine” (renamed by the owner on 5 Dec 2026). The repo, Xcode target, folders and bundle identifier keep the old internal name on purpose; see “Legacy identifiers” in `docs/STATUS.md`._
 
 An endless swipe-feed of silly, sensory mini-games for babies and toddlers (under 4).
 Native iOS 17+ app written in SwiftUI. Every game is drawn with `Canvas` + `TimelineView` at 60/120 fps, and every sound is synthesized in code (no audio files).

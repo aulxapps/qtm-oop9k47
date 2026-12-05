@@ -1,12 +1,24 @@
-# Poop Machine: rolling status (branch `premium/wonderverse`)
+# OOPSY — Oops! I’m Learning!: rolling status (branch `premium/wonderverse`)
 
 Spend so far: **A$0**. Repo: **private**. Apple: **nothing submitted or uploaded**. CI: **paused** (no zero-cost
 route verified). Native checks and internal TestFlight happen **once**, after the full agreed app is assembled
 (see `docs/FINAL_BUILD.md`).
 
+
+## Product name and legacy identifiers (owner rename, 5 Dec 2026)
+The product is now **OOPSY — Oops! I’m Learning!**; the home-screen label is **OOPSY** (`CFBundleDisplayName`). Visible app strings, accessibility labels, Guided Access help, the title-screen logo text, store metadata (`appstore/metadata.json`, review notes) and the docs were renamed; `scripts/check_oopsy.py` now fails if any visible Swift string or the store metadata calls the app "Poop Machine" again. Kept on purpose:
+- **Bundle identifiers** `com.example.poopmachine` (+ `.tests`, `.uitests`) and the App Store app ID: the owner asked to keep them; changing them would make a new app and lose save data.
+- **Repo `deepaul781-svg/poop-machine`, branch, Xcode project/target/scheme and module `PoopMachine`, folders `PoopMachine/`, `PoopMachineTests/`, `PoopMachineUITests/`**: the CI workflow, the scheme and every `@testable import PoopMachine` depend on them; renaming is a separate, risky change with no visible effect.
+- **Game names and IDs that mean one game, not the app**: `ultimatePoopMachine` / "Ultimate Poop Machine", the original `flush` game, the poop mascot key `poop` and Plop, file names such as `PoopMachineGame.swift` and `UltimatePoopMachineScene.swift`.
+- **Stored keys and save data**: no stored key contains the old app name, so nothing changes for players.
+- **Approved art that shows the old name**: the approved Home title `home_title.png` is the painted words "Poop Machine". It stays until the owner approves a replacement title (art approval gate). The pending Oopsy wordmark `art/review/oopsy/source/oopsy_logo.png` reads "Oopsy’s Fun & Learning World" and is not bundled; it needs a new wordmark before approval.
+- **App Store screenshots** in `appstore/screenshots/` show the old home; they must be retaken after a native run. The App Store **app name** itself is set in App Store Connect by the owner (nothing is uploaded from here); `appstore/metadata.json` records it as "OOPSY — Oops! I’m Learning!".
+- **History**: earlier status rows, rejection ledgers and review notes keep the name they were written with.
+
 ## Latest
 | Commit | Verified result (local, no build) | Next task |
 |---|---|---|
+| (this commit) | Rebrand to OOPSY — Oops! I’m Learning!: home-screen label OOPSY, visible strings, accessibility, Guided Access help, title logo, store metadata and docs renamed; brand check added (red-green); bundle IDs, repo/target/module, game IDs, save keys kept; approved home title art still reads Poop Machine (owner art decision) | Voice coverage audit and licence research |
 | 002b652 | Round 2 alternatives (not bundled): spa, colour lab, potty interiors + bubbles and garden; all 12 of mine pass the live scene/cover gates with 0 look-alike flags (machine scene recoloured turquoise: 2 -> 0); Codex's 3 measured, fail card contrast/red/dark; review.csv with SHA and before/after metrics | Owner: pick alternatives; generation stopped |
 | e84b57b | Visual alternatives for owner review (not bundled): my machine scene, 3 railway scenes + 3 covers (all gates pass; railway set and covers take every flagged pair to 0); Codex machine/bubbles/garden alternates measured (fail card-contrast gate; tiny red; garden dark); variant_review.py; classic replay preview patch stored unapplied (verified DEBUG-only, whitespace-identical); native QA plan stored | Owner: pick alternatives; then normal intake swap |
 | 125bafe | Voice rights review stored as documentation (audition only; no model/style archive/clip bundled; guard red-green) | Owner: voice choice + rights review |

@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The signature Poop Machine game. Tap anywhere to drop a poop (or a friend) that tumbles with real
+/// The signature flush game (the app's original signature game). Tap anywhere to drop a poop (or a friend) that tumbles with real
 /// physics. Grab and throw them. Land one in the toilet for a PLOP and a splash. Pull the handle (or tap
 /// the tank) and everything in the bowl swirls down a whirlpool: "Bye bye poopy!"
 final class FlushGame: MiniGame {

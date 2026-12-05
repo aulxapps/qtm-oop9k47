@@ -1,4 +1,4 @@
-"""Poop Machine Blender toolkit: palette, materials, shape helpers, reusable characters and props.
+"""OOPSY Blender toolkit (formerly Poop Machine): palette, materials, shape helpers, reusable characters and props.
 
 Everything is procedural (no downloaded assets), so all art is original and free to use.
 """
@@ -155,7 +155,7 @@ class Collector:
 
 # ------------------------------------------------------------------ characters
 def build_plop(loc=(0, 0, 0), scale=1.0, expr="wink", rot_z=0.0):
-    """The Poop Machine mascot. Built at the origin, face snapped to the body, then grouped and placed."""
+    """The poop mascot. Built at the origin, face snapped to the body, then grouped and placed."""
     body_m = mat("#93552B", rough=0.38, sss=0.25, coat=0.55)
     white, iris = mat("#FFFFFF", rough=0.12, coat=1.0), mat("#3A2A4A", rough=0.15, coat=1.0)
     shine = mat("#FFFFFF", rough=0.1, emit=1.0)

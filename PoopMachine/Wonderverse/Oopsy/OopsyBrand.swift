@@ -5,7 +5,9 @@ import CoreGraphics
 /// Deliberately NOT changed here: the bundle display name, bundle IDs, App Store name, purchase identifiers and release
 /// settings (those change only with the owner's explicit approval, together with App Store Connect).
 enum OopsyBrand {
-    static let appName = "Oopsy’s Fun & Learning World"
+    static let appName = "OOPSY"
+    /// The full product name (App Store name, about screens): brand plus tagline.
+    static let fullName = "OOPSY — Oops! I’m Learning!"
     static let mascot = "Oopsy"
     static let tagline = "Oops! I’m Learning!"
     static let signature = "Oopsy! Let’s try again!"

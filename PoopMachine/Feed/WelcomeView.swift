@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The toddler-facing title screen: a wobbly POOP MACHINE logo above a cartoon machine that
+/// The toddler-facing title screen: a wobbly OOPSY logo above a cartoon machine that
 /// chugs, puffs 💨 and shoots out a 💩 with a toot every couple of seconds.
 /// Tap anywhere (or the big green play button) to start. No words needed.
 struct WelcomeView: View {
@@ -20,7 +20,7 @@ struct WelcomeView: View {
                 onStart()
             }
             .accessibilityElement()
-            .accessibilityLabel("Poop Machine. Tap anywhere to play.")
+            .accessibilityLabel("OOPSY. Oops! I’m Learning! Tap anywhere to play.")
             .accessibilityAddTraits(.isButton)
     }
 }
@@ -86,7 +86,7 @@ final class WelcomeScene: MiniGame {
     }
 
     private func drawTitle(_ ctx: GraphicsContext) {
-        let lines = ["POOP", "MACHINE"]
+        let lines = ["OOPSY"]
         let colors: [Color] = [
             Color(hue: 0.08, saturation: 0.7, brightness: 0.5), Color(hue: 0.95, saturation: 0.75, brightness: 0.95),
             Color(hue: 0.55, saturation: 0.8, brightness: 0.9), Color(hue: 0.3, saturation: 0.75, brightness: 0.8),

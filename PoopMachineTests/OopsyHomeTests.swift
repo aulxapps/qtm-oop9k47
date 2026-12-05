@@ -5,7 +5,8 @@ import CoreGraphics
 /// Developer-only Oopsy home: brand strings, layout on many windows, the developer switch, personality and audio rules.
 final class OopsyHomeTests: XCTestCase {
     func testBrandStringsAreTheOwners() {
-        XCTAssertEqual(OopsyBrand.appName, "Oopsy’s Fun & Learning World")
+        XCTAssertEqual(OopsyBrand.appName, "OOPSY")
+        XCTAssertEqual(OopsyBrand.fullName, "OOPSY — Oops! I’m Learning!")
         XCTAssertEqual(OopsyBrand.tagline, "Oops! I’m Learning!")
         XCTAssertEqual(OopsyBrand.signature, "Oopsy! Let’s try again!")
         XCTAssertEqual(OopsyDoor.fun.welcome, "Welcome to Oopsy’s Fun World!")

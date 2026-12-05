@@ -247,7 +247,7 @@ struct ParentSettingsView: View {
                 } header: {
                     Text("Lock the app")
                 } footer: {
-                    Text("Guided Access keeps little hands inside Poop Machine until you unlock it with your passcode.")
+                    Text("Guided Access keeps little hands inside OOPSY until you unlock it with your passcode.")
                 }
 
                 Section {

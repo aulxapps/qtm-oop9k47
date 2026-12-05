@@ -209,7 +209,7 @@ enum ProceduralGameEngine {
         let palette = Palette.generate(&rng, template: template)
         let theme = rng.pick(CharacterTheme.allCases)
         var characters = theme.emojis.shuffled(using: &rng)
-        // It's the Poop Machine: the star of the show is always in the cast.
+        // The poop mascot is the star of the show and is always in the cast.
         if !characters.contains("💩") {
             characters.insert("💩", at: rng.int(0..<min(3, characters.count + 1)))
         }

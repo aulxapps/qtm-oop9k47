@@ -32,7 +32,7 @@ Ten original loops (two owner packs, hashes in `audio/review/oopsy-music-preview
 | Vehicle parade | car wash, trains, airport, road safety |
 | Wildlife forest | Australian wildlife, animal kingdom, dinosaurs |
 | Art & creativity | paint, toy, robot building, construction, fashion, dollhouse, ice cream, bakery, sand, puppets |
-| Fun playground | theme park, bubbles, monsters, surprise eggs, Poop Machine, farm, dragon |
+| Fun playground | theme park, bubbles, monsters, surprise eggs, Ultimate Poop Machine (game), farm, dragon |
 | Calm care & bedtime | Feelings Village, Animal Spa, Shadow Theatre |
 | **Silence** | phonics and word teaching (Alphabet Village, Phonics Express, Writing Garden, First 500 Words), read-aloud stories, quiet care routines (Animal Doctor, Potty Adventure, Healthy Habits) and games with their own music |
 

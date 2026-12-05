@@ -428,7 +428,7 @@ struct HomeView: View {
             .onAppear {
                 scene.onEnterWorld = { w in AppNav.shared.open(w) }
             }
-            .accessibilityLabel("Poop Machine home. Tap LEARN or FUN.")
+            .accessibilityLabel("OOPSY home. Oops! I’m Learning! Tap LEARN or FUN.")
             .accessibilityIdentifier("home")
             // The doors are drawn in SpriteKit, so VoiceOver gets explicit LEARN and FUN buttons.
             .overlay(alignment: .bottom) {
