@@ -26,9 +26,16 @@ for g in m:
         r = rows.setdefault(name, dict(file=name + '.png', kind=kind, games=[], status='missing' if name in missing else ('candidate' if name in pending else 'approved')))
         r['games'].append(g)
 ANIMALS = set('frog puppy kitten bunny rabbit cat dog bear cub cow pig sheep horse goat hen hens rooster goose turkey donkey lamb calf chick duck duckling fish dolphin turtle octopus crab whale penguin seal owl fox mouse lion tiger elephant zebra giraffe monkey parrot koala kangaroo wombat platypus kookaburra emu echidna possum cockatoo dragon unicorn robot monster blob jelly fluff panda baby teddy bee butterfly caterpillar ladybird snail squirrel hedgehog deer hippo camel snake dinosaur trex longneck triceratops bird chicken jellyfish shark starfish lobster swan flamingo peacock bat wolf gorilla leopard rhino yak pony seahorse otter guinea cats frogs bears walker roller helper dancer sleepy squeaky'.split())
+# owner direction (5 Dec 2026): scenes and cards whose subject is an animal, a person or a body part go to the art
+# contributor even when the description reads like a prop
+CHARACTER = {'feelings_balloon', 'feelings_bedtime', 'feelings_birthday', 'feelings_broken', 'feelings_gift', 'feelings_hug', 'feelings_jackbox',
+             'feelings_lost', 'feelings_rainpicnic', 'feelings_yawn', 'opposites_asleep', 'opposites_awake', 'opposites_big', 'opposites_small',
+             'opposites_dry', 'opposites_wet', 'opposites_fast', 'opposites_slow', 'next_muddy', 'next_clean', 'next_tadpole'} | {'obj_' + b for b in
+             'head hair eyes ears nose mouth teeth tongue chin neck shoulders arm hand fingers tummy back leg knee foot toes'.split()}
 NOT_CHARACTER = {'road_zebra', 'toyshop_fluff', 'monster_hand', 'farm_hand', 'bakery_spoon', 'obj_antenna', 'obj_bird_cage', 'obj_fish_tank', 'obj_wheels', 'obj_roller'}  # reviewed: objects only
 def is_character(name, kind, desc):
     if name in NOT_CHARACTER: return False
+    if name in CHARACTER: return True
     if kind in ('cover', 'background') or name.endswith('_bg'): return False
     if name in chars: return True
     words = set(name.replace('.png', '').split('_')[1:])

@@ -40,3 +40,6 @@ One loop at a time (the old one fades out fully before the next fades in), gentl
 
 ## Tests
 `PoopMachineTests/LearningNarrationTests.swift` (name cleaning, opt-in, local storage and clearing, developer gate, teaching lines, phonics sounds, praise frequency, warm modelling, music mapping, bundled loops, facts) and `PoopMachineUITests/LearningNarrationUITests.swift` (the grown-ups' name controls). `scripts/check_learning.py` checks the same promises on every check run. Native runs are unverified while GitHub Actions cannot start.
+
+## Instrument sounds (developer preview)
+Thirteen short synthetic approximations (owner pack, not real recordings; hashes in `audio/review/oopsy-instrument-preview/`). After an instrument is taught, the child can tap the question to hear the teaching again; the instrument's sound then plays once, after the voice has finished. Never automatic, never over a voice, sound-effects switch respected. No sound for the microphone, which is not an instrument and must never suggest recording.

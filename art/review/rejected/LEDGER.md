@@ -74,3 +74,8 @@ Accepted (pending): revised `obj_goanna`, `obj_lyrebird`, `obj_magpie`.
 Accepted (pending): aunty, cousin, sister (hair fixes), ambulance, bike, bus, car, digger, ferry, fire engine, helicopter, motorbike, rocket, ship, tow truck, toy car, tractor, train, train set, tram, truck, ute, van.
 Refused: `obj_crane` 7% near-black (limit 6%: the dark tyres and boom details; lighter grey-lavender tyres would pass). Rejected: `obj_scooter` cut-out kept 46% of its box (limit 50%: the thin upright and deck leave empty space; a chunkier, more compact scooter would pass).
 VocabularyFacts.json: 22 vehicle entries added (118 in all), none replaced.
+
+## Round of 5 Dec 2026, 16:59: 44 places and instruments, 41 accepted; 44 facts; 13 instrument sounds
+Rejected: `obj_recorder` cut-out kept 25% of its box (a long thin diagonal: show it shorter and fatter, or upright and close-cropped with a few big holes); `obj_saxophone` 46% (the thin neck leaves empty space: a chunkier, more compact sax); `obj_vegetable_patch` 0.4% mint-coloured parts on the subject (some leaves are backdrop mint: make them a yellower or bluer green).
+VocabularyFacts.json: 44 entries added (162 in all). Instrument sounds: 13 bundled for the developer preview, played only when the child replays the teaching, after the voice; none for the microphone.
+Hand-off: Feelings Village scenes, the animal opposites, the muddy/clean puppy, the tadpole and 20 body-part cards are now marked as character art for the art contributor (none had been drawn or accepted).

@@ -1,0 +1,110 @@
+{
+  "policy": "Short synthetic sound demonstrations, not authenticated instrument recordings. Play only on intentional request after spoken word; respect sound setting and avoid overlapping narration. Never record a child. Not for final deployment until educational review. Microphone has no cue because it is not an instrument and should not imply recording.",
+  "sample_rate": 24000,
+  "files": [
+    {
+      "filename": "instrument_harp.wav",
+      "sha256": "45298b598a1f76e774c655b6d038d9090dace7b6d3c15dbaa5e3b1f7fc2bde6b",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_ukulele.wav",
+      "sha256": "c7e3faa26dac4a8bcc206db581626333d2c7378fd20e9064eca84c5b37380781",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_piano.wav",
+      "sha256": "06b2096c458d4b0188e30afbf12eb9eec3644d7e9b0868063b3241cb052d795b",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_music_box.wav",
+      "sha256": "81536a053e1992ecb732efdb5d0782e718e85565b4ea0257ae2cccdb901ec093",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_xylophone.wav",
+      "sha256": "87dd0d909951c1f280225d05f25666370ca5d5d58b6e236c544f60145fadbcd0",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_recorder.wav",
+      "sha256": "c3883773e003ad8b2a04eeb9d5ebb45a99c2fcb6d379d16f9256166ec288d0d0",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_whistle.wav",
+      "sha256": "b0003dd07db17b24badb865f98b88c80e23cf9e8b8b15359491cb599729901a3",
+      "seconds": 1.06,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_harmonica.wav",
+      "sha256": "1bc27e1bbb5f553e242128673e91d52d5d72aeca6919377bd6236857cec3e4a9",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_saxophone.wav",
+      "sha256": "48b5bc36ad5ff3cdaebe2d30a9063b00b8592dc20b8ef738f6a2e278e9451743",
+      "seconds": 1.4,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_castanets.wav",
+      "sha256": "2a96536bc5bde2d8a35518b9b16c26cfd438c31c9db3d6cb5473b530211d0d43",
+      "seconds": 1.0,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_cymbals.wav",
+      "sha256": "3c6795a31f54a09307104010a3b825e5d0cd4f0c7a60e618a23c7f6ec6f9feb1",
+      "seconds": 1.15,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_maracas.wav",
+      "sha256": "33891a2af02e6dddc575aaf637c8bed647e5bba4aa8b52352c48f17e4c22490c",
+      "seconds": 1.0,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    },
+    {
+      "filename": "instrument_tambourine.wav",
+      "sha256": "c6b6e104d84f3124d0c9c47b5c186d43590f9943257595f9e7667931ab60fa56",
+      "seconds": 1.0,
+      "peak_dbfs": -17.08,
+      "source": "original locally synthesized approximation; no borrowed recordings",
+      "release_status": "developer preview; confirm educational sound accuracy and owner approval"
+    }
+  ]
+}

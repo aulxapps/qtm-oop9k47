@@ -93,7 +93,16 @@ final class LearningNarrationTests: XCTestCase {
     func testVocabularyFactsAreBundledShortAndKind() {
         XCTAssertEqual(VocabularyFacts.fact("lion"), nil, "words without a reviewed fact are just named")
         XCTAssertEqual(VocabularyFacts.fact("Calf"), "A calf is a baby cow.")
-        XCTAssertEqual(VocabularyFacts.byWord.count, 118)
+        XCTAssertEqual(VocabularyFacts.byWord.count, 162)
         for f in VocabularyFacts.byWord.values { XCTAssertLessThanOrEqual(f.split(separator: " ").count, 14, f) }
+    }
+
+    func testInstrumentSoundsAreBundledAndOnlyForInstruments() {
+        XCTAssertEqual(InstrumentSounds.words.count, 13)
+        for w in InstrumentSounds.words { XCTAssertNotNil(InstrumentSounds.url(w), w) }
+        XCTAssertFalse(InstrumentSounds.words.contains("microphone"), "the microphone must never suggest recording")
+        XCTAssertEqual(InstrumentSounds.word(in: ["This is a harp.", "Harp!"]), "harp")
+        XCTAssertNil(InstrumentSounds.word(in: ["This is a lion.", "Lion!"]))
+        withDev(false) { XCTAssertFalse(InstrumentSounds.allowed) }
     }
 }

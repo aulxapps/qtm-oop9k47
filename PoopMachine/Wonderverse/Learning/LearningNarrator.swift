@@ -95,6 +95,24 @@ enum VocabularyFacts {
     static func fact(_ word: String) -> String? { byWord[word.lowercased()] }
 }
 
+/// Short synthetic instrument sounds (owner pack, 5 Dec 2026; audio/review/oopsy-instrument-preview/): approximations,
+/// not recordings. Played only when the child ASKS (tapping the question replays the teaching, then the sound follows
+/// once the voice has finished), never over a voice, only in the developer preview and with sound effects on.
+/// The microphone has no sound on purpose: it is not an instrument and must never suggest recording.
+enum InstrumentSounds {
+    static let words: [String] = ["castanets", "cymbals", "harmonica", "harp", "maracas", "music box", "piano", "recorder",
+                                  "saxophone", "tambourine", "ukulele", "whistle", "xylophone"]
+    static func url(_ word: String) -> URL? {
+        Bundle.main.url(forResource: "oopsy_instrument_" + word.replacingOccurrences(of: " ", with: "_"), withExtension: "wav")
+    }
+    /// The first instrument named in some lines, if any.
+    static func word(in lines: [String]) -> String? {
+        let t = lines.joined(separator: " ").lowercased()
+        return words.first { t.contains(" \($0)") }
+    }
+    static var allowed: Bool { LearningNarration.enabled && OopsyAudio.allowed(.sfx) }
+}
+
 /// Speaks teaching lines one after another on one synthesizer, telling the game which line has started so it can
 /// highlight the thing being named.
 final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
@@ -102,6 +120,8 @@ final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
     private let synth = AVSpeechSynthesizer()
     private var cues: [ObjectIdentifier: () -> Void] = [:]
     private(set) var lastLines: [(String, (() -> Void)?)] = []
+    private var soundAfter: String?
+    private var player: AVAudioPlayer?
     var isNarrating: Bool { synth.isSpeaking }
 
     /// A clear, warm teacher voice: the best installed Australian English voice, preferring a female one.
@@ -146,8 +166,20 @@ final class LearningNarrator: NSObject, AVSpeechSynthesizerDelegate {
         }
     }
     /// Plays the last teaching again (the child can replay at any time).
-    func replay() { if !lastLines.isEmpty { say(lastLines) } }
-    func stop() { synth.stopSpeaking(at: .immediate); cues = [:] }
+    func replay() {
+        guard !lastLines.isEmpty else { return }
+        let lines = lastLines; say(lines)
+        soundAfter = InstrumentSounds.allowed ? InstrumentSounds.word(in: lines.map { $0.0 }) : nil   // the child asked: play it after the voice
+    }
+    func stop() { synth.stopSpeaking(at: .immediate); cues = [:]; soundAfter = nil; player?.stop() }
+
+    func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { [weak self] in
+            guard let self, !self.synth.isSpeaking, let w = self.soundAfter, let url = InstrumentSounds.url(w),
+                  let p = try? AVAudioPlayer(contentsOf: url) else { return }
+            self.soundAfter = nil; p.volume = 0.6 * Float(AppSettings.volume); p.play(); self.player = p   // once, after the last line, never over a voice
+        }
+    }
 
     func speechSynthesizer(_ s: AVSpeechSynthesizer, didStart u: AVSpeechUtterance) {
         if let cue = cues.removeValue(forKey: ObjectIdentifier(u)) { DispatchQueue.main.async(execute: cue) }

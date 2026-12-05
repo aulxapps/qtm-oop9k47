@@ -42,4 +42,11 @@ for pack, t in prov:
 facts = json.load(open(os.path.join(ROOT, 'PoopMachine/Wonderverse/Learning/VocabularyFacts.json')))['entries']
 check(len({e['id'] for e in facts}) == len(facts) and all(len(e['fact'].split()) <= 14 for e in facts), 'vocabulary facts repeat or are too long for a toddler')
 check('VocabularyFacts.fact(w)' in kit, 'the teaching step does not read the fact after the word')
-print(f'Learning layer: {len(facts)} vocabulary facts, {len(ids)} premium games given a music decision ({len(mapped & ids)}), {len(prov)} loops verified, ' + ('OK' if not FAILS else f'{len(FAILS)} problems'))
+ip = json.load(open(os.path.join(ROOT, 'audio/review/oopsy-instrument-preview/instrument-provenance.json')))
+ifiles = ip.get('files') or ip.get('sounds') or []
+for e in ifiles:
+    bp = os.path.join(ROOT, 'PoopMachine/Audio/OopsyInstruments/oopsy_' + e['filename'])
+    check(os.path.exists(bp) and hashlib.sha256(open(bp, 'rb').read()).hexdigest() == e['sha256'], f"instrument sound {e['filename']} missing or changed")
+check(len(ifiles) == 13 and not os.path.exists(os.path.join(ROOT, 'PoopMachine/Audio/OopsyInstruments/oopsy_instrument_microphone.wav')), 'instrument sounds: expected 13, and none for the microphone')
+check('soundAfter = InstrumentSounds.allowed ?' in nar and '!self.synth.isSpeaking' in nar, 'instrument sounds could play unasked or over the voice')
+print(f'Learning layer: {len(ifiles)} instrument sounds verified, {len(facts)} vocabulary facts, {len(ids)} premium games given a music decision ({len(mapped & ids)}), {len(prov)} loops verified, ' + ('OK' if not FAILS else f'{len(FAILS)} problems'))

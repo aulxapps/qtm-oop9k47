@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "language": "en",
-  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways. Third set (22 vehicles) added 5 Dec 2026.",
+  "purpose": "Candidate teach-before-test facts for illustrated toddler vocabulary; no personal data. Read the word slowly before the simple fact. Review educational accuracy and locale before release. Do not treat these as phonics. Second set (41 entries: Australian and other animals, family and friends, occupations) added 5 Dec 2026; family entries are examples only, families and jobs look many different ways. Third set (22 vehicles) added 5 Dec 2026. Fourth set (30 places and nature, 14 instruments) added 5 Dec 2026.",
   "entries": [
     {
       "id": "obj_baby",
@@ -592,6 +592,226 @@
       "id": "obj_van",
       "word": "van",
       "fact": "A van is a vehicle with room for people or things."
+    },
+    {
+      "id": "obj_airport",
+      "word": "airport",
+      "fact": "An airport is where aeroplanes take off and land."
+    },
+    {
+      "id": "obj_bakery",
+      "word": "bakery",
+      "fact": "A bakery makes and sells bread and other baked foods."
+    },
+    {
+      "id": "obj_barn",
+      "word": "barn",
+      "fact": "A barn is a building on a farm."
+    },
+    {
+      "id": "obj_cafe",
+      "word": "cafe",
+      "fact": "A cafe is a place where people may have a drink or a snack."
+    },
+    {
+      "id": "obj_cinema",
+      "word": "cinema",
+      "fact": "A cinema shows films on a big screen."
+    },
+    {
+      "id": "obj_farm",
+      "word": "farm",
+      "fact": "A farm is a place where people grow food or care for animals."
+    },
+    {
+      "id": "obj_hospital",
+      "word": "hospital",
+      "fact": "A hospital is a place where people can get medical care."
+    },
+    {
+      "id": "obj_house",
+      "word": "house",
+      "fact": "A house is a building that people can live in."
+    },
+    {
+      "id": "obj_kindy",
+      "word": "kindy",
+      "fact": "Kindy is a place where young children can play and learn."
+    },
+    {
+      "id": "obj_library",
+      "word": "library",
+      "fact": "A library is a place where people can read or borrow books."
+    },
+    {
+      "id": "obj_lighthouse",
+      "word": "lighthouse",
+      "fact": "A lighthouse shines a light to help boats find their way."
+    },
+    {
+      "id": "obj_museum",
+      "word": "museum",
+      "fact": "A museum is a place to discover interesting things from the world."
+    },
+    {
+      "id": "obj_post_office",
+      "word": "post office",
+      "fact": "A post office helps send letters and parcels."
+    },
+    {
+      "id": "obj_school",
+      "word": "school",
+      "fact": "A school is a place where children learn."
+    },
+    {
+      "id": "obj_shed",
+      "word": "shed",
+      "fact": "A shed is a small building where people can store things."
+    },
+    {
+      "id": "obj_shop",
+      "word": "shop",
+      "fact": "A shop is a place where people can buy things."
+    },
+    {
+      "id": "obj_supermarket",
+      "word": "supermarket",
+      "fact": "A supermarket is a large shop that sells food and other things."
+    },
+    {
+      "id": "obj_train_station",
+      "word": "train station",
+      "fact": "A train station is where people can get on and off trains."
+    },
+    {
+      "id": "obj_vegetable_patch",
+      "word": "vegetable patch",
+      "fact": "A vegetable patch is a place where vegetables grow."
+    },
+    {
+      "id": "obj_zoo",
+      "word": "zoo",
+      "fact": "A zoo is a place where people can learn about different animals."
+    },
+    {
+      "id": "obj_beach",
+      "word": "beach",
+      "fact": "A beach is a place beside water, often with sand."
+    },
+    {
+      "id": "obj_bridge",
+      "word": "bridge",
+      "fact": "A bridge helps people or vehicles cross over something."
+    },
+    {
+      "id": "obj_cave",
+      "word": "cave",
+      "fact": "A cave is a hollow space in rock or under the ground."
+    },
+    {
+      "id": "obj_forest",
+      "word": "forest",
+      "fact": "A forest is a place with many trees."
+    },
+    {
+      "id": "obj_park",
+      "word": "park",
+      "fact": "A park is an outdoor place where people can relax and play."
+    },
+    {
+      "id": "obj_playground",
+      "word": "playground",
+      "fact": "A playground has places and equipment for children to play."
+    },
+    {
+      "id": "obj_pool",
+      "word": "pool",
+      "fact": "A swimming pool is a place to swim with a grown-up watching."
+    },
+    {
+      "id": "obj_mountain",
+      "word": "mountain",
+      "fact": "A mountain is a very high part of the land."
+    },
+    {
+      "id": "obj_river",
+      "word": "river",
+      "fact": "A river is water that flows along the land."
+    },
+    {
+      "id": "obj_lake",
+      "word": "lake",
+      "fact": "A lake is a large area of water surrounded by land."
+    },
+    {
+      "id": "obj_castanets",
+      "word": "castanets",
+      "fact": "Castanets make a clicking sound when tapped together."
+    },
+    {
+      "id": "obj_cymbals",
+      "word": "cymbals",
+      "fact": "Cymbals make a ringing sound when they are struck."
+    },
+    {
+      "id": "obj_harmonica",
+      "word": "harmonica",
+      "fact": "A harmonica makes music when air moves through it."
+    },
+    {
+      "id": "obj_harp",
+      "word": "harp",
+      "fact": "A harp makes music when its strings are plucked."
+    },
+    {
+      "id": "obj_maracas",
+      "word": "maracas",
+      "fact": "Maracas make a rattling sound when shaken."
+    },
+    {
+      "id": "obj_microphone",
+      "word": "microphone",
+      "fact": "A microphone picks up sound."
+    },
+    {
+      "id": "obj_music_box",
+      "word": "music box",
+      "fact": "A music box plays a little tune."
+    },
+    {
+      "id": "obj_piano",
+      "word": "piano",
+      "fact": "A piano makes music when you press its keys."
+    },
+    {
+      "id": "obj_recorder",
+      "word": "recorder",
+      "fact": "A recorder is a wind instrument with little holes."
+    },
+    {
+      "id": "obj_saxophone",
+      "word": "saxophone",
+      "fact": "A saxophone makes music when someone blows into it."
+    },
+    {
+      "id": "obj_tambourine",
+      "word": "tambourine",
+      "fact": "A tambourine makes sound when shaken or tapped."
+    },
+    {
+      "id": "obj_ukulele",
+      "word": "ukulele",
+      "fact": "A ukulele is a small instrument with strings."
+    },
+    {
+      "id": "obj_whistle",
+      "word": "whistle",
+      "fact": "A whistle makes a sound when air is blown through it."
+    },
+    {
+      "id": "obj_xylophone",
+      "word": "xylophone",
+      "fact": "A xylophone makes different notes when its bars are tapped."
     }
   ]
 }
