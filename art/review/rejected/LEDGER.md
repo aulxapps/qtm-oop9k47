@@ -65,3 +65,7 @@ Rejected (cut-out gate): `obj_goanna` 43% of its box (long thin body and tail: c
 Accepted (pending): brother, builder, chef, dad, doctor, farmer, firefighter, friend, grandma, grandpa, mum, nurse, pilot, teacher, uncle, vet.
 Refused at inspection (near-black share of the subject, limit 6%): `obj_aunty` 8%, `obj_cousin` 6%, `obj_sister` 7%: in each, the dark curly hair. Fix without changing who they are: the same hair in a warm dark brown that stays above the near-black line (lightness over about 45), as in the accepted mum and teacher.
 VocabularyFacts.json: 41 entries added (96 in all), none replaced.
+
+## Round of 5 Dec 2026, 16:45
+Road set with the lavender car, one transaction: all 12 passed; the six earlier pending road candidates were replaced by the consistent golden-shirt set (none was owner-approved). Enclosed transparent areas in the cut-outs (0–6%) were checked against the source: 97–100% of those pixels were backdrop mint (real gaps between arms, legs and bodies), so nothing of the shirt or car shows through.
+Accepted (pending): revised `obj_goanna`, `obj_lyrebird`, `obj_magpie`.

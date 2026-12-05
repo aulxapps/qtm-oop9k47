@@ -1,10 +1,4 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
-missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
-missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
-missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
-missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
-missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
 missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
 missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
 missing,bakery_oven.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Friendly toy oven, front view, big rounded glass door glowing warm amber, small cream knobs.",littleBakery-art.md
@@ -158,7 +152,6 @@ missing,obj_garlic.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gate.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gloves.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_glue.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_goanna.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_grass.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gum_tree.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gumboots.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -210,9 +203,7 @@ missing,obj_lime.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_log.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lolly.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_lunchbox.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_lyrebird.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_magnet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_magpie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_maracas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_mask.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_microphone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -569,12 +560,18 @@ candidate,potty_big.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites
 candidate,potty_little.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites,"A small child's potty, front view, turquoise with a smiling star on it.",pottyAdventure-art.md
 candidate,potty_sit.png,512×512 on mint,yes,sprite,pottyAdventure,Art/Sprites,Button picture: a simple child figure sitting down.,pottyAdventure-art.md
 candidate,railway_engine.png,1024×1024 on mint,yes,sprite,patternRailway,Art/Sprites,"Toy steam engine, exact side view, **facing left**, wheels resting on the bottom edge of the artwork (row ≈ 940), rounded and friendly, turquoise body with coral and gold trim, small puff-free funnel (no smoke painted in). No face needed; if it has one, eyes on the cab side.",patternRailway-art.md
+candidate,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
+candidate,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
+candidate,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
 candidate,road_car.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a child sitting in a car seat, door open.",roadSafetyTown-art.md
 candidate,road_chase.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child stepping off the kerb after the ball (the unsafe choice, no cars near).",roadSafetyTown-art.md
 candidate,road_crossing.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a quiet street seen from the footpath, a child and grown-up deciding where to cross.",roadSafetyTown-art.md
 candidate,road_dark.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child and grown-up on a footpath at dusk.,roadSafetyTown-art.md
 candidate,road_redlight.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a pedestrian light showing the red standing person, a child and grown-up at the kerb.",roadSafetyTown-art.md
+candidate,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
 candidate,road_scooter.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a scooter.,roadSafetyTown-art.md
+candidate,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
+candidate,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
 candidate,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
 candidate,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
 candidate,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
@@ -828,6 +825,7 @@ candidate,obj_gem.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pir
 candidate,obj_glasses.png,1024×1024 on mint,no,sprite,squishyMonsterLand animalFashionStudio,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
 candidate,obj_glitter.png,1024×1024 on mint,no,sprite,paintStudio,Art/Objects,"Studio things: pots of pink, yellow, blue and green paint, a pot of glitter, an empty picture frame.",paintStudio-art.md
 candidate,obj_go_button.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
+candidate,obj_goanna.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_goldfish.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_grandma.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_grandpa.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -851,6 +849,8 @@ candidate,obj_leaves.png,1024×1024 on mint,no,sprite,dinoNursery recyclingCentr
 candidate,obj_lemon.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_lever.png,1024×1024 on mint,no,sprite,trainJourney,Art/Objects,A station sign with a blank board; a chunky lever.,trainJourney-art.md
 candidate,obj_lizard.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_lyrebird.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
+candidate,obj_magpie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_mango.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_map.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 candidate,obj_marble.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md

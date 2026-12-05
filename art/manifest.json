@@ -3230,7 +3230,10 @@
     "obj_pilot",
     "obj_teacher",
     "obj_uncle",
-    "obj_vet"
+    "obj_vet",
+    "obj_goanna",
+    "obj_lyrebird",
+    "obj_magpie"
    ]
   },
   "livingStorybooks": {
@@ -4271,7 +4274,13 @@
     "road_crossing",
     "road_dark",
     "road_redlight",
-    "road_scooter"
+    "road_scooter",
+    "road_ask",
+    "road_ballroad",
+    "road_bike",
+    "road_run",
+    "road_stop",
+    "road_walk"
    ]
   },
   "recyclingCentre": {

@@ -2308,3 +2308,48 @@
 
 **obj_vet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 342,616 bytes, sha256 `1ac910e1bed8ca38521fe8e6d2d8162927fe2e01926c76c05d746de3c2d7302c`
 - ✅ `obj_vet` → Art/Objects/obj_vet.png 380×900 RGBA (subject fills 68% of its box)
+
+**road_ask.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 633,147 bytes, sha256 `11beb3a9397507c31e17a8ed3dda80d70b81203ce8a5276f3ea2a616ef73d1d1`
+- ✅ `road_ask` → Art/Sprites/road_ask.png 889×839 RGBA (subject fills 60% of its box)
+
+**road_ballroad.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 593,099 bytes, sha256 `c02880d98fff80abae07d204ff5907bc1168e29e20014a822fdcb442c1820dd4`
+- ✅ `road_ballroad` → Art/Sprites/road_ballroad.png 802×900 RGBA (subject fills 58% of its box)
+
+**road_bike.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 570,217 bytes, sha256 `c0f11f2e075144d7fd23ad3c4907c52f8d51a2c3996ac251a424bf3f8d494cae`
+- ✅ `road_bike` → Art/Sprites/road_bike.png 851×832 RGBA (subject fills 58% of its box)
+
+**road_car.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 653,803 bytes, sha256 `18e6700585d156a37905b01ae4a0cab82c27db23c28e9f8399964ee48320079d`
+- ✅ `road_car` → Art/Sprites/road_car.png 900×753 RGBA (subject fills 71% of its box)
+
+**road_chase.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 598,337 bytes, sha256 `4cd645eba9777edec3a1c9dc5679d457f9a2102e5449473ee9e6a0ba58026f5d`
+- ✅ `road_chase` → Art/Sprites/road_chase.png 895×882 RGBA (subject fills 58% of its box)
+
+**road_crossing.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 597,780 bytes, sha256 `ebb8135575040a4eba0132954d18ea5e431bd1a1b1f55f98404aa85ae0f0f10e`
+- ✅ `road_crossing` → Art/Sprites/road_crossing.png 880×873 RGBA (subject fills 59% of its box)
+
+**road_dark.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 647,066 bytes, sha256 `59cd1f3775b080fd79668eb7cf934abb97f66cc482b3445a4cb5dca43ce1ddb3`
+- ✅ `road_dark` → Art/Sprites/road_dark.png 809×833 RGBA (subject fills 77% of its box)
+
+**road_redlight.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 618,635 bytes, sha256 `a968b5ffa943b3f83d847ec954bbed776fea983f50e36759bba015f2df8ac673`
+- ✅ `road_redlight` → Art/Sprites/road_redlight.png 861×870 RGBA (subject fills 67% of its box)
+
+**road_run.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 507,718 bytes, sha256 `301c0f0b8e144dfae9f5ed3196ce9699d56219a1c85bdafcc4e7a8fc31944bbb`
+- ✅ `road_run` → Art/Sprites/road_run.png 848×766 RGBA (subject fills 59% of its box)
+
+**road_scooter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 545,066 bytes, sha256 `1e727b4e828575953942e4a091f7eb6632252b9b93e3a5251770220b1c45af5b`
+- ✅ `road_scooter` → Art/Sprites/road_scooter.png 824×825 RGBA (subject fills 56% of its box)
+
+**road_stop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 496,674 bytes, sha256 `f4d4115db1a69968ddd832e18d5c31138d47b61e420c9ba3349de180af203265`
+- ✅ `road_stop` → Art/Sprites/road_stop.png 806×820 RGBA (subject fills 54% of its box)
+
+**road_walk.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 590,463 bytes, sha256 `9c3a4c936b2a97cd4d20be4b67df7a4da171545459482e425aa001046da63a9b`
+- ✅ `road_walk` → Art/Sprites/road_walk.png 874×821 RGBA (subject fills 58% of its box)
+
+**obj_goanna.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 925,146 bytes, sha256 `6fcb47ae1449a0201cd142cf15d72b03864e06c107d0545f5ffadfd2f8cd8563`
+- ✅ `obj_goanna` → Art/Objects/obj_goanna.png 879×800 RGBA (subject fills 69% of its box)
+
+**obj_lyrebird.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 663,347 bytes, sha256 `5cbe14536a0e6ce2f79c20cbd54321bbc60acf62cf77ff6adaa36c62dbc2ac36`
+- ✅ `obj_lyrebird` → Art/Objects/obj_lyrebird.png 683×900 RGBA (subject fills 62% of its box)
+
+**obj_magpie.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 654,409 bytes, sha256 `2d0e1b519a1d29ce57f30aa893ba1fb833177e5de1fe632ef9b6e521e83af1e0`
+- ✅ `obj_magpie` → Art/Objects/obj_magpie.png 748×752 RGBA (subject fills 69% of its box)
