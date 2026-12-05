@@ -17,3 +17,6 @@
 - Do not treat an owner's voice preference as licence clearance. No publishing or additional spending authorized.
 
 This is a technical provenance assessment, not legal advice.
+
+## Resolved release-tag discrepancy
+Official GitHub release API confirms the Codex ONNX is the 2026 re-export in [model-files-v1.1](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1), asset ID 520133700, exact 325,505,369 bytes, SHA-256 beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a (published digest equals local). Claude's older model-files-v1.0 release asset ID 224414194 is 325,532,387 bytes and has no official SHA digest; matching size does not prove byte authenticity. The voice archive v1.1 asset 520134664 digest matches both local archives. v1.1 release notes explain duration output, float speed and vocabulary metadata. The distinct release tags explain the size/hash difference; do not assert numerically identical model weights or verify the old asset hash without evidence. No additional model downloaded. Output rights remain unresolved. See kokoro-release-comparison.json.

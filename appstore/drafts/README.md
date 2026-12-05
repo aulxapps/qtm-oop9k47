@@ -1,0 +1,3 @@
+# Store drafts (not submitted, not uploaded)
+
+Drafts from Codex (5 Dec 2026) for the OOPSY — Oops! I’m Learning! listing: `STORE_METADATA_DRAFT.md` (subtitle, promotional text, description, and the claims that may only be added after native verification) and `SCREENSHOT_STORY.md` (eight screenshot slots and what each must show). **Nothing here is uploaded.** `scripts/asc_upload.py` reads only `appstore/metadata.json`, which these drafts do not change; the owner reviews the copy and enters it in App Store Connect when ready. Screenshots must be real captures from the tested release build; the current `appstore/screenshots/` show the old home and stay until real replacements exist.

@@ -1,0 +1,58 @@
+{
+  "releases": {
+    "model-files-v1.0": {
+      "id": 197246951,
+      "tag": "model-files-v1.0",
+      "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0",
+      "body": "`kokoro-v1.0.onnx`: (310MB): optimized f32 version from [taylorchu/kokoro-onnx](https://github.com/taylorchu/kokoro-onnx/releases/tag/v0.2.0)\r\n`kokoro-v1.0.fp16.onnx`: (169MB): optimized f16 version from [taylorchu/kokoro-onnx](https://github.com/taylorchu/kokoro-onnx/releases/tag/v0.2.0)\r\n`kokoro-v1.0.int8.onnx`: (88MB): optimized int8 version from [taylorchu/kokoro-onnx](https://github.com/taylorchu/kokoro-onnx/releases/tag/v0.2.0)\r\n`voices-v1.0.bin`: npz (numpy) key value pairs of style vectors contains the following voices (26):\r\n\r\nSee list of voice names and languages in https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md\r\n",
+      "assets": [
+        {
+          "name": "kokoro-v1.0.onnx",
+          "id": 224414194,
+          "size": 325532387,
+          "digest": null,
+          "created_at": "2025-01-28T21:39:29Z",
+          "updated_at": "2025-01-28T21:48:53Z",
+          "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx"
+        },
+        {
+          "name": "voices-v1.0.bin",
+          "id": 227558528,
+          "size": 28214398,
+          "digest": null,
+          "created_at": "2025-02-09T06:23:00Z",
+          "updated_at": "2025-02-09T06:23:03Z",
+          "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin"
+        }
+      ]
+    },
+    "model-files-v1.1": {
+      "id": 203169879,
+      "tag": "model-files-v1.1",
+      "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1",
+      "body": "Both Kokoro models in three precisions, exported with `scripts/export.py`.\n\n| file | size | notes |\n|---|---|---|\n| kokoro-v1.0.onnx | 326 MB | English, full precision |\n| kokoro-v1.0.fp16.onnx | 164 MB | spectral correlation 0.999 against fp32 |\n| kokoro-v1.0.int8.onnx | 114 MB | spectral correlation 0.916 against fp32 |\n| kokoro-v1.1-zh.onnx | 326 MB | Chinese and English, full precision |\n| kokoro-v1.1-zh.fp16.onnx | 164 MB | spectral correlation 0.994 against fp32 |\n| kokoro-v1.1-zh.int8.onnx | 114 MB | spectral correlation 0.874 against fp32 |\n| voices-v1.0.bin | 28 MB | 54 voices for the v1.0 models |\n| voices-v1.1-zh.bin | 53 MB | 103 voices for the v1.1-zh models |\n\nEvery model in this release carries three improvements over the previous exports:\n\n- a **duration output**, which kokoro-onnx 0.6.0 uses for `create_timed()` timestamps and for `create(continuous=True)` sliding window synthesis\n- a **float `speed` input**. The previously published kokoro-v1.1-zh.onnx declared it as int32, so fractional speeds were truncated and `speed=0.9` crashed the model (#155)\n- **config.json embedded in the graph metadata**, so the vocabulary travels with the model and no `vocab_config` argument is needed\n\nAll variants keep float inputs and outputs and are called identically.\n\nNote: kokoro-v1.1-zh.onnx replaces the file published in this release on Mar 1 2025. Same weights, fixed graph contract.",
+      "assets": [
+        {
+          "name": "kokoro-v1.0.onnx",
+          "id": 520133700,
+          "size": 325505369,
+          "digest": "sha256:beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+          "created_at": "2026-08-18T23:55:30Z",
+          "updated_at": "2026-08-18T23:57:12Z",
+          "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx"
+        },
+        {
+          "name": "voices-v1.0.bin",
+          "id": 520134664,
+          "size": 28214398,
+          "digest": "sha256:bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+          "created_at": "2026-08-18T23:56:37Z",
+          "updated_at": "2026-08-18T23:56:44Z",
+          "browser_download_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin"
+        }
+      ]
+    }
+  },
+  "local_model_sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "local_size": 325505369
+}

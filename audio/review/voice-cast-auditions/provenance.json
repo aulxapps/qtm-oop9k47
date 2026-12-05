@@ -329,5 +329,10 @@
    "seconds": 10.84,
    "sha256": "31a7a339a30e0c2f4f56e1fb7eaa99d9246995ca262d762f05d00eb22c780796"
   }
- ]
+ ],
+ "model_release": "kokoro-onnx GitHub release model-files-v1.0, asset 224414194 (published 28 Jan 2025)",
+ "model_hash_authenticated": false,
+ "model_note": "The model-files-v1.0 release publishes no digest, so this ONNX hash is unauthenticated. The authenticated file is model-files-v1.1 asset 520133700 (SHA-256 beb0d184…df3a); re-render with it before any clearance. See docs/voice-rights-review-2026-12-05/KOKORO_PROVENANCE_DISCREPANCY.md.",
+ "voices_release": "identical to model-files-v1.1 asset 520134664 (published digest matches)",
+ "voices_hash_authenticated": true
 }
