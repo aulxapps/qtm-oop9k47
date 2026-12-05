@@ -74,5 +74,19 @@
  "obj_goat": "alphabetVillage",
  "obj_hippo": "alphabetVillage",
  "obj_jellyfish": "alphabetVillage",
- "obj_snail": "alphabetVillage"
+ "obj_snail": "alphabetVillage",
+ "obj_donkey": "first500Words",
+ "obj_echidna": "first500Words",
+ "obj_guinea_pig": "first500Words",
+ "obj_hedgehog": "first500Words",
+ "obj_kitten": "first500Words",
+ "obj_kookaburra": "first500Words",
+ "obj_lamb": "first500Words",
+ "obj_leopard": "first500Words",
+ "obj_baby": "first500Words",
+ "obj_bat": "first500Words",
+ "obj_bee": "first500Words",
+ "obj_bird": "first500Words",
+ "obj_calf": "first500Words",
+ "workshop_squeaky": "robotWorkshop"
 }

@@ -3144,7 +3144,20 @@
     "obj_goat",
     "obj_hippo",
     "obj_jellyfish",
-    "obj_snail"
+    "obj_snail",
+    "obj_donkey",
+    "obj_echidna",
+    "obj_guinea_pig",
+    "obj_hedgehog",
+    "obj_kitten",
+    "obj_kookaburra",
+    "obj_lamb",
+    "obj_leopard",
+    "obj_baby",
+    "obj_bat",
+    "obj_bee",
+    "obj_bird",
+    "obj_calf"
    ]
   },
   "livingStorybooks": {
@@ -6121,7 +6134,8 @@
     "workshop_cloth",
     "workshop_music",
     "workshop_screwdriver",
-    "workshop_sleepy"
+    "workshop_sleepy",
+    "workshop_squeaky"
    ]
   },
   "pirateIsland": {

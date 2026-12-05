@@ -2,30 +2,17 @@ status,file,size,character,kind,games,bundled_as,description,brief
 missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 missing,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
-missing,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_bat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_bee.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_bird.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_calf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_caterpillar.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_cockatoo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_deer.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_goose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_guinea_pig.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_hedgehog.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_horse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,obj_jelly.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_kitten.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_kookaburra.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_lamb.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_lobster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_peacock.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_platypus.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -79,7 +66,6 @@ missing,wildlife_platypus.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Ar
 missing,wildlife_possum.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A ringtail possum with big eyes.,wildlifeDiscovery-art.md
 missing,wildlife_wombat.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A round wombat, side view.",wildlifeDiscovery-art.md
 missing,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot with springy legs in a ready-to-dance pose, lavender.",robotWorkshop-art.md
-missing,workshop_squeaky.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A slightly dusty robot on one wheel, one wheel missing, coral.",robotWorkshop-art.md
 missing,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
@@ -608,12 +594,17 @@ candidate,habits_teeth.png,1024×1024 on mint,yes,sprite,healthyHabits,Art/Sprit
 candidate,monster_blob.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A soft round lilac monster with one big friendly eye and a wide smile, like a jelly.",squishyMonsterLand-art.md
 candidate,monster_fluff.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,"A fluffy golden monster with three eyes and small horns, all rounded.",squishyMonsterLand-art.md
 candidate,monster_jelly.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art/Sprites,A wobbly mint-green monster with two eyes on stalks and tiny arms.,squishyMonsterLand-art.md
+candidate,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_trex.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_triceratops.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
+candidate,obj_bat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_bear.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
+candidate,obj_bee.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_bird.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_bunny.png,1024×1024 on mint,yes,sprite,themePark snowWonderland miniatureAirport puppetTheatre,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_butterfly.png,1024×1024 on mint,yes,sprite,alphabetVillage writingGarden first500Words,Art/Objects,"One toy flower, one toy butterfly.",writingGarden-art.md
+candidate,obj_calf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_camel.png,1024×1024 on mint,yes,sprite,first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_carriage.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_cat.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
@@ -622,7 +613,9 @@ candidate,obj_cow.png,1024×1024 on mint,yes,sprite,alphabetVillage trainJourney
 candidate,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_dog.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_dolphin.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
+candidate,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_duck.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words oceanLab themePark miniatureAirport interactiveDollhouse magicalBeach musicalWaterPark,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_fish_food.png,1024×1024 on mint,yes,sprite,oceanParadise,Art/Objects,"A shaker tub with coloured flakes on its label, no words.",oceanParadise-art.md
@@ -630,11 +623,17 @@ candidate,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Word
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_giraffe.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_goat.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_guinea_pig.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_hedgehog.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hen.png,1024×1024 on mint,yes,sprite,trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_hippo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_jellyfish.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_kangaroo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,obj_kitten.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_koala.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
+candidate,obj_kookaburra.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_lamb.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_letter_block.png,1024×1024 on mint,yes,sprite,phonicsExpress,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
 candidate,obj_lion.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words puppetTheatre,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_locomotive.png,1024×1024 on mint,yes,sprite,phonicsExpress trainJourney,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
@@ -673,6 +672,7 @@ candidate,spa_kitten.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A 
 candidate,spa_puppy.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A happy puppy sitting in a low round tub, front view, cream with one coral ear.",animalSpa-art.md
 candidate,universe_astronaut.png,1024×1024 on mint,yes,sprite,discoverUniverse,Art/Sprites,"A small friendly astronaut in a white suit, waving.",discoverUniverse-art.md
 candidate,workshop_sleepy.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot sitting with closed screen-eyes and drooping arms, turquoise.",robotWorkshop-art.md
+candidate,workshop_squeaky.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A slightly dusty robot on one wheel, one wheel missing, coral.",robotWorkshop-art.md
 candidate,cover_animalDoctor.png,1024×1024 RGB,no,cover,animalDoctor,Art/Covers (jpg),"Cover: a child-sized vet bag, a stethoscope and a puppy with a small plaster on its paw, smiling. No text.",animalDoctor-art.md
 candidate,cover_animalFashionStudio.png,1024×1024 RGB,no,cover,animalFashionStudio,Art/Covers (jpg),Cover: a cat in a hat and scarf posing on a tiny catwalk while a puppy holds a toy camera. No text.,animalFashionStudio-art.md
 candidate,cover_animalKingdom.png,1024×1024 RGB,no,cover,animalKingdom,Art/Covers (jpg),"Cover: a cliff with a waterfall and pool, two bushes, sun. No text.",animalKingdom-art.md
