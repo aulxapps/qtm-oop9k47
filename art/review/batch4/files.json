@@ -108,5 +108,11 @@
  "obj_squirrel": "first500Words",
  "obj_cockatoo": "first500Words",
  "obj_goose": "first500Words",
- "obj_jelly": "first500Words"
+ "obj_jelly": "first500Words",
+ "paint_butterfly": "paintStudio",
+ "paint_fish": "paintStudio",
+ "next_chick": "whatHappensNext",
+ "obj_caterpillar": "first500Words",
+ "obj_lobster": "first500Words",
+ "obj_starfish": "first500Words"
 }

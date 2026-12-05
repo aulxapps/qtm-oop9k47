@@ -1,8 +1,8 @@
 {
  "files": 1091,
- "missing": 538,
- "candidate": 543,
+ "missing": 532,
+ "candidate": 549,
  "approved": 10,
- "missing_characters": 47,
- "complete_games": 48
+ "missing_characters": 41,
+ "complete_games": 49
 }

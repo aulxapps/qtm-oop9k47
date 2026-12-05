@@ -3177,7 +3177,10 @@
     "obj_squirrel",
     "obj_cockatoo",
     "obj_goose",
-    "obj_jelly"
+    "obj_jelly",
+    "obj_caterpillar",
+    "obj_lobster",
+    "obj_starfish"
    ]
   },
   "livingStorybooks": {
@@ -4591,7 +4594,8 @@
    ],
    "pendingApproval": [
     "cover_whatHappensNext",
-    "next_egg"
+    "next_egg",
+    "next_chick"
    ]
   },
   "oppositesAdventure": {
@@ -6810,7 +6814,9 @@
     "paint_brush",
     "paint_pencil",
     "paint_wand",
-    "cover_paintStudio"
+    "cover_paintStudio",
+    "paint_butterfly",
+    "paint_fish"
    ]
   }
  }

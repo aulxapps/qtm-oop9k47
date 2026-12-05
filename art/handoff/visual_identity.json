@@ -1027,8 +1027,10 @@
     "obj_dolphin",
     "obj_octopus",
     "obj_crab",
+    "obj_lobster",
     "obj_jellyfish",
     "obj_seahorse",
+    "obj_starfish",
     "obj_turtle",
     "obj_seal",
     "obj_penguin",
@@ -1042,6 +1044,7 @@
     "obj_bee",
     "obj_ant",
     "obj_snail",
+    "obj_caterpillar",
     "obj_frog",
     "obj_mouse",
     "obj_dog",
@@ -1137,9 +1140,7 @@
     "obj_pelican",
     "obj_goanna",
     "obj_lizard",
-    "obj_lobster",
     "obj_prawn",
-    "obj_starfish",
     "obj_squid",
     "obj_coral",
     "obj_stingray",
@@ -1150,7 +1151,6 @@
     "obj_ladybird",
     "obj_spider",
     "obj_worm",
-    "obj_caterpillar",
     "obj_grasshopper",
     "obj_dragonfly",
     "obj_beetle",
@@ -2468,7 +2468,9 @@
    "shown": [
     "cover_paintStudio",
     "paint_bg",
+    "paint_butterfly",
     "paint_flower",
+    "paint_fish",
     "paint_brush",
     "paint_wand",
     "paint_pencil",
@@ -2479,10 +2481,7 @@
     "obj_glitter",
     "obj_frame"
    ],
-   "missing": [
-    "paint_butterfly",
-    "paint_fish"
-   ]
+   "missing": []
   },
   "patternRailway": {
    "cover": "cover_patternRailway",
@@ -3652,7 +3651,8 @@
    "scene_palette": null,
    "shown": [
     "cover_whatHappensNext",
-    "next_egg"
+    "next_egg",
+    "next_chick"
    ],
    "missing": [
     "next_bg",
@@ -3665,7 +3665,6 @@
     "next_candles",
     "next_muddy",
     "next_sunset",
-    "next_chick",
     "next_puddle",
     "next_water",
     "next_butterfly",
