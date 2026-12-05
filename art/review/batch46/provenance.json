@@ -1,0 +1,15 @@
+{
+ "batch": "batch46",
+ "script": "scripts/compose_art_batch46.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_iceCreamFactory": {
+   "game": "iceCreamFactory",
+   "source_sha256": "f31bd1ce84bf7d3d0f2aa059bd770fe51a901429119bdec0ce152ca9f1aa1724",
+   "bundled": "PoopMachine/Art/Covers/cover_iceCreamFactory.jpg",
+   "bundled_sha256": "62b0bf9dda9c47ce4c36632579d0b147277fa9f2fb14f4440209786bc400b6f6",
+   "bundled_bytes": 107495,
+   "made_from": "supplied original (sha256 f31bd1ce84bf7d3d0f2aa059bd770fe51a901429119bdec0ce152ca9f1aa1724), already 1024\u00d71024, copied unchanged"
+  }
+ }
+}

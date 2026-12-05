@@ -148,5 +148,7 @@
  "road_redlight": "roadSafetyTown",
  "road_scooter": "roadSafetyTown",
  "next_caterpillar": "whatHappensNext",
- "next_butterfly": "whatHappensNext"
+ "next_butterfly": "whatHappensNext",
+ "next_frog": "whatHappensNext",
+ "wildlife_frog": "wildlifeDiscovery"
 }

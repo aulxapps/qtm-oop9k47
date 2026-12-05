@@ -3740,7 +3740,8 @@
     "wildlife_grassland",
     "wildlife_branch",
     "wildlife_log",
-    "wildlife_hollow"
+    "wildlife_hollow",
+    "wildlife_frog"
    ]
   },
   "oceanLab": {
@@ -4647,7 +4648,8 @@
     "next_egg",
     "next_chick",
     "next_caterpillar",
-    "next_butterfly"
+    "next_butterfly",
+    "next_frog"
    ]
   },
   "oppositesAdventure": {
@@ -5251,7 +5253,8 @@
    ],
    "pendingApproval": [
     "obj_strawberry",
-    "obj_banana"
+    "obj_banana",
+    "cover_iceCreamFactory"
    ]
   },
   "animalSpa": {

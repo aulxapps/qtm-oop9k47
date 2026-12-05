@@ -52,3 +52,7 @@ Rejected by the unchanged scenery/cover checks (rolled back completely):
 | `village_bg` | dark areas (108); strong red present |
 | `words_bg` | dark areas (115); white cards would not stand out on 61% of the card zone (too pale) |
 The scenery rule: no area darker than lightness about 120, no strong red, the briefed zone nearly flat (spread ≤ 8), and the card zone not so pale that white cards vanish.
+
+## Round of 5 Dec 2026, 16:28–16:30
+Road cards, golden yellow-orange shirt (one set transaction): 11 of 12 passed; `road_car` overlap 95% (just under the gate; the teal car body sits close to the mint backdrop), so the WHOLE SET was rolled back and the six earlier pending road candidates stay exactly as pushed. New set originals not kept in the repo (still in the supplied ZIP). Fix: the car in a colour away from mint (lavender, peach or sky blue), then resend all 12.
+Accepted (pending): `next_frog`, `wildlife_frog`, brighter `cover_iceCreamFactory` (batch 46).

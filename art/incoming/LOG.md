@@ -2227,3 +2227,12 @@
 
 
 
+
+**next_frog.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 636,735 bytes, sha256 `ae6c317b71abed660bcdb7a407f3cdde78b407239f764705180e44480442d010`
+- ✅ `next_frog` → Art/Sprites/next_frog.png 900×880 RGBA (subject fills 66% of its box)
+
+**wildlife_frog.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 776,934 bytes, sha256 `470d65f1dfd3ff9e34c878eb45cd251396074a27b1c4407bf02ecf6452ba91ef`
+- ✅ `wildlife_frog` → Art/Sprites/wildlife_frog.png 879×837 RGBA (subject fills 72% of its box)
+
+**cover_iceCreamFactory.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 918,220 bytes, sha256 `f31bd1ce84bf7d3d0f2aa059bd770fe51a901429119bdec0ce152ca9f1aa1724`
+- ✅ `cover_iceCreamFactory` → Art/Covers/cover_iceCreamFactory.jpg 1024×1024

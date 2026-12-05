@@ -1658,16 +1658,33 @@
    "missing": []
   },
   "iceCreamFactory": {
-   "cover": null,
+   "cover": "cover_iceCreamFactory",
    "scene": null,
-   "cover_palette": null,
+   "cover_palette": [
+    [
+     "#f0d0d0",
+     0.43
+    ],
+    [
+     "#f0d0b0",
+     0.28
+    ],
+    [
+     "#f0f0f0",
+     0.04
+    ],
+    [
+     "#f0d0f0",
+     0.03
+    ]
+   ],
    "scene_palette": null,
    "shown": [
+    "cover_iceCreamFactory",
     "obj_strawberry",
     "obj_banana"
    ],
    "missing": [
-    "cover_iceCreamFactory",
     "icecream_bg",
     "icecream_sundae",
     "icecream_cone",
@@ -3754,7 +3771,8 @@
     "next_egg",
     "next_caterpillar",
     "next_chick",
-    "next_butterfly"
+    "next_butterfly",
+    "next_frog"
    ],
    "missing": [
     "next_bg",
@@ -3769,7 +3787,6 @@
     "next_puddle",
     "next_water",
     "next_bread",
-    "next_frog",
     "next_melted",
     "next_blownout",
     "next_clean",
@@ -3826,6 +3843,7 @@
     "wildlife_emu",
     "wildlife_echidna",
     "wildlife_possum",
+    "wildlife_frog",
     "wildlife_cockatoo",
     "wildlife_gumtree",
     "wildlife_burrow",
@@ -3835,9 +3853,7 @@
     "wildlife_log",
     "wildlife_hollow"
    ],
-   "missing": [
-    "wildlife_frog"
-   ]
+   "missing": []
   },
   "wonderMachine": {
    "cover": "cover_wonderMachine",
@@ -4217,7 +4233,7 @@
  ],
  "summary": {
   "games": 63,
-  "with_cover": 62,
+  "with_cover": 63,
   "with_scene": 54,
   "identical_pairs": 0,
   "look_alike": 32

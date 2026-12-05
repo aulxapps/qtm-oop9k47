@@ -1,13 +1,10 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,next_frog.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
 missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
 missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
 missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
-missing,wildlife_frog.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A green tree frog.,wildlifeDiscovery-art.md
-missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
 missing,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
 missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
 missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
@@ -506,6 +503,7 @@ candidate,monster_jelly.png,1024×1024 on mint,yes,sprite,squishyMonsterLand,Art
 candidate,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 candidate,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
 candidate,next_chick.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a chick standing in the open shell.,whatHappensNext-art.md
+candidate,next_frog.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a small frog on a lily pad.,whatHappensNext-art.md
 candidate,obj_baby.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_baby_longneck.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
 candidate,obj_baby_trex.png,1024×1024 on mint,yes,sprite,dinoNursery,Art/Objects,"The babies: characters, briefs in `character-gaps.md`.",dinoNursery-art.md
@@ -633,6 +631,7 @@ candidate,universe_astronaut.png,1024×1024 on mint,yes,sprite,discoverUniverse,
 candidate,wildlife_cockatoo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A white cockatoo with a yellow crest.,wildlifeDiscovery-art.md
 candidate,wildlife_echidna.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,An echidna with soft rounded spines.,wildlifeDiscovery-art.md
 candidate,wildlife_emu.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"An emu, side view, friendly.",wildlifeDiscovery-art.md
+candidate,wildlife_frog.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A green tree frog.,wildlifeDiscovery-art.md
 candidate,wildlife_kangaroo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A kangaroo with a joey peeking from the pouch.,wildlifeDiscovery-art.md
 candidate,wildlife_koala.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A koala holding on, front view.",wildlifeDiscovery-art.md
 candidate,wildlife_kookaburra.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A kookaburra, beak open in a laugh.",wildlifeDiscovery-art.md
@@ -660,6 +659,7 @@ candidate,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/
 candidate,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 candidate,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
 candidate,cover_healthyHabits.png,1024×1024 RGB,no,cover,healthyHabits,Art/Covers (jpg),"Cover: a toothbrush, a bar of soap and an apple standing together like friends, sparkles around them. No text.",healthyHabits-art.md
+candidate,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
 candidate,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
 candidate,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jpg),Cover: a tray of pastel play sand with a star shape pressed out and a little roller. No text.,kineticSand-art.md
 candidate,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
