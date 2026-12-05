@@ -94,9 +94,6 @@ missing,obj_wolf.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_wombat.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_yak.png,1024×1024 on mint,yes,sprite,alphabetVillage,Art/Objects,,
 missing,obj_zebra.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
-missing,orchestra_bears.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three bear cubs on the same bandstand, hands ready.",animalOrchestra-art.md
-missing,orchestra_cats.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three cats on a little bandstand, paws out ready to hold instruments (no instruments drawn).",animalOrchestra-art.md
-missing,orchestra_frogs.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Two frogs on the same bandstand, hands ready.",animalOrchestra-art.md
 missing,paint_butterfly.png,1024×1024 on mint,yes,sprite,paintStudio,Art/Sprites,"A finished painting on an easel: a butterfly in pink, yellow and blue.",paintStudio-art.md
 missing,paint_fish.png,1024×1024 on mint,yes,sprite,paintStudio,Art/Sprites,"A finished painting on the same easel: a fish in blue, pink and green.",paintStudio-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
@@ -115,9 +112,6 @@ missing,road_zebra.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,
 missing,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
 missing,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
 missing,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
-missing,spa_bunny.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A bunny sitting in the same tub, white with pink ears.",animalSpa-art.md
-missing,spa_kitten.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A calm kitten sitting in the same tub, lilac-grey with a white tummy.",animalSpa-art.md
-missing,spa_puppy.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A happy puppy sitting in a low round tub, front view, cream with one coral ear.",animalSpa-art.md
 missing,toyshop_bear.png,1024×1024 on mint,yes,sprite,toyWorkshop,Art/Sprites,"A teddy bear sitting on the same bench, finished, cream with a lavender tummy.",toyWorkshop-art.md
 missing,toyshop_fluff.png,512×512 on mint,yes,sprite,toyWorkshop,Art/Sprites,Button picture: a puff of stuffing.,toyWorkshop-art.md
 missing,wildlife_cockatoo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A white cockatoo with a yellow crest.,wildlifeDiscovery-art.md
@@ -141,7 +135,6 @@ missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Co
 missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 missing,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
 missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
-missing,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
 missing,cover_kineticSand.png,1024×1024 RGB,no,cover,kineticSand,Art/Covers (jpg),Cover: a tray of pastel play sand with a star shape pressed out and a little roller. No text.,kineticSand-art.md
 missing,cover_littleBakery.png,1024×1024 RGB,no,cover,littleBakery,Art/Covers (jpg),"Cover: a cosy toy bakery counter with a cupcake, a loaf and a mixing bowl.",littleBakery-art.md
 missing,cover_oppositesAdventure.png,1024×1024 RGB,no,cover,oppositesAdventure,Art/Covers (jpg),"Cover: a big elephant and a tiny mouse on a see-saw, the mouse up and the elephant down. No text.",oppositesAdventure-art.md
@@ -186,15 +179,6 @@ missing,doctor_bg.png,1024×1536 RGB,no,background,animalDoctor,Art/Scenes (jpg)
 missing,doctor_heart.png,512×512 on mint,no,sprite,animalDoctor,Art/Sprites,Button picture: a soft pink heart with a little pulse line.,animalDoctor-art.md
 missing,doctor_hug.png,512×512 on mint,no,sprite,animalDoctor,Art/Sprites,Button picture: two hands cupped gently.,animalDoctor-art.md
 missing,doctor_torch.png,512×512 on mint,no,sprite,animalDoctor,Art/Sprites,Button picture: a small doctor's torch.,animalDoctor-art.md
-missing,dollhouse_bathroom.png,1024×1024 on mint,no,sprite,interactiveDollhouse,Art/Sprites,"A dollhouse bathroom: a bath full of bubbles, **nobody in it**.",interactiveDollhouse-art.md
-missing,dollhouse_bedroom.png,1024×1024 on mint,no,sprite,interactiveDollhouse,Art/Sprites,"A dollhouse bedroom seen from the open front: a small bed with a bare mattress, a window with stars.",interactiveDollhouse-art.md
-missing,dollhouse_bell.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a small dinner bell.,interactiveDollhouse-art.md
-missing,dollhouse_bg.png,1024×1536 RGB,no,background,interactiveDollhouse,Art/Scenes (jpg),"A playroom wall with soft wallpaper and a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",interactiveDollhouse-art.md
-missing,dollhouse_kitchen.png,1024×1024 on mint,no,sprite,interactiveDollhouse,Art/Sprites,"A dollhouse kitchen: a little table, **empty**, and a toy stove with a pot.",interactiveDollhouse-art.md
-missing,dollhouse_lamp.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a bedside lamp.,interactiveDollhouse-art.md
-missing,dollhouse_music.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a music box with a note.,interactiveDollhouse-art.md
-missing,dollhouse_pot.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a toy pot with a spoon.,interactiveDollhouse-art.md
-missing,dollhouse_splash.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a splash of water.,interactiveDollhouse-art.md
 missing,farm_bg.png,1024×1536 RGB,no,background,happyFarm,Art/Scenes (jpg),"A sunny farmyard: barn, fence and rolling fields in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",happyFarm-art.md
 missing,farm_can.png,512×512 on mint,no,sprite,happyFarm,Art/Sprites,Button picture: a small watering can.,happyFarm-art.md
 missing,farm_field.png,1024×1024 on mint,no,sprite,happyFarm,Art/Sprites,A small ploughed vegetable patch with a scarecrow-free fence.,happyFarm-art.md
@@ -500,14 +484,12 @@ missing,obj_pentagon.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 missing,obj_phone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_piano.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_pillow.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 missing,obj_pilot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pineapple.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_pinkpaint.png,1024×1024 on mint,no,sprite,paintStudio,Art/Objects,"Studio things: pots of pink, yellow, blue and green paint, a pot of glitter, an empty picture frame.",paintStudio-art.md
 missing,obj_pizza.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_planet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_plank.png,1024×1024 on mint,no,sprite,first500Words constructionParadise,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
-missing,obj_plate.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 missing,obj_playdough.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_playground.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_plum.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -809,12 +791,18 @@ candidate,obj_rabbit.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsl
 candidate,obj_teddy.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words myLittleDragon themePark snowWonderland miniatureAirport interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_turtle.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_whale.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
+candidate,orchestra_bears.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three bear cubs on the same bandstand, hands ready.",animalOrchestra-art.md
+candidate,orchestra_cats.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Three cats on a little bandstand, paws out ready to hold instruments (no instruments drawn).",animalOrchestra-art.md
+candidate,orchestra_frogs.png,1024×1024 on mint,yes,sprite,animalOrchestra,Art/Sprites,"Two frogs on the same bandstand, hands ready.",animalOrchestra-art.md
 candidate,potty_big.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites,"A big toilet with a child seat on it, front view, lid up, clean and bright.",pottyAdventure-art.md
 candidate,potty_little.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites,"A small child's potty, front view, turquoise with a smiling star on it.",pottyAdventure-art.md
 candidate,potty_sit.png,512×512 on mint,yes,sprite,pottyAdventure,Art/Sprites,Button picture: a simple child figure sitting down.,pottyAdventure-art.md
 candidate,railway_engine.png,1024×1024 on mint,yes,sprite,patternRailway,Art/Sprites,"Toy steam engine, exact side view, **facing left**, wheels resting on the bottom edge of the artwork (row ≈ 940), rounded and friendly, turquoise body with coral and gold trim, small puff-free funnel (no smoke painted in). No face needed; if it has one, eyes on the cab side.",patternRailway-art.md
 candidate,seed_bee.png,1024×1024 on mint,yes,sprite,seedToFlower,Art/Sprites,A friendly round bee.,seedToFlower-art.md
 candidate,seed_thirsty.png,1024×1024 on mint,yes,sprite,seedToFlower,Art/Sprites,"The plant drooping, soil pale and cracked (sleepy face optional, not sad).",seedToFlower-art.md
+candidate,spa_bunny.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A bunny sitting in the same tub, white with pink ears.",animalSpa-art.md
+candidate,spa_kitten.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A calm kitten sitting in the same tub, lilac-grey with a white tummy.",animalSpa-art.md
+candidate,spa_puppy.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A happy puppy sitting in a low round tub, front view, cream with one coral ear.",animalSpa-art.md
 candidate,universe_astronaut.png,1024×1024 on mint,yes,sprite,discoverUniverse,Art/Sprites,"A small friendly astronaut in a white suit, waving.",discoverUniverse-art.md
 candidate,cover_animalKingdom.png,1024×1024 RGB,no,cover,animalKingdom,Art/Covers (jpg),"Cover: a cliff with a waterfall and pool, two bushes, sun. No text.",animalKingdom-art.md
 candidate,cover_animalOrchestra.png,1024×1024 RGB,no,cover,animalOrchestra,Art/Covers (jpg),"Cover: a cat with a drum, a frog with a violin and a bear with a trumpet on a tiny bandstand, notes in the air. No text.",animalOrchestra-art.md
@@ -826,6 +814,7 @@ candidate,cover_colourLab.png,1024×1024 RGB,no,cover,colourLab,Art/Covers (jpg)
 candidate,cover_dinoNursery.png,1024×1024 RGB,no,cover,dinoNursery,Art/Covers (jpg),"Cover: a nest with a whole egg and a cracked egg, a melon slice, a sleepy volcano. No text.",dinoNursery-art.md
 candidate,cover_discoverUniverse.png,1024×1024 RGB,no,cover,discoverUniverse,Art/Covers (jpg),"Cover: a toy telescope under a sky with a moon, a ringed planet and a little rocket. No text.",discoverUniverse-art.md
 candidate,cover_healthyHabits.png,1024×1024 RGB,no,cover,healthyHabits,Art/Covers (jpg),"Cover: a toothbrush, a bar of soap and an apple standing together like friends, sparkles around them. No text.",healthyHabits-art.md
+candidate,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
 candidate,cover_littleSupermarket.png,1024×1024 RGB,no,cover,littleSupermarket,Art/Covers (jpg),Cover: Panda at a little toy shop counter with a basket of fruit and bread. No text.,littleSupermarket-art.md
 candidate,cover_livingStorybooks.png,1024×1024 RGB,no,cover,livingStorybooks,Art/Covers (jpg),"An open storybook on the playroom rug with Ant, the red apple and Alligator stepping out of the pages, golden story-light and sparkles rising from the fold, painted in the same soft-3D style and lighting as `cover_alphabetVillage`. No text.",livingStorybooks-art.md
 candidate,cover_magicalBeach.png,1024×1024 RGB,no,cover,magicalBeach,Art/Covers (jpg),"Cover: a sandcastle with a flag, a bucket and spade, a gentle wave and a smiling starfish. No text.",magicalBeach-art.md
@@ -875,6 +864,15 @@ candidate,bubbles_machine.png,1024×1024 on mint,no,sprite,bubbleUniverse,Art/Sp
 candidate,bubbles_pop.png,512×512 on mint,no,sprite,bubbleUniverse,Art/Sprites,Button picture: a small bubble bursting into sparkles.,bubbleUniverse-art.md
 candidate,colourlab_bg.png,1024×1536 RGB,no,background,colourLab,Art/Scenes (jpg),"Lab wall with one shelf and a wooden bench. The scene draws its flasks above the shelf and its bowl above the bench, so those places stay plain.",colourLab-art.md
 candidate,dinonursery_bg.png,1024×1536 RGB,no,background,dinoNursery,Art/Scenes (jpg),"Warm sky, a sleepy volcano, leaf fronds, plain ground. The scene draws its nest on the ground, so it stays plain.",dinoNursery-art.md
+candidate,dollhouse_bathroom.png,1024×1024 on mint,no,sprite,interactiveDollhouse,Art/Sprites,"A dollhouse bathroom: a bath full of bubbles, **nobody in it**.",interactiveDollhouse-art.md
+candidate,dollhouse_bedroom.png,1024×1024 on mint,no,sprite,interactiveDollhouse,Art/Sprites,"A dollhouse bedroom seen from the open front: a small bed with a bare mattress, a window with stars.",interactiveDollhouse-art.md
+candidate,dollhouse_bell.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a small dinner bell.,interactiveDollhouse-art.md
+candidate,dollhouse_bg.png,1024×1536 RGB,no,background,interactiveDollhouse,Art/Scenes (jpg),"A playroom wall with soft wallpaper and a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",interactiveDollhouse-art.md
+candidate,dollhouse_kitchen.png,1024×1024 on mint,no,sprite,interactiveDollhouse,Art/Sprites,"A dollhouse kitchen: a little table, **empty**, and a toy stove with a pot.",interactiveDollhouse-art.md
+candidate,dollhouse_lamp.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a bedside lamp.,interactiveDollhouse-art.md
+candidate,dollhouse_music.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a music box with a note.,interactiveDollhouse-art.md
+candidate,dollhouse_pot.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a toy pot with a spoon.,interactiveDollhouse-art.md
+candidate,dollhouse_splash.png,512×512 on mint,no,sprite,interactiveDollhouse,Art/Sprites,Button picture: a splash of water.,interactiveDollhouse-art.md
 candidate,dragon_bg.png,1024×1536 RGB,no,background,myLittleDragon,Art/Scenes (jpg),"The dragon's cosy den: cream-and-lavender wall with a round window in the top third, soft rug across rows 900–1250 (food and toys sit there), plain floor below. Middle (rows 350–900, centre) calm and uncluttered: the dragon stands there. No dragon, toys or text painted in.",myLittleDragon-art.md
 candidate,dragon_box.png,1024×820 on mint,no,sprite,myLittleDragon,Art/Sprites,"Open toy box, front view, turquoise with gold corners, empty. Also shown small on the tidy button and in the wish bubble, so bold and simple.",myLittleDragon-art.md
 candidate,dragon_moon.png,512×512 on mint,no,sprite,myLittleDragon,Art/Sprites,A smiling crescent moon with one star: the rest button and the sleepy wish.,myLittleDragon-art.md
@@ -965,6 +963,8 @@ candidate,obj_paint_bucket.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,
 candidate,obj_paintbrush.png,1024×1024 on mint,no,sprite,colourLab first500Words,Art/Objects,One toy each.,colourLab-art.md
 candidate,obj_paper.png,1024×1024 on mint,no,sprite,pottyAdventure ultimatePoopMachine,Art/Objects,"Bathroom things: a roll of toilet paper, a bar of soap, a hand towel, a small step stool. `obj_soap` and `obj_towel` are shared with other games.",pottyAdventure-art.md
 candidate,obj_peel.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
+candidate,obj_pillow.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
+candidate,obj_plate.png,1024×1024 on mint,no,sprite,first500Words interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_polish_cloth.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
 candidate,obj_ramp.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_rock.png,1024×1024 on mint,no,sprite,first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md

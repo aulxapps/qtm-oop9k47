@@ -1276,3 +1276,78 @@
 
 **eggs_toy2.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 553,033 bytes, sha256 `2dc585002a0aa088d9be7eeaca6aa7ba8ed9a7869b6dc8419d46447ce14b9dbc`
 - ✅ `eggs_toy2` → Art/Sprites/eggs_toy2.png 661×774 RGBA (subject fills 64% of its box)
+
+**cover_interactiveDollhouse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 162,744 bytes, sha256 `0ebf9ace07488f6e4f568bc1b3cd86d91eab75aaa1611748f0f7722cc6f18f46`
+- ✅ `cover_interactiveDollhouse` → Art/Covers/cover_interactiveDollhouse.jpg 1024×1024
+
+**dollhouse_bathroom.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 78,079 bytes, sha256 `0de10afb08ebbd3736db2bbfd858faf66503e2ab99164d0cb2625bc994548d8e`
+- ✅ `dollhouse_bathroom` → Art/Sprites/dollhouse_bathroom.png 895×831 RGBA (subject fills 97% of its box)
+
+**dollhouse_bedroom.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,633 bytes, sha256 `8763037fb936d5245ea28e0b7164be5c475babdb229c0bd9273f430ef43e59e1`
+- ✅ `dollhouse_bedroom` → Art/Sprites/dollhouse_bedroom.png 895×831 RGBA (subject fills 97% of its box)
+
+**dollhouse_bell.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 60,552 bytes, sha256 `a8b6a879dd238f2c2a4850c004befe95f8105375fad05355f04aa962f54c015d`
+- ✅ `dollhouse_bell` → Art/Sprites/dollhouse_bell.png 695×851 RGBA (subject fills 42% of its box)
+
+**dollhouse_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 36,000 bytes, sha256 `ce7871936784015df6c8a7f7b8ed91c52b3669633e67a4af695a0b0cda430357`
+- ✅ `dollhouse_bg` → Art/Scenes/dollhouse_bg.jpg 1024×1536
+
+**dollhouse_kitchen.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 72,231 bytes, sha256 `6299ea5d0fa301ef563d9e73b02b2c6aa2cca49c397b698b3c512ae79a92c9bf`
+- ✅ `dollhouse_kitchen` → Art/Sprites/dollhouse_kitchen.png 895×831 RGBA (subject fills 97% of its box)
+
+**dollhouse_lamp.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,787 bytes, sha256 `86e96837c95e22436dada304e608038f265e592fdd0eb6bef0664932160155b6`
+- ✅ `dollhouse_lamp` → Art/Sprites/dollhouse_lamp.png 635×791 RGBA (subject fills 48% of its box)
+
+**dollhouse_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,609 bytes, sha256 `62b5e68254e3349531405281a6ff4d3e0452b5e0bbaddbf02bf986032658990c`
+- ✅ `dollhouse_music` → Art/Sprites/dollhouse_music.png 803×751 RGBA (subject fills 65% of its box)
+
+**dollhouse_pot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,428 bytes, sha256 `7c66f1b442b7570886c8351e49e6fc9659f11ac5eb4bffb92a7cd7a0c4679100`
+- ✅ `dollhouse_pot` → Art/Sprites/dollhouse_pot.png 815×871 RGBA (subject fills 48% of its box)
+
+**dollhouse_splash.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 90,999 bytes, sha256 `9b37f3a22d4f327c2f499654b8dcb4d270baf0c7df083aea25a064f0190ad3f0`
+- ✅ `dollhouse_splash` → Art/Sprites/dollhouse_splash.png 771×703 RGBA (subject fills 52% of its box)
+
+**obj_pillow.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,585 bytes, sha256 `927022ffa5244123da21ee2edb31b3da236d6fa3fc598daeaa4683267b18ea5b`
+- ✅ `obj_pillow` → Art/Objects/obj_pillow.png 815×571 RGBA (subject fills 81% of its box)
+
+**obj_plate.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,457 bytes, sha256 `bc7f3e6c602d6e4086b783cc768d301fd66e904a156e02b4a870159fb3339ac3`
+- ✅ `obj_plate` → Art/Objects/obj_plate.png 851×611 RGBA (subject fills 76% of its box)
+
+**dollhouse_pot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,534 bytes, sha256 `1fa271e2acef253d1fca72cb5c3f2148900083b417a2b53904fe122f9ef8551e`
+- ✅ `dollhouse_pot` → Art/Sprites/dollhouse_pot.png 815×800 RGBA (subject fills 52% of its box)
+
+**cover_interactiveDollhouse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 162,744 bytes, sha256 `0ebf9ace07488f6e4f568bc1b3cd86d91eab75aaa1611748f0f7722cc6f18f46`
+- ✅ `cover_interactiveDollhouse` → Art/Covers/cover_interactiveDollhouse.jpg 1024×1024
+
+**dollhouse_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,609 bytes, sha256 `62b5e68254e3349531405281a6ff4d3e0452b5e0bbaddbf02bf986032658990c`
+- ✅ `dollhouse_music` → Art/Sprites/dollhouse_music.png 803×751 RGBA (subject fills 65% of its box)
+
+**dollhouse_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 34,308 bytes, sha256 `343e00596462a2cfc920cab493eb4ddd321896102111ebd0fa63966f824f9a61`
+- ✅ `dollhouse_bg` → Art/Scenes/dollhouse_bg.jpg 1024×1536
+
+**dollhouse_pot.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 70,534 bytes, sha256 `1fa271e2acef253d1fca72cb5c3f2148900083b417a2b53904fe122f9ef8551e`
+- ✅ `dollhouse_pot` → Art/Sprites/dollhouse_pot.png 815×800 RGBA (subject fills 52% of its box)
+
+**cover_interactiveDollhouse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 162,744 bytes, sha256 `0ebf9ace07488f6e4f568bc1b3cd86d91eab75aaa1611748f0f7722cc6f18f46`
+- ✅ `cover_interactiveDollhouse` → Art/Covers/cover_interactiveDollhouse.jpg 1024×1024
+
+**dollhouse_music.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,609 bytes, sha256 `62b5e68254e3349531405281a6ff4d3e0452b5e0bbaddbf02bf986032658990c`
+- ✅ `dollhouse_music` → Art/Sprites/dollhouse_music.png 803×751 RGBA (subject fills 65% of its box)
+
+**spa_puppy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 507,046 bytes, sha256 `cc89c087da158b63842e93afe94dd5215e5ff10b42cac8bf8204f29eaa454a42`
+- ✅ `spa_puppy` → Art/Sprites/spa_puppy.png 736×844 RGBA (subject fills 71% of its box)
+
+**spa_kitten.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 511,862 bytes, sha256 `475f1f6e5e538988eae333a3ac243f6082e73df3732357426de9240456a27c1a`
+- ✅ `spa_kitten` → Art/Sprites/spa_kitten.png 746×845 RGBA (subject fills 70% of its box)
+
+**spa_bunny.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 437,542 bytes, sha256 `d36220b2f17b242b2d556cb0b0c5ed419310238351593f716a2b710c2d335679`
+- ✅ `spa_bunny` → Art/Sprites/spa_bunny.png 719×900 RGBA (subject fills 62% of its box)
+
+**orchestra_cats.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 622,393 bytes, sha256 `3d843d8c18910ebe173feff3bd8a9b62c5f7ea5841768827537b6cf05c0d3128`
+- ✅ `orchestra_cats` → Art/Sprites/orchestra_cats.png 900×704 RGBA (subject fills 79% of its box)
+
+**orchestra_frogs.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 679,068 bytes, sha256 `d2ea221fce070aa64a1703340528855c8c9fc76a3e62146e28e3fcde1277526b`
+- ✅ `orchestra_frogs` → Art/Sprites/orchestra_frogs.png 892×802 RGBA (subject fills 74% of its box)
+
+**orchestra_bears.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 822,037 bytes, sha256 `8fc0e5d4544b1a86882bb22fc469f730cb5abded6d027749243dd4a24ecaf763`
+- ✅ `orchestra_bears` → Art/Sprites/orchestra_bears.png 900×758 RGBA (subject fills 79% of its box)

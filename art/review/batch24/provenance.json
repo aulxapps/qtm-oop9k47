@@ -1,0 +1,103 @@
+{
+ "batch": "batch24",
+ "script": "scripts/compose_art_batch24.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_interactiveDollhouse": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "0ebf9ace07488f6e4f568bc1b3cd86d91eab75aaa1611748f0f7722cc6f18f46",
+   "bundled": "PoopMachine/Art/Covers/cover_interactiveDollhouse.jpg",
+   "bundled_sha256": "18ee3afb17f442e4bcd349a92d3e5f09cfec32ff5244421070f1f89bc57efd96",
+   "bundled_bytes": 68326,
+   "made_from": "drawn entirely in the script (roofed open-fronted house holding the three room pictures, warm glow)"
+  },
+  "dollhouse_bg": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "343e00596462a2cfc920cab493eb4ddd321896102111ebd0fa63966f824f9a61",
+   "bundled": "PoopMachine/Art/Scenes/dollhouse_bg.jpg",
+   "bundled_sha256": "1eb06f5d90ab4cb7d370de13b99a0cacfa73c1b5b0fc4fc9bc7c0f6413d2316d",
+   "bundled_bytes": 27026,
+   "made_from": "drawn entirely in the script (wallpaper and a shelf of blocks in the top third, plain floor, plain rug strip)"
+  },
+  "dollhouse_bedroom": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "8763037fb936d5245ea28e0b7164be5c475babdb229c0bd9273f430ef43e59e1",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_bedroom.png",
+   "bundled_sha256": "ade2594fcac1e9c4f243a4475bf15ecbf746e06cf5bc993195f2d87df63968cc",
+   "bundled_bytes": 82432,
+   "made_from": "drawn entirely in the script"
+  },
+  "dollhouse_kitchen": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "6299ea5d0fa301ef563d9e73b02b2c6aa2cca49c397b698b3c512ae79a92c9bf",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_kitchen.png",
+   "bundled_sha256": "346f18fa1f245752d3f91e412b30a98fe600fdc1746491a0dd3e3014a2dedb5e",
+   "bundled_bytes": 77479,
+   "made_from": "drawn entirely in the script"
+  },
+  "dollhouse_bathroom": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "0de10afb08ebbd3736db2bbfd858faf66503e2ab99164d0cb2625bc994548d8e",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_bathroom.png",
+   "bundled_sha256": "4cbab44bec9558b62eb40413c0f1a8f8f4dc49efecd64a2d675edb0a0378023c",
+   "bundled_bytes": 82984,
+   "made_from": "drawn entirely in the script"
+  },
+  "dollhouse_lamp": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "86e96837c95e22436dada304e608038f265e592fdd0eb6bef0664932160155b6",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_lamp.png",
+   "bundled_sha256": "0154b96f82f3a609263b421a5e004f6061b2f36d0beb10250061f1ada1bcf27d",
+   "bundled_bytes": 54236,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "dollhouse_music": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "62b5e68254e3349531405281a6ff4d3e0452b5e0bbaddbf02bf986032658990c",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_music.png",
+   "bundled_sha256": "34b36d634a82ab63f32d50d56efd445d6050dcb0d895235f59b2e869a603bd2c",
+   "bundled_bytes": 73327,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "dollhouse_pot": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "1fa271e2acef253d1fca72cb5c3f2148900083b417a2b53904fe122f9ef8551e",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_pot.png",
+   "bundled_sha256": "1efea076bc4c19c337a161f5a48a26548cdc5da2afc7b15e0d6acecdb6d32b88",
+   "bundled_bytes": 77480,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "dollhouse_bell": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "a8b6a879dd238f2c2a4850c004befe95f8105375fad05355f04aa962f54c015d",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_bell.png",
+   "bundled_sha256": "a008136851c832cab48b1193567e6ebcfd763b5666c27699988e65fc328f912a",
+   "bundled_bytes": 61733,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "dollhouse_splash": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "9b37f3a22d4f327c2f499654b8dcb4d270baf0c7df083aea25a064f0190ad3f0",
+   "bundled": "PoopMachine/Art/Sprites/dollhouse_splash.png",
+   "bundled_sha256": "5bfba9901d577a4ecd92bcc06937db502946ed96bb686f5a18064bb90d9a671b",
+   "bundled_bytes": 106547,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_pillow": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "927022ffa5244123da21ee2edb31b3da236d6fa3fc598daeaa4683267b18ea5b",
+   "bundled": "PoopMachine/Art/Objects/obj_pillow.png",
+   "bundled_sha256": "d8f243cda7c673052e3f3d875e62c1a483ad718532d4fec67ae7c2c0f7103b66",
+   "bundled_bytes": 63725,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_plate": {
+   "game": "interactiveDollhouse",
+   "source_sha256": "bc7f3e6c602d6e4086b783cc768d301fd66e904a156e02b4a870159fb3339ac3",
+   "bundled": "PoopMachine/Art/Objects/obj_plate.png",
+   "bundled_sha256": "07885ad5f522876da24a776b6a967f9ae76b9171bb957935659a6d43236adde4",
+   "bundled_bytes": 77381,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

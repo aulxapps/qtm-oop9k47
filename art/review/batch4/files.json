@@ -26,5 +26,11 @@
  "obj_octopus": "oceanParadise",
  "eggs_toy0": "surpriseEggKingdom",
  "eggs_toy1": "surpriseEggKingdom",
- "eggs_toy2": "surpriseEggKingdom"
+ "eggs_toy2": "surpriseEggKingdom",
+ "spa_puppy": "animalSpa",
+ "spa_kitten": "animalSpa",
+ "spa_bunny": "animalSpa",
+ "orchestra_cats": "animalOrchestra",
+ "orchestra_frogs": "animalOrchestra",
+ "orchestra_bears": "animalOrchestra"
 }

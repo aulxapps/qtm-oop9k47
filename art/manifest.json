@@ -3087,7 +3087,9 @@
     "obj_fish",
     "obj_crab",
     "obj_dolphin",
-    "obj_octopus"
+    "obj_octopus",
+    "obj_pillow",
+    "obj_plate"
    ]
   },
   "livingStorybooks": {
@@ -4286,7 +4288,10 @@
     "obj_trumpet",
     "obj_guitar",
     "obj_violin",
-    "obj_flute"
+    "obj_flute",
+    "orchestra_cats",
+    "orchestra_frogs",
+    "orchestra_bears"
    ]
   },
   "musicalRainbow": {
@@ -5123,7 +5128,10 @@
     "spa_dryer",
     "spa_comb",
     "obj_brush",
-    "obj_bow"
+    "obj_bow",
+    "spa_puppy",
+    "spa_kitten",
+    "spa_bunny"
    ]
   },
   "bubbleUniverse": {
@@ -5671,7 +5679,19 @@
     "obj_soap",
     "obj_towel",
     "obj_blanket",
-    "obj_cup"
+    "obj_cup",
+    "cover_interactiveDollhouse",
+    "dollhouse_bg",
+    "dollhouse_bedroom",
+    "dollhouse_kitchen",
+    "dollhouse_bathroom",
+    "dollhouse_lamp",
+    "dollhouse_music",
+    "dollhouse_pot",
+    "dollhouse_bell",
+    "dollhouse_splash",
+    "obj_pillow",
+    "obj_plate"
    ]
   },
   "magicalBeach": {
