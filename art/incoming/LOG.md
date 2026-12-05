@@ -1936,3 +1936,21 @@
 
 **paint_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,839 bytes, sha256 `8268e3d2d9797c6e15ce44cf199075e9e82263f2a50ba54f3e5017902c0b64e7`
 - ✅ `paint_wand` → Art/Sprites/paint_wand.png 619×881 RGBA (subject fills 33% of its box)
+
+**obj_otter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 590,861 bytes, sha256 `d3a9b707a3e85bc71de3e3e0aec793eb74dd1a3eb5ce185f75de1a1bc066cd2a`
+- ✅ `obj_otter` → Art/Objects/obj_otter.png 589×858 RGBA (subject fills 61% of its box)
+
+**obj_snake.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 661,802 bytes, sha256 `25ddb8f5eabb16332361c2045e1d49a93f134c8e311c6292c4feaade860dadaf`
+- ✅ `obj_snake` → Art/Objects/obj_snake.png 646×869 RGBA (subject fills 65% of its box)
+
+**obj_trex.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 668,796 bytes, sha256 `7bd5ecb084e91e45f2ff4373b4c9cf5d292d1c4bd84928160aa80e7ec6c9ab8f`
+- ✅ `obj_trex` → Art/Objects/obj_trex.png 662×892 RGBA (subject fills 57% of its box)
+
+**obj_unicorn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 591,676 bytes, sha256 `0e9a7e801a7ba8cb553bd83193e1e27b05aa89de51e81d0987edd0f3dd399c33`
+- ✅ `obj_unicorn` → Art/Objects/obj_unicorn.png 654×870 RGBA (subject fills 62% of its box)
+
+**obj_yak.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 781,753 bytes, sha256 `fb1c1274d5cbd3c19f47d40045ab3f60b349ce76189455a002fb23f29ef46c4a`
+- ✅ `obj_yak` → Art/Objects/obj_yak.png 739×808 RGBA (subject fills 64% of its box)
+
+**workshop_sleepy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 445,467 bytes, sha256 `5f4ee9def786d38630d79b7b798ba64861aa457e5efee61367e009b2bed836ad`
+- ✅ `workshop_sleepy` → Art/Sprites/workshop_sleepy.png 628×888 RGBA (subject fills 61% of its box)

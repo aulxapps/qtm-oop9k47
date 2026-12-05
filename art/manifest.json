@@ -461,7 +461,12 @@
     "obj_bear",
     "obj_mouse",
     "obj_fox",
-    "obj_owl"
+    "obj_owl",
+    "obj_otter",
+    "obj_snake",
+    "obj_trex",
+    "obj_unicorn",
+    "obj_yak"
    ]
   },
   "numberIsland": {
@@ -6097,7 +6102,8 @@
     "workshop_button",
     "workshop_cloth",
     "workshop_music",
-    "workshop_screwdriver"
+    "workshop_screwdriver",
+    "workshop_sleepy"
    ]
   },
   "pirateIsland": {

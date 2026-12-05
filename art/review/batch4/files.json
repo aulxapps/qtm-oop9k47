@@ -58,5 +58,11 @@
  "farm_hens": "happyFarm",
  "obj_mouse": "puppetTheatre",
  "obj_fox": "puppetTheatre",
- "obj_owl": "puppetTheatre"
+ "obj_owl": "puppetTheatre",
+ "obj_otter": "alphabetVillage",
+ "obj_snake": "alphabetVillage",
+ "obj_trex": "alphabetVillage",
+ "obj_unicorn": "alphabetVillage",
+ "obj_yak": "alphabetVillage",
+ "workshop_sleepy": "robotWorkshop"
 }
