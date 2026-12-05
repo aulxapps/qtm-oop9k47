@@ -6039,6 +6039,9 @@
      "obj_spring",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "obj_battery"
    ]
   },
   "pirateIsland": {
@@ -6253,7 +6256,19 @@
    "pendingApproval": [
     "obj_star",
     "obj_flag",
-    "obj_boots"
+    "obj_boots",
+    "cover_spaceStation",
+    "station_bg",
+    "station_rocket",
+    "station_orbit",
+    "station_moon",
+    "station_countdown",
+    "station_launch",
+    "station_dock",
+    "station_float",
+    "station_hop",
+    "obj_spacehelmet",
+    "obj_battery"
    ]
   },
   "fantasyCastle": {

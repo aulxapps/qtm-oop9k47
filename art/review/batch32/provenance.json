@@ -1,0 +1,103 @@
+{
+ "batch": "batch32",
+ "script": "scripts/compose_art_batch32.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_spaceStation": {
+   "game": "spaceStation",
+   "source_sha256": "85c37f47fb2196daa1d4b430c2ca6d4016edcc29cfabd56640b27905731820a5",
+   "bundled": "PoopMachine/Art/Covers/cover_spaceStation.jpg",
+   "bundled_sha256": "565b7776ca19f60ef8a59c9a1bdf46b1982170bbc6138b077f726b500550f75f",
+   "bundled_bytes": 41722,
+   "made_from": "drawn entirely in the script (a toy rocket flying towards the station, the moon behind, soft lilac space)"
+  },
+  "station_bg": {
+   "game": "spaceStation",
+   "source_sha256": "6eddcdf07bab55f7f79a90934d8caea7e3eef74bfbddd21c2c64613d8bf0e5d6",
+   "bundled": "PoopMachine/Art/Scenes/station_bg.jpg",
+   "bundled_sha256": "a3621fd792d70668eb06a822589e7292dbf8f903be1ad6a08db068da760f6898",
+   "bundled_bytes": 23671,
+   "made_from": "drawn entirely in the script (soft lilac space, stars, a ringed planet in the top third, plain floor, plain strip)"
+  },
+  "station_rocket": {
+   "game": "spaceStation",
+   "source_sha256": "ee604ead5a1192146c92db05f5c480a1953b266828a3e502e26f114eb485ae61",
+   "bundled": "PoopMachine/Art/Sprites/station_rocket.png",
+   "bundled_sha256": "96a1b8895a5d44feccada37c52499f8b43cc75ed0598807373d39f9256455d50",
+   "bundled_bytes": 92121,
+   "made_from": "drawn entirely in the script"
+  },
+  "station_orbit": {
+   "game": "spaceStation",
+   "source_sha256": "bdd6d06bd658c9e21bf844ec865c6ce0d485121ee4eec5578254c3a80231a8bb",
+   "bundled": "PoopMachine/Art/Sprites/station_orbit.png",
+   "bundled_sha256": "8f5b50dee8ab6d30d0f20eb19ae624d5ed8785e5fa720b4397d2636f235836fc",
+   "bundled_bytes": 80754,
+   "made_from": "drawn entirely in the script"
+  },
+  "station_moon": {
+   "game": "spaceStation",
+   "source_sha256": "5f523caf2f91186a64a79f091d98f0eaeafbad950f2646c3401ba442fb3166c6",
+   "bundled": "PoopMachine/Art/Sprites/station_moon.png",
+   "bundled_sha256": "a0a31b8e6a9337b326151cf5e89b3ade083937d7c1663e7b1bf428d46b39d673",
+   "bundled_bytes": 84738,
+   "made_from": "drawn entirely in the script"
+  },
+  "station_countdown": {
+   "game": "spaceStation",
+   "source_sha256": "77199f699300bc3717bfa9b14ea6d3e3a1f87673254ccf03281739550590090a",
+   "bundled": "PoopMachine/Art/Sprites/station_countdown.png",
+   "bundled_sha256": "761fe9f4dfac685ea586a919e72adf2c18a2f41b267c174d13baf0f5157dc29a",
+   "bundled_bytes": 55516,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "station_launch": {
+   "game": "spaceStation",
+   "source_sha256": "c9e01303734f4db67d23b822d9e517d735498257cd15405eff5fcaaf9e67b6db",
+   "bundled": "PoopMachine/Art/Sprites/station_launch.png",
+   "bundled_sha256": "f4dcc63986fae7687ffa7a19fda459afb298edbe8149ff6347f6f0672884d638",
+   "bundled_bytes": 89230,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "station_dock": {
+   "game": "spaceStation",
+   "source_sha256": "e8aaebe1b301a17303da9c50cfa0d834d7e83a1060e9ae2ce9dbddbe637a08c0",
+   "bundled": "PoopMachine/Art/Sprites/station_dock.png",
+   "bundled_sha256": "706b6d90364baa73735b4e465836e0ceca20e8fe75c69b3df801f3c050881073",
+   "bundled_bytes": 102919,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "station_float": {
+   "game": "spaceStation",
+   "source_sha256": "5ac2bd80fd5db039ed2abbf788b085a93d2dfb226e9de69ef03ad4e8a8f16a7b",
+   "bundled": "PoopMachine/Art/Sprites/station_float.png",
+   "bundled_sha256": "54a6c9d02ea7d62da9d68f096432de0c7b6158c9069675ef3aa378dce25c3b52",
+   "bundled_bytes": 97340,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "station_hop": {
+   "game": "spaceStation",
+   "source_sha256": "edf530571207fd6be0cc8ff056279eb12f4af9e53c0897454914963fb34e9662",
+   "bundled": "PoopMachine/Art/Sprites/station_hop.png",
+   "bundled_sha256": "0af213450e74ef333616dd91bba9c15cbd3ea4b16fe22c14daba59abe49ee4db",
+   "bundled_bytes": 60539,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_spacehelmet": {
+   "game": "spaceStation",
+   "source_sha256": "f2f290d1cffb8b8f8cb9054570047f10d62e27ef19a48ef6a59aa6134deff075",
+   "bundled": "PoopMachine/Art/Objects/obj_spacehelmet.png",
+   "bundled_sha256": "8aea67c25c34f5e3dd4d93d9d3a6ccce6e3acdfa2f7b46a592cda838c53e3075",
+   "bundled_bytes": 81572,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_battery": {
+   "game": "spaceStation",
+   "source_sha256": "68fea922cd6be8dd0c361b5e13164154754d3d7e5f79e7335d63b87c1fe1fa68",
+   "bundled": "PoopMachine/Art/Objects/obj_battery.png",
+   "bundled_sha256": "adf2119d03ed210b115afad91e573e938264ff423cdc77364e7ddb39d9dedb4a",
+   "bundled_bytes": 48851,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

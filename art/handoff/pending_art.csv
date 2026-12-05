@@ -126,7 +126,6 @@ missing,cover_paintStudio.png,1024×1024 RGB,no,cover,paintStudio,Art/Covers (jp
 missing,cover_puppetTheatre.png,1024×1024 RGB,no,cover,puppetTheatre,Art/Covers (jpg),Cover: a small puppet theatre with a lion and a mouse puppet peeking over the stage. No text.,puppetTheatre-art.md
 missing,cover_roadSafetyTown.png,1024×1024 RGB,no,cover,roadSafetyTown,Art/Covers (jpg),"Cover: a toy town street with a zebra crossing, a pedestrian light and a child holding a grown-up's hand. No text.",roadSafetyTown-art.md
 missing,cover_robotWorkshop.png,1024×1024 RGB,no,cover,robotWorkshop,Art/Covers (jpg),"Cover: a friendly robot on a workbench being polished, a battery and a spring beside it. No text.",robotWorkshop-art.md
-missing,cover_spaceStation.png,1024×1024 RGB,no,cover,spaceStation,Art/Covers (jpg),"Cover: a toy rocket flying towards a round space station, the moon behind it. No text.",spaceStation-art.md
 missing,cover_squishyMonsterLand.png,1024×1024 RGB,no,cover,squishyMonsterLand,Art/Covers (jpg),"Cover: three squishy monsters squashed together in a hug, one wearing a tiny hat. No text.",squishyMonsterLand-art.md
 missing,cover_toyWorkshop.png,1024×1024 RGB,no,cover,toyWorkshop,Art/Covers (jpg),"Cover: a cosy toymaker's bench with a half-painted toy car, a teddy and curls of wood shavings. No text.",toyWorkshop-art.md
 missing,cover_whatHappensNext.png,1024×1024 RGB,no,cover,whatHappensNext,Art/Covers (jpg),"Cover: two picture cards side by side with a gold arrow-free path of dots between them: an egg, then a chick. No text.",whatHappensNext-art.md
@@ -210,7 +209,6 @@ missing,obj_barn.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_basket.png,1024×1024 on mint,no,sprite,happyFarm,Art/Objects,"Farm things: a hay bundle, a bucket, a corn cob, an egg, a basket, a seed packet (picture only), a carrot. Several are shared with other games.",happyFarm-art.md
 missing,obj_bath.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bathers.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_battery.png,1024×1024 on mint,no,sprite,robotWorkshop spaceStation,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 missing,obj_beach.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_beanie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_bed.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -509,7 +507,6 @@ missing,obj_snow.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_snowman.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_socks.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_soup.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_spacehelmet.png,1024×1024 on mint,no,sprite,spaceStation,Art/Objects,"Space things: an astronaut helmet, moon boots (shared), a battery (shared), a star, a flag.",spaceStation-art.md
 missing,obj_spanner.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_sphere.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_spider.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -649,15 +646,6 @@ missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button
 missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
 missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
 missing,sand_tray.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,"A shallow tray of soft lilac play sand, flat, seen at a slight angle.",kineticSand-art.md
-missing,station_bg.png,1024×1536 RGB,no,background,spaceStation,Art/Scenes (jpg),"Soft lilac space (never black): stars, a ringed planet far away in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",spaceStation-art.md
-missing,station_countdown.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: three dots getting smaller (a countdown without numbers).,spaceStation-art.md
-missing,station_dock.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: two rings joining.,spaceStation-art.md
-missing,station_float.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: a floating astronaut glove.,spaceStation-art.md
-missing,station_hop.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: a boot print with a bounce mark.,spaceStation-art.md
-missing,station_launch.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: a rocket with a flame puff.,spaceStation-art.md
-missing,station_moon.png,1024×1024 on mint,no,sprite,spaceStation,Art/Sprites,A patch of moon surface with soft craters and the Earth small in the sky.,spaceStation-art.md
-missing,station_orbit.png,1024×1024 on mint,no,sprite,spaceStation,Art/Sprites,A round friendly space station with two solar wings and a docking ring.,spaceStation-art.md
-missing,station_rocket.png,1024×1024 on mint,no,sprite,spaceStation,Art/Sprites,"A toy rocket on a launch pad, door open, turquoise and coral.",spaceStation-art.md
 missing,toyshop_bg.png,1024×1536 RGB,no,background,toyWorkshop,Art/Scenes (jpg),"A toymaker's workshop: shelves of finished toys and a round window in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",toyWorkshop-art.md
 missing,toyshop_boat.png,1024×1024 on mint,no,sprite,toyWorkshop,Art/Sprites,"A wooden toy boat on the same bench, finished, turquoise.",toyWorkshop-art.md
 missing,toyshop_brush.png,512×512 on mint,no,sprite,toyWorkshop,Art/Sprites,Button picture: a paint brush with paint on it.,toyWorkshop-art.md
@@ -787,6 +775,7 @@ candidate,cover_seedToFlower.png,1024×1024 RGB,no,cover,seedToFlower,Art/Covers
 candidate,cover_shadowTheatre.png,1024×1024 RGB,no,cover,shadowTheatre,Art/Covers (jpg),"Cover: a small puppet-theatre screen glowing warm cream with the shadow of an apple on it, curtains at the sides. No text.",shadowTheatre-art.md
 candidate,cover_shapeFactory.png,1024×1024 RGB,no,cover,shapeFactory,Art/Covers (jpg),"Cover: shapes riding a toy factory belt, gears behind. No text.",shapeFactory-art.md
 candidate,cover_snowWonderland.png,1024×1024 RGB,no,cover,snowWonderland,Art/Covers (jpg),"Cover: a smiling snowman with a carrot nose, a sledge beside him and soft snow falling. No text.",snowWonderland-art.md
+candidate,cover_spaceStation.png,1024×1024 RGB,no,cover,spaceStation,Art/Covers (jpg),"Cover: a toy rocket flying towards a round space station, the moon behind it. No text.",spaceStation-art.md
 candidate,cover_surpriseEggKingdom.png,1024×1024 RGB,no,cover,surpriseEggKingdom,Art/Covers (jpg),"Cover: a giant golden egg with a crack and a tiny crown on top, sparkles peeking out. No text.",surpriseEggKingdom-art.md
 candidate,cover_themePark.png,1024×1024 RGB,no,cover,themePark,Art/Covers (jpg),"Cover: a toy carousel with a teddy and a bunny riding, balloons, bunting. No text.",themePark-art.md
 candidate,cover_trainJourney.png,1024×1024 RGB,no,cover,trainJourney,Art/Covers (jpg),"Cover: a toy engine and a coach on a track, a blank station sign, far-off mountains. No text.",trainJourney-art.md
@@ -881,6 +870,7 @@ candidate,obj_ball.png,1024×1024 on mint,no,sprite,alphabetVillage first500Word
 candidate,obj_balloon.png,1024×1024 on mint,no,sprite,first500Words themePark,Art/Objects,"The riders and the treat: small teddy, toy bunny, toy duck, one balloon on a string. `obj_teddy` is shared with My Little Dragon.",themePark-art.md
 candidate,obj_banana.png,1024×1024 on mint,no,sprite,alphabetVillage numberIsland first500Words littleSupermarket myLittleDragon iceCreamFactory ultimatePoopMachine,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 candidate,obj_bandage.png,1024×1024 on mint,no,sprite,animalDoctor,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
+candidate,obj_battery.png,1024×1024 on mint,no,sprite,robotWorkshop spaceStation,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
 candidate,obj_bell.png,1024×1024 on mint,no,sprite,wonderMachine first500Words,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_blanket.png,1024×1024 on mint,no,sprite,first500Words surpriseEggKingdom interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_block.png,1024×1024 on mint,no,sprite,myLittleDragon constructionParadise toyWorkshop,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
@@ -967,6 +957,7 @@ candidate,obj_shape_triangle.png,1024×1024 on mint,no,sprite,shapeFactory,Art/O
 candidate,obj_shell.png,1024×1024 on mint,no,sprite,first500Words magicalBeach,Art/Objects,"Beach things: bucket, toy spade, shell, flag, toy boat, rubber duck, starfish.",magicalBeach-art.md
 candidate,obj_soap.png,1024×1024 on mint,no,sprite,first500Words pottyAdventure healthyHabits animalSpa bubbleUniverse ultimatePoopMachine interactiveDollhouse,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_soap_bottle.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
+candidate,obj_spacehelmet.png,1024×1024 on mint,no,sprite,spaceStation,Art/Objects,"Space things: an astronaut helmet, moon boots (shared), a battery (shared), a star, a flag.",spaceStation-art.md
 candidate,obj_spade.png,1024×1024 on mint,no,sprite,first500Words magicalBeach pirateIsland,Art/Objects,"Beach things: bucket, toy spade, shell, flag, toy boat, rubber duck, starfish.",magicalBeach-art.md
 candidate,obj_sponge.png,1024×1024 on mint,no,sprite,carWash first500Words animalSpa,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_spoon.png,1024×1024 on mint,no,sprite,first500Words oceanLab interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
@@ -1040,6 +1031,15 @@ candidate,spa_bg.png,1024×1536 RGB,no,background,animalSpa,Art/Scenes (jpg),"A 
 candidate,spa_comb.png,512×512 on mint,no,sprite,animalSpa,Art/Sprites,Button picture: a wide comb.,animalSpa-art.md
 candidate,spa_dryer.png,512×512 on mint,no,sprite,animalSpa,Art/Sprites,Button picture: a toy hair dryer blowing soft air.,animalSpa-art.md
 candidate,spa_shower.png,512×512 on mint,no,sprite,animalSpa,Art/Sprites,Button picture: a toy shower head with water drops.,animalSpa-art.md
+candidate,station_bg.png,1024×1536 RGB,no,background,spaceStation,Art/Scenes (jpg),"Soft lilac space (never black): stars, a ringed planet far away in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",spaceStation-art.md
+candidate,station_countdown.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: three dots getting smaller (a countdown without numbers).,spaceStation-art.md
+candidate,station_dock.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: two rings joining.,spaceStation-art.md
+candidate,station_float.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: a floating astronaut glove.,spaceStation-art.md
+candidate,station_hop.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: a boot print with a bounce mark.,spaceStation-art.md
+candidate,station_launch.png,512×512 on mint,no,sprite,spaceStation,Art/Sprites,Button picture: a rocket with a flame puff.,spaceStation-art.md
+candidate,station_moon.png,1024×1024 on mint,no,sprite,spaceStation,Art/Sprites,A patch of moon surface with soft craters and the Earth small in the sky.,spaceStation-art.md
+candidate,station_orbit.png,1024×1024 on mint,no,sprite,spaceStation,Art/Sprites,A round friendly space station with two solar wings and a docking ring.,spaceStation-art.md
+candidate,station_rocket.png,1024×1024 on mint,no,sprite,spaceStation,Art/Sprites,"A toy rocket on a launch pad, door open, turquoise and coral.",spaceStation-art.md
 candidate,themepark_bg.png,1024×1536 RGB,no,background,themePark,Art/Scenes (jpg),"A small toy fairground: sky, bunting and far-off tents in the top third, an open paved circle in rows 300–950 (the ride stands there), plain path below for the tray. No rides or signs painted in.",themePark-art.md
 candidate,themepark_carousel.png,1024×1024 on mint,no,sprite,themePark,Art/Sprites,"The three rides, front or side view, centred, standing on the bottom edge, with **empty seats**: a carousel with three plain seats; a tiny train (engine and two open cars); a tall slide with steps on the left. The toys are placed in front by the app.",themePark-art.md
 candidate,themepark_go.png,512×512 on mint,no,sprite,themePark,Art/Sprites,"Button picture: a big friendly green-turquoise ""go"" lever or round go button with a star (no words).",themePark-art.md

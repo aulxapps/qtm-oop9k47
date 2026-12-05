@@ -1591,3 +1591,66 @@
 
 **cover_animalDoctor.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,037,099 bytes, sha256 `764ea97422af20ce2e05a8949f56fdb882fa644573be88b30aa15c4f7a3c4f34`
 - ✅ `cover_animalDoctor` → Art/Covers/cover_animalDoctor.jpg 1024×1024
+
+**cover_spaceStation.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 133,871 bytes, sha256 `85c37f47fb2196daa1d4b430c2ca6d4016edcc29cfabd56640b27905731820a5`
+- ✅ `cover_spaceStation` → Art/Covers/cover_spaceStation.jpg 1024×1024
+
+**obj_battery.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 50,805 bytes, sha256 `68fea922cd6be8dd0c361b5e13164154754d3d7e5f79e7335d63b87c1fe1fa68`
+- ✅ `obj_battery` → Art/Objects/obj_battery.png 435×781 RGBA (subject fills 89% of its box)
+
+**obj_spacehelmet.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,757 bytes, sha256 `f2f290d1cffb8b8f8cb9054570047f10d62e27ef19a48ef6a59aa6134deff075`
+- ✅ `obj_spacehelmet` → Art/Objects/obj_spacehelmet.png 691×741 RGBA (subject fills 80% of its box)
+
+**station_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 27,267 bytes, sha256 `6eddcdf07bab55f7f79a90934d8caea7e3eef74bfbddd21c2c64613d8bf0e5d6`
+- ✅ `station_bg` → Art/Scenes/station_bg.jpg 1024×1536
+
+**station_countdown.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 56,667 bytes, sha256 `77199f699300bc3717bfa9b14ea6d3e3a1f87673254ccf03281739550590090a`
+- ✅ `station_countdown` → Art/Sprites/station_countdown.png 815×275 RGBA (subject fills 88% of its box)
+
+**station_dock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 107,730 bytes, sha256 `4d45507cd061a5a9aaa915fd35fd2e8610cd47a4ea23b03aa322f4cb9634f125`
+- ✅ `station_dock` → Art/Sprites/station_dock.png 795×531 RGBA (subject fills 61% of its box)
+
+**station_float.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 90,849 bytes, sha256 `5ac2bd80fd5db039ed2abbf788b085a93d2dfb226e9de69ef03ad4e8a8f16a7b`
+- ✅ `station_float` → Art/Sprites/station_float.png 652×598 RGBA (subject fills 59% of its box)
+
+**station_hop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,374 bytes, sha256 `4fc8aa97d89fae1cb697ce65c529d54930efe037025337db427a914cfa1c4f42`
+- ✅ `station_hop` → Art/Sprites/station_hop.png 275×761 RGBA (subject fills 68% of its box)
+
+**station_launch.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 85,589 bytes, sha256 `c9e01303734f4db67d23b822d9e517d735498257cd15405eff5fcaaf9e67b6db`
+- ✅ `station_launch` → Art/Sprites/station_launch.png 461×841 RGBA (subject fills 53% of its box)
+
+**station_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 83,642 bytes, sha256 `408109ff47750ed5ca97af3dc114227b72c15f98c03c79ab24927490f0854856`
+- ✅ `station_moon` → Art/Sprites/station_moon.png 900×737 RGBA (subject fills 63% of its box)
+
+**station_orbit.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 59,637 bytes, sha256 `bdd6d06bd658c9e21bf844ec865c6ce0d485121ee4eec5578254c3a80231a8bb`
+- ✅ `station_orbit` → Art/Sprites/station_orbit.png 900×483 RGBA (subject fills 58% of its box)
+
+**station_rocket.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,973 bytes, sha256 `ee604ead5a1192146c92db05f5c480a1953b266828a3e502e26f114eb485ae61`
+- ✅ `station_rocket` → Art/Sprites/station_rocket.png 635×851 RGBA (subject fills 45% of its box)
+
+**station_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 81,842 bytes, sha256 `afb347f1d5e79ca4c3154eb5f3540c2c9ba6cc0effec71e4c6753f4e24535795`
+- ✅ `station_moon` → Art/Sprites/station_moon.png 871×761 RGBA (subject fills 62% of its box)
+
+**station_dock.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 97,914 bytes, sha256 `e8aaebe1b301a17303da9c50cfa0d834d7e83a1060e9ae2ce9dbddbe637a08c0`
+- ✅ `station_dock` → Art/Sprites/station_dock.png 795×531 RGBA (subject fills 74% of its box)
+
+**station_hop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,489 bytes, sha256 `54d59a4a9804ef771c1e1c3b620cd481a63acb4d386276cc5f98a65bdf186e70`
+- ✅ `station_hop` → Art/Sprites/station_hop.png 275×771 RGBA (subject fills 72% of its box)
+
+**cover_spaceStation.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 133,871 bytes, sha256 `85c37f47fb2196daa1d4b430c2ca6d4016edcc29cfabd56640b27905731820a5`
+- ✅ `cover_spaceStation` → Art/Covers/cover_spaceStation.jpg 1024×1024
+
+**station_moon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,340 bytes, sha256 `5f523caf2f91186a64a79f091d98f0eaeafbad950f2646c3401ba442fb3166c6`
+- ✅ `station_moon` → Art/Sprites/station_moon.png 871×721 RGBA (subject fills 62% of its box)
+
+**station_hop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,389 bytes, sha256 `205d36b2b06510f1acfe5253e8a7be13bf238598eaa1595d16c6fd348b54461c`
+- ✅ `station_hop` → Art/Sprites/station_hop.png 275×781 RGBA (subject fills 73% of its box)
+
+**cover_spaceStation.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 133,871 bytes, sha256 `85c37f47fb2196daa1d4b430c2ca6d4016edcc29cfabd56640b27905731820a5`
+- ✅ `cover_spaceStation` → Art/Covers/cover_spaceStation.jpg 1024×1024
+
+**station_hop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 54,958 bytes, sha256 `f9f055484a5e9f4bae38fdd601eaeeda518ee505fe5c40ac319abcbf6f0fb622`
+- ✅ `station_hop` → Art/Sprites/station_hop.png 275×761 RGBA (subject fills 66% of its box)
+
+**station_hop.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,929 bytes, sha256 `edf530571207fd6be0cc8ff056279eb12f4af9e53c0897454914963fb34e9662`
+- ✅ `station_hop` → Art/Sprites/station_hop.png 409×751 RGBA (subject fills 67% of its box)
