@@ -11,6 +11,11 @@ on:
         description: "Archive, sign and upload to TestFlight"
         type: boolean
         default: false
+      tests:
+        description: "Also run tests on one iPhone simulator: none, unit, or all (unit + UI)"
+        type: choice
+        options: [none, unit, all]
+        default: none
 
 env:
   BUNDLE_ID: ${{ vars.BUNDLE_ID || 'com.example.poopmachine' }}
@@ -20,6 +25,7 @@ jobs:
     name: Build (simulator, no signing)
     if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.upload_testflight) }}
     runs-on: macos-26
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: maxim-lobanov/setup-xcode@v1
@@ -30,6 +36,7 @@ jobs:
           brew install xcodegen
           xcodegen generate
       - name: Build
+        shell: bash
         run: |
           xcodebuild -version
           xcodebuild build \
@@ -37,7 +44,28 @@ jobs:
             -scheme PoopMachine \
             -configuration Debug \
             -destination 'generic/platform=iOS Simulator' \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log | grep -E "error:|warning: unre|BUILD (SUCCEEDED|FAILED)" | head -200
+          test "${PIPESTATUS[0]}" -eq 0
+      - name: Test (opt-in)
+        shell: bash
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.tests != 'none' && inputs.tests != '' }}
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          ds = [d for rt, l in json.load(sys.stdin)["devices"].items() if "iOS" in rt for d in l if d["name"].startswith("iPhone")]
+          pro = [d for d in ds if d["name"].endswith(" Pro")]
+          print((pro or ds)[-1]["udid"])')
+          xcrun simctl list devices | grep "$UDID"
+          ONLY=""
+          if [ "${{ inputs.tests }}" = "unit" ]; then ONLY="-only-testing:PoopMachineTests"; fi
+          set +e
+          xcodebuild test -project PoopMachine.xcodeproj -scheme PoopMachine \
+            -destination "id=$UDID" $ONLY -resultBundlePath TestResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee test.log | grep -E "error:|Test Case .* failed|Executed [0-9]+ test|TEST (SUCCEEDED|FAILED)|Testing failed" | head -400
+          STATUS=${PIPESTATUS[0]}
+          set -e
+          xcrun xcresulttool get test-results summary --path TestResults.xcresult --compact || true
+          exit $STATUS
 
   testflight:
     name: Archive & upload to TestFlight
