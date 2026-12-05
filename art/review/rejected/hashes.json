@@ -43,5 +43,8 @@
  "opposites_bg_v1": "63878c0846c4f00b38ab0e68b835e0e84cdaffbcbf4ffb0fc3189fcf24165de3",
  "sand_bg_v1": "bbc0dc77c0b3a872c41f7a9e1fce9a3d9bad66d89d83a3c4c33d7becffcb6cc7",
  "village_bg_v1": "85404853479f777cc8ed32057ed2accf9dc3442f28dac721cc79ffea141ade8f",
- "words_bg_v1": "e46c5a1caa5f88ef132ae5f821d27da5f97e5afdcd88e2d5d44cb632cf97f315"
+ "words_bg_v1": "e46c5a1caa5f88ef132ae5f821d27da5f97e5afdcd88e2d5d44cb632cf97f315",
+ "obj_goanna_v1": "7aab2191cb3eb1b4e1421c676f75a74b7ad966e435f6d94d3151982c646b5cf1",
+ "obj_lyrebird_v1": "aeb84c33d0f3eb7dca89bd1e63d8ba60f1cee015c6be1c87f99ef9ac1a1ee19c",
+ "obj_magpie_v1": "9f480195b05d13a7058ce959c23c995a798f22988f90ea7851c889bc993ca991"
 }

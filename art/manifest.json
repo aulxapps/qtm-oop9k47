@@ -475,7 +475,9 @@
     "obj_snail",
     "obj_horse",
     "obj_ladybird",
-    "village_bg"
+    "village_bg",
+    "obj_eagle",
+    "obj_worm"
    ]
   },
   "numberIsland": {
@@ -3193,7 +3195,26 @@
     "obj_ladybird",
     "obj_possum",
     "cover_first500Words",
-    "words_bg"
+    "words_bg",
+    "obj_bilby",
+    "obj_budgie",
+    "obj_clownfish",
+    "obj_crocodile",
+    "obj_dingo",
+    "obj_dragonfly",
+    "obj_eagle",
+    "obj_galah",
+    "obj_goldfish",
+    "obj_grasshopper",
+    "obj_hamster",
+    "obj_lizard",
+    "obj_pelican",
+    "obj_quokka",
+    "obj_sloth",
+    "obj_spider",
+    "obj_tortoise",
+    "obj_wallaby",
+    "obj_worm"
    ]
   },
   "livingStorybooks": {

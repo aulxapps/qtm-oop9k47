@@ -56,3 +56,7 @@ The scenery rule: no area darker than lightness about 120, no strong red, the br
 ## Round of 5 Dec 2026, 16:28–16:30
 Road cards, golden yellow-orange shirt (one set transaction): 11 of 12 passed; `road_car` overlap 95% (just under the gate; the teal car body sits close to the mint backdrop), so the WHOLE SET was rolled back and the six earlier pending road candidates stay exactly as pushed. New set originals not kept in the repo (still in the supplied ZIP). Fix: the car in a colour away from mint (lavender, peach or sky blue), then resend all 12.
 Accepted (pending): `next_frog`, `wildlife_frog`, brighter `cover_iceCreamFactory` (batch 46).
+
+## Round of 5 Dec 2026, 16:35: 22 First 500 Words animals, 19 accepted
+Accepted (pending): bilby, budgie, clownfish, crocodile, dingo, dragonfly, eagle, galah, goldfish, grasshopper, hamster, lizard, pelican, quokka, sloth, spider, tortoise, wallaby, worm.
+Rejected (cut-out gate): `obj_goanna` 43% of its box (long thin body and tail: curl the tail round or make the pose more compact); `obj_lyrebird` outline 93% (the fine lacy tail feathers: fewer, broader tail plumes); `obj_magpie` 42% of its box (thin legs and beak with lots of empty space: a rounder, more compact bird, legs shorter).
