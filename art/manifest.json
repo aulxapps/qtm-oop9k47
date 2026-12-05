@@ -3100,7 +3100,8 @@
     "obj_lemon",
     "obj_mango",
     "obj_moon",
-    "obj_nest"
+    "obj_nest",
+    "obj_crown"
    ]
   },
   "livingStorybooks": {
@@ -3846,7 +3847,15 @@
     "obj_carrot",
     "doctor_puppy",
     "doctor_kitten",
-    "doctor_bunny"
+    "doctor_bunny",
+    "doctor_bg",
+    "doctor_heart",
+    "doctor_hug",
+    "doctor_torch",
+    "obj_stethoscope",
+    "obj_thermometer",
+    "obj_bandage",
+    "obj_cotton"
    ]
   },
   "pottyAdventure": {
@@ -5284,7 +5293,8 @@
    "pendingApproval": [
     "obj_ball",
     "obj_star",
-    "obj_hat"
+    "obj_hat",
+    "obj_glasses"
    ]
   },
   "snowWonderland": {
@@ -5931,7 +5941,15 @@
     "obj_scarf",
     "fashion_cat",
     "fashion_puppy",
-    "fashion_bunny"
+    "fashion_bunny",
+    "fashion_bg",
+    "fashion_twirl",
+    "fashion_camera",
+    "fashion_mirror",
+    "obj_glasses",
+    "obj_crown",
+    "obj_cape",
+    "obj_boots"
    ]
   },
   "robotWorkshop": {
@@ -6206,7 +6224,8 @@
    ],
    "pendingApproval": [
     "obj_star",
-    "obj_flag"
+    "obj_flag",
+    "obj_boots"
    ]
   },
   "fantasyCastle": {
@@ -6282,7 +6301,9 @@
     "obj_flower",
     "obj_key",
     "obj_flag",
-    "obj_lantern"
+    "obj_lantern",
+    "obj_crown",
+    "obj_cape"
    ]
   },
   "happyFarm": {

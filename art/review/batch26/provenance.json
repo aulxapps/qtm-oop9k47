@@ -1,0 +1,135 @@
+{
+ "batch": "batch26",
+ "script": "scripts/compose_art_batch26.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "doctor_bg": {
+   "game": "animalDoctor",
+   "source_sha256": "b73886b6f7061634def1ce50857cafe3c3cfd923057cd80603bb99a32d508707",
+   "bundled": "PoopMachine/Art/Scenes/doctor_bg.jpg",
+   "bundled_sha256": "5e0134851611de2bb17fde6e437227f9b27a18f832aa3b9f0dcfb7212351fb1f",
+   "bundled_bytes": 26182,
+   "made_from": "drawn entirely in the script (window, paw-print height chart without numbers, plain floor, plain cupboard strip)"
+  },
+  "fashion_bg": {
+   "game": "animalFashionStudio",
+   "source_sha256": "a8844d4c6bec19bbe45f4d06cd126c1e67fb02b2f44edd8dae50032d30cbf65a",
+   "bundled": "PoopMachine/Art/Scenes/fashion_bg.jpg",
+   "bundled_sha256": "2e4bffc8a77a591ab527fce462e88cdfb72464b502de3174ddd183eb8d5b3033",
+   "bundled_bytes": 30964,
+   "made_from": "drawn entirely in the script (clothes rail with plain hangers, mirror frame, plain floor, plain strip)"
+  },
+  "doctor_heart": {
+   "game": "animalDoctor",
+   "source_sha256": "b509e53fe95c2cf7cdf494c8bbc5deed238a8671da244be16bfa91e33514b471",
+   "bundled": "PoopMachine/Art/Sprites/doctor_heart.png",
+   "bundled_sha256": "b2ca50db53c17fa350add1da9a34a888e08dfec946373b9a95eb68f59f8977f8",
+   "bundled_bytes": 81091,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "doctor_hug": {
+   "game": "animalDoctor",
+   "source_sha256": "94ca8ac73abcddba471c0863da52264b8ddb3432718a6bfba9947a8deace5803",
+   "bundled": "PoopMachine/Art/Sprites/doctor_hug.png",
+   "bundled_sha256": "d42c319d7c9ba7d08b8fd6602a4de04100c513d115e8ad07ca32e6b7112cec0c",
+   "bundled_bytes": 57809,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "doctor_torch": {
+   "game": "animalDoctor",
+   "source_sha256": "98f804d6915eff3fa39f0db4c612627d868df61e5e0b19e6913288692979d528",
+   "bundled": "PoopMachine/Art/Sprites/doctor_torch.png",
+   "bundled_sha256": "f4111236f4ea79defa45e8602388d5618f84734944b7025b1c60f6e9c58aa6f8",
+   "bundled_bytes": 45974,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_stethoscope": {
+   "game": "animalDoctor",
+   "source_sha256": "84babbfc5b474869dfaacd2b0ea4fe8fc4e629779365511b4578f2870ba1d39a",
+   "bundled": "PoopMachine/Art/Objects/obj_stethoscope.png",
+   "bundled_sha256": "bace36a975e2248a4132651dcd38a5f262e89e912613d90ad56fdf92c3246339",
+   "bundled_bytes": 122352,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_thermometer": {
+   "game": "animalDoctor",
+   "source_sha256": "b4ee7e48e25a3ad539970e28368a1340b08493ce072e8d64c2062b48ad843509",
+   "bundled": "PoopMachine/Art/Objects/obj_thermometer.png",
+   "bundled_sha256": "9e132d1879f97e31db764f82a8ca087b9b4bbb425d180a3429814769b54ff79e",
+   "bundled_bytes": 111341,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_bandage": {
+   "game": "animalDoctor",
+   "source_sha256": "93c6995a8cbfa52642cd43eb63a5584a016e8f6b535ba4169a54898fb1b6c75b",
+   "bundled": "PoopMachine/Art/Objects/obj_bandage.png",
+   "bundled_sha256": "906b804cdf72c3ddbf791015c9cb24213a24d076e78cc9613202d61eddeb6ff0",
+   "bundled_bytes": 90287,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_cotton": {
+   "game": "animalDoctor",
+   "source_sha256": "ee7e0ca665e29ed36747a350b0ce5a4d9f58ec31d6a772a3ca0dc45affaf78d3",
+   "bundled": "PoopMachine/Art/Objects/obj_cotton.png",
+   "bundled_sha256": "df0d5ca534290db4669058e67a8f4747db63a57fb3b20b5e13dbd1259f0a2808",
+   "bundled_bytes": 55992,
+   "made_from": "drawn entirely in the script"
+  },
+  "fashion_twirl": {
+   "game": "animalFashionStudio",
+   "source_sha256": "5d6df09046e1ae27f1bffcfd502a64730a8a6723f626d76fb30d52adae7c1080",
+   "bundled": "PoopMachine/Art/Sprites/fashion_twirl.png",
+   "bundled_sha256": "e70d7b0252e8a498a22500a3384d8eef1f48bf03067ff1379718e19fd8bca014",
+   "bundled_bytes": 74684,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "fashion_camera": {
+   "game": "animalFashionStudio",
+   "source_sha256": "8b851405252465b3c02c30860ccc3ad6d74e93032081bdac90529ca83eb6d4d2",
+   "bundled": "PoopMachine/Art/Sprites/fashion_camera.png",
+   "bundled_sha256": "ee12123271575fbefc662904347ad75d541498454b8373d716896066ac14b06f",
+   "bundled_bytes": 127509,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "fashion_mirror": {
+   "game": "animalFashionStudio",
+   "source_sha256": "ce4a71c9966cdb7ab335538852ae5408aa96f96c3b1e2556503181d73ad5c34a",
+   "bundled": "PoopMachine/Art/Sprites/fashion_mirror.png",
+   "bundled_sha256": "f2ff151a228acd3a3db07b158de4293f43e1fba903fc27f2c8c758c69c263c47",
+   "bundled_bytes": 82092,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_glasses": {
+   "game": "animalFashionStudio",
+   "source_sha256": "1a2c6997fd9f186c9c08e7485009dc80b69eba99dffcf41b61a230f1769fd4f2",
+   "bundled": "PoopMachine/Art/Objects/obj_glasses.png",
+   "bundled_sha256": "e0186f6bd0836329fe0b3afdad6c43f5732d10bfae8a2d4af4ff653b94c61aea",
+   "bundled_bytes": 120091,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_crown": {
+   "game": "animalFashionStudio",
+   "source_sha256": "ccc09dd5be607c2780949eb35bb4c45490fe0ed0e8842e884df0419b11d9c5c3",
+   "bundled": "PoopMachine/Art/Objects/obj_crown.png",
+   "bundled_sha256": "20494b0d4d496617eedc5f4d2ad9fad33ede5aae461740618a688f89fbebc7c3",
+   "bundled_bytes": 90558,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_cape": {
+   "game": "animalFashionStudio",
+   "source_sha256": "f604a7c69329c18cc1f27ea36eae430e3de70ca21e8729886d967243e7788c13",
+   "bundled": "PoopMachine/Art/Objects/obj_cape.png",
+   "bundled_sha256": "40aa574774eede159f497eab5f6aac5339b8e6f6437d48e80dad584db99ebd2c",
+   "bundled_bytes": 95266,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_boots": {
+   "game": "animalFashionStudio",
+   "source_sha256": "3639906f73a3e11c4dc0515330d714cccc7a73087f8e34fb3b311667fe5c129e",
+   "bundled": "PoopMachine/Art/Objects/obj_boots.png",
+   "bundled_sha256": "adc1584295a7339f9c2c1085d8b37154e447576920b2420075afd2d7889d75fc",
+   "bundled_bytes": 35566,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

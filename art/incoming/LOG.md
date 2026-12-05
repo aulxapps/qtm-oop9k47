@@ -1423,3 +1423,66 @@
 
 **obj_noodles.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 455,813 bytes, sha256 `6ac11fc7493f19275746fc22cde12371cfc2a97abf7eb1b6503a2ac1c1eff75b`
 - ✅ `obj_noodles` → Art/Objects/obj_noodles.png 799×675 RGBA (subject fills 74% of its box)
+
+**doctor_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 33,354 bytes, sha256 `b73886b6f7061634def1ce50857cafe3c3cfd923057cd80603bb99a32d508707`
+- ✅ `doctor_bg` → Art/Scenes/doctor_bg.jpg 1024×1536
+
+**doctor_heart.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,270 bytes, sha256 `b509e53fe95c2cf7cdf494c8bbc5deed238a8671da244be16bfa91e33514b471`
+- ✅ `doctor_heart` → Art/Sprites/doctor_heart.png 771×698 RGBA (subject fills 59% of its box)
+
+**doctor_hug.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 58,109 bytes, sha256 `94ca8ac73abcddba471c0863da52264b8ddb3432718a6bfba9947a8deace5803`
+- ✅ `doctor_hug` → Art/Sprites/doctor_hug.png 731×352 RGBA (subject fills 80% of its box)
+
+**doctor_torch.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 43,465 bytes, sha256 `98f804d6915eff3fa39f0db4c612627d868df61e5e0b19e6913288692979d528`
+- ✅ `doctor_torch` → Art/Sprites/doctor_torch.png 751×434 RGBA (subject fills 52% of its box)
+
+**fashion_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 43,110 bytes, sha256 `205a86da86c77c02f058aec9b26a28dcc8de72dbe289c073e120d1a8372810d5`
+- ✅ `fashion_bg` → Art/Scenes/fashion_bg.jpg 1024×1536
+
+**fashion_camera.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 98,909 bytes, sha256 `8b851405252465b3c02c30860ccc3ad6d74e93032081bdac90529ca83eb6d4d2`
+- ✅ `fashion_camera` → Art/Sprites/fashion_camera.png 785×731 RGBA (subject fills 72% of its box)
+
+**fashion_mirror.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 79,583 bytes, sha256 `ce4a71c9966cdb7ab335538852ae5408aa96f96c3b1e2556503181d73ad5c34a`
+- ✅ `fashion_mirror` → Art/Sprites/fashion_mirror.png 551×841 RGBA (subject fills 69% of its box)
+
+**fashion_twirl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 69,974 bytes, sha256 `b0a0ce76bbf7d85ac326f64c63fa1390d6eaca6c850575faba96d93fc3861d22`
+- ✅ `fashion_twirl` → Art/Sprites/fashion_twirl.png 809×627 RGBA (subject fills 36% of its box)
+
+**obj_bandage.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 85,772 bytes, sha256 `93c6995a8cbfa52642cd43eb63a5584a016e8f6b535ba4169a54898fb1b6c75b`
+- ✅ `obj_bandage` → Art/Objects/obj_bandage.png 801×466 RGBA (subject fills 54% of its box)
+
+**obj_boots.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 33,773 bytes, sha256 `3639906f73a3e11c4dc0515330d714cccc7a73087f8e34fb3b311667fe5c129e`
+- ✅ `obj_boots` → Art/Objects/obj_boots.png 676×731 RGBA (subject fills 72% of its box)
+
+**obj_cape.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,150 bytes, sha256 `f604a7c69329c18cc1f27ea36eae430e3de70ca21e8729886d967243e7788c13`
+- ✅ `obj_cape` → Art/Objects/obj_cape.png 815×751 RGBA (subject fills 63% of its box)
+
+**obj_cotton.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,092 bytes, sha256 `ee7e0ca665e29ed36747a350b0ce5a4d9f58ec31d6a772a3ca0dc45affaf78d3`
+- ✅ `obj_cotton` → Art/Objects/obj_cotton.png 671×600 RGBA (subject fills 72% of its box)
+
+**obj_crown.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 84,297 bytes, sha256 `ccc09dd5be607c2780949eb35bb4c45490fe0ed0e8842e884df0419b11d9c5c3`
+- ✅ `obj_crown` → Art/Objects/obj_crown.png 815×581 RGBA (subject fills 58% of its box)
+
+**obj_glasses.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 69,606 bytes, sha256 `1a2c6997fd9f186c9c08e7485009dc80b69eba99dffcf41b61a230f1769fd4f2`
+- ✅ `obj_glasses` → Art/Objects/obj_glasses.png 900×346 RGBA (subject fills 60% of its box)
+
+**obj_stethoscope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 77,568 bytes, sha256 `6ebf424ee2cd1479a30cfe521cbfbebdfc274bf7d679de1bc2e5b320e46015f0`
+- ✅ `obj_stethoscope` → Art/Objects/obj_stethoscope.png 667×859 RGBA (subject fills 23% of its box)
+
+**obj_thermometer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 104,682 bytes, sha256 `b4ee7e48e25a3ad539970e28368a1340b08493ce072e8d64c2062b48ad843509`
+- ✅ `obj_thermometer` → Art/Objects/obj_thermometer.png 552×767 RGBA (subject fills 38% of its box)
+
+**fashion_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 42,353 bytes, sha256 `a8844d4c6bec19bbe45f4d06cd126c1e67fb02b2f44edd8dae50032d30cbf65a`
+- ✅ `fashion_bg` → Art/Scenes/fashion_bg.jpg 1024×1536
+
+**obj_stethoscope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,812 bytes, sha256 `2a9926142bdb6235364e52e6b93d5697471e7d6017d57d066daae033d0b6d3e2`
+- ✅ `obj_stethoscope` → Art/Objects/obj_stethoscope.png 583×887 RGBA (subject fills 40% of its box)
+
+**fashion_twirl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 67,211 bytes, sha256 `5d6df09046e1ae27f1bffcfd502a64730a8a6723f626d76fb30d52adae7c1080`
+- ✅ `fashion_twirl` → Art/Sprites/fashion_twirl.png 821×639 RGBA (subject fills 45% of its box)
+
+**obj_stethoscope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,742 bytes, sha256 `4170d36d1c770bdc68da6cce00f270895df67277e2f714e6a1692263baa9b323`
+- ✅ `obj_stethoscope` → Art/Objects/obj_stethoscope.png 583×887 RGBA (subject fills 40% of its box)
+
+**obj_stethoscope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,984 bytes, sha256 `84babbfc5b474869dfaacd2b0ea4fe8fc4e629779365511b4578f2870ba1d39a`
+- ✅ `obj_stethoscope` → Art/Objects/obj_stethoscope.png 618×900 RGBA (subject fills 46% of its box)
