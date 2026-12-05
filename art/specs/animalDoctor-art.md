@@ -1,6 +1,6 @@
 # Art for Little Animal Doctor (`animalDoctor`)
 
-Status: gameplay built, developer-only. 13 of 14 files present as candidates awaiting owner approval (batch 26, supplied pets, shared objects); the cover (with a puppy) is reserved for supplied art.  Stand-ins are shown under the developer switch only. Style, palette and the mint cut-out
+Status: gameplay built, developer-only. Every file present as a candidate awaiting owner approval (batch 26, supplied pets, the corrected supplied cover in batch 31, shared objects).  Stand-ins are shown under the developer switch only. Style, palette and the mint cut-out
 rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 
 | File | Size | What it is |

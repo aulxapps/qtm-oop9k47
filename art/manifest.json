@@ -3872,7 +3872,8 @@
     "obj_stethoscope",
     "obj_thermometer",
     "obj_bandage",
-    "obj_cotton"
+    "obj_cotton",
+    "cover_animalDoctor"
    ]
   },
   "pottyAdventure": {

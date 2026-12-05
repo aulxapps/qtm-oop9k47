@@ -1,0 +1,15 @@
+{
+ "batch": "batch31",
+ "script": "scripts/compose_art_batch31.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_animalDoctor": {
+   "game": "animalDoctor",
+   "source_sha256": "764ea97422af20ce2e05a8949f56fdb882fa644573be88b30aa15c4f7a3c4f34",
+   "bundled": "PoopMachine/Art/Covers/cover_animalDoctor.jpg",
+   "bundled_sha256": "d4324bb6b34cd1d33eb31087c8e8f61d72310a2bd015824604bd18df0ec84a43",
+   "bundled_bytes": 109968,
+   "made_from": "supplied original (sha256 84faf4a9e967f657cf62c90c3a5013abc1b2cdcba8adba800b49e38498310311), resized 1254\u21921024 with Lanczos, nothing redrawn"
+  }
+ }
+}

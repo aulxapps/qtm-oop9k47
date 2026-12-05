@@ -1588,3 +1588,6 @@
 
 **cover_ultimatePoopMachine.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 215,700 bytes, sha256 `b0cc2beec37bc84742d41e9e264851079d53d5e8e39c64a37bb993478144e231`
 - ✅ `cover_ultimatePoopMachine` → Art/Covers/cover_ultimatePoopMachine.jpg 1024×1024
+
+**cover_animalDoctor.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 1,037,099 bytes, sha256 `764ea97422af20ce2e05a8949f56fdb882fa644573be88b30aa15c4f7a3c4f34`
+- ✅ `cover_animalDoctor` → Art/Covers/cover_animalDoctor.jpg 1024×1024

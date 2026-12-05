@@ -18,3 +18,20 @@ Crop assessment of the two world scenes (measured, nothing changed):
 - As a wide variant (2732×1536) nothing is cut, but it needs 1.6× enlargement.
 - Recommendation: keep these as the look-and-feel reference; supply the doorway and library layers at their native
   sizes, with the side detail moved inwards so it survives the portrait shape.
+| `source/oopsy_logo.png` | 5 Dec 2026, from the art contributor | 1600×560 RGBA | `f6d8d883447363159182a5e191b9bfa9c24c662c6a530bcfebb8ec41e979b89e` | **Pending owner approval.** Not bundled yet. |
+| `source/oopsy_home_bg.png` | 5 Dec 2026, from the art contributor (upscaled from a 1254 px original) | 2732×2732 RGB | `72eb992f72f02d503b73cc8dc875e7586a44e74b103a416a7eae106bf5a3b037` | **Pending owner approval.** Not bundled yet. |
+
+Validation of the logo and home background (measured, nothing changed):
+- `oopsy_logo`: exact 1600×560 (aspect 2.86, as specified); real transparency (34 % fully clear, 0.9 % soft edge
+  pixels, every border row and column fully clear); subject box x 80-1523, y 14-550, so the letters come within 14 px
+  of the top and 10 px of the bottom: fine for the title band (it is fitted, never cropped). It reads "OOPSY" with the
+  tagline "Oops! I’m Learning!"; the full name "Oopsy’s Fun & Learning World" is not in the artwork, so VoiceOver keeps
+  saying the full name and tagline (already wired). Deep decides whether the short wordmark is the logo.
+- `oopsy_home_bg`: exact 2732×2732 RGB; centre is calm (lightness spread 20 over the middle 60 %, 17 over the middle
+  40 %), busy detail (tree house, rainbow, flowers) sits at the sides as asked. On a phone in portrait the view keeps
+  the middle 46 % of the width (x 737-1995), so the tree house is cropped away there and shows on iPad and landscape.
+  It was upscaled about 2.2× from 1254 px, so fine detail is soft (mean edge strength 2.5); acceptable for a
+  background, a native-resolution render would be sharper. The horizon sits at about 66 % of the height; the doors
+  stand on the grass below it.
+- Bundling plan: once Deep approves the preview art, both files are bundled under the exact names `oopsy_logo` and
+  `oopsy_home_bg`; the Oopsy home already loads them by those names (developer-only), and nothing else changes.
