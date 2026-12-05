@@ -3474,7 +3474,8 @@
     "obj_radio",
     "obj_table",
     "obj_television",
-    "obj_window"
+    "obj_window",
+    "obj_sprinkles"
    ]
   },
   "livingStorybooks": {
@@ -5292,7 +5293,19 @@
     "cover_littleBakery",
     "bakery_bg",
     "obj_butter",
-    "obj_cherry"
+    "obj_cherry",
+    "bakery_bowl",
+    "bakery_bowl_batter",
+    "bakery_oven",
+    "bakery_spoon",
+    "bakery_treat_biscuit",
+    "bakery_treat_bread",
+    "bakery_treat_cake",
+    "bakery_treat_cupcake",
+    "obj_flour",
+    "obj_icing",
+    "obj_sugar",
+    "obj_sprinkles"
    ]
   },
   "myLittleDragon": {
@@ -5599,7 +5612,8 @@
     "cover_iceCreamFactory",
     "icecream_bg",
     "obj_blueberry",
-    "obj_cherry"
+    "obj_cherry",
+    "obj_sprinkles"
    ]
   },
   "animalSpa": {

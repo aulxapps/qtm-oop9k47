@@ -1,0 +1,103 @@
+{
+ "batch": "batch50",
+ "script": "scripts/compose_art_batch50.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "bakery_bowl": {
+   "game": "littleBakery",
+   "source_sha256": "f0865306046dc0befd711b0c7c7d59cc00f5e1092e83b3898872651614bf8fea",
+   "bundled": "PoopMachine/Art/Sprites/bakery_bowl.png",
+   "bundled_sha256": "0f753b1f521890742e21d544c599eb7ce02b23f9ba521e7c7c47a68ac44549ba",
+   "bundled_bytes": 36176,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_bowl_batter": {
+   "game": "littleBakery",
+   "source_sha256": "c88d57ee990f52061e6cc43744dc820368b97c59149557441d3091cf5b9a1472",
+   "bundled": "PoopMachine/Art/Sprites/bakery_bowl_batter.png",
+   "bundled_sha256": "cc3534d330603f16bde7e0f370114e5c9b322c58995db8161100e858f6725c8f",
+   "bundled_bytes": 59607,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_oven": {
+   "game": "littleBakery",
+   "source_sha256": "641ac591e1ab504295694f471a7b67d27a9279f3211362f7f6c41f393caea6a8",
+   "bundled": "PoopMachine/Art/Sprites/bakery_oven.png",
+   "bundled_sha256": "d0b20ef099ca402b0a0913444945f2043b78c14e152299c9e927c33f72dcc408",
+   "bundled_bytes": 51842,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_spoon": {
+   "game": "littleBakery",
+   "source_sha256": "a96502e5f8c91c5c4b961430cba027cc2c907a93c88709a71d6fd1629933c4f4",
+   "bundled": "PoopMachine/Art/Sprites/bakery_spoon.png",
+   "bundled_sha256": "0f9b1e822daeea325b38ceed8150b3f348f210e76b828059314669a855d069f5",
+   "bundled_bytes": 49824,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_treat_biscuit": {
+   "game": "littleBakery",
+   "source_sha256": "4d19bd4060787298a35f48a37f5d655b1a7644d9a86967c07dbeb028f32b8e82",
+   "bundled": "PoopMachine/Art/Sprites/bakery_treat_biscuit.png",
+   "bundled_sha256": "3a2f5fa8650c0b6a2e37d4afeb979d9853ca511132e024a62b27490e1bef28b2",
+   "bundled_bytes": 66428,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_treat_bread": {
+   "game": "littleBakery",
+   "source_sha256": "503972cc5310ac3b6bdd243f642724bd96c1f423a9a80aeddc2d65d51c97a4b6",
+   "bundled": "PoopMachine/Art/Sprites/bakery_treat_bread.png",
+   "bundled_sha256": "19bae23d717ec1595a5020ee4c1b3584838b84d25948afcc0cf103e8f13f43c6",
+   "bundled_bytes": 54255,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_treat_cake": {
+   "game": "littleBakery",
+   "source_sha256": "b88af3816b573ed06efbf5607bc8ae3f715c229b024be4c3a7a9345993c2cadc",
+   "bundled": "PoopMachine/Art/Sprites/bakery_treat_cake.png",
+   "bundled_sha256": "461dd880b5dc374f3e7496292e5c4ce2bec1032e75e342a8a5afa23de7cbdae1",
+   "bundled_bytes": 56120,
+   "made_from": "drawn entirely in the script"
+  },
+  "bakery_treat_cupcake": {
+   "game": "littleBakery",
+   "source_sha256": "ff7ee167aeebb5ac1c43a9a8e2ea1c402ea7d3217e87c015e220f9efd64f353f",
+   "bundled": "PoopMachine/Art/Sprites/bakery_treat_cupcake.png",
+   "bundled_sha256": "5208a73c455a1c545f290c7560cb088e0720418a03fc86de5408b5b3deac683e",
+   "bundled_bytes": 34731,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_flour": {
+   "game": "littleBakery",
+   "source_sha256": "d473b1b77e81ab459f617386ab5d5dd91b0f22f17154e85a5f0bcab47efeb777",
+   "bundled": "PoopMachine/Art/Objects/obj_flour.png",
+   "bundled_sha256": "ae51446dddb7ffa40fb8d204dfbaa8d6c1629802e8a3a5eff93f2f553f0413e4",
+   "bundled_bytes": 40323,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_icing": {
+   "game": "littleBakery",
+   "source_sha256": "586328bafd527e599982e83826ef065d2e2e2435ecbd51b59a88f73eecf1b3b9",
+   "bundled": "PoopMachine/Art/Objects/obj_icing.png",
+   "bundled_sha256": "9c9820742db0e4bbd0656da971653273772a1ccae004a0874b9431496ea71efd",
+   "bundled_bytes": 70267,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_sugar": {
+   "game": "littleBakery",
+   "source_sha256": "ed801c68f42834c6b952ba1a8578096d85141430cb65ea4db20e459f78da938a",
+   "bundled": "PoopMachine/Art/Objects/obj_sugar.png",
+   "bundled_sha256": "bffd55d1bb6abbb2471193d4a5ede4f2e6e86d1b81780c3a2a57bfefd713324b",
+   "bundled_bytes": 50011,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_sprinkles": {
+   "game": "littleBakery",
+   "source_sha256": "ea275d47f5fa5f978d073e781539d4598fd353b33efbab9be9636157ccf58257",
+   "bundled": "PoopMachine/Art/Objects/obj_sprinkles.png",
+   "bundled_sha256": "4f8890d3e223a1b43f0ba7b7d85a3fcfd9ac4e29ac74f6895a9b773bc3b23106",
+   "bundled_bytes": 66812,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

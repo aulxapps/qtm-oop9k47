@@ -2944,3 +2944,39 @@
 
 **obj_window.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,911 bytes, sha256 `98a8caefb9797b75bbeb27c8c6be35eef4097250c6299afe9af23c0ed839ccac`
 - ✅ `obj_window` → Art/Objects/obj_window.png 720×720 RGBA (subject fills 96% of its box)
+
+**bakery_bowl.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 37,552 bytes, sha256 `f0865306046dc0befd711b0c7c7d59cc00f5e1092e83b3898872651614bf8fea`
+- ✅ `bakery_bowl` → Art/Sprites/bakery_bowl.png 735×361 RGBA (subject fills 73% of its box)
+
+**bakery_bowl_batter.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 61,018 bytes, sha256 `c88d57ee990f52061e6cc43744dc820368b97c59149557441d3091cf5b9a1472`
+- ✅ `bakery_bowl_batter` → Art/Sprites/bakery_bowl_batter.png 735×471 RGBA (subject fills 70% of its box)
+
+**bakery_oven.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 50,468 bytes, sha256 `641ac591e1ab504295694f471a7b67d27a9279f3211362f7f6c41f393caea6a8`
+- ✅ `bakery_oven` → Art/Sprites/bakery_oven.png 735×691 RGBA (subject fills 96% of its box)
+
+**bakery_spoon.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 46,225 bytes, sha256 `a96502e5f8c91c5c4b961430cba027cc2c907a93c88709a71d6fd1629933c4f4`
+- ✅ `bakery_spoon` → Art/Sprites/bakery_spoon.png 713×694 RGBA (subject fills 26% of its box)
+
+**bakery_treat_biscuit.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,633 bytes, sha256 `4d19bd4060787298a35f48a37f5d655b1a7644d9a86967c07dbeb028f32b8e82`
+- ✅ `bakery_treat_biscuit` → Art/Sprites/bakery_treat_biscuit.png 771×471 RGBA (subject fills 64% of its box)
+
+**bakery_treat_bread.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 53,540 bytes, sha256 `503972cc5310ac3b6bdd243f642724bd96c1f423a9a80aeddc2d65d51c97a4b6`
+- ✅ `bakery_treat_bread` → Art/Sprites/bakery_treat_bread.png 801×461 RGBA (subject fills 67% of its box)
+
+**bakery_treat_cake.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 57,128 bytes, sha256 `b88af3816b573ed06efbf5607bc8ae3f715c229b024be4c3a7a9345993c2cadc`
+- ✅ `bakery_treat_cake` → Art/Sprites/bakery_treat_cake.png 771×621 RGBA (subject fills 60% of its box)
+
+**bakery_treat_cupcake.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 34,137 bytes, sha256 `ff7ee167aeebb5ac1c43a9a8e2ea1c402ea7d3217e87c015e220f9efd64f353f`
+- ✅ `bakery_treat_cupcake` → Art/Sprites/bakery_treat_cupcake.png 795×356 RGBA (subject fills 81% of its box)
+
+**obj_flour.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 42,986 bytes, sha256 `d473b1b77e81ab459f617386ab5d5dd91b0f22f17154e85a5f0bcab47efeb777`
+- ✅ `obj_flour` → Art/Objects/obj_flour.png 475×686 RGBA (subject fills 95% of its box)
+
+**obj_icing.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 71,841 bytes, sha256 `586328bafd527e599982e83826ef065d2e2e2435ecbd51b59a88f73eecf1b3b9`
+- ✅ `obj_icing` → Art/Objects/obj_icing.png 731×381 RGBA (subject fills 78% of its box)
+
+**obj_sprinkles.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 65,520 bytes, sha256 `ea275d47f5fa5f978d073e781539d4598fd353b33efbab9be9636157ccf58257`
+- ✅ `obj_sprinkles` → Art/Objects/obj_sprinkles.png 671×471 RGBA (subject fills 69% of its box)
+
+**obj_sugar.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,634 bytes, sha256 `ed801c68f42834c6b952ba1a8578096d85141430cb65ea4db20e459f78da938a`
+- ✅ `obj_sugar` → Art/Objects/obj_sugar.png 655×651 RGBA (subject fills 48% of its box)

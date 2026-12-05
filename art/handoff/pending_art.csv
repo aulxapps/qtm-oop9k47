@@ -11,14 +11,6 @@ missing,obj_toes.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_tongue.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,obj_tummy.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 missing,opposites_fast.png,1024×1024 on mint,yes,sprite,oppositesAdventure,Art/Sprites,A rabbit running with speed lines.,oppositesAdventure-art.md
-missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
-missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
-missing,bakery_oven.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Friendly toy oven, front view, big rounded glass door glowing warm amber, small cream knobs.",littleBakery-art.md
-missing,bakery_spoon.png,512×512 on mint,no,sprite,littleBakery,Art/Sprites,"Wooden spoon, diagonal (handle to the top right). It follows the child's finger while stirring.",littleBakery-art.md
-missing,bakery_treat_biscuit.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,A plate of plain round biscuits.,littleBakery-art.md
-missing,bakery_treat_bread.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,One golden loaf on a board.,littleBakery-art.md
-missing,bakery_treat_cake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"One round plain sponge cake on a stand, flat top.",littleBakery-art.md
-missing,bakery_treat_cupcake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"Three plain cupcakes on a small tray, **un-iced and plain on top** (toppings are added in the game).",littleBakery-art.md
 missing,construction_bridge.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
 missing,construction_brush.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
 missing,construction_crane.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
@@ -57,7 +49,6 @@ missing,obj_dress.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fan.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fence.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fish_tank.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_flour.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Paper flour bag with a wheat picture (no words).,littleBakery-art.md
 missing,obj_fork.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_fridge.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gate.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -69,7 +60,6 @@ missing,obj_heartmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,
 missing,obj_heater.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_hose.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_hutch.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_icing.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,"One soft swirl of pink icing (a single dollop, seen from the front).",littleBakery-art.md
 missing,obj_jacket.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_jug.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_jumper.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -115,12 +105,10 @@ missing,obj_skipping_rope.png,1024×1024 on mint,no,sprite,first500Words,Art/Obj
 missing,obj_skirt.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_socks.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_spanner.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_sprinkles.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 missing,obj_stairs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_starmould.png,1024×1024 on mint,no,sprite,kineticSand,Art/Objects,"Sand toys: star mould, shell mould, heart mould, small rake, small roller.",kineticSand-art.md
 missing,obj_stick.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_streamer.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_sugar.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Sugar bowl with a scoop.,littleBakery-art.md
 missing,obj_swing.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tap.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_tea_towel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -424,6 +412,14 @@ candidate,airport_landing.png,512×512 on mint,no,sprite,miniatureAirport,Art/Sp
 candidate,airport_runway.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Sprites,"A runway with a small aeroplane just above it, wheels down.",miniatureAirport-art.md
 candidate,airport_wave.png,512×512 on mint,no,sprite,miniatureAirport,Art/Sprites,Button picture: a waving hand.,miniatureAirport-art.md
 candidate,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
+candidate,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
+candidate,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
+candidate,bakery_oven.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Friendly toy oven, front view, big rounded glass door glowing warm amber, small cream knobs.",littleBakery-art.md
+candidate,bakery_spoon.png,512×512 on mint,no,sprite,littleBakery,Art/Sprites,"Wooden spoon, diagonal (handle to the top right). It follows the child's finger while stirring.",littleBakery-art.md
+candidate,bakery_treat_biscuit.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,A plate of plain round biscuits.,littleBakery-art.md
+candidate,bakery_treat_bread.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,One golden loaf on a board.,littleBakery-art.md
+candidate,bakery_treat_cake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"One round plain sponge cake on a stand, flat top.",littleBakery-art.md
+candidate,bakery_treat_cupcake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"Three plain cupcakes on a small tray, **un-iced and plain on top** (toppings are added in the game).",littleBakery-art.md
 candidate,beach_bay.png,1024×1024 on mint,no,sprite,magicalBeach,Art/Sprites,"A shallow sparkling bay with a ring of rocks, **nothing floating**.",magicalBeach-art.md
 candidate,beach_bg.png,1024×1536 RGB,no,background,magicalBeach,Art/Scenes (jpg),"A sunny beach: pale sky, a calm turquoise sea line and one striped umbrella in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",magicalBeach-art.md
 candidate,beach_castle.png,1024×1024 on mint,no,sprite,magicalBeach,Art/Sprites,"A sandcastle with three round towers, plain (no flag, no shells).",magicalBeach-art.md
@@ -649,6 +645,7 @@ candidate,obj_firefighter.png,1024×1024 on mint,no,sprite,first500Words,Art/Obj
 candidate,obj_flag.png,1024×1024 on mint,no,sprite,constructionParadise snowWonderland magicalBeach spaceStation fantasyCastle,Art/Objects,"Things to carry: one brick, one wooden plank, a window frame, a roof piece, a door, a building block, a flag on a stick, a coil of rope. One subject each, about 80% of the frame.",constructionParadise-art.md
 candidate,obj_flask.png,1024×1024 on mint,no,sprite,colourLab,Art/Objects,One toy each.,colourLab-art.md
 candidate,obj_floatring.png,1024×1024 on mint,no,sprite,musicalWaterPark,Art/Objects,"Water toys: rubber duck, toy boat, ball (all shared), a float ring.",musicalWaterPark-art.md
+candidate,obj_flour.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Paper flour bag with a wheat picture (no words).,littleBakery-art.md
 candidate,obj_flower.png,1024×1024 on mint,no,sprite,alphabetVillage writingGarden first500Words fantasyCastle,Art/Objects,"Castle things: a golden key, a flag, a lantern, a crown, a cape, a flower. Several are shared with other games.",fantasyCastle-art.md
 candidate,obj_flowerpot.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_flute.png,1024×1024 on mint,no,sprite,first500Words animalOrchestra,Art/Objects,"Instruments: toy drum with sticks, toy trumpet, small guitar, small violin with bow, a flute or recorder.",animalOrchestra-art.md
@@ -694,6 +691,7 @@ candidate,obj_hose_nozzle.png,1024×1024 on mint,no,sprite,carWash,Art/Objects,,
 candidate,obj_hospital.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_house.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_ice_cream.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_icing.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,"One soft swirl of pink icing (a single dollop, seen from the front).",littleBakery-art.md
 candidate,obj_iguana.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_insect.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Objects,,
 candidate,obj_jar.png,1024×1024 on mint,no,sprite,recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
@@ -845,6 +843,7 @@ candidate,obj_spiral.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 candidate,obj_sponge.png,1024×1024 on mint,no,sprite,carWash first500Words animalSpa,Art/Objects,"Spa things: a folded towel, a soft pet brush, a ribbon bow, a bar of soap with bubbles, a bath sponge.",animalSpa-art.md
 candidate,obj_spoon.png,1024×1024 on mint,no,sprite,first500Words oceanLab interactiveDollhouse,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_spring.png,1024×1024 on mint,no,sprite,robotWorkshop,Art/Objects,"Spare parts: a battery (no words), a small oil can, a wheel, a light bulb, a spring. `obj_wheel` is shared with Interactive Toy Workshop.",robotWorkshop-art.md
+candidate,obj_sprinkles.png,1024×1024 on mint,no,sprite,first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 candidate,obj_square.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_squid.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_star.png,1024×1024 on mint,no,sprite,first500Words bubbleUniverse squishyMonsterLand surpriseEggKingdom magicalBeach spaceStation,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
@@ -854,6 +853,7 @@ candidate,obj_stingray.png,1024×1024 on mint,no,sprite,first500Words,Art/Object
 candidate,obj_stool.png,1024×1024 on mint,no,sprite,pottyAdventure,Art/Objects,"Bathroom things: a roll of toilet paper, a bar of soap, a hand towel, a small step stool. `obj_soap` and `obj_towel` are shared with other games.",pottyAdventure-art.md
 candidate,obj_storm.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 candidate,obj_strawberry.png,1024×1024 on mint,no,sprite,alphabetVillage numberIsland first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
+candidate,obj_sugar.png,1024×1024 on mint,no,sprite,littleBakery,Art/Objects,Sugar bowl with a scoop.,littleBakery-art.md
 candidate,obj_suitcase.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_sun.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_sunflower.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,

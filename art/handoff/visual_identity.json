@@ -1460,6 +1460,7 @@
     "obj_jelly",
     "obj_lamington",
     "obj_fairy_bread",
+    "obj_sprinkles",
     "obj_ribbon",
     "obj_wand",
     "obj_crown",
@@ -1571,7 +1572,6 @@
     "obj_present",
     "obj_party_hat",
     "obj_streamer",
-    "obj_sprinkles",
     "obj_card",
     "obj_bunting",
     "obj_confetti",
@@ -1749,7 +1749,8 @@
     "obj_strawberry",
     "obj_blueberry",
     "obj_banana",
-    "obj_cherry"
+    "obj_cherry",
+    "obj_sprinkles"
    ],
    "missing": [
     "icecream_sundae",
@@ -1760,7 +1761,6 @@
     "icecream_freezer",
     "icecream_bell",
     "obj_vanilla",
-    "obj_sprinkles",
     "obj_wafer"
    ]
   },
@@ -1927,14 +1927,6 @@
    "shown": [
     "cover_littleBakery",
     "bakery_bg",
-    "obj_egg",
-    "obj_milk",
-    "obj_butter",
-    "obj_honey",
-    "obj_strawberry",
-    "obj_cherry"
-   ],
-   "missing": [
     "bakery_bowl",
     "bakery_bowl_batter",
     "bakery_oven",
@@ -1944,10 +1936,17 @@
     "bakery_treat_cake",
     "bakery_treat_bread",
     "obj_flour",
+    "obj_egg",
+    "obj_milk",
+    "obj_butter",
     "obj_sugar",
+    "obj_honey",
     "obj_icing",
-    "obj_sprinkles"
-   ]
+    "obj_sprinkles",
+    "obj_strawberry",
+    "obj_cherry"
+   ],
+   "missing": []
   },
   "littleSupermarket": {
    "cover": "cover_littleSupermarket",
