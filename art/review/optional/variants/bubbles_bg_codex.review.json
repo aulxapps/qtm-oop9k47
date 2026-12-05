@@ -1,0 +1,19 @@
+{
+  "file": "bubbles_bg.png",
+  "sha256": "09ca44077150fc8cd913f4092eca8919cd4f63fa2725601b5accb3c3aea5a3ad",
+  "bytes": 1556199,
+  "errors": [],
+  "advisories": [],
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "estimate": {
+    "mean_luma": 230.81,
+    "center_std_max": 1.97
+  },
+  "near_black_fraction": 0.0,
+  "strong_red_fraction": 6.357828776041666e-07,
+  "review_only": true
+}

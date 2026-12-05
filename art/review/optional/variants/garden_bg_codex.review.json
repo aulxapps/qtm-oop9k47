@@ -1,0 +1,19 @@
+{
+  "file": "garden_bg.png",
+  "sha256": "a1606a6e760754341bf9ae817737b4eda864a4e4a856a8d6427c86033361676e",
+  "bytes": 1772426,
+  "errors": [],
+  "advisories": [],
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "estimate": {
+    "mean_luma": 225.99,
+    "center_std_max": 2.12
+  },
+  "near_black_fraction": 1.6530354817708332e-05,
+  "strong_red_fraction": 1.0808308919270834e-05,
+  "review_only": true
+}

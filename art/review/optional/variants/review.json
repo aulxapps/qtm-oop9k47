@@ -1,0 +1,232 @@
+[
+ {
+  "alternative": "poopmachine_bg",
+  "game": "ultimatePoopMachine",
+  "kind": "scene",
+  "current": "machine_bg",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "ebfc50afdecec7e86129f6d2f7774fafe92c96fa9ccc3e23e8c08cf041fef408",
+  "gates": "pass",
+  "before": {
+   "game": "wonderMachine",
+   "mean_colour_distance": 0.0,
+   "shared_colours": 4,
+   "structure_distance": 0,
+   "flagged": 2
+  },
+  "after": {
+   "game": "first500Words",
+   "mean_colour_distance": 3.2,
+   "shared_colours": 2,
+   "structure_distance": 24,
+   "flagged": 2
+  }
+ },
+ {
+  "alternative": "railway_bg_v2",
+  "game": "patternRailway",
+  "kind": "scene",
+  "current": "railway_bg",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "64f2ac84bb8043e77d63f03e10c680a9db8419e12e66be4eae804fbcd5a30aaf",
+  "gates": "pass",
+  "before": {
+   "game": "phonicsExpress",
+   "mean_colour_distance": 2.1,
+   "shared_colours": 4,
+   "structure_distance": 29,
+   "flagged": 4
+  },
+  "after": {
+   "game": "littleBakery",
+   "mean_colour_distance": 7.1,
+   "shared_colours": 2,
+   "structure_distance": 47,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "phonics_bg_v2",
+  "game": "phonicsExpress",
+  "kind": "scene",
+  "current": "phonics_bg",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "4ae9ef41f0bde5ae98b581c629d7c1c06bc13b2a80c551e4aa0877a6ad1f5a7c",
+  "gates": "pass",
+  "before": {
+   "game": "trainJourney",
+   "mean_colour_distance": 2.0,
+   "shared_colours": 3,
+   "structure_distance": 36,
+   "flagged": 4
+  },
+  "after": {
+   "game": "robotWorkshop",
+   "mean_colour_distance": 8.4,
+   "shared_colours": 2,
+   "structure_distance": 51,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "train_bg_v2",
+  "game": "trainJourney",
+  "kind": "scene",
+  "current": "train_bg",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "057dfc3bc782991a9b522f4df77a3c1ea6d2a8d3906a7ea2db65a16ee9dc27a0",
+  "gates": "pass",
+  "before": {
+   "game": "phonicsExpress",
+   "mean_colour_distance": 2.0,
+   "shared_colours": 3,
+   "structure_distance": 36,
+   "flagged": 2
+  },
+  "after": {
+   "game": "littleBakery",
+   "mean_colour_distance": 18.8,
+   "shared_colours": 1,
+   "structure_distance": 28,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "cover_patternRailway_v2",
+  "game": "patternRailway",
+  "kind": "cover",
+  "current": "cover_patternRailway",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "36eea0cf0af9e2d9acb1ab0fbff10150c5c3194c5fbb64ed231a5c72eb9dedb9",
+  "gates": "pass",
+  "before": {
+   "game": "phonicsExpress",
+   "mean_colour_distance": 3.2,
+   "shared_colours": 3,
+   "structure_distance": 59,
+   "flagged": 3
+  },
+  "after": {
+   "game": "animalOrchestra",
+   "mean_colour_distance": 17.5,
+   "shared_colours": 2,
+   "structure_distance": 108,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "cover_phonicsExpress_v2",
+  "game": "phonicsExpress",
+  "kind": "cover",
+  "current": "cover_phonicsExpress",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "078edb4298340639ebe0019b38ee125d519992a9b7798553eafc14e31d9538b1",
+  "gates": "pass",
+  "before": {
+   "game": "weatherScientist",
+   "mean_colour_distance": 2.8,
+   "shared_colours": 2,
+   "structure_distance": 103,
+   "flagged": 3
+  },
+  "after": {
+   "game": "recyclingCentre",
+   "mean_colour_distance": 7.9,
+   "shared_colours": 4,
+   "structure_distance": 122,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "cover_trainJourney_v2",
+  "game": "trainJourney",
+  "kind": "cover",
+  "current": "cover_trainJourney",
+  "made_by": "Claude (scripts/compose_art_variants1.py)",
+  "sha256": "a19085061753cc42c85edf7164ba0700b50f792dd01a9b07f9efa6118d537ae3",
+  "gates": "pass",
+  "before": {
+   "game": "phonicsExpress",
+   "mean_colour_distance": 3.9,
+   "shared_colours": 3,
+   "structure_distance": 91,
+   "flagged": 4
+  },
+  "after": {
+   "game": "iceCreamFactory",
+   "mean_colour_distance": 22.2,
+   "shared_colours": 2,
+   "structure_distance": 116,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "poopmachine_bg_codex",
+  "game": "ultimatePoopMachine",
+  "kind": "scene",
+  "current": "machine_bg",
+  "made_by": "Codex (supplied 5 Dec 19:40, sha256 6fa2705a\u2026)",
+  "sha256": "6fa2705a8d2bff945d5f41f82aed221f118f35ef807a5a7cc68a89e008c4fb98",
+  "gates": "strong red present; zone (100, 330, 924, 930) not calm (8.3 > 8); white cards would not stand out",
+  "before": {
+   "game": "wonderMachine",
+   "mean_colour_distance": 0.0,
+   "shared_colours": 4,
+   "structure_distance": 0,
+   "flagged": 2
+  },
+  "after": {
+   "game": "myLittleDragon",
+   "mean_colour_distance": 15.8,
+   "shared_colours": 1,
+   "structure_distance": 107,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "bubbles_bg_codex",
+  "game": "bubbleUniverse",
+  "kind": "scene",
+  "current": "bubbles_bg",
+  "made_by": "Codex (supplied 5 Dec 19:34, sha256 09ca4407\u2026)",
+  "sha256": "09ca44077150fc8cd913f4092eca8919cd4f63fa2725601b5accb3c3aea5a3ad",
+  "gates": "strong red present; zone (0, 1030, 1024, 1500) not calm (18.1 > 8); white cards would not stand out",
+  "before": {
+   "game": "writingGarden",
+   "mean_colour_distance": 4.2,
+   "shared_colours": 2,
+   "structure_distance": 26,
+   "flagged": 3
+  },
+  "after": {
+   "game": "snowWonderland",
+   "mean_colour_distance": 24.1,
+   "shared_colours": 1,
+   "structure_distance": 89,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "garden_bg_codex",
+  "game": "writingGarden",
+  "kind": "scene",
+  "current": "garden_bg",
+  "made_by": "Codex (supplied 5 Dec 19:36, sha256 a1606a6e\u2026)",
+  "sha256": "a1606a6e760754341bf9ae817737b4eda864a4e4a856a8d6427c86033361676e",
+  "gates": "dark areas (92); strong red present; white cards would not stand out",
+  "before": {
+   "game": "bubbleUniverse",
+   "mean_colour_distance": 4.2,
+   "shared_colours": 2,
+   "structure_distance": 26,
+   "flagged": 3
+  },
+  "after": {
+   "game": "myLittleDragon",
+   "mean_colour_distance": 8.5,
+   "shared_colours": 2,
+   "structure_distance": 97,
+   "flagged": 0
+  }
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "file": "poopmachine_bg.png",
+  "sha256": "6fa2705a8d2bff945d5f41f82aed221f118f35ef807a5a7cc68a89e008c4fb98",
+  "bytes": 1604331,
+  "errors": [],
+  "advisories": [],
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "estimate": {
+    "mean_luma": 228.73,
+    "center_std_max": 2.35
+  },
+  "near_black_fraction": 0.0,
+  "strong_red_fraction": 3.9418538411458336e-05,
+  "review_only": true,
+  "note": "Proposed new file name for route-specific variant, not an existing ledger requirement."
+}

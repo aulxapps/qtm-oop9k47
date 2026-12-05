@@ -1,0 +1,139 @@
+--- a/PoopMachine/Engine/MiniGame.swift
++++ b/PoopMachine/Engine/MiniGame.swift
+@@ -104,6 +104,21 @@
+     /// Where the idle "touch me" hand points.
+     var idleHintPoint: CGPoint { CGPoint(x: width * 0.5, y: height * 0.55) }
+ 
++    #if DEBUG
++    // Optional owner-review preview; absent from production builds.
++    var supportsInstructionReplay: Bool { false }
++    func currentReplayInstruction() -> String? { nil }
++    private var lastInstructionReplay: Double = -100
++    final func replayCurrentInstruction() {
++        guard supportsInstructionReplay, time > 0.6,
++              !FunnyVoice.suppressed, AppSettings.soundEnabled, AppSettings.voiceEnabled,
++              time - lastInstructionReplay >= 0.8,
++              let instruction = currentReplayInstruction() else { return }
++        lastInstructionReplay = time
++        FunnyVoice.shared.teach(instruction)
++    }
++    #endif
++
+     // MARK: Frame loop (called by GameCanvasView)
+ 
+     final func step(to timestamp: Double, size screenSize: CGSize) {
+--- a/PoopMachine/Games/AdvancedLearningGames.swift
++++ b/PoopMachine/Games/AdvancedLearningGames.swift
+@@ -7,6 +7,15 @@
+ /// track lights up with a rising note, and finishing the shape pops out its picture and says
+ /// "A! A is for Apple!". Covers A, C, L, O, T, U, V, W, Z and the numbers 1, 2 and 7.
+ final class TraceGame: MiniGame {
++    #if DEBUG
++    override var supportsInstructionReplay: Bool { true }
++    override func currentReplayInstruction() -> String? {
++        guard introduced, doneAt == nil, !checkpoints.isEmpty else { return nil }
++        let kind = glyph.label.first?.isNumber == true ? "number" : "letter"
++        return "Trace the \(kind) \(glyph.label)!"
++    }
++    #endif
++
+     private struct Glyph { let label: String; let say: String; let emoji: String; let strokes: [[CGPoint]] }
+     private struct Checkpoint { let p: CGPoint; let stroke: Int; var hit: Bool }
+ 
+@@ -645,6 +654,14 @@
+ /// Every part does something silly when touched (the nose honks, ears wiggle, hair springs, eyes
+ /// blink, the mouth pokes out its tongue) and the voice names it, so there's no wrong answer.
+ final class BodyPartsGame: MiniGame {
++    #if DEBUG
++    override var supportsInstructionReplay: Bool { true }
++    override func currentReplayInstruction() -> String? {
++        guard let target else { return nil }
++        return question(target)
++    }
++    #endif
++
+     private enum Part: Int, CaseIterable {
+         case eyes, ears, nose, mouth, hair
+         var name: String { ["eyes", "ears", "nose", "mouth", "hair"][rawValue] }
+@@ -857,6 +874,15 @@
+ /// one has its own effect: tears, steam, a jump, floating Zzz, hearts. Tickling the face makes it
+ /// giggle. Now and then it asks "Can you make me happy?" and cheers when the child picks it.
+ final class FeelingsGame: MiniGame {
++    #if DEBUG
++    override var supportsInstructionReplay: Bool { true }
++    override func currentReplayInstruction() -> String? {
++        guard introduced else { return nil }
++        if let t = askTarget { return "Can you make me \(Self.moods[t].name)?" }
++        return "How do I feel? Tap a face!"
++    }
++    #endif
++
+     private struct Mood {
+         let name: String; let emoji: String; let line: String; let sound: Sound
+         let mouth: CGFloat; let open: CGFloat; let tilt: CGFloat; let lift: CGFloat; let eye: CGFloat; let hue: Double
+--- a/PoopMachine/Games/LearningGames.swift
++++ b/PoopMachine/Games/LearningGames.swift
+@@ -145,6 +145,14 @@
+ /// while each one jumps and gets its number. Finish and it says "Five ducks!" with a celebration,
+ /// then the next round has one more.
+ final class CountingGame: MiniGame {
++    #if DEBUG
++    override var supportsInstructionReplay: Bool { true }
++    override func currentReplayInstruction() -> String? {
++        guard introduced, doneAt == nil else { return nil }
++        return "Let's count the \(thing.plural)!"
++    }
++    #endif
++
+     private static let things: [(emoji: String, plural: String)] = [
+         ("🍎", "apples"), ("🦆", "ducks"), ("⭐️", "stars"), ("🐶", "puppies"), ("🍓", "strawberries"), ("🚗", "cars"),
+         ("🐸", "frogs"), ("🎈", "balloons"), ("🍌", "bananas"), ("🐱", "kitties"), ("💩", "poops"), ("🐟", "fish"),
+@@ -289,6 +297,14 @@
+ /// seconds the voice asks "Can you find the red heart?". Finding it earns cheers; any other tap
+ /// just names that shape, so there are no "wrong" answers.
+ final class ColorsShapesGame: MiniGame {
++    #if DEBUG
++    override var supportsInstructionReplay: Bool { true }
++    override func currentReplayInstruction() -> String? {
++        guard foundAt < 0, let i = askIndex, items.indices.contains(i) else { return nil }
++        return "Can you find the \(name(items[i]))?"
++    }
++    #endif
++
+     private static let colors: [(name: String, hue: Double, sat: Double, bri: Double)] = [
+         ("red", 0.0, 0.85, 0.95), ("orange", 0.08, 0.9, 1), ("yellow", 0.15, 0.85, 1), ("green", 0.33, 0.75, 0.8),
+         ("blue", 0.6, 0.8, 0.95), ("purple", 0.78, 0.6, 0.85), ("pink", 0.92, 0.5, 1),
+--- a/PoopMachine/Wonderverse/Library/GamePlayerView.swift
++++ b/PoopMachine/Wonderverse/Library/GamePlayerView.swift
+@@ -98,6 +98,31 @@
+         ZStack {
+             GameCanvasView(game: model.game, paused: paused)
+             DirectTouchView(game: model.game)
++            #if DEBUG
++            if ProcessInfo.processInfo.arguments.contains("-previewClassicInstructionReplay"),
++               model.game.supportsInstructionReplay, !paused {
++                VStack {
++                    HStack {
++                        Spacer()
++                        Button {
++                            model.game.replayCurrentInstruction()
++                        } label: {
++                            Image(systemName: "speaker.wave.2.fill")
++                                .font(.system(size: 25, weight: .bold))
++                                .foregroundStyle(.purple)
++                                .frame(width: 64, height: 64)
++                                .background(.white.opacity(0.94), in: Circle())
++                        }
++                        .buttonStyle(.plain)
++                        .accessibilityLabel("Repeat instructions")
++                        .accessibilityIdentifier("classicInstructionReplay")
++                    }
++                    Spacer()
++                }
++                .padding(.trailing, 14 + SafeArea.leading)
++                .padding(.top, 10 + SafeArea.top)
++            }
++            #endif
+         }
+     }
+ }
