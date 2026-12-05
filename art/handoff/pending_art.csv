@@ -1,10 +1,4 @@
 status,file,size,character,kind,games,bundled_as,description,brief
-missing,dragon_front.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,"Waiting, showing a wish",myLittleDragon-art.md
-missing,dragon_laugh.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Patted; after a game; a care finished,myLittleDragon-art.md
-missing,dragon_shy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,"""Not now"" (a different care was tapped)",myLittleDragon-art.md
-missing,dragon_sleepy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,The nap (shown under soft lavender light),myLittleDragon-art.md
-missing,dragon_surprised.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Each bite of food,myLittleDragon-art.md
-missing,dragon_wave.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Waking up for a new day,myLittleDragon-art.md
 missing,farm_hand.png,512×512 on mint,yes,sprite,happyFarm,Art/Sprites,Button picture: an open child's hand.,happyFarm-art.md
 missing,feelings_happy.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: a round cream face with a big smile and curved happy eyes.,feelingsVillage-art.md
 missing,feelings_sad.png,1024×1024 on mint,yes,sprite,feelingsVillage,Art/Sprites,Feeling face: the same face with a small frown and one tear.,feelingsVillage-art.md
@@ -670,6 +664,12 @@ candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Bu
 candidate,doctor_bunny.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A bunny on the same table, ears up.",animalDoctor-art.md
 candidate,doctor_kitten.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,A kitten on the same table holding up one paw.,animalDoctor-art.md
 candidate,doctor_puppy.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A calm puppy sitting on a vet table, front view.",animalDoctor-art.md
+candidate,dragon_front.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,"Waiting, showing a wish",myLittleDragon-art.md
+candidate,dragon_laugh.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Patted; after a game; a care finished,myLittleDragon-art.md
+candidate,dragon_shy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,"""Not now"" (a different care was tapped)",myLittleDragon-art.md
+candidate,dragon_sleepy.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,The nap (shown under soft lavender light),myLittleDragon-art.md
+candidate,dragon_surprised.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Each bite of food,myLittleDragon-art.md
+candidate,dragon_wave.png,"1024×1536 on mint (one shared canvas, scale and foot line)",yes,sprite,myLittleDragon,Art/Sprites,Waking up for a new day,myLittleDragon-art.md
 candidate,eggs_toy0.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a duckling wearing a tiny crown, arms up.",surpriseEggKingdom-art.md
 candidate,eggs_toy1.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a little wind-up robot, arms up.",surpriseEggKingdom-art.md
 candidate,eggs_toy2.png,512×512 on mint,yes,sprite,surpriseEggKingdom,Art/Sprites,"Surprise (1024×1024): a baby unicorn, sitting, smiling.",surpriseEggKingdom-art.md

@@ -1,0 +1,27 @@
+{
+ "character": "dragon",
+ "game": "myLittleDragon",
+ "box": [
+  88,
+  214,
+  936,
+  1449
+ ],
+ "foot_line": 1440,
+ "poses": [
+  "front",
+  "laugh",
+  "surprised",
+  "sleepy",
+  "wave",
+  "shy"
+ ],
+ "sources": {
+  "front": "1a2d29cda9c5877c171067693e623e09e9826d0ce1314e7bfe3f56eea80333d3",
+  "laugh": "351928261240635adb949524b973c3ab8d1b1e75283bc8f3c4b5328e9f26314f",
+  "surprised": "e65f56e84034ffb1586d24fe105ae839489933304d6b7e64a8192d6f5655820c",
+  "sleepy": "81250af1d673691522d7fd8bf88482fc41d1bcafbbbe3d73ac3f090f54244f5e",
+  "wave": "4109b75699a8aa4d90bc04fed64b38946ea98caff186c1f55dd3d426df4fbbe0",
+  "shy": "3e20072ab300c192b2842672fa84979ef143909e335b1cce0cc50442de1d046c"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "batch": "batch34",
+ "script": "scripts/compose_art_batch34.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "dragon_front": {
+   "game": "myLittleDragon",
+   "source_sha256": "1a2d29cda9c5877c171067693e623e09e9826d0ce1314e7bfe3f56eea80333d3",
+   "bundled": "PoopMachine/Art/Sprites/dragon_front.png",
+   "bundled_sha256": "e013da571f021414565c72c0ba19d37f2019fb89c33a820d4781bbd192d238e1",
+   "bundled_bytes": 587127,
+   "made_from": "supplied original pose (sha256 1a2d29cda9c5877c171067693e623e09e9826d0ce1314e7bfe3f56eea80333d3), cut as one set with a shared box by scripts/ingest_pose_set.py"
+  },
+  "dragon_laugh": {
+   "game": "myLittleDragon",
+   "source_sha256": "351928261240635adb949524b973c3ab8d1b1e75283bc8f3c4b5328e9f26314f",
+   "bundled": "PoopMachine/Art/Sprites/dragon_laugh.png",
+   "bundled_sha256": "dcde7ca5648c6b83b7cb8542e339caec0ce0d411afca75d4eb3a0ce56f1af7c7",
+   "bundled_bytes": 574097,
+   "made_from": "supplied original pose (sha256 351928261240635adb949524b973c3ab8d1b1e75283bc8f3c4b5328e9f26314f), cut as one set with a shared box by scripts/ingest_pose_set.py"
+  },
+  "dragon_surprised": {
+   "game": "myLittleDragon",
+   "source_sha256": "e65f56e84034ffb1586d24fe105ae839489933304d6b7e64a8192d6f5655820c",
+   "bundled": "PoopMachine/Art/Sprites/dragon_surprised.png",
+   "bundled_sha256": "1b0712d1737d8d996956a3dcb9291c0f31780954cfc9814246b75e4a35ffdbf0",
+   "bundled_bytes": 586426,
+   "made_from": "supplied original pose (sha256 e65f56e84034ffb1586d24fe105ae839489933304d6b7e64a8192d6f5655820c), cut as one set with a shared box by scripts/ingest_pose_set.py"
+  },
+  "dragon_sleepy": {
+   "game": "myLittleDragon",
+   "source_sha256": "81250af1d673691522d7fd8bf88482fc41d1bcafbbbe3d73ac3f090f54244f5e",
+   "bundled": "PoopMachine/Art/Sprites/dragon_sleepy.png",
+   "bundled_sha256": "966faec285b2bd893f0682d2633de92e4ba93c1381f8af49ee698ed715925cbb",
+   "bundled_bytes": 514546,
+   "made_from": "supplied original pose (sha256 81250af1d673691522d7fd8bf88482fc41d1bcafbbbe3d73ac3f090f54244f5e), cut as one set with a shared box by scripts/ingest_pose_set.py"
+  },
+  "dragon_wave": {
+   "game": "myLittleDragon",
+   "source_sha256": "4109b75699a8aa4d90bc04fed64b38946ea98caff186c1f55dd3d426df4fbbe0",
+   "bundled": "PoopMachine/Art/Sprites/dragon_wave.png",
+   "bundled_sha256": "23c4edf3b53ce724aabb3d0f838aad4598bc44d1c9aa218a219d1c8d43866b21",
+   "bundled_bytes": 586938,
+   "made_from": "supplied original pose (sha256 4109b75699a8aa4d90bc04fed64b38946ea98caff186c1f55dd3d426df4fbbe0), cut as one set with a shared box by scripts/ingest_pose_set.py"
+  },
+  "dragon_shy": {
+   "game": "myLittleDragon",
+   "source_sha256": "3e20072ab300c192b2842672fa84979ef143909e335b1cce0cc50442de1d046c",
+   "bundled": "PoopMachine/Art/Sprites/dragon_shy.png",
+   "bundled_sha256": "1ad6e1cb62c5bdd3a825eca5be964a1fe55762188eb6802bf8506c29d8d5fb94",
+   "bundled_bytes": 580264,
+   "made_from": "supplied original pose (sha256 3e20072ab300c192b2842672fa84979ef143909e335b1cce0cc50442de1d046c), cut as one set with a shared box by scripts/ingest_pose_set.py"
+  }
+ }
+}

@@ -4895,7 +4895,13 @@
     "dragon_bg",
     "dragon_box",
     "dragon_moon",
-    "obj_block"
+    "obj_block",
+    "dragon_front",
+    "dragon_laugh",
+    "dragon_surprised",
+    "dragon_sleepy",
+    "dragon_wave",
+    "dragon_shy"
    ]
   },
   "constructionParadise": {

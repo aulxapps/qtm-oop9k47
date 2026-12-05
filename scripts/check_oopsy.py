@@ -112,3 +112,10 @@ print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch
       f'never under the corner buttons or title), behind -devGames + -devOopsyHome with the approved home as default, '
       f'doors open the existing libraries, entrance {total:.2f} s (fade under Reduce Motion), double taps blocked, '
       f'welcome spoken via Phonics and announced, banner never takes touches, gate via the 3-second hold')
+
+# Oopsy friends (pending brand art): kept originals unchanged, never bundled
+import hashlib as _h, json as _j, glob as _g
+_fd = os.path.join(ROOT, 'art/review/oopsy/friends'); _fp = _j.load(open(os.path.join(_fd, 'provenance.json')))['sha256']
+for _n, _s in _fp.items():
+    if _h.sha256(open(os.path.join(_fd, _n + '.png'), 'rb').read()).hexdigest() != _s: FAILS.append(f'oopsy friends: {_n} changed')
+    if _g.glob(os.path.join(ROOT, 'PoopMachine', '**', _n + '.*'), recursive=True): FAILS.append(f'oopsy friends: {_n} is bundled but still pending review')
