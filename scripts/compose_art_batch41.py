@@ -34,12 +34,18 @@ def shell_L():
     shape(L, SHELL, lambda d: poly(d, cap), depth=24, light=0.4, shade=0.25, shade_colour=PAL['peach'])
     return L
 def twig_L():
-    L = layer(); m, d = new_mask(1024, 1024); d.line([P(90, 300), P(500, 260), P(934, 320)], fill=255, width=44 * S, joint='curve'); L.alpha_composite(toy(m, TWIG, depth=14, shade=0.25))
-    for x, a in ((240, -60), (420, 230), (700, 250), (820, -50)): leaf(L, x, 290, a, 170)
+    """Compact, sturdy twig (revised 5 Dec 2026): short enough that a big hanging cocoon (or a butterfly perched on it)
+    fills at least half of the picture's box, as the cut-out check requires."""
+    L = layer(); m, d = new_mask(1024, 1024); d.line([P(250, 250), P(512, 220), P(774, 260)], fill=255, width=80 * S, joint='curve')
+    ell(d, 250, 250, 40, 40); ell(d, 774, 260, 40, 40); L.alpha_composite(toy(m, TWIG, depth=18, shade=0.25))
+    for x, a in ((300, -70), (430, 240), (640, 250), (740, -60)): leaf(L, x, 235, a, 150)
     return L
+def mock_cocoon(L):
+    """Only for checking the reference's guidance: a cream cocoon of the advised size (not delivered)."""
+    shape(L, mix(PAL['cream'], PAL['peach'], 0.3), lambda d: (rr(d, 492, 240, 532, 320, 14), ell(d, 512, 580, 235, 300)), depth=30, shade=0.25, shade_colour=PAL['peach'])
 FILES = {'next_egg': ('whatHappensNext', 'drawn entirely in the script (an egg with a small crack in a straw nest)')}
 if __name__ == '__main__':
-    B.OUT = OUT; real = B.shadow; B.shadow = NO; e, s_, t_ = egg_L(), shell_L(), twig_L(); B.shadow = real
+    B.OUT = OUT; real = B.shadow; B.shadow = NO; e, s_, t_ = egg_L(), shell_L(), twig_L(); mock = twig_L(); mock_cocoon(mock); B.shadow = real
     cut(e, 'next_egg')
-    for n, L in (('reference_shell', s_), ('reference_twig', t_)):
+    for n, L in (('reference_shell', s_), ('reference_twig', t_), ('reference_twig_with_cocoon_size', mock)):
         img = mint_canvas(); img.alpha_composite(L); img.convert('RGB').resize((1024, 1024), Image.LANCZOS).save(os.path.join(B.ROOT, 'art/handoff', n + '.png'), optimize=True); print('wrote reference', n)

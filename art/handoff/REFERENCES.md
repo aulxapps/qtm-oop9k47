@@ -9,3 +9,6 @@ Some character files must sit on a prop that is also drawn locally. Draw the cha
 | `reference_bench.png` (1024×1024 on mint) | `toyshop_car`, `toyshop_boat` | `toyshop_bear`: the teddy sits on the bench top (y ≈ 680) |
 
 Made by `scripts/compose_art_batch39.py`; not bundled.
+
+| `reference_twig.png` (compact, revised) | — | `next_caterpillar`, `next_butterfly`: the same short twig; the cocoon hangs from its middle (see `reference_twig_with_cocoon_size.png`: about 470×600 px, cream/peach, never pale green, so it fills at least half the box). In `next_butterfly` the same cocoon is empty and the butterfly perches on the twig. |
+| `reference_pedlight.png` | `road_greenlight` | `road_redlight`: this exact light with the red standing person lit, plus the child and grown-up at the kerb |

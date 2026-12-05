@@ -50,6 +50,7 @@
     "obj_guitar",
     "obj_honey",
     "obj_hippo",
+    "obj_horse",
     "obj_jellyfish",
     "obj_kiwi_fruit",
     "obj_koala",
@@ -57,6 +58,7 @@
     "obj_kite",
     "obj_lemon",
     "obj_lion",
+    "obj_ladybird",
     "obj_leaf",
     "obj_mango",
     "obj_monkey",
@@ -103,13 +105,11 @@
     "obj_donut",
     "obj_eagle",
     "obj_helicopter",
-    "obj_horse",
     "obj_ice_cream",
     "obj_iguana",
     "obj_insect",
     "obj_juice",
     "obj_jeep",
-    "obj_ladybird",
     "obj_nuts",
     "obj_pear",
     "obj_queens_crown",
@@ -619,21 +619,20 @@
    "shown": [
     "cover_buildARobot",
     "robot_bg",
-    "robot_spanner",
-    "robot_button",
-    "robot_blueprint",
-    "obj_antenna",
-    "obj_wheels"
-   ],
-   "missing": [
     "robot_walker",
     "robot_roller",
     "robot_helper",
+    "robot_spanner",
+    "robot_button",
+    "robot_blueprint",
     "obj_robohead",
     "obj_robobody",
     "obj_roboarms",
-    "obj_robolegs"
-   ]
+    "obj_robolegs",
+    "obj_antenna",
+    "obj_wheels"
+   ],
+   "missing": []
   },
   "carWash": {
    "cover": "cover_carWash",
@@ -984,6 +983,7 @@
     "obj_cow",
     "obj_pig",
     "obj_sheep",
+    "obj_horse",
     "obj_goat",
     "obj_hen",
     "obj_rooster",
@@ -1003,12 +1003,14 @@
     "obj_giraffe",
     "obj_zebra",
     "obj_monkey",
+    "obj_gorilla",
     "obj_hippo",
     "obj_rhino",
     "obj_bear",
     "obj_panda",
     "obj_wolf",
     "obj_fox",
+    "obj_deer",
     "obj_camel",
     "obj_leopard",
     "obj_squirrel",
@@ -1019,8 +1021,10 @@
     "obj_wombat",
     "obj_platypus",
     "obj_echidna",
+    "obj_emu",
     "obj_kookaburra",
     "obj_cockatoo",
+    "obj_possum",
     "obj_fish",
     "obj_shark",
     "obj_whale",
@@ -1039,9 +1043,11 @@
     "obj_owl",
     "obj_parrot",
     "obj_swan",
+    "obj_flamingo",
     "obj_peacock",
     "obj_butterfly",
     "obj_bee",
+    "obj_ladybird",
     "obj_ant",
     "obj_snail",
     "obj_caterpillar",
@@ -1092,6 +1098,7 @@
     "obj_balloon",
     "obj_drum",
     "obj_robot",
+    "obj_dinosaur",
     "obj_bucket",
     "obj_spade",
     "obj_boat",
@@ -1120,17 +1127,12 @@
     "cover_first500Words",
     "words_bg",
     "words_basket",
-    "obj_horse",
     "obj_tractor",
     "obj_barn",
     "obj_scarecrow",
-    "obj_gorilla",
-    "obj_deer",
     "obj_sloth",
-    "obj_emu",
     "obj_crocodile",
     "obj_dingo",
-    "obj_possum",
     "obj_wallaby",
     "obj_quokka",
     "obj_bilby",
@@ -1147,8 +1149,6 @@
     "obj_clownfish",
     "obj_oyster",
     "obj_eagle",
-    "obj_flamingo",
-    "obj_ladybird",
     "obj_spider",
     "obj_worm",
     "obj_grasshopper",
@@ -1318,7 +1318,6 @@
     "obj_doll",
     "obj_puzzle",
     "obj_yoyo",
-    "obj_dinosaur",
     "obj_toy_car",
     "obj_train_set",
     "obj_skipping_rope",
@@ -2967,6 +2966,7 @@
     "workshop_bg",
     "workshop_sleepy",
     "workshop_squeaky",
+    "workshop_dancer",
     "workshop_screwdriver",
     "workshop_button",
     "workshop_cloth",
@@ -2977,9 +2977,7 @@
     "obj_bulb",
     "obj_spring"
    ],
-   "missing": [
-    "workshop_dancer"
-   ]
+   "missing": []
   },
   "seedToFlower": {
    "cover": "cover_seedToFlower",
@@ -3464,6 +3462,7 @@
     "toyshop_bg",
     "toyshop_car",
     "toyshop_boat",
+    "toyshop_bear",
     "toyshop_hammer",
     "toyshop_brush",
     "toyshop_sandpaper",
@@ -3476,9 +3475,7 @@
     "obj_buttons",
     "obj_ribbon"
    ],
-   "missing": [
-    "toyshop_bear"
-   ]
+   "missing": []
   },
   "trainJourney": {
    "cover": "cover_trainJourney",
@@ -3716,10 +3713,7 @@
    ],
    "scene_palette": null,
    "shown": [
-    "cover_wildlifeDiscovery"
-   ],
-   "missing": [
-    "wildlife_bg",
+    "cover_wildlifeDiscovery",
     "wildlife_koala",
     "wildlife_wombat",
     "wildlife_platypus",
@@ -3728,8 +3722,11 @@
     "wildlife_emu",
     "wildlife_echidna",
     "wildlife_possum",
+    "wildlife_cockatoo"
+   ],
+   "missing": [
+    "wildlife_bg",
     "wildlife_frog",
-    "wildlife_cockatoo",
     "wildlife_gumtree",
     "wildlife_burrow",
     "wildlife_creek",

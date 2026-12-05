@@ -1,18 +1,6 @@
 status,file,size,character,kind,games,bundled_as,description,brief
 missing,next_butterfly.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,After: a butterfly on the twig beside the empty cocoon.,whatHappensNext-art.md
 missing,next_caterpillar.png,1024×1024 on mint,yes,sprite,whatHappensNext,Art/Sprites,"Before: a cocoon hanging on a twig, caterpillar pattern showing.",whatHappensNext-art.md
-missing,obj_deer.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_horse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_possum.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
-missing,obj_roboarms.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robobody.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robohead.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
-missing,obj_robolegs.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 missing,road_ask.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child tugging a grown-up's sleeve and pointing.,roadSafetyTown-art.md
 missing,road_ballroad.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Scene: a ball rolling off the footpath onto the road, child on the footpath.",roadSafetyTown-art.md
 missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a small bike.,roadSafetyTown-art.md
@@ -25,20 +13,6 @@ missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"A
 missing,road_scooter.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Scene: a child beside a scooter.,roadSafetyTown-art.md
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
-missing,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
-missing,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
-missing,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
-missing,toyshop_bear.png,1024×1024 on mint,yes,sprite,toyWorkshop,Art/Sprites,"A teddy bear sitting on the same bench, finished, cream with a lavender tummy.",toyWorkshop-art.md
-missing,wildlife_cockatoo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A white cockatoo with a yellow crest.,wildlifeDiscovery-art.md
-missing,wildlife_echidna.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,An echidna with soft rounded spines.,wildlifeDiscovery-art.md
-missing,wildlife_emu.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"An emu, side view, friendly.",wildlifeDiscovery-art.md
-missing,wildlife_kangaroo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A kangaroo with a joey peeking from the pouch.,wildlifeDiscovery-art.md
-missing,wildlife_koala.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A koala holding on, front view.",wildlifeDiscovery-art.md
-missing,wildlife_kookaburra.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A kookaburra, beak open in a laugh.",wildlifeDiscovery-art.md
-missing,wildlife_platypus.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A platypus with its flat bill, swimming pose.",wildlifeDiscovery-art.md
-missing,wildlife_possum.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A ringtail possum with big eyes.,wildlifeDiscovery-art.md
-missing,wildlife_wombat.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A round wombat, side view.",wildlifeDiscovery-art.md
-missing,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot with springy legs in a ready-to-dance pose, lavender.",robotWorkshop-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
 missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 missing,cover_iceCreamFactory.png,1024×1024 RGB,no,cover,iceCreamFactory,Art/Covers (jpg),"Cover: a tall sundae with three scoops, a cherry and a wafer on a little factory conveyor. No text.",iceCreamFactory-art.md
@@ -570,29 +544,36 @@ candidate,obj_chick.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Wo
 candidate,obj_cockatoo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_cow.png,1024×1024 on mint,yes,sprite,alphabetVillage trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_crab.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
+candidate,obj_deer.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_dinosaur.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_dog.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_dolphin.png,1024×1024 on mint,yes,sprite,oceanParadise first500Words,Art/Objects,Characters. `obj_turtle` is a batch 4 candidate.,oceanParadise-art.md
 candidate,obj_donkey.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_duck.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words oceanLab themePark miniatureAirport interactiveDollhouse magicalBeach musicalWaterPark,Art/Objects,"House things: pillow, blanket, teddy, cup, plate, spoon, soap, towel, rubber duck. Several are shared with other games.",interactiveDollhouse-art.md
 candidate,obj_echidna.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_elephant.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
+candidate,obj_emu.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_fish.png,1024×1024 on mint,yes,sprite,alphabetVillage oceanParadise first500Words bubbleUniverse,Art/Objects,"Bubble things: a bar of soap, a big water drop, a round bubble wand, a small star, a tiny toy fish. `obj_soap` is shared with Animal Spa.",bubbleUniverse-art.md
 candidate,obj_fish_food.png,1024×1024 on mint,yes,sprite,oceanParadise,Art/Objects,"A shaker tub with coloured flakes on its label, no words.",oceanParadise-art.md
+candidate,obj_flamingo.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_fox.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words puppetTheatre,Art/Objects,"Hand puppets, each with a clear friendly face and a cloth body: lion, mouse, fox, owl, bunny (a puppet bunny, different from the toy `obj_bunny` only if needed; one file serves both).",puppetTheatre-art.md
 candidate,obj_frog.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_giraffe.png,1024×1024 on mint,yes,sprite,alphabetVillage animalKingdom first500Words aroundTheWorld,Art/Objects,Characters. `obj_giraffe` is a batch 4 candidate.,animalKingdom-art.md
 candidate,obj_goat.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_goose.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_gorilla.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_guinea_pig.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hedgehog.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_hen.png,1024×1024 on mint,yes,sprite,trainJourney first500Words,Art/Objects,"The riders: characters, briefs in `character-gaps.md`.",trainJourney-art.md
 candidate,obj_hippo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
+candidate,obj_horse.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_jelly.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_jellyfish.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_kangaroo.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_kitten.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_koala.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_kookaburra.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_ladybird.png,1024×1024 on mint,yes,sprite,alphabetVillage first500Words,Art/Objects,,
 candidate,obj_lamb.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_leopard.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_letter_block.png,1024×1024 on mint,yes,sprite,phonicsExpress,Art/Objects,"A toy engine, a closed carriage, a toy block with a blank face (the app writes the letter). Listed in the manifest; the scene currently draws its own train and does not load these. `obj_locomotive` and `obj_carriage` are also on the list of `trainJourney`.",phonicsExpress-art.md
@@ -612,9 +593,14 @@ candidate,obj_pig.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland
 candidate,obj_platypus.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_polarbear.png,1024×1024 on mint,yes,sprite,aroundTheWorld,Art/Objects,"Animals: penguin, camel, monkey, whale, giraffe, panda, alligator (approved), kangaroo, polar bear, sea turtle. One friendly animal each, about 80% of the frame.",aroundTheWorld-art.md
 candidate,obj_pony.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_possum.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_puppy.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_rabbit.png,1024×1024 on mint,yes,sprite,alphabetVillage numberIsland trainJourney first500Words,Art/Objects,Characters.,numberIsland-art.md
 candidate,obj_rhino.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
+candidate,obj_roboarms.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
+candidate,obj_robobody.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
+candidate,obj_robohead.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
+candidate,obj_robolegs.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Objects,"Robot parts, matching the three robots: a head with a screen face, a body block, a pair of arms, a pair of legs, an antenna, a pair of wheels.",buildARobot-art.md
 candidate,obj_robot.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_rooster.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
 candidate,obj_rubber_duck.png,1024×1024 on mint,yes,sprite,first500Words,Art/Objects,,
@@ -647,12 +633,26 @@ candidate,potty_big.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites
 candidate,potty_little.png,1024×1024 on mint,yes,sprite,pottyAdventure,Art/Sprites,"A small child's potty, front view, turquoise with a smiling star on it.",pottyAdventure-art.md
 candidate,potty_sit.png,512×512 on mint,yes,sprite,pottyAdventure,Art/Sprites,Button picture: a simple child figure sitting down.,pottyAdventure-art.md
 candidate,railway_engine.png,1024×1024 on mint,yes,sprite,patternRailway,Art/Sprites,"Toy steam engine, exact side view, **facing left**, wheels resting on the bottom edge of the artwork (row ≈ 940), rounded and friendly, turquoise body with coral and gold trim, small puff-free funnel (no smoke painted in). No face needed; if it has one, eyes on the cab side.",patternRailway-art.md
+candidate,robot_helper.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A small helper robot with long arms, complete, lavender and cream.",buildARobot-art.md
+candidate,robot_roller.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly robot on wheels, complete, coral and cream.",buildARobot-art.md
+candidate,robot_walker.png,1024×1024 on mint,yes,sprite,buildARobot,Art/Sprites,"A friendly walking robot, front view, complete, turquoise and cream with a round screen face.",buildARobot-art.md
 candidate,seed_bee.png,1024×1024 on mint,yes,sprite,seedToFlower,Art/Sprites,A friendly round bee.,seedToFlower-art.md
 candidate,seed_thirsty.png,1024×1024 on mint,yes,sprite,seedToFlower,Art/Sprites,"The plant drooping, soil pale and cracked (sleepy face optional, not sad).",seedToFlower-art.md
 candidate,spa_bunny.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A bunny sitting in the same tub, white with pink ears.",animalSpa-art.md
 candidate,spa_kitten.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A calm kitten sitting in the same tub, lilac-grey with a white tummy.",animalSpa-art.md
 candidate,spa_puppy.png,1024×1024 on mint,yes,sprite,animalSpa,Art/Sprites,"A happy puppy sitting in a low round tub, front view, cream with one coral ear.",animalSpa-art.md
+candidate,toyshop_bear.png,1024×1024 on mint,yes,sprite,toyWorkshop,Art/Sprites,"A teddy bear sitting on the same bench, finished, cream with a lavender tummy.",toyWorkshop-art.md
 candidate,universe_astronaut.png,1024×1024 on mint,yes,sprite,discoverUniverse,Art/Sprites,"A small friendly astronaut in a white suit, waving.",discoverUniverse-art.md
+candidate,wildlife_cockatoo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A white cockatoo with a yellow crest.,wildlifeDiscovery-art.md
+candidate,wildlife_echidna.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,An echidna with soft rounded spines.,wildlifeDiscovery-art.md
+candidate,wildlife_emu.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"An emu, side view, friendly.",wildlifeDiscovery-art.md
+candidate,wildlife_kangaroo.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A kangaroo with a joey peeking from the pouch.,wildlifeDiscovery-art.md
+candidate,wildlife_koala.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A koala holding on, front view.",wildlifeDiscovery-art.md
+candidate,wildlife_kookaburra.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A kookaburra, beak open in a laugh.",wildlifeDiscovery-art.md
+candidate,wildlife_platypus.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A platypus with its flat bill, swimming pose.",wildlifeDiscovery-art.md
+candidate,wildlife_possum.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,A ringtail possum with big eyes.,wildlifeDiscovery-art.md
+candidate,wildlife_wombat.png,1024×1024 on mint,yes,sprite,wildlifeDiscovery,Art/Sprites,"A round wombat, side view.",wildlifeDiscovery-art.md
+candidate,workshop_dancer.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot with springy legs in a ready-to-dance pose, lavender.",robotWorkshop-art.md
 candidate,workshop_sleepy.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A robot sitting with closed screen-eyes and drooping arms, turquoise.",robotWorkshop-art.md
 candidate,workshop_squeaky.png,1024×1024 on mint,yes,sprite,robotWorkshop,Art/Sprites,"A slightly dusty robot on one wheel, one wheel missing, coral.",robotWorkshop-art.md
 candidate,cover_animalDoctor.png,1024×1024 RGB,no,cover,animalDoctor,Art/Covers (jpg),"Cover: a child-sized vet bag, a stethoscope and a puppy with a small plaster on its paw, smiling. No text.",animalDoctor-art.md

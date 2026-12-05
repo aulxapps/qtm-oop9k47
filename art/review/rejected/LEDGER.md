@@ -26,3 +26,8 @@ Thresholds were never changed. Rejected and refused originals are kept unchanged
 | `next_caterpillar_v1` | not taken in (spec) | must be a cocoon hanging on the twig with the caterpillar pattern showing; this shows a bare caterpillar |
 | `next_butterfly_v1` | not taken in (spec) | the butterfly must sit on the twig beside the SAME empty cocoon; here it floats beside a different cocoon |
 | `wildlife_* (9 dioramas)` | not taken in (spec) | the game asks the child to match each animal to its home card; dioramas show the home and give the answer away. Needed: the animal alone on mint (see table below) |
+| `next_caterpillar_v2` | rejected at cut-out | cut-out kept only 31% of its box; outline 80% (pale green cocoon too close to the mint backdrop) |
+| `next_butterfly_v2` | rejected at cut-out | cut-out kept only 37% of its box; 0.5% mint-coloured parts on the subject |
+
+## Round of 5 Dec 2026, 16:09: 28 supplied, 26 accepted
+Accepted (pending): obj_deer, obj_dinosaur, obj_emu, obj_flamingo, obj_gorilla, obj_horse, obj_ladybird, obj_possum, workshop_dancer, toyshop_bear, the seven Build a Robot files (obj_robohead, obj_robobody, obj_roboarms, obj_robolegs, robot_walker, robot_roller, robot_helper) and the nine animal-only wildlife cards. The twig reference was too long and thin for the 50% fill rule (my reference's fault): it is now compact, and `reference_twig_with_cocoon_size.png` shows a cream cocoon that fills 60% of the box.

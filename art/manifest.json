@@ -472,7 +472,9 @@
     "obj_goat",
     "obj_hippo",
     "obj_jellyfish",
-    "obj_snail"
+    "obj_snail",
+    "obj_horse",
+    "obj_ladybird"
    ]
   },
   "numberIsland": {
@@ -3180,7 +3182,15 @@
     "obj_jelly",
     "obj_caterpillar",
     "obj_lobster",
-    "obj_starfish"
+    "obj_starfish",
+    "obj_deer",
+    "obj_dinosaur",
+    "obj_emu",
+    "obj_flamingo",
+    "obj_gorilla",
+    "obj_horse",
+    "obj_ladybird",
+    "obj_possum"
    ]
   },
   "livingStorybooks": {
@@ -3712,7 +3722,16 @@
     ]
    ],
    "pendingApproval": [
-    "cover_wildlifeDiscovery"
+    "cover_wildlifeDiscovery",
+    "wildlife_cockatoo",
+    "wildlife_echidna",
+    "wildlife_emu",
+    "wildlife_kangaroo",
+    "wildlife_koala",
+    "wildlife_kookaburra",
+    "wildlife_platypus",
+    "wildlife_possum",
+    "wildlife_wombat"
    ]
   },
   "oceanLab": {
@@ -4504,7 +4523,14 @@
     "robot_blueprint",
     "robot_button",
     "robot_spanner",
-    "cover_buildARobot"
+    "cover_buildARobot",
+    "obj_roboarms",
+    "obj_robobody",
+    "obj_robohead",
+    "obj_robolegs",
+    "robot_helper",
+    "robot_roller",
+    "robot_walker"
    ]
   },
   "whatHappensNext": {
@@ -6183,7 +6209,8 @@
     "workshop_screwdriver",
     "workshop_sleepy",
     "workshop_squeaky",
-    "cover_robotWorkshop"
+    "cover_robotWorkshop",
+    "workshop_dancer"
    ]
   },
   "pirateIsland": {
@@ -6746,7 +6773,8 @@
     "obj_buttons",
     "obj_ribbon",
     "obj_sail",
-    "cover_toyWorkshop"
+    "cover_toyWorkshop",
+    "toyshop_bear"
    ]
   },
   "paintStudio": {
