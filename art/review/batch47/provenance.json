@@ -1,0 +1,71 @@
+{
+ "batch": "batch47",
+ "script": "scripts/compose_art_batch47.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "bakery_bg": {
+   "game": "littleBakery",
+   "source_sha256": "2eef47fe8c3af23e8a41233f6746d4045f6f5b6c1c6211f49f86f08d68b6ce0e",
+   "bundled": "PoopMachine/Art/Scenes/bakery_bg.jpg",
+   "bundled_sha256": "e0600f7ddccb42e2cc0bef57e6d3dd46458c88023215a5ba2db2a6e07eae991e",
+   "bundled_bytes": 27015,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "construction_bg": {
+   "game": "constructionParadise",
+   "source_sha256": "2159f2797481c98a472c7f0e3dd37003cfe53cd75f6ef7307b4a15da30d375ac",
+   "bundled": "PoopMachine/Art/Scenes/construction_bg.jpg",
+   "bundled_sha256": "1968be544452a459db430b7585e0304b425f11b6d28e7fc3ccc559b479f9fada",
+   "bundled_bytes": 24031,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "icecream_bg": {
+   "game": "iceCreamFactory",
+   "source_sha256": "0ec56fedecbb875de953a5574ced562e20c6233293d8cfbf73d7a5f43d207606",
+   "bundled": "PoopMachine/Art/Scenes/icecream_bg.jpg",
+   "bundled_sha256": "32d671cf7a8635d8c83192ee27def35df23b06b24d0749e4ce6ad735f274e84d",
+   "bundled_bytes": 23322,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "next_bg": {
+   "game": "whatHappensNext",
+   "source_sha256": "670721b9ab8236fb1403cb89c2e096527857ed3a32cf39887af4852bd0d75e7e",
+   "bundled": "PoopMachine/Art/Scenes/next_bg.jpg",
+   "bundled_sha256": "d1806eef406f2dd5b67abc1f2caa77cc94d0165c535d644fce125194783e8e8f",
+   "bundled_bytes": 39746,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "opposites_bg": {
+   "game": "oppositesAdventure",
+   "source_sha256": "f9fffadea850ed0475cbf3da71bef41370c52bd5822150665b2be44a7ea24543",
+   "bundled": "PoopMachine/Art/Scenes/opposites_bg.jpg",
+   "bundled_sha256": "214cdc6a845f9864bafa5088f425e1db10b618fc96d9aca477db55475d9b360c",
+   "bundled_bytes": 27319,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "sand_bg": {
+   "game": "kineticSand",
+   "source_sha256": "642de4e78696faa3c8aa912b8476722a2036675a134c1fd92d95057e46c09d42",
+   "bundled": "PoopMachine/Art/Scenes/sand_bg.jpg",
+   "bundled_sha256": "8650239a40766474831f79e0b7efee78fa676b8b4392e2ebd46a8ec16b067534",
+   "bundled_bytes": 24142,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "village_bg": {
+   "game": "alphabetVillage",
+   "source_sha256": "597f417a283ae968647b7ce1c12ca3ebaeac9559831c929f068c1854be39f9ec",
+   "bundled": "PoopMachine/Art/Scenes/village_bg.jpg",
+   "bundled_sha256": "e8a0805a01ff5a9319a35fad5c3ee26baf5648ed382e30ac2c07776aa41197c8",
+   "bundled_bytes": 28512,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  },
+  "words_bg": {
+   "game": "first500Words",
+   "source_sha256": "5965138d9e5d3a020652b891c732d56f46be0bd11c3da5a1a68ab09bbc643d0e",
+   "bundled": "PoopMachine/Art/Scenes/words_bg.jpg",
+   "bundled_sha256": "1dcbb14eb2f8cf7db9666a8362ab5f5f0b5595a40f6d3d5dd8f80171fdb695b7",
+   "bundled_bytes": 11947,
+   "made_from": "drawn entirely in the script, to the brief, in the game's own palette"
+  }
+ }
+}

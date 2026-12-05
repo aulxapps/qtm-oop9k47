@@ -5,7 +5,6 @@ missing,road_bike.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,S
 missing,road_run.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: a child running alone (the unsafe choice, shown plainly, not scary).",roadSafetyTown-art.md
 missing,road_stop.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,Answer: child standing still at the kerb holding a grown-up's hand.,roadSafetyTown-art.md
 missing,road_walk.png,1024×1024 on mint,yes,sprite,roadSafetyTown,Art/Sprites,"Answer: child and grown-up walking across together, hand in hand.",roadSafetyTown-art.md
-missing,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
 missing,bakery_bowl.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Empty mixing bowl, front view, wide and low, turquoise or lavender with a cream rim.",littleBakery-art.md
 missing,bakery_bowl_batter.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"**The same bowl, same position and size**, filled with pale batter swirled on top. Only the contents differ.",littleBakery-art.md
 missing,bakery_oven.png,1024×720 on mint,no,sprite,littleBakery,Art/Sprites,"Friendly toy oven, front view, big rounded glass door glowing warm amber, small cream knobs.",littleBakery-art.md
@@ -14,7 +13,6 @@ missing,bakery_treat_biscuit.png,1024×1024 on mint,no,sprite,littleBakery,Art/S
 missing,bakery_treat_bread.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,One golden loaf on a board.,littleBakery-art.md
 missing,bakery_treat_cake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"One round plain sponge cake on a stand, flat top.",littleBakery-art.md
 missing,bakery_treat_cupcake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"Three plain cupcakes on a small tray, **un-iced and plain on top** (toppings are added in the game).",littleBakery-art.md
-missing,construction_bg.png,1024×1536 RGB,no,background,constructionParadise,Art/Scenes (jpg),"Toy building site: sky and soft hills, a flat sandy plot filling rows 300–950 (the building appears there), plain ground below for the tray. No buildings or vehicles painted in.",constructionParadise-art.md
 missing,construction_bridge.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
 missing,construction_brush.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
 missing,construction_crane.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
@@ -33,14 +31,12 @@ missing,feelings_lost.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprit
 missing,feelings_rainpicnic.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: a fox at a picnic rug as rain starts.,feelingsVillage-art.md
 missing,feelings_yawn.png,1024×1024 on mint,no,sprite,feelingsVillage,Art/Sprites,Scene: an owl yawning on a branch at dusk.,feelingsVillage-art.md
 missing,icecream_bell.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a golden service bell.,iceCreamFactory-art.md
-missing,icecream_bg.png,1024×1536 RGB,no,background,iceCreamFactory,Art/Scenes (jpg),"A toy ice cream factory: pastel pipes and a serving hatch in the top third, a clean counter across rows 300–950 (the dish stands there), plain counter front below for the tray. No text.",iceCreamFactory-art.md
 missing,icecream_churn.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a toy ice cream churn with a handle.,iceCreamFactory-art.md
 missing,icecream_cone.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A plain wafer cone in a little stand, **empty**.",iceCreamFactory-art.md
 missing,icecream_freezer.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a snowflake on a little freezer door.,iceCreamFactory-art.md
 missing,icecream_jug.png,512×512 on mint,no,sprite,iceCreamFactory,Art/Sprites,Button picture: a small jug of pink juice.,iceCreamFactory-art.md
 missing,icecream_lolly.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"An ice lolly on a stick in its mould, plain pink.",iceCreamFactory-art.md
 missing,icecream_sundae.png,1024×1024 on mint,no,sprite,iceCreamFactory,Art/Sprites,"A glass sundae dish, front view, **empty** (the scoops and toppings are placed in front by the app).",iceCreamFactory-art.md
-missing,next_bg.png,1024×1536 RGB,no,background,whatHappensNext,Art/Scenes (jpg),"A storyteller's corner: bunting and a round window in the top half with a plain easel in the middle (the ""before"" picture is shown on it), a rug below for the cards. No text.",whatHappensNext-art.md
 missing,next_blownout.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,"After: the cake with candles out, small curls of smoke.",whatHappensNext-art.md
 missing,next_bread.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,After: a golden loaf on the tray.,whatHappensNext-art.md
 missing,next_candles.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: a cake with three lit candles.,whatHappensNext-art.md
@@ -435,7 +431,6 @@ missing,obj_zoo.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_zucchini.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
 missing,opposites_asleep.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same cat curled up asleep.,oppositesAdventure-art.md
 missing,opposites_awake.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A cat sitting with wide eyes.,oppositesAdventure-art.md
-missing,opposites_bg.png,1024×1536 RGB,no,background,oppositesAdventure,Art/Scenes (jpg),"A winding adventure path: hills and sky in the top half with a plain signpost-free clearing in the middle (the first picture is shown there), a meadow below for the cards. No text.",oppositesAdventure-art.md
 missing,opposites_big.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A big elephant filling the frame.,oppositesAdventure-art.md
 missing,opposites_closed.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,The same gift box with its lid on.,oppositesAdventure-art.md
 missing,opposites_cold.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,An ice lolly with frost sparkles.,oppositesAdventure-art.md
@@ -454,7 +449,6 @@ missing,opposites_slow.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/S
 missing,opposites_small.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,"A tiny mouse, small in the frame.",oppositesAdventure-art.md
 missing,opposites_up.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A balloon high in the sky above a tiny hill.,oppositesAdventure-art.md
 missing,opposites_wet.png,1024×1024 on mint,no,sprite,oppositesAdventure,Art/Sprites,A duckling dripping with water drops.,oppositesAdventure-art.md
-missing,sand_bg.png,1024×1536 RGB,no,background,kineticSand,Art/Scenes (jpg),"A calm craft table by a window: jars of pastel sand on a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",kineticSand-art.md
 missing,sand_block.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with one thick smooth slab of mint play sand.,kineticSand-art.md
 missing,sand_cutter.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,"Button picture: a rounded plastic sand cutter (a toy, not a knife).",kineticSand-art.md
 missing,sand_heap.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,The same tray with a soft cone-shaped heap of peach play sand.,kineticSand-art.md
@@ -463,7 +457,6 @@ missing,sand_press.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button
 missing,sand_rolling.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a small roller leaving a smooth path.,kineticSand-art.md
 missing,sand_squish.png,512×512 on mint,no,sprite,kineticSand,Art/Sprites,Button picture: a hand squeezing sand.,kineticSand-art.md
 missing,sand_tray.png,1024×1024 on mint,no,sprite,kineticSand,Art/Sprites,"A shallow tray of soft lilac play sand, flat, seen at a slight angle.",kineticSand-art.md
-missing,village_bg.png,1024×1536 RGB,no,background,alphabetVillage,Art/Scenes (jpg),,
 missing,village_door.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
 missing,village_house_0.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
 missing,village_house_1.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
@@ -472,7 +465,6 @@ missing,village_house_3.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Spr
 missing,village_house_4.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
 missing,village_house_5.png,1024×1024 on mint,no,sprite,alphabetVillage,Art/Sprites,,
 missing,words_basket.png,1024×1024 on mint,no,sprite,first500Words,Art/Sprites,,
-missing,words_bg.png,1024×1536 RGB,no,background,first500Words,Art/Scenes (jpg),,
 candidate,beach_hand.png,512×512 on mint,yes,sprite,magicalBeach,Art/Sprites,Button picture: an open child's hand.,magicalBeach-art.md
 candidate,doctor_bunny.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,"A bunny on the same table, ears up.",animalDoctor-art.md
 candidate,doctor_kitten.png,1024×1024 on mint,yes,sprite,animalDoctor,Art/Sprites,A kitten on the same table holding up one paw.,animalDoctor-art.md
@@ -709,6 +701,7 @@ candidate,airport_go.png,512×512 on mint,no,sprite,miniatureAirport,Art/Sprites
 candidate,airport_landing.png,512×512 on mint,no,sprite,miniatureAirport,Art/Sprites,Button picture: a tiny plane coming down.,miniatureAirport-art.md
 candidate,airport_runway.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Sprites,"A runway with a small aeroplane just above it, wheels down.",miniatureAirport-art.md
 candidate,airport_wave.png,512×512 on mint,no,sprite,miniatureAirport,Art/Sprites,Button picture: a waving hand.,miniatureAirport-art.md
+candidate,bakery_bg.png,1024×1536 RGB,no,background,littleBakery,Art/Scenes (jpg),"Kitchen backdrop: cream wall, peach counter top across the lower 45% (counter edge near row 850). **Plain in the middle**; shelves and a window only near the top and edges.",littleBakery-art.md
 candidate,beach_bay.png,1024×1024 on mint,no,sprite,magicalBeach,Art/Sprites,"A shallow sparkling bay with a ring of rocks, **nothing floating**.",magicalBeach-art.md
 candidate,beach_bg.png,1024×1536 RGB,no,background,magicalBeach,Art/Scenes (jpg),"A sunny beach: pale sky, a calm turquoise sea line and one striped umbrella in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",magicalBeach-art.md
 candidate,beach_castle.png,1024×1024 on mint,no,sprite,magicalBeach,Art/Sprites,"A sandcastle with three round towers, plain (no flag, no shells).",magicalBeach-art.md
@@ -732,6 +725,7 @@ candidate,castle_hall.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites
 candidate,castle_horn.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a royal trumpet with a banner (no symbol).,fantasyCastle-art.md
 candidate,castle_wand.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a star wand.,fantasyCastle-art.md
 candidate,colourlab_bg.png,1024×1536 RGB,no,background,colourLab,Art/Scenes (jpg),"Lab wall with one shelf and a wooden bench. The scene draws its flasks above the shelf and its bowl above the bench, so those places stay plain.",colourLab-art.md
+candidate,construction_bg.png,1024×1536 RGB,no,background,constructionParadise,Art/Scenes (jpg),"Toy building site: sky and soft hills, a flat sandy plot filling rows 300–950 (the building appears there), plain ground below for the tray. No buildings or vehicles painted in.",constructionParadise-art.md
 candidate,dinonursery_bg.png,1024×1536 RGB,no,background,dinoNursery,Art/Scenes (jpg),"Warm sky, a sleepy volcano, leaf fronds, plain ground. The scene draws its nest on the ground, so it stays plain.",dinoNursery-art.md
 candidate,doctor_bg.png,1024×1536 RGB,no,background,animalDoctor,Art/Scenes (jpg),"A friendly vet room: height chart with paw prints (no numbers) and a window in the top third, a padded table across rows 300–950 (the patient sits there), a cupboard front below for the tray. No text.",animalDoctor-art.md
 candidate,doctor_heart.png,512×512 on mint,no,sprite,animalDoctor,Art/Sprites,Button picture: a soft pink heart with a little pulse line.,animalDoctor-art.md
@@ -774,6 +768,7 @@ candidate,habits_brush.png,512×512 on mint,no,sprite,healthyHabits,Art/Sprites,
 candidate,habits_bubbles.png,512×512 on mint,no,sprite,healthyHabits,Art/Sprites,Button picture: soap bubbles.,healthyHabits-art.md
 candidate,habits_hands.png,1024×1024 on mint,no,sprite,healthyHabits,Art/Sprites,"Two small hands held over a basin, palms up.",healthyHabits-art.md
 candidate,habits_munch.png,512×512 on mint,no,sprite,healthyHabits,Art/Sprites,Button picture: a happy mouth taking a bite.,healthyHabits-art.md
+candidate,icecream_bg.png,1024×1536 RGB,no,background,iceCreamFactory,Art/Scenes (jpg),"A toy ice cream factory: pastel pipes and a serving hatch in the top third, a clean counter across rows 300–950 (the dish stands there), plain counter front below for the tray. No text.",iceCreamFactory-art.md
 candidate,island_bg.png,1024×1536 RGB,no,background,numberIsland,Art/Scenes (jpg),"Sky, a far-off islet, one calm sea. The scene adds its own island and boat.",numberIsland-art.md
 candidate,kingdom_bg.png,1024×1536 RGB,no,background,animalKingdom,Art/Scenes (jpg),"Sky, a plain meadow on the left for the bushes and animals, a plain cliff on the right for the game's waterfall.",animalKingdom-art.md
 candidate,machine_bg.png,1024×1536 RGB,no,background,wonderMachine ultimatePoopMachine,Art/Scenes (jpg),"A bright silly laboratory: pastel pipes and bubbling jars in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",ultimatePoopMachine-art.md
@@ -793,6 +788,7 @@ candidate,monster_feather.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/
 candidate,monster_hand.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: an open child's hand.,squishyMonsterLand-art.md
 candidate,monster_hug.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: two arms hugging a heart.,squishyMonsterLand-art.md
 candidate,monster_spring.png,512×512 on mint,no,sprite,squishyMonsterLand,Art/Sprites,Button picture: a bouncy spring.,squishyMonsterLand-art.md
+candidate,next_bg.png,1024×1536 RGB,no,background,whatHappensNext,Art/Scenes (jpg),"A storyteller's corner: bunting and a round window in the top half with a plain easel in the middle (the ""before"" picture is shown on it), a rug below for the cards. No text.",whatHappensNext-art.md
 candidate,next_egg.png,1024×1024 on mint,no,sprite,whatHappensNext,Art/Sprites,Before: an egg with a small crack.,whatHappensNext-art.md
 candidate,numcon_bg.png,1024×1536 RGB,no,background,numberConstruction,Art/Scenes (jpg),"Toy building site: pale sky and a low fence in the top half with a **plain, level sandy strip across rows 420–620** (the digger and its row of up to six blocks sit there); calm sand below for the number cards. No blocks, vehicles or signs painted in.",numberConstruction-art.md
 candidate,numcon_block.png,512×512 on mint,no,sprite,numberConstruction,Art/Sprites,"One building block, front view, square with soft corners, golden yellow, plain (no letter, number or dots). Up to six are shown in a row, touching, so the sides must be straight.",numberConstruction-art.md
@@ -940,6 +936,7 @@ candidate,ocean_bg.png,1024×1536 RGB,no,background,oceanParadise,Art/Scenes (jp
 candidate,oceanlab_bg.png,1024×1536 RGB,no,background,oceanLab,Art/Scenes (jpg),"A seaside laboratory: a porthole window and shelves of shells in the top half (the thing to test is shown there on a plain tray), a wooden bench below for the two answer cards. No text.",oceanLab-art.md
 candidate,oceanlab_float.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,Answer picture: a glass tank of water with a golden ring floating **on top** and an arrow-free wavy surface line.,oceanLab-art.md
 candidate,oceanlab_sink.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,"Answer picture: the same tank with the golden ring resting **on the bottom**, a few bubbles rising.",oceanLab-art.md
+candidate,opposites_bg.png,1024×1536 RGB,no,background,oppositesAdventure,Art/Scenes (jpg),"A winding adventure path: hills and sky in the top half with a plain signpost-free clearing in the middle (the first picture is shown there), a meadow below for the cards. No text.",oppositesAdventure-art.md
 candidate,orchestra_baton.png,512×512 on mint,no,sprite,animalOrchestra,Art/Sprites,Button picture: a conductor's baton with two music notes.,animalOrchestra-art.md
 candidate,orchestra_bg.png,1024×1536 RGB,no,background,animalOrchestra,Art/Scenes (jpg),"A park bandstand at golden hour: trees and bunting in the top third, the empty bandstand floor across rows 300–950 (the players stand there), lawn below for the tray. No text.",animalOrchestra-art.md
 candidate,paint_bg.png,1024×1536 RGB,no,background,paintStudio,Art/Scenes (jpg),"A sunny art studio: big window, shelves of jars and a paint-splashed (tidy) floor in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",paintStudio-art.md
@@ -988,6 +985,7 @@ candidate,robot_bg.png,1024×1536 RGB,no,background,buildARobot,Art/Scenes (jpg)
 candidate,robot_blueprint.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a rolled plan with a simple robot outline.,buildARobot-art.md
 candidate,robot_button.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a big round glowing power button.,buildARobot-art.md
 candidate,robot_spanner.png,512×512 on mint,no,sprite,buildARobot,Art/Sprites,Button picture: a toy spanner on a bolt.,buildARobot-art.md
+candidate,sand_bg.png,1024×1536 RGB,no,background,kineticSand,Art/Scenes (jpg),"A calm craft table by a window: jars of pastel sand on a shelf in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",kineticSand-art.md
 candidate,seed_bg.png,1024×1536 RGB,no,background,seedToFlower,Art/Scenes (jpg),"A sunny potting bench: garden and pale sky through an open shed window in the top half (the plant picture sits in front of it), the wooden bench front below for the cards. No text.",seedToFlower-art.md
 candidate,seed_bud.png,1024×1024 on mint,no,sprite,seedToFlower,Art/Sprites,A taller stem with leaves and a closed bud.,seedToFlower-art.md
 candidate,seed_flower.png,1024×1024 on mint,no,sprite,seedToFlower,Art/Sprites,"The same plant with an open flower, coral petals, golden centre.",seedToFlower-art.md
@@ -1044,6 +1042,7 @@ candidate,universe_sun.png,1024×1024 on mint,no,sprite,discoverUniverse,Art/Spr
 candidate,universe_telescope.png,512×512 on mint,no,sprite,discoverUniverse,Art/Sprites,"A toy telescope on a tripod, side view, pointing up to the right, turquoise with gold bands.",discoverUniverse-art.md
 candidate,vehicle_2.png,1536×1024 on mint,no,vehicle,carWash,Art/Vehicles (4 layers),,
 candidate,vehicle_3.png,1536×1024 on mint,no,vehicle,carWash,Art/Vehicles (4 layers),,
+candidate,village_bg.png,1024×1536 RGB,no,background,alphabetVillage,Art/Scenes (jpg),,
 candidate,waterpark_bg.png,1024×1536 RGB,no,background,musicalWaterPark,Art/Scenes (jpg),"A sunny splash park: pastel tiles, palms in pots and a low wall in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",musicalWaterPark-art.md
 candidate,waterpark_drop.png,512×512 on mint,no,sprite,musicalWaterPark,Art/Sprites,Button picture: a water drop with a music note inside.,musicalWaterPark-art.md
 candidate,waterpark_fountain.png,1024×1024 on mint,no,sprite,musicalWaterPark,Art/Sprites,"A round fountain with five water jets of different heights, like organ pipes.",musicalWaterPark-art.md
@@ -1064,6 +1063,7 @@ candidate,wildlife_grassland.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,
 candidate,wildlife_gumtree.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a gum tree with a forked trunk and long leaves.,wildlifeDiscovery-art.md
 candidate,wildlife_hollow.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a round hollow high in a tree trunk.,wildlifeDiscovery-art.md
 candidate,wildlife_log.png,1024×1024 on mint,no,sprite,wildlifeDiscovery,Art/Sprites,Home: a hollow log on the ground.,wildlifeDiscovery-art.md
+candidate,words_bg.png,1024×1536 RGB,no,background,first500Words,Art/Scenes (jpg),,
 candidate,workshop_bg.png,1024×1536 RGB,no,background,robotWorkshop,Art/Scenes (jpg),"A robot repair shop: shelves of spare parts and a round window in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",robotWorkshop-art.md
 candidate,workshop_button.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a big round glowing power button.,robotWorkshop-art.md
 candidate,workshop_cloth.png,512×512 on mint,no,sprite,robotWorkshop,Art/Sprites,Button picture: a polishing cloth with a shine star.,robotWorkshop-art.md

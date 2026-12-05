@@ -2236,3 +2236,27 @@
 
 **cover_iceCreamFactory.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 918,220 bytes, sha256 `f31bd1ce84bf7d3d0f2aa059bd770fe51a901429119bdec0ce152ca9f1aa1724`
 - ✅ `cover_iceCreamFactory` → Art/Covers/cover_iceCreamFactory.jpg 1024×1024
+
+**bakery_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 30,073 bytes, sha256 `2eef47fe8c3af23e8a41233f6746d4045f6f5b6c1c6211f49f86f08d68b6ce0e`
+- ✅ `bakery_bg` → Art/Scenes/bakery_bg.jpg 1024×1536
+
+**construction_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 29,930 bytes, sha256 `2159f2797481c98a472c7f0e3dd37003cfe53cd75f6ef7307b4a15da30d375ac`
+- ✅ `construction_bg` → Art/Scenes/construction_bg.jpg 1024×1536
+
+**icecream_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 29,896 bytes, sha256 `0ec56fedecbb875de953a5574ced562e20c6233293d8cfbf73d7a5f43d207606`
+- ✅ `icecream_bg` → Art/Scenes/icecream_bg.jpg 1024×1536
+
+**next_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 75,715 bytes, sha256 `670721b9ab8236fb1403cb89c2e096527857ed3a32cf39887af4852bd0d75e7e`
+- ✅ `next_bg` → Art/Scenes/next_bg.jpg 1024×1536
+
+**opposites_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 41,740 bytes, sha256 `f9fffadea850ed0475cbf3da71bef41370c52bd5822150665b2be44a7ea24543`
+- ✅ `opposites_bg` → Art/Scenes/opposites_bg.jpg 1024×1536
+
+**sand_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 24,759 bytes, sha256 `642de4e78696faa3c8aa912b8476722a2036675a134c1fd92d95057e46c09d42`
+- ✅ `sand_bg` → Art/Scenes/sand_bg.jpg 1024×1536
+
+**village_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 45,761 bytes, sha256 `597f417a283ae968647b7ce1c12ca3ebaeac9559831c929f068c1854be39f9ec`
+- ✅ `village_bg` → Art/Scenes/village_bg.jpg 1024×1536
+
+**words_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 6,917 bytes, sha256 `5965138d9e5d3a020652b891c732d56f46be0bd11c3da5a1a68ab09bbc643d0e`
+- ✅ `words_bg` → Art/Scenes/words_bg.jpg 1024×1536

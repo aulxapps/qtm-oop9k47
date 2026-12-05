@@ -2,7 +2,7 @@
  "games": {
   "alphabetVillage": {
    "cover": "cover_alphabetVillage",
-   "scene": null,
+   "scene": "village_bg",
    "cover_palette": [
     [
      "#f0d0d0",
@@ -21,9 +21,27 @@
      0.02
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#d0d0b0",
+     0.37
+    ],
+    [
+     "#b0d0f0",
+     0.3
+    ],
+    [
+     "#f0d0b0",
+     0.16
+    ],
+    [
+     "#d0f0f0",
+     0.06
+    ]
+   ],
    "shown": [
     "cover_alphabetVillage",
+    "village_bg",
     "village_interior",
     "obj_apple",
     "obj_aeroplane",
@@ -92,7 +110,6 @@
     "obj_chick"
    ],
    "missing": [
-    "village_bg",
     "village_house_0",
     "village_house_1",
     "village_house_2",
@@ -740,7 +757,7 @@
   },
   "constructionParadise": {
    "cover": "cover_constructionParadise",
-   "scene": null,
+   "scene": "construction_bg",
    "cover_palette": [
     [
      "#50b0f0",
@@ -759,14 +776,31 @@
      0.02
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0d090",
+     0.43
+    ],
+    [
+     "#f0d0b0",
+     0.34
+    ],
+    [
+     "#b0d0f0",
+     0.09
+    ],
+    [
+     "#d0d0b0",
+     0.05
+    ]
+   ],
    "shown": [
     "cover_constructionParadise",
+    "construction_bg",
     "obj_block",
     "obj_flag"
    ],
    "missing": [
-    "construction_bg",
     "construction_house",
     "construction_tower",
     "construction_bridge",
@@ -1010,7 +1044,7 @@
   },
   "first500Words": {
    "cover": "cover_first500Words",
-   "scene": null,
+   "scene": "words_bg",
    "cover_palette": [
     [
      "#70f0b0",
@@ -1029,9 +1063,23 @@
      0.01
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.98
+    ],
+    [
+     "#f0d0d0",
+     0.01
+    ],
+    [
+     "#f0f0d0",
+     0.01
+    ]
+   ],
    "shown": [
     "cover_first500Words",
+    "words_bg",
     "obj_cow",
     "obj_pig",
     "obj_sheep",
@@ -1176,7 +1224,6 @@
     "obj_wheel"
    ],
    "missing": [
-    "words_bg",
     "words_basket",
     "obj_tractor",
     "obj_barn",
@@ -1659,7 +1706,7 @@
   },
   "iceCreamFactory": {
    "cover": "cover_iceCreamFactory",
-   "scene": null,
+   "scene": "icecream_bg",
    "cover_palette": [
     [
      "#f0d0d0",
@@ -1678,14 +1725,31 @@
      0.03
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0d0d0",
+     0.47
+    ],
+    [
+     "#d0f0f0",
+     0.45
+    ],
+    [
+     "#b0d0f0",
+     0.03
+    ],
+    [
+     "#f0f0f0",
+     0.02
+    ]
+   ],
    "shown": [
     "cover_iceCreamFactory",
+    "icecream_bg",
     "obj_strawberry",
     "obj_banana"
    ],
    "missing": [
-    "icecream_bg",
     "icecream_sundae",
     "icecream_cone",
     "icecream_lolly",
@@ -1764,7 +1828,7 @@
   },
   "kineticSand": {
    "cover": "cover_kineticSand",
-   "scene": null,
+   "scene": "sand_bg",
    "cover_palette": [
     [
      "#d0b0f0",
@@ -1783,12 +1847,29 @@
      0.03
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0d0f0",
+     0.45
+    ],
+    [
+     "#f0d0b0",
+     0.35
+    ],
+    [
+     "#f0d0d0",
+     0.12
+    ],
+    [
+     "#f0f0d0",
+     0.03
+    ]
+   ],
    "shown": [
-    "cover_kineticSand"
+    "cover_kineticSand",
+    "sand_bg"
    ],
    "missing": [
-    "sand_bg",
     "sand_tray",
     "sand_block",
     "sand_heap",
@@ -1806,7 +1887,7 @@
   },
   "littleBakery": {
    "cover": "cover_littleBakery",
-   "scene": null,
+   "scene": "bakery_bg",
    "cover_palette": [
     [
      "#f0d090",
@@ -1825,16 +1906,33 @@
      0.05
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0d0b0",
+     0.46
+    ],
+    [
+     "#f0d0d0",
+     0.28
+    ],
+    [
+     "#f0d090",
+     0.18
+    ],
+    [
+     "#b0d0f0",
+     0.03
+    ]
+   ],
    "shown": [
     "cover_littleBakery",
+    "bakery_bg",
     "obj_egg",
     "obj_milk",
     "obj_honey",
     "obj_strawberry"
    ],
    "missing": [
-    "bakery_bg",
     "bakery_bowl",
     "bakery_bowl_batter",
     "bakery_oven",
@@ -2481,7 +2579,7 @@
   },
   "oppositesAdventure": {
    "cover": "cover_oppositesAdventure",
-   "scene": null,
+   "scene": "opposites_bg",
    "cover_palette": [
     [
      "#b0f0f0",
@@ -2500,12 +2598,29 @@
      0.02
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#f0f0b0",
+     0.25
+    ],
+    [
+     "#d0d070",
+     0.24
+    ],
+    [
+     "#d0f0f0",
+     0.17
+    ],
+    [
+     "#b0d0f0",
+     0.12
+    ]
+   ],
    "shown": [
-    "cover_oppositesAdventure"
+    "cover_oppositesAdventure",
+    "opposites_bg"
    ],
    "missing": [
-    "opposites_bg",
     "opposites_hot",
     "opposites_cold",
     "opposites_big",
@@ -3746,7 +3861,7 @@
   },
   "whatHappensNext": {
    "cover": "cover_whatHappensNext",
-   "scene": null,
+   "scene": "next_bg",
    "cover_palette": [
     [
      "#b0f0f0",
@@ -3765,9 +3880,27 @@
      0.03
     ]
    ],
-   "scene_palette": null,
+   "scene_palette": [
+    [
+     "#d0d0f0",
+     0.45
+    ],
+    [
+     "#f0d0b0",
+     0.34
+    ],
+    [
+     "#f0d0f0",
+     0.1
+    ],
+    [
+     "#b0d0f0",
+     0.03
+    ]
+   ],
    "shown": [
     "cover_whatHappensNext",
+    "next_bg",
     "next_egg",
     "next_caterpillar",
     "next_chick",
@@ -3775,7 +3908,6 @@
     "next_frog"
    ],
    "missing": [
-    "next_bg",
     "next_raincloud",
     "next_icecube",
     "next_dough",
@@ -3961,6 +4093,14 @@
   {
    "kind": "scene",
    "games": [
+    "alphabetVillage",
+    "surpriseEggKingdom"
+   ],
+   "distance": 5.8
+  },
+  {
+   "kind": "scene",
+   "games": [
     "animalSpa",
     "colourLab"
    ],
@@ -4025,10 +4165,42 @@
   {
    "kind": "scene",
    "games": [
+    "first500Words",
+    "numberConstruction"
+   ],
+   "distance": 5.9
+  },
+  {
+   "kind": "scene",
+   "games": [
     "healthyHabits",
     "oceanLab"
    ],
    "distance": 4.9
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "iceCreamFactory",
+    "recyclingCentre"
+   ],
+   "distance": 3.1
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "iceCreamFactory",
+    "roadSafetyTown"
+   ],
+   "distance": 5.0
+  },
+  {
+   "kind": "scene",
+   "games": [
+    "kineticSand",
+    "myLittleDragon"
+   ],
+   "distance": 3.7
   },
   {
    "kind": "scene",
@@ -4234,8 +4406,8 @@
  "summary": {
   "games": 63,
   "with_cover": 63,
-  "with_scene": 54,
+  "with_scene": 62,
   "identical_pairs": 0,
-  "look_alike": 32
+  "look_alike": 37
  }
 }

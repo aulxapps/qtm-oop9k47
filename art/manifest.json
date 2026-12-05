@@ -474,7 +474,8 @@
     "obj_jellyfish",
     "obj_snail",
     "obj_horse",
-    "obj_ladybird"
+    "obj_ladybird",
+    "village_bg"
    ]
   },
   "numberIsland": {
@@ -3191,7 +3192,8 @@
     "obj_horse",
     "obj_ladybird",
     "obj_possum",
-    "cover_first500Words"
+    "cover_first500Words",
+    "words_bg"
    ]
   },
   "livingStorybooks": {
@@ -4649,7 +4651,8 @@
     "next_chick",
     "next_caterpillar",
     "next_butterfly",
-    "next_frog"
+    "next_frog",
+    "next_bg"
    ]
   },
   "oppositesAdventure": {
@@ -4746,7 +4749,8 @@
     ]
    ],
    "pendingApproval": [
-    "cover_oppositesAdventure"
+    "cover_oppositesAdventure",
+    "opposites_bg"
    ]
   },
   "aroundTheWorld": {
@@ -4955,7 +4959,8 @@
     "obj_strawberry",
     "obj_milk",
     "obj_honey",
-    "cover_littleBakery"
+    "cover_littleBakery",
+    "bakery_bg"
    ]
   },
   "myLittleDragon": {
@@ -5121,7 +5126,8 @@
    "pendingApproval": [
     "obj_flag",
     "obj_block",
-    "cover_constructionParadise"
+    "cover_constructionParadise",
+    "construction_bg"
    ]
   },
   "themePark": {
@@ -5254,7 +5260,8 @@
    "pendingApproval": [
     "obj_strawberry",
     "obj_banana",
-    "cover_iceCreamFactory"
+    "cover_iceCreamFactory",
+    "icecream_bg"
    ]
   },
   "animalSpa": {
@@ -6380,7 +6387,8 @@
     ]
    ],
    "pendingApproval": [
-    "cover_kineticSand"
+    "cover_kineticSand",
+    "sand_bg"
    ]
   },
   "spaceStation": {
