@@ -32,6 +32,16 @@ final class FunnyVoice {
 
     private var teachingUntil: CFTimeInterval = 0
 
+    /// A route line (RouteAudio invitation/reaction) in the silly voice. Unlike say(), it holds off the engine's tap
+    /// chatter (say()) for its own length, so a cheer is not cut mid-word by "Wheee!"; teaching (teach(), Phonics,
+    /// the narrator) still always wins.
+    func line(_ text: String) {
+        guard AppSettings.soundEnabled, AppSettings.voiceEnabled else { return }
+        speak(text, pitch: 1.75, rate: 0.5)
+        teachingUntil = max(teachingUntil, CACurrentMediaTime() + Self.chatterHold(for: text))
+    }
+    static func chatterHold(for text: String) -> CFTimeInterval { 0.8 + Double(text.count) * 0.065 }
+
     /// Stops anything mid-sentence (leaving, pausing or backgrounding a game).
     func stop() { synth.stopSpeaking(at: .immediate) }
 

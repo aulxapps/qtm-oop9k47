@@ -64,9 +64,12 @@ final class RouteAudio {
     }
     static func handsOver(now: TimeInterval, ownLineUntil: TimeInterval, emitting: Bool) -> Bool { !emitting && now < ownLineUntil }
     private static func speakOwn(_ line: String) {
-        emitting = true; FunnyVoice.shared.say(line, minGap: 0); emitting = false
-        ownLineUntil = CACurrentMediaTime() + ownLineHold
+        let before = speechStarts
+        emitting = true; FunnyVoice.shared.line(line); emitting = false
+        if speechStarts > before { ownLineUntil = CACurrentMediaTime() + ownLineHold }   // only a line that really started can be handed over
     }
+    /// A route's exit only ends that route: SwiftUI may deliver the old game's onDisappear after the next game appeared.
+    static func shouldLeave(current: String?, leaving: String) -> Bool { current == leaving }
 
     static var anyoneSpeaking: Bool { FunnyVoice.shared.isSpeaking || Phonics.shared.isSpeaking || LearningNarrator.shared.isNarrating }
     static var voiceAllowed: Bool { AppSettings.soundEnabled && AppSettings.voiceEnabled && !FunnyVoice.suppressed }
@@ -94,24 +97,34 @@ final class RouteAudio {
 
     // MARK: Lifecycle (GamePlayerView)
 
-    /// Call after the game's name has been spoken.
-    func enter(_ id: String) {
-        leave()
-        route = id; reactions = 0; lastReaction = -1000; paused = false
+    /// A game appears: stop anything left over from the previous game, say this game's name, then (if the game stays
+    /// quiet) its invitation. Nothing is stopped after the name, so the name and the game's first line are never cut.
+    func enter(_ id: String, name: String, paused p: Bool) {
+        pending?.cancel(); pending = nil; Self.ownLineUntil = 0
+        stopVoices()
+        route = id; reactions = 0; lastReaction = -1000; paused = p
+        if !p { FunnyVoice.shared.teach(name) }            // entering while paused (sheet, rest time) stays silent
         baseline = Self.speechStarts
+        guard !p else { return }
         let work = DispatchWorkItem { [weak self] in self?.inviteIfQuiet() }
         pending = work
         DispatchQueue.main.asyncAfter(deadline: .now() + Self.inviteDelay, execute: work)
     }
 
-    func leave() {
+    /// A game goes away. Ignored (returns false) if another game has already appeared, so the caller leaves the next
+    /// game's music and narration alone too.
+    @discardableResult func leave(_ id: String) -> Bool {
+        guard Self.shouldLeave(current: route, leaving: id) else { return false }
         pending?.cancel(); pending = nil; route = nil; Self.ownLineUntil = 0
-        FunnyVoice.shared.stop(); Phonics.shared.stop()
+        stopVoices()
+        return true
     }
+
+    private func stopVoices() { FunnyVoice.shared.stop(); Phonics.shared.stop() }
 
     func setPaused(_ p: Bool) {
         paused = p
-        if p { pending?.cancel(); pending = nil; FunnyVoice.shared.stop(); Phonics.shared.stop() }
+        if p { pending?.cancel(); pending = nil; stopVoices() }
     }
 
     private func inviteIfQuiet() {

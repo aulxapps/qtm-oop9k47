@@ -104,8 +104,8 @@ for group, gid, title, world, cls in routes:
 
 # shared lifecycle + no-overlap wiring
 gpv = read('PoopMachine/Wonderverse/Library/GamePlayerView.swift')
-for need, why in [(r'teach\(entry\.spokenName\)[\s\S]{0,200}RouteAudio\.shared\.enter\(entry\.id\)', 'enter after the name'),
-                  (r'onDisappear \{[^}]*RouteAudio\.shared\.leave\(\)', 'leave on exit'),
+for need, why in [(r'RouteAudio\.shared\.enter\(entry\.id, name: entry\.spokenName, paused: paused\)', 'enter speaks the name itself, with the real pause state'),
+                  (r'onDisappear \{ if RouteAudio\.shared\.leave\(entry\.id\) \{ OopsyMusic\.shared\.leave\(\); LearningNarrator\.shared\.stop\(\) \} \}', 'leave scoped to this route (a late onDisappear must not end the next game)'),
                   (r'onChange\(of: paused\)[^\n]*RouteAudio\.shared\.setPaused\(p\)', 'pause/background'),
                   (r'accessibilityAction\(named: "Hear what to do"\) \{ RouteAudio\.shared\.replay\(\) \}', 'replay action')]:
     if not re.search(need, gpv): fail(f'GamePlayerView: {why} wiring missing')
@@ -116,12 +116,21 @@ if ln.count('synth.speak(') != ln.count('RouteAudio.noteSpeech(); synth.speak(')
 for need in ['startsSinceEntry == 0', '!speaking', 'count < maxReactions', 'now - lastReaction >= reactionGap', 'now - lastSpeech >= quietAfterSpeech',
              'AppSettings.soundEnabled && AppSettings.voiceEnabled', 'if p { pending?.cancel()', 'handsOver(now: now', '!emitting && now < ownLineUntil']:
     if need not in RA: fail(f'RouteAudio rule missing: {need}')
-if RA.count('Self.speakOwn(') != 3 or RA.count('FunnyVoice.shared.say(') != 1: fail('a RouteAudio line bypasses speakOwn (hand-over)')
+# lifecycle order (audit 2026-12-06): leftovers are stopped BEFORE the name, never after it; a stale leave is ignored;
+# a line that did not start never cuts a game's line; RouteAudio lines hold off the engine's tap chatter
+enter = RA[RA.find('func enter('): RA.find('func leave(')]
+if not re.search(r'stopVoices\(\)[\s\S]*FunnyVoice\.shared\.teach\(name\)[\s\S]*baseline = Self\.speechStarts', enter) or 'leave()' in enter:
+    fail('enter must stop leftovers, then speak the name, then take the baseline (never stop after the name)')
+if 'guard Self.shouldLeave(current: route, leaving: id)' not in RA: fail('leave is not scoped to its own route')
+if 'if speechStarts > before { ownLineUntil' not in RA: fail('a RouteAudio line that never started can still cut a game line')
+if 'FunnyVoice.shared.line(' not in RA or 'func line(' not in read('PoopMachine/Audio/FunnyVoice.swift'): fail('RouteAudio lines are not protected from tap chatter')
+if 'teach(entry.spokenName)' in gpv: fail('GamePlayerView speaks the name outside RouteAudio.enter')
+if RA.count('Self.speakOwn(') != 3 or RA.count('FunnyVoice.shared.line(') != 1: fail('a RouteAudio line bypasses speakOwn (hand-over)')
 gap = re.search(r'reactionGap: TimeInterval = (\d+)', RA); cap = re.search(r'maxReactions = (\d+)', RA)
 if not gap or int(gap.group(1)) < 15 or not cap or int(cap.group(1)) > 4: fail('reaction cooldown/cap relaxed')
 if 'AVAudioRecorder' in ''.join(SRC.values()) or re.search(r'URLSession|https?://', RA): fail('recording or network in route audio')
 tests = read('PoopMachineTests/RouteAudioTests.swift') if os.path.exists(R('PoopMachineTests/RouteAudioTests.swift')) else ''
-for t in ['testEveryRouteHasItsOwnInvitation', 'testInvitationNeverOverlapsAGamesOwnLine', 'testReactionsAreRareAndNeverOverlap', 'testAGameLineThatStartsLateCutsTheRouteLine']:
+for t in ['testEveryRouteHasItsOwnInvitation', 'testInvitationNeverOverlapsAGamesOwnLine', 'testReactionsAreRareAndNeverOverlap', 'testAGameLineThatStartsLateCutsTheRouteLine', 'testALateExitNeverEndsTheNextGame', 'testRouteLinesHoldOffChatterForTheirLength']:
     if t not in tests: fail(f'unit test {t} missing')
 
 changed = sorted(set(changed))

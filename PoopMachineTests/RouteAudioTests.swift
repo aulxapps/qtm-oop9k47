@@ -65,3 +65,25 @@ extension RouteAudioTests {
         XCTAssertFalse(RouteAudio.handsOver(now: 13, ownLineUntil: 12, emitting: false), "nothing of ours is playing")
     }
 }
+
+// Lifecycle audit 2026-12-06: the name is no longer cut by enter(); a late onDisappear never ends the next game;
+// a route line holds off the engine's tap chatter for its own length.
+extension RouteAudioTests {
+    func testALateExitNeverEndsTheNextGame() {
+        XCTAssertTrue(RouteAudio.shouldLeave(current: "piano", leaving: "piano"))
+        XCTAssertFalse(RouteAudio.shouldLeave(current: "jelly", leaving: "piano"), "piano's onDisappear arrived after jelly appeared")
+        XCTAssertFalse(RouteAudio.shouldLeave(current: nil, leaving: "piano"))
+        let a = RouteAudio.shared
+        a.enter("piano", name: "Piano", paused: true)        // paused: nothing scheduled, nothing spoken by the test host's switches
+        a.enter("jelly", name: "Jelly", paused: true)
+        XCTAssertFalse(a.leave("piano"), "stale exit ignored")
+        XCTAssertEqual(a.route, "jelly")
+        XCTAssertTrue(a.leave("jelly"))
+        XCTAssertNil(a.route)
+    }
+
+    func testRouteLinesHoldOffChatterForTheirLength() {
+        XCTAssertGreaterThan(FunnyVoice.chatterHold(for: "Wow, what a beautiful tune!"), 2)
+        XCTAssertLessThan(FunnyVoice.chatterHold(for: "Pop!"), 1.2)
+    }
+}
