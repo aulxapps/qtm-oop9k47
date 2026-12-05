@@ -1,0 +1,87 @@
+{
+ "batch": "batch27",
+ "script": "scripts/compose_art_batch27.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "cover_fantasyCastle": {
+   "game": "fantasyCastle",
+   "source_sha256": "880fea19b2ad9cc2d64d02373ba76a14946b65ab57fea7319a621f4de8b63953",
+   "bundled": "PoopMachine/Art/Covers/cover_fantasyCastle.jpg",
+   "bundled_sha256": "0005b52b5db0d7d000465ec60f251b4764b4390850cb72a0d462500cbc877141",
+   "bundled_bytes": 51271,
+   "made_from": "drawn entirely in the script (the gatehouse on a hill, pennants, a rainbow path to the gate, clouds)"
+  },
+  "castle_bg": {
+   "game": "fantasyCastle",
+   "source_sha256": "00f116e591c84546e5fa5e3717da2bc5bc919fabb538244817c5564c039aa144",
+   "bundled": "PoopMachine/Art/Scenes/castle_bg.jpg",
+   "bundled_sha256": "28c3508456be3b0a061e9645e08cf8a86c7d2a2cfe3ba8435fc71ec0d0b9e8e1",
+   "bundled_bytes": 27407,
+   "made_from": "drawn entirely in the script (sky, far rainbow, clouds and soft hills in the top third, plain floor, plain strip)"
+  },
+  "castle_gatehouse": {
+   "game": "fantasyCastle",
+   "source_sha256": "2d6b3d228a01d4c5ffe7a09128f03a25f2e5cb09f49014e44e32f85603ccfa00",
+   "bundled": "PoopMachine/Art/Sprites/castle_gatehouse.png",
+   "bundled_sha256": "34800979f002a6d8873a60d6d794a0ae5bb30fae7183102003e0122dd21a94aa",
+   "bundled_bytes": 91256,
+   "made_from": "drawn entirely in the script"
+  },
+  "castle_hall": {
+   "game": "fantasyCastle",
+   "source_sha256": "23c1ff629b2c094ff1f56c150bd4f411323dcb0275d501cbdc9b743e0d189b82",
+   "bundled": "PoopMachine/Art/Sprites/castle_hall.png",
+   "bundled_sha256": "f87ba084d05d8750534f905a34eb83a636442155f7e8ab4dcc3271622ac454b7",
+   "bundled_bytes": 59878,
+   "made_from": "drawn entirely in the script"
+  },
+  "castle_garden": {
+   "game": "fantasyCastle",
+   "source_sha256": "b336e9c6e16908a4982a98cc6a43c786aef6f395fcbca90dc9007c153fa4e0f2",
+   "bundled": "PoopMachine/Art/Sprites/castle_garden.png",
+   "bundled_sha256": "633b7e0dd6c99b685976fb763e73a58c0e40f4a4b2867f6a89ae4f38af6219c4",
+   "bundled_bytes": 71400,
+   "made_from": "drawn entirely in the script"
+  },
+  "castle_gate": {
+   "game": "fantasyCastle",
+   "source_sha256": "cde63d66ee6dfd3807c012e8d3caff531a07f108095feacf708d8c1ff4ea76f3",
+   "bundled": "PoopMachine/Art/Sprites/castle_gate.png",
+   "bundled_sha256": "6ebeb92d168c6fd80ff7a54e95173fe55c19f268a85fad7f241e2c0698fdb374",
+   "bundled_bytes": 76880,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "castle_horn": {
+   "game": "fantasyCastle",
+   "source_sha256": "595ae5f7fcb28288e7eee7b80bb51d7778a684ce285fcf9718004e2f1fdb7339",
+   "bundled": "PoopMachine/Art/Sprites/castle_horn.png",
+   "bundled_sha256": "c36e453dd043fef9b3f5ba30f06a2d121ae925f95b8dc57a2641a784b7edd577",
+   "bundled_bytes": 48160,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "castle_dance": {
+   "game": "fantasyCastle",
+   "source_sha256": "4d6b1353ad2f1ccaecd370183059b81ad1f68cbadd5acb205bb0c0c532bbbd77",
+   "bundled": "PoopMachine/Art/Sprites/castle_dance.png",
+   "bundled_sha256": "750e5fc1f2d7c3864acd9c82b9e0877f20af08578f6f6be8fe703efc2e548254",
+   "bundled_bytes": 107368,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "castle_can": {
+   "game": "fantasyCastle",
+   "source_sha256": "68d67bf4108d01eca17f8b2113cbb8d0dca7186713c27f11411787f91571c2ce",
+   "bundled": "PoopMachine/Art/Sprites/castle_can.png",
+   "bundled_sha256": "576c02f1323379cdd5870e86a87fbdbf8ef3a7f5ec691f809bdef4f3ed02d2f7",
+   "bundled_bytes": 93750,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "castle_wand": {
+   "game": "fantasyCastle",
+   "source_sha256": "561bae07fdf3f7e17a2c0bc7cbb16b68fc7307630283f9076115664cfeb9965c",
+   "bundled": "PoopMachine/Art/Sprites/castle_wand.png",
+   "bundled_sha256": "73da2b6158477783c6e03a81d06091fffcf780f3b096bf98244af4eea146cfc3",
+   "bundled_bytes": 89440,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  }
+ }
+}

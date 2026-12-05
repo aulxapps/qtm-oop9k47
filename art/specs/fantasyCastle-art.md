@@ -1,6 +1,6 @@
 # Art for Fantasy Castle (`fantasyCastle`)
 
-Status: gameplay built, developer-only. 0 of 16 files present.  Stand-ins are shown under the developer switch only. Style, palette and the mint cut-out
+Status: gameplay built, developer-only. Every file present as a candidate awaiting owner approval (batches 23, 26, 27 and shared objects).  Stand-ins are shown under the developer switch only. Style, palette and the mint cut-out
 rule: see `alphabet-village-and-car-wash-remaining-art.md`. No text on anything.
 
 | File | Size | What it is |

@@ -1486,3 +1486,39 @@
 
 **obj_stethoscope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 76,984 bytes, sha256 `84babbfc5b474869dfaacd2b0ea4fe8fc4e629779365511b4578f2870ba1d39a`
 - ✅ `obj_stethoscope` → Art/Objects/obj_stethoscope.png 618×900 RGBA (subject fills 46% of its box)
+
+**castle_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 45,148 bytes, sha256 `00f116e591c84546e5fa5e3717da2bc5bc919fabb538244817c5564c039aa144`
+- ✅ `castle_bg` → Art/Scenes/castle_bg.jpg 1024×1536
+
+**castle_can.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 86,245 bytes, sha256 `68d67bf4108d01eca17f8b2113cbb8d0dca7186713c27f11411787f91571c2ce`
+- ✅ `castle_can` → Art/Sprites/castle_can.png 761×731 RGBA (subject fills 56% of its box)
+
+**castle_dance.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 127,634 bytes, sha256 `aecb04186c1f673eb4eca440a27c8f55fc09f6180e6080010375220d45d62130`
+- ✅ `castle_dance` → Art/Sprites/castle_dance.png 745×450 RGBA (subject fills 62% of its box)
+
+**castle_garden.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 68,242 bytes, sha256 `b336e9c6e16908a4982a98cc6a43c786aef6f395fcbca90dc9007c153fa4e0f2`
+- ✅ `castle_garden` → Art/Sprites/castle_garden.png 875×661 RGBA (subject fills 94% of its box)
+
+**castle_gate.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 74,900 bytes, sha256 `cde63d66ee6dfd3807c012e8d3caff531a07f108095feacf708d8c1ff4ea76f3`
+- ✅ `castle_gate` → Art/Sprites/castle_gate.png 715×831 RGBA (subject fills 82% of its box)
+
+**castle_gatehouse.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 82,693 bytes, sha256 `2d6b3d228a01d4c5ffe7a09128f03a25f2e5cb09f49014e44e32f85603ccfa00`
+- ✅ `castle_gatehouse` → Art/Sprites/castle_gatehouse.png 895×861 RGBA (subject fills 64% of its box)
+
+**castle_hall.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 55,861 bytes, sha256 `23c1ff629b2c094ff1f56c150bd4f411323dcb0275d501cbdc9b743e0d189b82`
+- ✅ `castle_hall` → Art/Sprites/castle_hall.png 895×831 RGBA (subject fills 97% of its box)
+
+**castle_horn.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 44,751 bytes, sha256 `595ae5f7fcb28288e7eee7b80bb51d7778a684ce285fcf9718004e2f1fdb7339`
+- ✅ `castle_horn` → Art/Sprites/castle_horn.png 851×630 RGBA (subject fills 43% of its box)
+
+**castle_wand.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 83,249 bytes, sha256 `561bae07fdf3f7e17a2c0bc7cbb16b68fc7307630283f9076115664cfeb9965c`
+- ✅ `castle_wand` → Art/Sprites/castle_wand.png 458×831 RGBA (subject fills 31% of its box)
+
+**cover_fantasyCastle.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 161,838 bytes, sha256 `880fea19b2ad9cc2d64d02373ba76a14946b65ab57fea7319a621f4de8b63953`
+- ✅ `cover_fantasyCastle` → Art/Covers/cover_fantasyCastle.jpg 1024×1024
+
+**castle_dance.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 123,103 bytes, sha256 `d67cddbc7eeaf7fedd8a0bc82988c3ad514344a3673b262b21c91204b11c89e5`
+- ✅ `castle_dance` → Art/Sprites/castle_dance.png 784×470 RGBA (subject fills 66% of its box)
+
+**castle_dance.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 102,796 bytes, sha256 `4d6b1353ad2f1ccaecd370183059b81ad1f68cbadd5acb205bb0c0c532bbbd77`
+- ✅ `castle_dance` → Art/Sprites/castle_dance.png 719×430 RGBA (subject fills 65% of its box)

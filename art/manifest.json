@@ -6303,7 +6303,17 @@
     "obj_flag",
     "obj_lantern",
     "obj_crown",
-    "obj_cape"
+    "obj_cape",
+    "cover_fantasyCastle",
+    "castle_bg",
+    "castle_gatehouse",
+    "castle_hall",
+    "castle_garden",
+    "castle_gate",
+    "castle_horn",
+    "castle_dance",
+    "castle_can",
+    "castle_wand"
    ]
   },
   "happyFarm": {

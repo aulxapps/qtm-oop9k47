@@ -124,7 +124,6 @@ missing,cover_animalDoctor.png,1024×1024 RGB,no,cover,animalDoctor,Art/Covers (
 missing,cover_animalFashionStudio.png,1024×1024 RGB,no,cover,animalFashionStudio,Art/Covers (jpg),Cover: a cat in a hat and scarf posing on a tiny catwalk while a puppy holds a toy camera. No text.,animalFashionStudio-art.md
 missing,cover_buildARobot.png,1024×1024 RGB,no,cover,buildARobot,Art/Covers (jpg),"Cover: a half-built friendly robot on a workbench, its head being lowered on, a spanner beside it. No text.",buildARobot-art.md
 missing,cover_constructionParadise.png,1024×1024 RGB,no,cover,constructionParadise,Art/Covers (jpg),"Cover: a toy crane lifting a roof onto a little house, a digger beside it. No text.",constructionParadise-art.md
-missing,cover_fantasyCastle.png,1024×1024 RGB,no,cover,fantasyCastle,Art/Covers (jpg),Cover: a pastel storybook castle on a hill with flags flying and a rainbow path to its gate. No text.,fantasyCastle-art.md
 missing,cover_feelingsVillage.png,1024×1024 RGB,no,cover,feelingsVillage,Art/Covers (jpg),"Cover: four little houses with a happy, a sad, a sleepy and a surprised face in their round windows. No text.",feelingsVillage-art.md
 missing,cover_first500Words.png,1024×1024 RGB,no,cover,first500Words,Art/Covers (jpg),,
 missing,cover_happyFarm.png,1024×1024 RGB,no,cover,happyFarm,Art/Covers (jpg),"Cover: a little barn with a cow, two hens and a row of carrots growing, sun overhead. No text.",happyFarm-art.md
@@ -152,15 +151,6 @@ missing,bakery_treat_biscuit.png,1024×1024 on mint,no,sprite,littleBakery,Art/S
 missing,bakery_treat_bread.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,One golden loaf on a board.,littleBakery-art.md
 missing,bakery_treat_cake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"One round plain sponge cake on a stand, flat top.",littleBakery-art.md
 missing,bakery_treat_cupcake.png,1024×1024 on mint,no,sprite,littleBakery,Art/Sprites,"Three plain cupcakes on a small tray, **un-iced and plain on top** (toppings are added in the game).",littleBakery-art.md
-missing,castle_bg.png,1024×1536 RGB,no,background,fantasyCastle,Art/Scenes (jpg),"Rolling storybook hills, a far rainbow and fluffy clouds in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",fantasyCastle-art.md
-missing,castle_can.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a small watering can.,fantasyCastle-art.md
-missing,castle_dance.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: two dancing shoes with motion marks.,fantasyCastle-art.md
-missing,castle_garden.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites,A walled castle garden with one empty flower bed and a little fountain.,fantasyCastle-art.md
-missing,castle_gate.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a gate opening.,fantasyCastle-art.md
-missing,castle_gatehouse.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites,"A storybook castle front with a big arched gate, closed, pastel stone and coral roofs.",fantasyCastle-art.md
-missing,castle_hall.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites,"A castle hall with a small throne and a dance floor, **nobody there**.",fantasyCastle-art.md
-missing,castle_horn.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a royal trumpet with a banner (no symbol).,fantasyCastle-art.md
-missing,castle_wand.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a star wand.,fantasyCastle-art.md
 missing,construction_bg.png,1024×1536 RGB,no,background,constructionParadise,Art/Scenes (jpg),"Toy building site: sky and soft hills, a flat sandy plot filling rows 300–950 (the building appears there), plain ground below for the tray. No buildings or vehicles painted in.",constructionParadise-art.md
 missing,construction_bridge.png,1024×1024 on mint,no,sprite,constructionParadise,Art/Sprites,"The three finished builds, front view, centred, standing on the bottom edge: a cosy house (brick walls, plank trim, one window, door, red-free coral roof); a block tower with a flag; a plank-and-rope bridge on two brick piers. Shown faint while building and full when done.",constructionParadise-art.md
 missing,construction_brush.png,512×512 on mint,no,sprite,constructionParadise,Art/Sprites,"Button pictures: toy crane, paint brush with paint on it, toy digger, toy hammer. Bold and simple (shown about 55 pt).",constructionParadise-art.md
@@ -780,6 +770,7 @@ candidate,cover_bubbleUniverse.png,1024×1024 RGB,no,cover,bubbleUniverse,Art/Co
 candidate,cover_colourLab.png,1024×1024 RGB,no,cover,colourLab,Art/Covers (jpg),"Cover: red, yellow and blue flasks on a shelf, a mixing bowl and a paintbrush on a bench. No text.",colourLab-art.md
 candidate,cover_dinoNursery.png,1024×1024 RGB,no,cover,dinoNursery,Art/Covers (jpg),"Cover: a nest with a whole egg and a cracked egg, a melon slice, a sleepy volcano. No text.",dinoNursery-art.md
 candidate,cover_discoverUniverse.png,1024×1024 RGB,no,cover,discoverUniverse,Art/Covers (jpg),"Cover: a toy telescope under a sky with a moon, a ringed planet and a little rocket. No text.",discoverUniverse-art.md
+candidate,cover_fantasyCastle.png,1024×1024 RGB,no,cover,fantasyCastle,Art/Covers (jpg),Cover: a pastel storybook castle on a hill with flags flying and a rainbow path to its gate. No text.,fantasyCastle-art.md
 candidate,cover_healthyHabits.png,1024×1024 RGB,no,cover,healthyHabits,Art/Covers (jpg),"Cover: a toothbrush, a bar of soap and an apple standing together like friends, sparkles around them. No text.",healthyHabits-art.md
 candidate,cover_interactiveDollhouse.png,1024×1024 RGB,no,cover,interactiveDollhouse,Art/Covers (jpg),Cover: an open-fronted dollhouse with three cosy rooms lit warmly. No text.,interactiveDollhouse-art.md
 candidate,cover_littleSupermarket.png,1024×1024 RGB,no,cover,littleSupermarket,Art/Covers (jpg),Cover: Panda at a little toy shop counter with a basket of fruit and bread. No text.,littleSupermarket-art.md
@@ -829,6 +820,15 @@ candidate,bubbles_bowl.png,1024×1024 on mint,no,sprite,bubbleUniverse,Art/Sprit
 candidate,bubbles_giant.png,1024×1024 on mint,no,sprite,bubbleUniverse,Art/Sprites,"One very large, clear soap bubble with a rainbow sheen, **empty**.",bubbleUniverse-art.md
 candidate,bubbles_machine.png,1024×1024 on mint,no,sprite,bubbleUniverse,Art/Sprites,A friendly toy bubble machine with a round opening.,bubbleUniverse-art.md
 candidate,bubbles_pop.png,512×512 on mint,no,sprite,bubbleUniverse,Art/Sprites,Button picture: a small bubble bursting into sparkles.,bubbleUniverse-art.md
+candidate,castle_bg.png,1024×1536 RGB,no,background,fantasyCastle,Art/Scenes (jpg),"Rolling storybook hills, a far rainbow and fluffy clouds in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",fantasyCastle-art.md
+candidate,castle_can.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a small watering can.,fantasyCastle-art.md
+candidate,castle_dance.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: two dancing shoes with motion marks.,fantasyCastle-art.md
+candidate,castle_garden.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites,A walled castle garden with one empty flower bed and a little fountain.,fantasyCastle-art.md
+candidate,castle_gate.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a gate opening.,fantasyCastle-art.md
+candidate,castle_gatehouse.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites,"A storybook castle front with a big arched gate, closed, pastel stone and coral roofs.",fantasyCastle-art.md
+candidate,castle_hall.png,1024×1024 on mint,no,sprite,fantasyCastle,Art/Sprites,"A castle hall with a small throne and a dance floor, **nobody there**.",fantasyCastle-art.md
+candidate,castle_horn.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a royal trumpet with a banner (no symbol).,fantasyCastle-art.md
+candidate,castle_wand.png,512×512 on mint,no,sprite,fantasyCastle,Art/Sprites,Button picture: a star wand.,fantasyCastle-art.md
 candidate,colourlab_bg.png,1024×1536 RGB,no,background,colourLab,Art/Scenes (jpg),"Lab wall with one shelf and a wooden bench. The scene draws its flasks above the shelf and its bowl above the bench, so those places stay plain.",colourLab-art.md
 candidate,dinonursery_bg.png,1024×1536 RGB,no,background,dinoNursery,Art/Scenes (jpg),"Warm sky, a sleepy volcano, leaf fronds, plain ground. The scene draws its nest on the ground, so it stays plain.",dinoNursery-art.md
 candidate,doctor_bg.png,1024×1536 RGB,no,background,animalDoctor,Art/Scenes (jpg),"A friendly vet room: height chart with paw prints (no numbers) and a window in the top third, a padded table across rows 300–950 (the patient sits there), a cupboard front below for the tray. No text.",animalDoctor-art.md
