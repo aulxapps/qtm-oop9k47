@@ -64,5 +64,15 @@
  "obj_trex": "alphabetVillage",
  "obj_unicorn": "alphabetVillage",
  "obj_yak": "alphabetVillage",
- "workshop_sleepy": "robotWorkshop"
+ "workshop_sleepy": "robotWorkshop",
+ "feelings_happy": "feelingsVillage",
+ "feelings_sad": "feelingsVillage",
+ "feelings_sleepy": "feelingsVillage",
+ "feelings_surprised": "feelingsVillage",
+ "obj_chick": "alphabetVillage",
+ "obj_dog": "alphabetVillage",
+ "obj_goat": "alphabetVillage",
+ "obj_hippo": "alphabetVillage",
+ "obj_jellyfish": "alphabetVillage",
+ "obj_snail": "alphabetVillage"
 }

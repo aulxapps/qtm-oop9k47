@@ -1954,3 +1954,33 @@
 
 **workshop_sleepy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 445,467 bytes, sha256 `5f4ee9def786d38630d79b7b798ba64861aa457e5efee61367e009b2bed836ad`
 - ✅ `workshop_sleepy` → Art/Sprites/workshop_sleepy.png 628×888 RGBA (subject fills 61% of its box)
+
+**feelings_happy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 446,267 bytes, sha256 `e0292f142a99d863d8bfbf8be4fc8ca28ac1c67044530fa2a666265560db7c3a`
+- ✅ `feelings_happy` → Art/Sprites/feelings_happy.png 775×783 RGBA (subject fills 76% of its box)
+
+**feelings_sad.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 426,861 bytes, sha256 `fcfb63c4212ccdc05f846f54a5e727bad2d7534003e3aaf4cfd41883a5dbc5aa`
+- ✅ `feelings_sad` → Art/Sprites/feelings_sad.png 776×783 RGBA (subject fills 76% of its box)
+
+**feelings_sleepy.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 440,847 bytes, sha256 `7a925a029c69240f7ed4c70e176bf29b39b426fdae9a6c61c63b153efba178f2`
+- ✅ `feelings_sleepy` → Art/Sprites/feelings_sleepy.png 777×783 RGBA (subject fills 76% of its box)
+
+**feelings_surprised.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 436,841 bytes, sha256 `ab4336532b1b9c52b0bd572be51ba1cd7983e0386dca4830b9dd66cbd2b30ba0`
+- ✅ `feelings_surprised` → Art/Sprites/feelings_surprised.png 776×783 RGBA (subject fills 76% of its box)
+
+**obj_chick.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 500,245 bytes, sha256 `029ed489c41702607edb99f6d6cba06d26a2629833d4ea475f62e4a7182cf258`
+- ✅ `obj_chick` → Art/Objects/obj_chick.png 564×852 RGBA (subject fills 65% of its box)
+
+**obj_dog.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 514,464 bytes, sha256 `374797d9fc9bffbe4caeb845b07d4a06683dea683803c8a99e3f90d70a393763`
+- ✅ `obj_dog` → Art/Objects/obj_dog.png 748×808 RGBA (subject fills 56% of its box)
+
+**obj_goat.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 458,496 bytes, sha256 `60019aa20608a951bd1b448d9a1744e0d5a462d9d5645d8e9abaaaa601335d16`
+- ✅ `obj_goat` → Art/Objects/obj_goat.png 717×900 RGBA (subject fills 51% of its box)
+
+**obj_hippo.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 533,640 bytes, sha256 `3e590eca498b3451d0f44493c92d2e8999f16afe0fba87b25d7691fc259203e0`
+- ✅ `obj_hippo` → Art/Objects/obj_hippo.png 726×790 RGBA (subject fills 65% of its box)
+
+**obj_jellyfish.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 346,480 bytes, sha256 `302720c12634154dddcf0e94c5007cb77080a715cc4efef7d2d634dc9fab1a27`
+- ✅ `obj_jellyfish` → Art/Objects/obj_jellyfish.png 635×691 RGBA (subject fills 64% of its box)
+
+**obj_snail.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 512,099 bytes, sha256 `953870e203718cc06520c4c8ac737e0bf09e582bec0bacdf9fe4ab7d34777d68`
+- ✅ `obj_snail` → Art/Objects/obj_snail.png 784×734 RGBA (subject fills 70% of its box)

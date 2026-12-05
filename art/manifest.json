@@ -466,7 +466,13 @@
     "obj_snake",
     "obj_trex",
     "obj_unicorn",
-    "obj_yak"
+    "obj_yak",
+    "obj_chick",
+    "obj_dog",
+    "obj_goat",
+    "obj_hippo",
+    "obj_jellyfish",
+    "obj_snail"
    ]
   },
   "numberIsland": {
@@ -3132,7 +3138,13 @@
     "obj_owl",
     "obj_hay",
     "obj_wheel",
-    "obj_ribbon"
+    "obj_ribbon",
+    "obj_chick",
+    "obj_dog",
+    "obj_goat",
+    "obj_hippo",
+    "obj_jellyfish",
+    "obj_snail"
    ]
   },
   "livingStorybooks": {
@@ -3810,6 +3822,12 @@
      "feelings_lost",
      "sprite"
     ]
+   ],
+   "pendingApproval": [
+    "feelings_happy",
+    "feelings_sad",
+    "feelings_sleepy",
+    "feelings_surprised"
    ]
   },
   "animalDoctor": {
