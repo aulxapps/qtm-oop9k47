@@ -50,6 +50,31 @@ def status(text, key, files):
     m = re.search(PAT[key], text)
     return ('source-confirmed', f'{key}: /{m.group(0)}/ in {"+".join(files)}') if m else (None, '')
 
+# Hand-traced audit of the original 26 (read from each class's code and its own doc comment, 5 Dec 2026). Nothing here
+# changes an original game: it records what each one does. FREE = no right or wrong answer at all.
+FREE = 'free play: no right or wrong answer, every touch gets the shared MiniGame response (note, ripple, particles, haptic)'
+ORIGINAL_AUDIT = {
+ 'abc': {'correct_feedback': ('not-applicable', 'free exploration: tapping the letter says its name and the picture says its word; no question is asked (LearningGames.swift ABCGame doc)'),
+         'replay': ('source-confirmed', 'tap the letter or the picture at any time to hear it again (LearningGames.swift ABCGame doc and FunnyVoice.teach on tap)')},
+ 'traceLetters': {'correct_feedback': ('source-confirmed', 'finishing the track pops out the picture, says "A! A is for Apple!", confetti + Haptics.success (AdvancedLearningGames.swift TraceGame)'),
+                  'replay': ('gap', 'the start dot and running star show what to do, but there is no deliberate way to hear the letter again before finishing')},
+ 'colorsShapes': {'correct_feedback': ('source-confirmed', '"Yes! <shape>! Well done!" + Haptics.success when the asked shape is found (LearningGames.swift ColorsShapesGame)'),
+                  'replay': ('gap', 'the question repeats on its own after a pause and any shape says its name when tapped, but there is no deliberate tap or VoiceOver replay of the question')},
+ 'counting': {'replay': ('gap', 'each tap counts aloud and finishing says the total, but "Let\'s count the …" cannot be asked again on purpose')},
+ 'colorSort': {'correct_feedback': ('source-confirmed', 'right bucket: the colour is said, plop, the bucket wiggles and fills; wrong bucket: "That\'s red!" and the ball bounces home (AdvancedLearningGames.swift ColorSortGame)'),
+               'replay': ('not-applicable', 'no spoken question to repeat: every ball names its colour as it is sorted')},
+ 'shadowMatch': {'correct_feedback': ('source-confirmed', 'the friend snaps onto its shadow, makes its sound and the voice names it; wrong shadow: gentle boing, "Oops! Try another one!" (AdvancedLearningGames.swift ShadowMatchGame)'),
+                 'replay': ('not-applicable', 'no spoken question to repeat: each friend is named when it is matched')},
+ 'bodyParts': {'correct_feedback': ('source-confirmed', '"Where is the nose?": the right part earns a star, a cheer and Haptics.success (AdvancedLearningGames.swift BodyPartsGame)'),
+               'replay': ('gap', 'the question is asked again on its own after the child has been idle; every part names itself when touched, but there is no deliberate replay of the question')},
+ 'feelings': {'correct_feedback': ('source-confirmed', '"Can you make me happy?": cheers and Haptics.success when the child picks it (AdvancedLearningGames.swift FeelingsGame)'),
+              'replay': ('gap', 'each feeling button says its feeling, but the occasional question cannot be heard again on purpose')},
+ 'animalSafari': {'correct_feedback': ('source-confirmed', 'quiz: a right answer earns cheers + Haptics.success; a wrong one is named kindly, shakes gently and the question is asked again (AnimalSafariGame.swift doc)'),
+                  'replay': ('source-confirmed', 'learn mode: tap the picture to hear the animal again (AnimalSafariGame.swift doc)')},
+}
+for g in ('bubblePop', 'flush', 'bath', 'dinoStomp', 'piano', 'soundboard', 'fingerPaint', 'balloon', 'fireworks', 'monster', 'jelly', 'chainPop', 'spaceZoom', 'shapeCatcher', 'spinningWheel', 'kaleidoscope'):
+    ORIGINAL_AUDIT.setdefault(g, {})['correct_feedback'] = ('not-applicable', FREE)
+
 out = []
 for r in rows:
     files, text = with_bases(r['scene']); learn = r['world'] == 'learn'; row = {'route_id': r['id'], 'group': 'premium', 'title': r['title'], 'world': r['world'], 'native_evidence': '', 'not_applicable_reason': ''}
@@ -78,6 +103,10 @@ for g in legacy:
         s, e = status(text, k, files)
         if not s and engine and k == 'interaction_animation': s, e = 'source-confirmed', 'interaction_animation: shared MiniGame.handleTouchBegan (ripple, themed particle burst, tap note, haptic; party mode when mashing)'
         row[k] = s or 'pending'; ev.append(e or f'{k}: not found in source (original game, unchanged)')
+    for k, (st, why) in ORIGINAL_AUDIT.get(g['id'], {}).items():
+        if row[k] == 'source-confirmed' and st != 'source-confirmed': pass                              # keep a found pattern only if the audit agrees
+        row[k] = st; ev = [x for x in ev if not x.startswith(k + ':')] + [f'{k} (hand-traced): {why}']
+        if st == 'not-applicable': row['not_applicable_reason'] = '; '.join(x for x in (row['not_applicable_reason'], f'{k}: {why}') if x)
     if engine: row['music'] = 'source-confirmed'; ev.append("music: MiniGame generative background music in the card's key, on the game's own tick (music switch respected; no Oopsy loop, so never two musics at once)")
     else: row['music'] = 'pending'; ev.append('music: original game keeps its own sounds; no Oopsy loop decision')
     row['audio_cleanup'] = 'source-confirmed' if cleanup_ok else 'gap'; ev.append('cleanup: shared GamePlayerView.onDisappear')
