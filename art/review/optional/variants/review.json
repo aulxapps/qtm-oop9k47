@@ -5,7 +5,7 @@
   "kind": "scene",
   "current": "machine_bg",
   "made_by": "Claude (scripts/compose_art_variants1.py)",
-  "sha256": "ebfc50afdecec7e86129f6d2f7774fafe92c96fa9ccc3e23e8c08cf041fef408",
+  "sha256": "58557f9d45e7685c7f4cfd03632a01d74f809591ebfab1957820389efce4cb7b",
   "gates": "pass",
   "before": {
    "game": "wonderMachine",
@@ -15,11 +15,11 @@
    "flagged": 2
   },
   "after": {
-   "game": "first500Words",
-   "mean_colour_distance": 3.2,
-   "shared_colours": 2,
-   "structure_distance": 24,
-   "flagged": 2
+   "game": "oppositesAdventure",
+   "mean_colour_distance": 9.8,
+   "shared_colours": 1,
+   "structure_distance": 52,
+   "flagged": 0
   }
  },
  {
@@ -226,6 +226,121 @@
    "mean_colour_distance": 8.5,
    "shared_colours": 2,
    "structure_distance": 97,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "bubbles_bg_v2",
+  "game": "bubbleUniverse",
+  "kind": "scene",
+  "current": "bubbles_bg",
+  "made_by": "Claude (scripts/compose_art_variants2.py)",
+  "sha256": "d13529707b7b159fcb29a296a63e5be0ca2c5e75b0672662c1313738c775b19c",
+  "gates": "pass",
+  "before": {
+   "game": "writingGarden",
+   "mean_colour_distance": 4.2,
+   "shared_colours": 2,
+   "structure_distance": 26,
+   "flagged": 3
+  },
+  "after": {
+   "game": "alphabetVillage",
+   "mean_colour_distance": 8.8,
+   "shared_colours": 3,
+   "structure_distance": 47,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "garden_bg_v2",
+  "game": "writingGarden",
+  "kind": "scene",
+  "current": "garden_bg",
+  "made_by": "Claude (scripts/compose_art_variants2.py)",
+  "sha256": "ac378582e447d04732046a3f1ff9a18bc34d61b03471d7281c5c806e3ade09cb",
+  "gates": "pass",
+  "before": {
+   "game": "bubbleUniverse",
+   "mean_colour_distance": 4.2,
+   "shared_colours": 2,
+   "structure_distance": 26,
+   "flagged": 3
+  },
+  "after": {
+   "game": "whatHappensNext",
+   "mean_colour_distance": 7.3,
+   "shared_colours": 2,
+   "structure_distance": 63,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "spa_bg_v2",
+  "game": "animalSpa",
+  "kind": "scene",
+  "current": "spa_bg",
+  "made_by": "Claude (scripts/compose_art_variants2.py)",
+  "sha256": "6c9576fc24b63f86d0c5351a41826adffeede8cb077540ac20a3a5c6f6b300d3",
+  "gates": "pass",
+  "before": {
+   "game": "pottyAdventure",
+   "mean_colour_distance": 4.5,
+   "shared_colours": 3,
+   "structure_distance": 24,
+   "flagged": 2
+  },
+  "after": {
+   "game": "snowWonderland",
+   "mean_colour_distance": 7.9,
+   "shared_colours": 3,
+   "structure_distance": 28,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "colourlab_bg_v2",
+  "game": "colourLab",
+  "kind": "scene",
+  "current": "colourlab_bg",
+  "made_by": "Claude (scripts/compose_art_variants2.py)",
+  "sha256": "adc492e5e2c2dc33f4b5a10a460c34494520c749e74a1115aba9b383e5b14c60",
+  "gates": "pass",
+  "before": {
+   "game": "animalSpa",
+   "mean_colour_distance": 5.4,
+   "shared_colours": 4,
+   "structure_distance": 43,
+   "flagged": 1
+  },
+  "after": {
+   "game": "musicalWaterPark",
+   "mean_colour_distance": 6.8,
+   "shared_colours": 1,
+   "structure_distance": 40,
+   "flagged": 0
+  }
+ },
+ {
+  "alternative": "potty_bg_v2",
+  "game": "pottyAdventure",
+  "kind": "scene",
+  "current": "potty_bg",
+  "made_by": "Claude (scripts/compose_art_variants2.py)",
+  "sha256": "96fde40d172b2b68129f9645d70c0e7991311a234e5e1d66837b6164e9fd7306",
+  "gates": "pass",
+  "before": {
+   "game": "animalSpa",
+   "mean_colour_distance": 4.5,
+   "shared_colours": 3,
+   "structure_distance": 24,
+   "flagged": 1
+  },
+  "after": {
+   "game": "paintStudio",
+   "mean_colour_distance": 6.3,
+   "shared_colours": 2,
+   "structure_distance": 43,
    "flagged": 0
   }
  }

@@ -28,7 +28,7 @@ def band(img, y0, y1, colour, w=W, h=H):
 
 # ---------- Ultimate Poop Machine: its own factory ----------
 def poopmachine_bg():
-    wall = mix(PAL['cream'], PAL['peach'], 0.3); img = vgrad(W, H, [(0, mix(PAL['turquoise'], PAL['ivory'], 0.72)), (300 / H, wall), (1, wall)])
+    wall = mix(PAL['turquoise'], PAL['ivory'], 0.62); img = vgrad(W, H, [(0, mix(PAL['turquoise'], PAL['ivory'], 0.72)), (300 / H, wall), (1, wall)])
     teal = mix(PAL['turquoise'], PAL['ivory'], 0.25)
     for y in (70, 150): shape(img, teal, lambda d: rr(d, -20, y, W + 20, y + 34, 17), depth=12, light=0.3, shade=0.2)        # two long pipes across the top
     for x in (150, 512, 874): shape(img, mix(PAL['golden'], PAL['ivory'], 0.2), lambda d: rr(d, x - 26, 62, x + 26, 192, 14), depth=8, shade=0.2)   # golden pipe clamps
