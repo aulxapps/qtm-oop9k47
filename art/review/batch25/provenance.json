@@ -1,0 +1,95 @@
+{
+ "batch": "batch25",
+ "script": "scripts/compose_art_batch25.py",
+ "status": "candidate, not owner-approved",
+ "files": {
+  "pirate_bg": {
+   "game": "pirateIsland",
+   "source_sha256": "bf9e5533f028468b0ea3a07563e88cfa3ed3996237975e229c8af7fb7346298d",
+   "bundled": "PoopMachine/Art/Scenes/pirate_bg.jpg",
+   "bundled_sha256": "b0cfed0d94422f99bc329278ec3775b20a16dad571f42a57aafca9941f7c33e6",
+   "bundled_bytes": 25244,
+   "made_from": "drawn entirely in the script (pale sky, two clouds, far islands, gentle waves at the horizon, plain sea, plain sand strip)"
+  },
+  "pirate_ship": {
+   "game": "pirateIsland",
+   "source_sha256": "25c1c5d661b44a3513fac5391479790fc417db6260ab14507610d1b70b0e8a58",
+   "bundled": "PoopMachine/Art/Sprites/pirate_ship.png",
+   "bundled_sha256": "4c785a1be30391a34a761e91068df68f980f2063ec2a34f75cc4387dbd7fee50",
+   "bundled_bytes": 102470,
+   "made_from": "drawn entirely in the script"
+  },
+  "pirate_island": {
+   "game": "pirateIsland",
+   "source_sha256": "d24884577c1fb314e83529b5924f5126f7475a65ff65379d1ff79b96baefb441",
+   "bundled": "PoopMachine/Art/Sprites/pirate_island.png",
+   "bundled_sha256": "e04e058850e0e9c6ad91ccbef697ad02117a375ff362657df0e3b870c5635e5a",
+   "bundled_bytes": 136588,
+   "made_from": "drawn entirely in the script"
+  },
+  "pirate_chest": {
+   "game": "pirateIsland",
+   "source_sha256": "71d42b5138e391ebc9e846c13aa2ac08a13bc0103b4e3ebcd0fecab47db70f64",
+   "bundled": "PoopMachine/Art/Sprites/pirate_chest.png",
+   "bundled_sha256": "bfc50fa096e20ed984b01005d1a30cc6af06efd309283e852de596250f1a6ba8",
+   "bundled_bytes": 75431,
+   "made_from": "drawn entirely in the script"
+  },
+  "pirate_wind": {
+   "game": "pirateIsland",
+   "source_sha256": "1d41edb6eeb7678f5008a329989ec63780b40814d6f8c0b747587159f70a633d",
+   "bundled": "PoopMachine/Art/Sprites/pirate_wind.png",
+   "bundled_sha256": "a49336c8070d8e7e362a4bd4a91230218c30fdd4fee69c84e6a32c38e72769dc",
+   "bundled_bytes": 55388,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "pirate_oar": {
+   "game": "pirateIsland",
+   "source_sha256": "75b16334ff7c7552925710909688411f7d49b2523c5b8d39c910ecd0a63de608",
+   "bundled": "PoopMachine/Art/Sprites/pirate_oar.png",
+   "bundled_sha256": "139f0f597bfa1e627ecd4dfb415640cb53a2f6b92ef7b339e8a8c54f590bcfb0",
+   "bundled_bytes": 158236,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "pirate_digging": {
+   "game": "pirateIsland",
+   "source_sha256": "c46af5da3b92ba866da6774449be9d6f620876769a035535d85e3197b0514a59",
+   "bundled": "PoopMachine/Art/Sprites/pirate_digging.png",
+   "bundled_sha256": "ae90d53cbde156b1e676ae63d84d2a53f0e24972668a6a9d30707d5d0fc97377",
+   "bundled_bytes": 141306,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024) (the same spade-lifting-sand drawing as beach_digging, compose_art_batch20.digging_L)"
+  },
+  "pirate_cheer": {
+   "game": "pirateIsland",
+   "source_sha256": "64f272e7318a428fc7951b7883d7830351d0f8f3940859494710259d1d4a4f60",
+   "bundled": "PoopMachine/Art/Sprites/pirate_cheer.png",
+   "bundled_sha256": "17bacd7bc86ea78c1532a673a9ef20e28b5e159f61634e587b60fc911fe1c296",
+   "bundled_bytes": 134747,
+   "made_from": "drawn entirely in the script (1024\u00d71024 source, not the 512 of the brief: the pipeline needs 1024)"
+  },
+  "obj_map": {
+   "game": "pirateIsland",
+   "source_sha256": "0321278bfeb5763434a23bcdd191a3dc3f5ffa0bb183488cf49be0cdbcbbe3f9",
+   "bundled": "PoopMachine/Art/Objects/obj_map.png",
+   "bundled_sha256": "89e1666d1ef8799e7ecf4cffbf61c1581b1ed4137700681c040ecb4605bd4dff",
+   "bundled_bytes": 54245,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_telescope": {
+   "game": "pirateIsland",
+   "source_sha256": "be823745e9cd4294871727e9c6ee20257851ccf5e9a6e489146c5f6bf5188231",
+   "bundled": "PoopMachine/Art/Objects/obj_telescope.png",
+   "bundled_sha256": "f488e31b18f8af5f19264946a1223f83fda75405802f205641e4b0cb892ea417",
+   "bundled_bytes": 103247,
+   "made_from": "drawn entirely in the script"
+  },
+  "obj_gem": {
+   "game": "pirateIsland",
+   "source_sha256": "b3a16a2ede58a2b2db82738c4a3c81c7b5f2bd4aa6aef04ce8afafa06ff30a43",
+   "bundled": "PoopMachine/Art/Objects/obj_gem.png",
+   "bundled_sha256": "f08a098404a9e76324022eb2e3f001246c6637ef8c09a48397c83dddd48cc636",
+   "bundled_bytes": 49064,
+   "made_from": "drawn entirely in the script"
+  }
+ }
+}

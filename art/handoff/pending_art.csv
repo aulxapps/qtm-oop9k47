@@ -369,7 +369,6 @@ missing,obj_galah.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_garden_gnome.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_garlic.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_gate.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_gem.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 missing,obj_glasses.png,1024×1024 on mint,no,sprite,squishyMonsterLand animalFashionStudio,Art/Objects,"Clothes: top hat, round glasses, striped scarf, bow, crown, cape, rain boots. Several are shared with other games.",animalFashionStudio-art.md
 missing,obj_glitter.png,1024×1024 on mint,no,sprite,paintStudio,Art/Objects,"Studio things: pots of pink, yellow, blue and green paint, a pot of glitter, an empty picture frame.",paintStudio-art.md
 missing,obj_gloves.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -440,7 +439,6 @@ missing,obj_lyrebird.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,
 missing,obj_magnet.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_magpie.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_mango.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words,Art/Objects,,
-missing,obj_map.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 missing,obj_maracas.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_mask.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_microphone.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -596,7 +594,6 @@ missing,obj_tape_measure.png,1024×1024 on mint,no,sprite,first500Words,Art/Obje
 missing,obj_tea_towel.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_teacher.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_teeth.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
-missing,obj_telescope.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 missing,obj_television.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
 missing,obj_thermometer.png,1024×1024 on mint,no,sprite,animalDoctor,Art/Objects,"Doctor things: toy stethoscope, toy thermometer (no numbers), a plaster, a cotton ball, a water drop, a carrot. `obj_carrot` and `obj_water` are shared with other games.",animalDoctor-art.md
 missing,obj_thongs.png,1024×1024 on mint,no,sprite,first500Words,Art/Objects,,
@@ -677,14 +674,6 @@ missing,paint_brush.png,512×512 on mint,no,sprite,paintStudio,Art/Sprites,Butto
 missing,paint_flower.png,1024×1024 on mint,no,sprite,paintStudio,Art/Sprites,A finished painting on the same easel: a flower in green and yellow.,paintStudio-art.md
 missing,paint_pencil.png,512×512 on mint,no,sprite,paintStudio,Art/Sprites,Button picture: a chunky pencil.,paintStudio-art.md
 missing,paint_wand.png,512×512 on mint,no,sprite,paintStudio,Art/Sprites,Button picture: a star wand.,paintStudio-art.md
-missing,pirate_bg.png,1024×1536 RGB,no,background,pirateIsland,Art/Scenes (jpg),"A bright sea: sky, far islands and gentle waves in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",pirateIsland-art.md
-missing,pirate_cheer.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: a party popper.,pirateIsland-art.md
-missing,pirate_chest.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Sprites,"An open treasure chest, **empty**, golden trim.",pirateIsland-art.md
-missing,pirate_digging.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: a toy spade lifting sand.,pirateIsland-art.md
-missing,pirate_island.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Sprites,"A tiny island with one palm tree and a sandy patch, a rowing boat pulled up.",pirateIsland-art.md
-missing,pirate_oar.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: two oars.,pirateIsland-art.md
-missing,pirate_ship.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Sprites,"A small friendly pirate ship, side view, patched sail with a smiling star (no skull), turquoise hull.",pirateIsland-art.md
-missing,pirate_wind.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: a puff of wind filling a sail.,pirateIsland-art.md
 missing,puppet_bg.png,1024×1536 RGB,no,background,puppetTheatre,Art/Scenes (jpg),"A playroom corner with bunting and floor cushions (the audience side) in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",puppetTheatre-art.md
 missing,puppet_clap.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: two clapping hands.,puppetTheatre-art.md
 missing,puppet_curtain.png,512×512 on mint,no,sprite,puppetTheatre,Art/Sprites,Button picture: a stage curtain being pulled.,puppetTheatre-art.md
@@ -937,6 +926,7 @@ candidate,obj_floatring.png,1024×1024 on mint,no,sprite,musicalWaterPark,Art/Ob
 candidate,obj_flower.png,1024×1024 on mint,no,sprite,alphabetVillage writingGarden first500Words fantasyCastle,Art/Objects,"Castle things: a golden key, a flag, a lantern, a crown, a cape, a flower. Several are shared with other games.",fantasyCastle-art.md
 candidate,obj_flute.png,1024×1024 on mint,no,sprite,first500Words animalOrchestra,Art/Objects,"Instruments: toy drum with sticks, toy trumpet, small guitar, small violin with bow, a flute or recorder.",animalOrchestra-art.md
 candidate,obj_gear.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
+candidate,obj_gem.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 candidate,obj_go_button.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_grapes.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words littleSupermarket,Art/Objects,Fruit list (with the approved `obj_apple`).,littleSupermarket-art.md
 candidate,obj_guitar.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words animalOrchestra,Art/Objects,"Instruments: toy drum with sticks, toy trumpet, small guitar, small violin with bow, a flute or recorder.",animalOrchestra-art.md
@@ -951,6 +941,7 @@ candidate,obj_lantern.png,1024×1024 on mint,no,sprite,first500Words snowWonderl
 candidate,obj_leaf.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words oceanLab,Art/Objects,"Things to test: rubber duck, pebble, leaf, key, toy sailing boat, coin, ball, spoon, feather, small anchor. `obj_duck` and `obj_ball` are shared with other games.",oceanLab-art.md
 candidate,obj_leaves.png,1024×1024 on mint,no,sprite,dinoNursery recyclingCentre,Art/Objects,"Things to sort: folded newspaper, glass bottle, banana peel, cardboard box, glass jar, apple core, envelope, drink can, small pile of leaves, cracked egg shell. Clean and friendly, nothing dirty or smelly-looking.",recyclingCentre-art.md
 candidate,obj_lever.png,1024×1024 on mint,no,sprite,trainJourney,Art/Objects,A station sign with a blank board; a chunky lever.,trainJourney-art.md
+candidate,obj_map.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 candidate,obj_marble.png,1024×1024 on mint,no,sprite,wonderMachine,Art/Objects,One toy part each. Listed in the manifest; the scene currently draws its own parts in code and does not load these.,wonderMachine-art.md
 candidate,obj_melon.png,1024×1024 on mint,no,sprite,dinoNursery,Art/Objects,A spotted egg; the same egg on the same base with its top lifted along a crack; a melon slice; a tub of foam.,dinoNursery-art.md
 candidate,obj_milk.png,1024×1024 on mint,no,sprite,first500Words littleSupermarket littleBakery,Art/Objects,"Small milk bottle or carton, no words.",littleBakery-art.md
@@ -987,6 +978,7 @@ candidate,obj_stool.png,1024×1024 on mint,no,sprite,pottyAdventure,Art/Objects,
 candidate,obj_strawberry.png,1024×1024 on mint,no,sprite,alphabetVillage numberIsland first500Words littleBakery iceCreamFactory,Art/Objects,"Scoops and toppings: one scoop each of vanilla (cream), strawberry (pink) and blueberry (lilac); a banana slice; a cherry; a little pile of sprinkles; a fan wafer.",iceCreamFactory-art.md
 candidate,obj_suitcase.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_sunhat.png,1024×1024 on mint,no,sprite,weatherScientist,Art/Objects,"What we need: a straw sun hat, an open umbrella, a pair of mittens, a diamond kite with a tail. One subject each, about 80% of the frame.",weatherScientist-art.md
+candidate,obj_telescope.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Objects,"Pirate things: a rolled map with a dotted path (no words), a toy telescope, a toy spade (shared), a gold coin with a star, a gem.",pirateIsland-art.md
 candidate,obj_ticket.png,1024×1024 on mint,no,sprite,miniatureAirport,Art/Objects,"Travel things: a suitcase, a backpack, teddy, bunny and duck (shared), a ticket with a star on it (no words).",miniatureAirport-art.md
 candidate,obj_tomato.png,1024×1024 on mint,no,sprite,alphabetVillage first500Words littleSupermarket,Art/Objects,"Dinner list: a carrot with its green top, a tomato, a corn cob, a wedge of cheese.",littleSupermarket-art.md
 candidate,obj_toothbrush.png,1024×1024 on mint,no,sprite,first500Words healthyHabits,Art/Objects,"Habit things: toothbrush, toothpaste tube (no words), rinsing cup, soap, towel, apple (approved), carrot, a glass or drop of water.",healthyHabits-art.md
@@ -1007,6 +999,14 @@ candidate,oceanlab_sink.png,1024×1024 on mint,no,sprite,oceanLab,Art/Sprites,"A
 candidate,orchestra_baton.png,512×512 on mint,no,sprite,animalOrchestra,Art/Sprites,Button picture: a conductor's baton with two music notes.,animalOrchestra-art.md
 candidate,orchestra_bg.png,1024×1536 RGB,no,background,animalOrchestra,Art/Scenes (jpg),"A park bandstand at golden hour: trees and bunting in the top third, the empty bandstand floor across rows 300–950 (the players stand there), lawn below for the tray. No text.",animalOrchestra-art.md
 candidate,phonics_bg.png,1024×1536 RGB,no,background,phonicsExpress,Art/Scenes (jpg),"Sky, hills and a plain meadow. The scene lays its own track and train, so the meadow stays plain.",phonicsExpress-art.md
+candidate,pirate_bg.png,1024×1536 RGB,no,background,pirateIsland,Art/Scenes (jpg),"A bright sea: sky, far islands and gentle waves in the top third, an open floor across rows 300–950 (the main picture stands there), a plain strip below for the tray. No text.",pirateIsland-art.md
+candidate,pirate_cheer.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: a party popper.,pirateIsland-art.md
+candidate,pirate_chest.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Sprites,"An open treasure chest, **empty**, golden trim.",pirateIsland-art.md
+candidate,pirate_digging.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: a toy spade lifting sand.,pirateIsland-art.md
+candidate,pirate_island.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Sprites,"A tiny island with one palm tree and a sandy patch, a rowing boat pulled up.",pirateIsland-art.md
+candidate,pirate_oar.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: two oars.,pirateIsland-art.md
+candidate,pirate_ship.png,1024×1024 on mint,no,sprite,pirateIsland,Art/Sprites,"A small friendly pirate ship, side view, patched sail with a smiling star (no skull), turquoise hull.",pirateIsland-art.md
+candidate,pirate_wind.png,512×512 on mint,no,sprite,pirateIsland,Art/Sprites,Button picture: a puff of wind filling a sail.,pirateIsland-art.md
 candidate,potty_bg.png,1024×1536 RGB,no,background,pottyAdventure,Art/Scenes (jpg),"A bright bathroom: tiles and a small window in the top third, a bath mat across rows 300–950 (potty or toilet stands there), a cabinet front below for the tray. No text.",pottyAdventure-art.md
 candidate,potty_flush.png,512×512 on mint,no,sprite,pottyAdventure,Art/Sprites,Button picture: a round flush button with a water swirl.,pottyAdventure-art.md
 candidate,potty_wait.png,512×512 on mint,no,sprite,pottyAdventure,Art/Sprites,Button picture: a soft cloud with three dots (waiting).,pottyAdventure-art.md

@@ -1351,3 +1351,39 @@
 
 **orchestra_bears.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 822,037 bytes, sha256 `8fc0e5d4544b1a86882bb22fc469f730cb5abded6d027749243dd4a24ecaf763`
 - ✅ `orchestra_bears` → Art/Sprites/orchestra_bears.png 900×758 RGBA (subject fills 79% of its box)
+
+**obj_gem.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 49,007 bytes, sha256 `b3a16a2ede58a2b2db82738c4a3c81c7b5f2bd4aa6aef04ce8afafa06ff30a43`
+- ✅ `obj_gem` → Art/Objects/obj_gem.png 515×651 RGBA (subject fills 55% of its box)
+
+**obj_map.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 51,526 bytes, sha256 `0321278bfeb5763434a23bcdd191a3dc3f5ffa0bb183488cf49be0cdbcbbe3f9`
+- ✅ `obj_map` → Art/Objects/obj_map.png 835×631 RGBA (subject fills 87% of its box)
+
+**obj_telescope.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 94,878 bytes, sha256 `be823745e9cd4294871727e9c6ee20257851ccf5e9a6e489146c5f6bf5188231`
+- ✅ `obj_telescope` → Art/Objects/obj_telescope.png 800×406 RGBA (subject fills 34% of its box)
+
+**pirate_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 28,138 bytes, sha256 `bf9e5533f028468b0ea3a07563e88cfa3ed3996237975e229c8af7fb7346298d`
+- ✅ `pirate_bg` → Art/Scenes/pirate_bg.jpg 1024×1536
+
+**pirate_cheer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 108,669 bytes, sha256 `26783527be6ae8da7cc1b6a1c0decfe2671b40b19e492d5816b77dba1d69940d`
+- ✅ `pirate_cheer` → Art/Sprites/pirate_cheer.png 745×835 RGBA (subject fills 24% of its box)
+
+**pirate_chest.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 69,431 bytes, sha256 `71d42b5138e391ebc9e846c13aa2ac08a13bc0103b4e3ebcd0fecab47db70f64`
+- ✅ `pirate_chest` → Art/Sprites/pirate_chest.png 835×851 RGBA (subject fills 86% of its box)
+
+**pirate_digging.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 128,901 bytes, sha256 `c46af5da3b92ba866da6774449be9d6f620876769a035535d85e3197b0514a59`
+- ✅ `pirate_digging` → Art/Sprites/pirate_digging.png 637×813 RGBA (subject fills 45% of its box)
+
+**pirate_island.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 120,466 bytes, sha256 `d24884577c1fb314e83529b5924f5126f7475a65ff65379d1ff79b96baefb441`
+- ✅ `pirate_island` → Art/Sprites/pirate_island.png 891×719 RGBA (subject fills 46% of its box)
+
+**pirate_oar.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 146,263 bytes, sha256 `75b16334ff7c7552925710909688411f7d49b2523c5b8d39c910ecd0a63de608`
+- ✅ `pirate_oar` → Art/Sprites/pirate_oar.png 508×781 RGBA (subject fills 44% of its box)
+
+**pirate_ship.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 73,222 bytes, sha256 `25c1c5d661b44a3513fac5391479790fc417db6260ab14507610d1b70b0e8a58`
+- ✅ `pirate_ship` → Art/Sprites/pirate_ship.png 900×808 RGBA (subject fills 61% of its box)
+
+**pirate_wind.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 50,761 bytes, sha256 `1d41edb6eeb7678f5008a329989ec63780b40814d6f8c0b747587159f70a633d`
+- ✅ `pirate_wind` → Art/Sprites/pirate_wind.png 631×801 RGBA (subject fills 53% of its box)
+
+**pirate_cheer.png** (2026-12-05): PNG 1024×1024 RGB no alpha, 114,059 bytes, sha256 `64f272e7318a428fc7951b7883d7830351d0f8f3940859494710259d1d4a4f60`
+- ✅ `pirate_cheer` → Art/Sprites/pirate_cheer.png 783×863 RGBA (subject fills 32% of its box)

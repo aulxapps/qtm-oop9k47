@@ -6042,7 +6042,18 @@
    ],
    "pendingApproval": [
     "obj_coin",
-    "obj_spade"
+    "obj_spade",
+    "pirate_bg",
+    "pirate_ship",
+    "pirate_island",
+    "pirate_chest",
+    "pirate_wind",
+    "pirate_oar",
+    "pirate_digging",
+    "pirate_cheer",
+    "obj_map",
+    "obj_telescope",
+    "obj_gem"
    ]
   },
   "kineticSand": {
