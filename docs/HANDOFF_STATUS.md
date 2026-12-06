@@ -174,8 +174,13 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
 3. **Optional effects** (their prompts are in `art/handoff/effects_batch_30.csv`): moo, oink, baa, ribbit, cluck, neigh, egg_tap, treasure_chest, heartbeat.
 
 ## Ready for the single native verification (6 Dec 2026)
-- **What to run:** branch `premium/wonderverse` at commit `25a760d`, workflow `oopsy-native-verification`. It's build-only: compile, unit and StoreKit fixture tests, UI tests on iPhone and iPad. There's no signing and no upload.
-- **Already checked offline:** all the portable checks and the RC preflight (26 pass) succeed on this commit. That's not a compile: this branch hasn't been compiled since 436f8ba.
+- **What to run:** the latest commit on branch `premium/wonderverse`, workflow `oopsy-native-verification`. It's build-only: compile, unit and StoreKit fixture tests, UI tests on iPhone and iPad. There's no signing and no upload.
+- **Already checked offline:** all the portable checks and the RC preflight (27 pass) succeed.
+  - New guard `scripts/check_swift_static.py` stands in for a compiler where it can. It parses all 325 Swift files (tree-sitter-swift), resolves every `ProjectType.member` reference, and checks argument labels on 1,662 static and `.shared` calls.
+  - It found and fixed 2 first-build failures:
+    - `ReleaseScopeTests` called `LearningProfile.visibleEntries()`, but the function is `Recommender.visibleEntries()`.
+    - `FirstWordsScene` had an ambiguous bare `open(…)` after `;`, now `self.open(…)`.
+  - It still can't type-check: a real compile is the only proof. That's not a compile: this branch hasn't been compiled since 436f8ba.
 - **Starting it:** Claude couldn't start it from here, because a permissions check refused the browser access. The owner or user starts it once in Codemagic: Apps → this app → Start new build → branch `premium/wonderverse` → workflow `oopsy-native-verification`.
 - **Result:** the run writes `release/verification.json` and diagnostics. Send the build log or artifacts and Claude fixes whatever fails, in one pass.
 - **Still separate:** the internal TestFlight workflow stays blocked by the release gate until verification passes and the owner's art and subscription decisions are recorded.

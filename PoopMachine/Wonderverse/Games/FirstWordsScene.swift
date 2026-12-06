@@ -156,7 +156,7 @@ final class FirstWordsScene: PlaygroundScene {
         guard let c = category else { return }
         switch WordBook.next(category: c, after: page) {
         case .page(let p):
-            Sfx.whoosh(); open(c, page: p)
+            Sfx.whoosh(); self.open(c, page: p)
         case .groupDone:
             Sfx.chime(88); Burst.emit(.sparkles, at: .zero, in: self, count: 24)
             if progress.isComplete(category: c) { Phonics.shared.say("You know them all! A star for you!") }

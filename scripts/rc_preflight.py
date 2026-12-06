@@ -53,6 +53,8 @@ _rs = _sp.run([sys.executable, R('scripts/check_release_scope.py')], capture_out
 check(_rs.returncode == 0, 'first release is exactly the owner\'s 25 games (scripts/check_release_scope.py): ' + _rs.stdout.strip().splitlines()[-1])
 _w = _sp.run([sys.executable, R('scripts/check_worlds.py')], capture_output=True, text=True)
 check(_w.returncode == 0, 'premium worlds + living Oopsy keep gates, labels and Home (scripts/check_worlds.py)')
+_sw = _sp.run([sys.executable, R('scripts/check_swift_static.py')], capture_output=True, text=True)
+check(_sw.returncode == 0, 'Swift parses; project member refs and call labels resolve (scripts/check_swift_static.py): ' + _sw.stdout.strip().splitlines()[-1])
 for m_ in OK: print('PASS ', m_)
 for m_ in OWNER: print('OWNER', m_)
 for m_ in FAILS: print('FAIL ', m_)

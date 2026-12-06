@@ -23,7 +23,7 @@ final class ReleaseScopeTests: XCTestCase {
             XCTAssertNil(GameCatalog.routable(id: e.id), "\(e.id) routable outside the release")
         }
         for w in [World.learn, .fun] { for e in GameCatalog.entries(for: w) { XCTAssertTrue(ReleaseScope.contains(e.id)) } }
-        for e in LearningProfile.visibleEntries() { XCTAssertTrue(ReleaseScope.contains(e.id), "\(e.id) suggested outside the release") }
+        for e in Recommender.visibleEntries() { XCTAssertTrue(ReleaseScope.contains(e.id), "\(e.id) suggested outside the release") }
     }
     func testFlagshipsAreInTheRelease() {
         for id in ReleaseScope.flagships { XCTAssertTrue(ReleaseScope.contains(id)) }
