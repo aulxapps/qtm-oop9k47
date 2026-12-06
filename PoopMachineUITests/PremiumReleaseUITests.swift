@@ -8,7 +8,7 @@ final class PremiumReleaseUITests: XCTestCase {
     override func tearDown() { XCUIDevice.shared.orientation = .portrait }
 
     private func launch(_ args: [String]) -> XCUIApplication {
-        let app = XCUIApplication(); app.launchArguments = args; app.launch(); return app
+        let app = XCUIApplication.oopsy(); app.launchArguments = args; app.launch(); return app
     }
     private func shot(_ app: XCUIApplication, _ name: String) {
         let a = XCTAttachment(screenshot: app.screenshot()); a.name = "release-\(name)"; a.lifetime = .keepAlways; add(a)

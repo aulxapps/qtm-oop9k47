@@ -8,7 +8,7 @@ final class AlphabetRoomUITests: XCTestCase {
 
     override func setUp() {
         continueAfterFailure = false
-        app = XCUIApplication()
+        app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES", "-devGames", "YES", "-startScreen", "game:alphabetVillage",
                                "-openRoom", "a", "-uiTestLayout", "YES"]
         app.launch()

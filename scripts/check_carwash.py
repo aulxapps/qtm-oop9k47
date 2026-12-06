@@ -48,7 +48,7 @@ class Surface:
                 f = max(0, s.foam[i] - 3 * k); m = max(0, s.mud[i] - (1.6 if s.foam[i] > .3 else .9) * k)
                 ch += (s.foam[i] - f) + (s.mud[i] - m); s.foam[i] = f; s.mud[i] = m; s.wet[i] = min(1, s.wet[i] + 3 * k)
             elif tool == 'dryer':
-                d = max(0, s.wet[i] - 2.5 * k); ch += s.wet[i] - d; s.wet[i] = d
+                d = max(0, s.wet[i] - 3.5 * k); ch += s.wet[i] - d; s.wet[i] = d
             elif tool == 'polish':
                 if s.mud[i] < .1 and s.foam[i] < .1 and s.wet[i] < .2:
                     x = min(1, s.shine[i] + 2.5 * k); ch += x - s.shine[i]; s.shine[i] = x

@@ -66,7 +66,7 @@ struct CarWashSurface {
                 changed += (foam[i] - f) + (mud[i] - m); foam[i] = f; mud[i] = m
                 wet[i] = min(1, wet[i] + 3 * k)
             case .dryer:
-                let d = max(0, wet[i] - 2.5 * k); changed += wet[i] - d; wet[i] = d
+                let d = max(0, wet[i] - 3.5 * k); changed += wet[i] - d; wet[i] = d
             case .polish:
                 if mud[i] < 0.1, foam[i] < 0.1, wet[i] < 0.2 {
                     let s = min(1, shine[i] + 2.5 * k); changed += s - shine[i]; shine[i] = s

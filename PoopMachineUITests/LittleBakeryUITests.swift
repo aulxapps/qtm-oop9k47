@@ -6,7 +6,7 @@ final class LittleBakeryUITests: XCTestCase {
     private var app: XCUIApplication!
     override func setUp() {
         continueAfterFailure = false
-        app = XCUIApplication()
+        app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-unlockAll", "YES", "-startScreen", "game:littleBakery"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["back"].waitForExistence(timeout: 10))

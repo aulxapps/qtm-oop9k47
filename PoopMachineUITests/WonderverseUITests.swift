@@ -8,7 +8,7 @@ final class WonderverseUITests: XCTestCase {
     override func tearDown() { XCUIDevice.shared.orientation = .portrait }
 
     private func launch(_ args: [String]) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES"] + args
         app.launch()
         return app

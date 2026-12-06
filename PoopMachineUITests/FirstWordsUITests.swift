@@ -3,7 +3,7 @@ import XCTest
 /// Native QA for `first500Words` (My First 500 Words) in the consolidated review. Developer switch only.
 final class FirstWordsUITests: XCTestCase {
     private func launch(_ extra: [String]) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-unlockAll", "YES", "-startScreen", "game:first500Words"] + extra
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["back"].waitForExistence(timeout: 10))

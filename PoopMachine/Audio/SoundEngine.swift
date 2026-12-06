@@ -13,6 +13,10 @@ final class SoundEngine: NSObject {
     /// touching the audio hardware during launch can abort the app (AURemoteIO::Initialize RPC timeout, found by
     /// Codemagic build 6b155123). Both audio engines stay unconfigured and silent then; play() already no-ops.
     static let hostsUnitTests = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+    /// The UI tests launch the app with OOPSY_SILENT_AUDIO=1: on Codemagic's headless simulators the app aborted at
+    /// launch inside AVAudioEngine.mainMixerNode (AUInterfaceBaseV3::Initialize, build 6b157436). Real launches never
+    /// set it. With it, both engines stay unconfigured exactly as for unit tests; play() already no-ops.
+    static let engineDisabled = hostsUnitTests || ProcessInfo.processInfo.environment["OOPSY_SILENT_AUDIO"] == "1"
 
     private let engine = AVAudioEngine()
     private let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!
@@ -23,7 +27,7 @@ final class SoundEngine: NSObject {
     private var configured = false
 
     func start() {
-        guard !Self.hostsUnitTests else { return }
+        guard !Self.engineDisabled else { return }
         configureIfNeeded()
         startEngineIfNeeded()
         for s in [Sound.pop(0), .pop(2), .click, .whoosh, .boing, .toot(0), .giggle(0), .chime(84)] { _ = buffer(for: s) }

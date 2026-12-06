@@ -5,7 +5,7 @@ import XCTest
 final class PrototypeUITests: XCTestCase {
     private func launch(_ id: String) -> XCUIApplication {
         continueAfterFailure = false
-        let app = XCUIApplication()
+        let app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-devPrototypes", "YES", "-unlockAll", "YES", "-startScreen", "game:\(id)"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["back"].waitForExistence(timeout: 10))

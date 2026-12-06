@@ -128,7 +128,7 @@ final class LoopChannel {
     }
 
     func start(_ l: AmbientLoop, volume: Float) {
-        guard AppSettings.soundEnabled, !SoundEngine.suppressed, !SoundEngine.hostsUnitTests else { return }
+        guard AppSettings.soundEnabled, !SoundEngine.suppressed, !SoundEngine.engineDisabled else { return }
         targets[l] = l.level * volume
         if players[l] == nil {
             guard let b = buffer(l) else { return }

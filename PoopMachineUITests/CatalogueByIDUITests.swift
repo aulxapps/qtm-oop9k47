@@ -33,7 +33,7 @@ final class CatalogueByIDUITests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
 
     private func launch(_ args: [String]) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES"] + args
         app.launch()
         return app

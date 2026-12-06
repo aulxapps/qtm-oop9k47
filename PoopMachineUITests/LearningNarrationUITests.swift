@@ -3,7 +3,7 @@ import XCTest
 /// The optional child name lives in the grown-ups' settings only in the developer preview.
 final class LearningNarrationUITests: XCTestCase {
     func testChildNameSettingsAreParentGatedAndDeveloperOnly() {
-        let app = XCUIApplication()
+        let app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES", "-devGames", "YES", "-openScreen", "settings"]
         app.launch()
         let field = app.textFields["childNameField"]

@@ -6,7 +6,7 @@ final class OopsyHomeUITests: XCTestCase {
     override func setUp() { continueAfterFailure = false }
 
     private func launch() -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-hasSeenGuidedAccessGuide", "YES", "-devGames", "YES", "-devOopsyHome", "YES", "-unlockAll", "YES"]
         app.launch()
         return app

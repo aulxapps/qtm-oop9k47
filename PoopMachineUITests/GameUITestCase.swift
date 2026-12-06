@@ -10,7 +10,7 @@ class GameUITestCase: XCTestCase {
 
     override func setUp() {
         continueAfterFailure = false
-        app = XCUIApplication()
+        app = XCUIApplication.oopsy()
         app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-unlockAll", "YES", "-startScreen", "game:\(gameID)"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["back"].waitForExistence(timeout: 10))
@@ -87,5 +87,16 @@ class GameUITestCase: XCTestCase {
         back.press(forDuration: 1.2)
         XCTAssertTrue(app.descendants(matching: .any)["game.\(gameID)"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.descendants(matching: .any)[world == "learn" ? "game.bubblePop" : "game.abc"].exists, "landed in the other library")
+    }
+}
+
+extension XCUIApplication {
+    /// Every UI test launches the app through this: OOPSY_SILENT_AUDIO=1 keeps the synth/loop audio engines off,
+    /// because on Codemagic's headless simulators the app aborted at launch inside AVAudioEngine.mainMixerNode
+    /// (build 6b157436). The app is otherwise unchanged; voices, speech and visuals still run.
+    static func oopsy() -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchEnvironment["OOPSY_SILENT_AUDIO"] = "1"
+        return app
     }
 }

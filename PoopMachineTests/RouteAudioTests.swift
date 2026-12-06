@@ -53,7 +53,7 @@ final class RouteAudioTests: XCTestCase {
     }
 
     func testSignatureSoundsCoverEveryCase() {
-        XCTAssertEqual(RouteSound.allCases.count, 12)
+        XCTAssertEqual(RouteSound.allCases.count, 28, "12 synthesised cues + 16 game-specific clips")
         XCTAssertEqual(RouteSound.none.rawValue, "none")
     }
 }
