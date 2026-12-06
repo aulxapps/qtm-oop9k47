@@ -67,6 +67,13 @@ run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -onl
 # StoreKit fixture: Apple's xcodebuild CLI stopped syncing .storekit files to storekitd on newer simulator runtimes
 # (FB22237318, iOS 26.5+; iOS 26.1 and earlier work). Run these tests on the OLDEST installed iOS runtime that is
 # >= the deployment target (17), creating an iPhone there if needed; fall back to the main iPhone. Still must PASS.
+# Codemagic's Xcode 27 image ships only iOS 27.x runtimes (build 6b15802d), all affected. Download iOS 26.1 (the last
+# runtime reported unaffected, Apple forums thread 826971) when no pre-26.5 runtime is installed; capped at 20 min.
+if ! xcrun simctl list runtimes ios 2>/dev/null | grep -Eq 'iOS (1[7-9]|2[0-5])\.|iOS 26\.[0-4]'; then
+  echo "-- no pre-26.5 iOS runtime: downloading iOS ${OOPSY_STOREKIT_RUNTIME:-26.1} for the StoreKit fixture tests"
+  perl -e 'alarm shift; exec @ARGV' 1200 xcodebuild -downloadPlatform iOS -buildVersion "${OOPSY_STOREKIT_RUNTIME:-26.1}" > "$LOGS/runtime_download.log" 2>&1 \
+    || { echo "-- runtime download did not finish:"; tail -15 "$LOGS/runtime_download.log"; }
+fi
 echo "-- installed iOS simulator runtimes:"; xcrun simctl list runtimes ios 2>/dev/null | grep -i ios
 SK_ID=$(python3 - <<'PY' 2>/dev/null
 import json, subprocess
