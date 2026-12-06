@@ -3,6 +3,12 @@
   "status": "candidate art for owner review: not bundled, not shown to children",
   "files": [
     {
+      "file": "upm_bg.jpg",
+      "sha256": "9eaac09f92209b739ba6bf036857134a1f0b5627d73d086d4d9cf7aecde727e0",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
       "file": "upm_crank.png",
       "sha256": "b066380ce8f1144f06df5a18b69108e58a8b4e281691f28165b9b042eeecbfa2",
       "source": "Original procedural Blender 4.3 mesh and studio render by ChatGPT; scripts/render_upm_mechanics.py; no external materials, assets or paid services.",
@@ -85,6 +91,156 @@
       "sha256": "50d9f17593b36633b6c5d73a10f89ac8d16943b226f3685da92df664ff7e5fe9",
       "source": "Original procedural Blender 4.3 glossy pastel enamel 3D render by ChatGPT; scripts/render_upm_body.py and scripts/finish_upm_body.py. No other assets or paid services. Still only; no moving parts baked in. Owner review pending.",
       "branch": "chatgpt/upm-body-art"
+    },
+    {
+      "file": "upm_poop_0.png",
+      "sha256": "36cdf382848bc8fab58e4d36194dcf41b8409ee6027a29a0bb0fba1febd20627",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_1.png",
+      "sha256": "05d6444a7b27f289efbf121788fb7063cb758761ae68c90855abf67e4fb7d4b2",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_2.png",
+      "sha256": "f29c18780f4414cefaff48223de1444bdcce0ccc2d1f3c5ceacc59f55588fa16",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_3.png",
+      "sha256": "ea3dcf161212c9e63d23d67c0aaec07f81095f79fd17f33e7bb7088570f36f20",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_00.png",
+      "sha256": "cfb6653691bd4246d8d73fb0e004e406392a133afed11f45dbfe1bd4690629d8",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_01.png",
+      "sha256": "f51e42669805abc6a297f84fff20ed3d7f55c75a11ea32f034732769fac1950e",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_02.png",
+      "sha256": "05a86c14bab5c2d9487043825591df46dd6df148f038128011fd5a62998248a4",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_03.png",
+      "sha256": "b234be39de9c7cf78b1f408b4eaa81fedf62012b3e14ab85baca536a2df9caa9",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_04.png",
+      "sha256": "bf2d7ddcc3e5a9d97b7a2a901fcccb1cf8c96d4af57041e681c36f229d8c53f6",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_05.png",
+      "sha256": "d252bdfd8086e29839032d3f375a8086f7b263b289c083085dfb3dadbc026182",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_06.png",
+      "sha256": "202c1f1638279dba51095a79251837906fdb96f64c9b88195098b0e7554f43fb",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_poop_plop_07.png",
+      "sha256": "cfb6653691bd4246d8d73fb0e004e406392a133afed11f45dbfe1bd4690629d8",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_00.png",
+      "sha256": "38623f4c8030e671a1e73ea9e456a559f91530655afa7c7c4e7aeb82817a8ad8",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_01.png",
+      "sha256": "4fa73d7b46d1edf37f9a847c157df7cdf58010626dd02987cc91f4ace2a6a3cf",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_02.png",
+      "sha256": "f2da11bb35b3535c2d523b95bcb03146cb4c9628745ce7aa790fce3c67818f90",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_03.png",
+      "sha256": "103057ef16112f53929e5864bf4d509a5084b63137ee7e6f489c3b45470a5b18",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_04.png",
+      "sha256": "68df234b15f6fd77449fee312667b18af66efc123410e195bc7c26f8525e7179",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_05.png",
+      "sha256": "32d5705fdc9a23f1093154c281efead7b415318243c86c3155fa81f9ebac480a",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_06.png",
+      "sha256": "ccc17a5d23620893ad5c474e1135b06b358475083421f30aeb80336d935d0b31",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_07.png",
+      "sha256": "ac4b02ba59ffd5b01feea2ee540e04374157452b23adfa243f0d854e72796447",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_08.png",
+      "sha256": "591371696aa2c25496569db53717330cc160ed76a120c6a668ad825055866eae",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_09.png",
+      "sha256": "e7ab643148018b6b66d173f4328db21c2345ae83996649ec180095fb1938fa1a",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_10.png",
+      "sha256": "3aa472911e7913be96af651764f55db9fdb6820b1ed44e3244cc76410c656a1c",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet_swirl_11.png",
+      "sha256": "176681d7742f63e5a4ee9602f206f4aac967d654755d54c3ad8cebdffe6ffa03",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
+    },
+    {
+      "file": "upm_toilet.png",
+      "sha256": "c2cbbf2f2a359ccea6d9b3697ef1785b6a4c110ca0f6b75f90e84833a8b3b046",
+      "source": "Original ChatGPT software-shaded toy design, Pillow/numpy; no third-party art. Optional wobble uses exact existing candidate body.",
+      "branch": "chatgpt/upm-art-26"
     }
   ]
 }
