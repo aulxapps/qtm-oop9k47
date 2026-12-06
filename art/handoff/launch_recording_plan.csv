@@ -1,0 +1,194 @@
+n,key,phrase,launch_voice,device_fallback_role,event,filename
+1,oopsy.hello,Hi! I'm Oopsy!,mascot,mascot,onboarding,oopsy_vo_oopsy_hello.m4a
+2,oopsy.hooray,Hooray! Let's play!,mascot,mascot,celebration,oopsy_vo_oopsy_hooray.m4a
+3,mascot.celebrate.0,Hooray!,mascot,mascot,mascot reaction,oopsy_vo_mascot_celebrate_0.m4a
+4,mascot.celebrate.1,Woohoo! You did it!,mascot,mascot,mascot reaction,oopsy_vo_mascot_celebrate_1.m4a
+5,mascot.celebrate.2,Yippee!,mascot,mascot,mascot reaction,oopsy_vo_mascot_celebrate_2.m4a
+6,mascot.giggle.0,Hee hee hee!,mascot,mascot,mascot reaction,oopsy_vo_mascot_giggle_0.m4a
+7,mascot.giggle.1,"Hehe, that tickles!",mascot,mascot,mascot reaction,oopsy_vo_mascot_giggle_1.m4a
+8,mascot.giggle.2,Teehee!,mascot,mascot,mascot reaction,oopsy_vo_mascot_giggle_2.m4a
+9,mascot.greeting.1,"Hello, friend! Ready to play?",mascot,mascot,mascot reaction,oopsy_vo_mascot_greeting_1.m4a
+10,mascot.greeting.2,"Yay, you're here!",mascot,mascot,mascot reaction,oopsy_vo_mascot_greeting_2.m4a
+11,mascot.laugh.0,Ha ha ha!,mascot,mascot,mascot reaction,oopsy_vo_mascot_laugh_0.m4a
+12,mascot.laugh.1,"Ho ho, that's so funny!",mascot,mascot,mascot reaction,oopsy_vo_mascot_laugh_1.m4a
+13,mascot.surprise.0,Ooh!,mascot,mascot,mascot reaction,oopsy_vo_mascot_surprise_0.m4a
+14,mascot.surprise.1,Whoa!,mascot,mascot,mascot reaction,oopsy_vo_mascot_surprise_1.m4a
+15,mascot.surprise.2,Oops!,mascot,mascot,mascot reaction,oopsy_vo_mascot_surprise_2.m4a
+16,retry.generic.0,Let's try another one!,teacher,teacher,gentle retry,oopsy_vo_retry_generic_0.m4a
+17,retry.generic.1,Almost! Have another go!,teacher,teacher,gentle retry,oopsy_vo_retry_generic_1.m4a
+18,retry.generic.2,Oops! Let's look again!,teacher,teacher,gentle retry,oopsy_vo_retry_generic_2.m4a
+19,praise.effort.0,Good trying!,mascot,mascot,praise,oopsy_vo_praise_effort_0.m4a
+20,praise.effort.1,You kept going!,mascot,mascot,praise,oopsy_vo_praise_effort_1.m4a
+21,praise.effort.2,Nice careful looking!,mascot,mascot,praise,oopsy_vo_praise_effort_2.m4a
+22,praise.effort.3,Great listening!,mascot,mascot,praise,oopsy_vo_praise_effort_3.m4a
+23,praise.effort.4,You worked that out!,mascot,mascot,praise,oopsy_vo_praise_effort_4.m4a
+24,praise.effort.5,Lovely thinking!,mascot,mascot,praise,oopsy_vo_praise_effort_5.m4a
+25,praise.made.0,Look what you made!,mascot,mascot,praise,oopsy_vo_praise_made_0.m4a
+26,praise.made.1,That's beautiful!,mascot,mascot,praise,oopsy_vo_praise_made_1.m4a
+27,praise.made.2,What a lovely creation!,mascot,mascot,praise,oopsy_vo_praise_made_2.m4a
+28,praise.made.3,I love your colours!,mascot,mascot,praise,oopsy_vo_praise_made_3.m4a
+29,praise.made.4,You made something special!,mascot,mascot,praise,oopsy_vo_praise_made_4.m4a
+30,praise.opener.0,Wow!,mascot,mascot,praise,oopsy_vo_praise_opener_0.m4a
+31,praise.opener.1,Yes!,mascot,mascot,praise,oopsy_vo_praise_opener_1.m4a
+32,praise.opener.3,Yay!,mascot,mascot,praise,oopsy_vo_praise_opener_3.m4a
+33,praise.opener.4,Brilliant!,mascot,mascot,praise,oopsy_vo_praise_opener_4.m4a
+34,praise.opener.5,Fantastic!,mascot,mascot,praise,oopsy_vo_praise_opener_5.m4a
+35,praise.opener.6,Super!,mascot,mascot,praise,oopsy_vo_praise_opener_6.m4a
+36,praise.opener.7,Woohoo!,mascot,mascot,praise,oopsy_vo_praise_opener_7.m4a
+37,praise.opener.8,Amazing!,mascot,mascot,praise,oopsy_vo_praise_opener_8.m4a
+38,praise.opener.9,Great!,mascot,mascot,praise,oopsy_vo_praise_opener_9.m4a
+39,praise.round.0,You finished the round!,mascot,mascot,praise,oopsy_vo_praise_round_0.m4a
+40,praise.round.1,That was amazing!,mascot,mascot,praise,oopsy_vo_praise_round_1.m4a
+41,praise.round.2,What a great round!,mascot,mascot,praise,oopsy_vo_praise_round_2.m4a
+42,praise.round.3,Look at all those stars!,mascot,mascot,praise,oopsy_vo_praise_round_3.m4a
+43,praise.round.4,You did every one!,mascot,mascot,praise,oopsy_vo_praise_round_4.m4a
+44,praise.round.5,Brilliant work!,mascot,mascot,praise,oopsy_vo_praise_round_5.m4a
+45,praise.trip.0,You did the whole thing!,mascot,mascot,praise,oopsy_vo_praise_trip_0.m4a
+46,praise.trip.2,You're a superstar learner!,mascot,mascot,praise,oopsy_vo_praise_trip_2.m4a
+47,praise.trip.3,What a wonderful job!,mascot,mascot,praise,oopsy_vo_praise_trip_3.m4a
+48,praise.trip.4,You should be proud!,mascot,mascot,praise,oopsy_vo_praise_trip_4.m4a
+49,route.abc.invite,Tap a letter to hear it!,teacher,teacher,route invitation,oopsy_vo_route_abc_invite.m4a
+50,route.alphabetVillage.invite,Tap a house to meet a letter!,teacher,teacher,route invitation,oopsy_vo_route_alphabetVillage_invite.m4a
+51,route.animalDoctor.invite,Who needs a check-up today?,mascot,character:doctor,route invitation,oopsy_vo_route_animalDoctor_invite.m4a
+52,route.animalFashionStudio.invite,Dress up a friend in something fun!,mascot,character:bunny,route invitation,oopsy_vo_route_animalFashionStudio_invite.m4a
+53,route.animalKingdom.invite,Who's hiding in the bushes?,mascot,character:elephant,route invitation,oopsy_vo_route_animalKingdom_invite.m4a
+54,route.animalOrchestra.invite,Tap an animal to play its music!,mascot,character:monkey,route invitation,oopsy_vo_route_animalOrchestra_invite.m4a
+55,route.animalSafari.invite,Tap an animal to meet it!,mascot,character:lionCub,route invitation,oopsy_vo_route_animalSafari_invite.m4a
+56,route.animalSpa.invite,Bubbles ready! Let's wash a friend.,mascot,character:bunny,route invitation,oopsy_vo_route_animalSpa_invite.m4a
+57,route.aroundTheWorld.invite,Pack your bag! Let's travel the world.,mascot,character:penguin,route invitation,oopsy_vo_route_aroundTheWorld_invite.m4a
+58,route.balloon.invite,"Pump the balloon. Bigger, bigger!",mascot,mascot,route invitation,oopsy_vo_route_balloon_invite.m4a
+59,route.bath.invite,"Splish splash, bath time!",mascot,character:duck,route invitation,oopsy_vo_route_bath_invite.m4a
+60,route.bigSmallWorld.invite,Big or small? Let's look!,teacher,teacher,route invitation,oopsy_vo_route_bigSmallWorld_invite.m4a
+61,route.bodyParts.invite,Touch the face. What's that called?,teacher,teacher,route invitation,oopsy_vo_route_bodyParts_invite.m4a
+62,route.bubblePop.invite,"Pop, pop, pop the bubbles!",mascot,mascot,route invitation,oopsy_vo_route_bubblePop_invite.m4a
+63,route.bubbleUniverse.invite,Pop the floating bubbles!,mascot,mascot,route invitation,oopsy_vo_route_bubbleUniverse_invite.m4a
+64,route.buildARobot.invite,"Let's build a robot, piece by piece!",mascot,character:robot,route invitation,oopsy_vo_route_buildARobot_invite.m4a
+65,route.carWash.invite,"Scrub, rinse and shine the car!",mascot,character:captain,route invitation,oopsy_vo_route_carWash_invite.m4a
+66,route.chainPop.invite,Pop one and watch them all go!,mascot,mascot,route invitation,oopsy_vo_route_chainPop_invite.m4a
+67,route.colorSort.invite,Put each ball in its colour bucket.,teacher,teacher,route invitation,oopsy_vo_route_colorSort_invite.m4a
+68,route.colorsShapes.invite,Find the colour and the shape!,teacher,teacher,route invitation,oopsy_vo_route_colorsShapes_invite.m4a
+69,route.colourLab.invite,Pour two colours and see what happens!,teacher,teacher,route invitation,oopsy_vo_route_colourLab_invite.m4a
+70,route.constructionParadise.invite,Hard hats on! Let's build.,mascot,character:captain,route invitation,oopsy_vo_route_constructionParadise_invite.m4a
+71,route.counting.invite,Tap each one to count!,teacher,teacher,route invitation,oopsy_vo_route_counting_invite.m4a
+72,route.dinoNursery.invite,Tap the eggs to help them hatch!,mascot,character:dragon,route invitation,oopsy_vo_route_dinoNursery_invite.m4a
+73,route.dinoStomp.invite,"Stomp, stomp! Tap the dinosaurs.",mascot,character:elephant,route invitation,oopsy_vo_route_dinoStomp_invite.m4a
+74,route.discoverUniverse.invite,Let's fly up to the stars!,teacher,teacher,route invitation,oopsy_vo_route_discoverUniverse_invite.m4a
+75,route.fantasyCastle.invite,Open the castle doors!,mascot,character:dragon,route invitation,oopsy_vo_route_fantasyCastle_invite.m4a
+76,route.feelings.invite,Tap a face to show a feeling.,teacher,teacher,route invitation,oopsy_vo_route_feelings_invite.m4a
+77,route.feelingsVillage.invite,How do our friends feel today?,teacher,teacher,route invitation,oopsy_vo_route_feelingsVillage_invite.m4a
+78,route.fingerPaint.invite,Draw with your finger!,mascot,mascot,route invitation,oopsy_vo_route_fingerPaint_invite.m4a
+79,route.fireworks.invite,Tap the sky for fireworks!,mascot,mascot,route invitation,oopsy_vo_route_fireworks_invite.m4a
+80,route.first500Words.invite,Tap a picture to hear its word.,teacher,teacher,route invitation,oopsy_vo_route_first500Words_invite.m4a
+81,route.flush.invite,Pull the handle. Flush!,mascot,mascot,route invitation,oopsy_vo_route_flush_invite.m4a
+82,route.happyFarm.invite,"Good morning, farm! Who's hungry?",mascot,character:bunny,route invitation,oopsy_vo_route_happyFarm_invite.m4a
+83,route.healthyHabits.invite,Let's do healthy habits together!,teacher,teacher,route invitation,oopsy_vo_route_healthyHabits_invite.m4a
+84,route.iceCreamFactory.invite,Let's make a yummy ice cream!,mascot,character:baker,route invitation,oopsy_vo_route_iceCreamFactory_invite.m4a
+85,route.interactiveDollhouse.invite,Tap a room to play in the house.,mascot,character:teddy,route invitation,oopsy_vo_route_interactiveDollhouse_invite.m4a
+86,route.jelly.invite,Poke the jelly. Wibble wobble!,mascot,mascot,route invitation,oopsy_vo_route_jelly_invite.m4a
+87,route.kaleidoscope.invite,Draw and watch the pattern grow!,mascot,mascot,route invitation,oopsy_vo_route_kaleidoscope_invite.m4a
+88,route.kineticSand.invite,"Squish, roll and shape the sand!",mascot,mascot,route invitation,oopsy_vo_route_kineticSand_invite.m4a
+89,route.littleBakery.invite,Let's mix and bake a treat!,mascot,character:baker,route invitation,oopsy_vo_route_littleBakery_invite.m4a
+90,route.littleSupermarket.invite,Let's go shopping! Check the list.,mascot,character:baker,route invitation,oopsy_vo_route_littleSupermarket_invite.m4a
+91,route.livingStorybooks.invite,Tap a book and let's read together.,teacher,teacher,route invitation,oopsy_vo_route_livingStorybooks_invite.m4a
+92,route.magicalBeach.invite,Let's dig and splash at the beach!,mascot,character:duck,route invitation,oopsy_vo_route_magicalBeach_invite.m4a
+93,route.memoryMansion.invite,Remember what you saw!,teacher,teacher,route invitation,oopsy_vo_route_memoryMansion_invite.m4a
+94,route.miniatureAirport.invite,Get the plane ready for take-off!,mascot,character:captain,route invitation,oopsy_vo_route_miniatureAirport_invite.m4a
+95,route.monster.invite,Feed the hungry monster!,mascot,character:elephant,route invitation,oopsy_vo_route_monster_invite.m4a
+96,route.musicalRainbow.invite,Tap the colours to make music!,teacher,teacher,route invitation,oopsy_vo_route_musicalRainbow_invite.m4a
+97,route.musicalWaterPark.invite,Tap the fountains to make music!,mascot,character:duck,route invitation,oopsy_vo_route_musicalWaterPark_invite.m4a
+98,route.myLittleDragon.invite,Your little dragon wants to play!,mascot,character:dragon,route invitation,oopsy_vo_route_myLittleDragon_invite.m4a
+99,route.numberConstruction.invite,Let's build with numbers!,teacher,teacher,route invitation,oopsy_vo_route_numberConstruction_invite.m4a
+100,route.numberIsland.invite,Let's count on the island!,teacher,teacher,route invitation,oopsy_vo_route_numberIsland_invite.m4a
+101,route.oceanLab.invite,Let's explore under the sea!,mascot,character:duck,route invitation,oopsy_vo_route_oceanLab_invite.m4a
+102,route.oceanParadise.invite,Splash! Say hello to the sea friends.,mascot,character:duck,route invitation,oopsy_vo_route_oceanParadise_invite.m4a
+103,route.oppositesAdventure.invite,Up or down? Let's find opposites!,teacher,teacher,route invitation,oopsy_vo_route_oppositesAdventure_invite.m4a
+104,route.paintStudio.invite,Pick a colour and paint!,mascot,mascot,route invitation,oopsy_vo_route_paintStudio_invite.m4a
+105,route.patternRailway.invite,What comes next on the train?,teacher,teacher,route invitation,oopsy_vo_route_patternRailway_invite.m4a
+106,route.peekaboo.invite,Who's hiding? Tap to find out!,mascot,character:bunny,route invitation,oopsy_vo_route_peekaboo_invite.m4a
+107,route.phonicsExpress.invite,All aboard! Let's hear the letter sounds.,teacher,teacher,route invitation,oopsy_vo_route_phonicsExpress_invite.m4a
+108,route.piano.invite,Tap the keys to play a tune!,mascot,character:monkey,route invitation,oopsy_vo_route_piano_invite.m4a
+109,route.pirateIsland.invite,Ahoy! Let's find the treasure.,mascot,character:captain,route invitation,oopsy_vo_route_pirateIsland_invite.m4a
+110,route.pottyAdventure.invite,"Let's practise potty time, step by step.",mascot,character:doctor,route invitation,oopsy_vo_route_pottyAdventure_invite.m4a
+111,route.puppetTheatre.invite,Pick a puppet and start the show!,mascot,character:teddy,route invitation,oopsy_vo_route_puppetTheatre_invite.m4a
+112,route.puzzleKingdom.invite,Find the piece that fits.,teacher,teacher,route invitation,oopsy_vo_route_puzzleKingdom_invite.m4a
+113,route.recyclingCentre.invite,Which bin does it go in?,teacher,teacher,route invitation,oopsy_vo_route_recyclingCentre_invite.m4a
+114,route.roadSafetyTown.invite,"Stop, look and listen!",teacher,teacher,route invitation,oopsy_vo_route_roadSafetyTown_invite.m4a
+115,route.robotWorkshop.invite,"Bolt it, spin it, beep it!",mascot,character:robot,route invitation,oopsy_vo_route_robotWorkshop_invite.m4a
+116,route.seedToFlower.invite,Help the little seed grow!,teacher,teacher,route invitation,oopsy_vo_route_seedToFlower_invite.m4a
+117,route.shadowMatch.invite,Drag each friend to its shadow.,teacher,teacher,route invitation,oopsy_vo_route_shadowMatch_invite.m4a
+118,route.shadowTheatre.invite,Whose shadow is that?,teacher,teacher,route invitation,oopsy_vo_route_shadowTheatre_invite.m4a
+119,route.shapeCatcher.invite,Catch the falling shapes!,mascot,mascot,route invitation,oopsy_vo_route_shapeCatcher_invite.m4a
+120,route.shapeFactory.invite,Find the shape that fits!,teacher,teacher,route invitation,oopsy_vo_route_shapeFactory_invite.m4a
+121,route.snowWonderland.invite,Brr! Let's play in the snow.,mascot,character:penguin,route invitation,oopsy_vo_route_snowWonderland_invite.m4a
+122,route.soundboard.invite,Tap a pad to make a silly sound!,mascot,character:monkey,route invitation,oopsy_vo_route_soundboard_invite.m4a
+123,route.spaceStation.invite,"Three, two, one, blast off!",mascot,character:robot,route invitation,oopsy_vo_route_spaceStation_invite.m4a
+124,route.spaceZoom.invite,Zoom the rocket through the stars!,mascot,character:robot,route invitation,oopsy_vo_route_spaceZoom_invite.m4a
+125,route.spinningWheel.invite,Spin the wheel. Where will it stop?,mascot,mascot,route invitation,oopsy_vo_route_spinningWheel_invite.m4a
+126,route.squishyMonsterLand.invite,Squish and squeeze the monsters!,mascot,character:elephant,route invitation,oopsy_vo_route_squishyMonsterLand_invite.m4a
+127,route.surpriseEggKingdom.invite,Crack an egg. What's inside?,mascot,character:teddy,route invitation,oopsy_vo_route_surpriseEggKingdom_invite.m4a
+128,route.themePark.invite,Pick a ride. Whee!,mascot,mascot,route invitation,oopsy_vo_route_themePark_invite.m4a
+129,route.toyWorkshop.invite,Let's fix the toys together!,mascot,character:teddy,route invitation,oopsy_vo_route_toyWorkshop_invite.m4a
+130,route.traceLetters.invite,Trace along the track with your finger.,teacher,teacher,route invitation,oopsy_vo_route_traceLetters_invite.m4a
+131,route.trainJourney.invite,Lay the track and toot the train!,mascot,character:captain,route invitation,oopsy_vo_route_trainJourney_invite.m4a
+132,route.ultimatePoopMachine.invite,Pull the lever on the machine!,mascot,mascot,route invitation,oopsy_vo_route_ultimatePoopMachine_invite.m4a
+133,route.weatherScientist.invite,What's the weather today? Let's look.,teacher,teacher,route invitation,oopsy_vo_route_weatherScientist_invite.m4a
+134,route.whatHappensNext.invite,What happens next? You choose!,teacher,teacher,route invitation,oopsy_vo_route_whatHappensNext_invite.m4a
+135,route.wildlifeDiscovery.invite,Shh! Let's find Australian animals.,mascot,character:lionCub,route invitation,oopsy_vo_route_wildlifeDiscovery_invite.m4a
+136,route.wonderMachine.invite,Drop something in the wonder machine!,mascot,character:robot,route invitation,oopsy_vo_route_wonderMachine_invite.m4a
+137,route.writingGarden.invite,Follow the dots to draw a letter.,teacher,teacher,route invitation,oopsy_vo_route_writingGarden_invite.m4a
+138,teach.letter.a.name,A,teacher,teacher,letter name,oopsy_vo_teach_letter_a_name.m4a
+139,teach.letter.b.name,B,teacher,teacher,letter name,oopsy_vo_teach_letter_b_name.m4a
+140,teach.letter.c.name,C,teacher,teacher,letter name,oopsy_vo_teach_letter_c_name.m4a
+141,teach.letter.d.name,D,teacher,teacher,letter name,oopsy_vo_teach_letter_d_name.m4a
+142,teach.letter.e.name,E,teacher,teacher,letter name,oopsy_vo_teach_letter_e_name.m4a
+143,teach.letter.f.name,F,teacher,teacher,letter name,oopsy_vo_teach_letter_f_name.m4a
+144,teach.letter.g.name,G,teacher,teacher,letter name,oopsy_vo_teach_letter_g_name.m4a
+145,teach.letter.h.name,H,teacher,teacher,letter name,oopsy_vo_teach_letter_h_name.m4a
+146,teach.letter.i.name,I,teacher,teacher,letter name,oopsy_vo_teach_letter_i_name.m4a
+147,teach.letter.j.name,J,teacher,teacher,letter name,oopsy_vo_teach_letter_j_name.m4a
+148,teach.letter.k.name,K,teacher,teacher,letter name,oopsy_vo_teach_letter_k_name.m4a
+149,teach.letter.l.name,L,teacher,teacher,letter name,oopsy_vo_teach_letter_l_name.m4a
+150,teach.letter.m.name,M,teacher,teacher,letter name,oopsy_vo_teach_letter_m_name.m4a
+151,teach.letter.n.name,N,teacher,teacher,letter name,oopsy_vo_teach_letter_n_name.m4a
+152,teach.letter.o.name,O,teacher,teacher,letter name,oopsy_vo_teach_letter_o_name.m4a
+153,teach.letter.p.name,P,teacher,teacher,letter name,oopsy_vo_teach_letter_p_name.m4a
+154,teach.letter.q.name,Q,teacher,teacher,letter name,oopsy_vo_teach_letter_q_name.m4a
+155,teach.letter.r.name,R,teacher,teacher,letter name,oopsy_vo_teach_letter_r_name.m4a
+156,teach.letter.s.name,S,teacher,teacher,letter name,oopsy_vo_teach_letter_s_name.m4a
+157,teach.letter.t.name,T,teacher,teacher,letter name,oopsy_vo_teach_letter_t_name.m4a
+158,teach.letter.u.name,U,teacher,teacher,letter name,oopsy_vo_teach_letter_u_name.m4a
+159,teach.letter.v.name,V,teacher,teacher,letter name,oopsy_vo_teach_letter_v_name.m4a
+160,teach.letter.w.name,W,teacher,teacher,letter name,oopsy_vo_teach_letter_w_name.m4a
+161,teach.letter.x.name,X,teacher,teacher,letter name,oopsy_vo_teach_letter_x_name.m4a
+162,teach.letter.y.name,Y,teacher,teacher,letter name,oopsy_vo_teach_letter_y_name.m4a
+163,teach.letter.z.name,Z,teacher,teacher,letter name,oopsy_vo_teach_letter_z_name.m4a
+164,teach.number.0,Zero,teacher,teacher,number,oopsy_vo_teach_number_0.m4a
+165,teach.number.1,One,teacher,teacher,number,oopsy_vo_teach_number_1.m4a
+166,teach.number.10,Ten,teacher,teacher,number,oopsy_vo_teach_number_10.m4a
+167,teach.number.2,Two,teacher,teacher,number,oopsy_vo_teach_number_2.m4a
+168,teach.number.3,Three,teacher,teacher,number,oopsy_vo_teach_number_3.m4a
+169,teach.number.4,Four,teacher,teacher,number,oopsy_vo_teach_number_4.m4a
+170,teach.number.5,Five,teacher,teacher,number,oopsy_vo_teach_number_5.m4a
+171,teach.number.6,Six,teacher,teacher,number,oopsy_vo_teach_number_6.m4a
+172,teach.number.7,Seven,teacher,teacher,number,oopsy_vo_teach_number_7.m4a
+173,teach.number.8,Eight,teacher,teacher,number,oopsy_vo_teach_number_8.m4a
+174,teach.number.9,Nine,teacher,teacher,number,oopsy_vo_teach_number_9.m4a
+175,teach.shape.circle,Circle,teacher,teacher,shape,oopsy_vo_teach_shape_circle.m4a
+176,teach.shape.diamond,Diamond,teacher,teacher,shape,oopsy_vo_teach_shape_diamond.m4a
+177,teach.shape.heart,Heart,teacher,teacher,shape,oopsy_vo_teach_shape_heart.m4a
+178,teach.shape.oval,Oval,teacher,teacher,shape,oopsy_vo_teach_shape_oval.m4a
+179,teach.shape.rectangle,Rectangle,teacher,teacher,shape,oopsy_vo_teach_shape_rectangle.m4a
+180,teach.shape.square,Square,teacher,teacher,shape,oopsy_vo_teach_shape_square.m4a
+181,teach.shape.star,Star,teacher,teacher,shape,oopsy_vo_teach_shape_star.m4a
+182,teach.shape.triangle,Triangle,teacher,teacher,shape,oopsy_vo_teach_shape_triangle.m4a
+183,teach.colour.black,Black,teacher,teacher,colour,oopsy_vo_teach_colour_black.m4a
+184,teach.colour.blue,Blue,teacher,teacher,colour,oopsy_vo_teach_colour_blue.m4a
+185,teach.colour.brown,Brown,teacher,teacher,colour,oopsy_vo_teach_colour_brown.m4a
+186,teach.colour.green,Green,teacher,teacher,colour,oopsy_vo_teach_colour_green.m4a
+187,teach.colour.grey,Grey,teacher,teacher,colour,oopsy_vo_teach_colour_grey.m4a
+188,teach.colour.orange,Orange,teacher,teacher,colour,oopsy_vo_teach_colour_orange.m4a
+189,teach.colour.pink,Pink,teacher,teacher,colour,oopsy_vo_teach_colour_pink.m4a
+190,teach.colour.purple,Purple,teacher,teacher,colour,oopsy_vo_teach_colour_purple.m4a
+191,teach.colour.red,Red,teacher,teacher,colour,oopsy_vo_teach_colour_red.m4a
+192,teach.colour.white,White,teacher,teacher,colour,oopsy_vo_teach_colour_white.m4a
+193,teach.colour.yellow,Yellow,teacher,teacher,colour,oopsy_vo_teach_colour_yellow.m4a

@@ -31,6 +31,7 @@ enum Sound: Hashable {
     case burp
     case wobble(Int)
     case plop(Int)
+    case sample(String)          // a bundled CC0 one-shot (PoopMachine/Audio/OopsyEffects), loaded by SoundEngine
 }
 
 enum Synth {
@@ -287,6 +288,9 @@ enum Synth {
             let d = 0.2
             let base = 170.0 + Double(abs(v) % 5) * 30
             return normalize(render(Tone(duration: d, freq: { t in 900 * exp(-t * 14) + base }, env: ad(0.002, 20))), peak: 0.5)
+
+        case .sample:
+            return []                                    // not synthesised: SoundEngine reads the bundled file
         }
     }
 

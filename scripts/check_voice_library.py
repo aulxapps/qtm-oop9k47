@@ -28,6 +28,35 @@ for e in man:
     else:
         check(not e.get('file'), f"{e['key']}: a file is set but not approved (it would never play; approve or remove)")
 check(len([e for e in man if e['category'] == 'route invitation']) == 89, 'not 89 route invitations')
+launch = [e for e in man if e.get('launch')]
+BUDGET = json.load(open(R('release/audio_budget.json')))
+AUDIO = [os.path.join(d, f) for d, _, fs in os.walk(R('PoopMachine')) for f in fs if f.lower().endswith(('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac'))]
+VOICE_FILES = [a for a in AUDIO if os.sep + 'VoiceLibrary' + os.sep in a]
+RESERVED = sum(r['count'] for r in BUDGET['reserved'])
+check(BUDGET['total_cap'] == 250, 'shared audio cap must stay 250')
+check(len(AUDIO) + RESERVED <= 250, f'bundled audio {len(AUDIO)} + reserved {RESERVED} exceeds 250')
+check(0 < len(launch) <= 250 - (len(AUDIO) - len(VOICE_FILES)) - RESERVED, f'voice launch set {len(launch)} exceeds its share of the 250 cap')
+check(len(AUDIO) - len(VOICE_FILES) + RESERVED + len(launch) <= 250, 'bundled + reserved + planned voice exceeds 250')
+check(all(f.endswith(('.m4a',)) for f in VOICE_FILES), 'voice recordings must go through the ingest (AAC .m4a)')
+import hashlib
+KM = json.load(open(R('audio/review/oopsy-cc0-kenney/manifest.json')))
+KSHA = {a['file']: a['sha256'] for a in KM['assets']}
+check(KM['license'] == 'CC0-1.0' and os.path.exists(R('audio/review/oopsy-cc0-kenney/LICENSE.txt')), 'CC0 provenance missing')
+for f in os.listdir(R('PoopMachine/Audio/OopsyEffects')):
+    check(KSHA.get(f) == hashlib.sha256(open(R('PoopMachine/Audio/OopsyEffects/' + f), 'rb').read()).hexdigest(), f'effect {f} has no matching CC0 provenance')
+    check(f in BUDGET['effects']['bundled'], f'effect {f} bundled without a recorded role')
+WK = read('PoopMachine/Wonderverse/Kit/WonderKit.swift')
+for n in re.findall(r'static let \w+ = "(oopsy_cc0_\w+)"', WK):
+    check(os.path.exists(R(f'PoopMachine/Audio/OopsyEffects/{n}.wav')), f'effect {n} referenced but not bundled')
+check('Sfx.place()' in read('PoopMachine/Wonderverse/Kit/Playground.swift'), 'placement effect not wired')
+check('testBundledEffectsDecodeInTheEngineFormat' in read('PoopMachineTests/MascotAndVoiceLibraryTests.swift'), 'native effect playback test missing')
+check(len({(e['launch_voice'], e['text']) for e in launch}) == len(launch), 'duplicate launch recordings (reuse shared prompts)')
+check(all(e.get('launch_voice') in ('teacher', 'mascot') for e in launch), 'launch voice must be teacher or mascot')
+check(all(e['status'] != 'approved' or e.get('launch') for e in man), 'a recording outside the launch set is approved')
+check(all(e.get('launch_voice') and e.get('planned_file') for e in man), 'every line needs a planned file and launch voice (device speech covers the rest)')
+check(os.path.exists(R('art/handoff/launch_recording_plan.csv')), 'launch plan missing')
+ING = read('scripts/ingest_voice_recordings.py')
+check('urllib' not in ING and 'requests' not in ING and 'http' not in ING, 'ingest must stay offline')
 VL = read('PoopMachine/Audio/VoiceLibrary.swift')
 check(not re.search(r'URLSession|https?://|AVAudioRecorder', VL), 'network or recording in the voice library')
 check('e.status == "approved", let f = e.file, !f.isEmpty, let l = e.licence, !l.isEmpty, exists(f)' in VL, 'recording rule weakened')
@@ -50,4 +79,4 @@ for t in ['testRecordingOnlyWhenApprovedLicensedAndBundled', 'testManifestCovers
     check(t in read('PoopMachineTests/MascotAndVoiceLibraryTests.swift'), f'test {t} missing')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
-    print(f'Voice library: {len(man)} lines, {sum(e["status"] == "approved" for e in man)} recordings; mascot {len(states)} states; {len(FAILS)} fails')
+    print(f'Voice library: {len(man)} lines, {len(launch)} launch recordings planned, {sum(e["status"] == "approved" for e in man)} recordings; mascot {len(states)} states; {len(FAILS)} fails')

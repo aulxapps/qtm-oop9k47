@@ -105,6 +105,7 @@ class Gate(unittest.TestCase):
             gates = json.load(open(os.path.join(d, 'release/gates.json')))
             gates['legacy_icon_sha256'] = hashlib.sha256(open(icon, 'rb').read()).hexdigest()
             gates['approved_icon'].update(status='open', approved_sha256=None, evidence=None)
+            for x in gates['gates']: x.update(status='open', evidence=None)   # every owner gate must be able to stop a release
             json.dump(gates, open(os.path.join(d, 'release/gates.json'), 'w'))
         if approve:   # the real approved icon is already installed and recorded; only the owner gates are faked here
             gates = json.load(open(os.path.join(d, 'release/gates.json')))

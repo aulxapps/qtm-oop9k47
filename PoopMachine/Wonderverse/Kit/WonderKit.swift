@@ -254,6 +254,11 @@ extension SKSpriteNode {
 
 // MARK: - Sound & voice shortcuts
 
+enum SfxSample {
+    static let placement = "oopsy_cc0_placement"
+    static let all = [placement]
+}
+
 enum Sfx {
     static func boing() { SoundEngine.shared.play(.boing) }
     static func giggle() { SoundEngine.shared.play(.giggle(Int.random(in: 0...2))) }
@@ -267,6 +272,9 @@ enum Sfx {
     static func splash() { SoundEngine.shared.play(.splash(Int.random(in: 0...2)), minInterval: 0.08) }
     static func squeak() { SoundEngine.shared.play(.squeak(Int.random(in: 0...3)), minInterval: 0.09) }
     static func click() { SoundEngine.shared.play(.click) }
+    /// Soft "landed" tick when an object settles into a target (Kenney Interface Sounds drop_001, CC0; provenance in
+    /// audio/review/oopsy-cc0-kenney/manifest.json). Quiet, so a game's own reaction stays on top.
+    static func place() { SoundEngine.shared.play(.sample(SfxSample.placement), volume: 0.7, minInterval: 0.12) }
     static func say(_ s: String) { FunnyVoice.shared.teach(s) }
 }
 

@@ -77,6 +77,11 @@ final class SoundEngine: NSObject {
 
     private func buffer(for sound: Sound) -> AVAudioPCMBuffer? {
         if let b = cache[sound] { return b }
+        if case .sample(let name) = sound {
+            guard let b = Self.loadSample(name, format: format) else { return nil }
+            cache[sound] = b
+            return b
+        }
         let samples = Synth.samples(for: sound)
         guard !samples.isEmpty,
               let b = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: AVAudioFrameCount(samples.count)),
@@ -86,6 +91,19 @@ final class SoundEngine: NSObject {
             channel.update(from: src.baseAddress!, count: samples.count)
         }
         cache[sound] = b
+        return b
+    }
+
+    /// Reads a bundled one-shot (mono 44.1 kHz WAV) into a buffer in the engine's format. Returns nil (the caller then
+    /// stays silent or uses its synthesised sound) if the file is missing or in any other format.
+    static func loadSample(_ name: String, format: AVAudioFormat) -> AVAudioPCMBuffer? {
+        guard let url = Bundle.main.url(forResource: name, withExtension: "wav"),
+              let file = try? AVAudioFile(forReading: url),
+              file.processingFormat.sampleRate == format.sampleRate, file.processingFormat.channelCount == format.channelCount,
+              file.length > 0, file.length < 44_100 * 3,
+              let b = AVAudioPCMBuffer(pcmFormat: file.processingFormat, frameCapacity: AVAudioFrameCount(file.length)),
+              (try? file.read(into: b)) != nil, b.frameLength > 0,
+              b.format.commonFormat == format.commonFormat, b.format.isInterleaved == format.isInterleaved else { return nil }
         return b
     }
 

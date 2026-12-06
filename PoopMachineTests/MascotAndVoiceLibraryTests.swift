@@ -1,4 +1,5 @@
 import XCTest
+import AVFoundation
 @testable import PoopMachine
 
 final class MascotStateTests: XCTestCase {
@@ -59,3 +60,19 @@ final class VoiceLibraryTests: XCTestCase {
         XCTAssertNotNil(m["oopsy.hello"]); XCTAssertNotNil(m["teach.letter.a.name"])
     }
 }
+
+/// Native playback check for the bundled CC0 effects: each file must decode into the sound engine's own format
+/// (mono 44.1 kHz float), so it plays through the same low-latency pool as the synthesised sounds.
+final class CC0EffectTests: XCTestCase {
+    func testBundledEffectsDecodeInTheEngineFormat() {
+        let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!
+        for name in SfxSample.all {
+            let b = SoundEngine.loadSample(name, format: format)
+            XCTAssertNotNil(b, "\(name) missing or not mono 44.1 kHz")
+            XCTAssertGreaterThan(b?.frameLength ?? 0, 1_000, "\(name) too short to hear")
+        }
+        XCTAssertNil(SoundEngine.loadSample("no_such_effect", format: format), "a missing file must stay silent, not crash")
+        XCTAssertTrue(Synth.samples(for: .sample("oopsy_cc0_placement")).isEmpty, "samples are never synthesised")
+    }
+}
+

@@ -221,6 +221,7 @@ final class Playground: SKNode {
                 let sp = tg.snapPoints[tg.contents.count - 1]
                 o.physicsBody?.isDynamic = false
                 o.run(.move(to: sp, duration: 0.15))
+                Sfx.place()
             }
             delegate?.playgroundDropped(o, into: tg)
         }

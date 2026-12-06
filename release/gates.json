@@ -28,9 +28,14 @@
     {
       "id": "voices_chosen",
       "required": true,
-      "status": "open",
-      "evidence": null,
-      "note": "Owner keeps or changes the device-speech character voice defaults (docs/VOICE_CHOICES.md).",
+      "status": "done",
+      "evidence": {
+        "decision": "Owner delegated audio selection (relayed by the user, Sun 6 Dec 2026 15:21 AEDT: no separate listening approval needed), split sourcing 50/50 (15:26), then updated at 15:31 AEDT: use the existing ElevenLabs Starter plan for the best OOPSY voices, existing credits only (23,661 remaining, auto-top-up off), no upgrades, extra purchases or new API keys; generation through the ElevenLabs web UI only, nothing at runtime; at most 250 bundled audio files in total; no further owner listening approvals.",
+        "selection": "Two recorded voices for the 193-line launch set in art/handoff/launch_recording_plan.csv (exact text and filenames): teacher 91 lines (clear Australian English narration) and Oopsy 102 lines (mascot candidate A, ElevenLabs voice SEY6HVuhAl7wbjIIBXi2). Device speech (en-AU preferred) stays the fallback for every other line and for any line not yet delivered, so all 89 games remain covered. A file goes live only through scripts/ingest_voice_recordings.py with per-file licence and source evidence.",
+        "budget": "release/audio_budget.json: 37 existing bundled files + 1 Kenney CC0 effect (oopsy_cc0_placement.wav, from ChatGPT PR #2 @ c608342; the other 6 candidates stay unbundled because existing sounds already cover those roles) + 193 planned voice lines = 231 of 250; counted from disk and enforced by scripts/check_voice_library.py.",
+        "scope": "Covers voices and audio only. Does NOT approve art, subscriptions or anything else."
+      },
+      "note": "Closed under the owner's delegated audio selection; see evidence.",
       "proposal": "Proposed for internal review: keep the current device-speech defaults (14 characters, docs/VOICE_CHOICES.md). Needs the owner's written yes before this gate is closed."
     },
     {

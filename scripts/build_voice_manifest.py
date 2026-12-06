@@ -79,25 +79,45 @@ facts = json.load(open(R('PoopMachine/Wonderverse/Learning/VocabularyFacts.json'
 for f in facts:
     w = f['word']; add(f'teach.word.{f["id"][4:] if f["id"].startswith("obj_") else f["id"]}', w.capitalize(), 'teacher', 'word')
     add(f'teach.fact.{f["id"][4:] if f["id"].startswith("obj_") else f["id"]}', f['fact'], 'teacher', 'word fact')
+# LAUNCH SET (owner delegated audio selection, 6 Dec 2026 15:21; sourcing split 50/50 at 15:26, no ElevenLabs reliance).
+# One shared cap of 250 bundled audio files (release/audio_budget.json): files already bundled + reservations for the
+# other half (ChatGPT's CC0 effects) come off the top; the voice set gets what is left. Chosen for value: Oopsy's
+# reactions, onboarding/celebration, reusable praise/retry, one invitation per game (all 89), and the core early-
+# learning words (letters, numbers 0-10, 8 basic shapes, 11 colours). Everything else stays device speech (en-AU).
+LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'route invitation', 'letter name', 'number', 'shape', 'colour']
+BASIC_SHAPES = {'circle', 'square', 'triangle', 'rectangle', 'oval', 'star', 'heart', 'diamond'}
+AUDIO_EXT = ('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac')
+budget = json.load(open(R('release/audio_budget.json')))
+bundled_other = [os.path.join(d, f) for d, _, fs in os.walk(R('PoopMachine')) for f in fs
+                 if f.lower().endswith(AUDIO_EXT) and not d.endswith(budget['voice_folder'].split('/')[-1])]
+VOICE_CAP = budget['total_cap'] - len(bundled_other) - sum(r['count'] for r in budget['reserved'])
+def launch_ok(e):
+    if e['category'] not in LAUNCH_CATS: return False
+    if e['category'] == 'number' and int(e['key'].split('.')[-1]) > 10: return False
+    if e['category'] == 'shape' and e['key'].split('.')[-1] not in BASIC_SHAPES: return False
+    if e['category'] == 'praise' and e['key'].startswith('praise.correct.'): return False   # openers + bank lines cover these
+    return True
 seen = set(); uniq = []
 for e in entries:
     if e['key'] not in seen: seen.add(e['key']); uniq.append(e)
+launch_texts = set()
+for e in sorted(uniq, key=lambda e: (LAUNCH_CATS.index(e['category']) if e['category'] in LAUNCH_CATS else 99, e['key'])):
+    e['launch'] = False
+    # TWO voices only: the teacher (clear en-AU narration) and Oopsy (mascot). Character lines are voiced by Oopsy, who
+    # hosts every game; the character's device voice stays the fallback. One file per (voice, words): shared prompts reuse it.
+    e['launch_voice'] = 'teacher' if e['role'] == 'teacher' else 'mascot'
+    if launch_ok(e) and (e['launch_voice'], e['text']) not in launch_texts:
+        e['launch'] = True; launch_texts.add((e['launch_voice'], e['text']))
+n_launch = sum(e['launch'] for e in uniq)
+assert n_launch <= VOICE_CAP, f'voice launch set {n_launch} over its share {VOICE_CAP}'
 json.dump(uniq, open(OUT, 'w'), indent=1, ensure_ascii=False)
-# Recording plan (credits ≈ characters; an estimate — check the model's actual rate in ElevenLabs before generating)
-PRI = {'game line': 1, 'onboarding': 1, 'celebration': 1, 'mascot reaction': 1, 'route invitation': 1, 'route reaction': 1, 'praise': 1, 'gentle retry': 1,
-       'letter name': 2, 'number': 2, 'shape': 2, 'colour': 2, 'character sample': 3, 'word': 3, 'word fact': 4}
 import csv
-plan = sorted(uniq, key=lambda e: (PRI[e['category']], e['role'] != 'mascot', e['key']))
-BUDGET = 20000; total = 0
-rows = []
-for e in plan:
-    c = len(e['text']); total += c
-    rows.append([PRI[e['category']], e['key'], e['text'], e['role'], e['category'], e['planned_file'], c, total, 'yes' if total <= BUDGET else 'no'])
-with open(R('art/handoff/voice_recording_manifest.csv'), 'w', newline='', encoding='utf-8') as fh:
-    w = csv.writer(fh); w.writerow(['priority', 'key', 'phrase', 'voice_role', 'event', 'filename', 'est_credits', 'cumulative', 'within_20000'])
-    w.writerows(rows)
-by = {}
-for r in rows: by.setdefault(r[0], [0, 0]); by[r[0]][0] += 1; by[r[0]][1] += r[6]
-print('recording plan:', {f'P{k}': f'{v[0]} lines / ~{v[1]} credits' for k, v in sorted(by.items())}, '; total ~', total, 'credits; within 20,000:', sum(r[8] == 'yes' for r in rows), 'lines')
+with open(R('art/handoff/launch_recording_plan.csv'), 'w', newline='', encoding='utf-8') as fh:
+    w = csv.writer(fh); w.writerow(['n', 'key', 'phrase', 'launch_voice', 'device_fallback_role', 'event', 'filename'])
+    lt = sorted((e for e in uniq if e['launch']), key=lambda e: (LAUNCH_CATS.index(e['category']), e['key']))
+    for i, e in enumerate(lt, 1): w.writerow([i, e['key'], e['text'], e['launch_voice'], e['role'], e['category'], e['planned_file']])
+print(f'AUDIO BUDGET: cap {budget["total_cap"]} = {len(bundled_other)} bundled + {sum(r["count"] for r in budget["reserved"])} reserved + voice share {VOICE_CAP}; '
+      f'voice launch set {len(lt)} (teacher {sum(e["launch_voice"] == "teacher" for e in lt)}, mascot {sum(e["launch_voice"] == "mascot" for e in lt)}); '
+      f'combined if all delivered: {len(bundled_other) + sum(r["count"] for r in budget["reserved"]) + len(lt)}')
 from collections import Counter
 print('voice manifest:', len(uniq), 'lines;', dict(Counter(e['category'] for e in uniq)), '; approved recordings:', sum(e['status'] == 'approved' for e in uniq))
