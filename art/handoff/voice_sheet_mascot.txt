@@ -134,3 +134,11 @@ oopsy_vo_feedback_step_3	You did that part all by yourself!
 oopsy_vo_feedback_trip_0	You finished the whole round! Hip hip hooray!
 oopsy_vo_feedback_trip_1	That was amazing! You got through them all!
 oopsy_vo_feedback_trip_2	What a superstar! Let's do some more!
+oopsy_vo_game_ultimatePoopMachine_feed_me_first	Feed me first!
+oopsy_vo_game_ultimatePoopMachine_i_m_too_full_turn_the_crank_first	I'm too full! Turn the crank first!
+oopsy_vo_game_ultimatePoopMachine_it_s_full_turn_the_crank_round_and_round	It's full! Turn the crank! Round and round!
+oopsy_vo_game_ultimatePoopMachine_plop_out_it_comes_drag_it_to_the_toilet	Plop! Out it comes! Drag it to the toilet!
+oopsy_vo_game_ultimatePoopMachine_three_poops_flushed_what_a_busy_machine	Three poops flushed! What a busy machine!
+oopsy_vo_game_ultimatePoopMachine_welcome_to_the_ultimate_poop_machine_fee	Welcome to the Ultimate Poop Machine! Feed it some yummy food!
+oopsy_vo_game_ultimatePoopMachine_whoosh_bye_bye_poop	Whoosh! Bye bye, poop!
+oopsy_vo_game_ultimatePoopMachine_yum_more_food_please	Yum! More food, please!

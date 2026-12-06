@@ -4,8 +4,8 @@
   "reserved": [
     {
       "owner": "ChatGPT (producer)",
-      "what": "9 optional game effects not yet generated (art/handoff/effects_batch_30.csv, status 'optional')",
-      "count": 9
+      "what": "game effects not yet delivered (art/handoff/effects_batch_30.csv: 9 optional + 3 Ultimate Poop Machine)",
+      "count": 12
     }
   ],
   "voice_folder": "PoopMachine/Audio/VoiceLibrary",
@@ -47,7 +47,10 @@
       "oopsy_fx_neigh.wav": "horses only",
       "oopsy_fx_egg_tap.wav": "each egg tap before hatching",
       "oopsy_fx_treasure_chest.wav": "Pirate Discovery Island",
-      "oopsy_fx_heartbeat.wav": "Little Animal Doctor"
+      "oopsy_fx_heartbeat.wav": "Little Animal Doctor",
+      "oopsy_fx_machine_chomp.wav": "Ultimate Poop Machine: food goes into the hopper",
+      "oopsy_fx_gear_churn.wav": "Ultimate Poop Machine: turning the crank",
+      "oopsy_fx_plop_squish.wav": "Ultimate Poop Machine: a poop comes out of the chute"
     },
     "reused_existing": {
       "oopsy_preview_duck_quack_cartoon.wav": "every synthesised quack",

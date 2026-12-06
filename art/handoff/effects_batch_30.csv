@@ -29,3 +29,6 @@ oopsy_fx_neigh.wav,"optional, not generated",,"A friendly pony neighing briefly,
 oopsy_fx_egg_tap.wav,"optional, not generated",,"A tiny eggshell tap-crack, very soft and short, single crack",0.3,each egg tap before hatching,existing synthesised sound
 oopsy_fx_treasure_chest.wav,"optional, not generated",,"A wooden treasure chest creaking open with a little magical twinkle, gentle",1.2,Pirate Discovery Island,existing synthesised sound
 oopsy_fx_heartbeat.wav,"optional, not generated",,"A soft steady heartbeat through a toy stethoscope, two gentle beats, calm",1.0,Little Animal Doctor,existing synthesised sound
+oopsy_fx_machine_chomp.wav,flagship request (art/handoff/flagship_assets.csv),,"A soft cartoon machine mouth chomping once, rubbery and silly, no voice",<=1.5,Ultimate Poop Machine: food goes into the hopper,existing synthesised sound
+oopsy_fx_gear_churn.wav,flagship request (art/handoff/flagship_assets.csv),,"Small toy gears churning and burbling for 1.5 s, cute, no clanks",<=1.5,Ultimate Poop Machine: turning the crank,existing synthesised sound
+oopsy_fx_plop_squish.wav,flagship request (art/handoff/flagship_assets.csv),,"One soft squishy plop landing on a toy tray, silly not gross",<=1.5,Ultimate Poop Machine: a poop comes out of the chute,existing synthesised sound

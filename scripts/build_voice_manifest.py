@@ -100,6 +100,7 @@ def batch(e):
     if c in ('letter name', 'number', 'shape', 'colour'): return 'B1'
     if c == 'word': return 'B2'
     if c == 'feedback': return 'B5'
+    if c == 'game line': return 'B6'
     if c in ('route invitation', 'route reaction'): return 'B4'
     return 'B3'
 VOICE_SOURCE = {'teacher': 'ElevenLabs Starter, teacher voice Emily (calm, clear female Australian), voice ID zMK1eWY5DTw3Jjb8efU8, Eleven v4',
@@ -108,7 +109,8 @@ def speak_as(e):
     if e['category'] == 'letter name': return AU_LETTERS[e['key'].split('.')[2]]
     t = e['text'].strip()
     return t if t[-1:] in '.!?' else t + '.'          # a full stop gives single words a natural, finished ending
-LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'feedback', 'route invitation', 'route reaction', 'letter name', 'number', 'shape', 'colour', 'word']
+FLAGSHIP_LINES = {'ultimatePoopMachine'}   # flagships rebuilt bespoke; their spoken lines are recorded (owner, 17:16)
+LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'feedback', 'route invitation', 'route reaction', 'letter name', 'number', 'shape', 'colour', 'word', 'game line']
 AUDIO_EXT = ('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac')
 budget = json.load(open(R('release/audio_budget.json'))); LAUNCH_WORDS = set(budget['launch_words'])
 bundled_other = [os.path.join(d, f) for d, _, fs in os.walk(R('PoopMachine')) for f in fs
@@ -118,6 +120,7 @@ def launch_ok(e):
     if e['category'] not in LAUNCH_CATS: return False
     if e['category'] == 'number' and int(e['key'].split('.')[-1]) > 20: return False
     if e['category'] == 'word' and e['key'].split('.')[-1] not in LAUNCH_WORDS: return False
+    if e['category'] == 'game line': return e['key'].split('.')[1] in FLAGSHIP_LINES   # bespoke flagships' own lines
     # Praise: only lines the app can say verbatim today ("Yes!", "Brilliant!"...). Composed praise ("Wow, you did it!")
     # stays device speech, and the effort/round/trip/made bank lines are not spoken by any game yet.
     if e['category'] == 'praise' and not e['key'].startswith('praise.opener.'): return False

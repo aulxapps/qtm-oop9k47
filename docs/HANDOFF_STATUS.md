@@ -23,9 +23,24 @@ All commits use `[skip ci]`. No hosted build until integration is complete, then
 | FeedbackVoice (28 win/try-again phrases, wired to real events) | 8eb7317 | Claude |
 | CC0 placement effect | d2a9c67 | `chatgpt/cc0-audio-sourcing` @ c608342 |
 | PR #1 voice lookup + mutual exclusion (6 commits) | c9a274f..f874d97 | `chatgpt/voice-lookup-hardening` @ e6d1bdb |
+| Voice batch 6: 31 teacher invitations + 25 Oopsy feedback, verified offline (3 held) | 4df8932 | ZIP from ChatGPT (59 MP3s, staged in `audio/review/oopsy-elevenlabs-batch-6/`) |
 | 3D mascot rig + premium FUN/LEARN worlds | 64aa37b | Claude |
 
-Live now: **195 voice recordings, 21 ElevenLabs effects, 1 CC0 effect, 37 original clips** (254 of the 500 cap; plan 484).
+Live now: **251 voice recordings, 21 ElevenLabs effects, 1 CC0 effect, 37 original clips** (310 of the 500 cap; plan 495).
+
+### Batch 6 acceptance (6 Dec 2026 17:25)
+The keys were mapped from download order, so I checked them independently and offline. The full report is in `audio/review/oopsy-elevenlabs-batch-6/verification.json`.
+- **Method:** a speech recogniser (pocketsphinx, using its bundled English model) checked each clip against the closed list of 59 phrases; Oopsy clips were re-checked at three pitch shifts. I also checked duration per syllable, and compared each clip's voice fingerprint and pitch with accepted Emily and Oopsy clips.
+- **Results:**
+  - **Content:** 57/59 phrases confirmed and 0 mismatches.
+  - **Duration:** 0 outliers.
+  - **Voice:** teacher clips sound like Emily and mascot clips like Oopsy, with one uncertain.
+- **Accepted and live (56):** 31 teacher route invitations and 25 Oopsy feedback phrases.
+- **Held (3), on device speech until someone listens:**
+  - `feedback.correct.2` "Woohoo! You got it right!" and `feedback.retry.0` "Oopsy daisy! Let's try another one!": the recogniser could not confirm the words.
+  - `route.shadowTheatre.invite`: the voice is uncertain (Emily-range fingerprint at the edge, Oopsy-like 320 Hz pitch). It's not a release game.
+  - Once a person confirms by listening, Claude ingests them as they are, or ChatGPT regenerates them with the same keys.
+- **Oopsy expression sheet:** saved as concept reference only, at `art/review/oopsy/reference/OOPSY-mascot-expression-reference.png`. It's not bundled and not approved art.
 
 ## First release: exactly 25 games (owner, 6 Dec 2026 17:10)
 - **The list:** `PoopMachine/Wonderverse/ReleaseScope.swift` holds 15 LEARN + 10 FUN, enforced in Release builds. A game outside the list is never shown, suggested, navigated to, or opened by a direct link.
@@ -58,7 +73,7 @@ Live now: **195 voice recordings, 21 ElevenLabs effects, 1 CC0 effect, 37 origin
 | `oceanLab` | LEARN | choice | recorded | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
 | `aroundTheWorld` | LEARN | choice | recorded | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
 | `roadSafetyTown` | LEARN | choice | device (teacher batch pending) | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
-| `ultimatePoopMachine` | FUN | steps | recorded | candidate PNG (approval pending) | flagship 1: bespoke rebuild next (feed → crank → plop → flush, physics); today: generic make-it template |
+| `ultimatePoopMachine` | FUN | **bespoke** | recorded | candidate PNG; upm_* 3D set drops in by name | flagship 1, **rebuilt (code only, not compiled)**: drag food into the hopper (chomp + wobble), turn the crank with a finger or tap (gears, tummy lights), a poop plops out, drag it to the toilet (swirl, flush), 3 flushes per round, new machine skin each round, VoiceOver actions, Reduce Motion; 8 new lines to record (batch B6) |
 | `carWash` | FUN | own engine | recorded | candidate PNG (approval pending) | flagship 2: bespoke scene exists (soap/brush/water/dry/polish/paint, dirt mask); next: particles + new mud/brush art |
 | `dinoNursery` | FUN | playground | recorded | candidate PNG (approval pending) | flagship 4: hatch roar + cracked-egg stage added today; next: distinct eggs, baby clips, munch |
 | `iceCreamFactory` | FUN | steps | recorded | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
@@ -114,7 +129,19 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
 | `PoopMachine/Audio/VoiceLibrary/*.m4a`, `PoopMachine/Audio/OopsyEffects/*.wav` | Delivered and ingested (provenance in `voice_manifest.json` and `release/effects_provenance.json`) |
 
 ## Needed from ChatGPT (in priority order)
-0. **Flagship assets** (`art/handoff/flagship_assets.csv`): Ultimate Poop Machine first (machine body and wobble, hopper chomp, gears, crank, 4 friendly poops and plop clip, toilet and swirl, flush handle, room), then Car Wash (mud splats, brush spin, particles, arch), Dinosaur Nursery (3 eggs and wobble, baby happy/eat clips, nest, tub), Alphabet Village (26 letter blocks, door-open clip), Counting Adventure (numerals 0–10, basket, meadow).
+0. **Ultimate Poop Machine first** (it's rebuilt and waiting for its own assets). Everything goes in `art/review/flagships/ultimatePoopMachine/`:
+   - **Art:** the `upm_*` rows of `art/handoff/flagship_assets.csv`. The code already loads these exact names and falls back to today's art when one is missing:
+     - `upm_bg.jpg`
+     - `upm_machine_body.png`
+     - `upm_machine_wobble_00..11.png`
+     - `upm_gear_big.png`, `upm_gear_small.png`
+     - `upm_crank.png`
+     - `upm_poop_0..3.png`, `upm_poop_plop_00..07.png`
+     - `upm_toilet.png`, `upm_toilet_swirl_00..11.png`
+   - **Effects:** `oopsy_fx_machine_chomp`, `oopsy_fx_gear_churn`, `oopsy_fx_plop_squish`. Their prompts are in `art/handoff/effects_batch_30.csv`.
+   - **Voice:** 8 Oopsy lines, rows `B6` in `art/handoff/launch_recording_plan.csv`, with exact text and filenames.
+   - **Held clips:** listen to the 3 held batch-6 clips (above) and confirm or regenerate them.
+0b. **Flagship assets** (`art/handoff/flagship_assets.csv`): Ultimate Poop Machine first (machine body and wobble, hopper chomp, gears, crank, 4 friendly poops and plop clip, toilet and swirl, flush handle, room), then Car Wash (mud splats, brush spin, particles, arch), Dinosaur Nursery (3 eggs and wobble, baby happy/eat clips, nest, tub), Alphabet Village (26 letter blocks, door-open clip), Counting Adventure (numerals 0–10, basket, meadow).
    Also 7 new effects: machine_chomp, gear_churn, plop_squish, water_spray, dryer_whoosh, polish_squeak, munch. They fit within the cap (484 → 491 of 500).
    Deliver to `art/review/flagships/<game>/` with a manifest giving each file's sha256 and source. The art waits for owner approval before Claude bundles it.
 1. **Next audio batch** (already generated): 32 teacher invitations in `teacher/` and 27 feedback phrases in `mascot/`.

@@ -177,6 +177,13 @@ final class Playground: SKNode {
 
     func addTarget(_ tg: PlayTarget) { targets.append(tg); addChild(tg) }
 
+    /// Takes an object out of play but leaves it in the scene, so the caller can animate it away (eaten, flushed).
+    func release(_ o: PlayObject) {
+        targets.forEach { $0.remove(o) }
+        objects.removeAll { $0 === o }
+        o.holder = nil
+    }
+
     // MARK: Touch (points in this node's coordinate space)
 
     func touchBegan(_ touch: UITouch, at p: CGPoint) -> Bool {

@@ -35,6 +35,7 @@ littleBakery,"Decorate, then serve. \(game.toppingCount) toppings on."
 myLittleDragon,\(word)! Yum!
 myLittleDragon,My Little Dragon. \(wishLine) \(care.step) of 3 hearts today.
 myLittleDragon,Playing ball with the dragon. \(care.plays) of \(DragonCare.playsToHappy) games.
+ultimatePoopMachine,Ultimate Poop Machine. Food fed: \(game.fed) of \(PoopMachineGame.capacity). Poops waiting: \(game.waiting).
 animalKingdom,Peekaboo! A \(o.word)!
 animalKingdom,Splish splash! The \(o.word) is swimming!
 animalKingdom,Yum! The \(eater.word) ate the \(food.word)!

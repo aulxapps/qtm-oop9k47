@@ -1,25 +1,249 @@
 import SpriteKit
 import UIKit
 
-/// FUN · `ultimatePoopMachine` · Ultimate Poop Machine. Plans in Logic/PoopMachineGame.swift; steps, tray, big button, pacing, progress
-/// and VoiceOver come from StepsGameScene. Feed the silly machine, turn the crank, plop, and flush it away.
-final class UltimatePoopMachineScene: StepsGameScene {
-    override var plans: [[MakeStep]] { PoopMachineGame.plans }
-    override var standIns: [String: String] { PoopMachineGame.standIns }
-    override var tripsKey: String { "ultimatePoopMachine.rounds" }
-    override var backdropArt: String { "poopmachine_bg" }   // its own factory scene (machine_bg stays the Wonder Machine's)
-    override var welcomeLine: String { "Welcome to the Ultimate Poop Machine!" }
-    override var doneLine: String { "Plop! Whoosh! All gone! Again!" }
-    override var heroArt: [(art: String, standIn: String)] { [("machine_classic", "🏭"), ("machine_turbo", "🎰"), ("machine_rainbow", "🌈")] }
-    override func line(for step: MakeStep) -> String { PoopMachineGame.lines[step.id] ?? "" }
-    override func actionIcon(for step: MakeStep, side: CGFloat) -> SKNode {
-        guard let key = PoopMachineGame.tools[step.id] else { return super.actionIcon(for: step, side: side) }
-        return PlayArt.sprite("machine_\(key)", standIn: PoopMachineGame.toolStandIns[key] ?? "⭐", side: side)
+/// FUN · `ultimatePoopMachine` · Ultimate Poop Machine, the bespoke flagship (owner, 6 Dec 2026).
+/// Drag real food into the hopper (the machine chomps and wobbles), turn the crank with a finger (gears spin, the
+/// tummy light fills), a friendly poop plops out of the chute, drag it to the toilet and it swirls away. Three flushes
+/// finish a round: a new machine skin rolls in. Rules and layout: Logic/PoopMachineGame.swift (unit-tested).
+/// Art: today's bundled candidate art (machine skins, crank, plop, flush, foods); the 3D flagship set in
+/// art/handoff/flagship_assets.csv drops in by name (upm_*), with clips played by ArtLoader.play when present.
+/// Sound: SampleFX (chomp, gear churn, plop, cartoon toot, toilet flush) with synthesised fallbacks; voice lines in
+/// order through Phonics (recordable keys game.ultimatePoopMachine.*); FeedbackVoice celebrates each round.
+final class UltimatePoopMachineScene: PlaygroundScene {
+    /// Spoken lines (exact words, recordable).
+    static let lines: [String: String] = [
+        "welcome": "Welcome to the Ultimate Poop Machine! Feed it some yummy food!",
+        "more": "Yum! More food, please!",
+        "full": "It's full! Turn the crank! Round and round!",
+        "tooFull": "I'm too full! Turn the crank first!",
+        "plop": "Plop! Out it comes! Drag it to the toilet!",
+        "flush": "Whoosh! Bye bye, poop!",
+        "round": "Three poops flushed! What a busy machine!",
+        "rattle": "Feed me first!",
+    ]
+
+    private var game = PoopMachineGame.State()
+    private var L: PoopMachineGame.Layout!
+    private let machine = SKNode()
+    private var body: SKSpriteNode!
+    private var crank: SKSpriteNode!
+    private var gears: [SKSpriteNode] = []
+    private var tummy: [SKShapeNode] = []
+    private var toilet: SKSpriteNode!
+    private var hopper: PlayTarget!
+    private var bowl: PlayTarget!
+    private var crankTouch: UITouch?
+    private var crankAngle: Double = 0
+    private var crankMoved: Double = 0
+    private var churnSound: Double = 0
+    private var lastSaid: TimeInterval = -10
+    private var foodCount = 0
+
+    override var accessibilitySummary: String {
+        "Ultimate Poop Machine. Food fed: \(game.fed) of \(PoopMachineGame.capacity). Poops waiting: \(game.waiting)."
     }
-    /// Plop gets a toot and a giggle; flushing whooshes.
-    override func reacted(to step: MakeStep, item: String?) {
-        super.reacted(to: step, item: item)
-        guard item == nil, let tool = PoopMachineGame.tools[step.id] else { return }
-        if tool == "plop" { Sfx.fx(.toot); Sfx.giggle() } else if tool == "flush" { Sfx.fx(.flush) }
+    override var accessibilityActionNames: [String] { ["Feed the machine", "Turn the crank", "Flush the toilet"] }
+    override func performAccessibilityAction(_ name: String) {
+        switch name {
+        case "Feed the machine": if let f = playground.objects.first(where: { $0.tags.contains("food") }) { eat(f) }
+        case "Turn the crank": turnCrank(by: .pi / 2, at: L.crank)
+        case "Flush the toilet": if let p = playground.objects.first(where: { $0.tags.contains("poop") }) { flushAway(p) }
+        default: break
+        }
+    }
+
+    override func setUp() {
+        backdrop(ArtLoader.exists("upm_bg") ? "upm_bg" : "poopmachine_bg",
+                 top: UIColor(red: 0.86, green: 0.93, blue: 1, alpha: 1), bottom: UIColor(red: 0.98, green: 0.92, blue: 0.84, alpha: 1))
+        L = PoopMachineGame.layout(size)
+        buildMachine()
+        buildToilet()
+        hopper = PlayTarget(rect: L.hopper, accepts: { $0.tags.contains("food") })
+        playground.addTarget(hopper)
+        bowl = PlayTarget(rect: CGRect(x: L.toilet.x - L.toiletSide * 0.55, y: L.toilet.y - L.toiletSide * 0.5, width: L.toiletSide * 1.1, height: L.toiletSide * 1.1),
+                          accepts: { $0.tags.contains("poop") })
+        playground.addTarget(bowl)
+        for k in 0..<L.foodSpawn.count { spawnFood(at: L.foodSpawn[k]) }
+    }
+
+    override func afterSetUp() { say("welcome") }
+
+    // MARK: Building
+
+    private func buildMachine() {
+        machine.position = L.machine; machine.zPosition = 5; addChild(machine)
+        let skin = PoopMachineGame.skins[game.rounds % PoopMachineGame.skins.count]
+        body = PlayArt.sprite(ArtLoader.exists("upm_machine_body") ? "upm_machine_body" : skin, standIn: "🏭", side: L.machineSide)
+        machine.addChild(body)
+        // gears: upm_gear_* when supplied, otherwise drawn gear symbols; they spin as the crank turns
+        for (k, g) in [("upm_gear_big", 0.30), ("upm_gear_small", 0.20)].enumerated() {
+            let s: SKSpriteNode = ArtLoader.exists(g.0) ? PlayArt.sprite(g.0, standIn: "⚙️", side: L.machineSide * g.1)
+                                                        : PlayArt.symbol("gearshape.fill", side: L.machineSide * g.1, color: k == 0 ? PlayArt.gold : PlayArt.mint)
+            s.position = CGPoint(x: (k == 0 ? -0.18 : 0.12) * L.machineSide, y: (k == 0 ? -0.05 : -0.16) * L.machineSide)
+            s.zPosition = 2; s.alpha = 0.95; machine.addChild(s); gears.append(s)
+        }
+        // tummy lights: one per food, glowing as the machine fills
+        for k in 0..<PoopMachineGame.capacity {
+            let d = SKShapeNode(circleOfRadius: L.machineSide * 0.035)
+            d.position = CGPoint(x: (CGFloat(k) - 1) * L.machineSide * 0.1, y: -L.machineSide * 0.30)
+            d.fillColor = UIColor(white: 1, alpha: 0.5); d.strokeColor = .white; d.lineWidth = 3; d.zPosition = 3
+            machine.addChild(d); tummy.append(d)
+        }
+        crank = PlayArt.sprite(ArtLoader.exists("upm_crank") ? "upm_crank" : "machine_crank", standIn: "⚙️", side: L.crankSide)
+        crank.position = L.crank; crank.zPosition = 6; addChild(crank)
+        refreshLights()
+    }
+
+    private func buildToilet() {
+        toilet = PlayArt.sprite(ArtLoader.exists("upm_toilet") ? "upm_toilet" : "machine_flush", standIn: "🚽", side: L.toiletSide)
+        toilet.position = L.toilet; toilet.zPosition = 4; addChild(toilet)
+    }
+
+    private func spawnFood(at p: CGPoint) {
+        let word = PoopMachineGame.foods[foodCount % PoopMachineGame.foods.count]; foodCount += 1
+        let o = PlayObject(word: word, art: PoopMachineGame.standIns[word] ?? "🍎", behaviour: .toy, size: L.foodSide, tags: ["food"])
+        playground.add(o, at: p)
+    }
+
+    // MARK: Feeding
+
+    override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
+        if target === hopper { eat(o) } else if target === bowl { flushAway(o) }
+    }
+
+    private func eat(_ o: PlayObject) {
+        guard game.feed() else {                                   // full: the food hops back out, kindly
+            hopper.remove(o); o.physicsBody?.isDynamic = true
+            o.physicsBody?.applyImpulse(CGVector(dx: 40, dy: 30)); Sfx.boing(); say("tooFull"); return
+        }
+        let home = o.position
+        o.physicsBody = nil
+        playground.release(o)
+        o.run(.sequence([.group([.move(to: CGPoint(x: L.machine.x, y: L.hopper.midY), duration: 0.18), .scale(to: 0.2, duration: 0.18)]), .removeFromParent()]))
+        Sfx.fx(.machineChomp)
+        if !ArtLoader.play("upm_machine_wobble", on: body) { wobble(strength: 1) }
+        refreshLights()
+        say(game.phase == .full ? "full" : "more")
+        run(.wait(forDuration: 1.2)) { [weak self] in self?.spawnFood(at: CGPoint(x: home.x, y: self?.L.foodSpawn[0].y ?? home.y)) }
+    }
+
+    private func wobble(strength: CGFloat) {
+        guard !CalmMotion.enabled else { return }
+        body.removeAction(forKey: "wobble")
+        let s = 0.06 * strength
+        body.run(.sequence([.scaleX(to: 1 + s, y: 1 - s, duration: 0.08), .scaleX(to: 1 - s * 0.6, y: 1 + s * 0.6, duration: 0.1),
+                            .scaleX(to: 1 + s * 0.3, y: 1 - s * 0.3, duration: 0.1), .scale(to: 1, duration: 0.12)]), withKey: "wobble")
+    }
+
+    private func refreshLights() {
+        for (k, d) in tummy.enumerated() {
+            let lit = k < game.fed
+            d.fillColor = lit ? (game.phase == .full ? UIColor(red: 1, green: 0.55 + 0.4 * CGFloat(game.churnProgress), blue: 0.3, alpha: 1) : PlayArt.gold)
+                              : UIColor(white: 1, alpha: 0.5)
+        }
+    }
+
+    // MARK: Crank (turn with a finger, or tap for a quarter turn)
+
+    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        var rest = Set<UITouch>()
+        for t in touches {
+            let p = t.location(in: self)
+            if crankTouch == nil, hypot(p.x - L.crank.x, p.y - L.crank.y) < L.crankSide * 0.75 {
+                crankTouch = t; crankAngle = Double(atan2(p.y - L.crank.y, p.x - L.crank.x)); crankMoved = 0; Haptics.tap()
+            } else { rest.insert(t) }
+        }
+        if !rest.isEmpty { super.touchesBegan(rest, with: event) }
+    }
+
+    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
+        if let c = crankTouch, touches.contains(c) {
+            let p = c.location(in: self)
+            let a = Double(atan2(p.y - L.crank.y, p.x - L.crank.x))
+            let d = PoopMachineGame.angleDelta(crankAngle, a); crankAngle = a; crankMoved += abs(d)
+            turnCrank(by: d, at: p)
+        }
+        let rest = touches.filter { $0 !== crankTouch }
+        if !rest.isEmpty { super.touchesMoved(rest, with: event) }
+    }
+
+    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+        if let c = crankTouch, touches.contains(c) {
+            if crankMoved < 0.2 { turnCrank(by: .pi / 2, at: L.crank) }      // a tap is a quarter turn (small hands, switch control)
+            crankTouch = nil
+        }
+        let rest = touches.filter { $0 !== crankTouch }
+        if !rest.isEmpty { super.touchesEnded(rest, with: event) }
+    }
+
+    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
+        if let c = crankTouch, touches.contains(c) { crankTouch = nil }
+        let rest = touches.filter { $0 !== crankTouch }
+        if !rest.isEmpty { super.touchesCancelled(rest, with: event) }
+    }
+
+    private func turnCrank(by angle: Double, at p: CGPoint) {
+        crank.zRotation -= CGFloat(angle) * (CalmMotion.enabled ? 0.5 : 1)
+        guard game.fed >= PoopMachineGame.capacity else {                  // empty machine: a little rattle
+            if abs(angle) > 0.3 { Sfx.click(); wobble(strength: 0.3) }
+            if t - lastSaid > 3 { say("rattle") }
+            return
+        }
+        for (k, g) in gears.enumerated() { g.zRotation += CGFloat(angle) * (k == 0 ? -1.2 : 1.8) }
+        churnSound += abs(angle)
+        if churnSound > .pi / 2 { churnSound = 0; Sfx.fx(.gearChurn, volume: 0.7, minInterval: 0.6); wobble(strength: 0.35) }
+        let plopped = game.crank(angle)
+        refreshLights()
+        if plopped { plop() }
+    }
+
+    // MARK: Plop and flush
+
+    private func plop() {
+        let k = (game.rounds + game.waiting) % 4
+        let art = ArtLoader.exists("upm_poop_\(k)") ? "upm_poop_\(k)" : "machine_plop"
+        guard let tex = ArtLoader.texture(art) else { return }
+        let o = PlayObject(word: "poop", texture: tex, behaviour: .toy, size: L.foodSide * 1.25, tags: ["poop"])
+        playground.add(o, at: L.chute)
+        o.physicsBody?.applyImpulse(CGVector(dx: -60, dy: 40))
+        ArtLoader.play("upm_poop_plop", on: o)
+        wobble(strength: 1.4)
+        Sfx.fx(.plopSquish); Sfx.fx(.toot); Sfx.giggle()
+        Burst.emit(.stars, at: L.chute, in: self, count: CalmMotion.enabled ? 0 : 12)
+        MascotEvent.funMoment.post()
+        refreshLights()
+        say("plop")
+    }
+
+    private func flushAway(_ o: PlayObject) {
+        playground.release(o)
+        o.physicsBody = nil
+        let spin: SKAction = CalmMotion.enabled ? .fadeOut(withDuration: 0.3)
+            : .group([.rotate(byAngle: -.pi * 4, duration: 0.9), .scale(to: 0.05, duration: 0.9), .move(to: L.toilet, duration: 0.9)])
+        o.run(.sequence([spin, .removeFromParent()]))
+        if !ArtLoader.play("upm_toilet_swirl", on: toilet) { toilet.run(.sequence([.scale(to: 1.06, duration: 0.12), .scale(to: 1, duration: 0.2)])) }
+        Sfx.fx(.flush)
+        Burst.emit(.bubbles, at: L.toilet, in: self, count: CalmMotion.enabled ? 0 : 16)
+        let roundDone = game.flush()
+        if roundDone { finishRound() } else { say("flush") }
+    }
+
+    private func finishRound() {
+        let d = UserDefaults.standard; d.set(d.integer(forKey: "ultimatePoopMachine.rounds") + 1, forKey: "ultimatePoopMachine.rounds")
+        Sfx.chime(91); Burst.emit(.stars, at: L.machine, in: self, count: CalmMotion.enabled ? 0 : 18)
+        MascotEvent.madeSomething.post()
+        lastSaid = t
+        Phonics.shared.play([.line(Self.lines["round"]!), .line(FeedbackVoice.pick(FeedbackVoice.made))])   // in order, never overlapping
+        // a new machine skin rolls in for the next round
+        let next = PoopMachineGame.skins[game.rounds % PoopMachineGame.skins.count]
+        if !ArtLoader.exists("upm_machine_body"), let tex = ArtLoader.texture(next) {
+            body.run(.sequence([.scale(to: 0.01, duration: CalmMotion.enabled ? 0 : 0.25), .setTexture(tex, resize: false), .scale(to: 1, duration: CalmMotion.enabled ? 0 : 0.3)]))
+        }
+    }
+
+    private func say(_ key: String) {
+        guard let line = Self.lines[key] else { return }
+        lastSaid = t
+        Phonics.shared.say(line)
     }
 }
