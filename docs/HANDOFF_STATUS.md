@@ -58,7 +58,7 @@ The keys were mapped from download order, so I checked them independently and of
 ### Per-game status (honest: nothing below has been compiled or played since 436f8ba)
 | Game | World | Kit | Invitation voice | Art | Status / next |
 |---|---|---|---|---|---|
-| `alphabetVillage` | LEARN | own engine | device (teacher batch pending) | candidate PNG (approval pending) | flagship 3: bespoke village exists (houses, letter rooms); recorded letter names live; next: 3D letter blocks + door clips |
+| `alphabetVillage` | LEARN | own engine | recorded | candidate PNG (approval pending) | flagship 3: bespoke village exists (houses, letter rooms); recorded letter names live; next: 3D letter blocks + door clips |
 | `phonicsExpress` | LEARN | playground | device (teacher batch pending) | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
 | `counting` | LEARN | original learning | recorded | original vector drawing (no image art) | flagship 5 ("Counting Adventure" = Counting Fun): every count plays the recorded Emily number (0–10). Showing the 3D object art here needs owner approval of the `obj_*` art first: the art-isolation rule keeps candidate art out of the original games (a gated attempt was reverted). Alternative: a premium rebuild on the shared playground kit |
 | `colorsShapes` | LEARN | original learning | device (teacher batch pending) | original vector drawing (no image art) | functional; shared systems + bespoke pass after the flagships |
@@ -115,7 +115,7 @@ The shared systems are built once and reused by the other 20:
 | Pre-rendered 3D clip player | done today: `ArtLoader.frames` and `ArtLoader.play` play `<clip>_00…_NN` at 12 fps, show only the first frame under Reduce Motion, and fall back when a clip is missing |
 | Egg stages (cracked shell on the last tap, sparkles) | done today, in the shared playground |
 | Drag/drop snap sound | done |
-| Tactile drag (squash, stretch and tilt while dragging) | next: it has to cooperate with the playground's per-frame motion system |
+| Tactile drag (squash, stretch and tilt while dragging) | done (d08535e): pick-up pop, drag lean, landing squash; animals straighten up; plain scaling under Reduce Motion |
 | Water/bubble particles using the new textures | next |
 
 Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, pixels, format, animation clip frames, purpose; audio keys and prompts):
