@@ -149,6 +149,7 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
 | `PoopMachine/Audio/VoiceLibrary/*.m4a`, `PoopMachine/Audio/OopsyEffects/*.wav` | Delivered and ingested (provenance in `voice_manifest.json` and `release/effects_provenance.json`) |
 
 ## Needed from ChatGPT (in priority order)
+> **Next job, paste-ready:** `docs/CHATGPT_NEXT.md` (Ultimate Poop Machine audio, then its art, then the other flagships).
 0. **Ultimate Poop Machine first** (it's rebuilt and waiting for its own assets). Everything goes in `art/review/flagships/ultimatePoopMachine/`:
    - **Art:** the `upm_*` rows of `art/handoff/flagship_assets.csv`. The code already loads these exact names and falls back to today's art when one is missing:
      - `upm_bg.jpg`
