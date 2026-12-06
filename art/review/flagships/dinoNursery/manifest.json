@@ -1,23 +1,19 @@
 {
-  "status": "review-only",
-  "base_ref": "premium/wonderverse@0472f83570139944ac421706dbae4ba2eb4d52c7",
-  "canvas": "640x820",
-  "anchor": "bottom-centre",
   "files": [
     {
       "file": "dino_egg_dotty.png",
-      "sha256": "96e1ca262c9234126dbcaf7183b03d4a17a767bc0518bb5d7e7aa0daba5b9a42",
-      "source": "Original OpenAI image generation for OOPSY; mint glossy toy egg with sky-blue dots; deterministic colour correction, alpha cleanup and bottom-anchor placement; no sampled or third-party material"
+      "sha256": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
+      "source": "Original OOPSY dotty egg candidate; regenerated from the prior review sprite to remove the blue/orange bottom artifact, then alpha-normalized and anchored mechanically."
     },
     {
       "file": "dino_egg_spotty.png",
-      "sha256": "e2c89fcc26b24a48dc3109f184948c79a604f8d1886427c423edec455eafe988",
-      "source": "Original OpenAI image generation for OOPSY; peach glossy toy egg with lilac and cream spots; deterministic alpha cleanup and bottom-anchor placement; no sampled or third-party material"
+      "sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+      "source": "Original OOPSY spotty egg candidate; regenerated from the prior review sprite with a buttercream shell and no coral/red, then alpha-normalized and anchored mechanically."
     },
     {
       "file": "dino_egg_stripy.png",
       "sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
-      "source": "Original OpenAI image generation for OOPSY; lavender glossy toy egg with mint, yellow and sky-blue bands; deterministic colour correction, alpha cleanup and bottom-anchor placement; no sampled or third-party material"
+      "source": "Unchanged clean stripy candidate from chatgpt/dino-eggs-tier1 at 2147d5f0c1ffd3b5f2c035ff6839f81e6077958c."
     }
   ]
 }
