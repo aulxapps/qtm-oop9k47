@@ -253,6 +253,34 @@ final class DinoNurseryScene: PlaygroundScene {
     private var bath: PlayTarget!
     private var hatched = 0
 
+    // VoiceOver: every finger action has a named action (tap an egg, feed, bath, ball), and the summary says how far along.
+    private var eggs: [PlayObject] { playground.objects.filter { if case .egg = $0.behaviour { return true }; return false } }
+    private var babies: [PlayObject] { playground.objects.filter { if case .eater = $0.behaviour { return true }; return false } }
+    override var accessibilitySummary: String {
+        let left = eggs.count
+        return "Dinosaur Nursery. \(hatched) of 3 babies hatched" + (left > 0 ? ", \(left) \(left == 1 ? "egg" : "eggs") still to tap." : ". Feed them and give them a bath.")
+    }
+    override var accessibilityActionNames: [String] {
+        var names: [String] = []
+        if !eggs.isEmpty { names.append("Tap an egg") }
+        if !babies.isEmpty {
+            if playground.objects.contains(where: \.isFood) { names.append("Feed a baby") }
+            if babies.contains(where: { $0.inTarget !== bath }) { names.append("Bath time") }
+        }
+        names.append("Bounce the ball")
+        return names
+    }
+    override func performAccessibilityAction(_ name: String) {
+        switch name {
+        case "Tap an egg": if let e = eggs.first { playground.tap(e) }
+        case "Feed a baby":
+            if let food = playground.objects.first(where: \.isFood), let baby = babies.first { playground.feed(food, to: baby) }
+        case "Bath time": if let baby = babies.first(where: { $0.inTarget !== bath }) { playground.place(baby, into: bath) }
+        case "Bounce the ball": if let ball = playground.objects.first(where: { $0.word == "ball" }) { playground.tap(ball) }
+        default: break
+        }
+    }
+
     override func setUp() {
         backdrop("dinonursery_bg", top: UIColor(red: 1, green: 0.94, blue: 0.84, alpha: 1), bottom: UIColor(red: 0.88, green: 0.96, blue: 0.84, alpha: 1))
         let W = size.width, H = size.height

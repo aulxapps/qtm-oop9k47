@@ -151,7 +151,7 @@ for f, s in SRC.items():
                 p = p.strip()
                 if not p: continue
                 lm = re.match(r'(\w+)\s*:(?!:)', p)
-                got.append(lm.group(1) if lm and not re.match(r'\w+\s*:\s*\w+\s*\?', p) else None)
+                got.append(lm.group(1) if lm else None)   # `cond ? a : b` never starts with `word:`
             if not any(accepts(sg, got) or (sg and sg[-1][2] and accepts(sg[:-1], got)) for sg in sigs[key]):
                 problems.append(f'{f}:{line_of(s, m.start())}: {key[0]}.{key[1]}({", ".join(str(g) for g in got)}) matches no declaration')
 

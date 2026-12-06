@@ -34,6 +34,35 @@ for k in ['forcedTemplate', 'unlockAll', 'cartoonGallery']:
     body = LO[LO.index('static var ' + k):LO.index('\n    }', LO.index('static var ' + k))]
     check('#if DEBUG' in body, f'{k} must be DEBUG-only')
 check('LaunchOptions.cartoonGallery' in read('PoopMachine/App/PoopMachineApp.swift'), 'gallery switch bypasses LaunchOptions')
+# every release game: VoiceOver can play it (named actions) and it honours Reduce Motion, itself or through its kit.
+# Classic originals use the original engine's own accessibility; counting uses its premium scene (CountingAdventureScene).
+import glob as _g
+_SRC = {f: read(f) for f in _g.glob(os.path.join(ROOT, 'PoopMachine/**/*.swift'), recursive=True)} if 'ROOT' in globals() else \
+       {f: open(f).read() for f in _g.glob('PoopMachine/**/*.swift', recursive=True)}
+def _class(name):
+    for f, s in _SRC.items():
+        m = re.search(r'class ' + name + r'\s*:\s*(\w+)[^{]*\{', s)
+        if m:
+            i = m.end(); d = 1; j = i
+            while d and j < len(s): d += s[j] == '{'; d -= s[j] == '}'; j += 1
+            return s[i:j], m.group(1)
+    return None, None
+def _covers(name, needle):
+    while name and name not in ('WonderScene', 'SKScene'):
+        body, sup = _class(name)
+        if body is None: return False
+        if needle in body: return True
+        name = sup
+    return False
+GPV = read('PoopMachine/Wonderverse/Library/GamePlayerView.swift')
+for g in OWNER_LEARN + OWNER_FUN:
+    m = re.search(r'id: "' + g + r'"[^\n]*?kind: \.(\w+)\(\.(\w+)\)', GC)
+    if not m or (m.group(1) != 'premium' and g != 'counting'): continue
+    scene = 'CountingAdventureScene' if g == 'counting' else (re.search(r'case \.' + m.group(2) + r': s = (\w+)\(', GPV) or [None, None])[1]
+    check(scene, f'{g}: no scene routed in GamePlayerView')
+    if not scene: continue
+    check(_covers(scene, 'accessibilityActionNames'), f'{g} ({scene}): no VoiceOver actions')
+    check(_covers(scene, 'CalmMotion'), f'{g} ({scene}): ignores Reduce Motion')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
     print(f'Release scope (25 games: 15 LEARN + 10 FUN; 89 in source): {len(FAILS)} fails')

@@ -393,15 +393,19 @@ final class PhonicsExpressScene: PlaygroundScene {
     private func celebrate(_ word: [Character]) {
         Phonics.shared.blend(word, word: String(word)); lastReplayAt = t
         Sfx.tada()
-        Burst.emit(.stars, at: CGPoint(x: 0, y: size.height * 0.15), in: self, count: 24)
+        let calm = CalmMotion.enabled
+        Burst.emit(.stars, at: CGPoint(x: 0, y: size.height * 0.15), in: self, count: calm ? 6 : 24)
         run(.wait(forDuration: 2.2)) { [weak self] in
             guard let self else { return }
             Sfx.fx(.trainWhistle)
             let riders = self.cars.compactMap { $0.contents.first }
             for o in self.playground.objects where !riders.contains(o) { self.playground.remove(o) }
-            riders.forEach { $0.run(.moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4)) }
-            self.train.run(.sequence([.moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4), .moveBy(x: -self.size.width * 2.8, y: 0, duration: 0.01),
-                                      .moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4)])) {
+            // Reduce Motion: the train fades away and back instead of racing across the whole screen twice
+            let away: SKAction = calm ? .fadeOut(withDuration: 0.8) : .moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4)
+            riders.forEach { $0.run(away) }
+            self.train.run(calm ? .sequence([.fadeOut(withDuration: 0.8), .fadeIn(withDuration: 0.8)])
+                                : .sequence([.moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4), .moveBy(x: -self.size.width * 2.8, y: 0, duration: 0.01),
+                                             .moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4)])) {
                 riders.forEach { self.playground.remove($0) }
                 self.cars.forEach { $0.clear() }
                 self.wordIndex += 1

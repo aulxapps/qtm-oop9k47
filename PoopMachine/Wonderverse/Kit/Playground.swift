@@ -247,6 +247,24 @@ final class Playground: SKNode {
         }
     }
 
+    /// The same result as a finger dropping `o` into `tg` (VoiceOver actions and switch control use this): it moves
+    /// there, snaps if the target has a free snap point, and the scene hears playgroundDropped. False when refused.
+    @discardableResult
+    func place(_ o: PlayObject, into tg: PlayTarget) -> Bool {
+        guard objects.contains(where: { $0 === o }), o.holder == nil, tg.accepts(o), !tg.isFull, o.inTarget !== tg else { return false }
+        if let old = o.inTarget { old.remove(o); delegate?.playgroundRemoved(o, from: old) }
+        let centre = CGPoint(x: tg.rect.midX, y: tg.rect.midY)
+        o.position = centre; o.hover = centre; o.physicsBody?.velocity = .zero
+        tg.add(o)
+        if tg.snapPoints.count >= tg.contents.count {
+            o.physicsBody?.isDynamic = false
+            o.run(.move(to: tg.snapPoints[tg.contents.count - 1], duration: 0.15))
+            Sfx.place()
+        }
+        delegate?.playgroundDropped(o, into: tg)
+        return true
+    }
+
     /// A cancelled touch (incoming call, Control Centre, notification, system gesture) releases the object exactly
     /// like a normal let-go, minus the tap/feed/drop: back to normal size and layer, resting where it is.
     func touchCancelled(_ touch: UITouch) {
