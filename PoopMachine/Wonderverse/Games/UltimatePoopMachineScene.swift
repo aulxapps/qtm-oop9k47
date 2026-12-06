@@ -76,7 +76,8 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         body = PlayArt.sprite(ArtLoader.exists("upm_machine_body") ? "upm_machine_body" : skin, standIn: "🏭", side: L.machineSide)
         machine.addChild(body)
         // gears: upm_gear_* when supplied, otherwise drawn gear symbols; they spin as the crank turns
-        for (k, g) in [("upm_gear_big", 0.30), ("upm_gear_small", 0.20)].enumerated() {
+        let gearSpecs: [(String, CGFloat)] = [("upm_gear_big", 0.30), ("upm_gear_small", 0.20)]
+        for (k, g) in gearSpecs.enumerated() {
             let s: SKSpriteNode = ArtLoader.exists(g.0) ? PlayArt.sprite(g.0, standIn: "⚙️", side: L.machineSide * g.1)
                                                         : PlayArt.symbol("gearshape.fill", side: L.machineSide * g.1, color: k == 0 ? PlayArt.gold : PlayArt.mint)
             s.position = CGPoint(x: (k == 0 ? -0.18 : 0.12) * L.machineSide, y: (k == 0 ? -0.05 : -0.16) * L.machineSide)
