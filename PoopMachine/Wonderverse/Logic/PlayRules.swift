@@ -4,6 +4,14 @@ import Foundation
 /// Portable interaction rules shared by every Playground room (Alphabet Village, Number Island, …).
 /// No SpriteKit/UIKit, so they are exercised locally (scripts/check_play_rules.py) and natively (PlayRulesTests).
 enum PlayRules {
+    /// Gentle idle "breathing" for resting creatures: under 2% height, about one breath every 2 s, each creature on
+    /// its own phase so a group never pulses in step. Not used under Reduce Motion / Calm motion.
+    static let breathDepth: CGFloat = 0.018
+    static let breathPeriod: Double = 2.1
+    static func breath(t: Double, seed: Int) -> CGFloat {
+        1 + breathDepth * CGFloat(sin(2 * .pi * t / breathPeriod + Double(abs(seed) % 628) / 100))
+    }
+
     /// A touch counts as a tap when the finger barely moved and lifted quickly.
     static let tapMaxMoves: CGFloat = 4
     static let tapMaxDuration: TimeInterval = 0.45

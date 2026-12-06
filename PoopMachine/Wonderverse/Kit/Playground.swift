@@ -407,6 +407,7 @@ final class Playground: SKNode {
                     o.motion = .none
                 }
             } else if squashing { o.yScale = ys }
+            else if o.isCreature, !CalmMotion.enabled { o.yScale = PlayRules.breath(t: t, seed: o.hash) }   // gentle idle breathing
         }
     }
 }

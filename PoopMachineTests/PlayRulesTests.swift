@@ -40,3 +40,12 @@ final class PlayRulesTests: XCTestCase {
         XCTAssertNotNil(PlayRules.feedLine(eater: "alligator", food: "apple", count: 2, now: 14.5, lastSpoken: 10))
     }
 }
+
+extension PlayRulesTests {
+    func testIdleBreathingIsGentleAndOutOfStep() {
+        for k in 0..<200 { let b = PlayRules.breath(t: Double(k) * 0.05, seed: 7); XCTAssertLessThanOrEqual(abs(b - 1), PlayRules.breathDepth + 1e-9) }
+        XCTAssertLessThan(PlayRules.breathDepth, 0.03, "breathing stays subtle")
+        XCTAssertGreaterThanOrEqual(PlayRules.breathPeriod, 1.5, "no fast pulsing")
+        XCTAssertNotEqual(PlayRules.breath(t: 1, seed: 3), PlayRules.breath(t: 1, seed: 250), "creatures do not breathe in step")
+    }
+}
