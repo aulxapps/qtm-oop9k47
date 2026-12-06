@@ -20,9 +20,32 @@
     {
       "id": "subscription_products",
       "required": true,
-      "status": "open",
-      "evidence": null,
-      "note": "Both subscription product IDs created in App Store Connect and pasted into SubscriptionConfig.swift (or the owner explicitly accepts the sandbox tester unlock for this internal build).",
+      "status": "done",
+      "evidence": {
+        "decision": "Owner's written permission in chat, Sun 6 Dec 2026 23:05 ACDT: \"u do it everything i give u permission - You create the 2 subscriptions or say \\\"use the sandbox unlock\\\"\". Claude created the two subscriptions in App Store Connect exactly per the owner-approved spec in docs/SUBSCRIPTIONS.md.",
+        "app_store_connect": "App 6841932192 (Oopsy: Kids Learning Games). Subscription group \"OOPSY Premium\" (ID 22669033), en-AU display name \"OOPSY Premium\", app name shown.",
+        "products": [
+          {
+            "product_id": "com.deepaul.poopmachine.premium.quarterly",
+            "apple_id": "6843649885",
+            "duration": "3 months",
+            "price": "A$38.99 base (Australia), Apple-calculated equivalents in all 175 regions",
+            "intro_offer": "Free for the first 3 days, new subscribers, all 175 regions, Dec 7 2026 to Dec 31 2027",
+            "display_name_en_AU": "OOPSY Premium – 3 Months"
+          },
+          {
+            "product_id": "com.deepaul.poopmachine.premium.weekly",
+            "apple_id": "6843651692",
+            "duration": "1 week",
+            "price": "A$6.99 base (Australia), Apple-calculated equivalents in all 175 regions",
+            "intro_offer": "none",
+            "display_name_en_AU": "OOPSY Premium – Weekly"
+          }
+        ],
+        "code": "IDs pasted verbatim into PoopMachine/Wonderverse/Premium/SubscriptionConfig.swift.",
+        "still_needed_for_public_release": "Subscription review screenshot and review notes, privacy policy URL, and submitting the first subscriptions together with an app version. The intro offer end date (Dec 31 2027) can be extended later."
+      },
+      "note": "Done: both subscriptions exist in App Store Connect with the exact IDs in SubscriptionConfig.swift. The sandbox tester unlock (com.deepaul.poopmachine.fullunlock, exists) remains available in OOPSY_INTERNAL builds as a fallback.",
       "how_to_close": "Owner creates both subscriptions in App Store Connect (docs/SUBSCRIPTIONS.md) and sends the exact IDs, OR gives a written decision to use the sandbox tester unlock (com.deepaul.poopmachine.fullunlock must exist) for this internal build."
     },
     {

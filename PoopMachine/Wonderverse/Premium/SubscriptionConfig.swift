@@ -1,14 +1,13 @@
 import Foundation
 
-/// The OOPSY Premium plans (owner-approved, 6 Dec 2026). Product IDs are NOT guessed: App Store Connect has no
-/// subscription products for this app yet, so both IDs stay nil until the owner creates them and pastes the exact
-/// identifiers here (see docs/SUBSCRIPTIONS.md). While they are nil the paywall says plans are unavailable and every
-/// game stays locked; nothing is faked.
+/// The OOPSY Premium plans (owner-approved, 6 Dec 2026). Both products exist in App Store Connect (app 6841932192,
+/// subscription group "OOPSY Premium" 22669033), created 6 Dec 2026 under the owner's written permission; the IDs below
+/// are copied exactly from App Store Connect (see docs/SUBSCRIPTIONS.md). Nothing is guessed or faked.
 enum SubscriptionConfig {
     /// A$38.99 every 3 months, 3-day free trial (introductory offer) for eligible new subscribers. Default plan.
-    static let quarterlyProductID: String? = nil
+    static let quarterlyProductID: String? = "com.deepaul.poopmachine.premium.quarterly"   // Apple ID 6843649885
     /// A$6.99 every week, no trial.
-    static let weeklyProductID: String? = nil
+    static let weeklyProductID: String? = "com.deepaul.poopmachine.premium.weekly"         // Apple ID 6843651692
     /// Both plans must live in ONE subscription group so a family can switch plans without double billing.
     static let subscriptionGroupNote = "OOPSY Premium"
 

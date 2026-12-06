@@ -1,9 +1,19 @@
 # OOPSY Premium — subscriptions (owner-approved 6 Dec 2026)
 
-**Status: code ready; App Store Connect products NOT created yet.** No subscription product exists in this repo's
-history, so no identifier was guessed. Until the owner creates them and pastes the exact IDs into
-`PoopMachine/Wonderverse/Premium/SubscriptionConfig.swift` (`quarterlyProductID`, `weeklyProductID`), the paywall says plans are
-unavailable and every game stays locked. Nothing is faked.
+**Status (6 Dec 2026, 23:30 ACDT): both subscriptions CREATED in App Store Connect and wired into the app.**
+Created by Claude under the owner's written permission (chat, 23:05 ACDT), exactly per the table below:
+
+| | 3-month (default, Best Value) | Weekly |
+|---|---|---|
+| Product ID | `com.deepaul.poopmachine.premium.quarterly` | `com.deepaul.poopmachine.premium.weekly` |
+| Apple ID | 6843649885 | 6843651692 |
+| Group | OOPSY Premium (22669033) | same |
+| Price | A$38.99 base, all 175 regions | A$6.99 base, all 175 regions |
+| Intro offer | Free 3 days, new subscribers (Dec 7 2026 – Dec 31 2027, extendable) | none |
+| Display name (en-AU) | OOPSY Premium – 3 Months | OOPSY Premium – Weekly |
+
+Still needed before the first public submission: the subscription review screenshot and notes, the privacy policy URL
+(`SubscriptionConfig.privacyPolicyURL`), and submitting the subscriptions together with an app version.
 
 ## Create in App Store Connect (owner; no cost to create)
 | Setting | 3-month plan (default, Best Value) | Weekly plan |
