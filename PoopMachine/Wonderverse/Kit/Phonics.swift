@@ -2,9 +2,22 @@ import AVFoundation
 
 /// Australian-English phonics voice. Letter *sounds* are spoken from IPA (no added "uh" on consonants:
 /// continuants are held — "mmm", "sss" — and stops are clipped), using the best installed en-AU voice.
-final class Phonics {
+final class Phonics: NSObject {
     static let shared = Phonics()
     private let synth = AVSpeechSynthesizer()
+
+    /// One step of a spoken teaching sequence. Letter NAMES and WORDS use the approved recording of those exact words
+    /// when there is one (VoiceLibrary: "A", "Zed" spoken as the teacher recorded it, "Apple"); letter SOUNDS are always
+    /// the device voice reading IPA, so true phonics never depends on a recording. Steps play strictly one after another.
+    enum Step: Equatable { case name(Character), word(String, rate: Float), sound(Character, rate: Float) }
+    private var queue: [Step] = []
+    private var run = 0                          // a new sequence invalidates callbacks from the old one
+    private var pending: AVSpeechUtterance?      // the utterance whose end continues the sequence
+
+    override init() {
+        super.init()
+        synth.delegate = self
+    }
     /// True while this voice is talking (background music ducks under it).
     var isSpeaking: Bool { synth.isSpeaking }
     private lazy var voice: AVSpeechSynthesisVoice? = {
@@ -65,49 +78,79 @@ final class Phonics {
 
     /// "A … æ … apple" — letter name, its sound, then the word.
     func letterWord(_ letter: Character, word: String) {
-        guard !muted else { return }
-        LearningNarrator.shared.stop()
-        stop()
-        synth.speak(utterance(String(letter).uppercased()))
-        if let ipa = Self.ipa[Character(letter.lowercased())] { synth.speak(utterance(String(letter), ipa: ipa, rate: 0.36)) }
-        synth.speak(utterance(word))
+        play([.name(letter), .sound(letter, rate: 0.36), .word(word, rate: 0.42)])
     }
 
     /// Word with its first sound emphasised: "æ, æ, apple". (X words end in the sound.)
     func word(_ word: String, letter: Character) {
-        guard !muted else { return }
-        LearningNarrator.shared.stop()
-        stop()
-        if let ipa = Self.ipa[Character(letter.lowercased())] {
-            synth.speak(utterance(String(letter), ipa: ipa, rate: 0.36))
-            synth.speak(utterance(String(letter), ipa: ipa, rate: 0.36))
-        }
-        synth.speak(utterance(word))
+        play([.sound(letter, rate: 0.36), .sound(letter, rate: 0.36), .word(word, rate: 0.42)])
     }
 
     /// Speaks a planned sequence (see AlphabetLoop): words, letter sounds (IPA, no added "uh") and letter names.
-    func speak(_ parts: [AlphabetLoop.Part]) {
-        guard !muted, !parts.isEmpty else { return }
-        LearningNarrator.shared.stop()
-        stop()
-        for p in parts {
-            switch p {
-            case .word(let w): synth.speak(utterance(w))
-            case .letterName(let l): synth.speak(utterance(String(l).uppercased()))
-            case .sound(let l):
-                if let ipa = Self.ipa[Character(l.lowercased())] { synth.speak(utterance(String(l), ipa: ipa, rate: 0.36)) }
+    func speak(_ parts: [AlphabetLoop.Part]) { play(Self.steps(for: parts)) }
+
+    /// Pure mapping, unit-tested: names and words may use recordings, sounds are always device IPA.
+    static func steps(for parts: [AlphabetLoop.Part]) -> [Step] {
+        parts.map {
+            switch $0 {
+            case .word(let w): return .word(w, rate: 0.42)
+            case .letterName(let l): return .name(l)
+            case .sound(let l): return .sound(l, rate: 0.36)
             }
         }
     }
 
     /// Sounds out a short word then blends it: "k … æ … t … cat".
     func blend(_ letters: [Character], word: String) {
-        guard !muted else { return }
-        LearningNarrator.shared.stop()
-        stop()
-        for l in letters { if let ipa = Self.ipa[Character(l.lowercased())] { synth.speak(utterance(String(l), ipa: ipa, rate: 0.34)) } }
-        synth.speak(utterance(word, rate: 0.4))
+        play(letters.map { .sound($0, rate: 0.34) } + [.word(word, rate: 0.4)])
     }
 
+    /// Runs a sequence: interrupts any speech or recording first, then plays each step after the previous one ends.
+    func play(_ steps: [Step]) {
+        guard !muted, !steps.isEmpty else { return }
+        LearningNarrator.shared.stop()
+        stop(); VoiceLibrary.shared.stop()
+        run += 1; queue = steps; pending = nil
+        next(run)
+    }
+
+    private func next(_ token: Int) {
+        guard token == run, !muted else { return }
+        while let step = queue.first {
+            queue.removeFirst()
+            let after: () -> Void = { [weak self] in
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.12) { self?.next(token) }
+            }
+            switch step {
+            case .name(let l):
+                let n = String(l).uppercased()
+                if VoiceLibrary.shared.playLineIfRecorded(n, then: after) { return }
+                speakStep(utterance(n))
+                return
+            case .word(let w, let rate):
+                if VoiceLibrary.shared.playLineIfRecorded(w, then: after) { return }
+                speakStep(utterance(w, rate: rate))
+                return
+            case .sound(let l, let rate):
+                guard let ipa = Self.ipa[Character(l.lowercased())] else { continue }   // no sound for this letter: skip it
+                speakStep(utterance(String(l), ipa: ipa, rate: rate))
+                return
+            }
+        }
+    }
+
+    private func speakStep(_ u: AVSpeechUtterance) { pending = u; synth.speak(u) }
+
+
     func count(_ n: Int) { say(["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][max(0, min(10, n))] + "!") }
+}
+
+extension Phonics: AVSpeechSynthesizerDelegate {
+    func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
+        DispatchQueue.main.async { [weak self] in
+            guard let self, u === self.pending else { return }   // only the sequence's own step continues it
+            self.pending = nil
+            self.next(self.run)
+        }
+    }
 }

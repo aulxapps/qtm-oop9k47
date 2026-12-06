@@ -7,7 +7,7 @@ import AVFoundation
 ///  - otherwise the existing device speech says the same text (development fallback).
 /// So final recordings drop in by editing the manifest and adding files, without touching any game. Recordings and
 /// speech share one lane: starting one stops the other, and RouteAudio's pause/exit stop both (no overlaps).
-final class VoiceLibrary {
+final class VoiceLibrary: NSObject {
     static let shared = VoiceLibrary()
 
     struct Entry: Decodable {
@@ -26,7 +26,11 @@ final class VoiceLibrary {
     private var player: AVAudioPlayer?
     var isPlaying: Bool { player?.isPlaying ?? false }
 
-    private init() {
+    /// Called once when the current recording ends by itself (never after stop()); lets Phonics chain a sequence.
+    private var onFinish: (() -> Void)?
+
+    private override init() {
+        super.init()
         entries = Self.load(Bundle.main)
         byText = Self.recordedKeysByText(entries.values)
     }
@@ -46,9 +50,9 @@ final class VoiceLibrary {
     @discardableResult
     func playTeacherLineIfRecorded(_ text: String) -> Bool { playLineIfRecorded(text) }
     @discardableResult
-    func playLineIfRecorded(_ text: String) -> Bool {
+    func playLineIfRecorded(_ text: String, then: (() -> Void)? = nil) -> Bool {
         for key in byText[Self.normal(text)] ?? [] {
-            if playIfRecorded(key) { return true }
+            if playIfRecorded(key, then: then) { return true }
         }
         return false
     }
@@ -68,7 +72,7 @@ final class VoiceLibrary {
 
     /// Plays the approved recording for `key` if there is one and returns true; false = caller speaks `text` itself.
     @discardableResult
-    func playIfRecorded(_ key: String) -> Bool {
+    func playIfRecorded(_ key: String, then: (() -> Void)? = nil) -> Bool {
         guard AppSettings.soundEnabled, AppSettings.voiceEnabled,
               let file = Self.recording(for: entries[key], exists: { Bundle.main.url(forResource: $0, withExtension: nil) != nil }),
               let url = Bundle.main.url(forResource: file, withExtension: nil),
@@ -78,9 +82,22 @@ final class VoiceLibrary {
         RouteAudio.noteSpeech()
         p.volume = Float(max(0.3, min(1, AppSettings.volume)))
         player = p
+        p.delegate = self
         guard p.play() else { player = nil; return false }
+        onFinish = then
         return true
     }
 
-    func stop() { player?.stop(); player = nil }
+    func stop() { onFinish = nil; player?.stop(); player = nil }
+}
+
+extension VoiceLibrary: AVAudioPlayerDelegate {
+    func audioPlayerDidFinishPlaying(_ p: AVAudioPlayer, successfully flag: Bool) {
+        DispatchQueue.main.async { [weak self] in
+            guard let self, p === self.player else { return }
+            self.player = nil
+            let next = self.onFinish; self.onFinish = nil
+            next?()
+        }
+    }
 }

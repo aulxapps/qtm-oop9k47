@@ -79,22 +79,41 @@ facts = json.load(open(R('PoopMachine/Wonderverse/Learning/VocabularyFacts.json'
 for f in facts:
     w = f['word']; add(f'teach.word.{f["id"][4:] if f["id"].startswith("obj_") else f["id"]}', w.capitalize(), 'teacher', 'word')
     add(f'teach.fact.{f["id"][4:] if f["id"].startswith("obj_") else f["id"]}', f['fact'], 'teacher', 'word fact')
-# LAUNCH SET (owner delegated audio selection, 6 Dec 2026 15:21; sourcing split 50/50 at 15:26, no ElevenLabs reliance).
-# One shared cap of 250 bundled audio files (release/audio_budget.json): files already bundled + reservations for the
-# other half (ChatGPT's CC0 effects) come off the top; the voice set gets what is left. Chosen for value: Oopsy's
-# reactions, onboarding/celebration, reusable praise/retry, one invitation per game (all 89), and the core early-
-# learning words (letters, numbers 0-10, 8 basic shapes, 11 colours). Everything else stays device speech (en-AU).
-LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'route invitation', 'letter name', 'number', 'shape', 'colour']
-BASIC_SHAPES = {'circle', 'square', 'triangle', 'rectangle', 'oval', 'star', 'heart', 'diamond'}
+# LAUNCH SET (owner: selection delegated 15:21, sourcing split 15:26, ElevenLabs Starter credits 15:31, cap 500 at 15:35).
+# One shared cap of 500 bundled audio files (release/audio_budget.json): files already bundled + reservations for the
+# other half (ChatGPT's CC0 effects/music) come off the top; the voice set must fit what is left. Chosen for value:
+# Oopsy's reactions, onboarding/celebration, reusable praise/retry, every game's invitation and its reactions, letter
+# names, numbers 0-20, all shapes, colours, and the vocabulary the games actually say (frozen list in the budget).
+# Everything else (in-game sentences, word facts, templates) stays device speech (en-AU), offline.
+# Australian English letter names (the app still shows and matches the exact words; this is only what the voice is
+# asked to say, so a single letter is not read as a US name or swallowed): "zed", "aitch".
+AU_LETTERS = dict(a='Ay.', b='Bee.', c='See.', d='Dee.', e='Ee.', f='Eff.', g='Jee.', h='Aitch.', i='Eye.', j='Jay.', k='Kay.',
+                  l='Ell.', m='Em.', n='En.', o='Oh.', p='Pee.', q='Kyoo.', r='Ar.', s='Ess.', t='Tee.', u='You.', v='Vee.',
+                  w='Double-you.', x='Ex.', y='Why.', z='Zed.')
+# Production batches (owner's ElevenLabs Starter credits, web UI, 15:31): B1 core teaching words, B2 vocabulary,
+# B3 Oopsy's own lines, B4 every game's invitation and reactions.
+def batch(e):
+    c = e['category']
+    if c in ('letter name', 'number', 'shape', 'colour'): return 'B1'
+    if c == 'word': return 'B2'
+    if c in ('route invitation', 'route reaction'): return 'B4'
+    return 'B3'
+VOICE_SOURCE = {'teacher': 'ElevenLabs Starter, teacher voice (recommended: library voice "Clara - Australian Professional Female"; record its voice ID in --licence)',
+                'mascot': 'ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)'}
+def speak_as(e):
+    if e['category'] == 'letter name': return AU_LETTERS[e['key'].split('.')[2]]
+    t = e['text'].strip()
+    return t if t[-1:] in '.!?' else t + '.'          # a full stop gives single words a natural, finished ending
+LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'route invitation', 'route reaction', 'letter name', 'number', 'shape', 'colour', 'word']
 AUDIO_EXT = ('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac')
-budget = json.load(open(R('release/audio_budget.json')))
+budget = json.load(open(R('release/audio_budget.json'))); LAUNCH_WORDS = set(budget['launch_words'])
 bundled_other = [os.path.join(d, f) for d, _, fs in os.walk(R('PoopMachine')) for f in fs
                  if f.lower().endswith(AUDIO_EXT) and not d.endswith(budget['voice_folder'].split('/')[-1])]
 VOICE_CAP = budget['total_cap'] - len(bundled_other) - sum(r['count'] for r in budget['reserved'])
 def launch_ok(e):
     if e['category'] not in LAUNCH_CATS: return False
-    if e['category'] == 'number' and int(e['key'].split('.')[-1]) > 10: return False
-    if e['category'] == 'shape' and e['key'].split('.')[-1] not in BASIC_SHAPES: return False
+    if e['category'] == 'number' and int(e['key'].split('.')[-1]) > 20: return False
+    if e['category'] == 'word' and e['key'].split('.')[-1] not in LAUNCH_WORDS: return False
     if e['category'] == 'praise' and e['key'].startswith('praise.correct.'): return False   # openers + bank lines cover these
     return True
 seen = set(); uniq = []
@@ -113,9 +132,15 @@ assert n_launch <= VOICE_CAP, f'voice launch set {n_launch} over its share {VOIC
 json.dump(uniq, open(OUT, 'w'), indent=1, ensure_ascii=False)
 import csv
 with open(R('art/handoff/launch_recording_plan.csv'), 'w', newline='', encoding='utf-8') as fh:
-    w = csv.writer(fh); w.writerow(['n', 'key', 'phrase', 'launch_voice', 'device_fallback_role', 'event', 'filename'])
-    lt = sorted((e for e in uniq if e['launch']), key=lambda e: (LAUNCH_CATS.index(e['category']), e['key']))
-    for i, e in enumerate(lt, 1): w.writerow([i, e['key'], e['text'], e['launch_voice'], e['role'], e['category'], e['planned_file']])
+    w = csv.writer(fh); w.writerow(['n', 'batch', 'key', 'game', 'phrase', 'speak_as', 'launch_voice', 'voice_source', 'device_fallback_role', 'event', 'filename'])
+    lt = sorted((e for e in uniq if e['launch']), key=lambda e: (batch(e), LAUNCH_CATS.index(e['category']), e['key']))
+    for i, e in enumerate(lt, 1):
+        w.writerow([i, batch(e), e['key'], e['key'].split('.')[1] if e['key'].startswith('route.') else '', e['text'], speak_as(e), e['launch_voice'],
+                    VOICE_SOURCE[e['launch_voice']], e['role'], e['category'], e['planned_file']])
+# Paste-ready generation sheets, one per voice, in plan order (one line = one generation = one file).
+for v in ('teacher', 'mascot'):
+    with open(R(f'art/handoff/voice_sheet_{v}.txt'), 'w', encoding='utf-8') as fh:
+        for e in (e for e in lt if e['launch_voice'] == v): fh.write(f"{e['planned_file'][:-4]}\t{speak_as(e)}\n")
 print(f'AUDIO BUDGET: cap {budget["total_cap"]} = {len(bundled_other)} bundled + {sum(r["count"] for r in budget["reserved"])} reserved + voice share {VOICE_CAP}; '
       f'voice launch set {len(lt)} (teacher {sum(e["launch_voice"] == "teacher" for e in lt)}, mascot {sum(e["launch_voice"] == "mascot" for e in lt)}); '
       f'combined if all delivered: {len(bundled_other) + sum(r["count"] for r in budget["reserved"]) + len(lt)}')

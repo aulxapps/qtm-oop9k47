@@ -33,10 +33,13 @@ BUDGET = json.load(open(R('release/audio_budget.json')))
 AUDIO = [os.path.join(d, f) for d, _, fs in os.walk(R('PoopMachine')) for f in fs if f.lower().endswith(('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac'))]
 VOICE_FILES = [a for a in AUDIO if os.sep + 'VoiceLibrary' + os.sep in a]
 RESERVED = sum(r['count'] for r in BUDGET['reserved'])
-check(BUDGET['total_cap'] == 250, 'shared audio cap must stay 250')
-check(len(AUDIO) + RESERVED <= 250, f'bundled audio {len(AUDIO)} + reserved {RESERVED} exceeds 250')
-check(0 < len(launch) <= 250 - (len(AUDIO) - len(VOICE_FILES)) - RESERVED, f'voice launch set {len(launch)} exceeds its share of the 250 cap')
-check(len(AUDIO) - len(VOICE_FILES) + RESERVED + len(launch) <= 250, 'bundled + reserved + planned voice exceeds 250')
+check(BUDGET['total_cap'] == 500, 'shared audio cap is 500 (owner, 6 Dec 2026 15:35)')
+CAP = BUDGET['total_cap']
+check(len(AUDIO) + RESERVED <= CAP, f'bundled audio {len(AUDIO)} + reserved {RESERVED} exceeds {CAP}')
+check(0 < len(launch) <= CAP - (len(AUDIO) - len(VOICE_FILES)) - RESERVED, f'voice launch set {len(launch)} exceeds its share of the {CAP} cap')
+check(len(AUDIO) - len(VOICE_FILES) + RESERVED + len(launch) <= CAP, f'bundled + reserved + planned voice exceeds {CAP}')
+check(all(any(e['key'] == 'teach.word.' + w for e in man) for w in BUDGET['launch_words']), 'a frozen launch word is missing from the manifest')
+check(len([e for e in launch if e['category'] == 'route invitation']) == 89, 'every game must keep its invitation in the launch set')
 check(all(f.endswith(('.m4a',)) for f in VOICE_FILES), 'voice recordings must go through the ingest (AAC .m4a)')
 import hashlib
 KM = json.load(open(R('audio/review/oopsy-cc0-kenney/manifest.json')))
@@ -63,7 +66,14 @@ check('e.status == "approved", let f = e.file, !f.isEmpty, let l = e.licence, !l
 check('FunnyVoice.shared.stop(); Phonics.shared.stop(); stop()' in VL and 'RouteAudio.noteSpeech()' in VL, 'recordings can overlap other speech')
 check('VoiceLibrary.shared.stop()' in RA and 'VoiceLibrary.shared.isPlaying' in RA, 'RouteAudio does not stop/count recordings')
 check('VoiceLibrary.shared.isPlaying' in read('PoopMachine/Wonderverse/Oopsy/OopsyMusic.swift'), 'music does not duck under recordings')
-check('playTeacherLineIfRecorded' in read('PoopMachine/Wonderverse/Kit/Phonics.swift'), 'teaching lines cannot use recordings')
+PH = read('PoopMachine/Wonderverse/Kit/Phonics.swift')
+check('playTeacherLineIfRecorded' in PH, 'teaching lines cannot use recordings')
+seq = PH[PH.index('private func next('):PH.index('private func speakStep')]
+check(seq.count('playLineIfRecorded') == 2 and 'case .sound' in seq and 'VoiceLibrary' not in seq[seq.index('case .sound'):], 'ABC sequence: names/words may be recorded, sounds must stay device IPA')
+for f in ['func letterWord', 'func word(', 'func blend', 'func speak(_ parts']:
+    body = PH[PH.index(f):PH.index('\n    }', PH.index(f))]
+    check('play(' in body and 'synth.speak' not in body, f'{f} bypasses the ordered recording/IPA sequence')
+check('u === self.pending' in PH and 'p === self.player' in read('PoopMachine/Audio/VoiceLibrary.swift'), 'sequence could be continued by a stale callback')
 MS = read('PoopMachine/Wonderverse/Premium/MascotStates.swift')
 states = re.search(r'enum MascotState: String, CaseIterable \{\s*case ([^\n]+)', MS).group(1).replace(' ', '').split(',')
 check(len(states) == 12, f'mascot states {states}')

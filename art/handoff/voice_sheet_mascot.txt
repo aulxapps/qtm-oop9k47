@@ -1,0 +1,132 @@
+oopsy_vo_oopsy_hello	Hi! I'm Oopsy!
+oopsy_vo_oopsy_hooray	Hooray! Let's play!
+oopsy_vo_mascot_celebrate_0	Hooray!
+oopsy_vo_mascot_celebrate_1	Woohoo! You did it!
+oopsy_vo_mascot_celebrate_2	Yippee!
+oopsy_vo_mascot_giggle_0	Hee hee hee!
+oopsy_vo_mascot_giggle_1	Hehe, that tickles!
+oopsy_vo_mascot_giggle_2	Teehee!
+oopsy_vo_mascot_greeting_1	Hello, friend! Ready to play?
+oopsy_vo_mascot_greeting_2	Yay, you're here!
+oopsy_vo_mascot_laugh_0	Ha ha ha!
+oopsy_vo_mascot_laugh_1	Ho ho, that's so funny!
+oopsy_vo_mascot_surprise_0	Ooh!
+oopsy_vo_mascot_surprise_1	Whoa!
+oopsy_vo_mascot_surprise_2	Oops!
+oopsy_vo_praise_effort_0	Good trying!
+oopsy_vo_praise_effort_1	You kept going!
+oopsy_vo_praise_effort_2	Nice careful looking!
+oopsy_vo_praise_effort_3	Great listening!
+oopsy_vo_praise_effort_4	You worked that out!
+oopsy_vo_praise_effort_5	Lovely thinking!
+oopsy_vo_praise_made_0	Look what you made!
+oopsy_vo_praise_made_1	That's beautiful!
+oopsy_vo_praise_made_2	What a lovely creation!
+oopsy_vo_praise_made_3	I love your colours!
+oopsy_vo_praise_made_4	You made something special!
+oopsy_vo_praise_opener_0	Wow!
+oopsy_vo_praise_opener_1	Yes!
+oopsy_vo_praise_opener_3	Yay!
+oopsy_vo_praise_opener_4	Brilliant!
+oopsy_vo_praise_opener_5	Fantastic!
+oopsy_vo_praise_opener_6	Super!
+oopsy_vo_praise_opener_7	Woohoo!
+oopsy_vo_praise_opener_8	Amazing!
+oopsy_vo_praise_opener_9	Great!
+oopsy_vo_praise_round_0	You finished the round!
+oopsy_vo_praise_round_1	That was amazing!
+oopsy_vo_praise_round_2	What a great round!
+oopsy_vo_praise_round_3	Look at all those stars!
+oopsy_vo_praise_round_4	You did every one!
+oopsy_vo_praise_round_5	Brilliant work!
+oopsy_vo_praise_trip_0	You did the whole thing!
+oopsy_vo_praise_trip_2	You're a superstar learner!
+oopsy_vo_praise_trip_3	What a wonderful job!
+oopsy_vo_praise_trip_4	You should be proud!
+oopsy_vo_route_animalDoctor_invite	Who needs a check-up today?
+oopsy_vo_route_animalFashionStudio_invite	Dress up a friend in something fun!
+oopsy_vo_route_animalKingdom_invite	Who's hiding in the bushes?
+oopsy_vo_route_animalOrchestra_invite	Tap an animal to play its music!
+oopsy_vo_route_animalSafari_invite	Tap an animal to meet it!
+oopsy_vo_route_animalSpa_invite	Bubbles ready! Let's wash a friend.
+oopsy_vo_route_aroundTheWorld_invite	Pack your bag! Let's travel the world.
+oopsy_vo_route_balloon_invite	Pump the balloon. Bigger, bigger!
+oopsy_vo_route_bath_invite	Splish splash, bath time!
+oopsy_vo_route_bubblePop_invite	Pop, pop, pop the bubbles!
+oopsy_vo_route_bubbleUniverse_invite	Pop the floating bubbles!
+oopsy_vo_route_buildARobot_invite	Let's build a robot, piece by piece!
+oopsy_vo_route_carWash_invite	Scrub, rinse and shine the car!
+oopsy_vo_route_chainPop_invite	Pop one and watch them all go!
+oopsy_vo_route_constructionParadise_invite	Hard hats on! Let's build.
+oopsy_vo_route_dinoNursery_invite	Tap the eggs to help them hatch!
+oopsy_vo_route_dinoStomp_invite	Stomp, stomp! Tap the dinosaurs.
+oopsy_vo_route_fantasyCastle_invite	Open the castle doors!
+oopsy_vo_route_fingerPaint_invite	Draw with your finger!
+oopsy_vo_route_fireworks_invite	Tap the sky for fireworks!
+oopsy_vo_route_flush_invite	Pull the handle. Flush!
+oopsy_vo_route_happyFarm_invite	Good morning, farm! Who's hungry?
+oopsy_vo_route_iceCreamFactory_invite	Let's make a yummy ice cream!
+oopsy_vo_route_interactiveDollhouse_invite	Tap a room to play in the house.
+oopsy_vo_route_jelly_invite	Poke the jelly. Wibble wobble!
+oopsy_vo_route_kaleidoscope_invite	Draw and watch the pattern grow!
+oopsy_vo_route_kineticSand_invite	Squish, roll and shape the sand!
+oopsy_vo_route_littleBakery_invite	Let's mix and bake a treat!
+oopsy_vo_route_littleSupermarket_invite	Let's go shopping! Check the list.
+oopsy_vo_route_magicalBeach_invite	Let's dig and splash at the beach!
+oopsy_vo_route_miniatureAirport_invite	Get the plane ready for take-off!
+oopsy_vo_route_monster_invite	Feed the hungry monster!
+oopsy_vo_route_musicalWaterPark_invite	Tap the fountains to make music!
+oopsy_vo_route_myLittleDragon_invite	Your little dragon wants to play!
+oopsy_vo_route_oceanLab_invite	Let's explore under the sea!
+oopsy_vo_route_oceanParadise_invite	Splash! Say hello to the sea friends.
+oopsy_vo_route_paintStudio_invite	Pick a colour and paint!
+oopsy_vo_route_peekaboo_invite	Who's hiding? Tap to find out!
+oopsy_vo_route_piano_invite	Tap the keys to play a tune!
+oopsy_vo_route_pirateIsland_invite	Ahoy! Let's find the treasure.
+oopsy_vo_route_pottyAdventure_invite	Let's practise potty time, step by step.
+oopsy_vo_route_puppetTheatre_invite	Pick a puppet and start the show!
+oopsy_vo_route_robotWorkshop_invite	Bolt it, spin it, beep it!
+oopsy_vo_route_shapeCatcher_invite	Catch the falling shapes!
+oopsy_vo_route_snowWonderland_invite	Brr! Let's play in the snow.
+oopsy_vo_route_soundboard_invite	Tap a pad to make a silly sound!
+oopsy_vo_route_spaceStation_invite	Three, two, one, blast off!
+oopsy_vo_route_spaceZoom_invite	Zoom the rocket through the stars!
+oopsy_vo_route_spinningWheel_invite	Spin the wheel. Where will it stop?
+oopsy_vo_route_squishyMonsterLand_invite	Squish and squeeze the monsters!
+oopsy_vo_route_surpriseEggKingdom_invite	Crack an egg. What's inside?
+oopsy_vo_route_themePark_invite	Pick a ride. Whee!
+oopsy_vo_route_toyWorkshop_invite	Let's fix the toys together!
+oopsy_vo_route_trainJourney_invite	Lay the track and toot the train!
+oopsy_vo_route_ultimatePoopMachine_invite	Pull the lever on the machine!
+oopsy_vo_route_wildlifeDiscovery_invite	Shh! Let's find Australian animals.
+oopsy_vo_route_wonderMachine_invite	Drop something in the wonder machine!
+oopsy_vo_route_balloon_reaction_0	Pop! What a big balloon!
+oopsy_vo_route_balloon_reaction_1	Kaboom! Ha ha!
+oopsy_vo_route_balloon_reaction_2	Again, again!
+oopsy_vo_route_bubblePop_reaction_0	So many bubbles popped!
+oopsy_vo_route_bubblePop_reaction_1	Pop pop hooray!
+oopsy_vo_route_bubblePop_reaction_2	You're a bubble popper!
+oopsy_vo_route_fingerPaint_reaction_0	What a beautiful picture!
+oopsy_vo_route_fingerPaint_reaction_1	Swish! Lovely colours!
+oopsy_vo_route_fingerPaint_reaction_2	You're a real artist!
+oopsy_vo_route_jelly_reaction_0	Wibble wobble!
+oopsy_vo_route_jelly_reaction_1	Such a wobbly jelly!
+oopsy_vo_route_jelly_reaction_2	Boing! Ha ha!
+oopsy_vo_route_kaleidoscope_reaction_0	Ooh, so sparkly!
+oopsy_vo_route_kaleidoscope_reaction_1	What a pretty pattern!
+oopsy_vo_route_kaleidoscope_reaction_2	Twinkle, twinkle, lovely!
+oopsy_vo_route_peekaboo_reaction_0	Peekaboo! You found everyone!
+oopsy_vo_route_peekaboo_reaction_1	Found them all! Hooray!
+oopsy_vo_route_peekaboo_reaction_2	Everyone came out to play!
+oopsy_vo_route_piano_reaction_0	What a lovely tune!
+oopsy_vo_route_piano_reaction_1	You made music!
+oopsy_vo_route_piano_reaction_2	Bravo, little musician!
+oopsy_vo_route_shapeCatcher_reaction_0	You caught them all!
+oopsy_vo_route_shapeCatcher_reaction_1	What a great catcher!
+oopsy_vo_route_shapeCatcher_reaction_2	All the shapes are home!
+oopsy_vo_route_soundboard_reaction_0	What a silly song!
+oopsy_vo_route_soundboard_reaction_1	So many funny sounds!
+oopsy_vo_route_soundboard_reaction_2	Ha! Again?
+oopsy_vo_route_spinningWheel_reaction_0	Look what you spun!
+oopsy_vo_route_spinningWheel_reaction_1	Round and round and stop!
+oopsy_vo_route_spinningWheel_reaction_2	What a lucky spin!

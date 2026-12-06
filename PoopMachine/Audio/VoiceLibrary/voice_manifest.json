@@ -958,7 +958,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -971,7 +971,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -984,7 +984,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1049,7 +1049,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1062,7 +1062,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1075,7 +1075,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1101,7 +1101,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1114,7 +1114,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1127,7 +1127,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1153,7 +1153,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1166,7 +1166,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1179,7 +1179,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1205,7 +1205,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1218,7 +1218,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1231,7 +1231,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1283,7 +1283,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1296,7 +1296,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1309,7 +1309,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1335,7 +1335,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1348,7 +1348,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1361,7 +1361,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1413,7 +1413,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1426,7 +1426,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1439,7 +1439,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1465,7 +1465,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1478,7 +1478,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1491,7 +1491,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1517,7 +1517,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1530,7 +1530,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -1543,7 +1543,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "mascot"
  },
  {
@@ -3012,7 +3012,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3025,7 +3025,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3038,7 +3038,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3051,7 +3051,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3064,7 +3064,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3077,7 +3077,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3090,7 +3090,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3103,7 +3103,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3116,7 +3116,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3129,7 +3129,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3246,7 +3246,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3259,7 +3259,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3272,7 +3272,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3285,7 +3285,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3298,7 +3298,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3311,7 +3311,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3324,7 +3324,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -3337,7 +3337,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8095,7 +8095,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8121,7 +8121,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8173,7 +8173,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8199,7 +8199,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8225,7 +8225,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8303,7 +8303,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8355,7 +8355,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8381,7 +8381,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8433,7 +8433,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8563,7 +8563,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8589,7 +8589,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8641,7 +8641,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8693,7 +8693,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8875,7 +8875,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8927,7 +8927,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -8953,7 +8953,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -9161,7 +9161,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -9187,7 +9187,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -9213,7 +9213,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -9369,7 +9369,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -9421,7 +9421,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -9629,7 +9629,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10019,7 +10019,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10565,7 +10565,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10591,7 +10591,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10617,7 +10617,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10747,7 +10747,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10799,7 +10799,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10825,7 +10825,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -10955,7 +10955,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -11085,7 +11085,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -11241,7 +11241,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -11293,7 +11293,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -11839,7 +11839,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -12073,7 +12073,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -12255,7 +12255,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -12333,7 +12333,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -12463,7 +12463,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -12541,7 +12541,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -12853,7 +12853,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13035,7 +13035,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13087,7 +13087,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13113,7 +13113,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13165,7 +13165,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13217,7 +13217,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13321,7 +13321,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13347,7 +13347,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13373,7 +13373,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13451,7 +13451,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -13555,7 +13555,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14075,7 +14075,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14127,7 +14127,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14179,7 +14179,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14205,7 +14205,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14257,7 +14257,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14361,7 +14361,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14387,7 +14387,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14517,7 +14517,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14595,7 +14595,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14621,7 +14621,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14647,7 +14647,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14699,7 +14699,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14725,7 +14725,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14803,7 +14803,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14907,7 +14907,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -14985,7 +14985,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -15089,7 +15089,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -15479,7 +15479,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -15531,7 +15531,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -15609,7 +15609,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -15895,7 +15895,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -16025,7 +16025,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -16181,7 +16181,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -16207,7 +16207,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -16415,7 +16415,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -16805,7 +16805,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -16987,7 +16987,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -17091,7 +17091,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -17221,7 +17221,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -17715,7 +17715,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -17845,7 +17845,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -18027,7 +18027,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -18417,7 +18417,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -18443,7 +18443,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -18547,7 +18547,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19275,7 +19275,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19301,7 +19301,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19327,7 +19327,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19353,7 +19353,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19379,7 +19379,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19405,7 +19405,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19431,7 +19431,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19457,7 +19457,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19483,7 +19483,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19509,7 +19509,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19535,7 +19535,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19561,7 +19561,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19587,7 +19587,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19639,7 +19639,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19665,7 +19665,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19691,7 +19691,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19717,7 +19717,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19743,7 +19743,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19769,7 +19769,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19795,7 +19795,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19821,7 +19821,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19847,7 +19847,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19873,7 +19873,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19899,7 +19899,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19925,7 +19925,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19951,7 +19951,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -19977,7 +19977,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20003,7 +20003,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20029,7 +20029,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20055,7 +20055,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20081,7 +20081,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20107,7 +20107,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20133,7 +20133,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20159,7 +20159,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20185,7 +20185,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20211,7 +20211,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20237,7 +20237,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20263,7 +20263,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20289,7 +20289,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20315,7 +20315,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20341,7 +20341,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20367,7 +20367,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20393,7 +20393,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20419,7 +20419,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20445,7 +20445,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20471,7 +20471,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20497,7 +20497,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20523,7 +20523,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20549,7 +20549,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20575,7 +20575,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20601,7 +20601,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20627,7 +20627,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20679,7 +20679,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20705,7 +20705,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20731,7 +20731,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20757,7 +20757,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20783,7 +20783,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20809,7 +20809,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20835,7 +20835,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20861,7 +20861,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20887,7 +20887,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20913,7 +20913,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -20939,7 +20939,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21043,7 +21043,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21095,7 +21095,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21121,7 +21121,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21147,7 +21147,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21173,7 +21173,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21199,7 +21199,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21225,7 +21225,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21251,7 +21251,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21303,7 +21303,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21329,7 +21329,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21355,7 +21355,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21407,7 +21407,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21433,7 +21433,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21459,7 +21459,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21485,7 +21485,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21537,7 +21537,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21563,7 +21563,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21589,7 +21589,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21615,7 +21615,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {
@@ -21641,7 +21641,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": false,
+  "launch": true,
   "launch_voice": "teacher"
  },
  {

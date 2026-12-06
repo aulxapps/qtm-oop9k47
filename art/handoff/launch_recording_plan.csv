@@ -1,194 +1,410 @@
-n,key,phrase,launch_voice,device_fallback_role,event,filename
-1,oopsy.hello,Hi! I'm Oopsy!,mascot,mascot,onboarding,oopsy_vo_oopsy_hello.m4a
-2,oopsy.hooray,Hooray! Let's play!,mascot,mascot,celebration,oopsy_vo_oopsy_hooray.m4a
-3,mascot.celebrate.0,Hooray!,mascot,mascot,mascot reaction,oopsy_vo_mascot_celebrate_0.m4a
-4,mascot.celebrate.1,Woohoo! You did it!,mascot,mascot,mascot reaction,oopsy_vo_mascot_celebrate_1.m4a
-5,mascot.celebrate.2,Yippee!,mascot,mascot,mascot reaction,oopsy_vo_mascot_celebrate_2.m4a
-6,mascot.giggle.0,Hee hee hee!,mascot,mascot,mascot reaction,oopsy_vo_mascot_giggle_0.m4a
-7,mascot.giggle.1,"Hehe, that tickles!",mascot,mascot,mascot reaction,oopsy_vo_mascot_giggle_1.m4a
-8,mascot.giggle.2,Teehee!,mascot,mascot,mascot reaction,oopsy_vo_mascot_giggle_2.m4a
-9,mascot.greeting.1,"Hello, friend! Ready to play?",mascot,mascot,mascot reaction,oopsy_vo_mascot_greeting_1.m4a
-10,mascot.greeting.2,"Yay, you're here!",mascot,mascot,mascot reaction,oopsy_vo_mascot_greeting_2.m4a
-11,mascot.laugh.0,Ha ha ha!,mascot,mascot,mascot reaction,oopsy_vo_mascot_laugh_0.m4a
-12,mascot.laugh.1,"Ho ho, that's so funny!",mascot,mascot,mascot reaction,oopsy_vo_mascot_laugh_1.m4a
-13,mascot.surprise.0,Ooh!,mascot,mascot,mascot reaction,oopsy_vo_mascot_surprise_0.m4a
-14,mascot.surprise.1,Whoa!,mascot,mascot,mascot reaction,oopsy_vo_mascot_surprise_1.m4a
-15,mascot.surprise.2,Oops!,mascot,mascot,mascot reaction,oopsy_vo_mascot_surprise_2.m4a
-16,retry.generic.0,Let's try another one!,teacher,teacher,gentle retry,oopsy_vo_retry_generic_0.m4a
-17,retry.generic.1,Almost! Have another go!,teacher,teacher,gentle retry,oopsy_vo_retry_generic_1.m4a
-18,retry.generic.2,Oops! Let's look again!,teacher,teacher,gentle retry,oopsy_vo_retry_generic_2.m4a
-19,praise.effort.0,Good trying!,mascot,mascot,praise,oopsy_vo_praise_effort_0.m4a
-20,praise.effort.1,You kept going!,mascot,mascot,praise,oopsy_vo_praise_effort_1.m4a
-21,praise.effort.2,Nice careful looking!,mascot,mascot,praise,oopsy_vo_praise_effort_2.m4a
-22,praise.effort.3,Great listening!,mascot,mascot,praise,oopsy_vo_praise_effort_3.m4a
-23,praise.effort.4,You worked that out!,mascot,mascot,praise,oopsy_vo_praise_effort_4.m4a
-24,praise.effort.5,Lovely thinking!,mascot,mascot,praise,oopsy_vo_praise_effort_5.m4a
-25,praise.made.0,Look what you made!,mascot,mascot,praise,oopsy_vo_praise_made_0.m4a
-26,praise.made.1,That's beautiful!,mascot,mascot,praise,oopsy_vo_praise_made_1.m4a
-27,praise.made.2,What a lovely creation!,mascot,mascot,praise,oopsy_vo_praise_made_2.m4a
-28,praise.made.3,I love your colours!,mascot,mascot,praise,oopsy_vo_praise_made_3.m4a
-29,praise.made.4,You made something special!,mascot,mascot,praise,oopsy_vo_praise_made_4.m4a
-30,praise.opener.0,Wow!,mascot,mascot,praise,oopsy_vo_praise_opener_0.m4a
-31,praise.opener.1,Yes!,mascot,mascot,praise,oopsy_vo_praise_opener_1.m4a
-32,praise.opener.3,Yay!,mascot,mascot,praise,oopsy_vo_praise_opener_3.m4a
-33,praise.opener.4,Brilliant!,mascot,mascot,praise,oopsy_vo_praise_opener_4.m4a
-34,praise.opener.5,Fantastic!,mascot,mascot,praise,oopsy_vo_praise_opener_5.m4a
-35,praise.opener.6,Super!,mascot,mascot,praise,oopsy_vo_praise_opener_6.m4a
-36,praise.opener.7,Woohoo!,mascot,mascot,praise,oopsy_vo_praise_opener_7.m4a
-37,praise.opener.8,Amazing!,mascot,mascot,praise,oopsy_vo_praise_opener_8.m4a
-38,praise.opener.9,Great!,mascot,mascot,praise,oopsy_vo_praise_opener_9.m4a
-39,praise.round.0,You finished the round!,mascot,mascot,praise,oopsy_vo_praise_round_0.m4a
-40,praise.round.1,That was amazing!,mascot,mascot,praise,oopsy_vo_praise_round_1.m4a
-41,praise.round.2,What a great round!,mascot,mascot,praise,oopsy_vo_praise_round_2.m4a
-42,praise.round.3,Look at all those stars!,mascot,mascot,praise,oopsy_vo_praise_round_3.m4a
-43,praise.round.4,You did every one!,mascot,mascot,praise,oopsy_vo_praise_round_4.m4a
-44,praise.round.5,Brilliant work!,mascot,mascot,praise,oopsy_vo_praise_round_5.m4a
-45,praise.trip.0,You did the whole thing!,mascot,mascot,praise,oopsy_vo_praise_trip_0.m4a
-46,praise.trip.2,You're a superstar learner!,mascot,mascot,praise,oopsy_vo_praise_trip_2.m4a
-47,praise.trip.3,What a wonderful job!,mascot,mascot,praise,oopsy_vo_praise_trip_3.m4a
-48,praise.trip.4,You should be proud!,mascot,mascot,praise,oopsy_vo_praise_trip_4.m4a
-49,route.abc.invite,Tap a letter to hear it!,teacher,teacher,route invitation,oopsy_vo_route_abc_invite.m4a
-50,route.alphabetVillage.invite,Tap a house to meet a letter!,teacher,teacher,route invitation,oopsy_vo_route_alphabetVillage_invite.m4a
-51,route.animalDoctor.invite,Who needs a check-up today?,mascot,character:doctor,route invitation,oopsy_vo_route_animalDoctor_invite.m4a
-52,route.animalFashionStudio.invite,Dress up a friend in something fun!,mascot,character:bunny,route invitation,oopsy_vo_route_animalFashionStudio_invite.m4a
-53,route.animalKingdom.invite,Who's hiding in the bushes?,mascot,character:elephant,route invitation,oopsy_vo_route_animalKingdom_invite.m4a
-54,route.animalOrchestra.invite,Tap an animal to play its music!,mascot,character:monkey,route invitation,oopsy_vo_route_animalOrchestra_invite.m4a
-55,route.animalSafari.invite,Tap an animal to meet it!,mascot,character:lionCub,route invitation,oopsy_vo_route_animalSafari_invite.m4a
-56,route.animalSpa.invite,Bubbles ready! Let's wash a friend.,mascot,character:bunny,route invitation,oopsy_vo_route_animalSpa_invite.m4a
-57,route.aroundTheWorld.invite,Pack your bag! Let's travel the world.,mascot,character:penguin,route invitation,oopsy_vo_route_aroundTheWorld_invite.m4a
-58,route.balloon.invite,"Pump the balloon. Bigger, bigger!",mascot,mascot,route invitation,oopsy_vo_route_balloon_invite.m4a
-59,route.bath.invite,"Splish splash, bath time!",mascot,character:duck,route invitation,oopsy_vo_route_bath_invite.m4a
-60,route.bigSmallWorld.invite,Big or small? Let's look!,teacher,teacher,route invitation,oopsy_vo_route_bigSmallWorld_invite.m4a
-61,route.bodyParts.invite,Touch the face. What's that called?,teacher,teacher,route invitation,oopsy_vo_route_bodyParts_invite.m4a
-62,route.bubblePop.invite,"Pop, pop, pop the bubbles!",mascot,mascot,route invitation,oopsy_vo_route_bubblePop_invite.m4a
-63,route.bubbleUniverse.invite,Pop the floating bubbles!,mascot,mascot,route invitation,oopsy_vo_route_bubbleUniverse_invite.m4a
-64,route.buildARobot.invite,"Let's build a robot, piece by piece!",mascot,character:robot,route invitation,oopsy_vo_route_buildARobot_invite.m4a
-65,route.carWash.invite,"Scrub, rinse and shine the car!",mascot,character:captain,route invitation,oopsy_vo_route_carWash_invite.m4a
-66,route.chainPop.invite,Pop one and watch them all go!,mascot,mascot,route invitation,oopsy_vo_route_chainPop_invite.m4a
-67,route.colorSort.invite,Put each ball in its colour bucket.,teacher,teacher,route invitation,oopsy_vo_route_colorSort_invite.m4a
-68,route.colorsShapes.invite,Find the colour and the shape!,teacher,teacher,route invitation,oopsy_vo_route_colorsShapes_invite.m4a
-69,route.colourLab.invite,Pour two colours and see what happens!,teacher,teacher,route invitation,oopsy_vo_route_colourLab_invite.m4a
-70,route.constructionParadise.invite,Hard hats on! Let's build.,mascot,character:captain,route invitation,oopsy_vo_route_constructionParadise_invite.m4a
-71,route.counting.invite,Tap each one to count!,teacher,teacher,route invitation,oopsy_vo_route_counting_invite.m4a
-72,route.dinoNursery.invite,Tap the eggs to help them hatch!,mascot,character:dragon,route invitation,oopsy_vo_route_dinoNursery_invite.m4a
-73,route.dinoStomp.invite,"Stomp, stomp! Tap the dinosaurs.",mascot,character:elephant,route invitation,oopsy_vo_route_dinoStomp_invite.m4a
-74,route.discoverUniverse.invite,Let's fly up to the stars!,teacher,teacher,route invitation,oopsy_vo_route_discoverUniverse_invite.m4a
-75,route.fantasyCastle.invite,Open the castle doors!,mascot,character:dragon,route invitation,oopsy_vo_route_fantasyCastle_invite.m4a
-76,route.feelings.invite,Tap a face to show a feeling.,teacher,teacher,route invitation,oopsy_vo_route_feelings_invite.m4a
-77,route.feelingsVillage.invite,How do our friends feel today?,teacher,teacher,route invitation,oopsy_vo_route_feelingsVillage_invite.m4a
-78,route.fingerPaint.invite,Draw with your finger!,mascot,mascot,route invitation,oopsy_vo_route_fingerPaint_invite.m4a
-79,route.fireworks.invite,Tap the sky for fireworks!,mascot,mascot,route invitation,oopsy_vo_route_fireworks_invite.m4a
-80,route.first500Words.invite,Tap a picture to hear its word.,teacher,teacher,route invitation,oopsy_vo_route_first500Words_invite.m4a
-81,route.flush.invite,Pull the handle. Flush!,mascot,mascot,route invitation,oopsy_vo_route_flush_invite.m4a
-82,route.happyFarm.invite,"Good morning, farm! Who's hungry?",mascot,character:bunny,route invitation,oopsy_vo_route_happyFarm_invite.m4a
-83,route.healthyHabits.invite,Let's do healthy habits together!,teacher,teacher,route invitation,oopsy_vo_route_healthyHabits_invite.m4a
-84,route.iceCreamFactory.invite,Let's make a yummy ice cream!,mascot,character:baker,route invitation,oopsy_vo_route_iceCreamFactory_invite.m4a
-85,route.interactiveDollhouse.invite,Tap a room to play in the house.,mascot,character:teddy,route invitation,oopsy_vo_route_interactiveDollhouse_invite.m4a
-86,route.jelly.invite,Poke the jelly. Wibble wobble!,mascot,mascot,route invitation,oopsy_vo_route_jelly_invite.m4a
-87,route.kaleidoscope.invite,Draw and watch the pattern grow!,mascot,mascot,route invitation,oopsy_vo_route_kaleidoscope_invite.m4a
-88,route.kineticSand.invite,"Squish, roll and shape the sand!",mascot,mascot,route invitation,oopsy_vo_route_kineticSand_invite.m4a
-89,route.littleBakery.invite,Let's mix and bake a treat!,mascot,character:baker,route invitation,oopsy_vo_route_littleBakery_invite.m4a
-90,route.littleSupermarket.invite,Let's go shopping! Check the list.,mascot,character:baker,route invitation,oopsy_vo_route_littleSupermarket_invite.m4a
-91,route.livingStorybooks.invite,Tap a book and let's read together.,teacher,teacher,route invitation,oopsy_vo_route_livingStorybooks_invite.m4a
-92,route.magicalBeach.invite,Let's dig and splash at the beach!,mascot,character:duck,route invitation,oopsy_vo_route_magicalBeach_invite.m4a
-93,route.memoryMansion.invite,Remember what you saw!,teacher,teacher,route invitation,oopsy_vo_route_memoryMansion_invite.m4a
-94,route.miniatureAirport.invite,Get the plane ready for take-off!,mascot,character:captain,route invitation,oopsy_vo_route_miniatureAirport_invite.m4a
-95,route.monster.invite,Feed the hungry monster!,mascot,character:elephant,route invitation,oopsy_vo_route_monster_invite.m4a
-96,route.musicalRainbow.invite,Tap the colours to make music!,teacher,teacher,route invitation,oopsy_vo_route_musicalRainbow_invite.m4a
-97,route.musicalWaterPark.invite,Tap the fountains to make music!,mascot,character:duck,route invitation,oopsy_vo_route_musicalWaterPark_invite.m4a
-98,route.myLittleDragon.invite,Your little dragon wants to play!,mascot,character:dragon,route invitation,oopsy_vo_route_myLittleDragon_invite.m4a
-99,route.numberConstruction.invite,Let's build with numbers!,teacher,teacher,route invitation,oopsy_vo_route_numberConstruction_invite.m4a
-100,route.numberIsland.invite,Let's count on the island!,teacher,teacher,route invitation,oopsy_vo_route_numberIsland_invite.m4a
-101,route.oceanLab.invite,Let's explore under the sea!,mascot,character:duck,route invitation,oopsy_vo_route_oceanLab_invite.m4a
-102,route.oceanParadise.invite,Splash! Say hello to the sea friends.,mascot,character:duck,route invitation,oopsy_vo_route_oceanParadise_invite.m4a
-103,route.oppositesAdventure.invite,Up or down? Let's find opposites!,teacher,teacher,route invitation,oopsy_vo_route_oppositesAdventure_invite.m4a
-104,route.paintStudio.invite,Pick a colour and paint!,mascot,mascot,route invitation,oopsy_vo_route_paintStudio_invite.m4a
-105,route.patternRailway.invite,What comes next on the train?,teacher,teacher,route invitation,oopsy_vo_route_patternRailway_invite.m4a
-106,route.peekaboo.invite,Who's hiding? Tap to find out!,mascot,character:bunny,route invitation,oopsy_vo_route_peekaboo_invite.m4a
-107,route.phonicsExpress.invite,All aboard! Let's hear the letter sounds.,teacher,teacher,route invitation,oopsy_vo_route_phonicsExpress_invite.m4a
-108,route.piano.invite,Tap the keys to play a tune!,mascot,character:monkey,route invitation,oopsy_vo_route_piano_invite.m4a
-109,route.pirateIsland.invite,Ahoy! Let's find the treasure.,mascot,character:captain,route invitation,oopsy_vo_route_pirateIsland_invite.m4a
-110,route.pottyAdventure.invite,"Let's practise potty time, step by step.",mascot,character:doctor,route invitation,oopsy_vo_route_pottyAdventure_invite.m4a
-111,route.puppetTheatre.invite,Pick a puppet and start the show!,mascot,character:teddy,route invitation,oopsy_vo_route_puppetTheatre_invite.m4a
-112,route.puzzleKingdom.invite,Find the piece that fits.,teacher,teacher,route invitation,oopsy_vo_route_puzzleKingdom_invite.m4a
-113,route.recyclingCentre.invite,Which bin does it go in?,teacher,teacher,route invitation,oopsy_vo_route_recyclingCentre_invite.m4a
-114,route.roadSafetyTown.invite,"Stop, look and listen!",teacher,teacher,route invitation,oopsy_vo_route_roadSafetyTown_invite.m4a
-115,route.robotWorkshop.invite,"Bolt it, spin it, beep it!",mascot,character:robot,route invitation,oopsy_vo_route_robotWorkshop_invite.m4a
-116,route.seedToFlower.invite,Help the little seed grow!,teacher,teacher,route invitation,oopsy_vo_route_seedToFlower_invite.m4a
-117,route.shadowMatch.invite,Drag each friend to its shadow.,teacher,teacher,route invitation,oopsy_vo_route_shadowMatch_invite.m4a
-118,route.shadowTheatre.invite,Whose shadow is that?,teacher,teacher,route invitation,oopsy_vo_route_shadowTheatre_invite.m4a
-119,route.shapeCatcher.invite,Catch the falling shapes!,mascot,mascot,route invitation,oopsy_vo_route_shapeCatcher_invite.m4a
-120,route.shapeFactory.invite,Find the shape that fits!,teacher,teacher,route invitation,oopsy_vo_route_shapeFactory_invite.m4a
-121,route.snowWonderland.invite,Brr! Let's play in the snow.,mascot,character:penguin,route invitation,oopsy_vo_route_snowWonderland_invite.m4a
-122,route.soundboard.invite,Tap a pad to make a silly sound!,mascot,character:monkey,route invitation,oopsy_vo_route_soundboard_invite.m4a
-123,route.spaceStation.invite,"Three, two, one, blast off!",mascot,character:robot,route invitation,oopsy_vo_route_spaceStation_invite.m4a
-124,route.spaceZoom.invite,Zoom the rocket through the stars!,mascot,character:robot,route invitation,oopsy_vo_route_spaceZoom_invite.m4a
-125,route.spinningWheel.invite,Spin the wheel. Where will it stop?,mascot,mascot,route invitation,oopsy_vo_route_spinningWheel_invite.m4a
-126,route.squishyMonsterLand.invite,Squish and squeeze the monsters!,mascot,character:elephant,route invitation,oopsy_vo_route_squishyMonsterLand_invite.m4a
-127,route.surpriseEggKingdom.invite,Crack an egg. What's inside?,mascot,character:teddy,route invitation,oopsy_vo_route_surpriseEggKingdom_invite.m4a
-128,route.themePark.invite,Pick a ride. Whee!,mascot,mascot,route invitation,oopsy_vo_route_themePark_invite.m4a
-129,route.toyWorkshop.invite,Let's fix the toys together!,mascot,character:teddy,route invitation,oopsy_vo_route_toyWorkshop_invite.m4a
-130,route.traceLetters.invite,Trace along the track with your finger.,teacher,teacher,route invitation,oopsy_vo_route_traceLetters_invite.m4a
-131,route.trainJourney.invite,Lay the track and toot the train!,mascot,character:captain,route invitation,oopsy_vo_route_trainJourney_invite.m4a
-132,route.ultimatePoopMachine.invite,Pull the lever on the machine!,mascot,mascot,route invitation,oopsy_vo_route_ultimatePoopMachine_invite.m4a
-133,route.weatherScientist.invite,What's the weather today? Let's look.,teacher,teacher,route invitation,oopsy_vo_route_weatherScientist_invite.m4a
-134,route.whatHappensNext.invite,What happens next? You choose!,teacher,teacher,route invitation,oopsy_vo_route_whatHappensNext_invite.m4a
-135,route.wildlifeDiscovery.invite,Shh! Let's find Australian animals.,mascot,character:lionCub,route invitation,oopsy_vo_route_wildlifeDiscovery_invite.m4a
-136,route.wonderMachine.invite,Drop something in the wonder machine!,mascot,character:robot,route invitation,oopsy_vo_route_wonderMachine_invite.m4a
-137,route.writingGarden.invite,Follow the dots to draw a letter.,teacher,teacher,route invitation,oopsy_vo_route_writingGarden_invite.m4a
-138,teach.letter.a.name,A,teacher,teacher,letter name,oopsy_vo_teach_letter_a_name.m4a
-139,teach.letter.b.name,B,teacher,teacher,letter name,oopsy_vo_teach_letter_b_name.m4a
-140,teach.letter.c.name,C,teacher,teacher,letter name,oopsy_vo_teach_letter_c_name.m4a
-141,teach.letter.d.name,D,teacher,teacher,letter name,oopsy_vo_teach_letter_d_name.m4a
-142,teach.letter.e.name,E,teacher,teacher,letter name,oopsy_vo_teach_letter_e_name.m4a
-143,teach.letter.f.name,F,teacher,teacher,letter name,oopsy_vo_teach_letter_f_name.m4a
-144,teach.letter.g.name,G,teacher,teacher,letter name,oopsy_vo_teach_letter_g_name.m4a
-145,teach.letter.h.name,H,teacher,teacher,letter name,oopsy_vo_teach_letter_h_name.m4a
-146,teach.letter.i.name,I,teacher,teacher,letter name,oopsy_vo_teach_letter_i_name.m4a
-147,teach.letter.j.name,J,teacher,teacher,letter name,oopsy_vo_teach_letter_j_name.m4a
-148,teach.letter.k.name,K,teacher,teacher,letter name,oopsy_vo_teach_letter_k_name.m4a
-149,teach.letter.l.name,L,teacher,teacher,letter name,oopsy_vo_teach_letter_l_name.m4a
-150,teach.letter.m.name,M,teacher,teacher,letter name,oopsy_vo_teach_letter_m_name.m4a
-151,teach.letter.n.name,N,teacher,teacher,letter name,oopsy_vo_teach_letter_n_name.m4a
-152,teach.letter.o.name,O,teacher,teacher,letter name,oopsy_vo_teach_letter_o_name.m4a
-153,teach.letter.p.name,P,teacher,teacher,letter name,oopsy_vo_teach_letter_p_name.m4a
-154,teach.letter.q.name,Q,teacher,teacher,letter name,oopsy_vo_teach_letter_q_name.m4a
-155,teach.letter.r.name,R,teacher,teacher,letter name,oopsy_vo_teach_letter_r_name.m4a
-156,teach.letter.s.name,S,teacher,teacher,letter name,oopsy_vo_teach_letter_s_name.m4a
-157,teach.letter.t.name,T,teacher,teacher,letter name,oopsy_vo_teach_letter_t_name.m4a
-158,teach.letter.u.name,U,teacher,teacher,letter name,oopsy_vo_teach_letter_u_name.m4a
-159,teach.letter.v.name,V,teacher,teacher,letter name,oopsy_vo_teach_letter_v_name.m4a
-160,teach.letter.w.name,W,teacher,teacher,letter name,oopsy_vo_teach_letter_w_name.m4a
-161,teach.letter.x.name,X,teacher,teacher,letter name,oopsy_vo_teach_letter_x_name.m4a
-162,teach.letter.y.name,Y,teacher,teacher,letter name,oopsy_vo_teach_letter_y_name.m4a
-163,teach.letter.z.name,Z,teacher,teacher,letter name,oopsy_vo_teach_letter_z_name.m4a
-164,teach.number.0,Zero,teacher,teacher,number,oopsy_vo_teach_number_0.m4a
-165,teach.number.1,One,teacher,teacher,number,oopsy_vo_teach_number_1.m4a
-166,teach.number.10,Ten,teacher,teacher,number,oopsy_vo_teach_number_10.m4a
-167,teach.number.2,Two,teacher,teacher,number,oopsy_vo_teach_number_2.m4a
-168,teach.number.3,Three,teacher,teacher,number,oopsy_vo_teach_number_3.m4a
-169,teach.number.4,Four,teacher,teacher,number,oopsy_vo_teach_number_4.m4a
-170,teach.number.5,Five,teacher,teacher,number,oopsy_vo_teach_number_5.m4a
-171,teach.number.6,Six,teacher,teacher,number,oopsy_vo_teach_number_6.m4a
-172,teach.number.7,Seven,teacher,teacher,number,oopsy_vo_teach_number_7.m4a
-173,teach.number.8,Eight,teacher,teacher,number,oopsy_vo_teach_number_8.m4a
-174,teach.number.9,Nine,teacher,teacher,number,oopsy_vo_teach_number_9.m4a
-175,teach.shape.circle,Circle,teacher,teacher,shape,oopsy_vo_teach_shape_circle.m4a
-176,teach.shape.diamond,Diamond,teacher,teacher,shape,oopsy_vo_teach_shape_diamond.m4a
-177,teach.shape.heart,Heart,teacher,teacher,shape,oopsy_vo_teach_shape_heart.m4a
-178,teach.shape.oval,Oval,teacher,teacher,shape,oopsy_vo_teach_shape_oval.m4a
-179,teach.shape.rectangle,Rectangle,teacher,teacher,shape,oopsy_vo_teach_shape_rectangle.m4a
-180,teach.shape.square,Square,teacher,teacher,shape,oopsy_vo_teach_shape_square.m4a
-181,teach.shape.star,Star,teacher,teacher,shape,oopsy_vo_teach_shape_star.m4a
-182,teach.shape.triangle,Triangle,teacher,teacher,shape,oopsy_vo_teach_shape_triangle.m4a
-183,teach.colour.black,Black,teacher,teacher,colour,oopsy_vo_teach_colour_black.m4a
-184,teach.colour.blue,Blue,teacher,teacher,colour,oopsy_vo_teach_colour_blue.m4a
-185,teach.colour.brown,Brown,teacher,teacher,colour,oopsy_vo_teach_colour_brown.m4a
-186,teach.colour.green,Green,teacher,teacher,colour,oopsy_vo_teach_colour_green.m4a
-187,teach.colour.grey,Grey,teacher,teacher,colour,oopsy_vo_teach_colour_grey.m4a
-188,teach.colour.orange,Orange,teacher,teacher,colour,oopsy_vo_teach_colour_orange.m4a
-189,teach.colour.pink,Pink,teacher,teacher,colour,oopsy_vo_teach_colour_pink.m4a
-190,teach.colour.purple,Purple,teacher,teacher,colour,oopsy_vo_teach_colour_purple.m4a
-191,teach.colour.red,Red,teacher,teacher,colour,oopsy_vo_teach_colour_red.m4a
-192,teach.colour.white,White,teacher,teacher,colour,oopsy_vo_teach_colour_white.m4a
-193,teach.colour.yellow,Yellow,teacher,teacher,colour,oopsy_vo_teach_colour_yellow.m4a
+n,batch,key,game,phrase,speak_as,launch_voice,voice_source,device_fallback_role,event,filename
+1,B1,teach.letter.a.name,,A,Ay.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_a_name.m4a
+2,B1,teach.letter.b.name,,B,Bee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_b_name.m4a
+3,B1,teach.letter.c.name,,C,See.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_c_name.m4a
+4,B1,teach.letter.d.name,,D,Dee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_d_name.m4a
+5,B1,teach.letter.e.name,,E,Ee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_e_name.m4a
+6,B1,teach.letter.f.name,,F,Eff.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_f_name.m4a
+7,B1,teach.letter.g.name,,G,Jee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_g_name.m4a
+8,B1,teach.letter.h.name,,H,Aitch.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_h_name.m4a
+9,B1,teach.letter.i.name,,I,Eye.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_i_name.m4a
+10,B1,teach.letter.j.name,,J,Jay.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_j_name.m4a
+11,B1,teach.letter.k.name,,K,Kay.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_k_name.m4a
+12,B1,teach.letter.l.name,,L,Ell.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_l_name.m4a
+13,B1,teach.letter.m.name,,M,Em.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_m_name.m4a
+14,B1,teach.letter.n.name,,N,En.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_n_name.m4a
+15,B1,teach.letter.o.name,,O,Oh.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_o_name.m4a
+16,B1,teach.letter.p.name,,P,Pee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_p_name.m4a
+17,B1,teach.letter.q.name,,Q,Kyoo.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_q_name.m4a
+18,B1,teach.letter.r.name,,R,Ar.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_r_name.m4a
+19,B1,teach.letter.s.name,,S,Ess.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_s_name.m4a
+20,B1,teach.letter.t.name,,T,Tee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_t_name.m4a
+21,B1,teach.letter.u.name,,U,You.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_u_name.m4a
+22,B1,teach.letter.v.name,,V,Vee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_v_name.m4a
+23,B1,teach.letter.w.name,,W,Double-you.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_w_name.m4a
+24,B1,teach.letter.x.name,,X,Ex.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_x_name.m4a
+25,B1,teach.letter.y.name,,Y,Why.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_y_name.m4a
+26,B1,teach.letter.z.name,,Z,Zed.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,letter name,oopsy_vo_teach_letter_z_name.m4a
+27,B1,teach.number.0,,Zero,Zero.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_0.m4a
+28,B1,teach.number.1,,One,One.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_1.m4a
+29,B1,teach.number.10,,Ten,Ten.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_10.m4a
+30,B1,teach.number.11,,Eleven,Eleven.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_11.m4a
+31,B1,teach.number.12,,Twelve,Twelve.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_12.m4a
+32,B1,teach.number.13,,Thirteen,Thirteen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_13.m4a
+33,B1,teach.number.14,,Fourteen,Fourteen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_14.m4a
+34,B1,teach.number.15,,Fifteen,Fifteen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_15.m4a
+35,B1,teach.number.16,,Sixteen,Sixteen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_16.m4a
+36,B1,teach.number.17,,Seventeen,Seventeen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_17.m4a
+37,B1,teach.number.18,,Eighteen,Eighteen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_18.m4a
+38,B1,teach.number.19,,Nineteen,Nineteen.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_19.m4a
+39,B1,teach.number.2,,Two,Two.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_2.m4a
+40,B1,teach.number.20,,Twenty,Twenty.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_20.m4a
+41,B1,teach.number.3,,Three,Three.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_3.m4a
+42,B1,teach.number.4,,Four,Four.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_4.m4a
+43,B1,teach.number.5,,Five,Five.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_5.m4a
+44,B1,teach.number.6,,Six,Six.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_6.m4a
+45,B1,teach.number.7,,Seven,Seven.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_7.m4a
+46,B1,teach.number.8,,Eight,Eight.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_8.m4a
+47,B1,teach.number.9,,Nine,Nine.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,number,oopsy_vo_teach_number_9.m4a
+48,B1,teach.shape.circle,,Circle,Circle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_circle.m4a
+49,B1,teach.shape.cone,,Cone,Cone.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_cone.m4a
+50,B1,teach.shape.crescent,,Crescent,Crescent.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_crescent.m4a
+51,B1,teach.shape.cube,,Cube,Cube.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_cube.m4a
+52,B1,teach.shape.cylinder,,Cylinder,Cylinder.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_cylinder.m4a
+53,B1,teach.shape.diamond,,Diamond,Diamond.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_diamond.m4a
+54,B1,teach.shape.heart,,Heart,Heart.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_heart.m4a
+55,B1,teach.shape.hexagon,,Hexagon,Hexagon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_hexagon.m4a
+56,B1,teach.shape.oval,,Oval,Oval.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_oval.m4a
+57,B1,teach.shape.pentagon,,Pentagon,Pentagon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_pentagon.m4a
+58,B1,teach.shape.pyramid,,Pyramid,Pyramid.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_pyramid.m4a
+59,B1,teach.shape.rectangle,,Rectangle,Rectangle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_rectangle.m4a
+60,B1,teach.shape.sphere,,Sphere,Sphere.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_sphere.m4a
+61,B1,teach.shape.square,,Square,Square.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_square.m4a
+62,B1,teach.shape.star,,Star,Star.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_star.m4a
+63,B1,teach.shape.triangle,,Triangle,Triangle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,shape,oopsy_vo_teach_shape_triangle.m4a
+64,B1,teach.colour.black,,Black,Black.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_black.m4a
+65,B1,teach.colour.blue,,Blue,Blue.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_blue.m4a
+66,B1,teach.colour.brown,,Brown,Brown.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_brown.m4a
+67,B1,teach.colour.green,,Green,Green.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_green.m4a
+68,B1,teach.colour.grey,,Grey,Grey.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_grey.m4a
+69,B1,teach.colour.orange,,Orange,Orange.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_orange.m4a
+70,B1,teach.colour.pink,,Pink,Pink.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_pink.m4a
+71,B1,teach.colour.purple,,Purple,Purple.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_purple.m4a
+72,B1,teach.colour.red,,Red,Red.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_red.m4a
+73,B1,teach.colour.white,,White,White.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_white.m4a
+74,B1,teach.colour.yellow,,Yellow,Yellow.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,colour,oopsy_vo_teach_colour_yellow.m4a
+75,B2,teach.word.aeroplane,,Aeroplane,Aeroplane.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_aeroplane.m4a
+76,B2,teach.word.ant,,Ant,Ant.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_ant.m4a
+77,B2,teach.word.apple,,Apple,Apple.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_apple.m4a
+78,B2,teach.word.apricot,,Apricot,Apricot.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_apricot.m4a
+79,B2,teach.word.arm,,Arm,Arm.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_arm.m4a
+80,B2,teach.word.avocado,,Avocado,Avocado.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_avocado.m4a
+81,B2,teach.word.backpack,,Backpack,Backpack.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_backpack.m4a
+82,B2,teach.word.ball,,Ball,Ball.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_ball.m4a
+83,B2,teach.word.balloon,,Balloon,Balloon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_balloon.m4a
+84,B2,teach.word.banana,,Banana,Banana.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_banana.m4a
+85,B2,teach.word.bath,,Bath,Bath.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bath.m4a
+86,B2,teach.word.bear,,Bear,Bear.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bear.m4a
+87,B2,teach.word.bed,,Bed,Bed.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bed.m4a
+88,B2,teach.word.bee,,Bee,Bee.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bee.m4a
+89,B2,teach.word.bell,,Bell,Bell.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bell.m4a
+90,B2,teach.word.bike,,Bike,Bike.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bike.m4a
+91,B2,teach.word.bird,,Bird,Bird.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bird.m4a
+92,B2,teach.word.blanket,,Blanket,Blanket.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_blanket.m4a
+93,B2,teach.word.blueberry,,Blueberry,Blueberry.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_blueberry.m4a
+94,B2,teach.word.boat,,Boat,Boat.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_boat.m4a
+95,B2,teach.word.bottle,,Bottle,Bottle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bottle.m4a
+96,B2,teach.word.bread,,Bread,Bread.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bread.m4a
+97,B2,teach.word.brick,,Brick,Brick.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_brick.m4a
+98,B2,teach.word.bucket,,Bucket,Bucket.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bucket.m4a
+99,B2,teach.word.bus,,Bus,Bus.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_bus.m4a
+100,B2,teach.word.butter,,Butter,Butter.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_butter.m4a
+101,B2,teach.word.butterfly,,Butterfly,Butterfly.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_butterfly.m4a
+102,B2,teach.word.cake,,Cake,Cake.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cake.m4a
+103,B2,teach.word.camel,,Camel,Camel.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_camel.m4a
+104,B2,teach.word.candle,,Candle,Candle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_candle.m4a
+105,B2,teach.word.car,,Car,Car.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_car.m4a
+106,B2,teach.word.carrot,,Carrot,Carrot.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_carrot.m4a
+107,B2,teach.word.cat,,Cat,Cat.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cat.m4a
+108,B2,teach.word.caterpillar,,Caterpillar,Caterpillar.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_caterpillar.m4a
+109,B2,teach.word.cheese,,Cheese,Cheese.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cheese.m4a
+110,B2,teach.word.cherry,,Cherry,Cherry.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cherry.m4a
+111,B2,teach.word.chick,,Chick,Chick.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_chick.m4a
+112,B2,teach.word.cloud,,Cloud,Cloud.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cloud.m4a
+113,B2,teach.word.cockatoo,,Cockatoo,Cockatoo.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cockatoo.m4a
+114,B2,teach.word.coconut,,Coconut,Coconut.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_coconut.m4a
+115,B2,teach.word.comb,,Comb,Comb.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_comb.m4a
+116,B2,teach.word.corn,,Corn,Corn.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_corn.m4a
+117,B2,teach.word.cow,,Cow,Cow.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cow.m4a
+118,B2,teach.word.crab,,Crab,Crab.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_crab.m4a
+119,B2,teach.word.crown,,Crown,Crown.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_crown.m4a
+120,B2,teach.word.cup,,Cup,Cup.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_cup.m4a
+121,B2,teach.word.dog,,Dog,Dog.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_dog.m4a
+122,B2,teach.word.dolphin,,Dolphin,Dolphin.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_dolphin.m4a
+123,B2,teach.word.door,,Door,Door.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_door.m4a
+124,B2,teach.word.dress,,Dress,Dress.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_dress.m4a
+125,B2,teach.word.drum,,Drum,Drum.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_drum.m4a
+126,B2,teach.word.duck,,Duck,Duck.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_duck.m4a
+127,B2,teach.word.eagle,,Eagle,Eagle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_eagle.m4a
+128,B2,teach.word.ears,,Ears,Ears.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_ears.m4a
+129,B2,teach.word.echidna,,Echidna,Echidna.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_echidna.m4a
+130,B2,teach.word.egg,,Egg,Egg.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_egg.m4a
+131,B2,teach.word.elephant,,Elephant,Elephant.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_elephant.m4a
+132,B2,teach.word.emu,,Emu,Emu.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_emu.m4a
+133,B2,teach.word.farm,,Farm,Farm.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_farm.m4a
+134,B2,teach.word.fish,,Fish,Fish.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_fish.m4a
+135,B2,teach.word.flower,,Flower,Flower.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_flower.m4a
+136,B2,teach.word.flute,,Flute,Flute.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_flute.m4a
+137,B2,teach.word.fox,,Fox,Fox.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_fox.m4a
+138,B2,teach.word.frog,,Frog,Frog.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_frog.m4a
+139,B2,teach.word.gate,,Gate,Gate.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_gate.m4a
+140,B2,teach.word.giraffe,,Giraffe,Giraffe.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_giraffe.m4a
+141,B2,teach.word.goat,,Goat,Goat.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_goat.m4a
+142,B2,teach.word.grapes,,Grapes,Grapes.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_grapes.m4a
+143,B2,teach.word.guitar,,Guitar,Guitar.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_guitar.m4a
+144,B2,teach.word.hammer,,Hammer,Hammer.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_hammer.m4a
+145,B2,teach.word.hand,,Hand,Hand.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_hand.m4a
+146,B2,teach.word.hat,,Hat,Hat.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_hat.m4a
+147,B2,teach.word.helicopter,,Helicopter,Helicopter.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_helicopter.m4a
+148,B2,teach.word.hippo,,Hippo,Hippo.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_hippo.m4a
+149,B2,teach.word.honey,,Honey,Honey.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_honey.m4a
+150,B2,teach.word.horse,,Horse,Horse.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_horse.m4a
+151,B2,teach.word.house,,House,House.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_house.m4a
+152,B2,teach.word.ice_cream,,Ice cream,Ice cream.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_ice_cream.m4a
+153,B2,teach.word.jellyfish,,Jellyfish,Jellyfish.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_jellyfish.m4a
+154,B2,teach.word.juice,,Juice,Juice.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_juice.m4a
+155,B2,teach.word.kangaroo,,Kangaroo,Kangaroo.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_kangaroo.m4a
+156,B2,teach.word.key,,Key,Key.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_key.m4a
+157,B2,teach.word.kite,,Kite,Kite.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_kite.m4a
+158,B2,teach.word.kiwi_fruit,,Kiwi fruit,Kiwi fruit.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_kiwi_fruit.m4a
+159,B2,teach.word.koala,,Koala,Koala.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_koala.m4a
+160,B2,teach.word.kookaburra,,Kookaburra,Kookaburra.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_kookaburra.m4a
+161,B2,teach.word.lamp,,Lamp,Lamp.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_lamp.m4a
+162,B2,teach.word.lantern,,Lantern,Lantern.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_lantern.m4a
+163,B2,teach.word.leaf,,Leaf,Leaf.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_leaf.m4a
+164,B2,teach.word.leg,,Leg,Leg.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_leg.m4a
+165,B2,teach.word.lemon,,Lemon,Lemon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_lemon.m4a
+166,B2,teach.word.lime,,Lime,Lime.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_lime.m4a
+167,B2,teach.word.lion,,Lion,Lion.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_lion.m4a
+168,B2,teach.word.log,,Log,Log.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_log.m4a
+169,B2,teach.word.mango,,Mango,Mango.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_mango.m4a
+170,B2,teach.word.milk,,Milk,Milk.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_milk.m4a
+171,B2,teach.word.mirror,,Mirror,Mirror.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_mirror.m4a
+172,B2,teach.word.monkey,,Monkey,Monkey.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_monkey.m4a
+173,B2,teach.word.moon,,Moon,Moon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_moon.m4a
+174,B2,teach.word.mouse,,Mouse,Mouse.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_mouse.m4a
+175,B2,teach.word.nest,,Nest,Nest.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_nest.m4a
+176,B2,teach.word.octopus,,Octopus,Octopus.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_octopus.m4a
+177,B2,teach.word.owl,,Owl,Owl.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_owl.m4a
+178,B2,teach.word.paint,,Paint,Paint.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_paint.m4a
+179,B2,teach.word.panda,,Panda,Panda.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_panda.m4a
+180,B2,teach.word.parrot,,Parrot,Parrot.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_parrot.m4a
+181,B2,teach.word.passionfruit,,Passionfruit,Passionfruit.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_passionfruit.m4a
+182,B2,teach.word.peach,,Peach,Peach.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_peach.m4a
+183,B2,teach.word.pear,,Pear,Pear.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_pear.m4a
+184,B2,teach.word.penguin,,Penguin,Penguin.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_penguin.m4a
+185,B2,teach.word.piano,,Piano,Piano.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_piano.m4a
+186,B2,teach.word.pig,,Pig,Pig.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_pig.m4a
+187,B2,teach.word.pineapple,,Pineapple,Pineapple.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_pineapple.m4a
+188,B2,teach.word.plate,,Plate,Plate.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_plate.m4a
+189,B2,teach.word.platypus,,Platypus,Platypus.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_platypus.m4a
+190,B2,teach.word.plum,,Plum,Plum.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_plum.m4a
+191,B2,teach.word.possum,,Possum,Possum.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_possum.m4a
+192,B2,teach.word.pot,,Pot,Pot.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_pot.m4a
+193,B2,teach.word.puddle,,Puddle,Puddle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_puddle.m4a
+194,B2,teach.word.puppy,,Puppy,Puppy.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_puppy.m4a
+195,B2,teach.word.rabbit,,Rabbit,Rabbit.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_rabbit.m4a
+196,B2,teach.word.rainbow,,Rainbow,Rainbow.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_rainbow.m4a
+197,B2,teach.word.river,,River,River.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_river.m4a
+198,B2,teach.word.rock,,Rock,Rock.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_rock.m4a
+199,B2,teach.word.rocket,,Rocket,Rocket.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_rocket.m4a
+200,B2,teach.word.rockmelon,,Rockmelon,Rockmelon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_rockmelon.m4a
+201,B2,teach.word.sand,,Sand,Sand.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sand.m4a
+202,B2,teach.word.scarf,,Scarf,Scarf.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_scarf.m4a
+203,B2,teach.word.scooter,,Scooter,Scooter.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_scooter.m4a
+204,B2,teach.word.seed,,Seed,Seed.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_seed.m4a
+205,B2,teach.word.shadow,,Shadow,Shadow.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_shadow.m4a
+206,B2,teach.word.sheep,,Sheep,Sheep.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sheep.m4a
+207,B2,teach.word.shell,,Shell,Shell.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_shell.m4a
+208,B2,teach.word.sink,,Sink,Sink.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sink.m4a
+209,B2,teach.word.snail,,Snail,Snail.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_snail.m4a
+210,B2,teach.word.snake,,Snake,Snake.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_snake.m4a
+211,B2,teach.word.snow,,Snow,Snow.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_snow.m4a
+212,B2,teach.word.snowman,,Snowman,Snowman.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_snowman.m4a
+213,B2,teach.word.soap,,Soap,Soap.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_soap.m4a
+214,B2,teach.word.spade,,Spade,Spade.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_spade.m4a
+215,B2,teach.word.sponge,,Sponge,Sponge.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sponge.m4a
+216,B2,teach.word.spoon,,Spoon,Spoon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_spoon.m4a
+217,B2,teach.word.sprinkles,,Sprinkles,Sprinkles.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sprinkles.m4a
+218,B2,teach.word.strawberry,,Strawberry,Strawberry.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_strawberry.m4a
+219,B2,teach.word.sun,,Sun,Sun.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sun.m4a
+220,B2,teach.word.sunset,,Sunset,Sunset.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_sunset.m4a
+221,B2,teach.word.table,,Table,Table.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_table.m4a
+222,B2,teach.word.teddy,,Teddy,Teddy.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_teddy.m4a
+223,B2,teach.word.tiger,,Tiger,Tiger.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_tiger.m4a
+224,B2,teach.word.tomato,,Tomato,Tomato.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_tomato.m4a
+225,B2,teach.word.toothbrush,,Toothbrush,Toothbrush.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_toothbrush.m4a
+226,B2,teach.word.towel,,Towel,Towel.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_towel.m4a
+227,B2,teach.word.train,,Train,Train.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_train.m4a
+228,B2,teach.word.trumpet,,Trumpet,Trumpet.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_trumpet.m4a
+229,B2,teach.word.turtle,,Turtle,Turtle.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_turtle.m4a
+230,B2,teach.word.umbrella,,Umbrella,Umbrella.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_umbrella.m4a
+231,B2,teach.word.unicorn,,Unicorn,Unicorn.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_unicorn.m4a
+232,B2,teach.word.van,,Van,Van.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_van.m4a
+233,B2,teach.word.violin,,Violin,Violin.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_violin.m4a
+234,B2,teach.word.watermelon,,Watermelon,Watermelon.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_watermelon.m4a
+235,B2,teach.word.whale,,Whale,Whale.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_whale.m4a
+236,B2,teach.word.wheel,,Wheel,Wheel.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_wheel.m4a
+237,B2,teach.word.wind,,Wind,Wind.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_wind.m4a
+238,B2,teach.word.window,,Window,Window.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_window.m4a
+239,B2,teach.word.wombat,,Wombat,Wombat.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_wombat.m4a
+240,B2,teach.word.worm,,Worm,Worm.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_worm.m4a
+241,B2,teach.word.yoyo,,Yo-yo,Yo-yo.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_yoyo.m4a
+242,B2,teach.word.zebra,,Zebra,Zebra.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,word,oopsy_vo_teach_word_zebra.m4a
+243,B3,oopsy.hello,,Hi! I'm Oopsy!,Hi! I'm Oopsy!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,onboarding,oopsy_vo_oopsy_hello.m4a
+244,B3,oopsy.hooray,,Hooray! Let's play!,Hooray! Let's play!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,celebration,oopsy_vo_oopsy_hooray.m4a
+245,B3,mascot.celebrate.0,,Hooray!,Hooray!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_celebrate_0.m4a
+246,B3,mascot.celebrate.1,,Woohoo! You did it!,Woohoo! You did it!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_celebrate_1.m4a
+247,B3,mascot.celebrate.2,,Yippee!,Yippee!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_celebrate_2.m4a
+248,B3,mascot.giggle.0,,Hee hee hee!,Hee hee hee!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_giggle_0.m4a
+249,B3,mascot.giggle.1,,"Hehe, that tickles!","Hehe, that tickles!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_giggle_1.m4a
+250,B3,mascot.giggle.2,,Teehee!,Teehee!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_giggle_2.m4a
+251,B3,mascot.greeting.1,,"Hello, friend! Ready to play?","Hello, friend! Ready to play?",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_greeting_1.m4a
+252,B3,mascot.greeting.2,,"Yay, you're here!","Yay, you're here!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_greeting_2.m4a
+253,B3,mascot.laugh.0,,Ha ha ha!,Ha ha ha!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_laugh_0.m4a
+254,B3,mascot.laugh.1,,"Ho ho, that's so funny!","Ho ho, that's so funny!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_laugh_1.m4a
+255,B3,mascot.surprise.0,,Ooh!,Ooh!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_surprise_0.m4a
+256,B3,mascot.surprise.1,,Whoa!,Whoa!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_surprise_1.m4a
+257,B3,mascot.surprise.2,,Oops!,Oops!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,mascot reaction,oopsy_vo_mascot_surprise_2.m4a
+258,B3,retry.generic.0,,Let's try another one!,Let's try another one!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,gentle retry,oopsy_vo_retry_generic_0.m4a
+259,B3,retry.generic.1,,Almost! Have another go!,Almost! Have another go!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,gentle retry,oopsy_vo_retry_generic_1.m4a
+260,B3,retry.generic.2,,Oops! Let's look again!,Oops! Let's look again!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,gentle retry,oopsy_vo_retry_generic_2.m4a
+261,B3,praise.effort.0,,Good trying!,Good trying!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_effort_0.m4a
+262,B3,praise.effort.1,,You kept going!,You kept going!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_effort_1.m4a
+263,B3,praise.effort.2,,Nice careful looking!,Nice careful looking!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_effort_2.m4a
+264,B3,praise.effort.3,,Great listening!,Great listening!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_effort_3.m4a
+265,B3,praise.effort.4,,You worked that out!,You worked that out!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_effort_4.m4a
+266,B3,praise.effort.5,,Lovely thinking!,Lovely thinking!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_effort_5.m4a
+267,B3,praise.made.0,,Look what you made!,Look what you made!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_made_0.m4a
+268,B3,praise.made.1,,That's beautiful!,That's beautiful!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_made_1.m4a
+269,B3,praise.made.2,,What a lovely creation!,What a lovely creation!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_made_2.m4a
+270,B3,praise.made.3,,I love your colours!,I love your colours!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_made_3.m4a
+271,B3,praise.made.4,,You made something special!,You made something special!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_made_4.m4a
+272,B3,praise.opener.0,,Wow!,Wow!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_0.m4a
+273,B3,praise.opener.1,,Yes!,Yes!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_1.m4a
+274,B3,praise.opener.3,,Yay!,Yay!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_3.m4a
+275,B3,praise.opener.4,,Brilliant!,Brilliant!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_4.m4a
+276,B3,praise.opener.5,,Fantastic!,Fantastic!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_5.m4a
+277,B3,praise.opener.6,,Super!,Super!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_6.m4a
+278,B3,praise.opener.7,,Woohoo!,Woohoo!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_7.m4a
+279,B3,praise.opener.8,,Amazing!,Amazing!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_8.m4a
+280,B3,praise.opener.9,,Great!,Great!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_opener_9.m4a
+281,B3,praise.round.0,,You finished the round!,You finished the round!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_round_0.m4a
+282,B3,praise.round.1,,That was amazing!,That was amazing!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_round_1.m4a
+283,B3,praise.round.2,,What a great round!,What a great round!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_round_2.m4a
+284,B3,praise.round.3,,Look at all those stars!,Look at all those stars!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_round_3.m4a
+285,B3,praise.round.4,,You did every one!,You did every one!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_round_4.m4a
+286,B3,praise.round.5,,Brilliant work!,Brilliant work!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_round_5.m4a
+287,B3,praise.trip.0,,You did the whole thing!,You did the whole thing!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_trip_0.m4a
+288,B3,praise.trip.2,,You're a superstar learner!,You're a superstar learner!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_trip_2.m4a
+289,B3,praise.trip.3,,What a wonderful job!,What a wonderful job!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_trip_3.m4a
+290,B3,praise.trip.4,,You should be proud!,You should be proud!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,praise,oopsy_vo_praise_trip_4.m4a
+291,B4,route.abc.invite,abc,Tap a letter to hear it!,Tap a letter to hear it!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_abc_invite.m4a
+292,B4,route.alphabetVillage.invite,alphabetVillage,Tap a house to meet a letter!,Tap a house to meet a letter!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_alphabetVillage_invite.m4a
+293,B4,route.animalDoctor.invite,animalDoctor,Who needs a check-up today?,Who needs a check-up today?,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:doctor,route invitation,oopsy_vo_route_animalDoctor_invite.m4a
+294,B4,route.animalFashionStudio.invite,animalFashionStudio,Dress up a friend in something fun!,Dress up a friend in something fun!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route invitation,oopsy_vo_route_animalFashionStudio_invite.m4a
+295,B4,route.animalKingdom.invite,animalKingdom,Who's hiding in the bushes?,Who's hiding in the bushes?,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:elephant,route invitation,oopsy_vo_route_animalKingdom_invite.m4a
+296,B4,route.animalOrchestra.invite,animalOrchestra,Tap an animal to play its music!,Tap an animal to play its music!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route invitation,oopsy_vo_route_animalOrchestra_invite.m4a
+297,B4,route.animalSafari.invite,animalSafari,Tap an animal to meet it!,Tap an animal to meet it!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:lionCub,route invitation,oopsy_vo_route_animalSafari_invite.m4a
+298,B4,route.animalSpa.invite,animalSpa,Bubbles ready! Let's wash a friend.,Bubbles ready! Let's wash a friend.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route invitation,oopsy_vo_route_animalSpa_invite.m4a
+299,B4,route.aroundTheWorld.invite,aroundTheWorld,Pack your bag! Let's travel the world.,Pack your bag! Let's travel the world.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:penguin,route invitation,oopsy_vo_route_aroundTheWorld_invite.m4a
+300,B4,route.balloon.invite,balloon,"Pump the balloon. Bigger, bigger!","Pump the balloon. Bigger, bigger!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_balloon_invite.m4a
+301,B4,route.bath.invite,bath,"Splish splash, bath time!","Splish splash, bath time!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:duck,route invitation,oopsy_vo_route_bath_invite.m4a
+302,B4,route.bigSmallWorld.invite,bigSmallWorld,Big or small? Let's look!,Big or small? Let's look!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_bigSmallWorld_invite.m4a
+303,B4,route.bodyParts.invite,bodyParts,Touch the face. What's that called?,Touch the face. What's that called?,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_bodyParts_invite.m4a
+304,B4,route.bubblePop.invite,bubblePop,"Pop, pop, pop the bubbles!","Pop, pop, pop the bubbles!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_bubblePop_invite.m4a
+305,B4,route.bubbleUniverse.invite,bubbleUniverse,Pop the floating bubbles!,Pop the floating bubbles!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_bubbleUniverse_invite.m4a
+306,B4,route.buildARobot.invite,buildARobot,"Let's build a robot, piece by piece!","Let's build a robot, piece by piece!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:robot,route invitation,oopsy_vo_route_buildARobot_invite.m4a
+307,B4,route.carWash.invite,carWash,"Scrub, rinse and shine the car!","Scrub, rinse and shine the car!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:captain,route invitation,oopsy_vo_route_carWash_invite.m4a
+308,B4,route.chainPop.invite,chainPop,Pop one and watch them all go!,Pop one and watch them all go!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_chainPop_invite.m4a
+309,B4,route.colorSort.invite,colorSort,Put each ball in its colour bucket.,Put each ball in its colour bucket.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_colorSort_invite.m4a
+310,B4,route.colorsShapes.invite,colorsShapes,Find the colour and the shape!,Find the colour and the shape!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_colorsShapes_invite.m4a
+311,B4,route.colourLab.invite,colourLab,Pour two colours and see what happens!,Pour two colours and see what happens!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_colourLab_invite.m4a
+312,B4,route.constructionParadise.invite,constructionParadise,Hard hats on! Let's build.,Hard hats on! Let's build.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:captain,route invitation,oopsy_vo_route_constructionParadise_invite.m4a
+313,B4,route.counting.invite,counting,Tap each one to count!,Tap each one to count!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_counting_invite.m4a
+314,B4,route.dinoNursery.invite,dinoNursery,Tap the eggs to help them hatch!,Tap the eggs to help them hatch!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:dragon,route invitation,oopsy_vo_route_dinoNursery_invite.m4a
+315,B4,route.dinoStomp.invite,dinoStomp,"Stomp, stomp! Tap the dinosaurs.","Stomp, stomp! Tap the dinosaurs.",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:elephant,route invitation,oopsy_vo_route_dinoStomp_invite.m4a
+316,B4,route.discoverUniverse.invite,discoverUniverse,Let's fly up to the stars!,Let's fly up to the stars!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_discoverUniverse_invite.m4a
+317,B4,route.fantasyCastle.invite,fantasyCastle,Open the castle doors!,Open the castle doors!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:dragon,route invitation,oopsy_vo_route_fantasyCastle_invite.m4a
+318,B4,route.feelings.invite,feelings,Tap a face to show a feeling.,Tap a face to show a feeling.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_feelings_invite.m4a
+319,B4,route.feelingsVillage.invite,feelingsVillage,How do our friends feel today?,How do our friends feel today?,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_feelingsVillage_invite.m4a
+320,B4,route.fingerPaint.invite,fingerPaint,Draw with your finger!,Draw with your finger!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_fingerPaint_invite.m4a
+321,B4,route.fireworks.invite,fireworks,Tap the sky for fireworks!,Tap the sky for fireworks!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_fireworks_invite.m4a
+322,B4,route.first500Words.invite,first500Words,Tap a picture to hear its word.,Tap a picture to hear its word.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_first500Words_invite.m4a
+323,B4,route.flush.invite,flush,Pull the handle. Flush!,Pull the handle. Flush!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_flush_invite.m4a
+324,B4,route.happyFarm.invite,happyFarm,"Good morning, farm! Who's hungry?","Good morning, farm! Who's hungry?",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route invitation,oopsy_vo_route_happyFarm_invite.m4a
+325,B4,route.healthyHabits.invite,healthyHabits,Let's do healthy habits together!,Let's do healthy habits together!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_healthyHabits_invite.m4a
+326,B4,route.iceCreamFactory.invite,iceCreamFactory,Let's make a yummy ice cream!,Let's make a yummy ice cream!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:baker,route invitation,oopsy_vo_route_iceCreamFactory_invite.m4a
+327,B4,route.interactiveDollhouse.invite,interactiveDollhouse,Tap a room to play in the house.,Tap a room to play in the house.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:teddy,route invitation,oopsy_vo_route_interactiveDollhouse_invite.m4a
+328,B4,route.jelly.invite,jelly,Poke the jelly. Wibble wobble!,Poke the jelly. Wibble wobble!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_jelly_invite.m4a
+329,B4,route.kaleidoscope.invite,kaleidoscope,Draw and watch the pattern grow!,Draw and watch the pattern grow!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_kaleidoscope_invite.m4a
+330,B4,route.kineticSand.invite,kineticSand,"Squish, roll and shape the sand!","Squish, roll and shape the sand!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_kineticSand_invite.m4a
+331,B4,route.littleBakery.invite,littleBakery,Let's mix and bake a treat!,Let's mix and bake a treat!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:baker,route invitation,oopsy_vo_route_littleBakery_invite.m4a
+332,B4,route.littleSupermarket.invite,littleSupermarket,Let's go shopping! Check the list.,Let's go shopping! Check the list.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:baker,route invitation,oopsy_vo_route_littleSupermarket_invite.m4a
+333,B4,route.livingStorybooks.invite,livingStorybooks,Tap a book and let's read together.,Tap a book and let's read together.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_livingStorybooks_invite.m4a
+334,B4,route.magicalBeach.invite,magicalBeach,Let's dig and splash at the beach!,Let's dig and splash at the beach!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:duck,route invitation,oopsy_vo_route_magicalBeach_invite.m4a
+335,B4,route.memoryMansion.invite,memoryMansion,Remember what you saw!,Remember what you saw!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_memoryMansion_invite.m4a
+336,B4,route.miniatureAirport.invite,miniatureAirport,Get the plane ready for take-off!,Get the plane ready for take-off!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:captain,route invitation,oopsy_vo_route_miniatureAirport_invite.m4a
+337,B4,route.monster.invite,monster,Feed the hungry monster!,Feed the hungry monster!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:elephant,route invitation,oopsy_vo_route_monster_invite.m4a
+338,B4,route.musicalRainbow.invite,musicalRainbow,Tap the colours to make music!,Tap the colours to make music!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_musicalRainbow_invite.m4a
+339,B4,route.musicalWaterPark.invite,musicalWaterPark,Tap the fountains to make music!,Tap the fountains to make music!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:duck,route invitation,oopsy_vo_route_musicalWaterPark_invite.m4a
+340,B4,route.myLittleDragon.invite,myLittleDragon,Your little dragon wants to play!,Your little dragon wants to play!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:dragon,route invitation,oopsy_vo_route_myLittleDragon_invite.m4a
+341,B4,route.numberConstruction.invite,numberConstruction,Let's build with numbers!,Let's build with numbers!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_numberConstruction_invite.m4a
+342,B4,route.numberIsland.invite,numberIsland,Let's count on the island!,Let's count on the island!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_numberIsland_invite.m4a
+343,B4,route.oceanLab.invite,oceanLab,Let's explore under the sea!,Let's explore under the sea!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:duck,route invitation,oopsy_vo_route_oceanLab_invite.m4a
+344,B4,route.oceanParadise.invite,oceanParadise,Splash! Say hello to the sea friends.,Splash! Say hello to the sea friends.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:duck,route invitation,oopsy_vo_route_oceanParadise_invite.m4a
+345,B4,route.oppositesAdventure.invite,oppositesAdventure,Up or down? Let's find opposites!,Up or down? Let's find opposites!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_oppositesAdventure_invite.m4a
+346,B4,route.paintStudio.invite,paintStudio,Pick a colour and paint!,Pick a colour and paint!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_paintStudio_invite.m4a
+347,B4,route.patternRailway.invite,patternRailway,What comes next on the train?,What comes next on the train?,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_patternRailway_invite.m4a
+348,B4,route.peekaboo.invite,peekaboo,Who's hiding? Tap to find out!,Who's hiding? Tap to find out!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route invitation,oopsy_vo_route_peekaboo_invite.m4a
+349,B4,route.phonicsExpress.invite,phonicsExpress,All aboard! Let's hear the letter sounds.,All aboard! Let's hear the letter sounds.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_phonicsExpress_invite.m4a
+350,B4,route.piano.invite,piano,Tap the keys to play a tune!,Tap the keys to play a tune!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route invitation,oopsy_vo_route_piano_invite.m4a
+351,B4,route.pirateIsland.invite,pirateIsland,Ahoy! Let's find the treasure.,Ahoy! Let's find the treasure.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:captain,route invitation,oopsy_vo_route_pirateIsland_invite.m4a
+352,B4,route.pottyAdventure.invite,pottyAdventure,"Let's practise potty time, step by step.","Let's practise potty time, step by step.",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:doctor,route invitation,oopsy_vo_route_pottyAdventure_invite.m4a
+353,B4,route.puppetTheatre.invite,puppetTheatre,Pick a puppet and start the show!,Pick a puppet and start the show!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:teddy,route invitation,oopsy_vo_route_puppetTheatre_invite.m4a
+354,B4,route.puzzleKingdom.invite,puzzleKingdom,Find the piece that fits.,Find the piece that fits.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_puzzleKingdom_invite.m4a
+355,B4,route.recyclingCentre.invite,recyclingCentre,Which bin does it go in?,Which bin does it go in?,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_recyclingCentre_invite.m4a
+356,B4,route.roadSafetyTown.invite,roadSafetyTown,"Stop, look and listen!","Stop, look and listen!",teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_roadSafetyTown_invite.m4a
+357,B4,route.robotWorkshop.invite,robotWorkshop,"Bolt it, spin it, beep it!","Bolt it, spin it, beep it!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:robot,route invitation,oopsy_vo_route_robotWorkshop_invite.m4a
+358,B4,route.seedToFlower.invite,seedToFlower,Help the little seed grow!,Help the little seed grow!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_seedToFlower_invite.m4a
+359,B4,route.shadowMatch.invite,shadowMatch,Drag each friend to its shadow.,Drag each friend to its shadow.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_shadowMatch_invite.m4a
+360,B4,route.shadowTheatre.invite,shadowTheatre,Whose shadow is that?,Whose shadow is that?,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_shadowTheatre_invite.m4a
+361,B4,route.shapeCatcher.invite,shapeCatcher,Catch the falling shapes!,Catch the falling shapes!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_shapeCatcher_invite.m4a
+362,B4,route.shapeFactory.invite,shapeFactory,Find the shape that fits!,Find the shape that fits!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_shapeFactory_invite.m4a
+363,B4,route.snowWonderland.invite,snowWonderland,Brr! Let's play in the snow.,Brr! Let's play in the snow.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:penguin,route invitation,oopsy_vo_route_snowWonderland_invite.m4a
+364,B4,route.soundboard.invite,soundboard,Tap a pad to make a silly sound!,Tap a pad to make a silly sound!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route invitation,oopsy_vo_route_soundboard_invite.m4a
+365,B4,route.spaceStation.invite,spaceStation,"Three, two, one, blast off!","Three, two, one, blast off!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:robot,route invitation,oopsy_vo_route_spaceStation_invite.m4a
+366,B4,route.spaceZoom.invite,spaceZoom,Zoom the rocket through the stars!,Zoom the rocket through the stars!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:robot,route invitation,oopsy_vo_route_spaceZoom_invite.m4a
+367,B4,route.spinningWheel.invite,spinningWheel,Spin the wheel. Where will it stop?,Spin the wheel. Where will it stop?,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_spinningWheel_invite.m4a
+368,B4,route.squishyMonsterLand.invite,squishyMonsterLand,Squish and squeeze the monsters!,Squish and squeeze the monsters!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:elephant,route invitation,oopsy_vo_route_squishyMonsterLand_invite.m4a
+369,B4,route.surpriseEggKingdom.invite,surpriseEggKingdom,Crack an egg. What's inside?,Crack an egg. What's inside?,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:teddy,route invitation,oopsy_vo_route_surpriseEggKingdom_invite.m4a
+370,B4,route.themePark.invite,themePark,Pick a ride. Whee!,Pick a ride. Whee!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_themePark_invite.m4a
+371,B4,route.toyWorkshop.invite,toyWorkshop,Let's fix the toys together!,Let's fix the toys together!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:teddy,route invitation,oopsy_vo_route_toyWorkshop_invite.m4a
+372,B4,route.traceLetters.invite,traceLetters,Trace along the track with your finger.,Trace along the track with your finger.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_traceLetters_invite.m4a
+373,B4,route.trainJourney.invite,trainJourney,Lay the track and toot the train!,Lay the track and toot the train!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:captain,route invitation,oopsy_vo_route_trainJourney_invite.m4a
+374,B4,route.ultimatePoopMachine.invite,ultimatePoopMachine,Pull the lever on the machine!,Pull the lever on the machine!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route invitation,oopsy_vo_route_ultimatePoopMachine_invite.m4a
+375,B4,route.weatherScientist.invite,weatherScientist,What's the weather today? Let's look.,What's the weather today? Let's look.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_weatherScientist_invite.m4a
+376,B4,route.whatHappensNext.invite,whatHappensNext,What happens next? You choose!,What happens next? You choose!,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_whatHappensNext_invite.m4a
+377,B4,route.wildlifeDiscovery.invite,wildlifeDiscovery,Shh! Let's find Australian animals.,Shh! Let's find Australian animals.,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:lionCub,route invitation,oopsy_vo_route_wildlifeDiscovery_invite.m4a
+378,B4,route.wonderMachine.invite,wonderMachine,Drop something in the wonder machine!,Drop something in the wonder machine!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:robot,route invitation,oopsy_vo_route_wonderMachine_invite.m4a
+379,B4,route.writingGarden.invite,writingGarden,Follow the dots to draw a letter.,Follow the dots to draw a letter.,teacher,"ElevenLabs Starter, teacher voice (recommended: library voice ""Clara - Australian Professional Female""; record its voice ID in --licence)",teacher,route invitation,oopsy_vo_route_writingGarden_invite.m4a
+380,B4,route.balloon.reaction.0,balloon,Pop! What a big balloon!,Pop! What a big balloon!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_balloon_reaction_0.m4a
+381,B4,route.balloon.reaction.1,balloon,Kaboom! Ha ha!,Kaboom! Ha ha!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_balloon_reaction_1.m4a
+382,B4,route.balloon.reaction.2,balloon,"Again, again!","Again, again!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_balloon_reaction_2.m4a
+383,B4,route.bubblePop.reaction.0,bubblePop,So many bubbles popped!,So many bubbles popped!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_bubblePop_reaction_0.m4a
+384,B4,route.bubblePop.reaction.1,bubblePop,Pop pop hooray!,Pop pop hooray!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_bubblePop_reaction_1.m4a
+385,B4,route.bubblePop.reaction.2,bubblePop,You're a bubble popper!,You're a bubble popper!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_bubblePop_reaction_2.m4a
+386,B4,route.fingerPaint.reaction.0,fingerPaint,What a beautiful picture!,What a beautiful picture!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_fingerPaint_reaction_0.m4a
+387,B4,route.fingerPaint.reaction.1,fingerPaint,Swish! Lovely colours!,Swish! Lovely colours!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_fingerPaint_reaction_1.m4a
+388,B4,route.fingerPaint.reaction.2,fingerPaint,You're a real artist!,You're a real artist!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_fingerPaint_reaction_2.m4a
+389,B4,route.jelly.reaction.0,jelly,Wibble wobble!,Wibble wobble!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_jelly_reaction_0.m4a
+390,B4,route.jelly.reaction.1,jelly,Such a wobbly jelly!,Such a wobbly jelly!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_jelly_reaction_1.m4a
+391,B4,route.jelly.reaction.2,jelly,Boing! Ha ha!,Boing! Ha ha!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_jelly_reaction_2.m4a
+392,B4,route.kaleidoscope.reaction.0,kaleidoscope,"Ooh, so sparkly!","Ooh, so sparkly!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_kaleidoscope_reaction_0.m4a
+393,B4,route.kaleidoscope.reaction.1,kaleidoscope,What a pretty pattern!,What a pretty pattern!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_kaleidoscope_reaction_1.m4a
+394,B4,route.kaleidoscope.reaction.2,kaleidoscope,"Twinkle, twinkle, lovely!","Twinkle, twinkle, lovely!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_kaleidoscope_reaction_2.m4a
+395,B4,route.peekaboo.reaction.0,peekaboo,Peekaboo! You found everyone!,Peekaboo! You found everyone!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route reaction,oopsy_vo_route_peekaboo_reaction_0.m4a
+396,B4,route.peekaboo.reaction.1,peekaboo,Found them all! Hooray!,Found them all! Hooray!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route reaction,oopsy_vo_route_peekaboo_reaction_1.m4a
+397,B4,route.peekaboo.reaction.2,peekaboo,Everyone came out to play!,Everyone came out to play!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:bunny,route reaction,oopsy_vo_route_peekaboo_reaction_2.m4a
+398,B4,route.piano.reaction.0,piano,What a lovely tune!,What a lovely tune!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route reaction,oopsy_vo_route_piano_reaction_0.m4a
+399,B4,route.piano.reaction.1,piano,You made music!,You made music!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route reaction,oopsy_vo_route_piano_reaction_1.m4a
+400,B4,route.piano.reaction.2,piano,"Bravo, little musician!","Bravo, little musician!",mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route reaction,oopsy_vo_route_piano_reaction_2.m4a
+401,B4,route.shapeCatcher.reaction.0,shapeCatcher,You caught them all!,You caught them all!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_shapeCatcher_reaction_0.m4a
+402,B4,route.shapeCatcher.reaction.1,shapeCatcher,What a great catcher!,What a great catcher!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_shapeCatcher_reaction_1.m4a
+403,B4,route.shapeCatcher.reaction.2,shapeCatcher,All the shapes are home!,All the shapes are home!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_shapeCatcher_reaction_2.m4a
+404,B4,route.soundboard.reaction.0,soundboard,What a silly song!,What a silly song!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route reaction,oopsy_vo_route_soundboard_reaction_0.m4a
+405,B4,route.soundboard.reaction.1,soundboard,So many funny sounds!,So many funny sounds!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route reaction,oopsy_vo_route_soundboard_reaction_1.m4a
+406,B4,route.soundboard.reaction.2,soundboard,Ha! Again?,Ha! Again?,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",character:monkey,route reaction,oopsy_vo_route_soundboard_reaction_2.m4a
+407,B4,route.spinningWheel.reaction.0,spinningWheel,Look what you spun!,Look what you spun!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_spinningWheel_reaction_0.m4a
+408,B4,route.spinningWheel.reaction.1,spinningWheel,Round and round and stop!,Round and round and stop!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_spinningWheel_reaction_1.m4a
+409,B4,route.spinningWheel.reaction.2,spinningWheel,What a lucky spin!,What a lucky spin!,mascot,"ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)",mascot,route reaction,oopsy_vo_route_spinningWheel_reaction_2.m4a

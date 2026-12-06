@@ -76,3 +76,19 @@ final class CC0EffectTests: XCTestCase {
     }
 }
 
+/// The ABC sequence: letter names and words may use the recorded teacher; letter sounds are always device IPA.
+final class PhonicsSequenceTests: XCTestCase {
+    func testAlphabetPartsKeepIPASoundsAndRecordableNames() {
+        let steps = Phonics.steps(for: [.letterName("a"), .sound("a"), .word("apple")])
+        XCTAssertEqual(steps, [.name("a"), .sound("a", rate: 0.36), .word("apple", rate: 0.42)])
+    }
+    func testEveryLetterNameAndLaunchWordHasARecordableLine() {
+        let m = VoiceLibrary.load(Bundle.main)
+        for l in "abcdefghijklmnopqrstuvwxyz" {
+            let e = m["teach.letter.\(l).name"]
+            XCTAssertEqual(e.map { VoiceLibrary.normal($0.text) }, VoiceLibrary.normal(String(l).uppercased()), "letter \(l) recording would not match the spoken name")
+        }
+        XCTAssertEqual(m["teach.word.apple"]?.text, "Apple")
+    }
+}
+

@@ -1,0 +1,277 @@
+oopsy_vo_teach_letter_a_name	Ay.
+oopsy_vo_teach_letter_b_name	Bee.
+oopsy_vo_teach_letter_c_name	See.
+oopsy_vo_teach_letter_d_name	Dee.
+oopsy_vo_teach_letter_e_name	Ee.
+oopsy_vo_teach_letter_f_name	Eff.
+oopsy_vo_teach_letter_g_name	Jee.
+oopsy_vo_teach_letter_h_name	Aitch.
+oopsy_vo_teach_letter_i_name	Eye.
+oopsy_vo_teach_letter_j_name	Jay.
+oopsy_vo_teach_letter_k_name	Kay.
+oopsy_vo_teach_letter_l_name	Ell.
+oopsy_vo_teach_letter_m_name	Em.
+oopsy_vo_teach_letter_n_name	En.
+oopsy_vo_teach_letter_o_name	Oh.
+oopsy_vo_teach_letter_p_name	Pee.
+oopsy_vo_teach_letter_q_name	Kyoo.
+oopsy_vo_teach_letter_r_name	Ar.
+oopsy_vo_teach_letter_s_name	Ess.
+oopsy_vo_teach_letter_t_name	Tee.
+oopsy_vo_teach_letter_u_name	You.
+oopsy_vo_teach_letter_v_name	Vee.
+oopsy_vo_teach_letter_w_name	Double-you.
+oopsy_vo_teach_letter_x_name	Ex.
+oopsy_vo_teach_letter_y_name	Why.
+oopsy_vo_teach_letter_z_name	Zed.
+oopsy_vo_teach_number_0	Zero.
+oopsy_vo_teach_number_1	One.
+oopsy_vo_teach_number_10	Ten.
+oopsy_vo_teach_number_11	Eleven.
+oopsy_vo_teach_number_12	Twelve.
+oopsy_vo_teach_number_13	Thirteen.
+oopsy_vo_teach_number_14	Fourteen.
+oopsy_vo_teach_number_15	Fifteen.
+oopsy_vo_teach_number_16	Sixteen.
+oopsy_vo_teach_number_17	Seventeen.
+oopsy_vo_teach_number_18	Eighteen.
+oopsy_vo_teach_number_19	Nineteen.
+oopsy_vo_teach_number_2	Two.
+oopsy_vo_teach_number_20	Twenty.
+oopsy_vo_teach_number_3	Three.
+oopsy_vo_teach_number_4	Four.
+oopsy_vo_teach_number_5	Five.
+oopsy_vo_teach_number_6	Six.
+oopsy_vo_teach_number_7	Seven.
+oopsy_vo_teach_number_8	Eight.
+oopsy_vo_teach_number_9	Nine.
+oopsy_vo_teach_shape_circle	Circle.
+oopsy_vo_teach_shape_cone	Cone.
+oopsy_vo_teach_shape_crescent	Crescent.
+oopsy_vo_teach_shape_cube	Cube.
+oopsy_vo_teach_shape_cylinder	Cylinder.
+oopsy_vo_teach_shape_diamond	Diamond.
+oopsy_vo_teach_shape_heart	Heart.
+oopsy_vo_teach_shape_hexagon	Hexagon.
+oopsy_vo_teach_shape_oval	Oval.
+oopsy_vo_teach_shape_pentagon	Pentagon.
+oopsy_vo_teach_shape_pyramid	Pyramid.
+oopsy_vo_teach_shape_rectangle	Rectangle.
+oopsy_vo_teach_shape_sphere	Sphere.
+oopsy_vo_teach_shape_square	Square.
+oopsy_vo_teach_shape_star	Star.
+oopsy_vo_teach_shape_triangle	Triangle.
+oopsy_vo_teach_colour_black	Black.
+oopsy_vo_teach_colour_blue	Blue.
+oopsy_vo_teach_colour_brown	Brown.
+oopsy_vo_teach_colour_green	Green.
+oopsy_vo_teach_colour_grey	Grey.
+oopsy_vo_teach_colour_orange	Orange.
+oopsy_vo_teach_colour_pink	Pink.
+oopsy_vo_teach_colour_purple	Purple.
+oopsy_vo_teach_colour_red	Red.
+oopsy_vo_teach_colour_white	White.
+oopsy_vo_teach_colour_yellow	Yellow.
+oopsy_vo_teach_word_aeroplane	Aeroplane.
+oopsy_vo_teach_word_ant	Ant.
+oopsy_vo_teach_word_apple	Apple.
+oopsy_vo_teach_word_apricot	Apricot.
+oopsy_vo_teach_word_arm	Arm.
+oopsy_vo_teach_word_avocado	Avocado.
+oopsy_vo_teach_word_backpack	Backpack.
+oopsy_vo_teach_word_ball	Ball.
+oopsy_vo_teach_word_balloon	Balloon.
+oopsy_vo_teach_word_banana	Banana.
+oopsy_vo_teach_word_bath	Bath.
+oopsy_vo_teach_word_bear	Bear.
+oopsy_vo_teach_word_bed	Bed.
+oopsy_vo_teach_word_bee	Bee.
+oopsy_vo_teach_word_bell	Bell.
+oopsy_vo_teach_word_bike	Bike.
+oopsy_vo_teach_word_bird	Bird.
+oopsy_vo_teach_word_blanket	Blanket.
+oopsy_vo_teach_word_blueberry	Blueberry.
+oopsy_vo_teach_word_boat	Boat.
+oopsy_vo_teach_word_bottle	Bottle.
+oopsy_vo_teach_word_bread	Bread.
+oopsy_vo_teach_word_brick	Brick.
+oopsy_vo_teach_word_bucket	Bucket.
+oopsy_vo_teach_word_bus	Bus.
+oopsy_vo_teach_word_butter	Butter.
+oopsy_vo_teach_word_butterfly	Butterfly.
+oopsy_vo_teach_word_cake	Cake.
+oopsy_vo_teach_word_camel	Camel.
+oopsy_vo_teach_word_candle	Candle.
+oopsy_vo_teach_word_car	Car.
+oopsy_vo_teach_word_carrot	Carrot.
+oopsy_vo_teach_word_cat	Cat.
+oopsy_vo_teach_word_caterpillar	Caterpillar.
+oopsy_vo_teach_word_cheese	Cheese.
+oopsy_vo_teach_word_cherry	Cherry.
+oopsy_vo_teach_word_chick	Chick.
+oopsy_vo_teach_word_cloud	Cloud.
+oopsy_vo_teach_word_cockatoo	Cockatoo.
+oopsy_vo_teach_word_coconut	Coconut.
+oopsy_vo_teach_word_comb	Comb.
+oopsy_vo_teach_word_corn	Corn.
+oopsy_vo_teach_word_cow	Cow.
+oopsy_vo_teach_word_crab	Crab.
+oopsy_vo_teach_word_crown	Crown.
+oopsy_vo_teach_word_cup	Cup.
+oopsy_vo_teach_word_dog	Dog.
+oopsy_vo_teach_word_dolphin	Dolphin.
+oopsy_vo_teach_word_door	Door.
+oopsy_vo_teach_word_dress	Dress.
+oopsy_vo_teach_word_drum	Drum.
+oopsy_vo_teach_word_duck	Duck.
+oopsy_vo_teach_word_eagle	Eagle.
+oopsy_vo_teach_word_ears	Ears.
+oopsy_vo_teach_word_echidna	Echidna.
+oopsy_vo_teach_word_egg	Egg.
+oopsy_vo_teach_word_elephant	Elephant.
+oopsy_vo_teach_word_emu	Emu.
+oopsy_vo_teach_word_farm	Farm.
+oopsy_vo_teach_word_fish	Fish.
+oopsy_vo_teach_word_flower	Flower.
+oopsy_vo_teach_word_flute	Flute.
+oopsy_vo_teach_word_fox	Fox.
+oopsy_vo_teach_word_frog	Frog.
+oopsy_vo_teach_word_gate	Gate.
+oopsy_vo_teach_word_giraffe	Giraffe.
+oopsy_vo_teach_word_goat	Goat.
+oopsy_vo_teach_word_grapes	Grapes.
+oopsy_vo_teach_word_guitar	Guitar.
+oopsy_vo_teach_word_hammer	Hammer.
+oopsy_vo_teach_word_hand	Hand.
+oopsy_vo_teach_word_hat	Hat.
+oopsy_vo_teach_word_helicopter	Helicopter.
+oopsy_vo_teach_word_hippo	Hippo.
+oopsy_vo_teach_word_honey	Honey.
+oopsy_vo_teach_word_horse	Horse.
+oopsy_vo_teach_word_house	House.
+oopsy_vo_teach_word_ice_cream	Ice cream.
+oopsy_vo_teach_word_jellyfish	Jellyfish.
+oopsy_vo_teach_word_juice	Juice.
+oopsy_vo_teach_word_kangaroo	Kangaroo.
+oopsy_vo_teach_word_key	Key.
+oopsy_vo_teach_word_kite	Kite.
+oopsy_vo_teach_word_kiwi_fruit	Kiwi fruit.
+oopsy_vo_teach_word_koala	Koala.
+oopsy_vo_teach_word_kookaburra	Kookaburra.
+oopsy_vo_teach_word_lamp	Lamp.
+oopsy_vo_teach_word_lantern	Lantern.
+oopsy_vo_teach_word_leaf	Leaf.
+oopsy_vo_teach_word_leg	Leg.
+oopsy_vo_teach_word_lemon	Lemon.
+oopsy_vo_teach_word_lime	Lime.
+oopsy_vo_teach_word_lion	Lion.
+oopsy_vo_teach_word_log	Log.
+oopsy_vo_teach_word_mango	Mango.
+oopsy_vo_teach_word_milk	Milk.
+oopsy_vo_teach_word_mirror	Mirror.
+oopsy_vo_teach_word_monkey	Monkey.
+oopsy_vo_teach_word_moon	Moon.
+oopsy_vo_teach_word_mouse	Mouse.
+oopsy_vo_teach_word_nest	Nest.
+oopsy_vo_teach_word_octopus	Octopus.
+oopsy_vo_teach_word_owl	Owl.
+oopsy_vo_teach_word_paint	Paint.
+oopsy_vo_teach_word_panda	Panda.
+oopsy_vo_teach_word_parrot	Parrot.
+oopsy_vo_teach_word_passionfruit	Passionfruit.
+oopsy_vo_teach_word_peach	Peach.
+oopsy_vo_teach_word_pear	Pear.
+oopsy_vo_teach_word_penguin	Penguin.
+oopsy_vo_teach_word_piano	Piano.
+oopsy_vo_teach_word_pig	Pig.
+oopsy_vo_teach_word_pineapple	Pineapple.
+oopsy_vo_teach_word_plate	Plate.
+oopsy_vo_teach_word_platypus	Platypus.
+oopsy_vo_teach_word_plum	Plum.
+oopsy_vo_teach_word_possum	Possum.
+oopsy_vo_teach_word_pot	Pot.
+oopsy_vo_teach_word_puddle	Puddle.
+oopsy_vo_teach_word_puppy	Puppy.
+oopsy_vo_teach_word_rabbit	Rabbit.
+oopsy_vo_teach_word_rainbow	Rainbow.
+oopsy_vo_teach_word_river	River.
+oopsy_vo_teach_word_rock	Rock.
+oopsy_vo_teach_word_rocket	Rocket.
+oopsy_vo_teach_word_rockmelon	Rockmelon.
+oopsy_vo_teach_word_sand	Sand.
+oopsy_vo_teach_word_scarf	Scarf.
+oopsy_vo_teach_word_scooter	Scooter.
+oopsy_vo_teach_word_seed	Seed.
+oopsy_vo_teach_word_shadow	Shadow.
+oopsy_vo_teach_word_sheep	Sheep.
+oopsy_vo_teach_word_shell	Shell.
+oopsy_vo_teach_word_sink	Sink.
+oopsy_vo_teach_word_snail	Snail.
+oopsy_vo_teach_word_snake	Snake.
+oopsy_vo_teach_word_snow	Snow.
+oopsy_vo_teach_word_snowman	Snowman.
+oopsy_vo_teach_word_soap	Soap.
+oopsy_vo_teach_word_spade	Spade.
+oopsy_vo_teach_word_sponge	Sponge.
+oopsy_vo_teach_word_spoon	Spoon.
+oopsy_vo_teach_word_sprinkles	Sprinkles.
+oopsy_vo_teach_word_strawberry	Strawberry.
+oopsy_vo_teach_word_sun	Sun.
+oopsy_vo_teach_word_sunset	Sunset.
+oopsy_vo_teach_word_table	Table.
+oopsy_vo_teach_word_teddy	Teddy.
+oopsy_vo_teach_word_tiger	Tiger.
+oopsy_vo_teach_word_tomato	Tomato.
+oopsy_vo_teach_word_toothbrush	Toothbrush.
+oopsy_vo_teach_word_towel	Towel.
+oopsy_vo_teach_word_train	Train.
+oopsy_vo_teach_word_trumpet	Trumpet.
+oopsy_vo_teach_word_turtle	Turtle.
+oopsy_vo_teach_word_umbrella	Umbrella.
+oopsy_vo_teach_word_unicorn	Unicorn.
+oopsy_vo_teach_word_van	Van.
+oopsy_vo_teach_word_violin	Violin.
+oopsy_vo_teach_word_watermelon	Watermelon.
+oopsy_vo_teach_word_whale	Whale.
+oopsy_vo_teach_word_wheel	Wheel.
+oopsy_vo_teach_word_wind	Wind.
+oopsy_vo_teach_word_window	Window.
+oopsy_vo_teach_word_wombat	Wombat.
+oopsy_vo_teach_word_worm	Worm.
+oopsy_vo_teach_word_yoyo	Yo-yo.
+oopsy_vo_teach_word_zebra	Zebra.
+oopsy_vo_retry_generic_0	Let's try another one!
+oopsy_vo_retry_generic_1	Almost! Have another go!
+oopsy_vo_retry_generic_2	Oops! Let's look again!
+oopsy_vo_route_abc_invite	Tap a letter to hear it!
+oopsy_vo_route_alphabetVillage_invite	Tap a house to meet a letter!
+oopsy_vo_route_bigSmallWorld_invite	Big or small? Let's look!
+oopsy_vo_route_bodyParts_invite	Touch the face. What's that called?
+oopsy_vo_route_colorSort_invite	Put each ball in its colour bucket.
+oopsy_vo_route_colorsShapes_invite	Find the colour and the shape!
+oopsy_vo_route_colourLab_invite	Pour two colours and see what happens!
+oopsy_vo_route_counting_invite	Tap each one to count!
+oopsy_vo_route_discoverUniverse_invite	Let's fly up to the stars!
+oopsy_vo_route_feelings_invite	Tap a face to show a feeling.
+oopsy_vo_route_feelingsVillage_invite	How do our friends feel today?
+oopsy_vo_route_first500Words_invite	Tap a picture to hear its word.
+oopsy_vo_route_healthyHabits_invite	Let's do healthy habits together!
+oopsy_vo_route_livingStorybooks_invite	Tap a book and let's read together.
+oopsy_vo_route_memoryMansion_invite	Remember what you saw!
+oopsy_vo_route_musicalRainbow_invite	Tap the colours to make music!
+oopsy_vo_route_numberConstruction_invite	Let's build with numbers!
+oopsy_vo_route_numberIsland_invite	Let's count on the island!
+oopsy_vo_route_oppositesAdventure_invite	Up or down? Let's find opposites!
+oopsy_vo_route_patternRailway_invite	What comes next on the train?
+oopsy_vo_route_phonicsExpress_invite	All aboard! Let's hear the letter sounds.
+oopsy_vo_route_puzzleKingdom_invite	Find the piece that fits.
+oopsy_vo_route_recyclingCentre_invite	Which bin does it go in?
+oopsy_vo_route_roadSafetyTown_invite	Stop, look and listen!
+oopsy_vo_route_seedToFlower_invite	Help the little seed grow!
+oopsy_vo_route_shadowMatch_invite	Drag each friend to its shadow.
+oopsy_vo_route_shadowTheatre_invite	Whose shadow is that?
+oopsy_vo_route_shapeFactory_invite	Find the shape that fits!
+oopsy_vo_route_traceLetters_invite	Trace along the track with your finger.
+oopsy_vo_route_weatherScientist_invite	What's the weather today? Let's look.
+oopsy_vo_route_whatHappensNext_invite	What happens next? You choose!
+oopsy_vo_route_writingGarden_invite	Follow the dots to draw a letter.
