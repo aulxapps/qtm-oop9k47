@@ -1,0 +1,552 @@
+{
+ "method": "Offline only. (1) pocketsphinx 5 bundled en-us model, closed-set JSGF grammar of all 59 phrases, then Oopsy-only grammar at pitch 1.0/0.85/0.75 for the cartoon voice; (2) duration per syllable vs batch median; (3) voice identity: 40-band log-spectrum centroid vs 43 accepted Emily (batch 3) and 48 accepted Oopsy (batch 5) clips, 93% calibration accuracy, plus median pitch (Emily ~221 Hz, Oopsy ~332 Hz).",
+ "results": {
+  "content_confirmed": 57,
+  "content_unconfirmed": [
+   "feedback.correct.2",
+   "feedback.retry.0"
+  ],
+  "duration_outliers": 0,
+  "voice_uncertain": [
+   "route.shadowTheatre.invite"
+  ],
+  "mismatches_found": 0
+ },
+ "held": {
+  "feedback.correct.2": "speech not confirmed: the offline recogniser could not match it to any phrase (cartoon voice); needs a human listen",
+  "feedback.retry.0": "speech not confirmed (same reason); needs a human listen",
+  "route.shadowTheatre.invite": "voice uncertain: spectral fingerprint at the edge of the accepted Emily range and Oopsy-like pitch (320 Hz); needs a human listen (not a release game)"
+ },
+ "accepted": [
+  "feedback.correct.0",
+  "feedback.correct.1",
+  "feedback.correct.3",
+  "feedback.correct.4",
+  "feedback.correct.5",
+  "feedback.correct.6",
+  "feedback.correct.7",
+  "feedback.correct.8",
+  "feedback.correct.9",
+  "feedback.made.0",
+  "feedback.made.1",
+  "feedback.made.2",
+  "feedback.made.3",
+  "feedback.retry.1",
+  "feedback.retry.2",
+  "feedback.retry.3",
+  "feedback.retry.4",
+  "feedback.retry.5",
+  "feedback.step.0",
+  "feedback.step.1",
+  "feedback.step.2",
+  "feedback.step.3",
+  "feedback.trip.0",
+  "feedback.trip.1",
+  "feedback.trip.2",
+  "route.abc.invite",
+  "route.alphabetVillage.invite",
+  "route.bigSmallWorld.invite",
+  "route.bodyParts.invite",
+  "route.colorSort.invite",
+  "route.colorsShapes.invite",
+  "route.colourLab.invite",
+  "route.counting.invite",
+  "route.discoverUniverse.invite",
+  "route.feelings.invite",
+  "route.feelingsVillage.invite",
+  "route.first500Words.invite",
+  "route.healthyHabits.invite",
+  "route.livingStorybooks.invite",
+  "route.memoryMansion.invite",
+  "route.musicalRainbow.invite",
+  "route.numberConstruction.invite",
+  "route.numberIsland.invite",
+  "route.oppositesAdventure.invite",
+  "route.patternRailway.invite",
+  "route.phonicsExpress.invite",
+  "route.puzzleKingdom.invite",
+  "route.recyclingCentre.invite",
+  "route.roadSafetyTown.invite",
+  "route.seedToFlower.invite",
+  "route.shadowMatch.invite",
+  "route.shapeFactory.invite",
+  "route.traceLetters.invite",
+  "route.weatherScientist.invite",
+  "route.whatHappensNext.invite",
+  "route.writingGarden.invite"
+ ],
+ "per_clip": [
+  {
+   "key": "route.abc.invite",
+   "role": "teacher",
+   "expect": "tap a letter to hear it",
+   "heard": "tap a letter to hear it",
+   "match": true,
+   "f0": 267
+  },
+  {
+   "key": "route.alphabetVillage.invite",
+   "role": "teacher",
+   "expect": "tap a house to meet a letter",
+   "heard": "tap a house to meet a letter",
+   "match": true,
+   "f0": 225
+  },
+  {
+   "key": "route.bigSmallWorld.invite",
+   "role": "teacher",
+   "expect": "big or small let's look",
+   "heard": "big or small let's look",
+   "match": true,
+   "f0": 296
+  },
+  {
+   "key": "route.bodyParts.invite",
+   "role": "teacher",
+   "expect": "touch the face what's that called",
+   "heard": "touch the face what's that called",
+   "match": true,
+   "f0": 281
+  },
+  {
+   "key": "route.colorSort.invite",
+   "role": "teacher",
+   "expect": "put each ball in its colour bucket",
+   "heard": "put each ball in its colour bucket",
+   "match": true,
+   "f0": 218
+  },
+  {
+   "key": "route.colorsShapes.invite",
+   "role": "teacher",
+   "expect": "find the colour and the shape",
+   "heard": "find the colour and the shape",
+   "match": true,
+   "f0": 229
+  },
+  {
+   "key": "route.colourLab.invite",
+   "role": "teacher",
+   "expect": "pour two colours and see what happens",
+   "heard": "pour two colours and see what happens",
+   "match": true,
+   "f0": 254
+  },
+  {
+   "key": "route.counting.invite",
+   "role": "teacher",
+   "expect": "tap each one to count",
+   "heard": "tap each one to count",
+   "match": true,
+   "f0": 232
+  },
+  {
+   "key": "route.discoverUniverse.invite",
+   "role": "teacher",
+   "expect": "let's fly up to the stars",
+   "heard": "let's fly up to the stars",
+   "match": true,
+   "f0": 209
+  },
+  {
+   "key": "route.feelings.invite",
+   "role": "teacher",
+   "expect": "tap a face to show a feeling",
+   "heard": "tap a face to show a feeling",
+   "match": true,
+   "f0": 194
+  },
+  {
+   "key": "route.feelingsVillage.invite",
+   "role": "teacher",
+   "expect": "how do our friends feel today",
+   "heard": "how do our friends feel today",
+   "match": true,
+   "f0": 278
+  },
+  {
+   "key": "route.first500Words.invite",
+   "role": "teacher",
+   "expect": "tap a picture to hear its word",
+   "heard": "tap a picture to hear its word",
+   "match": true,
+   "f0": 222
+  },
+  {
+   "key": "route.healthyHabits.invite",
+   "role": "teacher",
+   "expect": "let's do healthy habits together",
+   "heard": "let's do healthy habits together",
+   "match": true,
+   "f0": 271
+  },
+  {
+   "key": "route.livingStorybooks.invite",
+   "role": "teacher",
+   "expect": "tap a book and let's read together",
+   "heard": "tap a book and let's read together",
+   "match": true,
+   "f0": 200
+  },
+  {
+   "key": "route.memoryMansion.invite",
+   "role": "teacher",
+   "expect": "remember what you saw",
+   "heard": "remember what you saw",
+   "match": true,
+   "f0": 241
+  },
+  {
+   "key": "route.musicalRainbow.invite",
+   "role": "teacher",
+   "expect": "tap the colours to make music",
+   "heard": "tap the colours to make music",
+   "match": true,
+   "f0": 234
+  },
+  {
+   "key": "route.numberConstruction.invite",
+   "role": "teacher",
+   "expect": "let's build with numbers",
+   "heard": "let's build with numbers",
+   "match": true,
+   "f0": 225
+  },
+  {
+   "key": "route.numberIsland.invite",
+   "role": "teacher",
+   "expect": "let's count on the island",
+   "heard": "let's count on the island",
+   "match": true,
+   "f0": 239
+  },
+  {
+   "key": "route.oppositesAdventure.invite",
+   "role": "teacher",
+   "expect": "up or down let's find opposites",
+   "heard": "up or down let's find opposites",
+   "match": true,
+   "f0": 256
+  },
+  {
+   "key": "route.patternRailway.invite",
+   "role": "teacher",
+   "expect": "what comes next on the train",
+   "heard": "what comes next on the train",
+   "match": true,
+   "f0": 267
+  },
+  {
+   "key": "route.phonicsExpress.invite",
+   "role": "teacher",
+   "expect": "all aboard let's hear the letter sounds",
+   "heard": "all aboard let's hear the letter sounds",
+   "match": true,
+   "f0": 267
+  },
+  {
+   "key": "route.puzzleKingdom.invite",
+   "role": "teacher",
+   "expect": "find the piece that fits",
+   "heard": "find the piece that fits",
+   "match": true,
+   "f0": 258
+  },
+  {
+   "key": "route.recyclingCentre.invite",
+   "role": "teacher",
+   "expect": "which bin does it go in",
+   "heard": "which bin does it go in",
+   "match": true,
+   "f0": 200
+  },
+  {
+   "key": "route.roadSafetyTown.invite",
+   "role": "teacher",
+   "expect": "stop look and listen",
+   "heard": "stop look and listen",
+   "match": true,
+   "f0": 244
+  },
+  {
+   "key": "route.seedToFlower.invite",
+   "role": "teacher",
+   "expect": "help the little seed grow",
+   "heard": "help the little seed grow",
+   "match": true,
+   "f0": 256
+  },
+  {
+   "key": "route.shadowMatch.invite",
+   "role": "teacher",
+   "expect": "drag each friend to its shadow",
+   "heard": "drag each friend to its shadow",
+   "match": true,
+   "f0": 213
+  },
+  {
+   "key": "route.shadowTheatre.invite",
+   "role": "teacher",
+   "expect": "whose shadow is that",
+   "heard": "whose shadow is that",
+   "match": true,
+   "f0": 320
+  },
+  {
+   "key": "route.shapeFactory.invite",
+   "role": "teacher",
+   "expect": "find the shape that fits",
+   "heard": "find the shape that fits",
+   "match": true,
+   "f0": 269
+  },
+  {
+   "key": "route.traceLetters.invite",
+   "role": "teacher",
+   "expect": "trace along the track with your finger",
+   "heard": "trace along the track with your finger",
+   "match": true,
+   "f0": 239
+  },
+  {
+   "key": "route.weatherScientist.invite",
+   "role": "teacher",
+   "expect": "what's the weather today let's look",
+   "heard": "what's the weather today let's look",
+   "match": true,
+   "f0": 215
+  },
+  {
+   "key": "route.whatHappensNext.invite",
+   "role": "teacher",
+   "expect": "what happens next you choose",
+   "heard": "what happens next you choose",
+   "match": true,
+   "f0": 291
+  },
+  {
+   "key": "route.writingGarden.invite",
+   "role": "teacher",
+   "expect": "follow the dots to draw a letter",
+   "heard": "follow the dots to draw a letter",
+   "match": true,
+   "f0": 234
+  },
+  {
+   "key": "feedback.correct.0",
+   "role": "mascot",
+   "expect": "you did it that was brilliant",
+   "heard": "you did it that was brilliant",
+   "match": true,
+   "f0": 386
+  },
+  {
+   "key": "feedback.correct.1",
+   "role": "mascot",
+   "expect": "yes you're a super clever learner",
+   "heard": "yes you're a super clever learner",
+   "match": true,
+   "f0": 381
+  },
+  {
+   "key": "feedback.correct.2",
+   "role": "mascot",
+   "expect": "you got it right",
+   "heard": "",
+   "match": false,
+   "f0": 327
+  },
+  {
+   "key": "feedback.correct.3",
+   "role": "mascot",
+   "expect": "wow you really know your stuff",
+   "heard": "",
+   "match": false,
+   "f0": 235
+  },
+  {
+   "key": "feedback.correct.4",
+   "role": "mascot",
+   "expect": "that's it give yourself a big clap",
+   "heard": "that's it give yourself a big clap",
+   "match": true,
+   "f0": 352
+  },
+  {
+   "key": "feedback.correct.5",
+   "role": "mascot",
+   "expect": "spot on what a clever cookie",
+   "heard": "spot on what a clever cookie",
+   "match": true,
+   "f0": 390
+  },
+  {
+   "key": "feedback.correct.6",
+   "role": "mascot",
+   "expect": "amazing you found the right one",
+   "heard": "amazing you found the right one",
+   "match": true,
+   "f0": 296
+  },
+  {
+   "key": "feedback.correct.7",
+   "role": "mascot",
+   "expect": "hooray you're getting so good at this",
+   "heard": "hooray you're getting so good at this",
+   "match": true,
+   "f0": 395
+  },
+  {
+   "key": "feedback.correct.8",
+   "role": "mascot",
+   "expect": "yes yes yes that's the one",
+   "heard": "that's it give yourself a big clap",
+   "match": false,
+   "f0": 400
+  },
+  {
+   "key": "feedback.correct.9",
+   "role": "mascot",
+   "expect": "brilliant thinking i'm so proud of you",
+   "heard": "brilliant thinking i'm so proud of you",
+   "match": true,
+   "f0": 364
+  },
+  {
+   "key": "feedback.retry.0",
+   "role": "mascot",
+   "expect": "daisy let's try another one",
+   "heard": "",
+   "match": false,
+   "f0": 283
+  },
+  {
+   "key": "feedback.retry.1",
+   "role": "mascot",
+   "expect": "hmm not that one have another look",
+   "heard": "hmm not that one have another look",
+   "match": true,
+   "f0": 344
+  },
+  {
+   "key": "feedback.retry.2",
+   "role": "mascot",
+   "expect": "ooh so close try again",
+   "heard": "what's the weather today let's look",
+   "match": false,
+   "f0": 333
+  },
+  {
+   "key": "feedback.retry.3",
+   "role": "mascot",
+   "expect": "that's a tricky one have another go",
+   "heard": "that's a tricky one have another go",
+   "match": true,
+   "f0": 267
+  },
+  {
+   "key": "feedback.retry.4",
+   "role": "mascot",
+   "expect": "that one's hiding let's look again",
+   "heard": "that one's hiding let's look again",
+   "match": true,
+   "f0": 296
+  },
+  {
+   "key": "feedback.retry.5",
+   "role": "mascot",
+   "expect": "no worries try a different one",
+   "heard": "no worries try a different one",
+   "match": true,
+   "f0": 421
+  },
+  {
+   "key": "feedback.step.0",
+   "role": "mascot",
+   "expect": "great work on to the next bit",
+   "heard": "great work on to the next bit",
+   "match": true,
+   "f0": 314
+  },
+  {
+   "key": "feedback.step.1",
+   "role": "mascot",
+   "expect": "ta da that part's done",
+   "heard": "ta da that part's done",
+   "match": true,
+   "f0": 400
+  },
+  {
+   "key": "feedback.step.2",
+   "role": "mascot",
+   "expect": "nice one let's keep going",
+   "heard": "nice one let's keep going",
+   "match": true,
+   "f0": 344
+  },
+  {
+   "key": "feedback.step.3",
+   "role": "mascot",
+   "expect": "you did that part all by yourself",
+   "heard": "you did that part all by yourself",
+   "match": true,
+   "f0": 291
+  },
+  {
+   "key": "feedback.trip.0",
+   "role": "mascot",
+   "expect": "you finished the whole round hip hip hooray",
+   "heard": "you finished the whole round hip hip hooray",
+   "match": true,
+   "f0": 372
+  },
+  {
+   "key": "feedback.trip.1",
+   "role": "mascot",
+   "expect": "that was amazing you got through them all",
+   "heard": "",
+   "match": false,
+   "f0": 333
+  },
+  {
+   "key": "feedback.trip.2",
+   "role": "mascot",
+   "expect": "what a superstar let's do some more",
+   "heard": "what a superstar let's do some more",
+   "match": true,
+   "f0": 327
+  },
+  {
+   "key": "feedback.made.0",
+   "role": "mascot",
+   "expect": "look what you made it's wonderful",
+   "heard": "look what you made it's wonderful",
+   "match": true,
+   "f0": 395
+  },
+  {
+   "key": "feedback.made.1",
+   "role": "mascot",
+   "expect": "ta da you made it all by yourself",
+   "heard": "ta da you made it all by yourself",
+   "match": true,
+   "f0": 405
+  },
+  {
+   "key": "feedback.made.2",
+   "role": "mascot",
+   "expect": "wow you made something really special",
+   "heard": "what comes next on the",
+   "match": false,
+   "f0": 308
+  },
+  {
+   "key": "feedback.made.3",
+   "role": "mascot",
+   "expect": "hooray all finished what a clever maker",
+   "heard": "put each ball in its colour bucket",
+   "match": false,
+   "f0": 372
+  }
+ ]
+}

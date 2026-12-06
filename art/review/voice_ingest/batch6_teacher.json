@@ -1,0 +1,287 @@
+{
+ "source": "/tmp/b6ingest_t",
+ "installed": 31,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_route_abc_invite.mp3",
+   "key": "route.abc.invite",
+   "text": "Tap a letter to hear it!",
+   "duration": 1.72,
+   "mean_db": -25.0,
+   "peak_db": -6.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_alphabetVillage_invite.mp3",
+   "key": "route.alphabetVillage.invite",
+   "text": "Tap a house to meet a letter!",
+   "duration": 1.96,
+   "mean_db": -24.9,
+   "peak_db": -8.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bigSmallWorld_invite.mp3",
+   "key": "route.bigSmallWorld.invite",
+   "text": "Big or small? Let's look!",
+   "duration": 2.59,
+   "mean_db": -29.2,
+   "peak_db": -9.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bodyParts_invite.mp3",
+   "key": "route.bodyParts.invite",
+   "text": "Touch the face. What's that called?",
+   "duration": 2.69,
+   "mean_db": -33.4,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_colorSort_invite.mp3",
+   "key": "route.colorSort.invite",
+   "text": "Put each ball in its colour bucket.",
+   "duration": 2.43,
+   "mean_db": -30.7,
+   "peak_db": -14.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_colorsShapes_invite.mp3",
+   "key": "route.colorsShapes.invite",
+   "text": "Find the colour and the shape!",
+   "duration": 1.96,
+   "mean_db": -24.2,
+   "peak_db": -7.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_colourLab_invite.mp3",
+   "key": "route.colourLab.invite",
+   "text": "Pour two colours and see what happens!",
+   "duration": 2.77,
+   "mean_db": -29.1,
+   "peak_db": -13.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_counting_invite.mp3",
+   "key": "route.counting.invite",
+   "text": "Tap each one to count!",
+   "duration": 1.88,
+   "mean_db": -26.3,
+   "peak_db": -9.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_discoverUniverse_invite.mp3",
+   "key": "route.discoverUniverse.invite",
+   "text": "Let's fly up to the stars!",
+   "duration": 2.19,
+   "mean_db": -25.0,
+   "peak_db": -7.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_feelingsVillage_invite.mp3",
+   "key": "route.feelingsVillage.invite",
+   "text": "How do our friends feel today?",
+   "duration": 1.88,
+   "mean_db": -30.3,
+   "peak_db": -16.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_feelings_invite.mp3",
+   "key": "route.feelings.invite",
+   "text": "Tap a face to show a feeling.",
+   "duration": 2.12,
+   "mean_db": -27.5,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_first500Words_invite.mp3",
+   "key": "route.first500Words.invite",
+   "text": "Tap a picture to hear its word.",
+   "duration": 2.35,
+   "mean_db": -31.3,
+   "peak_db": -12.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_healthyHabits_invite.mp3",
+   "key": "route.healthyHabits.invite",
+   "text": "Let's do healthy habits together!",
+   "duration": 2.27,
+   "mean_db": -29.4,
+   "peak_db": -14.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_livingStorybooks_invite.mp3",
+   "key": "route.livingStorybooks.invite",
+   "text": "Tap a book and let's read together.",
+   "duration": 2.27,
+   "mean_db": -26.8,
+   "peak_db": -8.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_memoryMansion_invite.mp3",
+   "key": "route.memoryMansion.invite",
+   "text": "Remember what you saw!",
+   "duration": 1.8,
+   "mean_db": -23.5,
+   "peak_db": -8.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_musicalRainbow_invite.mp3",
+   "key": "route.musicalRainbow.invite",
+   "text": "Tap the colours to make music!",
+   "duration": 2.35,
+   "mean_db": -28.1,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_numberConstruction_invite.mp3",
+   "key": "route.numberConstruction.invite",
+   "text": "Let's build with numbers!",
+   "duration": 1.8,
+   "mean_db": -23.8,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_numberIsland_invite.mp3",
+   "key": "route.numberIsland.invite",
+   "text": "Let's count on the island!",
+   "duration": 1.72,
+   "mean_db": -23.9,
+   "peak_db": -8.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_oppositesAdventure_invite.mp3",
+   "key": "route.oppositesAdventure.invite",
+   "text": "Up or down? Let's find opposites!",
+   "duration": 3.32,
+   "mean_db": -25.2,
+   "peak_db": -5.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_patternRailway_invite.mp3",
+   "key": "route.patternRailway.invite",
+   "text": "What comes next on the train?",
+   "duration": 1.8,
+   "mean_db": -26.0,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_phonicsExpress_invite.mp3",
+   "key": "route.phonicsExpress.invite",
+   "text": "All aboard! Let's hear the letter sounds.",
+   "duration": 3.08,
+   "mean_db": -25.6,
+   "peak_db": -6.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_puzzleKingdom_invite.mp3",
+   "key": "route.puzzleKingdom.invite",
+   "text": "Find the piece that fits.",
+   "duration": 2.04,
+   "mean_db": -29.7,
+   "peak_db": -12.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_recyclingCentre_invite.mp3",
+   "key": "route.recyclingCentre.invite",
+   "text": "Which bin does it go in?",
+   "duration": 1.57,
+   "mean_db": -26.9,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_roadSafetyTown_invite.mp3",
+   "key": "route.roadSafetyTown.invite",
+   "text": "Stop, look and listen!",
+   "duration": 2.27,
+   "mean_db": -25.0,
+   "peak_db": -8.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_seedToFlower_invite.mp3",
+   "key": "route.seedToFlower.invite",
+   "text": "Help the little seed grow!",
+   "duration": 2.04,
+   "mean_db": -29.4,
+   "peak_db": -14.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_shadowMatch_invite.mp3",
+   "key": "route.shadowMatch.invite",
+   "text": "Drag each friend to its shadow.",
+   "duration": 2.51,
+   "mean_db": -29.1,
+   "peak_db": -14.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_shapeFactory_invite.mp3",
+   "key": "route.shapeFactory.invite",
+   "text": "Find the shape that fits!",
+   "duration": 2.04,
+   "mean_db": -29.5,
+   "peak_db": -12.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_traceLetters_invite.mp3",
+   "key": "route.traceLetters.invite",
+   "text": "Trace along the track with your finger.",
+   "duration": 2.27,
+   "mean_db": -27.2,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_weatherScientist_invite.mp3",
+   "key": "route.weatherScientist.invite",
+   "text": "What's the weather today? Let's look.",
+   "duration": 2.43,
+   "mean_db": -27.1,
+   "peak_db": -9.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_whatHappensNext_invite.mp3",
+   "key": "route.whatHappensNext.invite",
+   "text": "What happens next? You choose!",
+   "duration": 2.59,
+   "mean_db": -28.0,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_writingGarden_invite.mp3",
+   "key": "route.writingGarden.invite",
+   "text": "Follow the dots to draw a letter.",
+   "duration": 2.27,
+   "mean_db": -29.5,
+   "peak_db": -13.0,
+   "problems": []
+  }
+ ]
+}
