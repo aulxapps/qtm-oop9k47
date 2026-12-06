@@ -1,0 +1,24 @@
+{
+  "_doc": "DRAFT App Store listing for the OOPSY release candidate. Not submitted. Variant A matches what children see in the release candidate today (the original 26 games, renamed OOPSY). Variant B is for the release after the owner approves the premium games, the Oopsy home and the art. Limits are checked by scripts/check_store_drafts.py. The live upload source (appstore/metadata.json) is unchanged.",
+  "app_name": "OOPSY — Oops! I’m Learning!",
+  "age_rating": "4+",
+  "kids_category_age_band": "5 and Under",
+  "primary_category": "Education",
+  "secondary_category": "Games (Family, Educational)",
+  "variants": {
+    "A_release_candidate_26_games": {
+      "subtitle": "Silly toddler learning games",
+      "promotional_text": "Pop, flush, stomp and giggle! 26 silly sensory games that teach ABCs, numbers, colours and animal sounds, now with friendly character voices.",
+      "keywords": "toddler,preschool,abc,phonics,counting,colours,shapes,animals,sensory,kids,baby,123,games,tracing",
+      "description": "OOPSY — Oops! I’m Learning! is a giggly collection of 26 sensory games for toddlers aged 1 to 5. Every tap, drag and wiggle makes music, colours, sparkles and silly words.\n\nMADE FOR LITTLE HANDS\n• Touch anywhere: every finger makes a sound and a colour\n• Multi-touch: two hands, ten fingers, no problem\n• Friendly character voices made by the device, with clear letter sounds\n• No reading needed\n\nLEARN WHILE THEY PLAY\n• ABC: pop letters and hear \"A is for Apple!\"\n• Counting: tap and count out loud from 1 to 10\n• Colours and shapes, spoken clearly\n• Animal Safari: animal sounds and gentle quizzes\n• Dino Stomp: stomp towers and spell simple words\n\nSILLY, SENSORY FUN\n• Plop it in and flush it away!\n• Feed the hungry monster\n• Splish-splash bath time with bubbles\n• Fireworks, jelly, balloons, kaleidoscopes, space zoom and more\n\nBUILT FOR PARENTS\n• No ads and no tracking\n• Plays without an internet connection\n• Grown-ups lock on settings and purchases\n• Sound, music, talking voice, character voice and vibration controls\n• Play time limit with a calm rest screen\n\nTRY IT FREE\nThree games are free forever. Start a 7-day free trial to play everything, then unlock all games with a single one-time purchase. No subscription.",
+      "verify_natively_before_use": ["26 games playable", "plays offline", "character voices and letter sounds as described", "parent controls work", "trial and unlock flow"]
+    },
+    "B_full_oopsy_after_owner_approval": {
+      "subtitle": "Playful learning for ages 1–5",
+      "promotional_text": "Open a magical door with Oopsy! Learning and Fun games full of letters, numbers, colours, shapes and animal friends.",
+      "keywords": "toddler,preschool,abc,phonics,counting,colours,shapes,animals,kids,baby,123,games,feelings,music",
+      "description": "Meet Oopsy, a curious little creature who loves to discover new things. Choose the Learning door or the Fun door, find a favourite game and explore at your own pace.\n\nLEARNING DOOR\n• Letters, phonics and first words\n• Numbers, counting and shapes\n• Colours, patterns and puzzles\n• Feelings, healthy habits and road safety\n• Nature, weather, oceans and space\n\nFUN DOOR\n• Animal friends to care for and play with\n• Bakeries, ice cream, car washes and trains\n• Music, painting, sand and bubbles\n• The original OOPSY sensory games\n\nGENTLE AND ENCOURAGING\nMistakes are part of learning: try again, discover something new and celebrate together. Every game has its own friendly voice and sounds, and letter sounds are always spoken clearly.\n\nBUILT FOR PARENTS\n• No ads and no tracking\n• Plays without an internet connection\n• Grown-ups lock on settings and purchases\n• Separate sound, music, voice and character voice controls\n• Play time limit with a calm rest screen",
+      "verify_natively_before_use": ["owner approval of premium games, Oopsy home and art", "final game count", "offline play", "voices", "parent controls"]
+    }
+  }
+}
