@@ -8,6 +8,8 @@ struct LibraryView: View {
     @State private var appeared = false
     @State private var tapped: String?
     @State private var shake: String?
+    @State private var oopsyCue = 0                    // Oopsy reacts to what the child does in the world
+    @State private var oopsyReaction: MascotState = .wave
 
     private var entries: [CatalogEntry] { GameCatalog.entries(for: world) }
 
@@ -62,6 +64,14 @@ struct LibraryView: View {
                     .padding(.trailing, 18 + SafeArea.trailing)
                     .padding(.bottom, SafeArea.bottom + 14)
             }
+            .overlay(alignment: .bottomLeading) {
+                // Oopsy lives in both worlds: waves on arrival, bounces when a game is picked, giggles when tapped.
+                // Only his own frame takes touches; the covers stay fully usable around him.
+                OopsyCharacter(reaction: oopsyReaction, cue: oopsyCue)
+                    .frame(width: wide ? 132 : 96, height: (wide ? 132 : 96) * 1.1)
+                    .padding(.leading, 10 + SafeArea.leading)
+                    .padding(.bottom, SafeArea.bottom + 4)
+            }
         }
         .ignoresSafeArea()
         .onAppear {
@@ -76,11 +86,13 @@ struct LibraryView: View {
         guard e.isUnlocked else {
             // No purchase prompts for children: locked covers just wiggle. Unlocking lives behind the parental gate.
             Sfx.click()
+            oopsyReaction = .thinking; oopsyCue += 1             // Oopsy ponders with the child, no prompt to buy
             withAnimation(.default) { shake = e.id }
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { shake = nil }
             return
         }
         Sfx.boing()
+        oopsyReaction = .bounce; oopsyCue += 1
         FunnyVoice.shared.teach(e.spokenName)
         withAnimation(.spring(response: 0.3, dampingFraction: 0.5)) { tapped = e.id }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) {
@@ -145,10 +157,11 @@ struct LibraryHeader: View {
                 AppNav.shared.home()
             } label: {
                 ZStack {
-                    Circle().fill(.white).shadow(color: world.deep.opacity(0.25), radius: 8, y: 4)
+                    EnamelSlab(shape: Circle(), face: world.enamel, depth: 6)
                     Image(systemName: "house.fill")
                         .font(.system(size: 30, weight: .black))
-                        .foregroundStyle(world.deep)
+                        .foregroundStyle(.white)
+                        .shadow(color: .black.opacity(0.25), radius: 2, y: 2)
                 }
                 .frame(width: 74, height: 74)
             }
@@ -158,15 +171,18 @@ struct LibraryHeader: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(world.title)
                     .font(.system(size: min(headSize, 52), weight: .black, design: .rounded))
-                    .foregroundStyle(world.deep)
+                    .foregroundStyle(.white)
+                    .shadow(color: .black.opacity(0.3), radius: 2, y: 2)
                     .lineLimit(1).minimumScaleFactor(0.6)
                 Text(world.subtitle)
                     .font(.system(size: min(subSize, 24), weight: .heavy, design: .rounded))
                     .lineLimit(1).minimumScaleFactor(0.7)
-                    .foregroundStyle(world.deep.opacity(0.75))
+                    .foregroundStyle(.white.opacity(0.95))
+                    .shadow(color: .black.opacity(0.3), radius: 1.5, y: 1.5)
             }
-            .padding(.horizontal, 18).padding(.vertical, 6)
-            .background(Capsule().fill(.white.opacity(0.88)).shadow(color: world.deep.opacity(0.18), radius: 10, y: 4))
+            .padding(.horizontal, 22).padding(.vertical, 8)
+            .background(EnamelSlab(shape: Capsule(), face: world.enamel, depth: 6))     // the world's own enamel plaque
+            .accessibilityElement(children: .combine)
             Spacer(minLength: 70)          // room for the parent lock in the corner
         }
         .padding(.horizontal, 16)
@@ -188,10 +204,10 @@ struct WorldSwitchButton: View {
                 Text(target.title)
                     .font(.system(size: 24, weight: .black, design: .rounded))
             }
-            .foregroundStyle(target.deep)
+            .foregroundStyle(.white)
+            .shadow(color: .black.opacity(0.28), radius: 2, y: 2)
             .padding(.horizontal, 22).padding(.vertical, 16)
-            .background(Capsule().fill(target.tint).shadow(color: target.deep.opacity(0.3), radius: 10, y: 5))
-            .overlay(Capsule().stroke(.white, lineWidth: 4))
+            .background(EnamelSlab(shape: Capsule(), face: target.enamel, depth: 7))   // a slab in the other world's colours
         }
         .buttonStyle(SquishButtonStyle())
         .accessibilityLabel("Go to \(target.title)")
@@ -226,6 +242,7 @@ struct LibraryBackdrop: View {
             // Supplied room art is shown at full richness; only a faint wash at the very bottom keeps the
             // lowest row of covers legible over the rug (the old 25-35% white wash made rooms look faded).
             LinearGradient(colors: [.clear, .clear, .white.opacity(0.12)], startPoint: .top, endPoint: .bottom)
+            WorldMotifs(world: world)           // the world's own floating 3D toys (FUN: balloons, hearts, stars; LEARN: ABC 123)
             TimelineView(.animation) { tl in
                 Canvas { ctx, size in
                     let t = tl.date.timeIntervalSinceReferenceDate
@@ -386,3 +403,53 @@ enum SafeArea {
     static var leading: CGFloat { window?.safeAreaInsets.left ?? 0 }
     static var trailing: CGFloat { window?.safeAreaInsets.right ?? 0 }
 }
+
+// MARK: - Premium world identity (owner, 6 Dec 2026: distinct premium FUN and LEARN worlds in the approved 3D style)
+
+extension World {
+    /// Enamel face for the world's plaques and buttons (Dimensional design system). Deep enough for white text.
+    var enamel: [Color] {
+        self == .learn ? [Color(red: 0.56, green: 0.48, blue: 0.93), Color(red: 0.38, green: 0.28, blue: 0.76)]
+                       : [Color(red: 1.00, green: 0.55, blue: 0.40), Color(red: 0.90, green: 0.26, blue: 0.46)]
+    }
+    /// The world's floating toys: LEARN = letter and number blocks with shapes, FUN = balloons, hearts and stars.
+    /// (glyph, shape, colour, x, y) in the backdrop's unit square, kept to the edges so they frame the covers.
+    var motifs: [(String?, ToyShape?, Color, CGFloat, CGFloat)] {
+        switch self {
+        case .learn: return [("A", nil, Wonder.coral, 0.05, 0.16), ("B", nil, Wonder.candyBlue, 0.95, 0.22), ("1", nil, Wonder.gold, 0.04, 0.48),
+                             ("2", nil, Wonder.mint, 0.96, 0.56), ("C", nil, Wonder.lilac, 0.06, 0.82), (nil, .triangle, Wonder.coral, 0.94, 0.86),
+                             (nil, .star, Wonder.gold, 0.50, 0.97)]
+        case .fun: return [(nil, .heart, Wonder.coral, 0.05, 0.18), (nil, .star, Wonder.gold, 0.95, 0.20), (nil, .circle, Wonder.candyBlue, 0.04, 0.50),
+                           (nil, .heart, Wonder.lilac, 0.96, 0.54), (nil, .star, Wonder.mint, 0.06, 0.84), (nil, .circle, Wonder.coral, 0.94, 0.88),
+                           (nil, .star, Wonder.gold, 0.50, 0.97)]
+        }
+    }
+}
+
+/// Floating enamel toys that give each world its own character. Behind the covers, never takes touches, gentle bob and
+/// tilt (Wonder motion budget); still under Reduce Motion; hidden from VoiceOver (decoration only).
+struct WorldMotifs: View {
+    let world: World
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    var body: some View {
+        GeometryReader { g in
+            TimelineView(.animation(minimumInterval: 1 / 30, paused: Wonder.calm(reduceMotion))) { tl in
+                let calm = Wonder.calm(reduceMotion)
+                let t = calm ? 0 : tl.date.timeIntervalSinceReferenceDate
+                let side = min(72, max(40, min(g.size.width, g.size.height) * 0.085))
+                ZStack {
+                    ForEach(world.motifs.indices, id: \.self) { i in
+                        let m = world.motifs[i]
+                        ToyTile(glyph: m.0, shape: m.1, color: m.2, side: side)
+                            .rotationEffect(.degrees(calm ? 0 : sin(t * 0.6 + Double(i)) * 8))
+                            .position(x: g.size.width * m.3, y: g.size.height * m.4 + (calm ? 0 : CGFloat(sin(t * 0.9 + Double(i) * 1.3)) * side * 0.18))
+                            .opacity(0.9)
+                    }
+                }
+            }
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
+}
+

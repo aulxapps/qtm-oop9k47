@@ -225,7 +225,7 @@ struct OopsyMascot: View {
     var body: some View {
         TimelineView(.animation(minimumInterval: 1 / 30, paused: Wonder.calm(reduceMotion))) { ctx in
             let t = Wonder.calm(reduceMotion) ? 0 : ctx.date.timeIntervalSinceReferenceDate
-            let blink = !Wonder.calm(reduceMotion) && t.truncatingRemainder(dividingBy: 3.7) < 0.14
+            let blink = !Wonder.calm(reduceMotion) && MascotState.isBlinking(at: t)              // natural single + double blinks
             let waveUp = waving && !Wonder.calm(reduceMotion) && t.truncatingRemainder(dividingBy: 1.1) < 0.55
             let breath = 1 + 0.015 * CGFloat(sin(t * 2 * .pi / 2.4))
             let wiggle = dancing && !Wonder.calm(reduceMotion) ? sin(t * 9) * 9 : 0

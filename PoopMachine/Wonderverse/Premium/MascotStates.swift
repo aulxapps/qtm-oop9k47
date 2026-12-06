@@ -6,26 +6,28 @@ import QuartzCore
 /// motion curve. Pure data and math, so it is unit-tested; the view below only draws it. Under Reduce Motion every
 /// state shows its frame without movement.
 enum MascotState: String, CaseIterable {
-    case idle, blink, wave, giggle, bellyLaugh, surprise, thinking, encourage, clap, jump, dance, celebrate
+    case idle, blink, wave, giggle, bellyLaugh, surprise, thinking, encourage, clap, jump, dance, celebrate, bounce, tapped
 
     /// Bundled frame (PoopMachine/Art/Onboarding). Blinks are added on top of idle-type states automatically.
     var frame: String {
         switch self {
         case .wave, .encourage: return "onb_oopsy_peek_wave"
-        case .giggle, .bellyLaugh, .clap, .celebrate: return "onb_oopsy_peek_giggle"
+        case .giggle, .bellyLaugh, .clap, .celebrate, .tapped: return "onb_oopsy_peek_giggle"
         case .thinking: return "onb_oopsy_peek_book"
         case .surprise: return "onb_oopsy_peek_shoe"
         case .blink: return "onb_oopsy_peek_blink"
-        case .idle, .jump, .dance: return "onb_oopsy_peek"
+        case .idle, .jump, .dance, .bounce: return "onb_oopsy_peek"
         }
     }
-    var blinks: Bool { [.idle, .jump, .dance, .thinking].contains(self) }
+    var blinks: Bool { [.idle, .jump, .dance, .thinking, .bounce].contains(self) }
     /// How long the state plays before returning to idle (seconds); idle loops.
     var duration: Double {
         switch self {
         case .idle: return .infinity
         case .blink: return 0.14
         case .surprise, .clap, .jump: return 1.0
+        case .bounce: return 0.9
+        case .tapped: return 0.7
         case .wave, .giggle, .encourage, .thinking: return 1.6
         case .bellyLaugh, .dance: return 2.0
         case .celebrate: return 2.4
@@ -34,12 +36,34 @@ enum MascotState: String, CaseIterable {
 
     struct Pose: Equatable { var scaleX: CGFloat = 1; var scaleY: CGFloat = 1; var rotation: Double = 0; var offsetY: CGFloat = 0 }
 
+    /// Natural blinking: a quick blink every 3.7 s and a double blink every 11.1 s (clock time, so it never syncs up
+    /// with the state's own motion).
+    static func isBlinking(at t: Double) -> Bool {
+        let a = t.truncatingRemainder(dividingBy: 3.7), b = t.truncatingRemainder(dividingBy: 11.1)
+        return a < 0.14 || (b > 0.32 && b < 0.44)
+    }
+
+    /// Smooth hand-over between two states: eases from one pose to the other (smoothstep), used for 0.25 s after a
+    /// state change so Oopsy never snaps.
+    static let blendDuration: Double = 0.25
+    static func blend(_ a: Pose, _ b: Pose, _ u: Double) -> Pose {
+        let k = u <= 0 ? 0 : (u >= 1 ? 1 : u * u * (3 - 2 * u)), c = CGFloat(k)
+        return Pose(scaleX: a.scaleX + (b.scaleX - a.scaleX) * c, scaleY: a.scaleY + (b.scaleY - a.scaleY) * c,
+                    rotation: a.rotation + (b.rotation - a.rotation) * k, offsetY: a.offsetY + (b.offsetY - a.offsetY) * c)
+    }
+
     /// The pose at time t (seconds since the state began). Small, bouncy, toddler-safe: no flashing, no fast spins.
     func pose(at t: Double, calm: Bool) -> Pose {
         if calm { return Pose() }
         let breath = 1 + 0.015 * CGFloat(sin(t * 2 * .pi / 2.4))
         switch self {
-        case .idle, .blink, .wave, .encourage: return Pose(scaleX: 1, scaleY: breath)
+        case .idle:
+            // alive at rest: breathing, a slow sway, and a tiny hop every 6.5 s (squash, lift, settle)
+            let c = t.truncatingRemainder(dividingBy: 6.5)
+            let hop = c < 0.5 ? CGFloat(sin(.pi * c / 0.5)) : 0
+            let squash = c < 0.08 ? CGFloat(c / 0.08) * 0.04 : (c > 0.5 && c < 0.62 ? CGFloat(1 - (c - 0.5) / 0.12) * 0.04 : 0)
+            return Pose(scaleX: 1 + squash, scaleY: breath - squash + 0.02 * hop, rotation: 1.2 * sin(t * 0.9), offsetY: -8 * hop)
+        case .blink, .wave, .encourage: return Pose(scaleX: 1, scaleY: breath)
         case .thinking: return Pose(scaleY: breath, rotation: 6 * sin(t * 1.2))
         case .giggle: return Pose(scaleX: 1 + 0.03 * CGFloat(abs(sin(t * 14))), scaleY: 1 - 0.03 * CGFloat(abs(sin(t * 14))))
         case .bellyLaugh: return Pose(scaleX: 1 + 0.05 * CGFloat(abs(sin(t * 10))), scaleY: 1 - 0.05 * CGFloat(abs(sin(t * 10))), rotation: 4 * sin(t * 5))
@@ -52,6 +76,18 @@ enum MascotState: String, CaseIterable {
             return Pose(scaleY: u < 0.15 ? 0.9 : 1, offsetY: -CGFloat(sin(.pi * u)) * 40)
         case .dance: return Pose(scaleY: breath, rotation: 9 * sin(t * 9), offsetY: -CGFloat(abs(sin(t * 4.5))) * 18)
         case .celebrate: return Pose(scaleX: 1.04, scaleY: 1.04, rotation: 8 * sin(t * 8), offsetY: -CGFloat(abs(sin(t * 5))) * 24)
+        case .bounce:
+            // anticipation squash → stretched hop → landing squash → settle (volume kept roughly constant)
+            let u = min(1, t / duration)
+            if u < 0.15 { let k = CGFloat(u / 0.15); return Pose(scaleX: 1 + 0.08 * k, scaleY: 1 - 0.10 * k) }
+            if u < 0.70 { let k = (u - 0.15) / 0.55; return Pose(scaleX: 0.95, scaleY: 1.06, offsetY: -32 * CGFloat(sin(.pi * k))) }
+            let k = CGFloat((u - 0.70) / 0.30)
+            let s = 0.08 * (1 - k) * CGFloat(cos(Double(k) * .pi * 1.5))
+            return Pose(scaleX: 1 + s, scaleY: 1 - s)
+        case .tapped:
+            // a happy squish, then a damped springy wobble back to rest
+            let s = 0.10 * CGFloat(exp(-6 * t) * cos(18 * t))
+            return Pose(scaleX: 1 + 0.8 * s, scaleY: 1 - s, rotation: 4 * exp(-5 * t) * sin(14 * t))
         }
     }
 }
@@ -92,22 +128,39 @@ struct MascotStateView: View {
     let state: MascotState
     var startedAt: Date = Date()
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    // the state being left, blended out over MascotState.blendDuration (pose eased, frame cross-faded)
+    @State private var previous: MascotState?
+    @State private var lastState: MascotState?
+    @State private var previousStartedAt = Date()
+    @State private var lastStartedAt = Date()
+    @State private var switchedAt = Date.distantPast
 
     var body: some View {
         TimelineView(.animation(minimumInterval: 1 / 30, paused: Wonder.calm(reduceMotion))) { ctx in
             let calm = Wonder.calm(reduceMotion)
-            let t = ctx.date.timeIntervalSince(startedAt)
-            let p = state.pose(at: t, calm: calm)
-            let blink = state.blinks && !calm && ctx.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 3.7) < 0.14
-            Group {
-                if let img = ArtLoader.image(blink ? "onb_oopsy_peek_blink" : state.frame) { Image(uiImage: img).resizable().scaledToFit() }
-                else { Color.clear }
+            let now = ctx.date
+            let u = calm ? 1 : min(1, now.timeIntervalSince(switchedAt) / MascotState.blendDuration)
+            let current = state.pose(at: now.timeIntervalSince(startedAt), calm: calm)
+            let p = (previous != nil && u < 1) ? MascotState.blend(previous!.pose(at: now.timeIntervalSince(previousStartedAt), calm: calm), current, u) : current
+            let blink = state.blinks && !calm && MascotState.isBlinking(at: now.timeIntervalSinceReferenceDate)
+            ZStack {
+                if let prev = previous, u < 1, let img = ArtLoader.image(prev.frame) {
+                    Image(uiImage: img).resizable().scaledToFit().opacity(1 - u)
+                }
+                if let img = ArtLoader.image(blink ? "onb_oopsy_peek_blink" : state.frame) {
+                    Image(uiImage: img).resizable().scaledToFit().opacity(previous == nil ? 1 : u)
+                }
             }
             .scaleEffect(x: p.scaleX, y: p.scaleY, anchor: .bottom)
             .rotationEffect(.degrees(p.rotation), anchor: .bottom)
             .offset(y: p.offsetY)
         }
         .accessibilityHidden(true)
+        .onAppear { lastStartedAt = startedAt; lastState = state }
+        .onChange(of: startedAt) { _, new in            // every state change comes with a new start time
+            previous = lastState; lastState = state
+            previousStartedAt = lastStartedAt; lastStartedAt = new; switchedAt = Date()
+        }
     }
 }
 
@@ -165,6 +218,53 @@ enum MascotVoice {
             let now = CACurrentMediaTime()
             guard Self.shouldSpeak(now: now, last: Self.last, speaking: RouteAudio.anyoneSpeaking) else { return }
             for k in keys.shuffled() where VoiceLibrary.shared.playIfRecorded(k) { Self.last = now; return }
+        }
+    }
+}
+
+/// Oopsy as a living, tappable character for the FUN and LEARN worlds (and anywhere a still mascot used to stand).
+/// Waves on arrival, idles with breathing, sway, blinks and the odd hop, and reacts when tapped with a different
+/// playful move each time (never the same twice running). Callers can ask for a reaction with `cue`/`reaction`
+/// (e.g. a bounce when a game is picked). Sound effect only (no voice), so it never talks over anyone. Reduce Motion:
+/// frames change, nothing moves. VoiceOver: a button "Oopsy" whose action makes him giggle.
+struct OopsyCharacter: View {
+    var reaction: MascotState = .wave
+    var cue: Int = 0
+    var tappable = true
+    static let tapMoves: [MascotState] = [.tapped, .giggle, .bounce, .wave, .bellyLaugh, .dance]
+    @State private var state: MascotState = .idle
+    @State private var since = Date()
+    @State private var token = 0
+    @State private var nextMove = 0
+
+    var body: some View {
+        MascotStateView(state: state, startedAt: since)
+            .contentShape(Rectangle())
+            .onTapGesture { if tappable { tap() } }
+            .accessibilityElement()
+            .accessibilityLabel("Oopsy")
+            .accessibilityAddTraits(tappable ? .isButton : [])
+            .accessibilityHint(tappable ? "Makes Oopsy giggle" : "")
+            .accessibilityAction { if tappable { tap() } }
+            .onAppear { play(.wave) }
+            .onChange(of: cue) { _, _ in play(reaction) }
+    }
+
+    /// The move for the n-th tap: cycles through tapMoves, so two taps in a row never repeat.
+    static func move(forTap n: Int) -> MascotState { tapMoves[((n % tapMoves.count) + tapMoves.count) % tapMoves.count] }
+
+    private func tap() {
+        Haptics.tap(); Sfx.boing()
+        play(Self.move(forTap: nextMove)); nextMove += 1
+    }
+
+    private func play(_ s: MascotState) {
+        token += 1; let mine = token
+        state = s; since = Date()
+        guard s.duration.isFinite else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + s.duration) {
+            guard token == mine else { return }
+            state = .idle; since = Date()
         }
     }
 }

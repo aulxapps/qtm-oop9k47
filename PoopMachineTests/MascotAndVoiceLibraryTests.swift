@@ -4,7 +4,7 @@ import AVFoundation
 
 final class MascotStateTests: XCTestCase {
     func testEveryStateHasABundledFrameAndIsBrief() {
-        XCTAssertEqual(MascotState.allCases.count, 12)
+        XCTAssertEqual(MascotState.allCases.count, 14)
         for s in MascotState.allCases {
             XCTAssertTrue(ArtLoader.exists(s.frame), "\(s): frame \(s.frame) missing")
             if s != .idle { XCTAssertLessThanOrEqual(s.duration, 2.4, "\(s) lasts too long") }
@@ -163,6 +163,40 @@ final class FeedbackVoiceTests: XCTestCase {
     }
     func testSequenceStepsForAWin() {
         XCTAssertEqual([Phonics.Step.line("Yes!"), .line("Woohoo! You did it!")].count, 2)
+    }
+}
+
+/// The living mascot rig: smooth hand-overs, natural blinks, springy reactions that settle, non-repeating taps.
+final class MascotRigTests: XCTestCase {
+    func testBlendIsSmoothAndHitsBothEnds() {
+        let a = MascotState.Pose(scaleX: 1.1, scaleY: 0.9, rotation: 8, offsetY: -30), b = MascotState.Pose()
+        XCTAssertEqual(MascotState.blend(a, b, 0), a); XCTAssertEqual(MascotState.blend(a, b, 1), b)
+        let mid = MascotState.blend(a, b, 0.5)
+        XCTAssertEqual(mid.rotation, 4, accuracy: 0.001); XCTAssertEqual(mid.offsetY, -15, accuracy: 0.001)
+        XCTAssertLessThan(MascotState.blend(a, b, 0.1).rotation, 8); XCTAssertGreaterThan(MascotState.blend(a, b, 0.1).rotation, 7.5, "eases in")
+    }
+    func testBlinksAreBriefAndSometimesDouble() {
+        XCTAssertTrue(MascotState.isBlinking(at: 0.05)); XCTAssertFalse(MascotState.isBlinking(at: 1.0))
+        XCTAssertTrue(MascotState.isBlinking(at: 11.1 * 3 + 0.4), "the second blink of a double blink")
+        let closed = (0..<3700).filter { MascotState.isBlinking(at: Double($0) / 100) }.count
+        XCTAssertLessThan(closed, 3700 / 10, "eyes are open more than 90% of the time")
+    }
+    func testReactionsSettleBackToRest() {
+        for s in [MascotState.bounce, .tapped] {
+            let end = s.pose(at: s.duration, calm: false)
+            XCTAssertEqual(end.scaleX, 1, accuracy: 0.03); XCTAssertEqual(end.scaleY, 1, accuracy: 0.03); XCTAssertEqual(end.offsetY, 0, accuracy: 0.5)
+        }
+        XCTAssertLessThan(MascotState.bounce.pose(at: 0.1, calm: false).scaleY, 1, "anticipation squash before the hop")
+        XCTAssertLessThan(MascotState.bounce.pose(at: 0.4, calm: false).offsetY, -20, "then a real hop")
+    }
+    func testTapsNeverRepeatTwiceRunning() {
+        for n in 0..<20 { XCTAssertNotEqual(OopsyCharacter.move(forTap: n), OopsyCharacter.move(forTap: n + 1)) }
+        XCTAssertEqual(OopsyCharacter.move(forTap: 0), .tapped)
+    }
+    func testWorldsLookDifferent() {
+        XCTAssertNotEqual(World.fun.enamel, World.learn.enamel)
+        XCTAssertTrue(World.learn.motifs.contains { $0.0 == "A" }); XCTAssertFalse(World.fun.motifs.contains { $0.0 != nil }, "FUN is toys, LEARN is letters")
+        for w in [World.fun, .learn] { for m in w.motifs { XCTAssertTrue(m.3 < 0.1 || m.3 > 0.9 || m.4 > 0.9, "motifs frame the covers, never sit on them") } }
     }
 }
 

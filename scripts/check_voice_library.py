@@ -97,7 +97,7 @@ for f in ['func letterWord', 'func word(', 'func blend', 'func speak(_ parts']:
 check('u === self.pending' in PH and 'p === self.player' in read('PoopMachine/Audio/VoiceLibrary.swift'), 'sequence could be continued by a stale callback')
 MS = read('PoopMachine/Wonderverse/Premium/MascotStates.swift')
 states = re.search(r'enum MascotState: String, CaseIterable \{\s*case ([^\n]+)', MS).group(1).replace(' ', '').split(',')
-check(len(states) == 12, f'mascot states {states}')
+check(len(states) == 14, f'mascot states {states}')
 for fr in set(re.findall(r'"(onb_oopsy_\w+)"', MS)):
     check(os.path.exists(R(f'PoopMachine/Art/Onboarding/{fr}.png')), f'mascot frame {fr} not bundled')
 kit = read('PoopMachine/Wonderverse/Kit/PlayHelpers.swift')
