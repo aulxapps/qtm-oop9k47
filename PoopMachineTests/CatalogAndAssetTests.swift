@@ -103,8 +103,8 @@ final class CatalogAndAssetTests: XCTestCase {
                 XCTAssertFalse(GameCatalog.isChildVisible(e), "\(e.id) would be shown with unfinished art")
             }
         }
-        // An original game stays visible while its replacement is not ready.
-        for (old, new) in GameCatalog.replacedBy {
+        // An original release game stays visible while its replacement is not ready (games outside the 25 never show).
+        for (old, new) in GameCatalog.replacedBy where ReleaseScope.contains(old) {
             if let n = GameCatalog.entry(id: new), !GameCatalog.isChildVisible(n), let o = GameCatalog.entry(id: old) {
                 XCTAssertTrue(GameCatalog.isChildVisible(o), "\(old) disappeared before \(new) was ready")
             }

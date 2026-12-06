@@ -180,6 +180,10 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
   - It found and fixed 2 first-build failures:
     - `ReleaseScopeTests` called `LearningProfile.visibleEntries()`, but the function is `Recommender.visibleEntries()`.
     - `FirstWordsScene` had an ambiguous bare `open(…)` after `;`, now `self.open(…)`.
+  - A sweep of the tests against the 25-game scope fixed 3 more stale expectations that would have failed in the run:
+    - `PremiumReleaseUITests` deep-linked the locked screen through `abc` (now out of scope). It uses `counting` instead.
+    - `WonderverseUITests` expected ABC, Bubble Pop and Flush in the child libraries. They now expect Counting in LEARN and no out-of-scope or unapproved game in FUN.
+    - `CatalogAndAssetTests`' rule that an original stays until its replacement is ready now applies only to release games (`traceLetters` is outside the 25).
   - It still can't type-check: a real compile is the only proof. That's not a compile: this branch hasn't been compiled since 436f8ba.
 - **Starting it:** Claude couldn't start it from here, because a permissions check refused the browser access. The owner or user starts it once in Codemagic: Apps → this app → Start new build → branch `premium/wonderverse` → workflow `oopsy-native-verification`.
 - **Result:** the run writes `release/verification.json` and diagnostics. Send the build log or artifacts and Claude fixes whatever fails, in one pass.

@@ -16,7 +16,7 @@ final class PremiumReleaseUITests: XCTestCase {
 
     /// No plan: a deep link straight into a game shows the locked screen, never the game.
     func testDeepLinkWithoutPlanIsLocked() {
-        let app = launch(["-skipWelcome", "YES", "-startScreen", "game:abc"])
+        let app = launch(["-skipWelcome", "YES", "-startScreen", "game:counting"])
         XCTAssertTrue(app.staticTexts["This game is locked"].waitForExistence(timeout: 10))
         XCTAssertFalse(app.descendants(matching: .any)["back"].exists, "no game controls without a plan")
         shot(app, "locked-game")

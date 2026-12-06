@@ -28,17 +28,21 @@ final class WonderverseUITests: XCTestCase {
 
     func testChildLibrariesShowFreeGamesAndHideUnfinishedPremium() {
         let app = launch(["-startScreen", "learn"])
-        let abc = app.descendants(matching: .any)["game.abc"]
-        XCTAssertTrue(abc.waitForExistence(timeout: 10))
-        XCTAssertTrue(abc.isHittable)
+        let counting = app.descendants(matching: .any)["game.counting"]                 // a release game that is ready today
+        XCTAssertTrue(counting.waitForExistence(timeout: 10))
+        XCTAssertTrue(counting.isHittable)
         XCTAssertFalse(app.descendants(matching: .any)["game.alphabetVillage"].exists, "unfinished premium game visible to a child")
+        XCTAssertFalse(app.descendants(matching: .any)["game.abc"].exists, "a game outside the 25-game release is visible")
         snap(app, "learn-child")
     }
 
-    func testFunLibraryKeepsItsFreeGames() {
+    /// FUN shows only release games, and only approved ones: Bubble Pop and Flush are outside the 25-game release,
+    /// and the FUN release games are premium games still waiting for the owner's art approval.
+    func testFunLibraryShowsOnlyReleaseGames() {
         let app = launch(["-startScreen", "fun"])
-        for id in ["bubblePop", "flush"] {
-            XCTAssertTrue(app.descendants(matching: .any)["game.\(id)"].waitForExistence(timeout: 10), id)
+        XCTAssertTrue(app.buttons["Home"].waitForExistence(timeout: 10), "FUN library opened")
+        for id in ["bubblePop", "flush", "carWash", "ultimatePoopMachine"] {
+            XCTAssertFalse(app.descendants(matching: .any)["game.\(id)"].exists, id)
         }
     }
 
