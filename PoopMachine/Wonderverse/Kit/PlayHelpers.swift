@@ -200,7 +200,13 @@ class ChoiceGameScene: PlaygroundScene {
                 // now and then (every third right answer) a supportive line with the child's name, if a grown-up set one
                 let named = ChildName.forRemarks().flatMap { n in rightAnswers % 3 == 2 ? LearningLines.praise(rightAnswers, name: n) : nil }
                 LearningNarrator.shared.say([(praise(k), nil)] + (named.map { [($0, nil)] } ?? [])); lastLine = t
-            } else { say(praise(k)) }
+            } else {
+                rightAnswers += 1
+                // the game's own specific feedback first; every second right answer adds a varied, de-duplicated
+                // line from the praise bank (with the nickname now and then), spoken as ONE line so voices never overlap
+                let extra = rightAnswers % 2 == 0 ? " " + PraiseBank.line(.correct, name: ChildName.forRemarks()) : ""
+                say(praise(k) + extra)
+            }
             celebrate(k)
         case .tryAgain(let hint):
             Sfx.boing()                                              // calm: nothing is lost, just try another one

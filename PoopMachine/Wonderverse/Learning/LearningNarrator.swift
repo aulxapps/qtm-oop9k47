@@ -41,7 +41,8 @@ enum ChildName {
     static func remarksOn(_ d: UserDefaults = .standard) -> Bool { d.object(forKey: remarksKey) as? Bool ?? false }
     /// The name to use in praise right now, or nil (feature off, remarks off, or no name).
     static func forRemarks(_ d: UserDefaults = .standard) -> String? {
-        guard LearningNarration.enabled, remarksOn(d), let n = d.string(forKey: nameKey), let c = clean(n) else { return nil }
+        // Production opt-in: a grown-up entered the name (first-launch questions or Grown-ups settings) and remarks are on.
+        guard remarksOn(d), let n = d.string(forKey: nameKey), let c = clean(n) else { return nil }
         return c
     }
 }

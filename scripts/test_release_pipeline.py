@@ -96,11 +96,14 @@ class Gate(unittest.TestCase):
         for rel in ['scripts/release_gate.py', 'scripts/write_verification_record.py', 'release/gates.json', 'project.yml',
                     'PoopMachine/Wonderverse/Premium/SubscriptionConfig.swift', 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png']:
             os.makedirs(os.path.dirname(os.path.join(d, rel)), exist_ok=True); shutil.copy(os.path.join(ROOT, rel), os.path.join(d, rel))
-        if approve:
-            icon = os.path.join(d, 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png')
-            Image.new('RGB', (1024, 1024), (90, 200, 210)).save(icon)
+        if not approve:   # simulate the pre-approval state: legacy icon and an open icon gate
+            legacy = subprocess.run(['git', 'show', '2e8b913:PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png'], cwd=ROOT, capture_output=True).stdout
+            open(os.path.join(d, 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png'), 'wb').write(legacy)
             gates = json.load(open(os.path.join(d, 'release/gates.json')))
-            gates['approved_icon'].update(status='done', approved_sha256=hashlib.sha256(open(icon, 'rb').read()).hexdigest(), evidence='TEST ONLY')
+            gates['approved_icon'].update(status='open', approved_sha256=None, evidence=None)
+            json.dump(gates, open(os.path.join(d, 'release/gates.json'), 'w'))
+        if approve:   # the real approved icon is already installed and recorded; only the owner gates are faked here
+            gates = json.load(open(os.path.join(d, 'release/gates.json')))
             for x in gates['gates']: x.update(status='done', evidence='TEST ONLY')
             json.dump(gates, open(os.path.join(d, 'release/gates.json'), 'w'))
         g('add', '-A'); g('commit', '-qm', 'final')

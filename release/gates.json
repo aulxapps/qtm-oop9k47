@@ -2,10 +2,10 @@
   "_doc": "Owner-controlled release gates for INTERNAL TestFlight. scripts/release_gate.py refuses to let the Codemagic TestFlight workflow sign, archive or upload unless every gate with required=true is 'done' with evidence, the approved icon is installed, and the exact commit passed the build-only native verification. Only the owner (or someone acting on the owner's written approval) flips a gate to done. Native verification is enforced by release/verification.json itself (bound to the exact tree), not by a gate entry: a gate edited after verification would change the tree.",
   "approved_icon": {
     "required": true,
-    "status": "open",
-    "approved_sha256": null,
-    "evidence": null,
-    "note": "The approved 1024x1024 OOPSY icon (no transparency) is not in the repo. The owner supplies it; scripts/install_app_icon.py installs it, then this sha256 is recorded here. The current AppIcon-1024.png is the legacy Poop Machine logo. Three CANDIDATES (not approved) for the owner's choice are in art/review/app_icon_candidates/ (sheet.png, candidates.json); if the owner already has an approved icon file, that file is used instead."
+    "status": "done",
+    "approved_sha256": "834ab58d20b70d8dfb3b2387f8fccb3eea391ab1f9841c122f7923a824685991",
+    "evidence": "Owner approval relayed in chat on 6 Dec 2026 14:43 AEDT: 'OWNER APPROVED THIS EXACT APP ICON on 6 Dec 2026', file OOPSY-AppIcon-1024.png (RGB 1024x1024, SHA256 834ab58d20b70d8dfb3b2387f8fccb3eea391ab1f9841c122f7923a824685991). Installed byte-for-byte by scripts/install_app_icon.py (record: art/review/app_icon.json).",
+    "note": "Approved OOPSY icon (panda with rainbow star, little dino, OOPSY marshmallow letters on a cloud) installed verbatim. The three generated candidates in art/review/app_icon_candidates/ were NOT chosen and are kept only as review history."
   },
   "legacy_icon_sha256": "2bf3ce34b304e3ebe94a31cb3a4416c6e44f80fb4c97cf241282dcffbf70a828",
   "gates": [

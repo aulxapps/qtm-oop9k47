@@ -207,7 +207,7 @@ struct ParentSettingsView: View {
 
                 CharacterVoicesSection()   // every game speaks its invitation in a character voice, so parents can always switch it off
 
-                if GameCatalog.showsInDevelopment { ChildNameSection() }   // developer preview only
+                ChildNameSection()   // the optional nickname (set during first launch) can be changed or erased here
 
                 Section {
                     Toggle(isOn: $keepAwake) { Label("Keep screen awake while playing", systemImage: "sun.max.fill") }

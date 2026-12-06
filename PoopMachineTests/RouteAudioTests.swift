@@ -87,3 +87,11 @@ extension RouteAudioTests {
         XCTAssertLessThan(FunnyVoice.chatterHold(for: "Pop!"), 1.2)
     }
 }
+
+extension RouteAudioTests {
+    func testNicknameGreetsOncePerSession() {
+        XCTAssertEqual(RouteAudio.welcome("Pop the bubbles!", name: "Mia", alreadyGreeted: false), "Hi, Mia! Pop the bubbles!")
+        XCTAssertEqual(RouteAudio.welcome("Pop the bubbles!", name: "Mia", alreadyGreeted: true), "Pop the bubbles!")
+        XCTAssertEqual(RouteAudio.welcome("Pop the bubbles!", name: nil, alreadyGreeted: false), "Pop the bubbles!")
+    }
+}

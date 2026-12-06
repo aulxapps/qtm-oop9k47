@@ -131,7 +131,16 @@ final class RouteAudio {
         pending = nil
         guard let r = route, let l = Self.lines[r],
               Self.shouldInvite(startsSinceEntry: Self.speechStarts - baseline, speaking: Self.anyoneSpeaking, allowed: Self.voiceAllowed, paused: paused) else { return }
-        Self.speakOwn(l.invite)
+        Self.speakOwn(Self.welcome(l.invite, name: ChildName.forRemarks(), alreadyGreeted: Self.greeted))
+        Self.greeted = true
+    }
+
+    /// The first invitation of an app session greets the child by the nickname a grown-up entered (if any); later
+    /// invitations do not repeat it.
+    static var greeted = false
+    static func welcome(_ invite: String, name: String?, alreadyGreeted: Bool) -> String {
+        guard let n = name, !alreadyGreeted else { return invite }
+        return "Hi, \(n)! " + invite
     }
 
     /// A deliberate replay of what to do (VoiceOver action); interrupts nothing that is mid-sentence.

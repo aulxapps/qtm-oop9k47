@@ -8,8 +8,14 @@ final class Phonics {
     /// True while this voice is talking (background music ducks under it).
     var isSpeaking: Bool { synth.isSpeaking }
     private lazy var voice: AVSpeechSynthesisVoice? = {
-        let au = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-AU" }
-        return au.max { $0.quality.rawValue < $1.quality.rawValue } ?? AVSpeechSynthesisVoice(language: "en-AU")
+        // The teacher: a warm female Australian device voice, best quality installed (enhanced/premium when a parent has
+        // downloaded one). Never a novelty voice or a Personal Voice. Offline; nothing recorded or downloaded by OOPSY.
+        let au = AVSpeechSynthesisVoice.speechVoices().filter {
+            $0.language == "en-AU" && !$0.identifier.contains("speech.synthesis.voice.") && !$0.identifier.lowercased().contains("eloquence")
+                && !$0.voiceTraits.contains(.isPersonalVoice) && !$0.voiceTraits.contains(.isNoveltyVoice)
+        }
+        func rank(_ v: AVSpeechSynthesisVoice) -> Int { v.quality.rawValue * 10 + (v.gender == .female ? 1 : 0) }
+        return au.max { rank($0) < rank($1) } ?? AVSpeechSynthesisVoice(language: "en-AU")
     }()
 
     /// IPA for each letter's main sound in Australian English (short vowels: æ e ɪ ɔ ɐ).

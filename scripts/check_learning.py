@@ -13,9 +13,9 @@ mus = R('PoopMachine/Wonderverse/Oopsy/OopsyMusic.swift'); kit = R('PoopMachine/
 check('static var enabled: Bool { GameCatalog.showsInDevelopment }' in nar, 'narration is not behind the developer switch')
 for src, name in ((nar, 'narrator'), (sec, 'name settings'), (mus, 'music')):
     check(not re.search(r'URLSession|https?://|NSUbiquitousKeyValueStore|CloudKit|Analytics|os_log|print\(', src), f'{name} could send, sync or log data')
-check('as? Bool ?? false' in nar and 'guard LearningNarration.enabled, remarksOn(d)' in nar, 'personal remarks are not opt-in and developer-only')
+check('as? Bool ?? false' in nar and 'guard remarksOn(d), let n = d.string(forKey: nameKey)' in nar, 'personal remarks are not opt-in (off until a grown-up enters a name)')
 check('func clear(' in nar and 'removeObject(forKey: nameKey)' in nar, 'the name cannot be erased')
-check('if GameCatalog.showsInDevelopment { ChildNameSection() }' in gate, 'the name setting is not limited to the developer preview inside the grown-ups area')
+check('ChildNameSection()' in gate, 'the name setting is not inside the grown-ups area')
 check('birthday' not in (nar + sec).lower() and 'last name' not in (nar + sec).lower() and 'surname' not in (nar + sec).lower(), 'asks for more than a first name')
 check('Phonics.shared.stop(); OopsyAudio.shared.stopVoice(keepingNarrator: true)' in nar and 'LearningNarrator.shared.stop()' in R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift'), 'voices can overlap')
 check('teachThenAsk' in kit and 'LearningLines.model(' in kit and 'LearningNarrator.shared.replay()' in kit, 'the choice games do not teach first, model wrong answers or let the child replay')

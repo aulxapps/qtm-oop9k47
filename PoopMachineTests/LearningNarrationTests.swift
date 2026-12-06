@@ -35,8 +35,10 @@ final class LearningNarrationTests: XCTestCase {
             XCTAssertNil(d.string(forKey: ChildName.nameKey)); XCTAssertFalse(ChildName.remarksOn(d)); XCTAssertNil(ChildName.forRemarks(d))
         }
         withDev(false) {
+            // Owner direction 6 Dec 2026: the parent-entered nickname is used in release builds too (still opt-in,
+            // still local only, still erasable); the teacher narration itself stays developer-only.
             ChildName.save("Alex", defaults: d); d.set(true, forKey: ChildName.remarksKey)
-            XCTAssertNil(ChildName.forRemarks(d), "children never hear it while the feature is developer-only")
+            XCTAssertEqual(ChildName.forRemarks(d), "Alex")
             XCTAssertFalse(LearningNarration.enabled)
         }
     }
@@ -105,5 +107,36 @@ final class LearningNarrationTests: XCTestCase {
         XCTAssertEqual(InstrumentSounds.word(in: ["This is a harp.", "Harp!"]), "harp")
         XCTAssertNil(InstrumentSounds.word(in: ["This is a lion.", "Lion!"]))
         withDev(false) { XCTAssertFalse(InstrumentSounds.allowed) }
+    }
+}
+
+/// Offline praise bank: context-specific, de-duplicated, nickname only now and then, never shaming.
+final class PraiseBankTests: XCTestCase {
+    func testNeverRepeatsWithinRecentHistory() {
+        let h = PraiseBank.History(size: 6)
+        var last: [String] = []
+        for _ in 0..<40 {
+            let l = PraiseBank.line(.correct, context: .init(kind: "shape", thing: "triangle"), history: h)
+            XCTAssertFalse(last.suffix(6).contains(l), "repeated within the last 6: \(l)")
+            last.append(l)
+        }
+    }
+    func testNicknameOnlySometimesAndNeverTwiceInARow() {
+        let h = PraiseBank.History()
+        let lines = (0..<30).map { _ in PraiseBank.line(.correct, name: "Mia", history: h) }
+        let named = lines.filter { $0.contains("Mia") }.count
+        XCTAssertGreaterThan(named, 0); XCTAssertLessThanOrEqual(named, 10)
+        for (a, b) in zip(lines, lines.dropFirst()) { XCTAssertFalse(a.contains("Mia") && b.contains("Mia")) }
+    }
+    func testContextSpecificLinesNameTheThing() {
+        let c = PraiseBank.candidates(.correct, context: .init(kind: "shape", thing: "triangle"), name: nil)
+        XCTAssertTrue(c.contains("You found the matching shape!")); XCTAssertTrue(c.contains("That's the triangle!"))
+        XCTAssertGreaterThan(c.count, 90, "a large, varied bank from templates")
+    }
+    func testRetryIsGentleAndSpecific() {
+        for i in 0..<3 {
+            let l = PraiseBank.retry(context: .init(thing: "circle"), pick: { _ in i })
+            XCTAssertTrue(l.contains("circle")); XCTAssertFalse(l.lowercased().contains("wrong"))
+        }
     }
 }

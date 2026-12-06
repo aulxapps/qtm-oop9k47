@@ -58,7 +58,12 @@ struct OnboardingFlow: View {
 
     private func next() {
         Sfx.sparkle()
-        if step == .nickname { profile.nickname = LearningProfile.clean(nickname) }
+        if step == .nickname {
+            profile.nickname = LearningProfile.clean(nickname)
+            // One source of truth for the name used in greetings and praise (on this device only, erasable in settings)
+            if let n = profile.nickname, ChildName.save(n) { UserDefaults.standard.set(true, forKey: ChildName.remarksKey) }
+            else { ChildName.clear() }
+        }
         if step == .stage { profile.save() }                           // saved before the world is prepared
         if let n = Step(rawValue: step.rawValue + 1) { step = n }
     }
