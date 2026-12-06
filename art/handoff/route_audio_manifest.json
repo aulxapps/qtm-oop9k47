@@ -1158,6 +1158,26 @@
    "native": "pending (not run: no Mac/simulator; device TTS)"
   },
   {
+   "route_id": "shapeCatcher",
+   "group": "original",
+   "title": "Shape Catcher",
+   "world": "learn",
+   "scene": "ShapeCatcherGame",
+   "source": "PoopMachine/Games/ShapeCatcherGame.swift",
+   "spoken_trigger": "invitation: \"Catch the falling shapes!\"",
+   "game_own_speech": false,
+   "effect_trigger": "5 own sound call sites",
+   "reactions": [
+    "You caught them all!",
+    "What a great catcher!",
+    "All the shapes are home!"
+   ],
+   "reaction_hooks": 1,
+   "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
+   "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
+   "native": "pending (not run: no Mac/simulator; device TTS)"
+  },
+  {
    "route_id": "bubblePop",
    "group": "original",
    "title": "Bubble Pop",
@@ -1405,26 +1425,6 @@
    "effect_trigger": "6 own sound call sites",
    "reactions": [],
    "reaction_hooks": 0,
-   "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
-   "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
-   "native": "pending (not run: no Mac/simulator; device TTS)"
-  },
-  {
-   "route_id": "shapeCatcher",
-   "group": "original",
-   "title": "Shape Catcher",
-   "world": "fun",
-   "scene": "ShapeCatcherGame",
-   "source": "PoopMachine/Games/ShapeCatcherGame.swift",
-   "spoken_trigger": "invitation: \"Catch the falling shapes!\"",
-   "game_own_speech": false,
-   "effect_trigger": "5 own sound call sites",
-   "reactions": [
-    "You caught them all!",
-    "What a great catcher!",
-    "All the shapes are home!"
-   ],
-   "reaction_hooks": 1,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
    "native": "pending (not run: no Mac/simulator; device TTS)"

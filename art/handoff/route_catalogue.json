@@ -289,6 +289,10 @@
    "group": "original"
   },
   {
+   "id": "shapeCatcher",
+   "group": "original"
+  },
+  {
    "id": "bubblePop",
    "group": "original"
   },
@@ -342,10 +346,6 @@
   },
   {
    "id": "spaceZoom",
-   "group": "original"
-  },
-  {
-   "id": "shapeCatcher",
    "group": "original"
   },
   {

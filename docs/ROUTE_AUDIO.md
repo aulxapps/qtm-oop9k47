@@ -88,6 +88,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `bodyParts` | original | 5 own speech call sites; invitation: "Touch the face. What's that called?" | 8 own sound call sites | 0 | pending |
 | `feelings` | original | 4 own speech call sites; invitation: "Tap a face to show a feeling." | 1 own sound call sites | 0 | pending |
 | `animalSafari` | original | 5 own speech call sites; invitation: "Tap an animal to meet it!" | 3 own sound call sites | 0 | pending |
+| `shapeCatcher` | original | invitation: "Catch the falling shapes!" | 5 own sound call sites | 3 | pending |
 | `bubblePop` | original | invitation: "Pop, pop, pop the bubbles!" | 1 own sound call sites | 3 | pending |
 | `flush` | original | 3 own speech call sites; invitation: "Pull the handle. Flush!" | 7 own sound call sites | 0 | pending |
 | `bath` | original | 2 own speech call sites; invitation: "Splish splash, bath time!" | 6 own sound call sites | 0 | pending |
@@ -102,6 +103,5 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `peekaboo` | original | invitation: "Who's hiding? Tap to find out!" | 5 own sound call sites | 3 | pending |
 | `chainPop` | original | 3 own speech call sites; invitation: "Pop one and watch them all go!" | 4 own sound call sites | 0 | pending |
 | `spaceZoom` | original | 3 own speech call sites; invitation: "Zoom the rocket through the stars!" | 6 own sound call sites | 0 | pending |
-| `shapeCatcher` | original | invitation: "Catch the falling shapes!" | 5 own sound call sites | 3 | pending |
 | `spinningWheel` | original | invitation: "Spin the wheel. Where will it stop?" | 3 own sound call sites | 3 | pending |
 | `kaleidoscope` | original | invitation: "Draw and watch the pattern grow!" | 2 own sound call sites | 3 | pending |

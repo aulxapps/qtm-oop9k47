@@ -48,6 +48,11 @@ check('<string>upload</string>' in ex, 'ExportOptions.plist is the CI upload tem
 inv = json.load(open(R('art/handoff/route_audio_manifest.json')))
 check(inv['routes'] == 89, '89 routes in the audio manifest')
 check('DEVELOPMENT_TEAM: J9D6X4NNFA' in y, 'Apple team J9D6X4NNFA set for the app target (ExportOptions.plist stays the GitHub template)')
+import subprocess as _sp
+_rs = _sp.run([sys.executable, R('scripts/check_release_scope.py')], capture_output=True, text=True)
+check(_rs.returncode == 0, 'first release is exactly the owner\'s 25 games (scripts/check_release_scope.py): ' + _rs.stdout.strip().splitlines()[-1])
+_w = _sp.run([sys.executable, R('scripts/check_worlds.py')], capture_output=True, text=True)
+check(_w.returncode == 0, 'premium worlds + living Oopsy keep gates, labels and Home (scripts/check_worlds.py)')
 for m_ in OK: print('PASS ', m_)
 for m_ in OWNER: print('OWNER', m_)
 for m_ in FAILS: print('FAIL ', m_)

@@ -65,7 +65,7 @@ struct AppRootView: View {
             } else {
                 WonderverseRootView()
             }
-            if UserDefaults.standard.bool(forKey: "cartoonGallery") {
+            if LaunchOptions.cartoonGallery {
                 CartoonGalleryView().zIndex(2)
             }
             if showOnboarding {

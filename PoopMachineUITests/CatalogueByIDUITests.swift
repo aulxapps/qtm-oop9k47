@@ -9,13 +9,21 @@ final class CatalogueByIDUITests: XCTestCase {
         ("writingGarden", "learn"), ("first500Words", "learn"), ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
         ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("bigSmallWorld", "learn"), ("numberConstruction", "learn"), ("constructionParadise", "fun"), ("themePark", "fun"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("iceCreamFactory", "fun"), ("discoverUniverse", "learn"), ("animalSpa", "fun"), ("seedToFlower", "learn"), ("bubbleUniverse", "fun"), ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("recyclingCentre", "learn"), ("shadowTheatre", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"), ("aroundTheWorld", "learn"), ("roadSafetyTown", "learn"), ("memoryMansion", "learn"), ("musicalRainbow", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"), ("healthyHabits", "learn"), ("animalOrchestra", "learn"), ("buildARobot", "learn"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"), ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"), ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"), ("spaceStation", "fun"), ("fantasyCastle", "fun"), ("happyFarm", "fun"), ("musicalWaterPark", "fun"), ("toyWorkshop", "fun"), ("paintStudio", "fun"),
     ]
-    /// The original 26 games. They stay until an approved replacement is ready.
+    /// The first release (owner, 6 Dec 2026): exactly 25 games. Mirrors ReleaseScope.swift (checked by check_release_scope.py).
+    static let release: [(id: String, world: String)] = [
+        ("alphabetVillage", "learn"), ("phonicsExpress", "learn"), ("counting", "learn"), ("colorsShapes", "learn"), ("colorSort", "learn"),
+        ("shapeCatcher", "learn"), ("animalSafari", "learn"), ("bodyParts", "learn"), ("feelings", "learn"), ("patternRailway", "learn"),
+        ("littleSupermarket", "learn"), ("weatherScientist", "learn"), ("oceanLab", "learn"), ("aroundTheWorld", "learn"), ("roadSafetyTown", "learn"),
+        ("ultimatePoopMachine", "fun"), ("carWash", "fun"), ("dinoNursery", "fun"), ("iceCreamFactory", "fun"), ("surpriseEggKingdom", "fun"),
+        ("animalSpa", "fun"), ("kineticSand", "fun"), ("paintStudio", "fun"), ("musicalWaterPark", "fun"), ("littleBakery", "fun"),
+    ]
+    /// The original 26 games (all kept in source; only those in `release` are shown in a Release build).
     static let legacy: [(id: String, world: String)] = [
         ("abc", "learn"), ("traceLetters", "learn"), ("counting", "learn"), ("colorsShapes", "learn"), ("colorSort", "learn"),
         ("shadowMatch", "learn"), ("bodyParts", "learn"), ("feelings", "learn"), ("animalSafari", "learn"), ("bubblePop", "fun"),
         ("flush", "fun"), ("bath", "fun"), ("dinoStomp", "fun"), ("piano", "fun"), ("soundboard", "fun"),
         ("fingerPaint", "fun"), ("balloon", "fun"), ("fireworks", "fun"), ("monster", "fun"), ("jelly", "fun"),
-        ("peekaboo", "fun"), ("chainPop", "fun"), ("spaceZoom", "fun"), ("shapeCatcher", "fun"), ("spinningWheel", "fun"),
+        ("peekaboo", "fun"), ("chainPop", "fun"), ("spaceZoom", "fun"), ("shapeCatcher", "learn"), ("spinningWheel", "fun"),
         ("kaleidoscope", "fun"),
     ]
     /// Approved tracker titles with no route yet (developer-only "In production" tiles, never playable).
@@ -103,14 +111,38 @@ final class CatalogueByIDUITests: XCTestCase {
         openPlayAndReturn(Self.builtPremium, extra: ["-devGames", "YES"])
     }
 
+    /// All 26 originals stay in source and still work (developer switch lifts the release list in DEBUG builds).
     func testEveryLegacyGameStillOpensPlaysAndReturns() {
-        openPlayAndReturn(Self.legacy, extra: [])
+        openPlayAndReturn(Self.legacy, extra: ["-devGames", "YES"])
     }
 
-    func testEveryLegacyGameIsListedForChildren() {
+    /// Children see only release games: the release originals are listed; the other originals are not.
+    /// (Release premium games appear once their art is approved, or in OOPSY_INTERNAL builds.)
+    func testChildLibrariesShowOnlyReleaseGames() {
+        let releaseIDs = Set(Self.release.map(\.id))
         for world in ["learn", "fun"] {
             let app = launch(["-startScreen", world])
-            for g in Self.legacy where g.world == world { XCTAssertTrue(find(app, "game.\(g.id)"), "\(g.id) missing from the \(world) library") }
+            XCTAssertTrue(el(app, "Home").waitForExistence(timeout: 10) || app.buttons["Home"].waitForExistence(timeout: 10))
+            for g in Self.legacy where g.world == world && releaseIDs.contains(g.id) {
+                XCTAssertTrue(find(app, "game.\(g.id)"), "\(g.id) missing from the \(world) library")
+            }
+            app.terminate()
+            let again = launch(["-startScreen", world])
+            for _ in 0..<8 {
+                for g in Self.legacy + Self.builtPremium where !releaseIDs.contains(g.id) {
+                    XCTAssertFalse(el(again, "game.\(g.id)").exists, "\(g.id) is outside the release but visible in \(world)")
+                }
+                again.swipeUp()
+            }
+            again.terminate()
+        }
+    }
+
+    /// A direct route to a game outside the release never opens it.
+    func testDirectRouteOutsideTheReleaseNeverOpens() {
+        for id in ["bubblePop", "abc", "numberIsland"] {
+            let app = launch(["-unlockAll", "YES", "-startScreen", "game:\(id)"])
+            XCTAssertFalse(el(app, "back").waitForExistence(timeout: 4), "\(id) opened outside the release")
             app.terminate()
         }
     }
@@ -119,7 +151,7 @@ final class CatalogueByIDUITests: XCTestCase {
     func testChildLibrariesShowNoUnfinishedOrPlannedTiles() {
         for world in ["learn", "fun"] {
             let app = launch(["-startScreen", world])
-            XCTAssertTrue(el(app, world == "learn" ? "game.abc" : "game.bubblePop").waitForExistence(timeout: 10))
+            XCTAssertTrue(app.buttons["Home"].waitForExistence(timeout: 10))
             let roadmap = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'planned.'"))
             for _ in 0..<8 {
                 XCTAssertEqual(roadmap.count, 0, "roadmap tile visible to a child in \(world)")

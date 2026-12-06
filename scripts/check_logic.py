@@ -76,10 +76,14 @@ print('Offline/audio: no network APIs; speech + loops stop on exit/pause; rest t
 
 # both libraries: what a child sees vs the developer switch; free games; vehicle data integrity
 ents = re.findall(r'id: "([^"]+)", title: "[^"]+", spokenName: "[^"]*", world: \.(\w+), kind: \.(\w+)\((?:\.(\w+))?.*?\)(.*?)\),\n', cat)
-lib = {w: [i for i, ww, k, _, rest in ents if ww == w and (k == 'classic' or 'inDevelopment: true' not in rest)] for w in ('learn', 'fun')}
+# First release (owner, 6 Dec 2026): only the 25 games in ReleaseScope are ever shown; release originals show at once,
+# release premium games once their art is approved (or in OOPSY_INTERNAL builds). Shape Catcher moved FUN -> LEARN.
+RSL = re.findall(r'"(\w+)"', re.search(r'static let learn: \[String\] = \[(.*?)\]', code[os.path.join(ROOT, 'PoopMachine/Wonderverse/ReleaseScope.swift')], re.S).group(1))
+RSF = re.findall(r'"(\w+)"', re.search(r'static let fun: \[String\] = \[(.*?)\]', code[os.path.join(ROOT, 'PoopMachine/Wonderverse/ReleaseScope.swift')], re.S).group(1))
+lib = {w: [i for i, ww, k, _, rest in ents if ww == w and i in (RSL if w == 'learn' else RSF) and (k == 'classic' or 'inDevelopment: true' not in rest)] for w in ('learn', 'fun')}
 dev = {w: [i for i, ww, *_ in ents if ww == w] for w in ('learn', 'fun')}
-check(len(lib['learn']) == 9 and len(lib['fun']) == 17, f"child libraries should show the original 9 + 17, got {len(lib['learn'])} + {len(lib['fun'])}")
-check(len(dev['learn']) == 41 and len(dev['fun']) == 48, 'developer switch should add the 32 + 31 premium games')
+check(len(lib['learn']) == 7 and len(lib['fun']) == 0, f"before art approval a child sees the 7 release originals (LEARN) only, got {len(lib['learn'])} + {len(lib['fun'])}")
+check(len(dev['learn']) == 42 and len(dev['fun']) == 47, 'developer switch (DEBUG) shows all 89: 32 + 10 LEARN, 31 + 16 FUN')
 store = code[os.path.join(ROOT, 'PoopMachine/Support/Store.swift')]
 check('static let freeTemplates: [GameTemplate] = []' in store, 'a free game crept back in (OOPSY Premium hard gate)')
 veh = sorted(glob.glob(os.path.join(ROOT, 'PoopMachine/Art/Vehicles/vehicle_*_body.png')))

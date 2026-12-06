@@ -51,12 +51,21 @@ struct CatalogEntry: Identifiable {
 enum GameCatalog {
     static let all: [CatalogEntry] = learn + fun
 
-    static var showsInDevelopment: Bool { UserDefaults.standard.bool(forKey: "devGames") }
+    /// Developer switch (launch argument `-devGames YES`). DEBUG builds only: a Release build has no hidden way to
+    /// show games outside the release list (ReleaseScope).
+    static var showsInDevelopment: Bool {
+        #if DEBUG
+        return UserDefaults.standard.bool(forKey: "devGames")
+        #else
+        return false
+        #endif
+    }
 
     /// A premium game is shown to children only when the owner has approved it (inDevelopment == false)
     /// AND every premium asset in art/manifest.json is bundled — never with temporary art.
     static func isChildVisible(_ e: CatalogEntry) -> Bool {
         if case .prototype = e.kind { return false }
+        guard ReleaseScope.contains(e.id) else { return false }       // the first release ships exactly 25 games
         if case .premium = e.kind {
             #if OOPSY_INTERNAL
             // Internal TestFlight builds only (Codemagic `oopsy-internal-testflight` sets OOPSY_INTERNAL): every
@@ -85,6 +94,13 @@ enum GameCatalog {
         (world == .learn ? learn : fun).filter { showsInDevelopment || isChildVisible($0) }
     }
     static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } ?? PrototypeCatalog.entry(id: id) }
+
+    /// A game that may be opened (library, deep link, a game exiting): only what a child could see, unless the DEBUG
+    /// developer switch is on. Direct routes to the other 64 games land nowhere in a Release build.
+    static func routable(id: String) -> CatalogEntry? {
+        guard let e = entry(id: id) else { return nil }
+        return (showsInDevelopment || isChildVisible(e)) ? e : nil
+    }
 
     // MARK: LEARN — Discover & Explore (educational only)
     static let learn: [CatalogEntry] = [
@@ -129,6 +145,8 @@ enum GameCatalog {
         .init(id: "bodyParts", title: "My Body", spokenName: "My body! Head, shoulders, knees and toes!", world: .learn, kind: .classic(.bodyParts), hero: "🦒"),
         .init(id: "feelings", title: "Feelings Faces", spokenName: "Feelings faces!", world: .learn, kind: .classic(.feelings), hero: "🐱"),
         .init(id: "animalSafari", title: "Animal Safari", spokenName: "Animal safari!", world: .learn, kind: .classic(.animalSafari), hero: "🦁"),
+        // Owner release list (6 Dec 2026): Shape Catcher is a LEARN game (shapes), moved from FUN.
+        .init(id: "shapeCatcher", title: "Shape Catcher", spokenName: "Shape catcher!", world: .learn, kind: .classic(.shapeCatcher), hero: "🐢"),
     ]
 
     // MARK: FUN — Play & Giggle (entertainment & sensory only)
@@ -178,7 +196,6 @@ enum GameCatalog {
         .init(id: "peekaboo", title: "Peekaboo", spokenName: "Peekaboo!", world: .fun, kind: .classic(.peekaboo), hero: "🐹"),
         .init(id: "chainPop", title: "Chain Pop", spokenName: "Chain pop!", world: .fun, kind: .classic(.chainPop), hero: "🐝"),
         .init(id: "spaceZoom", title: "Space Zoom", spokenName: "Space zoom!", world: .fun, kind: .classic(.spaceZoom), hero: "🐳"),
-        .init(id: "shapeCatcher", title: "Shape Catcher", spokenName: "Shape catcher!", world: .fun, kind: .classic(.shapeCatcher), hero: "🐢"),
         .init(id: "spinningWheel", title: "Spin the Wheel", spokenName: "Spin the wheel!", world: .fun, kind: .classic(.spinningWheel), hero: "🦜"),
         .init(id: "kaleidoscope", title: "Kaleidoscope", spokenName: "Kaleidoscope!", world: .fun, kind: .classic(.kaleidoscope), hero: "🦋"),
     ]

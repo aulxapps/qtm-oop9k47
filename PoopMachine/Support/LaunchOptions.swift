@@ -5,9 +5,14 @@ import Foundation
 enum LaunchOptions {
     private static let d = UserDefaults.standard
 
+    /// Screenshot pipeline only (Debug builds): a Release build never opens the old feed or a game outside the release.
     static var forcedTemplate: GameTemplate? {
+        #if DEBUG
         guard let s = d.string(forKey: "forceTemplate"), let i = Int(s) else { return nil }
         return GameTemplate(rawValue: i)
+        #else
+        return nil
+        #endif
     }
 
     static var fixedSeed: UInt64? {
@@ -16,6 +21,14 @@ enum LaunchOptions {
     }
 
     static var skipWelcome: Bool { d.bool(forKey: "skipWelcome") }
+    /// Developer art gallery (Debug builds only).
+    static var cartoonGallery: Bool {
+        #if DEBUG
+        return d.bool(forKey: "cartoonGallery")
+        #else
+        return false
+        #endif
+    }
     static var demo: Bool { d.bool(forKey: "demo") }
     /// Screenshot/UI-test unlock. DEBUG builds only: a Release build can never unlock games without a real plan.
     static var unlockAll: Bool {

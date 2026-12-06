@@ -26,7 +26,7 @@ final class AppNav: ObservableObject {
         case "fun": screen = .library(.fun); lastWorld = .fun
         case let s where s.hasPrefix("game:"):
             let id = String(s.dropFirst(5))
-            if let e = GameCatalog.entry(id: id) { screen = .game(id); lastWorld = e.world }
+            if let e = GameCatalog.routable(id: id) { screen = .game(id); lastWorld = e.world }   // never a game outside the release
         default: break
         }
     }
@@ -38,6 +38,7 @@ final class AppNav: ObservableObject {
 
     func play(_ entry: CatalogEntry) {
         guard entry.isUnlocked else { return }        // no plan, no play (the root also shows a locked screen)
+        guard GameCatalog.routable(id: entry.id) != nil else { return }   // only release games (DEBUG switch aside)
         lastWorld = entry.world
         withAnimation(.easeInOut(duration: 0.4)) { screen = .game(entry.id) }
     }
@@ -76,7 +77,7 @@ struct WonderverseRootView: View {
                     .transition(.asymmetric(insertion: .scale(scale: 1.08).combined(with: .opacity), removal: .opacity))
                     .overlay { if OopsyBrand.showsOopsyHome { OopsyWelcomeBanner() } }
             case .game(let id):
-                if let entry = GameCatalog.entry(id: id) {
+                if let entry = GameCatalog.routable(id: id) {
                     // The single gate every route passes through (library taps, -startScreen deep links, prototypes):
                     // without an active plan a game is never created, only the locked screen.
                     if store.hasFullAccess || Self.debugUnlock {
@@ -85,6 +86,8 @@ struct WonderverseRootView: View {
                     } else {
                         LockedGameView().transition(.opacity)
                     }
+                } else {
+                    Color.clear.onAppear { nav.home() }      // a game outside the release is never shown
                 }
             }
         }
