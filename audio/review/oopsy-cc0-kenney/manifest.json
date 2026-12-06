@@ -1,0 +1,88 @@
+{
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "mirror": "https://github.com/Calinou/kenney-interface-sounds",
+  "mirror_commit": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+  "license": "CC0-1.0",
+  "creator": "Kenney",
+  "processing": "mono downmix, 5 ms edge fades, peak -17 dBFS; PCM16",
+  "review": "Technical screening only, no human listening or device test yet",
+  "assets": [
+    {
+      "file": "oopsy_cc0_soft_tap.wav",
+      "source_file": "click_004.wav",
+      "source_sha256": "435a6701378802f98739dbcb39f70a505f6cce88b91886eef4f680192e93412c",
+      "sha256": "9dc3274e4c2db0fc23829fc64210308b96a574873a0d30cad9841ca55468e6cc",
+      "duration_seconds": 0.0218,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    },
+    {
+      "file": "oopsy_cc0_short_success.wav",
+      "source_file": "confirmation_003.wav",
+      "source_sha256": "d9b3719731a409c8109c5a049aceffbff9ff6c0ffe074a02fe52664393139b79",
+      "sha256": "b0b1fbd49aeb588d30fda24fe75387a428db7cb6fc404cf303d9a1065d1836f0",
+      "duration_seconds": 0.3236,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    },
+    {
+      "file": "oopsy_cc0_placement.wav",
+      "source_file": "drop_001.wav",
+      "source_sha256": "0aa0b07692c5d37177f078c39d246d12f2685b553ed06887671797737e5cd432",
+      "sha256": "22462e134b6e4bee014d92b6b961e677190557ab02843055d14fc60078283630",
+      "duration_seconds": 0.1321,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    },
+    {
+      "file": "oopsy_cc0_light_tinkle.wav",
+      "source_file": "glass_002.wav",
+      "source_sha256": "bb9f5cc2ac93cd6f810d7642ddb2b825b9b067ffdaedd6197c68135850e9cb5f",
+      "sha256": "f14f9ee2618933d74df58372971cb61addc73d680108ea2111c0e7e1def1cf89",
+      "duration_seconds": 0.1292,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    },
+    {
+      "file": "oopsy_cc0_playful_pluck.wav",
+      "source_file": "pluck_002.wav",
+      "source_sha256": "f8ad032b27cb79a66aec1d5994c88167e5fa87ccbb9dbab2f1658f8fcb06413e",
+      "sha256": "1d44b981ff4915a2bd651e6ecbf733e99ee53209ea22a31aec3855303715df9f",
+      "duration_seconds": 0.1814,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    },
+    {
+      "file": "oopsy_cc0_selection.wav",
+      "source_file": "select_001.wav",
+      "source_sha256": "3d9e86003f8ebd1a3f6f3d8af65b6b682562a46d532ccd204dcba21305b950ff",
+      "sha256": "364dde382a0bdf4070d94aafce5ae1de57ed6dffc14332210e602e748f3decb5",
+      "duration_seconds": 0.0624,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    },
+    {
+      "file": "oopsy_cc0_transition.wav",
+      "source_file": "select_004.wav",
+      "source_sha256": "50278d1229cebe4bc3a76bbc9e1ef829683e190d4971e4406e38cedbf8a31087",
+      "sha256": "a929c6139b03d862854da1faaf42321e811362e7e5bfc1af620d99a5efa80eba",
+      "duration_seconds": 0.3846,
+      "peak_dbfs": -17.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "clipping_samples": 0
+    }
+  ]
+}
