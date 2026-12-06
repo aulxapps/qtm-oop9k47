@@ -193,7 +193,11 @@ final class Playground: SKNode {
         }) else { return false }
         o.holder = touch; o.holdStart = t; o.moved = 0
         o.zPosition = 100
-        if case .fixed = o.behaviour {} else { o.run(.scale(to: 1.12, duration: 0.1), withKey: "grab") }
+        if case .fixed = o.behaviour {} else {
+            // shared tactile pick-up: a quick squash-and-stretch pop, then held a little bigger
+            o.run(CalmMotion.enabled ? .scale(to: 1.12, duration: 0.1)
+                  : .sequence([.scaleX(to: 1.22, y: 0.94, duration: 0.06), .scaleX(to: 1.08, y: 1.18, duration: 0.07), .scale(to: 1.12, duration: 0.08)]), withKey: "grab")
+        }
         Haptics.tap()
         return true
     }
@@ -205,12 +209,21 @@ final class Playground: SKNode {
         let d = CGVector(dx: p.x - o.position.x, dy: p.y - o.position.y)
         o.physicsBody?.velocity = CGVector(dx: d.dx * 14, dy: d.dy * 14)
         if abs(d.dx) > 2 { o.facing = d.dx > 0 ? 1 : -1 }
+        // shared tactile drag: the object leans into the direction it is pulled (gentle, capped), like a real toy
+        if !CalmMotion.enabled { o.zRotation += (max(-0.28, min(0.28, -d.dx * 0.012)) - o.zRotation) * 0.35 }
     }
 
     func touchEnded(_ touch: UITouch, at p: CGPoint) {
         guard let o = objects.first(where: { $0.holder === touch }) else { return }
         o.holder = nil
-        o.run(.scale(to: 1, duration: 0.12))
+        o.removeAction(forKey: "grab")
+        // shared tactile let-go: a soft landing squash; creatures straighten up (toys keep their physics spin)
+        o.run(CalmMotion.enabled ? .scale(to: 1, duration: 0.12)
+              : .sequence([.scaleX(to: 1.12, y: 0.9, duration: 0.07), .scaleX(to: 0.97, y: 1.04, duration: 0.07), .scale(to: 1, duration: 0.08)]))
+        switch o.behaviour {
+        case .creature, .eater, .swimmer: o.run(.rotate(toAngle: 0, duration: 0.15, shortestUnitArc: true))   // animals stand upright again
+        default: break                                                    // toys/food keep their physics spin; decorations keep their pose
+        }
         o.zPosition = 10
         let wasTap = PlayRules.isTap(moves: o.moved, heldFor: t - o.holdStart)
         if wasTap { tap(o); return }
