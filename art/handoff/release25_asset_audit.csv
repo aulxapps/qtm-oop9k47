@@ -1,0 +1,26 @@
+game,title,world,kind,flagship,manifest_pictures,bundled,approved,candidate_awaiting_approval,manifest_missing,cover_bundled,procedural_visuals,flagship_specified,flagship_bundled,flagship_in_review,flagship_not_delivered,code_refs_not_bundled,voice_route_lines_unrecorded,voice_words_unrecorded,voice_shapes_unrecorded,fx_synth_fallback
+alphabetVillage,Magical Alphabet Village,learn,premium,yes,102,102,6,96,,yes,,38,0,0,38,,,39,0,eggTap
+phonicsExpress,Phonics Express,learn,premium,,5,5,0,5,,yes,,0,0,0,0,,,0,0,
+counting,Counting Fun,learn,original,yes,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",19,0,0,19,,,0,0,
+colorsShapes,Colours & Shapes,learn,original,,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",0,0,0,0,,,0,0,
+colorSort,Colour Sort,learn,original,,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",0,0,0,0,,,0,0,
+shapeCatcher,Shape Catcher,learn,original,,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",0,0,0,0,,route.shapeCatcher.reaction.0 route.shapeCatcher.reaction.1 route.shapeCatcher.reaction.2,0,0,
+animalSafari,Animal Safari,learn,original,,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",0,0,0,0,,,0,0,
+bodyParts,My Body,learn,original,,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",0,0,0,0,,,0,0,
+feelings,Feelings Faces,learn,original,,0,0,0,0,,no,"yes (generated palette/characters, no picture files)",0,0,0,0,,,0,0,
+patternRailway,Pattern Railway,learn,premium,,8,8,4,4,,yes,,0,0,0,0,,,0,0,
+littleSupermarket,Little Supermarket,learn,premium,,16,16,1,15,,yes,,0,0,0,0,,,4,0,
+weatherScientist,Little Weather Scientist,learn,premium,,10,10,0,10,,yes,,0,0,0,0,,,2,0,
+oceanLab,Ocean Discovery Laboratory,learn,premium,,14,14,0,14,,yes,,0,0,0,0,,,5,0,
+aroundTheWorld,Around the World,learn,premium,,22,22,1,21,,yes,,0,0,0,0,,,2,0,
+roadSafetyTown,Little Road Safety Town,learn,premium,,21,21,0,21,,yes,,0,0,0,0,,,0,0,
+ultimatePoopMachine,Ultimate Poop Machine,fun,premium,yes,15,15,1,14,,yes,,52,0,52,0,upm_bg upm_crank upm_flush_handle upm_hopper_lid upm_machine_body upm_toilet,,3,0,
+carWash,Ultimate Car Wash,fun,premium,yes,20,20,8,12,,yes,,16,0,0,16,carwash_drop,,1,0,polishSqueak
+dinoNursery,Dinosaur Nursery,fun,premium,yes,10,10,0,10,,yes,,75,4,0,71,dino_egg_dotty dino_egg_spotty dino_egg_stripy,,0,0,eggTap munch
+iceCreamFactory,Ice Cream Factory,fun,premium,,16,16,0,16,,yes,,0,0,0,0,,,1,0,
+surpriseEggKingdom,Surprise Egg Kingdom,fun,premium,,13,13,0,13,,yes,,0,0,0,0,,,1,0,
+animalSpa,Animal Spa,fun,premium,,13,13,0,13,,yes,,0,0,0,0,,,3,0,
+kineticSand,Kinetic Sand Playground,fun,premium,,15,15,0,15,,yes,,0,0,0,0,,,0,0,
+paintStudio,Magical Paint Studio,fun,premium,,14,14,0,14,,yes,,0,0,0,0,,,0,0,
+musicalWaterPark,Musical Water Park,fun,premium,,12,12,0,12,,yes,,0,0,0,0,,,1,0,
+littleBakery,Little Bakery,fun,premium,,20,20,0,20,,yes,,0,0,0,0,,,3,0,
