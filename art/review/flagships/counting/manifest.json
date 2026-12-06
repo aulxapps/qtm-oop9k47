@@ -1,0 +1,12 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac",
+ "files": [
+  {
+   "file": "count_bg.jpg",
+   "sha256": "3dc77c90034317ae43a01fdf1d7e7b3ca268ceecc2e8f46a894baedee5c0fab3",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countBg/make_count_bg.py (height-curve hills, signed-distance clouds/sun/flowers, analytic anti-aliasing; numpy/scipy/Pillow, fixed seed, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "e2e39c348bea5aed5eb4d58d116eaa6c5fe96a5ba0400ee96d4fcb3cd06637bf"
+  }
+ ]
+}
