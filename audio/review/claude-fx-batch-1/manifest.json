@@ -1,0 +1,76 @@
+{
+ "batch": "claude-fx-batch-1",
+ "status": "candidate sound effects for owner review: not bundled, not integrated, not approved",
+ "provenance": {
+  "method": "Fully synthesised from maths in make_fx.py (sine/noise oscillators, envelopes, one-pole and biquad filters, fixed seed 20261207). Deterministic: rerunning reproduces identical bytes.",
+  "third_party_audio": "none (no samples, recordings, sound libraries or voices)",
+  "services": "none (offline, no network, no paid credits, no AI audio model)",
+  "tools": "Python 3 + numpy; ffmpeg only for measurement and previews",
+  "author": "Claude (Anthropic), for the OOPSY owner",
+  "date": "2026-12-07",
+  "licence": "Original work made for this project; owner may use it in the app."
+ },
+ "level_note": "Peak -8 dBFS, mono 44.1 kHz 16-bit, matching what scripts/ingest_effects.py would produce; ingest would still trim and re-measure.",
+ "generator_sha256": "0bb0623f3fae1f06dab9e31b2e961cb952b428b596d60244573fbe2e0ace5e3a",
+ "previews": {
+  "listen": "preview_all_three.wav (egg tap, munch, polish squeak, 0.6 s apart)",
+  "sha256_preview": "1fca6fb9c954e7798520930c5ab1e0c74f9d6d4a8f8945f8ddda71db9dc80bc3",
+  "visual": "preview_spectrograms.png (waveform + spectrogram of each)"
+ },
+ "files": [
+  {
+   "file": "oopsy_fx_egg_tap.wav",
+   "sha256": "d5194d1235c1b13e57f8a9aa257a378a22f31bb3a2293543e20d7398c82fa39e",
+   "duration_seconds": 0.16,
+   "sample_rate": 44100,
+   "channels": 1,
+   "bits": 16,
+   "format": "PCM WAV",
+   "peak_dbfs": -8.0,
+   "rms_dbfs": -26.68,
+   "flat_factor": 0.0,
+   "clipping_samples": 0,
+   "starts_and_ends_at_zero": true,
+   "spec_prompt": "A tiny eggshell tap-crack, very soft and short, single crack",
+   "spec_target_seconds": "0.3",
+   "used_for": "each egg tap before hatching (Dinosaur Nursery eggs; Alphabet Village E-room egg)",
+   "approval": "pending (review only; not bundled; existing synthesised fallback stays)"
+  },
+  {
+   "file": "oopsy_fx_munch.wav",
+   "sha256": "7159f66e80f9de0d3bdec77315661a14cb44d3a4f0da850ae080329374329209",
+   "duration_seconds": 0.95,
+   "sample_rate": 44100,
+   "channels": 1,
+   "bits": 16,
+   "format": "PCM WAV",
+   "peak_dbfs": -8.0,
+   "rms_dbfs": -23.07,
+   "flat_factor": 0.0,
+   "clipping_samples": 0,
+   "starts_and_ends_at_zero": true,
+   "spec_prompt": "A baby dinosaur happily munching leaves, 1 s, cute",
+   "spec_target_seconds": "<=1",
+   "used_for": "Dinosaur Nursery: a baby eats",
+   "approval": "pending (review only; not bundled; existing synthesised fallback stays)"
+  },
+  {
+   "file": "oopsy_fx_polish_squeak.wav",
+   "sha256": "d4cd8cc02656732c2b27ca47a857d43456869f484655285ed9b839050a38e280",
+   "duration_seconds": 0.62,
+   "sample_rate": 44100,
+   "channels": 1,
+   "bits": 16,
+   "format": "PCM WAV",
+   "peak_dbfs": -8.0,
+   "rms_dbfs": -21.39,
+   "flat_factor": 0.0,
+   "clipping_samples": 0,
+   "starts_and_ends_at_zero": true,
+   "spec_prompt": "Shiny polish squeak-squeak on a toy car, cute, short",
+   "spec_target_seconds": "<=1",
+   "used_for": "Car Wash: polishing",
+   "approval": "pending (review only; not bundled; existing synthesised fallback stays)"
+  }
+ ]
+}
