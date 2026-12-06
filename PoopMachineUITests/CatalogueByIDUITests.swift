@@ -52,11 +52,49 @@ final class CatalogueByIDUITests: XCTestCase {
                 .press(forDuration: 0.1, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.65, dy: 0.6)))
             XCTAssertEqual(app.state, .runningForeground, "\(g.id): crashed on touch")
             snap(app, "game-\(g.id)")
+            // rotate / resize mid-play, touch again, come back upright
+            XCUIDevice.shared.orientation = .landscapeLeft; sleep(1)
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.45, dy: 0.5)).tap()
+            XCTAssertEqual(app.state, .runningForeground, "\(g.id): crashed after rotating")
+            snap(app, "game-\(g.id)-landscape")
+            XCUIDevice.shared.orientation = .portrait; sleep(1)
+            XCTAssertTrue(back.waitForExistence(timeout: 5), "\(g.id): exit control lost after rotation")
             back.press(forDuration: 1.2)
             // own library: its free anchor game is there, the other world's is not
             let own = g.world == "learn" ? "game.abc" : "game.bubblePop", other = g.world == "learn" ? "game.bubblePop" : "game.abc"
             XCTAssertTrue(find(app, own, swipes: 4), "\(g.id): did not return to the \(g.world) library")
             XCTAssertFalse(el(app, other).exists, "\(g.id): returned to the wrong library")
+            // reopen from its own library tile (second entry exercises the audio/lifecycle reset)
+            if find(app, "game.\(g.id)", swipes: 10) {
+                el(app, "game.\(g.id)").tap()
+                XCTAssertTrue(back.waitForExistence(timeout: 10), "\(g.id): did not reopen from its tile")
+                XCTAssertEqual(app.state, .runningForeground, "\(g.id): crashed on reopen")
+                back.press(forDuration: 1.2)
+            } else {
+                XCTFail("\(g.id): tile not found in its library to reopen")
+            }
+            app.terminate()
+        }
+    }
+
+    /// One long session: open and exit many games back-to-back from the library without relaunching, the way a
+    /// child would. Catches leaks of scenes, audio or timers that only show up after many visits.
+    func testManyVisitsInOneSessionStayStable() {
+        let games = (Self.legacy + Self.builtPremium)
+        for world in ["learn", "fun"] {
+            let app = launch(["-devGames", "YES", "-startScreen", world])
+            let back = el(app, "back")
+            var visits = 0
+            for g in games where g.world == world {
+                guard find(app, "game.\(g.id)", swipes: 10) else { XCTFail("\(g.id): tile missing"); continue }
+                el(app, "game.\(g.id)").tap()
+                guard back.waitForExistence(timeout: 10) else { XCTFail("\(g.id): did not open"); continue }
+                app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6)).tap()
+                back.press(forDuration: 1.2)
+                visits += 1
+                XCTAssertEqual(app.state, .runningForeground, "crashed after \(visits) visits (last: \(g.id))")
+            }
+            snap(app, "after-\(visits)-visits-\(world)")
             app.terminate()
         }
     }
@@ -105,8 +143,9 @@ final class CatalogueByIDUITests: XCTestCase {
             snap(app, "roadmap-\(world)")
             app.terminate()
         }
-        // a planned id is not a route: asking for it lands on the homepage
-        let app = launch(["-devGames", "YES", "-startScreen", "game:\(Self.planned[0].id)"])
+        // a planned id is not a route: asking for it lands on the homepage (nothing to check while nothing is planned)
+        guard let firstPlanned = Self.planned.first else { return }
+        let app = launch(["-devGames", "YES", "-startScreen", "game:\(firstPlanned.id)"])
         XCTAssertTrue(el(app, "home").waitForExistence(timeout: 10))
         XCTAssertFalse(el(app, "back").exists)
     }

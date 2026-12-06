@@ -80,16 +80,16 @@ Every card also has the "juice" layer: in-key notes wherever a finger lands, par
 comic words spoken in a silly voice, 3-finger "Whoa!", party mode for fast tapping, background music,
 and floating balloon buddies.
 
-## Pricing (one-time purchase, no subscription)
+## Pricing: OOPSY Premium (subscriptions, owner-approved 6 Dec 2026)
 
-| Product (App Store Connect → In-App Purchases, type **Non-Consumable**) | Product ID | Price |
-|---|---|---|
-| `7-day Trial` (reference name must follow Apple's "XX-day Trial" convention) | `<bundle id>.trial7` | Free (A$0) |
-| `Unlock All Games` | `<bundle id>.fullunlock` | A$11.99 |
-
-- Free forever: Bubble Pop, ABC, Flush the Toilet (plus an occasional "More games!" card).
-- The trial and the unlock are bought only in Parent Settings, behind the parental gate.
-- Code: `PoopMachine/Support/Store.swift` (StoreKit 2).
+- A$38.99 every 3 months (default, Best Value, 3-day free trial for eligible new subscribers) and A$6.99 weekly (no trial).
+  No game is free; there is no free demo. Product IDs are created by the owner in App Store Connect and pasted into
+  `PoopMachine/Wonderverse/Premium/SubscriptionConfig.swift` (see `docs/SUBSCRIPTIONS.md`); until then the paywall says
+  plans are unavailable.
+- Families who bought the earlier one-time unlock (`com.deepaul.poopmachine.fullunlock`) keep every game; the old
+  free 7-day trial product (`.trial7`) is honoured only until it ends. Neither is sold any more.
+- Plans are bought only from the paywall behind the grown-ups gate. Code: `PoopMachine/Support/Store.swift`,
+  `PoopMachine/Wonderverse/Premium/` (StoreKit 2).
 
 ## Extending
 

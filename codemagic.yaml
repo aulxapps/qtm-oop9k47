@@ -25,10 +25,11 @@ workflows:
       - name: Portable preflight
         script: |
           set -e
-          python3 -m pip install --quiet pillow pyyaml
+          python3 -m pip install --quiet pillow pyyaml tree-sitter tree-sitter-language-pack
           python3 scripts/rc_preflight.py
           python3 scripts/check_premium_gate.py
           python3 scripts/check_release_workflow.py
+          python3 scripts/check_swift_pitfalls.py
           python3 scripts/test_pick_simulators.py
           python3 scripts/test_release_pipeline.py
       - name: Generate project and pick simulators

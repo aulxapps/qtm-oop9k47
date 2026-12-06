@@ -1,3 +1,8 @@
+> **Superseded (6 Dec 2026):** native builds now run on Codemagic (`codemagic.yaml`): build-only
+> `oopsy-native-verification`, then the fail-closed `oopsy-internal-testflight`. See docs/RELEASE_GATES.md and
+> docs/TESTFLIGHT_CODEMAGIC.md. The notes below are kept for history; `scripts/release_candidate_mac.sh` still works
+> on any Mac for a local check.
+
 # OOPSY native release candidate (iPhone + iPad) — status
 
 **Not built.** No macOS/Xcode host was reachable from this session and hosted CI cannot start, so nothing has been

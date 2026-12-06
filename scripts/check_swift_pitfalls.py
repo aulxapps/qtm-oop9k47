@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Portable Swift checks that catch real compile errors without Xcode (exports FAILS for check_logic.py):
+- syntax: every .swift file parses (tree-sitter Swift grammar; skipped with a note if the parser is not installed);
+- `await` inside an XCTest autoclosure (XCTUnwrap/XCTAssert*(… await …)) — "async call in an autoclosure" error;
+- SwiftUI/Foundation names that collide with newer SDK API above our iOS 17 target (`Color.mix(with:by:)` is iOS 18);
+- a test that indexes an empty static list (crash at run time).
+Usage: python3 scripts/check_swift_pitfalls.py"""
+import os, re, glob
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FAILS, NOTES = [], []
+files = {os.path.relpath(f, ROOT): open(f, encoding='utf-8').read() for f in glob.glob(os.path.join(ROOT, 'Poop*/**/*.swift'), recursive=True)}
+for f, s in files.items():
+    for i, line in enumerate(s.splitlines(), 1):
+        line = re.sub(r'//.*', '', line)
+        if re.search(r'XCT(Unwrap|Assert\w*)\([^)]*\bawait\b', line): FAILS.append(f'swift: {f}:{i}: await inside an XCTest autoclosure (assign to a local first)')
+        if re.search(r'\.mix\(with:', line) or re.search(r'func mix\(with', line): FAILS.append(f'swift: {f}:{i}: Color.mix(with:) is iOS 18 SwiftUI API; use blend(with:by:)')
+        if re.search(r'Self\.planned\[0\]', line): FAILS.append(f'swift: {f}:{i}: indexes a list that may be empty')
+try:
+    import tree_sitter_language_pack as T
+    parser = T.get_parser('swift'); bad = 0
+    for f, s in files.items():
+        tree = parser.parse(s.encode()); st = [tree.root_node]
+        while st:
+            n = st.pop()
+            if n.type == 'ERROR' or n.is_missing:
+                FAILS.append(f'swift: {f}:{n.start_point[0] + 1}: syntax error near {s.encode()[n.start_byte:n.end_byte][:40]!r}'); bad += 1; break
+            st.extend(n.children)
+    NOTES.append(f'{len(files)} files parsed, {bad} with syntax errors')
+except ImportError:
+    NOTES.append('syntax parse skipped (pip install tree-sitter tree-sitter-language-pack)')
+if __name__ == '__main__':
+    for x in FAILS: print('FAIL', x)
+    print('Swift pitfalls:', len(FAILS), 'fails;', '; '.join(NOTES))

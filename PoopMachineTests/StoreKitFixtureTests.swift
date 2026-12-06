@@ -52,7 +52,8 @@ final class StoreKitFixtureTests: XCTestCase {
     }
 
     func testRefundLocks() async throws {
-        let tx = try XCTUnwrap(try await buy(w))
+        let bought = try await buy(w)                       // await cannot run inside XCTUnwrap's autoclosure
+        let tx = try XCTUnwrap(bought)
         let paid = await access(); XCTAssertTrue(paid.canPlay)
         try session.refundTransaction(identifier: UInt(tx.id))
         let after = await access(); XCTAssertEqual(after, .locked)
@@ -60,7 +61,8 @@ final class StoreKitFixtureTests: XCTestCase {
 
     func testAskToBuyIsPendingAndUnlocksNothing() async throws {
         session.askToBuyEnabled = true
-        let p = try XCTUnwrap(try await Product.products(for: [w]).first)
+        let found = try await Product.products(for: [w])
+        let p = try XCTUnwrap(found.first)
         let result = try await p.purchase()
         guard case .pending = result else { return XCTFail("expected pending, got \(result)") }
         let a = await access(); XCTAssertEqual(a, .locked)

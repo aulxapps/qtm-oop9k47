@@ -32,7 +32,7 @@ struct WonderBackdrop: View {
 
     private var sky: [Color] {
         switch tint % 3 {
-        case 0: return [Wonder.turquoise, Wonder.deepTeal.mix(with: Wonder.lilac, by: 0.4), Wonder.lilac]
+        case 0: return [Wonder.turquoise, Wonder.deepTeal.blend(with: Wonder.lilac, by: 0.4), Wonder.lilac]
         case 1: return [Wonder.violet, Wonder.lilac.opacity(0.95), Wonder.turquoise]
         default: return [Wonder.deepTeal, Wonder.candyBlue, Wonder.lilac]
         }

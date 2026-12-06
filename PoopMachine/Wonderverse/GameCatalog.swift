@@ -72,7 +72,7 @@ enum GameCatalog {
     }
 
     /// Original game → the premium experience that will replace it once approved and complete.
-    /// The three free games (Bubble Pop, ABC, Flush) are deliberately not replaced (pricing unchanged).
+    /// Bubble Pop, ABC and Flush are deliberately not replaced (they were the free trio before OOPSY Premium; no game is free now).
     static let replacedBy: [String: String] = [
         "traceLetters": "writingGarden", "counting": "numberIsland", "colorSort": "colourLab",
         "colorsShapes": "shapeFactory",

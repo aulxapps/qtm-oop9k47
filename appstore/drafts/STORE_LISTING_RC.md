@@ -1,5 +1,7 @@
 # OOPSY App Store listing — release candidate DRAFT (not submitted)
 
+> **SUPERSEDED (6 Dec 2026):** the current name (Oopsy: Kids Learning Games), subtitle, description and keywords were saved in App Store Connect by the owner/ChatGPT. This draft predates OOPSY Premium: its free-games and one-time-purchase lines are out of date. App Store Connect is the source of truth; `appstore/metadata.json` is stale too, so do not run the GitHub `appstore-metadata` workflow.
+
 Source: `appstore/drafts/store_listing_rc.json` (limits checked by `scripts/check_store_drafts.py`). The live upload source `appstore/metadata.json` and the existing 26-game screenshots are unchanged.
 
 - **App name:** OOPSY — Oops! I’m Learning! (27/30) · **Age rating:** 4+ · **Kids Category band:** 5 and Under · **Categories:** Education; Games (Family, Educational)

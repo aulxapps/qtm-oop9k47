@@ -53,3 +53,9 @@ Native verification is enforced by the record itself (bound to the exact tree), 
 Codemagic-managed identity: the existing Apple Distribution certificate imported once (or generated once only if none
 exists), App Store profile for `com.deepaul.poopmachine`, integration "Oopsy". No keys, passwords or per-build
 certificates in the repo.
+
+## Store listing source of truth
+App Store Connect holds the current listing (name **Oopsy: Kids Learning Games**, subtitle **Little Games, Big
+Discoveries**, description and keywords saved by the owner/ChatGPT). `appstore/metadata.json` and
+`appstore/drafts/store_listing_rc.json` predate OOPSY Premium (they still mention free games and the one-time unlock):
+do not run the GitHub `appstore-metadata` workflow, which would overwrite App Store Connect with that stale copy.

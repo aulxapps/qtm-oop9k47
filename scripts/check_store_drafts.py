@@ -34,6 +34,7 @@ for k in ('iphone', 'ipad'):
         if Image.open(f).size != want: fail(f'{os.path.basename(f)} size')
 if open(R('scripts/compose_store_mockups.py')).read().count('DRAFT MOCKUP') < 2: fail('mockups no longer labelled')
 md = ['# OOPSY App Store listing — release candidate DRAFT (not submitted)', '',
+      '> **SUPERSEDED (6 Dec 2026):** the current name (Oopsy: Kids Learning Games), subtitle, description and keywords were saved in App Store Connect by the owner/ChatGPT. This draft predates OOPSY Premium: its free-games and one-time-purchase lines are out of date. App Store Connect is the source of truth; `appstore/metadata.json` is stale too, so do not run the GitHub `appstore-metadata` workflow.', '',
       'Source: `appstore/drafts/store_listing_rc.json` (limits checked by `scripts/check_store_drafts.py`). The live upload source `appstore/metadata.json` and the existing 26-game screenshots are unchanged.', '',
       f'- **App name:** {d["app_name"]} ({len(d["app_name"])}/30) · **Age rating:** {d["age_rating"]} · **Kids Category band:** {d["kids_category_age_band"]} · **Categories:** {d["primary_category"]}; {d["secondary_category"]}', '',
       '| Variant | Field | Length |', '|---|---|---|'] + rows

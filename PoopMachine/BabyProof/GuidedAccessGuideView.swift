@@ -55,7 +55,7 @@ struct GuidedAccessGuideView: View {
                 if onDone != nil {
                     HStack(alignment: .top, spacing: 12) {
                         Image(systemName: "gift.fill").font(.title2).foregroundStyle(Color.pink)
-                        Text("Try all 26 games free for 7 days: press and hold the 🔒 in the top corner for 3 seconds, solve the sum, then tap **Start 7-day free trial**. No subscription; unlock forever later with one payment if you love it.")
+                        Text("Every game needs OOPSY Premium. A grown-up can see the plans by holding the lock for 3 seconds and solving the sum. The 3-month plan includes a free trial when the App Store offers one to your Apple ID.")
                             .font(.subheadline)
                     }
                     .padding(14)

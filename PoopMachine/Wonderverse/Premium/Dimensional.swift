@@ -11,12 +11,13 @@ enum Enamel {
     static let gold = [Color(red: 1.00, green: 0.93, blue: 0.55), Color(red: 0.96, green: 0.68, blue: 0.16)]
     static let sky = [Color(red: 0.62, green: 0.86, blue: 1.00), Color(red: 0.32, green: 0.62, blue: 0.98)]
     static let coral = [Color(red: 1.00, green: 0.74, blue: 0.64), Color(red: 0.98, green: 0.47, blue: 0.42)]
-    static func darker(_ c: [Color]) -> Color { (c.last ?? .gray).opacity(1).mix(with: .black, by: 0.28) }
+    static func darker(_ c: [Color]) -> Color { (c.last ?? .gray).opacity(1).blend(with: .black, by: 0.28) }
 }
 
 extension Color {
-    /// Simple sRGB mix (iOS 17-safe; avoids newer APIs).
-    func mix(with other: Color, by f: CGFloat) -> Color {
+    /// Simple sRGB blend. Named `blend`, not `mix`: SwiftUI has `Color.mix(with:by:in:)` from iOS 18 only, which would be
+    /// ambiguous or unavailable at our iOS 17 deployment target.
+    func blend(with other: Color, by f: CGFloat) -> Color {
         let a = UIColor(self), b = UIColor(other)
         var r1: CGFloat = 0, g1: CGFloat = 0, b1: CGFloat = 0, a1: CGFloat = 0, r2: CGFloat = 0, g2: CGFloat = 0, b2: CGFloat = 0, a2: CGFloat = 0
         a.getRed(&r1, green: &g1, blue: &b1, alpha: &a1); b.getRed(&r2, green: &g2, blue: &b2, alpha: &a2)

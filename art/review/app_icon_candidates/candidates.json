@@ -1,0 +1,29 @@
+{
+ "status": "candidates for the owner to choose; the gate needs the owner-approved file",
+ "items": {
+  "A_peek_rainbow": {
+   "file": "art/review/app_icon_candidates/icon_candidate_A_peek_rainbow.png",
+   "sha256": "17e951ab9d155da1b2b1305f534f912d02a7118e291c598db292f8a00d75dbef",
+   "size": "1024x1024",
+   "alpha": false,
+   "made_from": "art/review/oopsy/source (candidate Oopsy cutouts) + approved palette",
+   "status": "CANDIDATE \u2014 not approved, not installed"
+  },
+  "B_wave_mint": {
+   "file": "art/review/app_icon_candidates/icon_candidate_B_wave_mint.png",
+   "sha256": "392ea4b969582e85a896938f57b933635162b99ba58e65404cbc461ecf8eceb2",
+   "size": "1024x1024",
+   "alpha": false,
+   "made_from": "art/review/oopsy/source (candidate Oopsy cutouts) + approved palette",
+   "status": "CANDIDATE \u2014 not approved, not installed"
+  },
+  "C_face_lilac": {
+   "file": "art/review/app_icon_candidates/icon_candidate_C_face_lilac.png",
+   "sha256": "f13e4e074d867645f4b0c91a872d4dcdbcf4354d0ee167e9628fd355b00fa645",
+   "size": "1024x1024",
+   "alpha": false,
+   "made_from": "art/review/oopsy/source (candidate Oopsy cutouts) + approved palette",
+   "status": "CANDIDATE \u2014 not approved, not installed"
+  }
+ }
+}

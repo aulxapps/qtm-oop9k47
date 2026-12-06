@@ -8,8 +8,8 @@ Prabhdeep. Nothing goes to public TestFlight or the App Store, and no step may i
 - [ ] `check_assets.py`: every game in `art/manifest.json` complete; no `inDevelopment` premium game still listed
       for children (remaining work stays behind `-devGames YES`).
 - [ ] The original 26 games are still present unless an approved replacement exists (`GameCatalog.replacedBy`).
-      Bubble Pop, ABC and Flush stay free.
-- [ ] Pricing is unchanged: A$11.99 one-time, 7-day trial. The parental gate guards every purchase or settings path.
+      (No game is free any more: OOPSY Premium, docs/SUBSCRIPTIONS.md.)
+- [ ] Pricing is OOPSY Premium (A$38.99 / 3 months with an eligible 3-day trial, A$6.99 weekly); the parental gate guards every purchase or settings path. The release order and stop conditions are in docs/RELEASE_GATES.md (Codemagic), which supersedes the GitHub-hosted options below.
 - [ ] Zero cost is verified **before** any hosted job. Either:
   - (a) a Mac with Xcode 27.1+ is available locally, at no cost; or
   - (b) the owner confirms on github.com → Settings → Billing that this month's remaining Actions minutes cover
