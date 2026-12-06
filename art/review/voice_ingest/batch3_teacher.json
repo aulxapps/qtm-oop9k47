@@ -1,0 +1,380 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-3/teacher",
+ "installed": 41,
+ "rejected": 0,
+ "unknown": [
+  "oopsy_vo_teach_word_bunny.mp3",
+  "oopsy_vo_teach_word_kiwi.mp3"
+ ],
+ "items": [
+  {
+   "file": "oopsy_vo_retry_generic_0.mp3",
+   "key": "retry.generic.0",
+   "text": "Let's try another one!",
+   "duration": 1.31,
+   "mean_db": -23.7,
+   "peak_db": -8.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_retry_generic_1.mp3",
+   "key": "retry.generic.1",
+   "text": "Almost! Have another go!",
+   "duration": 2.12,
+   "mean_db": -25.8,
+   "peak_db": -9.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_retry_generic_2.mp3",
+   "key": "retry.generic.2",
+   "text": "Oops! Let's look again!",
+   "duration": 1.96,
+   "mean_db": -27.1,
+   "peak_db": -9.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_aeroplane.mp3",
+   "key": "teach.word.aeroplane",
+   "text": "Aeroplane",
+   "duration": 1.15,
+   "mean_db": -28.2,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_ant.mp3",
+   "key": "teach.word.ant",
+   "text": "Ant",
+   "duration": 0.76,
+   "mean_db": -28.7,
+   "peak_db": -8.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_ball.mp3",
+   "key": "teach.word.ball",
+   "text": "Ball",
+   "duration": 0.76,
+   "mean_db": -22.6,
+   "peak_db": -8.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bird.mp3",
+   "key": "teach.word.bird",
+   "text": "Bird",
+   "duration": 0.99,
+   "mean_db": -30.4,
+   "peak_db": -15.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_blueberry.mp3",
+   "key": "teach.word.blueberry",
+   "text": "Blueberry",
+   "duration": 0.91,
+   "mean_db": -24.8,
+   "peak_db": -9.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_book.mp3",
+   "key": "teach.word.book",
+   "text": "Book",
+   "duration": 0.84,
+   "mean_db": -31.3,
+   "peak_db": -13.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bread.mp3",
+   "key": "teach.word.bread",
+   "text": "Bread",
+   "duration": 0.76,
+   "mean_db": -26.4,
+   "peak_db": -10.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bus.mp3",
+   "key": "teach.word.bus",
+   "text": "Bus",
+   "duration": 0.99,
+   "mean_db": -30.5,
+   "peak_db": -10.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_car.mp3",
+   "key": "teach.word.car",
+   "text": "Car",
+   "duration": 0.76,
+   "mean_db": -22.9,
+   "peak_db": -6.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_carrot.mp3",
+   "key": "teach.word.carrot",
+   "text": "Carrot",
+   "duration": 0.91,
+   "mean_db": -28.9,
+   "peak_db": -10.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cat.mp3",
+   "key": "teach.word.cat",
+   "text": "Cat",
+   "duration": 0.68,
+   "mean_db": -27.1,
+   "peak_db": -7.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cherry.mp3",
+   "key": "teach.word.cherry",
+   "text": "Cherry",
+   "duration": 0.76,
+   "mean_db": -25.5,
+   "peak_db": -9.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cow.mp3",
+   "key": "teach.word.cow",
+   "text": "Cow",
+   "duration": 0.84,
+   "mean_db": -24.0,
+   "peak_db": -6.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_dinosaur.mp3",
+   "key": "teach.word.dinosaur",
+   "text": "Dinosaur",
+   "duration": 1.15,
+   "mean_db": -24.8,
+   "peak_db": -8.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_dog.mp3",
+   "key": "teach.word.dog",
+   "text": "Dog",
+   "duration": 0.91,
+   "mean_db": -29.9,
+   "peak_db": -14.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_duck.mp3",
+   "key": "teach.word.duck",
+   "text": "Duck",
+   "duration": 0.91,
+   "mean_db": -30.7,
+   "peak_db": -11.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_egg.mp3",
+   "key": "teach.word.egg",
+   "text": "Egg",
+   "duration": 0.91,
+   "mean_db": -29.7,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_elephant.mp3",
+   "key": "teach.word.elephant",
+   "text": "Elephant",
+   "duration": 0.99,
+   "mean_db": -26.2,
+   "peak_db": -7.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_fish.mp3",
+   "key": "teach.word.fish",
+   "text": "Fish",
+   "duration": 0.76,
+   "mean_db": -27.1,
+   "peak_db": -7.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_flower.mp3",
+   "key": "teach.word.flower",
+   "text": "Flower",
+   "duration": 0.91,
+   "mean_db": -27.8,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_giraffe.mp3",
+   "key": "teach.word.giraffe",
+   "text": "Giraffe",
+   "duration": 0.99,
+   "mean_db": -27.5,
+   "peak_db": -13.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_horse.mp3",
+   "key": "teach.word.horse",
+   "text": "Horse",
+   "duration": 0.91,
+   "mean_db": -25.3,
+   "peak_db": -8.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_kangaroo.mp3",
+   "key": "teach.word.kangaroo",
+   "text": "Kangaroo",
+   "duration": 0.99,
+   "mean_db": -22.7,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_koala.mp3",
+   "key": "teach.word.koala",
+   "text": "Koala",
+   "duration": 1.07,
+   "mean_db": -25.2,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_lemon.mp3",
+   "key": "teach.word.lemon",
+   "text": "Lemon",
+   "duration": 0.84,
+   "mean_db": -26.5,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_lion.mp3",
+   "key": "teach.word.lion",
+   "text": "Lion",
+   "duration": 0.84,
+   "mean_db": -23.0,
+   "peak_db": -7.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_milk.mp3",
+   "key": "teach.word.milk",
+   "text": "Milk",
+   "duration": 0.76,
+   "mean_db": -23.2,
+   "peak_db": -6.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_monkey.mp3",
+   "key": "teach.word.monkey",
+   "text": "Monkey",
+   "duration": 0.84,
+   "mean_db": -22.8,
+   "peak_db": -6.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_panda.mp3",
+   "key": "teach.word.panda",
+   "text": "Panda",
+   "duration": 0.84,
+   "mean_db": -24.6,
+   "peak_db": -9.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_penguin.mp3",
+   "key": "teach.word.penguin",
+   "text": "Penguin",
+   "duration": 0.99,
+   "mean_db": -25.7,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_pig.mp3",
+   "key": "teach.word.pig",
+   "text": "Pig",
+   "duration": 0.68,
+   "mean_db": -30.3,
+   "peak_db": -12.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_rabbit.mp3",
+   "key": "teach.word.rabbit",
+   "text": "Rabbit",
+   "duration": 0.99,
+   "mean_db": -29.4,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sheep.mp3",
+   "key": "teach.word.sheep",
+   "text": "Sheep",
+   "duration": 0.76,
+   "mean_db": -27.1,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_teddy.mp3",
+   "key": "teach.word.teddy",
+   "text": "Teddy",
+   "duration": 0.76,
+   "mean_db": -29.5,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_tiger.mp3",
+   "key": "teach.word.tiger",
+   "text": "Tiger",
+   "duration": 0.84,
+   "mean_db": -24.9,
+   "peak_db": -7.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_train.mp3",
+   "key": "teach.word.train",
+   "text": "Train",
+   "duration": 0.99,
+   "mean_db": -29.3,
+   "peak_db": -12.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_tree.mp3",
+   "key": "teach.word.tree",
+   "text": "Tree",
+   "duration": 0.91,
+   "mean_db": -30.6,
+   "peak_db": -14.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_turtle.mp3",
+   "key": "teach.word.turtle",
+   "text": "Turtle",
+   "duration": 0.84,
+   "mean_db": -25.4,
+   "peak_db": -8.5,
+   "problems": []
+  }
+ ]
+}

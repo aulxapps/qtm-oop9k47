@@ -92,6 +92,7 @@ oopsy_vo_teach_word_bird	Bird.
 oopsy_vo_teach_word_blanket	Blanket.
 oopsy_vo_teach_word_blueberry	Blueberry.
 oopsy_vo_teach_word_boat	Boat.
+oopsy_vo_teach_word_book	Book.
 oopsy_vo_teach_word_bottle	Bottle.
 oopsy_vo_teach_word_bread	Bread.
 oopsy_vo_teach_word_brick	Brick.
@@ -118,6 +119,7 @@ oopsy_vo_teach_word_cow	Cow.
 oopsy_vo_teach_word_crab	Crab.
 oopsy_vo_teach_word_crown	Crown.
 oopsy_vo_teach_word_cup	Cup.
+oopsy_vo_teach_word_dinosaur	Dinosaur.
 oopsy_vo_teach_word_dog	Dog.
 oopsy_vo_teach_word_dolphin	Dolphin.
 oopsy_vo_teach_word_door	Door.
@@ -225,6 +227,7 @@ oopsy_vo_teach_word_tomato	Tomato.
 oopsy_vo_teach_word_toothbrush	Toothbrush.
 oopsy_vo_teach_word_towel	Towel.
 oopsy_vo_teach_word_train	Train.
+oopsy_vo_teach_word_tree	Tree.
 oopsy_vo_teach_word_trumpet	Trumpet.
 oopsy_vo_teach_word_turtle	Turtle.
 oopsy_vo_teach_word_umbrella	Umbrella.
