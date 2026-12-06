@@ -1,5 +1,5 @@
 {
-  "_doc": "Owner-controlled release gates for INTERNAL TestFlight. scripts/release_gate.py refuses to let the Codemagic TestFlight workflow sign, archive or upload unless every gate with required=true is 'done' with evidence, the approved icon is installed, and the exact commit passed the build-only native verification. Only the owner (or someone acting on the owner's written approval) flips a gate to done.",
+  "_doc": "Owner-controlled release gates for INTERNAL TestFlight. scripts/release_gate.py refuses to let the Codemagic TestFlight workflow sign, archive or upload unless every gate with required=true is 'done' with evidence, the approved icon is installed, and the exact commit passed the build-only native verification. Only the owner (or someone acting on the owner's written approval) flips a gate to done. Native verification is enforced by release/verification.json itself (bound to the exact tree), not by a gate entry: a gate edited after verification would change the tree.",
   "approved_icon": {
     "required": true,
     "status": "open",
@@ -9,10 +9,33 @@
   },
   "legacy_icon_sha256": "2bf3ce34b304e3ebe94a31cb3a4416c6e44f80fb4c97cf241282dcffbf70a828",
   "gates": [
-    {"id": "native_verification", "required": true, "status": "open", "evidence": null, "note": "release/verification.json from the oopsy-native-verification workflow for this exact tree"},
-    {"id": "premium_and_oopsy_art_approved", "required": true, "status": "open", "evidence": null, "note": "All 63 premium games and the Oopsy/onboarding art are candidates. No placeholder or candidate art goes to TestFlight until the owner approves it."},
-    {"id": "subscription_products", "required": true, "status": "open", "evidence": null, "note": "Both subscription product IDs created in App Store Connect and pasted into SubscriptionConfig.swift (or the owner explicitly accepts the sandbox tester unlock for this internal build)."},
-    {"id": "voices_chosen", "required": true, "status": "open", "evidence": null, "note": "Owner keeps or changes the device-speech character voice defaults (docs/VOICE_CHOICES.md)."},
-    {"id": "privacy_policy_url", "required": false, "status": "open", "evidence": null, "note": "Required before any PUBLIC release; not for internal TestFlight."}
+    {
+      "id": "premium_and_oopsy_art_approved",
+      "required": true,
+      "status": "open",
+      "evidence": null,
+      "note": "All 63 premium games and the Oopsy/onboarding art are candidates. No placeholder or candidate art goes to TestFlight until the owner approves it."
+    },
+    {
+      "id": "subscription_products",
+      "required": true,
+      "status": "open",
+      "evidence": null,
+      "note": "Both subscription product IDs created in App Store Connect and pasted into SubscriptionConfig.swift (or the owner explicitly accepts the sandbox tester unlock for this internal build)."
+    },
+    {
+      "id": "voices_chosen",
+      "required": true,
+      "status": "open",
+      "evidence": null,
+      "note": "Owner keeps or changes the device-speech character voice defaults (docs/VOICE_CHOICES.md)."
+    },
+    {
+      "id": "privacy_policy_url",
+      "required": false,
+      "status": "open",
+      "evidence": null,
+      "note": "Required before any PUBLIC release; not for internal TestFlight."
+    }
   ]
 }

@@ -31,7 +31,7 @@ else:
         diff = [f for f in git('diff', '--name-only', vc, 'HEAD').stdout.split() if f]
         if any(f != 'release/verification.json' for f in diff): stop(f'HEAD differs from the verified commit beyond the record: {diff[:8]}')
         if v.get('verified_tree') != git('rev-parse', f'{vc}^{{tree}}').stdout.strip(): stop('verification record tree does not match the verified commit')
-    for k in ['build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits', 'screenshots']:
+    for k in ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits', 'screenshots']:
         if v.get('checks', {}).get(k) != 'passed': stop(f"verification check {k} is {v.get('checks', {}).get(k)!r}")
     if not v.get('screenshot_count'): stop('no genuine screenshots captured')
 # 3 approved icon

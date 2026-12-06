@@ -30,6 +30,7 @@ workflows:
           python3 scripts/check_premium_gate.py
           python3 scripts/check_release_workflow.py
           python3 scripts/test_pick_simulators.py
+          python3 scripts/test_release_pipeline.py
       - name: Generate project and pick simulators
         script: |
           set -e
@@ -40,36 +41,8 @@ workflows:
           python3 scripts/pick_simulators.py > /tmp/oopsy_sims.env      # exits 1 if no iPhone or no iPad (mandatory)
           cat /tmp/oopsy_sims.env
           cat /tmp/oopsy_sims.env >> $CM_ENV
-      - name: Build, test, audit, capture (records every result; never signs or uploads)
-        script: |
-          set +e
-          RES=$CM_BUILD_DIR/oopsy_results.txt; : > $RES
-          OUT=$CM_BUILD_DIR/xcresults; mkdir -p $OUT
-          echo "devices=$OOPSY_IPHONE_NAME | $OOPSY_IPAD_NAME | ${OOPSY_DUO_NAME:-none}" >> $RES
-          run() { name=$1; shift; "$@"; rc=$?; [ $rc -eq 0 ] && echo "$name=passed" >> $RES || echo "$name=failed" >> $RES; }
-          run build xcodebuild build-for-testing -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -destination "id=$OOPSY_IPAD_ID" CODE_SIGNING_ALLOWED=NO
-          run unit_tests xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath $OUT/unit.xcresult CODE_SIGNING_ALLOWED=NO
-          run storekit_fixture_tests xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath $OUT/storekit.xcresult CODE_SIGNING_ALLOWED=NO
-          run ui_tests_iphone xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineUITests -resultBundlePath $OUT/ui-iphone.xcresult CODE_SIGNING_ALLOWED=NO
-          run ui_tests_ipad xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -resultBundlePath $OUT/ui-ipad.xcresult CODE_SIGNING_ALLOWED=NO
-          if [ -n "$OOPSY_DUO_ID" ]; then
-            run ui_tests_iphone_duo xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath $OUT/ui-duo.xcresult CODE_SIGNING_ALLOWED=NO
-          else
-            echo "ui_tests_iphone_duo=not_available" >> $RES
-          fi
-          # the audits are inside PremiumReleaseUITests; they count only if those tests passed on BOTH required devices
-          A=passed
-          for b in ui-iphone ui-ipad; do
-            xcrun xcresulttool get test-results tests --path $OUT/$b.xcresult > $OUT/$b-tests.json 2>/dev/null || A=failed
-          done
-          python3 scripts/audit_result.py $OUT/ui-iphone-tests.json $OUT/ui-ipad-tests.json || A=failed
-          echo "accessibility_audits=$A" >> $RES
-          mkdir -p $CM_BUILD_DIR/screenshots
-          for b in $OUT/ui-*.xcresult; do
-            xcrun xcresulttool export attachments --path "$b" --output-path "$CM_BUILD_DIR/screenshots/$(basename $b .xcresult)" || true
-          done
-          cat $RES
-          exit 0
+      - name: Build, test, audit, capture (fail-fast on compile errors; never signs or uploads)
+        script: bash scripts/codemagic_verify.sh
       - name: Verification record (fails the build unless every required check passed)
         script: |
           python3 scripts/write_verification_record.py $CM_BUILD_DIR/oopsy_results.txt $CM_BUILD_DIR/screenshots
@@ -78,6 +51,8 @@ workflows:
       - xcresults/*.xcresult
       - screenshots/**
       - oopsy_results.txt
+      - logs/*.log
+      - diagnostics/*
       - /tmp/xcodebuild_logs/*.log
     # no publishing section: nothing leaves this build except its artifacts
 

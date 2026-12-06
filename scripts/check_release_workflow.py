@@ -20,12 +20,13 @@ for name, w in (('verification', v), ('testflight', t)):
     check(w.get('instance_type') == 'mac_mini_m2', f'{name} machine changed')
 # verification: build-only
 check('publishing' not in v and 'integrations' not in v and 'ios_signing' not in v.get('environment', {}), 'verification can sign or publish')
-vs = '\n'.join(s.get('script', '') for s in v.get('scripts', []))
+vs = '\n'.join(s.get('script', '') for s in v.get('scripts', [])) + '\n' + open(R('scripts/codemagic_verify.sh')).read()
 for need in ['CODE_SIGNING_ALLOWED=NO', '-only-testing:PoopMachineTests', 'StoreKitFixtureTests', 'OOPSY_IPHONE_ID', 'OOPSY_IPAD_ID',
-             'PremiumReleaseUITests', 'ui_tests_iphone_duo', 'audit_result.py', 'xcresulttool export attachments', 'write_verification_record.py', 'pick_simulators.py > /tmp/oopsy_sims.env', 'test_pick_simulators.py']:
+             'PremiumReleaseUITests', 'ui_tests_iphone_duo', 'audit_result.py', 'xcresulttool export attachments', 'write_verification_record.py', 'pick_simulators.py > /tmp/oopsy_sims.env', 'test_pick_simulators.py', 'release_internal_build', 'BLOCKED=build', 'skipped_build_failed', 'test_release_pipeline.py']:
     check(need in vs, f'verification step missing {need}')
-check('OOPSY_INTERNAL' not in vs and 'archive' not in vs.replace('build-for-testing', ''), 'verification archives or uses the internal flag')
-check('release/verification.json' in v.get('artifacts', []), 'verification record is not an artifact')
+check('archive' not in vs.replace('build-for-testing', '') and 'publishing' not in v, 'verification archives or publishes')
+check('release/verification.json' in v.get('artifacts', []) and 'logs/*.log' in v.get('artifacts', []) and 'diagnostics/*' in v.get('artifacts', []), 'verification record/logs/diagnostics are not artifacts')
+vs = vs + '\n' + '\n'.join(v.get('artifacts', []))
 # testflight: gate first, then the rest
 ts = t.get('scripts', [])
 check(bool(ts) and 'scripts/release_gate.py --commit "$CM_COMMIT"' in ts[0].get('script', '') and 'set -e' in ts[0].get('script', ''), 'the release gate is not the first, fatal TestFlight step')
@@ -43,7 +44,7 @@ check(not re.search(r'BEGIN [A-Z ]*PRIVATE KEY|CERTIFICATE_PRIVATE_KEY|--create|
 g = subprocess.run([sys.executable, R('scripts/release_gate.py')], cwd=ROOT, capture_output=True, text=True)
 check(g.returncode != 0 and 'STOP' in g.stdout, 'release gate did not stop with open owner gates')
 gates = json.load(open(R('release/gates.json')))
-check(gates['approved_icon']['required'] and all(x['required'] for x in gates['gates'] if x['id'] != 'privacy_policy_url'), 'a required gate was made optional')
+check(gates['approved_icon']['required'] and all(x['required'] for x in gates['gates'] if x['id'] != 'privacy_policy_url') and not any(x['id'] == 'native_verification' for x in gates['gates']), 'a required gate was made optional')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
     print(f'Release workflow: {len(FAILS)} fails; gate currently stops with {g.stdout.count("STOP")} condition(s)')

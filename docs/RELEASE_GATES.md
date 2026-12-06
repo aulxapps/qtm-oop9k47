@@ -8,6 +8,7 @@ Runs on the exact commit chosen in Codemagic and records every result (it does n
 | Check | How | Required |
 |---|---|---|
 | build | `xcodebuild build-for-testing` for iPhone + iPad simulators, `CODE_SIGNING_ALLOWED=NO` | yes |
+| release_internal_build | Release build for the iOS Simulator with `OOPSY_INTERNAL` (the exact flag the TestFlight archive uses), no signing | yes |
 | unit_tests | `PoopMachineTests` (entitlement rules, catalogue, route audio, voices, play rules…) | yes |
 | storekit_fixture_tests | `StoreKitFixtureTests` with the local `OOPSYPremium.storekit` (test IDs only): prices, trial eligibility, 57 % saving, trial → expiry locks, refund locks, Ask to Buy pending unlocks nothing, earlier unlock keeps playing | yes |
 | ui_tests_iphone | all `PoopMachineUITests` on the newest iPhone simulator | yes |
@@ -16,6 +17,8 @@ Runs on the exact commit chosen in Codemagic and records every result (it does n
 | accessibility_audits | `performAccessibilityAudit` (element descriptions, hit regions) on first launch and both libraries; must pass on iPhone AND iPad | yes |
 | screenshots | genuine simulator captures exported from the .xcresult attachments (`release-*`), hashed in the record | yes |
 | entitlement at the UI | `testDeepLinkWithoutPlanIsLocked`: a `game:` deep link with no plan shows "This game is locked" | part of UI tests |
+**Fail-fast and diagnostics:** the steps run from `scripts/codemagic_verify.sh`. If `build` or `release_internal_build` fails, every later check is recorded `skipped_build_failed` (not passed) instead of spending minutes on tests that cannot run. Each step keeps a full log (`logs/<step>.log`) and the extracted compiler/test errors (`diagnostics/<step>.txt`, also printed in the step log), all saved as artifacts.
+
 Output: `release/verification.json` (artifact) with the verified commit, tree, Xcode, devices, every check and the
 screenshot hashes. The build is red unless every required check passed.
 
@@ -30,11 +33,12 @@ The build **stops before signing, archiving or uploading** if any of these is tr
    than `release/verification.json` (so the shipped tree is byte-for-byte the verified tree);
 3. the installed `AppIcon-1024.png` is not 1024×1024, has transparency, is the legacy Poop Machine logo
    (`2bf3ce34…a828`), or does not match the owner-approved sha256 recorded in `release/gates.json`;
-4. any required gate in `release/gates.json` is not `done` with evidence: native_verification,
-   premium_and_oopsy_art_approved (no placeholder/candidate art in TestFlight), subscription_products, voices_chosen;
+4. any required gate in `release/gates.json` is not `done` with evidence: premium_and_oopsy_art_approved (no placeholder/candidate art in TestFlight), subscription_products, voices_chosen;
 5. `project.yml` carries `OOPSY_INTERNAL`/`unlockAll`, the bundle ID is not `com.deepaul.poopmachine`, or a StoreKit
    test ID is in the release configuration.
 Order therefore: owner approvals + approved icon committed → verification on that commit → record committed → TestFlight.
+
+Native verification is enforced by the record itself (bound to the exact tree), not by a gate entry: editing a gate after verification would change the tree, so such an entry could never be closed honestly. It was removed on 6 Dec.
 
 ## Proof run here (static, offline)
 - `python3 scripts/release_gate.py --report` on the current branch: 8 stop conditions (legacy icon, icon gate open, no
