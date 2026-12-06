@@ -23,7 +23,7 @@ All commits use `[skip ci]`. No hosted build until integration is complete, then
 | FeedbackVoice (28 win/try-again phrases, wired to real events) | 8eb7317 | Claude |
 | CC0 placement effect | d2a9c67 | `chatgpt/cc0-audio-sourcing` @ c608342 |
 | PR #1 voice lookup + mutual exclusion (6 commits) | c9a274f..f874d97 | `chatgpt/voice-lookup-hardening` @ e6d1bdb |
-| 3D mascot rig + premium FUN/LEARN worlds | see `git log -1 -- docs/HANDOFF_STATUS.md` | Claude |
+| 3D mascot rig + premium FUN/LEARN worlds | 64aa37b | Claude |
 
 Live now: **195 voice recordings, 21 ElevenLabs effects, 1 CC0 effect, 37 original clips** (254 of the 500 cap; plan 484).
 
