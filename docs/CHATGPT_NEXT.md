@@ -36,6 +36,12 @@ Deliver to `audio/review/upm/`, with a `manifest.json` listing each file's sha25
 ## 2. Ultimate Poop Machine art (candidate only; it waits for owner approval)
 Deliver to `art/review/flagships/ultimatePoopMachine/`, with a manifest giving each file's sha256 and source.
 - The specs are the `ultimatePoopMachine` rows of `art/handoff/flagship_assets.csv`: sizes, transparent PNG, anchors and frame counts.
+- Before Claude looks at the pictures, `scripts/check_flagship_candidates.py` checks each delivery offline:
+  - exact sizes, transparent 24 px margins and anchors;
+  - whole numbered clips (`_00..`, no gaps or extras);
+  - `manifest.json` as `{"files": [{"file": "upm_crank.png", "sha256": "…", "source": "…"}]}`.
+
+  Partial deliveries are fine, but a clip must arrive whole.
 - The code already loads these exact names and falls back to today's art when a file is missing, so deliver whatever is ready, in any order.
 - Order: `upm_machine_body`, `upm_poop_0..3`, `upm_toilet`, `upm_crank`, `upm_gear_big/small`, `upm_bg`, then the clips (`wobble`, `chomp`, `plop`, `swirl`).
 - Style: match the approved Dimensional / Oopsy look. Pastel colours only (cream, white, silver, soft light blue, light green); no red, black, dark blue, dark grey or dark brown. Friendly, never gross. Plop is never redrawn.
