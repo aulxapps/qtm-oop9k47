@@ -22,15 +22,23 @@ final class VoiceLibrary {
     private(set) var entries: [String: Entry] = [:]
     /// Lines by their exact words, so a sentence a game already says can find its approved recording (teacher lines
     /// win when the same words exist for several speakers).
-    private(set) var byText: [String: String] = [:]
+    private(set) var byText: [String: [String]] = [:]
     private var player: AVAudioPlayer?
     var isPlaying: Bool { player?.isPlaying ?? false }
 
     private init() {
         entries = Self.load(Bundle.main)
-        for e in entries.values.sorted(by: { ($0.speaker == "teacher" ? 1 : 0, $0.key) < ($1.speaker == "teacher" ? 1 : 0, $1.key) }) {
-            byText[Self.normal(e.text)] = e.key
+        byText = Self.recordedKeysByText(entries.values)
+    }
+
+    /// Only approved candidates can shadow one another; retain alternatives in preference order.
+    static func recordedKeysByText<S: Sequence>(_ entries: S) -> [String: [String]] where S.Element == Entry {
+        var index: [String: [String]] = [:]
+        let eligible = entries.filter { $0.status == "approved" && !($0.file ?? "").isEmpty && !($0.licence ?? "").isEmpty }
+        for e in eligible.sorted(by: { ($0.speaker == "teacher" ? 0 : 1, $0.key) < ($1.speaker == "teacher" ? 0 : 1, $1.key) }) {
+            index[normal(e.text), default: []].append(e.key)
         }
+        return index
     }
     static func normal(_ s: String) -> String { s.lowercased().trimmingCharacters(in: .whitespacesAndNewlines.union(.punctuationCharacters)) }
 
@@ -39,8 +47,10 @@ final class VoiceLibrary {
     func playTeacherLineIfRecorded(_ text: String) -> Bool { playLineIfRecorded(text) }
     @discardableResult
     func playLineIfRecorded(_ text: String) -> Bool {
-        guard let key = byText[Self.normal(text)], entries[key]?.status == "approved" else { return false }
-        return playIfRecorded(key)
+        for key in byText[Self.normal(text)] ?? [] {
+            if playIfRecorded(key) { return true }
+        }
+        return false
     }
 
     static func load(_ bundle: Bundle) -> [String: Entry] {
@@ -67,7 +77,7 @@ final class VoiceLibrary {
         RouteAudio.noteSpeech()
         p.volume = Float(max(0.3, min(1, AppSettings.volume)))
         player = p
-        p.play()
+        guard p.play() else { player = nil; return false }
         return true
     }
 
