@@ -173,6 +173,13 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
    - `onb_oopsy_peek_hop.png`: mid-air, arms out, for `bounce` and `jump`.
 3. **Optional effects** (their prompts are in `art/handoff/effects_batch_30.csv`): moo, oink, baa, ribbit, cluck, neigh, egg_tap, treasure_chest, heartbeat.
 
+## Ready for the single native verification (6 Dec 2026)
+- **What to run:** branch `premium/wonderverse` at commit `25a760d`, workflow `oopsy-native-verification`. It's build-only: compile, unit and StoreKit fixture tests, UI tests on iPhone and iPad. There's no signing and no upload.
+- **Already checked offline:** all the portable checks and the RC preflight (26 pass) succeed on this commit. That's not a compile: this branch hasn't been compiled since 436f8ba.
+- **Starting it:** Claude couldn't start it from here, because a permissions check refused the browser access. The owner or user starts it once in Codemagic: Apps → this app → Start new build → branch `premium/wonderverse` → workflow `oopsy-native-verification`.
+- **Result:** the run writes `release/verification.json` and diagnostics. Send the build log or artifacts and Claude fixes whatever fails, in one pass.
+- **Still separate:** the internal TestFlight workflow stays blocked by the release gate until verification passes and the owner's art and subscription decisions are recorded.
+
 ## Owner-only blockers
 - **Art approval:** Oopsy and onboarding cutouts, and the 63 premium games' art (`art/handoff/final_choices/final_choices.csv`). Alternatively, a written decision that candidate art is allowed for INTERNAL TestFlight only.
 - **Subscriptions:** create both subscriptions in App Store Connect (none exist yet) and send their exact IDs. Alternatively, a written decision to use the sandbox tester unlock for internal builds. Claude does not invent IDs.
