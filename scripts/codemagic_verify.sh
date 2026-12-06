@@ -65,7 +65,19 @@ run release_internal_build $XB build -configuration Release -destination "generi
 [ -n "$BLOCKED" ] && echo "FAIL-FAST: $BLOCKED failed; every later check is recorded as skipped_build_failed (not passed)."
 run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/unit.xcresult" CODE_SIGNING_ALLOWED=NO
 run storekit_fixture_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
-run ui_tests_iphone $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineUITests -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
+# iPhone UI scope: the shell (Home, catalogue, premium/paywall, narration, audits) plus every RELEASE game that has a
+# UI test (ReleaseScope, 25 games). The other 64 games are not in the build testers get; their tests run only with
+# OOPSY_UI_SCOPE=full (the full suite needs more than the free-tier build time).
+UI_ONLY=""
+if [ "${OOPSY_UI_SCOPE:-release}" != full ]; then
+  for c in PremiumReleaseUITests CatalogueByIDUITests WonderverseUITests OopsyHomeUITests LearningNarrationUITests \
+           UltimatePoopMachineUITests CarWashUITests AlphabetRoomUITests IceCreamFactoryUITests SurpriseEggKingdomUITests AnimalSpaUITests \
+           KineticSandUITests PaintStudioUITests MusicalWaterParkUITests LittleBakeryUITests PatternRailwayUITests \
+           LittleSupermarketUITests WeatherScientistUITests OceanLabUITests AroundTheWorldUITests RoadSafetyTownUITests; do
+    UI_ONLY="$UI_ONLY -only-testing:PoopMachineUITests/$c"
+  done
+else UI_ONLY="-only-testing:PoopMachineUITests"; fi
+run ui_tests_iphone $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
 run ui_tests_ipad $XB test-without-building -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
 if [ -n "$OOPSY_DUO_ID" ]; then
   run ui_tests_iphone_duo $XB test-without-building -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath "$OUT/ui-duo.xcresult" CODE_SIGNING_ALLOWED=NO
