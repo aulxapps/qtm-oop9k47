@@ -338,31 +338,6 @@ class StepsGameScene: PlaygroundScene {
         if LearningNarration.enabled { LearningNarrator.shared.say(line) } else { Phonics.shared.say(line) }
         lastLine = t
     }
-    /// Words already taught in this session (developer learning narration): each is taught once, then just asked.
-    static var taught: Set<String> = []
-    private var rightAnswers = 0
-    /// Teaches the round's new words, each with its card bouncing in time, then asks the question.
-    private func teachThenAsk(_ question: String) {
-        var lines: [(String, (() -> Void)?)] = []
-        for k in 0..<choiceCount {
-            let w = choiceName(k); guard !w.isEmpty, !Self.taught.contains(w) else { continue }
-            Self.taught.insert(w)
-            let parts = LearningLines.teach(w)
-            lines.append((parts[0], { [weak self] in self?.bounce(k) })); lines += parts.dropFirst().map { ($0, nil) }
-            if let fact = VocabularyFacts.fact(w) { lines.append((fact, nil)) }        // one brief, true fact after the word
-        }
-        lines.append((question, nil))
-        LearningNarrator.shared.say(lines); lastLine = t
-    }
-    /// A gentle bounce on one card (a gold glow only, under Reduce Motion).
-    private func bounce(_ k: Int) {
-        for j in glowing where j != k { plate(j)?.strokeColor = PlayArt.ink.withAlphaComponent(0.25) }; glowing = glowing.filter { $0 == k }
-        plate(k)?.strokeColor = PlayArt.gold
-        if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.1, duration: 0.18), .scale(to: 1, duration: 0.22)])) }
-        glowing.insert(k)
-    }
-    /// Cards outlined while their word is being taught; the outline goes when the narration ends (scene clock, step()).
-    private var glowing: Set<Int> = []
     private var roundsSaved: Int { tripsKey.isEmpty ? 0 : UserDefaults.standard.integer(forKey: tripsKey) }
     var heroCentre: CGPoint { CGPoint(x: SL.hero.midX, y: SL.hero.midY) }
 
