@@ -12,10 +12,15 @@
     {
       "id": "premium_and_oopsy_art_approved",
       "required": true,
-      "status": "open",
-      "evidence": null,
-      "note": "All 63 premium games and the Oopsy/onboarding art are candidates. No placeholder or candidate art goes to TestFlight until the owner approves it.",
-      "how_to_close": "Owner records keep/redo per row in art/handoff/final_choices/final_choices.csv (1,388 rows) and approves the Oopsy/onboarding cutouts, OR gives a written decision that candidate art may be used for INTERNAL TestFlight only (recorded as evidence; public release still needs approval)."
+      "status": "done",
+      "evidence": {
+        "decision": "Owner's written decision in chat, Mon 7 Dec 2026 00:19 ACDT: \"candidate art is OK for internal TestFlight\".",
+        "applies_to": "Internal TestFlight builds only (Codemagic oopsy-internal-testflight, OOPSY_INTERNAL): all asset-complete release games may show their candidate art to internal testers.",
+        "does_not_approve": "Public App Store release. App Store builds still show a premium game only when it is approved (inDevelopment == false) and asset-complete; final keep/redo per row in art/handoff/final_choices/final_choices.csv and the Oopsy/onboarding cutouts still need owner approval before any public release."
+      },
+      "note": "Done for INTERNAL TestFlight only (owner's written decision 7 Dec 2026 00:19 ACDT). Public release still requires per-asset owner approval.",
+      "how_to_close": "Owner records keep/redo per row in art/handoff/final_choices/final_choices.csv (1,388 rows) and approves the Oopsy/onboarding cutouts, OR gives a written decision that candidate art may be used for INTERNAL TestFlight only (recorded as evidence; public release still needs approval).",
+      "scope": "INTERNAL TestFlight only"
     },
     {
       "id": "subscription_products",
