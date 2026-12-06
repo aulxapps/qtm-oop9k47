@@ -106,7 +106,8 @@ for n, v in prov.items():
     check('pending' in v['status'], f'{n} is marked approved')
 check(not any(f.startswith('oopsy') for d in ('Home', 'Characters') for f in os.listdir(os.path.join(ROOT, 'PoopMachine/Art', d))), 'an Oopsy file sits in the approved Home or character folders')
 # nothing outside the brief changed: bundle IDs, purchase product IDs, release workflow
-diff = subprocess.run(['git', 'diff', 'HEAD', '--', 'project.yml', 'PoopMachine/Support/Store.swift', '.github/workflows'], cwd=ROOT, capture_output=True, text=True).stdout
+# Store.swift: the owner approved OOPSY Premium subscriptions (6 Dec 2026); its identifiers are guarded by check_premium_gate.py
+diff = subprocess.run(['git', 'diff', 'HEAD', '--', 'project.yml', '.github/workflows'], cwd=ROOT, capture_output=True, text=True).stdout
 _changed = [l for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) and 'CFBundleDisplayName' not in l]   # the owner-approved display-name rename is the one allowed edit
 check(not _changed, 'project settings, store identifiers or workflows changed with the Oopsy work')
 check('PRODUCT_BUNDLE_IDENTIFIER: com.example.poopmachine' in open(os.path.join(ROOT, 'project.yml')).read(), 'bundle identifier changed')

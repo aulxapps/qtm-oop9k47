@@ -152,13 +152,17 @@ struct ParentSettingsView: View {
     @ObservedObject private var store = Store.shared
     @State private var showRedeem = false
 
-    private var priceText: String { store.unlockProduct?.displayPrice ?? "A$11.99" }
+    @State private var showPlans = false
+    @State private var showManage = false
 
     private var statusText: String {
-        if store.purchased { return "Unlocked forever" }
-        if store.trialActive { return "Free trial: \(store.trialDaysLeft) day\(store.trialDaysLeft == 1 ? "" : "s") left" }
-        if store.trialUsed { return "Free trial ended" }
-        return "Free version (3 games)"
+        switch store.access {
+        case .subscribed(_, let until, let trial):
+            return (trial ? "Free trial until " : "Active until ") + until.formatted(date: .abbreviated, time: .omitted)
+        case .legacyUnlock: return "Unlocked (earlier purchase)"
+        case .legacyTrial(let until): return "Earlier trial until " + until.formatted(date: .abbreviated, time: .omitted)
+        case .locked: return "Locked"
+        }
     }
 
     var body: some View {
@@ -166,39 +170,22 @@ struct ParentSettingsView: View {
             Form {
                 Section {
                     HStack {
-                        Label("All 26 games", systemImage: store.purchased ? "checkmark.seal.fill" : "gift.fill")
+                        Label("OOPSY Premium", systemImage: store.hasFullAccess ? "checkmark.seal.fill" : "lock.fill")
                         Spacer()
-                        Text(statusText)
-                            .foregroundStyle(store.purchased || store.trialActive ? Color.green : Color.secondary)
+                        Text(statusText).foregroundStyle(store.hasFullAccess ? Color.green : Color.secondary)
                     }
-                    if !store.purchased && !store.trialUsed {
-                        Button {
-                            if let p = store.trialProduct { Task { await store.buy(p) } }
-                        } label: {
-                            Label("Start 7-day free trial", systemImage: "sparkles")
-                                .fontWeight(.semibold)
-                        }
-                        .disabled(store.trialProduct == nil || store.busy)
+                    if !store.hasFullAccess {
+                        Button { showPlans = true } label: { Label("See plans", systemImage: "sparkles").fontWeight(.semibold) }
                     }
-                    if !store.purchased {
-                        Button {
-                            if let p = store.unlockProduct { Task { await store.buy(p) } }
-                        } label: {
-                            Label("Unlock all games forever: \(priceText)", systemImage: "lock.open.fill")
-                                .fontWeight(.semibold)
-                        }
-                        .disabled(store.unlockProduct == nil || store.busy)
+                    if case .subscribed = store.access {
+                        Button { showManage = true } label: { Label("Manage subscription", systemImage: "creditcard") }
                     }
-                    Button {
-                        Task { await store.restore() }
-                    } label: {
-                        Label("Restore purchase", systemImage: "arrow.clockwise")
-                    }
-                    .disabled(store.busy)
+                    Button { Task { await store.restore() } } label: { Label("Restore purchases", systemImage: "arrow.clockwise") }
+                        .disabled(store.busy)
                 } header: {
-                    Text("Unlock everything")
+                    Text("Membership")
                 } footer: {
-                    Text("Try all 26 games free for 7 days. After 7 days the extra games lock again unless you unlock them with a one-time purchase of \(priceText). No subscription, and nothing is charged automatically. Bubble Pop, ABC and Flush the Toilet stay free forever.")
+                    Text("Every LEARN and FUN game needs OOPSY Premium. Plans renew automatically until cancelled in your Apple ID settings at least 24 hours before renewal. Families who bought the earlier one-time unlock keep every game.")
                 }
 
                 Section {
@@ -261,11 +248,11 @@ struct ParentSettingsView: View {
                 } header: {
                     Text("Gift code")
                 } footer: {
-                    Text("Got a code from a friend or family member? Redeem it here to unlock all games.")
+                    Text("Got an offer code? Redeem it here.")
                 }
 
                 Section {
-                    Label("No ads, no tracking, no accounts, no links.", systemImage: "checkmark.shield")
+                    Label("No ads, no tracking, no accounts. Links only appear here, behind the grown-ups lock.", systemImage: "checkmark.shield")
                         .font(.footnote)
                 } header: {
                     Text("Privacy")
@@ -282,7 +269,9 @@ struct ParentSettingsView: View {
             .alert(store.message ?? "", isPresented: Binding(get: { store.message != nil }, set: { if !$0 { store.message = nil } })) {
                 Button("OK", role: .cancel) {}
             }
-            .task { await store.refresh(); if store.unlockProduct == nil { await store.loadProducts() } }
+            .task { await store.refresh(); if store.products.isEmpty { await store.loadProducts() } }
+            .fullScreenCover(isPresented: $showPlans) { PremiumFlow(startAtGate: false) { _ in showPlans = false } }   // already behind the gate
+            .manageSubscriptionsSheet(isPresented: $showManage)
             .offerCodeRedemption(isPresented: $showRedeem) { _ in
                 Task { await store.refresh() }
             }

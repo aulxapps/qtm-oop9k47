@@ -1,0 +1,42 @@
+{
+ "batch": "onboarding",
+ "script": "scripts/compose_onboarding_art.py",
+ "status": "candidate \u2014 Oopsy art pending owner approval; used by the approved onboarding brief",
+ "files": {
+  "onb_oopsy_peek": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_peek.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_peek.png",
+   "bundled_sha256": "42f0b994dca440669f9897c240ab23a948e1777586e7976d7929f4fbe12777af",
+   "made_from": "copy of candidate cutout"
+  },
+  "onb_oopsy_peek_wave": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_peek_wave.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_peek_wave.png",
+   "bundled_sha256": "a6d93c2cb93f0d0774a5ac35ff60469815d55039f52aa01efb1f489df71b43cf",
+   "made_from": "copy of candidate cutout"
+  },
+  "onb_oopsy_reference_front": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_reference_front.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_reference_front.png",
+   "bundled_sha256": "e7f9c102c51d543b0b1c993d7e1f8506af3eeda57a9b12c418cb8c7161f59b0b",
+   "made_from": "copy of candidate cutout"
+  },
+  "onb_oopsy_peek_blink": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_peek.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_peek_blink.png",
+   "bundled_sha256": "9987d68e99b3f9f9c656f6f85752fd44dc400d93c5ae1f2f8976ea2abca30ad4",
+   "made_from": "derived blink frame (original paint-over)"
+  },
+  "onb_oopsy_reference_front_blink": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_reference_front.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_reference_front_blink.png",
+   "bundled_sha256": "a6d657c205f2d608fa0b0e22202b8b26155e132e63123a2adf9204dcc217e741",
+   "made_from": "derived blink frame (original paint-over)"
+  }
+ }
+}

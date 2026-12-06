@@ -10,7 +10,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         AppSettings.registerDefaults()
         SoundEngine.shared.start()
-        AccessState.fullAccess = LaunchOptions.unlockAll
+        AccessState.fullAccess = LaunchOptions.unlockAll   // false in Release (see LaunchOptions)
         Store.shared.start()
         return true
     }
@@ -42,14 +42,16 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     func sceneDidBecomeActive(_ scene: UIScene) {
         SoundEngine.shared.startEngineIfNeeded()
-        Store.shared.publishAccess()
+        Task { await Store.shared.refresh(origin: .launch) }   // re-checks expiry/revocation on every return
     }
 }
 
 /// Welcome screen first, then the Wonderverse (homepage → LEARN / FUN libraries → games).
 /// The screenshot pipeline (`-forceTemplate`) still uses the classic feed so existing captures keep working.
 struct AppRootView: View {
-    @State private var showWelcome = !LaunchOptions.skipWelcome
+    @State private var showWelcome = !LaunchOptions.skipWelcome && OnboardingFlow.isDone
+    /// First launch: the OOPSY onboarding and Premium flow (once). Screenshot/UI-test launches skip it.
+    @State private var showOnboarding = !OnboardingFlow.isDone && !LaunchOptions.skipWelcome && LaunchOptions.forcedTemplate == nil
 
     var body: some View {
         ZStack {
@@ -60,6 +62,11 @@ struct AppRootView: View {
             }
             if UserDefaults.standard.bool(forKey: "cartoonGallery") {
                 CartoonGalleryView().zIndex(2)
+            }
+            if showOnboarding {
+                OnboardingFlow { withAnimation(.easeInOut(duration: 0.6)) { showOnboarding = false }; AppNav.shared.home() }
+                    .transition(.opacity)
+                    .zIndex(3)
             }
             if showWelcome {
                 WelcomeView { withAnimation(.easeInOut(duration: 0.45)) { showWelcome = false } }

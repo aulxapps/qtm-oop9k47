@@ -82,10 +82,10 @@ final class CatalogAndAssetTests: XCTestCase {
         XCTAssertFalse(AssetManifest.isComplete("notAGame"), "an unknown id must never count as asset-complete")
     }
 
-    func testPricingFreeGamesUnchanged() {
-        let free = Set(GameCatalog.all.filter(\.isFree).map(\.id))
-        XCTAssertEqual(free, ["bubblePop", "abc", "flush"])
-        for id in free { XCTAssertNil(GameCatalog.replacedBy[id], "free game \(id) must never be replaced") }
+    func testNoGameIsFree() {
+        // OOPSY Premium hard gate (owner decision, 6 Dec 2026): every game needs an active plan.
+        XCTAssertTrue(GameCatalog.all.filter(\.isFree).isEmpty)
+        XCTAssertTrue(AccessState.freeTemplates.isEmpty)
     }
 
     func testReplacementsPointAtRealPremiumGamesInTheSameWorld() {

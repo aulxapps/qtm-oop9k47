@@ -1,0 +1,68 @@
+# OOPSY — internal TestFlight only (Codemagic). Private repo; no App Store submission, no external testers.
+# Owner setup in the Codemagic UI (existing account/integration; nothing here creates keys or spends money):
+#   1. Team integrations → App Store Connect: the EXISTING API key integration. Put its exact name below
+#      (integrations.app_store_connect). Codemagic injects APP_STORE_CONNECT_* from it.
+#   2. Environment group "oopsy_ios" with: BUNDLE_ID (the app's real bundle identifier, the same value as the GitHub
+#      variable BUNDLE_ID), APP_STORE_APPLE_ID = 6841932192, CERTIFICATE_PRIVATE_KEY (existing distribution
+#      certificate's private key, secure). Optional OOPSY_MARKETING_VERSION (default 1.1.0).
+#   3. Start workflow "oopsy-internal-testflight" manually on branch premium/wonderverse. Uses a free-tier eligible
+#      Apple silicon machine and a 60-minute cap.
+workflows:
+  oopsy-internal-testflight:
+    name: OOPSY internal TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      groups:
+        - oopsy_ios
+    integrations:
+      app_store_connect: OOPSY App Store Connect   # ← replace with the existing integration's exact name
+    triggering:
+      events: []                                  # manual starts only: no automatic builds, no surprise minutes
+    scripts:
+      - name: Check inputs (no secrets printed)
+        script: |
+          set -e
+          for v in BUNDLE_ID APP_STORE_APPLE_ID CERTIFICATE_PRIVATE_KEY APP_STORE_CONNECT_KEY_IDENTIFIER; do
+            [ -n "${!v}" ] || { echo "Missing $v (see the header of codemagic.yaml)"; exit 1; }
+          done
+          echo "Bundle ID set; App Store app $APP_STORE_APPLE_ID; commit $(git rev-parse HEAD)"
+      - name: Static release preflight
+        script: |
+          python3 -m pip install --quiet pillow
+          python3 scripts/rc_preflight.py || true      # the bundle ID line is an owner item; real ID applied next
+          python3 scripts/check_premium_gate.py
+      - name: Generate the Xcode project with the real bundle ID (CI workspace only; the repo keeps project.yml)
+        script: |
+          set -e
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          sed -i '' "s/com\.example\.poopmachine/$BUNDLE_ID/g" project.yml
+          xcodegen generate
+      - name: Signing (existing certificate and App Store profile)
+        script: |
+          set -e
+          keychain initialize
+          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
+          keychain add-certificates
+          xcode-project use-profiles
+      - name: Build number = latest TestFlight build + 1
+        script: |
+          set -e
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" || echo 0)
+          echo "OOPSY_BUILD=$((LATEST + 1))" >> $CM_ENV
+          echo "Latest TestFlight build $LATEST → uploading $((LATEST + 1))"
+      - name: "Archive (Release + OOPSY_INTERNAL: every asset-complete game for internal testers)"
+        script: |
+          set -e
+          xcode-project build-ipa \
+            --project PoopMachine.xcodeproj --scheme PoopMachine --config Release \
+            --archive-xcargs "CURRENT_PROJECT_VERSION=$OOPSY_BUILD MARKETING_VERSION=${OOPSY_MARKETING_VERSION:-1.1.0} SWIFT_ACTIVE_COMPILATION_CONDITIONS='\$(inherited) OOPSY_INTERNAL'"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false               # upload only: available to INTERNAL testers after processing; no beta review, no external groups
+        submit_to_app_store: false

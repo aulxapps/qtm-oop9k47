@@ -37,6 +37,7 @@ final class AppNav: ObservableObject {
     }
 
     func play(_ entry: CatalogEntry) {
+        guard entry.isUnlocked else { return }        // no plan, no play (the root also shows a locked screen)
         lastWorld = entry.world
         withAnimation(.easeInOut(duration: 0.4)) { screen = .game(entry.id) }
     }
@@ -55,6 +56,8 @@ final class AppNav: ObservableObject {
 /// Root of the new experience. (The old endless feed is still used only by the screenshot pipeline.)
 struct WonderverseRootView: View {
     @ObservedObject private var nav = AppNav.shared
+    @ObservedObject private var store = Store.shared
+    @State private var showPremium = false
 
     var body: some View {
         ZStack {
@@ -74,12 +77,31 @@ struct WonderverseRootView: View {
                     .overlay { if OopsyBrand.showsOopsyHome { OopsyWelcomeBanner() } }
             case .game(let id):
                 if let entry = GameCatalog.entry(id: id) {
-                    GamePlayerView(entry: entry)
-                        .transition(.asymmetric(insertion: .scale(scale: 0.9).combined(with: .opacity), removal: .opacity))
+                    // The single gate every route passes through (library taps, -startScreen deep links, prototypes):
+                    // without an active plan a game is never created, only the locked screen.
+                    if store.hasFullAccess || Self.debugUnlock {
+                        GamePlayerView(entry: entry)
+                            .transition(.asymmetric(insertion: .scale(scale: 0.9).combined(with: .opacity), removal: .opacity))
+                    } else {
+                        LockedGameView().transition(.opacity)
+                    }
                 }
             }
         }
         .background(Color(red: 0.98, green: 0.95, blue: 0.92))
+        .overlay(alignment: .bottomTrailing) {
+            if !(store.hasFullAccess || Self.debugUnlock) && !isGame {
+                GrownUpUnlockPill { showPremium = true }.padding(18)
+            }
+        }
+        .fullScreenCover(isPresented: $showPremium) {
+            PremiumFlow(startAtGate: true) { _ in showPremium = false }
+        }
         .onAppear { GameCatalog.validate() }
     }
+
+    private var isGame: Bool { if case .game = nav.screen { return true }; return false }
+
+    /// Screenshot/UI-test unlock: DEBUG builds only (LaunchOptions.unlockAll is always false in Release).
+    private static var debugUnlock: Bool { LaunchOptions.unlockAll }
 }

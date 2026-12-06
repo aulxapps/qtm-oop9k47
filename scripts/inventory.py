@@ -96,7 +96,7 @@ for gid, e in E.items():
     legacy.append(dict(id=gid, title=e['title'], world=e['world'], cls=cls, free=e['target'] in free, rep=replaced.get(gid)))
 check(len(legacy) == 26, f'expected the original 26 games, found {len(legacy)}')
 check(sorted(id_list('legacy')) == sorted((g['id'], g['world']) for g in legacy), 'CatalogueByIDUITests.legacy is out of date')
-check(sorted(g['id'] for g in legacy if g['free']) == ['abc', 'bubblePop', 'flush'], 'free games changed')
+check(not any(g['free'] for g in legacy), 'no game may be free (OOPSY Premium hard gate, owner decision 6 Dec 2026)')
 for old, new in replaced.items(): check(old in E and new in E and E[old]['world'] == E[new]['world'], f'replacement {old}→{new} invalid')
 check(not ({g['id'] for g in legacy} & {i for i, *_ in tracker}), 'an original id collides with a tracker id')
 

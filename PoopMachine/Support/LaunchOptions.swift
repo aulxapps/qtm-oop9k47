@@ -17,7 +17,14 @@ enum LaunchOptions {
 
     static var skipWelcome: Bool { d.bool(forKey: "skipWelcome") }
     static var demo: Bool { d.bool(forKey: "demo") }
-    static var unlockAll: Bool { d.bool(forKey: "unlockAll") }
+    /// Screenshot/UI-test unlock. DEBUG builds only: a Release build can never unlock games without a real plan.
+    static var unlockAll: Bool {
+        #if DEBUG
+        return d.bool(forKey: "unlockAll")
+        #else
+        return false
+        #endif
+    }
     /// 0 night, 1 pastel, 2 bold, 3 deep (screenshots use pastel for a light, consistent look).
     static var paletteStyle: Int? {
         guard let s = d.string(forKey: "paletteStyle"), let v = Int(s), (0..<4).contains(v) else { return nil }

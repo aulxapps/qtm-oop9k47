@@ -226,13 +226,8 @@ enum ProceduralGameEngine {
     /// Each block of cards contains every template once (shuffled), and two neighbouring
     /// cards never share a template, even across block boundaries.
     static func template(for index: Int, sessionSeed: UInt64) -> GameTemplate {
-        if !AccessState.fullAccess {
-            // Free version: the three free games in rotation, plus a "more games" card now and then.
-            let m = ((index % 5) + 5) % 5
-            if m == 4 { return .lockedTeaser }
-            let free = AccessState.freeTemplates
-            return free[((index % free.count) + free.count) % free.count]
-        }
+        // No plan, no play: the feed (screenshot pipeline only) shows just the locked card. No game is free.
+        if !AccessState.fullAccess { return .lockedTeaser }
         let n = GameTemplate.playable.count
         let block = Int(floor(Double(index) / Double(n)))
         let pos = index - block * n

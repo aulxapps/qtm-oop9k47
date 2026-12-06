@@ -43,14 +43,9 @@ struct CatalogEntry: Identifiable {
     /// Bundle image used as the illustrated cover once ChatGPT artwork is supplied ("cover_<id>.jpg").
     var coverAsset: String { "cover_\(id)" }
 
-    var isFree: Bool {
-        switch kind {
-        case .classic(let t): return AccessState.freeTemplates.contains(t)
-        case .premium: return false     // premium games are part of the one-time unlock (pricing unchanged)
-        case .prototype: return false
-        }
-    }
-    var isUnlocked: Bool { AccessState.fullAccess || isFree }
+    /// No game is free any more: everything needs OOPSY Premium (owner decision, 6 Dec 2026).
+    var isFree: Bool { false }
+    var isUnlocked: Bool { AccessState.fullAccess }
 }
 
 enum GameCatalog {
@@ -62,7 +57,15 @@ enum GameCatalog {
     /// AND every premium asset in art/manifest.json is bundled — never with temporary art.
     static func isChildVisible(_ e: CatalogEntry) -> Bool {
         if case .prototype = e.kind { return false }
-        if case .premium = e.kind { return !e.inDevelopment && AssetManifest.isComplete(e.id) }
+        if case .premium = e.kind {
+            #if OOPSY_INTERNAL
+            // Internal TestFlight builds only (Codemagic `oopsy-internal-testflight` sets OOPSY_INTERNAL): every
+            // asset-complete premium game, so testers see the full catalogue. App Store builds never set this flag.
+            return AssetManifest.isComplete(e.id)
+            #else
+            return !e.inDevelopment && AssetManifest.isComplete(e.id)
+            #endif
+        }
         // An original game stays until its approved replacement is visible (free games are never replaced).
         if let rep = replacedBy[e.id], let r = entry(id: rep), isChildVisible(r) { return false }
         return true

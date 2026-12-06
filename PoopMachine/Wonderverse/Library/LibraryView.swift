@@ -295,9 +295,10 @@ struct GameCoverCard: View {
                 if !entry.isUnlocked {
                     Image(systemName: "lock.fill")
                         .font(.system(size: 18, weight: .black))
-                        .foregroundStyle(.white)
-                        .padding(10)
-                        .background(Circle().fill(entry.world.deep.opacity(0.8)))
+                        .foregroundStyle(Color(red: 0.45, green: 0.25, blue: 0.02))
+                        .padding(11)
+                        .background(Circle().fill(Color(red: 0.78, green: 0.48, blue: 0.06)).offset(y: 3))
+                        .background(Circle().fill(LinearGradient(colors: Enamel.gold, startPoint: .top, endPoint: .bottom)))   // gold enamel coin
                         .padding(8)
                 }
             }
@@ -309,14 +310,15 @@ struct GameCoverCard: View {
                 .minimumScaleFactor(0.7)
                 .frame(maxWidth: .infinity, minHeight: 50)
                 .padding(.horizontal, 8)
-                .background(Color(red: 1, green: 0.98, blue: 0.94))
+                .background(LinearGradient(colors: entry.world == .learn ? Enamel.mint : Enamel.lavender, startPoint: .top, endPoint: .bottom))   // enamel title slab
         }
         .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(.white, lineWidth: 5))
         // White rims alone are ~1.5:1 against the cream room walls; a soft outer ring in the world's
         // colour plus a firmer shadow keeps every cover clearly separated from the artwork.
         .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(entry.world.deep.opacity(0.35), lineWidth: 2).padding(-2.5))
-        .shadow(color: entry.world.deep.opacity(0.38), radius: 14, y: 7)
+        .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(entry.world.deep.opacity(0.85)).offset(y: 9))   // extruded slab side
+        .shadow(color: entry.world.deep.opacity(0.38), radius: 14, y: 12)
         .saturation(entry.isUnlocked ? 1 : 0.55)
     }
 }

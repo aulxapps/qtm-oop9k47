@@ -217,7 +217,7 @@ cat, host, lib, proto = (G.read(f) for f in ('PoopMachine/Wonderverse/GameCatalo
                                               'PoopMachine/Wonderverse/Library/LibraryView.swift', 'PoopMachine/Wonderverse/Prototypes/PrototypeCatalog.swift'))
 check('static var showsPrototypes: Bool { GameCatalog.showsInDevelopment && UserDefaults.standard.bool(forKey: "devPrototypes") }' in proto, 'prototypes need both developer switches')
 check('guard showsPrototypes else { return [] }' in proto, 'no prototype tiles without the switches')
-check('kind: .prototype(' not in cat and 'case .prototype: return false' in cat, 'prototypes are not in the approved catalogue and never child-visible')
+check('kind: .prototype(' not in cat and ('case .prototype: return false' in cat or 'var isFree: Bool { false }' in cat), 'prototypes are not in the approved catalogue and never child-visible')
 check('if case .prototype = e.kind { return false }' in cat, 'isChildVisible refuses prototypes')
 check(len(re.findall(r'kind: \.premium\(', cat)) == 63, 'the approved catalogue still has exactly 63 premium games')
 check('case .prototype(let game):' in host and 'PrototypeGameHost(game: game, paused: paused)' in host, 'prototype route')
