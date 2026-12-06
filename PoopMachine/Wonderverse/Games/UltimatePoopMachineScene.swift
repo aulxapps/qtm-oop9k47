@@ -6,7 +6,7 @@ import UIKit
 /// tummy light fills), a friendly poop plops out of the chute, drag it to the toilet and it swirls away. Three flushes
 /// finish a round: a new machine skin rolls in. Rules and layout: Logic/PoopMachineGame.swift (unit-tested).
 /// Art: today's bundled candidate art (machine skins, crank, plop, flush, foods); the 3D flagship set in
-/// art/handoff/flagship_assets.csv drops in by name (upm_*), with clips played by ArtLoader.play when present.
+/// art/handoff/flagship_assets.csv drops in by name (upm_*); its clips play only when complete (playClip).
 /// Sound: SampleFX (chomp, gear churn, plop, cartoon toot, toilet flush) with synthesised fallbacks; voice lines in
 /// order through Phonics (recordable keys game.ultimatePoopMachine.*); FeedbackVoice celebrates each round.
 final class UltimatePoopMachineScene: PlaygroundScene {
@@ -82,6 +82,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         let skin = PoopMachineGame.skins[game.rounds % PoopMachineGame.skins.count]
         body = PlayArt.sprite(ArtLoader.exists("upm_machine_body") ? "upm_machine_body" : skin, standIn: "🏭", side: L.machineSide)
         machine.addChild(body)
+        applyBodyTint()
         // gears: upm_gear_* when supplied, otherwise drawn gear symbols; they spin as the crank turns
         let gearSpecs: [(String, CGFloat)] = [("upm_gear_big", 0.30), ("upm_gear_small", 0.20)]
         for (k, g) in gearSpecs.enumerated() {
@@ -151,6 +152,35 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         Sfx.click(); pullHandle()
     }
 
+    /// Plays an optional 3D clip only when all its frames are bundled (PoopMachineGame.clipFrames). Under Reduce Motion
+    /// nothing moves and the sprite keeps its own texture (a poop keeps its colour variant). Returns whether the clip
+    /// exists, so callers skip their procedural fallback only when the real clip is there.
+    private var clipCache: [String: [SKTexture]] = [:]
+    @discardableResult
+    private func playClip(_ clip: String, on sprite: SKSpriteNode) -> Bool {
+        let frames: [SKTexture]
+        if let f = clipCache[clip] { frames = f } else {
+            let n = PoopMachineGame.clipFrames[clip] ?? 0
+            let names = (0..<n).map { String(format: "%@_%02d", clip, $0) }
+            let f = PoopMachineGame.completeClip(n, has: { ArtLoader.exists(names[$0]) }) ? names.compactMap { ArtLoader.texture($0) } : []
+            frames = f.count == n ? f : []
+            clipCache[clip] = frames
+        }
+        guard !frames.isEmpty else { return false }
+        guard !CalmMotion.enabled else { return true }
+        sprite.removeAction(forKey: "clip")
+        sprite.run(.animate(with: frames, timePerFrame: 1.0 / 12, resize: false, restore: true), withKey: "clip")
+        return true
+    }
+
+    /// The 3D body's per-round pastel tint (only when upm_machine_body is bundled; the 2D skins change instead).
+    private func applyBodyTint() {
+        guard ArtLoader.exists("upm_machine_body") else { return }
+        if let c = PoopMachineGame.bodyTint(round: game.rounds) {
+            body.color = UIColor(red: c.r, green: c.g, blue: c.b, alpha: 1); body.colorBlendFactor = PoopMachineGame.bodyTintBlend
+        } else { body.colorBlendFactor = 0 }
+    }
+
     /// Something to drag is under this point (the handle never steals a touch that starts on food or a poop).
     private func objectUnder(_ p: CGPoint) -> Bool {
         playground.objects.contains { hypot($0.position.x - p.x, $0.position.y - p.y) < max($0.size.width, $0.size.height) * 0.6 }
@@ -179,7 +209,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         o.run(.sequence([.group([.move(to: CGPoint(x: L.machine.x, y: L.hopper.midY), duration: 0.18), .scale(to: 0.2, duration: 0.18)]), .removeFromParent()]))
         Sfx.fx(.machineChomp, minInterval: 1.0)   // the clip is a 1.15 s nom-nom-nom: never stacked
         chompLid()
-        if !ArtLoader.play("upm_machine_wobble", on: body) { wobble(strength: 1) }
+        if !playClip("upm_machine_wobble", on: body) { wobble(strength: 1) }
         refreshLights()
         say(game.phase == .full ? "full" : "more")
         run(.wait(forDuration: 1.2)) { [weak self] in self?.spawnFood(at: CGPoint(x: home.x, y: self?.L.foodSpawn[0].y ?? home.y)) }
@@ -272,7 +302,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         let o = PlayObject(word: "poop", texture: tex, behaviour: .toy, size: L.foodSide * 1.25, tags: ["poop"])
         playground.add(o, at: L.chute)
         o.physicsBody?.applyImpulse(CGVector(dx: -60, dy: 40))
-        ArtLoader.play("upm_poop_plop", on: o)
+        playClip("upm_poop_plop", on: o)
         wobble(strength: 1.4)
         Sfx.fx(.plopSquish); Sfx.fx(.toot); Sfx.giggle()
         Burst.emit(.stars, at: L.chute, in: self, count: CalmMotion.enabled ? 0 : 12)
@@ -287,7 +317,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         let spin: SKAction = CalmMotion.enabled ? .fadeOut(withDuration: 0.3)
             : .group([.rotate(byAngle: -.pi * 4, duration: 0.9), .scale(to: 0.05, duration: 0.9), .move(to: L.toilet, duration: 0.9)])
         o.run(.sequence([spin, .removeFromParent()]))
-        if !ArtLoader.play("upm_toilet_swirl", on: toilet) { toilet.run(.sequence([.scale(to: 1.06, duration: 0.12), .scale(to: 1, duration: 0.2)])) }
+        if !playClip("upm_toilet_swirl", on: toilet) { toilet.run(.sequence([.scale(to: 1.06, duration: 0.12), .scale(to: 1, duration: 0.2)])) }
         Sfx.fx(.flush)
         pullHandle()
         Burst.emit(.bubbles, at: L.toilet, in: self, count: CalmMotion.enabled ? 0 : 16)
@@ -305,6 +335,9 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         let next = PoopMachineGame.skins[game.rounds % PoopMachineGame.skins.count]
         if !ArtLoader.exists("upm_machine_body"), let tex = ArtLoader.texture(next) {
             body.run(.sequence([.scale(to: 0.01, duration: CalmMotion.enabled ? 0 : 0.25), .setTexture(tex, resize: false), .scale(to: 1, duration: CalmMotion.enabled ? 0 : 0.3)]))
+        } else if ArtLoader.exists("upm_machine_body") {
+            applyBodyTint()                                       // the 3D body keeps its art; a new pastel tint each round
+            if !CalmMotion.enabled { body.run(.sequence([.scale(to: 1.06, duration: 0.15), .scale(to: 1, duration: 0.2)])) }
         }
     }
 

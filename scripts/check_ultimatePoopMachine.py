@@ -46,7 +46,7 @@ for needle, msg in [('accepts: { $0.tags.contains("food") }', 'hopper accepts dr
                     ('Phonics.shared.play([.line(Self.lines["round"]!), .line(FeedbackVoice.pick(FeedbackVoice.made))])', 'round line then celebration, in order'),
                     ('MascotEvent.funMoment.post()', 'Oopsy reacts to the plop'), ('MascotEvent.madeSomething.post()', 'Oopsy reacts to a finished round'),
                     ('override var accessibilityActionNames', 'VoiceOver actions'), ('CalmMotion.enabled', 'Reduce Motion respected'),
-                    ('ArtLoader.exists("upm_machine_body")', '3D flagship art drops in by name'), ('ArtLoader.play("upm_toilet_swirl"', 'clips play when supplied'),
+                    ('ArtLoader.exists("upm_machine_body")', '3D flagship art drops in by name'), ('playClip("upm_toilet_swirl", on: toilet)', 'clips play when supplied (complete only)'),
                     ('playground.release(o)', 'eaten/flushed objects leave play cleanly')]:
     check(needle in S, msg)
 lines = dict(re.findall(r'"(\w+)": "([^"]+)"', re.search(r'static let lines: \[String: String\] = \[(.*?)\]', S, re.S).group(1)))
@@ -85,6 +85,12 @@ for needle, msg in [('ArtLoader.texture("upm_hopper_lid") ?? lidFrames.first', '
                     ('if let p = playground.objects.first(where: { $0.tags.contains("poop") }) { flushAway(p); return }', 'handle = the existing flush (same as VoiceOver)'),
                     ('chompLid()', 'the lid chomps when food is eaten'), ('pullHandle()', 'the handle moves on a flush')]:
     check(needle in S, msg)
+for needle, msg in [('PoopMachineGame.completeClip(n, has:', 'every 3D clip plays only when complete'), ('guard !CalmMotion.enabled else { return true }', 'Reduce Motion: no clip texture swap (poop keeps its colour)'),
+                    ('playClip("upm_machine_wobble", on: body)', 'wobble clip complete-only'), ('playClip("upm_poop_plop", on: o)', 'plop clip complete-only'),
+                    ('applyBodyTint()', 'the 3D body changes tint each round')]:
+    check(needle in S, msg)
+check('ArtLoader.play(' not in S, 'UPM clips must go through playClip (complete-only), not ArtLoader.play')
+check('static let clipFrames: [String: Int] = ["upm_machine_wobble": 12, "upm_hopper_chomp": 8, "upm_poop_plop": 8, "upm_toilet_swirl": 12]' in G, 'clip frame counts out of step with flagship_assets.csv')
 check(S.count('flushAway(') >= 4 and 'game.flush()' in S, 'flush rules unchanged')
 check('upm_hopper_lid' not in read('art/manifest.json') and 'upm_flush_handle' not in read('art/manifest.json'), 'optional pieces must not change the completeness gate')
 check('lidCanvas = CGSize(width: 512, height: 320), handleCanvas = CGSize(width: 256, height: 256), artMargin: CGFloat = 24' in G

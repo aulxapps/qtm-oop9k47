@@ -106,4 +106,19 @@ final class PoopMachineGameTests: XCTestCase {
             for p in L.foodSpawn { XCTAssertGreaterThan(hypot(X.handle.x - p.x, X.handle.y - p.y), R + L.foodSide * 0.6, "\(sz): handle covers a food spawn") }
         }
     }
+
+    func testClipFrameCountsMatchTheAssetSpec() {
+        XCTAssertEqual(PoopMachineGame.clipFrames["upm_machine_wobble"], 12)
+        XCTAssertEqual(PoopMachineGame.clipFrames["upm_hopper_chomp"], PoopMachineGame.lidChompFrames)
+        XCTAssertEqual(PoopMachineGame.clipFrames["upm_poop_plop"], 8)
+        XCTAssertEqual(PoopMachineGame.clipFrames["upm_toilet_swirl"], 12)
+    }
+
+    func testThe3DBodyChangesTintEveryRound() {
+        XCTAssertNil(PoopMachineGame.bodyTint(round: 0), "round 1 shows the art as delivered")
+        for r in 1..<PoopMachineGame.bodyTints.count { XCTAssertNotNil(PoopMachineGame.bodyTint(round: r)) }
+        XCTAssertNil(PoopMachineGame.bodyTint(round: PoopMachineGame.bodyTints.count), "the cycle repeats")
+        XCTAssertNotNil(PoopMachineGame.bodyTint(round: -3), "never traps on an odd round count")
+        XCTAssertTrue((0.1...0.35).contains(PoopMachineGame.bodyTintBlend), "a gentle tint, the art stays recognisable")
+    }
 }

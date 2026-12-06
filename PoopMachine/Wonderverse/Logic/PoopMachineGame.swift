@@ -15,6 +15,14 @@ enum PoopMachineGame {
     static let poopsPerRound = 3
     /// Machine skins, one per round (bundled art).
     static let skins = ["machine_classic", "machine_turbo", "machine_rainbow"]
+    /// Frame counts of the optional 3D clips (art/handoff/flagship_assets.csv). A clip plays only when every frame
+    /// <clip>_00..<count-1> is bundled; a partial delivery never plays (the procedural motion runs instead).
+    static let clipFrames: [String: Int] = ["upm_machine_wobble": 12, "upm_hopper_chomp": 8, "upm_poop_plop": 8, "upm_toilet_swirl": 12]
+    /// With the single 3D machine body, each round still looks new: a gentle pastel tint per round (none, soft blue,
+    /// light green, cream), RGB 0…1, blended lightly so the art stays recognisable.
+    static let bodyTints: [(r: Double, g: Double, b: Double)?] = [nil, (0.78, 0.90, 1.0), (0.80, 0.95, 0.84), (1.0, 0.95, 0.84)]
+    static let bodyTintBlend: Double = 0.22
+    static func bodyTint(round: Int) -> (r: Double, g: Double, b: Double)? { bodyTints[((round % bodyTints.count) + bodyTints.count) % bodyTints.count] }
 
     enum Phase: Equatable { case hungry, full, ready }
 
