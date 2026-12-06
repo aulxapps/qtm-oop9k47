@@ -42,6 +42,14 @@ final class VoiceLibraryTests: XCTestCase {
         XCTAssertNil(VoiceLibrary.recording(for: entry("approved"), exists: { _ in false }), "missing file falls back to speech")
         XCTAssertNil(VoiceLibrary.recording(for: nil, exists: { _ in true }))
     }
+    func testSparseRecordingIndexPrefersPlayableCandidates() {
+        let pendingTeacher = VoiceLibrary.Entry(key: "teacher.pending", text: "Hello!", speaker: "teacher", file: nil, status: "device_speech", licence: nil)
+        let mascot = VoiceLibrary.Entry(key: "mascot.approved", text: "Hello!", speaker: "oopsy", file: "a.m4a", status: "approved", licence: "licensed")
+        let teacher = VoiceLibrary.Entry(key: "teacher.approved", text: "Hello", speaker: "teacher", file: "b.m4a", status: "approved", licence: "licensed")
+        let unlicensed = VoiceLibrary.Entry(key: "teacher.unlicensed", text: "Hello", speaker: "teacher", file: "c.m4a", status: "approved", licence: nil)
+        XCTAssertEqual(VoiceLibrary.recordedKeysByText([pendingTeacher, mascot, unlicensed])["hello"], ["mascot.approved"])
+        XCTAssertEqual(VoiceLibrary.recordedKeysByText([pendingTeacher, mascot, teacher, unlicensed])["hello"], ["teacher.approved", "mascot.approved"])
+    }
     func testManifestCoversEveryRouteLine() {
         let m = VoiceLibrary.load(Bundle.main)
         for (id, l) in RouteAudio.lines {
