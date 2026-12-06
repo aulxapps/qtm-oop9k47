@@ -220,11 +220,17 @@ enum Burst {
         UIColor(red: 0.79, green: 0.66, blue: 1.0, alpha: 1),
     ]
 
+    /// How many particles a burst may use: every burst is capped small under Reduce Motion; 0 or less is none.
+    static func budget(_ count: Int, calm: Bool) -> Int { max(0, calm ? min(count, 4) : count) }
+
     @discardableResult
     static func emit(_ kind: Kind, at p: CGPoint, in parent: SKNode, count: Int = 14, scale: CGFloat = 1, z: CGFloat = 500) -> SKNode {
         let holder = SKNode()
         holder.position = p
         holder.zPosition = z
+        let calm = CalmMotion.enabled
+        let count = budget(count, calm: calm)
+        guard count > 0 else { return holder }                // 0 means no burst at all (it used to still emit one per colour)
         parent.addChild(holder)
         let colors: [UIColor]
         let tex: SKTexture
@@ -247,14 +253,14 @@ enum Burst {
             e.particleLifetime = kind == .foam ? 1.8 : 1.1
             e.particleLifetimeRange = 0.4
             e.emissionAngleRange = .pi * 2
-            e.particleSpeed = (kind == .foam ? 90 : 420) * scale
-            e.particleSpeedRange = 260 * scale
+            e.particleSpeed = (kind == .foam ? 90 : 420) * scale * (calm ? 0.35 : 1)   // Reduce Motion: a soft local puff, no spray
+            e.particleSpeedRange = 260 * scale * (calm ? 0.35 : 1)
             e.yAcceleration = (kind == .bubbles || kind == .foam) ? 160 * scale : -900 * scale
             e.particleAlphaSpeed = -0.8
             e.particleScale = (kind == .bubbles || kind == .foam ? 0.55 : 0.45) * scale
             e.particleScaleRange = 0.25 * scale
             e.particleRotationRange = .pi
-            e.particleRotationSpeed = kind == .bubbles ? 0 : 3
+            e.particleRotationSpeed = kind == .bubbles || calm ? 0 : 3
             e.particleBlendMode = kind == .sparkles ? .add : .alpha
             holder.addChild(e)
         }

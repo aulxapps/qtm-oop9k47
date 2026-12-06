@@ -23,6 +23,6 @@ final class MusicalWaterParkScene: StepsGameScene {
         super.reacted(to: step, item: item)
         guard item == nil else { return }
         Sfx.chime(Self.song[note % Self.song.count]); note += 1
-        Burst.emit(.droplets, at: heroCentre, in: self, count: 10)
+        Burst.emit(.droplets, at: heroCentre, in: self, count: CalmMotion.enabled ? 3 : 10)
     }
 }
