@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "file": "upm_hopper_lid.png",
+      "sha256": "1bc324b14e3e44b423a7f07364f8f2683a1e77406bfc5b2f42a441ff0f18e19a",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_00.png",
+      "sha256": "1bc324b14e3e44b423a7f07364f8f2683a1e77406bfc5b2f42a441ff0f18e19a",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_01.png",
+      "sha256": "8f2c2755dfca50bf8c46beef1d039f1a9fbe8eabe34fdf0a8a51ffd5782fff55",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_02.png",
+      "sha256": "6e69c10e67f2c7b011b34bf3f5669ef12f4c7fd9b7a1085937dc9383c10b1ecc",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_03.png",
+      "sha256": "2fc8a5f1436508ee04d8326890f763dd63c4a1f33e5824a52bb112804f30b6d4",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_04.png",
+      "sha256": "2fc8a5f1436508ee04d8326890f763dd63c4a1f33e5824a52bb112804f30b6d4",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_05.png",
+      "sha256": "6e69c10e67f2c7b011b34bf3f5669ef12f4c7fd9b7a1085937dc9383c10b1ecc",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_06.png",
+      "sha256": "8f2c2755dfca50bf8c46beef1d039f1a9fbe8eabe34fdf0a8a51ffd5782fff55",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_hopper_chomp_07.png",
+      "sha256": "1bc324b14e3e44b423a7f07364f8f2683a1e77406bfc5b2f42a441ff0f18e19a",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    },
+    {
+      "file": "upm_flush_handle.png",
+      "sha256": "499caaf3dc4ad958aaa6672477c2cce5456c3d8a6637020822741d2a6e98f970",
+      "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets"
+    }
+  ]
+}
