@@ -562,7 +562,11 @@ extension UIFont {
 
 /// System "Reduce Motion": games keep their feedback but drop sweeping, spinning and drifting movement.
 enum CalmMotion {
-    static var enabled: Bool { UIAccessibility.isReduceMotionEnabled || UserDefaults.standard.bool(forKey: "reduceMotion") }
+    static var enabled: Bool { UIAccessibility.isReduceMotionEnabled || UserDefaults.standard.bool(forKey: "reduceMotion") || uiTesting }
+    /// Set only by the UI tests (OOPSY_UI_TESTING=1): endless SwiftUI animations keep the main thread from ever
+    /// going idle, and XCUITest then waits ~2 minutes before every query (build 6b158dec: 134 s for a 5 s test).
+    /// Calm motion pauses them; the games themselves behave as they do under the system's Reduce Motion.
+    static let uiTesting = ProcessInfo.processInfo.environment["OOPSY_UI_TESTING"] == "1"
     /// Reaction motions under Reduce Motion: rotations and flips become a gentle hop.
     static func adjust(_ m: AlphabetLoop.Motion) -> AlphabetLoop.Motion {
         guard enabled else { return m }

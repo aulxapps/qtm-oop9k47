@@ -97,6 +97,7 @@ extension XCUIApplication {
     static func oopsy() -> XCUIApplication {
         let app = XCUIApplication()
         app.launchEnvironment["OOPSY_SILENT_AUDIO"] = "1"
+        app.launchEnvironment["OOPSY_UI_TESTING"] = "1"   // calm motion: lets XCUITest see the app go idle
         return app
     }
 }

@@ -243,7 +243,7 @@ struct LibraryBackdrop: View {
             // lowest row of covers legible over the rug (the old 25-35% white wash made rooms look faded).
             LinearGradient(colors: [.clear, .clear, .white.opacity(0.12)], startPoint: .top, endPoint: .bottom)
             WorldMotifs(world: world)           // the world's own floating 3D toys (FUN: balloons, hearts, stars; LEARN: ABC 123)
-            TimelineView(.animation) { tl in
+            TimelineView(.animation(paused: CalmMotion.enabled)) { tl in
                 Canvas { ctx, size in
                     let t = tl.date.timeIntervalSinceReferenceDate
                     for i in 0..<36 {
@@ -275,9 +275,9 @@ struct GameCoverCard: View {
     @ScaledMetric(relativeTo: .headline) private var titleSize: CGFloat = 17   // Dynamic Type
 
     var body: some View {
-        TimelineView(.animation(minimumInterval: 1.0 / 30)) { tl in
+        TimelineView(.animation(minimumInterval: 1.0 / 30, paused: CalmMotion.enabled)) { tl in
             let t = tl.date.timeIntervalSinceReferenceDate
-            let bob = UIAccessibility.isReduceMotionEnabled ? 0 : sin(t * 1.6 + Double(index) * 0.9) * 4
+            let bob = CalmMotion.enabled ? 0 : sin(t * 1.6 + Double(index) * 0.9) * 4
             card
                 .offset(y: bob)
                 .rotationEffect(.degrees(shaking ? sin(t * 60) * 5 : 0))
