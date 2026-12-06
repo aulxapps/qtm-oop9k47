@@ -15,6 +15,35 @@ record() { echo "$1=$2" >> "$RES"; echo "== $1: $2"; }
 errors() {   # compiler / test / linker errors from a log, de-duplicated, first 80
   grep -E "error:|: error |\*\* (BUILD|TEST|ARCHIVE) FAILED|Testing failed|failed \(|XCTAssert|Fatal error|linker command failed|Undefined symbol|signal kill|Could not find|is unavailable|no such module" "$1" 2>/dev/null | awk '!seen[$0]++' | head -80
 }
+crash_reports() {   # diagnostics only: the app's newest crash reports (reason + crashing stack) and failing tests
+  local name=$1 f
+  for f in $(ls -t "$HOME"/Library/Logs/DiagnosticReports/PoopMachine*.ips "$HOME"/Library/Logs/DiagnosticReports/xctest*.ips 2>/dev/null | head -2); do
+    echo "---- $name: crash report $(basename "$f") ----"
+    python3 - "$f" <<'PY' 2>/dev/null || head -60 "$f"
+import json, sys
+raw = open(sys.argv[1]).read().split('\n', 1)
+d = json.loads(raw[1]) if len(raw) > 1 else {}
+print('exception:', json.dumps(d.get('exception', {})), '| termination:', json.dumps(d.get('termination', {}))[:600])
+for k in ('asi', 'lastExceptionBacktrace'):
+    if d.get(k): print(k, json.dumps(d[k])[:1500])
+imgs = d.get('usedImages', []); th = d.get('threads', [])
+ft = d.get('faultingThread', 0)
+if th and ft < len(th):
+    for fr in th[ft].get('frames', [])[:40]:
+        img = imgs[fr.get('imageIndex', 0)].get('name', '?') if imgs else '?'
+        print(' ', img, fr.get('symbol', ''), fr.get('sourceFile', ''), fr.get('sourceLine', ''))
+PY
+  done
+  local x; x=$(ls -td "$OUT"/*.xcresult 2>/dev/null | head -1)          # the bundle this run just wrote
+  if [ -n "$x" ] && [ -d "$x" ]; then
+    for x in "$x"; do
+      xcrun xcresulttool get test-results summary --path "$x" 2>/dev/null | python3 -c 'import json,sys
+try: d=json.load(sys.stdin)
+except Exception: sys.exit(0)
+for t in d.get("testFailures", [])[:25]: print("  FAILED", t.get("testIdentifierString", t.get("testName","")), "-", (t.get("failureText","") or "")[:300])' 2>/dev/null || true
+    done
+  fi
+}
 run() {      # run NAME command...  → full log, errors to $DIAG/NAME.txt and the console, result line
   local name=$1; shift
   if [ -n "$BLOCKED" ]; then record "$name" skipped_build_failed; return; fi
@@ -26,6 +55,7 @@ run() {      # run NAME command...  → full log, errors to $DIAG/NAME.txt and t
     errors "$LOGS/$name.log" > "$DIAG/$name.txt"
     echo "---- $name: errors (full log: logs/$name.log) ----"; cat "$DIAG/$name.txt"
     echo "---- $name: last 40 lines ----"; tail -40 "$LOGS/$name.log"
+    crash_reports "$name"
   fi
   return $rc
 }
