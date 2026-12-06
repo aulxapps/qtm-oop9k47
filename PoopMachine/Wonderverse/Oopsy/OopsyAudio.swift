@@ -154,7 +154,7 @@ final class OopsyAudio {
 
     /// Any new narration also quietly ends the jingle, so voice and music never overlap.
     func stopVoice(keepingNarrator: Bool = false) {
-        voice?.stop(); voice = nil; Phonics.shared.stop()
+        voice?.stop(); voice = nil; Phonics.shared.stop(); VoiceLibrary.shared.stop()
         if !keepingNarrator { LearningNarrator.shared.stop() }   // one voice at a time across the app
         if let m = music, m.isPlaying { m.setVolume(0, fadeDuration: 0.25); DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { m.stop() } }
         music = nil; musicEnds = .distantPast
