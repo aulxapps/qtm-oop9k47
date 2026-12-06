@@ -3,9 +3,9 @@
   "total_cap": 500,
   "reserved": [
     {
-      "owner": "ChatGPT",
-      "branch": "chatgpt/cc0-audio-sourcing",
-      "what": "further CC0/free commercially licensed effects or music, only where a real gap exists",
+      "owner": "ChatGPT (producer)",
+      "branch": "chatgpt/elevenlabs-voice-batch-1 or a new effects branch",
+      "what": "30 game-specific effects in art/handoff/effects_batch_30.csv (ElevenLabs sound effects, existing Starter credits), routed by SampleFX",
       "count": 30
     }
   ],
@@ -17,7 +17,43 @@
     "bundled": {
       "oopsy_cc0_placement.wav": "object settles into a target (shared Playground snap): the only role with no sound today"
     },
-    "not_bundled": "soft_tap, selection, short_success, light_tinkle, playful_pluck, transition: existing sounds already cover tap (Sfx.click), correct (star_sparkle), completion (celebration), doors (door_magic/fun_boing/learning_chime) and transitions (gentle_whoosh). They stay in audio/review as candidates and do not count against the cap."
+    "not_bundled": "soft_tap, selection, short_success, light_tinkle, playful_pluck, transition: existing sounds already cover tap (Sfx.click), correct (star_sparkle), completion (celebration), doors (door_magic/fun_boing/learning_chime) and transitions (gentle_whoosh). They stay in audio/review as candidates and do not count against the cap.",
+    "planned": {
+      "oopsy_fx_moo.wav": "happyFarm main action; every synthesised moo (animal games, Silly Sounds, Animal Safari)",
+      "oopsy_fx_meow.wav": "all cat voices (animal games, Silly Sounds)",
+      "oopsy_fx_woof.wav": "all dog voices",
+      "oopsy_fx_oink.wav": "all pig voices",
+      "oopsy_fx_baa.wav": "all sheep voices",
+      "oopsy_fx_dino_roar.wav": "every synthesised roar (Dino Stomp, Animal Safari, dinosaurs, lions)",
+      "oopsy_fx_ribbit.wav": "all frog voices",
+      "oopsy_fx_cluck.wav": "all chicken voices",
+      "oopsy_fx_neigh.wav": "all horse voices",
+      "oopsy_fx_elephant_trumpet.wav": "all elephant voices",
+      "oopsy_fx_bee_buzz.wav": "all bee voices",
+      "oopsy_fx_toy_engine.wav": "roadSafetyTown main action; Phonics Express car \"Vroom!\"",
+      "oopsy_fx_egg_tap.wav": "every egg tap before hatching (Dinosaur Nursery, Surprise Egg Kingdom, Alphabet Village)",
+      "oopsy_fx_egg_hatch.wav": "every egg hatch; surpriseEggKingdom main action",
+      "oopsy_fx_icecream_scoop.wav": "iceCreamFactory main action",
+      "oopsy_fx_sand_squish.wav": "kineticSand main action",
+      "oopsy_fx_paint_swish.wav": "paintStudio main action",
+      "oopsy_fx_hammer_build.wav": "constructionParadise and numberConstruction main action",
+      "oopsy_fx_train_whistle.wav": "Pattern Railway, Phonics Express departure, Magical Train Journey start",
+      "oopsy_fx_treasure_chest.wav": "pirateIsland main action",
+      "oopsy_fx_robot_beep.wav": "robotWorkshop and buildARobot main action",
+      "oopsy_fx_rocket_launch.wav": "Space Station launch step; discoverUniverse main action",
+      "oopsy_fx_snow_crunch.wav": "snowWonderland main action",
+      "oopsy_fx_gentle_rain.wav": "weatherScientist main action",
+      "oopsy_fx_water_splash.wav": "signature splash: animalSpa, magicalBeach, pottyAdventure (routeSound .splash)",
+      "oopsy_fx_bubble_pop.wav": "floating bubbles in the shared playground, Ocean Paradise taps, oceanLab, iceCream-free pop signatures (whatHappensNext; routeSound .pop)",
+      "oopsy_fx_oven_ding.wav": "Little Bakery: the cake is ready",
+      "oopsy_fx_sprout_pop.wav": "seedToFlower main action",
+      "oopsy_fx_heartbeat.wav": "animalDoctor main action",
+      "oopsy_fx_dino_stomp.wav": "Dino Stomp stomp"
+    },
+    "reused_existing": {
+      "oopsy_preview_duck_quack_cartoon.wav": "every synthesised quack",
+      "oopsy_preview_bubble_pop.wav": "every synthesised fish bloop"
+    }
   },
   "launch_words": [
     "aeroplane",

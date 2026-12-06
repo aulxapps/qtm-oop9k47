@@ -259,6 +259,84 @@ enum SfxSample {
     static let all = [placement]
 }
 
+/// Game-specific one-shots (owner, 6 Dec 2026 15:58: lively, meaningful effects instead of generic tones). Each has a
+/// stable bundled filename in PoopMachine/Audio/OopsyEffects and a synthesised fallback, so a missing file never
+/// silences a game. Gentle only: nothing harsh or alarming; short (under 3 s); played through the same sound engine,
+/// so the parent Sound switch applies. Provenance: release/audio_budget.json + the producer's manifest.
+enum SampleFX: String, CaseIterable {
+    // animals (replace the synthesised voices everywhere)
+    case moo, meow, woof, oink, baa, roar = "dino_roar", ribbit, cluck, neigh, trumpet = "elephant_trumpet", buzz = "bee_buzz"
+    // game actions
+    case eggTap = "egg_tap", eggHatch = "egg_hatch", iceCream = "icecream_scoop", sand = "sand_squish", paint = "paint_swish",
+         build = "hammer_build", trainWhistle = "train_whistle", treasure = "treasure_chest", robot = "robot_beep", rocket = "rocket_launch",
+         snow = "snow_crunch", rain = "gentle_rain", splash = "water_splash", bubbles = "bubble_pop", engine = "toy_engine", ovenDing = "oven_ding",
+         sprout = "sprout_pop", heartbeat, dinoStomp = "dino_stomp"
+    // existing original clips reused (OopsyPreview), no new file
+    case quack, bloop
+
+    var file: String {
+        switch self {
+        case .quack: return "oopsy_preview_duck_quack_cartoon"
+        case .bloop: return "oopsy_preview_bubble_pop"
+        default: return "oopsy_fx_" + rawValue
+        }
+    }
+    /// True for clips that come from the new effects batch (the others already ship).
+    var isNew: Bool { self != .quack && self != .bloop }
+
+    var fallback: Sound {
+        switch self {
+        case .moo: return .voice(.moo)
+        case .meow: return .voice(.meow)
+        case .woof: return .voice(.woof)
+        case .oink: return .voice(.oink)
+        case .baa: return .voice(.baa)
+        case .roar: return .voice(.roar)
+        case .ribbit: return .voice(.ribbit)
+        case .cluck: return .voice(.cluck)
+        case .neigh: return .voice(.neigh)
+        case .trumpet: return .voice(.trumpet)
+        case .buzz: return .voice(.buzz)
+        case .quack: return .voice(.quack)
+        case .bloop: return .voice(.bloop)
+        case .eggTap: return .squeak(0)
+        case .eggHatch: return .tada
+        case .iceCream, .sprout: return .pop(1)
+        case .sand: return .squeak(2)
+        case .paint, .splash: return .splash(0)
+        case .engine: return .toot(0)
+        case .build: return .plop(0)
+        case .trainWhistle: return .toot(1)
+        case .treasure, .ovenDing: return .chime(88)
+        case .robot: return .click
+        case .rocket, .snow, .rain: return .whoosh
+        case .bubbles: return .pop(3)
+        case .heartbeat: return .plop(2)
+        case .dinoStomp: return .boom(7)
+        }
+    }
+
+    /// The recording that replaces a synthesised animal voice, if any (siren and tweet stay synthesised).
+    static func animal(_ a: AnimalVoice) -> SampleFX? {
+        switch a {
+        case .moo: return .moo
+        case .meow: return .meow
+        case .woof: return .woof
+        case .oink: return .oink
+        case .baa: return .baa
+        case .roar: return .roar
+        case .ribbit: return .ribbit
+        case .cluck: return .cluck
+        case .neigh: return .neigh
+        case .trumpet: return .trumpet
+        case .buzz: return .buzz
+        case .quack: return .quack
+        case .bloop: return .bloop
+        case .tweet, .siren, .honk: return nil
+        }
+    }
+}
+
 enum Sfx {
     static func boing() { SoundEngine.shared.play(.boing) }
     static func giggle() { SoundEngine.shared.play(.giggle(Int.random(in: 0...2))) }
@@ -272,6 +350,11 @@ enum Sfx {
     static func splash() { SoundEngine.shared.play(.splash(Int.random(in: 0...2)), minInterval: 0.08) }
     static func squeak() { SoundEngine.shared.play(.squeak(Int.random(in: 0...3)), minInterval: 0.09) }
     static func click() { SoundEngine.shared.play(.click) }
+    /// A game-specific effect: the bundled clip when present, otherwise its synthesised fallback.
+    static func fx(_ e: SampleFX, volume: Float = 0.9) {
+        let engine = SoundEngine.shared
+        if engine.canPlaySample(e.file) { engine.play(.sample(e.file), volume: volume, minInterval: 0.15) } else { engine.play(e.fallback, volume: volume) }
+    }
     /// Soft "landed" tick when an object settles into a target (Kenney Interface Sounds drop_001, CC0; provenance in
     /// audio/review/oopsy-cc0-kenney/manifest.json). Quiet, so a game's own reaction stays on top.
     static func place() { SoundEngine.shared.play(.sample(SfxSample.placement), volume: 0.7, minInterval: 0.12) }

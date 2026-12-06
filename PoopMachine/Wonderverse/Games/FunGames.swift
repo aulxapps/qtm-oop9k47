@@ -334,7 +334,7 @@ final class OceanParadiseScene: PlaygroundScene {
     private var met: Set<String> = []
     private var celebrated = false
     override func afterSetUp() { Phonics.shared.say("Splash! Let's explore the ocean!") }
-    override func emptyTap(at p: CGPoint) { Burst.emit(.bubbles, at: p, in: self, count: 12); Sfx.pop() }
+    override func emptyTap(at p: CGPoint) { Burst.emit(.bubbles, at: p, in: self, count: 12); Sfx.fx(.bubbles) }
     /// Saying hello (a tap) to every sea friend is the gentle milestone: one celebration, then free play carries on.
     override func playgroundTapped(_ o: PlayObject) {
         guard PlayMilestone.seaFriends.contains(o.word), met.insert(o.word).inserted, !celebrated,
@@ -433,7 +433,7 @@ final class TrainJourneyScene: PlaygroundScene {
 
     override func handleTap(at p: CGPoint) -> Bool {
         if cars[0].contains(p) {
-            running.toggle(); Sfx.toot()
+            running.toggle(); Sfx.fx(.trainWhistle)
             Phonics.shared.say(running ? "Choo choo! Off we go!" : "Stop!")
             return true
         }

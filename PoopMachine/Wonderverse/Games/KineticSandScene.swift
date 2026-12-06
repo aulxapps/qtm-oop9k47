@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `kineticSand` · Kinetic Sand Playground. Plans in Logic/KineticSandGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Press, mould, smooth and slice soft play sand.
 final class KineticSandScene: StepsGameScene {
-    override var routeSound: RouteSound { .squeak }   // kineticSand: its own sound for its main action
+    override var routeSound: RouteSound { .sand }   // kineticSand: its own sound for its main action
     override var plans: [[MakeStep]] { KineticSandGame.plans }
     override var standIns: [String: String] { KineticSandGame.standIns }
     override var tripsKey: String { "kineticSand.rounds" }

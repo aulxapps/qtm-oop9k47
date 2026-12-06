@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `robotWorkshop` · Robot Workshop. Plans in Logic/RobotWorkshopGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Three robots need help: new power, a little oil, and a spring to dance.
 final class RobotWorkshopScene: StepsGameScene {
-    override var routeSound: RouteSound { .click }   // robotWorkshop: its own sound for its main action
+    override var routeSound: RouteSound { .robot }   // robotWorkshop: its own sound for its main action
     override var plans: [[MakeStep]] { RobotWorkshopGame.plans }
     override var standIns: [String: String] { RobotWorkshopGame.standIns }
     override var tripsKey: String { "robotWorkshop.rounds" }

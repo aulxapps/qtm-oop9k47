@@ -55,3 +55,15 @@ templates) stays device speech. Paste-ready sheets: `art/handoff/voice_sheet_tea
 - Lookups are by key (route invitations/reactions, welcome, celebration) or by the exact words a game already says.
 
 Teacher voice: ElevenLabs **Emily** (calm, clear female Australian), voice ID `zMK1eWY5DTw3Jjb8efU8`, Eleven v4. Oopsy: `SEY6HVuhAl7wbjIIBXi2`.
+
+## Game-specific effects (owner, 6 Dec 2026 15:58)
+`SampleFX` (WonderKit.swift) names 30 lively, gentle effects plus two existing clips that are reused, each with a synthesised fallback, so
+a missing file never silences a game. Real animal recordings replace the synthesised voices everywhere (`SoundEngine.play`
+swaps `.voice(.moo)` for the clip when it is bundled); siren and tweet stay synthesised. The existing 24 kHz OopsyPreview quack
+and bubble-pop clips are reused for every quack and fish bloop (no new files; the loader converts them). Routing:
+games' signature sounds (`routeSound`: ice-cream scoop, sand squish, paint splat, hammer, egg hatch, treasure chest, robot,
+rocket, snow, rain, water splash, bubbles, sprout, heartbeat, toy engine, moo), egg taps and hatching in the shared kit, train whistle
+(Pattern Railway, Phonics Express, Magical Train Journey), Space Station launch, Little Bakery oven ding, Ocean Paradise bubbles,
+Dino Stomp stomp. Production sheet: `art/handoff/effects_batch_30.csv` (prompt, target length, filename, events). Ingest:
+`python3 scripts/ingest_effects.py <folder> --licence "..."` trims silence, refuses >3 s / silent / clipped, makes mono 44.1 kHz
+WAV at -6 dBFS peak (the synthesised sounds' level), and records provenance in `release/effects_provenance.json`.

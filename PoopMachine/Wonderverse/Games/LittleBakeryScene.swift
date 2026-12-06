@@ -262,7 +262,7 @@ final class LittleBakeryScene: PlaygroundScene {
             fill.xScale = max(0.001, CGFloat(game.bake))
             if game.tick(dt) {
                 bowl.removeAction(forKey: "bake"); bowl.setScale(1)
-                Sfx.chime(91); enter(); say("Ding! Time to decorate!")
+                Sfx.fx(.ovenDing); enter(); say("Ding! Time to decorate!")
             }
         default: break
         }

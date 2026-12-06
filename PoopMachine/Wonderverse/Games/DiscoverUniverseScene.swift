@@ -4,7 +4,7 @@ import UIKit
 /// LEARN · `discoverUniverse` · Discover the Universe. Table in Logic/UniverseGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. The telescope shows a shape: find what it is in the sky.
 final class DiscoverUniverseScene: QuizGameScene {
-    override var routeSound: RouteSound { .sparkle }   // discoverUniverse: its own sound for its main action
+    override var routeSound: RouteSound { .rocket }   // discoverUniverse: its own sound for its main action
     override var table: [QuizRound] { UniverseGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

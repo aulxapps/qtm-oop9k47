@@ -5,21 +5,38 @@ import QuartzCore
 /// weather lab…). Chosen per game by overriding `routeSound` in that game's scene; the shared kits play it.
 enum RouteSound: String, CaseIterable {
     case none, splash, whoosh, sparkle, toot, boing, giggle, pop, squeak, drum, click, chime
+    // game-specific clips (SampleFX), each with a synthesised fallback
+    case iceCream, sand, paint, build, egg, treasure, robot, rocket, snow, rain, bubbles, sprout, heartbeat, engine, moo
 
     func play() {
         switch self {
         case .none: break
-        case .splash: Sfx.splash()
+        case .splash: Sfx.fx(.splash)
         case .whoosh: Sfx.whoosh()
         case .sparkle: Sfx.sparkle()
         case .toot: Sfx.toot()
         case .boing: Sfx.boing()
         case .giggle: Sfx.giggle()
-        case .pop: Sfx.pop()
+        case .pop: Sfx.fx(.bubbles)
         case .squeak: Sfx.squeak()
         case .drum: Sfx.drum()
         case .click: Sfx.click()
         case .chime: Sfx.chime(91)
+        case .iceCream: Sfx.fx(.iceCream)
+        case .sand: Sfx.fx(.sand)
+        case .paint: Sfx.fx(.paint)
+        case .build: Sfx.fx(.build)
+        case .egg: Sfx.fx(.eggHatch)
+        case .treasure: Sfx.fx(.treasure)
+        case .robot: Sfx.fx(.robot)
+        case .rocket: Sfx.fx(.rocket)
+        case .snow: Sfx.fx(.snow)
+        case .rain: Sfx.fx(.rain)
+        case .bubbles: Sfx.fx(.bubbles)
+        case .sprout: Sfx.fx(.sprout)
+        case .heartbeat: Sfx.fx(.heartbeat)
+        case .engine: Sfx.fx(.engine)
+        case .moo: Sfx.fx(.moo)
         }
     }
 }

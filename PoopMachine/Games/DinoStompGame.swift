@@ -111,7 +111,7 @@ final class DinoStompGame: MiniGame {
 
     private func stomp() {
         shake(0.5)
-        play(.boom(7), volume: 0.9)
+        Sfx.fx(.dinoStomp)
         Haptics.thump()
         for _ in 0..<26 {
             particles.add(Particle(kind: .dot, p: CGPoint(x: dinoX + CGFloat.random(in: -70...70), y: ground),

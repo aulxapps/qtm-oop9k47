@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `iceCreamFactory` · Ice Cream Factory. Plans in Logic/IceCreamGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Churn, scoop, decorate and serve a sundae, a cone and an ice lolly.
 final class IceCreamFactoryScene: StepsGameScene {
-    override var routeSound: RouteSound { .pop }   // iceCreamFactory: its own sound for its main action
+    override var routeSound: RouteSound { .iceCream }   // iceCreamFactory: its own sound for its main action
     override var plans: [[MakeStep]] { IceCreamGame.plans }
     override var standIns: [String: String] { IceCreamGame.standIns }
     override var tripsKey: String { "iceCreamFactory.rounds" }

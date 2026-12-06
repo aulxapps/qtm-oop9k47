@@ -4,7 +4,7 @@ import UIKit
 /// LEARN · `weatherScientist` · Little Weather Scientist. Table in Logic/WeatherGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Look at the weather, then choose what we need for it.
 final class WeatherScientistScene: QuizGameScene {
-    override var routeSound: RouteSound { .whoosh }   // weatherScientist: its own sound for its main action
+    override var routeSound: RouteSound { .rain }   // weatherScientist: its own sound for its main action
     override var table: [QuizRound] { WeatherGame.rounds }
     override var perTrip: Int { 4 }
     override var promptShare: CGFloat { 0.5 }

@@ -45,9 +45,29 @@ import hashlib
 KM = json.load(open(R('audio/review/oopsy-cc0-kenney/manifest.json')))
 KSHA = {a['file']: a['sha256'] for a in KM['assets']}
 check(KM['license'] == 'CC0-1.0' and os.path.exists(R('audio/review/oopsy-cc0-kenney/LICENSE.txt')), 'CC0 provenance missing')
+FXP = json.load(open(R('release/effects_provenance.json')))['files'] if os.path.exists(R('release/effects_provenance.json')) else {}
 for f in os.listdir(R('PoopMachine/Audio/OopsyEffects')):
-    check(KSHA.get(f) == hashlib.sha256(open(R('PoopMachine/Audio/OopsyEffects/' + f), 'rb').read()).hexdigest(), f'effect {f} has no matching CC0 provenance')
-    check(f in BUDGET['effects']['bundled'], f'effect {f} bundled without a recorded role')
+    h = hashlib.sha256(open(R('PoopMachine/Audio/OopsyEffects/' + f), 'rb').read()).hexdigest()
+    check(KSHA.get(f) == h or FXP.get(f, {}).get('sha256') == h, f'effect {f} has no matching provenance (CC0 manifest or release/effects_provenance.json)')
+    check(f in BUDGET['effects']['bundled'] or f in BUDGET['effects'].get('planned', {}), f'effect {f} bundled without a recorded role')
+    check(FXP.get(f, {}).get('licence') or KSHA.get(f), f'effect {f} has no licence evidence')
+# Game-specific effects: the Swift names, the production sheet and the budget plan agree; reused clips exist.
+import csv as _csv
+WKS = read('PoopMachine/Wonderverse/Kit/WonderKit.swift')
+cases = re.search(r'enum SampleFX: String, CaseIterable \{(.*?)var file', WKS, re.S).group(1)
+names = set()
+for part in re.sub(r'//[^\n]*', '', cases).replace('case ', ',').replace('\n', ',').split(','):
+    m = re.match(r'\s*(\w+)(?:\s*=\s*"(\w+)")?', part)
+    if m and m.group(1): names.add(m.group(2) or m.group(1))
+names -= {'quack', 'bloop'}
+sheet = {r['filename'][len('oopsy_fx_'):-4] for r in _csv.DictReader(open(R('art/handoff/effects_batch_30.csv'), encoding='utf-8'))}
+check(names == sheet and len(sheet) <= 30, f'SampleFX names and the effects sheet differ: {sorted(names ^ sheet)}')
+check({f'oopsy_fx_{n}.wav' for n in sheet} == set(BUDGET['effects'].get('planned', {})), 'effects plan in the budget is out of date')
+check(sum(r['count'] for r in BUDGET['reserved']) >= len(sheet) - sum(1 for n in sheet if os.path.exists(R(f'PoopMachine/Audio/OopsyEffects/oopsy_fx_{n}.wav'))), 'not enough budget reserved for the remaining effects')
+for f in BUDGET['effects']['reused_existing']: check(os.path.exists(R('PoopMachine/Audio/OopsyPreview/' + f)), f'reused clip {f} missing')
+check('Sfx.fx(.eggHatch)' in read('PoopMachine/Wonderverse/Kit/Playground.swift') and 'Sfx.fx(.eggTap)' in read('PoopMachine/Wonderverse/Kit/Playground.swift'), 'egg effects not wired')
+check('SampleFX.animal(a)' in read('PoopMachine/Audio/SoundEngine.swift'), 'animal recordings not routed')
+check('AVAudioConverter' in read('PoopMachine/Audio/SoundEngine.swift'), 'sample loader cannot convert 24 kHz clips')
 WK = read('PoopMachine/Wonderverse/Kit/WonderKit.swift')
 for n in re.findall(r'static let \w+ = "(oopsy_cc0_\w+)"', WK):
     check(os.path.exists(R(f'PoopMachine/Audio/OopsyEffects/{n}.wav')), f'effect {n} referenced but not bundled')

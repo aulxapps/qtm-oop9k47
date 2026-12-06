@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `constructionParadise` · Construction Paradise. Plans in Logic/ConstructionGame.swift; steps, tray, big
 /// button, pacing, progress and VoiceOver come from StepsGameScene. Build a house, a tower, a bridge.
 final class ConstructionParadiseScene: StepsGameScene {
-    override var routeSound: RouteSound { .drum }   // constructionParadise: its own sound for its main action
+    override var routeSound: RouteSound { .build }   // constructionParadise: its own sound for its main action
     override var plans: [[MakeStep]] { ConstructionGame.plans }
     override var standIns: [String: String] { ConstructionGame.standIns }
     override var tripsKey: String { "constructionParadise.builds" }

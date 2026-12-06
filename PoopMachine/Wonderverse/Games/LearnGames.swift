@@ -396,7 +396,7 @@ final class PhonicsExpressScene: PlaygroundScene {
         Burst.emit(.stars, at: CGPoint(x: 0, y: size.height * 0.15), in: self, count: 24)
         run(.wait(forDuration: 2.2)) { [weak self] in
             guard let self else { return }
-            Sfx.toot()
+            Sfx.fx(.trainWhistle)
             let riders = self.cars.compactMap { $0.contents.first }
             for o in self.playground.objects where !riders.contains(o) { self.playground.remove(o) }
             riders.forEach { $0.run(.moveBy(x: self.size.width * 1.4, y: 0, duration: 1.4)) }
@@ -505,7 +505,7 @@ final class ShapeFactoryScene: PlaygroundScene {
             guard let self else { return }
             let move: SKAction
             switch b.name {
-            case "car": Phonics.shared.say("Vroom! The car is alive!"); Sfx.toot(); move = .moveBy(x: self.size.width * 1.3, y: 0, duration: 1.5)
+            case "car": Phonics.shared.say("Vroom! The car is alive!"); Sfx.fx(.engine); move = .moveBy(x: self.size.width * 1.3, y: 0, duration: 1.5)
             case "rocket": Phonics.shared.say("Three, two, one, blast off!"); Sfx.whoosh(); move = .moveBy(x: 0, y: self.size.height * 1.2, duration: 1.6)
             default: Phonics.shared.say("A house! Hello, little house!"); Sfx.chime(); move = .sequence([.scale(to: 1.08, duration: 0.3), .scale(to: 1, duration: 0.3)])
             }

@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `pirateIsland` · Pirate Discovery Island. Plans in Logic/PirateGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Read the map, sail to the island, dig, and fill the treasure chest.
 final class PirateIslandScene: StepsGameScene {
-    override var routeSound: RouteSound { .toot }   // pirateIsland: its own sound for its main action
+    override var routeSound: RouteSound { .treasure }   // pirateIsland: its own sound for its main action
     override var plans: [[MakeStep]] { PirateGame.plans }
     override var standIns: [String: String] { PirateGame.standIns }
     override var tripsKey: String { "pirateIsland.rounds" }

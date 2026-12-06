@@ -103,3 +103,25 @@ final class MascotVoiceTests: XCTestCase {
     }
 }
 
+/// Game-specific effects: every one has a synthesised fallback, animals map back to themselves, and reused 24 kHz
+/// clips convert into the engine format on the device.
+final class SampleFXTests: XCTestCase {
+    func testEveryEffectHasAFallbackAndAStableFile() {
+        XCTAssertEqual(SampleFX.allCases.filter(\.isNew).count, 30)
+        for e in SampleFX.allCases {
+            XCTAssertFalse(Synth.samples(for: e.fallback).isEmpty, "\(e) has no audible fallback")
+            XCTAssertTrue(e.file.hasPrefix(e.isNew ? "oopsy_fx_" : "oopsy_preview_"))
+        }
+        XCTAssertEqual(SampleFX.animal(.moo), .moo)
+        XCTAssertNil(SampleFX.animal(.siren), "no alarm sounds")
+    }
+    func testReusedPreviewClipsConvertToTheEngineFormat() {
+        let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!
+        for e in [SampleFX.quack, .bloop] {
+            let b = SoundEngine.loadSample(e.file, format: format)
+            XCTAssertNotNil(b, "\(e.file) did not convert")
+            XCTAssertEqual(b?.format.sampleRate, 44_100)
+        }
+    }
+}
+

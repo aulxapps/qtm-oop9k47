@@ -104,7 +104,7 @@ for trip in range(12):
 g = Game(); snap = (g.trip, g.index, g.wrong, g.solved); check(g.advance(999) == 'wait' and (g.trip, g.index, g.wrong, g.solved) == snap, 'time alone advanced the game')
 
 for needle in ('playground?.cancelAllTouches()', 'case .tryAgain(let hint):', 'case .ignored:', 'game.advance(at: t)', 'game.choose(o.word, at: t)', 'CalmMotion.enabled',
-               'override var accessibilityActionNames', 'affectedByGravity = false', 'c.object.holder == nil', 'guard !moving', 'slotTarget.clear()', 'Sfx.toot()'):
+               'override var accessibilityActionNames', 'affectedByGravity = false', 'c.object.holder == nil', 'guard !moving', 'slotTarget.clear()', 'Sfx.fx(.trainWhistle)'):
     check(needle in scene, f'scene missing: {needle}')
 check('.wait(forDuration' not in scene, 'pacing must come from the scene clock (PatternGame), not from separate timers')
 check(not re.search(r'\b(URLSession|URLRequest|WKWebView)\b', scene + src), 'must stay offline')

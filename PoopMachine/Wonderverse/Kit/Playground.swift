@@ -254,12 +254,11 @@ final class Playground: SKNode {
             o.flightStart = t; o.hover = o.position; SoundEngine.shared.play(.whoosh)
         case .floater:
             o.physicsBody?.applyImpulse(CGVector(dx: CGFloat.random(in: -20...20), dy: 30))
-            Sfx.pop()
+            Sfx.fx(.bubbles)
         case .egg(let n, let into):
             o.taps += 1
             o.run(.sequence([.rotate(toAngle: 0.25, duration: 0.06), .rotate(toAngle: -0.25, duration: 0.08), .rotate(toAngle: 0, duration: 0.06)]))
-            Sfx.squeak()
-            if o.taps >= n { hatch(o, into: into) }
+            if o.taps >= n { hatch(o, into: into) } else { Sfx.fx(.eggTap) }
             return
         case .tapper(let fx):
             switch fx {
@@ -312,7 +311,7 @@ final class Playground: SKNode {
 
     static let hatchWords: [String: String] = ["🐥": "chick"]
     private func hatch(_ o: PlayObject, into art: String) {
-        Sfx.tada()
+        Sfx.fx(.eggHatch)
         Burst.emit(.stars, at: o.position, in: self, count: 20)
         o.art = art
         // supplied baby art by name (the E-room egg hatches into "obj_chick"); interim cartoon only in development

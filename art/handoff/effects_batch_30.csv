@@ -1,0 +1,31 @@
+n,filename,elevenlabs_sound_effect_prompt,target_seconds,games_and_events,fallback_if_missing,produced_by_batch4
+1,oopsy_fx_moo.mp3,"A friendly cartoon cow mooing once, warm and gentle, soft, no background noise",1.2,"happyFarm main action; every synthesised moo (animal games, Silly Sounds, Animal Safari)",existing synthesised sound,
+2,oopsy_fx_meow.mp3,"A small happy kitten meowing once, soft and cute, no background noise",0.8,"all cat voices (animal games, Silly Sounds)",existing synthesised sound,
+3,oopsy_fx_woof.mp3,"A friendly puppy giving one happy woof, soft, not aggressive, no background noise",0.7,all dog voices,existing synthesised sound,
+4,oopsy_fx_oink.mp3,"A cheerful cartoon pig oinking twice, playful and soft, no background noise",0.8,all pig voices,existing synthesised sound,
+5,oopsy_fx_baa.mp3,"A gentle lamb bleating baa once, soft and sweet, no background noise",1.0,all sheep voices,existing synthesised sound,
+6,oopsy_fx_dino_roar.mp3,"A cute baby lion or friendly cartoon dinosaur doing a small playful roar, not scary, soft, no echo",1.2,"every synthesised roar (Dino Stomp, Animal Safari, dinosaurs, lions)",existing synthesised sound,yes
+7,oopsy_fx_ribbit.mp3,"A cheerful little frog croaking ribbit twice, soft, no background noise",0.8,all frog voices,existing synthesised sound,
+8,oopsy_fx_cluck.mp3,"A happy hen clucking softly three times, no background noise",1.0,all chicken voices,existing synthesised sound,
+9,oopsy_fx_neigh.mp3,"A friendly pony neighing briefly, gentle and soft, not loud, no background noise",1.2,all horse voices,existing synthesised sound,
+10,oopsy_fx_elephant_trumpet.mp3,"A baby elephant doing a short playful trumpet, soft and cute, not loud",1.0,all elephant voices,existing synthesised sound,
+11,oopsy_fx_bee_buzz.mp3,"A small cartoon bee buzzing past gently for one second, soft",1.0,all bee voices,existing synthesised sound,
+12,oopsy_fx_toy_engine.mp3,"A cute toy car engine going vroom briefly, soft, not loud",0.6,"roadSafetyTown main action; Phonics Express car ""Vroom!""",existing synthesised sound,yes
+13,oopsy_fx_egg_tap.mp3,"A tiny eggshell tap-crack, very soft and short, single crack",0.3,"every egg tap before hatching (Dinosaur Nursery, Surprise Egg Kingdom, Alphabet Village)",existing synthesised sound,
+14,oopsy_fx_egg_hatch.mp3,"An eggshell cracking open with a soft sparkly magical pop, cheerful, short",1.0,every egg hatch; surpriseEggKingdom main action,existing synthesised sound,yes
+15,oopsy_fx_icecream_scoop.mp3,"A soft scoop of ice cream being placed in a cone, a gentle creamy plop, short",0.6,iceCreamFactory main action,existing synthesised sound,yes
+16,oopsy_fx_sand_squish.mp3,"Squishing soft wet play sand by hand, gentle satisfying squish, short",0.7,kineticSand main action,existing synthesised sound,yes
+17,oopsy_fx_paint_swish.mp3,"A soft wet paintbrush swish across paper with a tiny playful splat, gentle, short",0.6,paintStudio main action,existing synthesised sound,yes
+18,oopsy_fx_hammer_build.mp3,"Two light toy wooden hammer taps on a building block, friendly, not harsh",0.6,constructionParadise and numberConstruction main action,existing synthesised sound,
+19,oopsy_fx_train_whistle.mp3,"A cheerful toy steam train whistle, short ""choo choo"", soft and friendly, not shrill",1.2,"Pattern Railway, Phonics Express departure, Magical Train Journey start",existing synthesised sound,yes
+20,oopsy_fx_treasure_chest.mp3,"A wooden treasure chest creaking open with a little magical twinkle, gentle",1.2,pirateIsland main action,existing synthesised sound,
+21,oopsy_fx_robot_beep.mp3,"A friendly little robot going beep-boop with a soft servo whirr, cute, short",0.8,robotWorkshop and buildARobot main action,existing synthesised sound,
+22,oopsy_fx_rocket_launch.mp3,"A soft cartoon rocket lifting off with a gentle whoosh and rumble, not loud, no explosion",1.5,Space Station launch step; discoverUniverse main action,existing synthesised sound,
+23,oopsy_fx_snow_crunch.mp3,"Small footsteps crunching in fresh soft snow, two steps, gentle",0.7,snowWonderland main action,existing synthesised sound,
+24,oopsy_fx_gentle_rain.mp3,"A short burst of gentle rain drops pattering, calm, no thunder",1.5,weatherScientist main action,existing synthesised sound,
+25,oopsy_fx_water_splash.mp3,"A playful small water splash, gentle and bubbly, not loud",1.5,"signature splash: animalSpa, magicalBeach, pottyAdventure (routeSound .splash)",existing synthesised sound,yes
+26,oopsy_fx_bubble_pop.mp3,"A soft round bubble popping, cute and gentle",0.8,"floating bubbles in the shared playground, Ocean Paradise taps, oceanLab, iceCream-free pop signatures (whatHappensNext; routeSound .pop)",existing synthesised sound,yes
+27,oopsy_fx_oven_ding.mp3,"A soft friendly kitchen timer ding, a single gentle bell, not an alarm",1.0,Little Bakery: the cake is ready,existing synthesised sound,
+28,oopsy_fx_sprout_pop.mp3,"A tiny magical plant sprout popping out of the soil with a soft sparkle, short",0.6,seedToFlower main action,existing synthesised sound,
+29,oopsy_fx_heartbeat.mp3,"A soft steady heartbeat through a toy stethoscope, two gentle beats, calm",1.0,animalDoctor main action,existing synthesised sound,
+30,oopsy_fx_dino_stomp.mp3,"One heavy but friendly cartoon dinosaur footstep thump, soft low boom, no scary roar",0.7,Dino Stomp stomp,existing synthesised sound,

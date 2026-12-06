@@ -4,7 +4,7 @@ import UIKit
 /// LEARN · `roadSafetyTown` · Little Road Safety Town. Table in Logic/RoadSafetyGame.swift; rounds, pacing, layout, hint, progress and
 /// VoiceOver come from QuizGameScene. Little moments near the road: choose the safe thing to do.
 final class RoadSafetyTownScene: QuizGameScene {
-    override var routeSound: RouteSound { .toot }   // roadSafetyTown: its own sound for its main action
+    override var routeSound: RouteSound { .engine }   // roadSafetyTown: its own sound for its main action
     override var table: [QuizRound] { RoadSafetyGame.rounds }
     override var perTrip: Int { 5 }
     override var promptShare: CGFloat { 0.5 }

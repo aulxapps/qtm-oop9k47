@@ -19,6 +19,6 @@ final class SpaceStationScene: StepsGameScene {
     /// Blast-off whooshes.
     override func reacted(to step: MakeStep, item: String?) {
         super.reacted(to: step, item: item)
-        if item == nil, step.id == "launch" { Sfx.whoosh() }
+        if item == nil, step.id == "launch" { Sfx.fx(.rocket) }
     }
 }

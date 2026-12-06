@@ -4,7 +4,7 @@ import UIKit
 /// LEARN · `numberConstruction` · Number Construction Site. Table in Logic/NumberConstructionGame.swift; rounds, pacing,
 /// layout, hint, progress and VoiceOver come from QuizGameScene. Count the blocks, tap the number.
 final class NumberConstructionScene: QuizGameScene {
-    override var routeSound: RouteSound { .drum }   // numberConstruction: its own sound for its main action
+    override var routeSound: RouteSound { .build }   // numberConstruction: its own sound for its main action
     override var table: [QuizRound] { NumberConstructionGame.rounds }
     override var tripsKey: String { "numberConstruction.trips" }
     override var backdropArt: String { "numcon_bg" }

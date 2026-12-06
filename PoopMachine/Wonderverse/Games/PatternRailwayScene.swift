@@ -132,7 +132,7 @@ final class PatternRailwayScene: PlaygroundScene {
             clearChoices(); slotRing.isHidden = true
             let pic = picture(o.word, side: L.unit * 0.66); pic.position = from; pic.zPosition = 1; train.addChild(pic)
             pic.run(.move(to: cargoSpot(4), duration: CalmMotion.enabled ? 0 : 0.25))
-            Sfx.chime(79 + game.index * 2); Sfx.toot()
+            Sfx.chime(79 + game.index * 2); Sfx.fx(.trainWhistle)
             Burst.emit(.sparkles, at: cargoSpot(4), in: self, count: 10)
             say("\(o.word)! Toot toot!")
         case .tryAgain(let hint):
@@ -169,7 +169,7 @@ final class PatternRailwayScene: PlaygroundScene {
     /// Tapping the empty wagon repeats the whole pattern without choosing anything.
     override func handleTap(at p: CGPoint) -> Bool {
         guard !moving else { return false }
-        if hypot(p.x - L.engine.x, p.y - L.engine.y) < L.unit * 0.55 { Sfx.toot(); return true }
+        if hypot(p.x - L.engine.x, p.y - L.engine.y) < L.unit * 0.55 { Sfx.fx(.trainWhistle); return true }
         if !slotRing.isHidden, slotRing.contains(p) { replayPrompt(); return true }
         for (k, w) in game.train.shown.enumerated() where abs(p.x - L.wagons[k].x) < L.unit * 0.5 && abs(p.y - cargoSpot(k).y) < L.unit * 0.6 {
             if t - lastLine > 0.6 { say(w) }
