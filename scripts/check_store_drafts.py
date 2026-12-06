@@ -9,7 +9,7 @@ FAILS = []
 def fail(m): FAILS.append('store drafts: ' + m)
 d = json.load(open(R('appstore/drafts/store_listing_rc.json'), encoding='utf-8'))
 if len(d['app_name']) > 30: fail('app name over 30')
-if 'OOPSY' not in d['app_name']: fail('OOPSY branding missing')
+if 'oopsy' not in d['app_name'].lower(): fail('Oopsy branding missing')
 rows = []
 for k, v in d['variants'].items():
     lim = [('subtitle', len(v['subtitle']), 30), ('promotional_text', len(v['promotional_text']), 170),

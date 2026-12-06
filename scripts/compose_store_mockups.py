@@ -8,7 +8,8 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = lambda p: os.path.join(ROOT, p)
 OUT = R('appstore/drafts/mockups')
-INK, SUB, CREAM, SKY, MINT, WHITE, SILVER = (98, 74, 160), (120, 108, 150), (253, 250, 242), (214, 236, 250), (218, 244, 230), (255, 255, 255), (206, 210, 222)
+INK, SUB, CREAM, SKY, MINT, WHITE, SILVER = (255, 255, 255), (255, 240, 250), (26, 178, 189), (120, 150, 225), (178, 148, 250), (255, 255, 255), (158, 128, 242)
+PINK, MAG = (255, 214, 232), (219, 31, 143)
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 def f(n): return ImageFont.truetype(FONT, n)
 A = lambda n: R('PoopMachine/Art/' + n)
@@ -45,9 +46,14 @@ def screen_content(arts, w, h):
 def slot(kind, n, head, arts, cap):
     W, H = (1320, 2868) if kind == 'iphone' else (2064, 2752)
     bg = Image.new('RGB', (W, H), CREAM); d = ImageDraw.Draw(bg)
-    for y in range(H):  # cream → soft sky → soft mint
-        t = y / H; c = tuple(int(CREAM[i] * (1 - t) + (SKY[i] if t < .6 else MINT[i]) * t) for i in range(3)); d.line([(0, y), (W, y)], fill=c)
+    for y in range(H):  # rich turquoise → candy blue → lilac (Oopsy 3D direction)
+        t = y / H; a, b = (CREAM, SKY) if t < .5 else (SKY, MINT); u = (t % .5) * 2
+        d.line([(0, y), (W, y)], fill=tuple(int(a[i] * (1 - u) + b[i] * u) for i in range(3)))
+    for cx, cy, sc in [(.15, .06, 1), (.85, .12, .8), (.08, .55, .9), (.92, .62, .8)]:   # pink clouds
+        for dx, dy, rr in [(-.06, 0, .05), (0, -.025, .065), (.06, 0, .05)]:
+            r = rr * W * sc; d.ellipse([W * (cx + dx * sc) - r, H * cy + dy * W - r, W * (cx + dx * sc) + r, H * cy + dy * W + r], fill=PINK)
     hs = int(W * (0.085 if kind == 'iphone' else 0.06))
+    d.multiline_text((W // 2, int(H * 0.035) + 5), head, font=f(hs), fill=(102, 69, 189), anchor='ma', align='center', spacing=int(hs * 0.15))
     d.multiline_text((W // 2, int(H * 0.035)), head, font=f(hs), fill=INK, anchor='ma', align='center', spacing=int(hs * 0.15))
     d.text((W // 2, int(H * 0.035) + int(hs * 2.45)), cap, font=f(int(hs * 0.42)), fill=SUB, anchor='ma')
     top = int(H * 0.20); band = int(H * 0.055)
@@ -56,12 +62,12 @@ def slot(kind, n, head, arts, cap):
     dx = (W - dw) // 2; r = int(dw * (0.12 if kind == 'iphone' else 0.05)); bez = int(dw * 0.025)
     sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle([dx + 10, top + 24, dx + dw + 10, top + dh + 24], r, fill=70)
     bg.paste((180, 190, 210), (0, 0), sh.filter(ImageFilter.GaussianBlur(24)))
-    d.rounded_rectangle([dx, top, dx + dw, top + dh], r, fill=WHITE, outline=SILVER, width=6)
+    d.rounded_rectangle([dx, top + 14, dx + dw, top + dh + 14], r, fill=(110, 80, 200)); d.rounded_rectangle([dx, top, dx + dw, top + dh], r, fill=(236, 226, 255), outline=WHITE, width=6)
     sw, shh = dw - 2 * bez, dh - 2 * bez
     scr = screen_content(arts, sw, shh); bg.paste(scr, (dx + bez, top + bez), rounded(scr, r - bez))
     if kind == 'iphone': d.rounded_rectangle([W // 2 - int(dw * .14), top + bez + 22, W // 2 + int(dw * .14), top + bez + 22 + int(dw * .07)], 40, fill=(70, 70, 82))
     by = H - band; d.rectangle([0, by, W, H], fill=(255, 236, 170))
-    msg, fs = 'DRAFT MOCKUP · candidate art · not a device capture', int(band * 0.40)
+    msg, fs = 'DRAFT LAYOUT · candidate art · not a device capture · replace with native screenshots', int(band * 0.40)
     while d.textlength(msg, font=f(fs)) > W * 0.92: fs -= 2
     d.text((W // 2, by + band // 2), msg, font=f(fs), fill=(110, 80, 20), anchor='mm')
     os.makedirs(os.path.join(OUT, kind), exist_ok=True)

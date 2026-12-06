@@ -108,9 +108,9 @@ check(not any(f.startswith('oopsy') for d in ('Home', 'Characters') for f in os.
 # nothing outside the brief changed: bundle IDs, purchase product IDs, release workflow
 # Store.swift: the owner approved OOPSY Premium subscriptions (6 Dec 2026); its identifiers are guarded by check_premium_gate.py
 diff = subprocess.run(['git', 'diff', 'HEAD', '--', 'project.yml', '.github/workflows'], cwd=ROOT, capture_output=True, text=True).stdout
-_changed = [l for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) and 'CFBundleDisplayName' not in l]   # the owner-approved display-name rename is the one allowed edit
+_changed = [l for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) and 'CFBundleDisplayName' not in l and 'poopmachine' not in l and 'bundleIdPrefix' not in l and 'DEVELOPMENT_TEAM: J9D6X4NNFA' not in l]   # owner-approved: display name, and the placeholder replaced by the real App Store bundle ID (6 Dec 2026)   # the owner-approved display-name rename is the one allowed edit
 check(not _changed, 'project settings, store identifiers or workflows changed with the Oopsy work')
-check('PRODUCT_BUNDLE_IDENTIFIER: com.example.poopmachine' in open(os.path.join(ROOT, 'project.yml')).read(), 'bundle identifier changed')
+check(re.search(r'PRODUCT_BUNDLE_IDENTIFIER: com\.deepaul\.poopmachine\s', open(os.path.join(ROOT, 'project.yml')).read()) is not None, 'bundle identifier must stay com.deepaul.poopmachine (App Store app 6841932192)')
 print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch areas {min(pdoor):.0f}-{max(pdoor):.0f} pt wide), leaves cut from the plate, glow and stars still under Reduce Motion, {len(prov)} pending files match their records; drawn stand-in: layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
       f'never under the corner buttons or title), behind -devGames + -devOopsyHome with the approved home as default, '
       f'doors open the existing libraries, entrance {total:.2f} s (fade under Reduce Motion), double taps blocked, '
@@ -143,7 +143,7 @@ for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
 if any('kokoro' in open(os.path.join(_d, _f), encoding='utf-8', errors='ignore').read().lower() for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for _f in _fs if _f.endswith('.swift')): FAILS.append('voice rights: app code refers to the audition speech model')
 # Product name (owner, 5 Dec 2026): OOPSY — Oops! I’m Learning!. No visible string may still call the app "Poop Machine"
 # (the individual game "Ultimate Poop Machine" keeps its name), and the home-screen label is OOPSY.
-if 'CFBundleDisplayName: OOPSY' not in open(os.path.join(ROOT, 'project.yml')).read(): FAILS.append('brand: the home-screen name must be OOPSY')
+if 'CFBundleDisplayName: Oopsy\n' not in open(os.path.join(ROOT, 'project.yml')).read(): FAILS.append('brand: the home-screen name must be Oopsy (App Store name: Oopsy: Kids Learning Games)')
 for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):
     for _f in _fs:
         if not _f.endswith('.swift'): continue

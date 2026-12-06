@@ -13,7 +13,7 @@ unavailable and every game stays locked. Nothing is faked.
 | Duration | 3 months | 1 week |
 | Price (Australia) | A$38.99 | A$6.99 |
 | Introductory offer | Free trial, 3 days, new subscribers | none |
-| Product ID | owner chooses, e.g. `<bundle id>.premium.quarterly` — paste the exact value | e.g. `<bundle id>.premium.weekly` |
+| Product ID | owner chooses, e.g. `com.deepaul.poopmachine.premium.quarterly`; paste the exact value | e.g. `com.deepaul.poopmachine.premium.weekly` |
 Also: subscription group display name, localisations, review screenshot of the paywall, and the privacy policy URL
 (`SubscriptionConfig.privacyPolicyURL`, required for auto-renewable subscriptions and Kids apps).
 
@@ -34,5 +34,5 @@ Also: subscription group display name, localisations, review screenshot of the p
 
 ## Internal TestFlight while the IDs are missing
 Builds from the Codemagic internal workflow (`OOPSY_INTERNAL`) offer **"Tester unlock (sandbox, free)"**, which buys the
-EXISTING one-time unlock product (`<bundle id>.fullunlock`) in the TestFlight sandbox: a real, verified entitlement,
+EXISTING one-time unlock product (`com.deepaul.poopmachine.fullunlock`) in the TestFlight sandbox: a real, verified entitlement,
 free for testers. App Store builds never contain it.

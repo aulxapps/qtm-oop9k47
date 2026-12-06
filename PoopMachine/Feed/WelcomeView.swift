@@ -1,27 +1,49 @@
 import SwiftUI
 
-/// The toddler-facing title screen: a wobbly OOPSY logo above a cartoon machine that
-/// chugs, puffs 💨 and shoots out a 💩 with a toot every couple of seconds.
-/// Tap anywhere (or the big green play button) to start. No words needed.
+/// The toddler-facing title screen on later launches, in the Oopsy 3D wonderland style: the marshmallow OOPSY logo,
+/// Oopsy waving and breathing over the rainbow, and a big raised "Tap to play". Tap anywhere to start. No words needed.
+/// (The earlier machine scene below is kept for reference but no longer shown.)
 struct WelcomeView: View {
     let onStart: () -> Void
-    @State private var scene = WelcomeScene(config: ProceduralGameEngine.config(index: 0, sessionSeed: 7))
     @State private var leaving = false
 
     var body: some View {
-        GameCanvasView(game: scene)
-            .ignoresSafeArea()
-            .contentShape(Rectangle())
-            .onTapGesture {
-                guard !leaving else { return }
-                leaving = true
-                SoundEngine.shared.play(.tada)
-                Haptics.success()
-                onStart()
+        GeometryReader { g in
+            let wide = g.size.width > g.size.height
+            ZStack {
+                WonderBackdrop(open: 1, tint: 0, showToys: true)
+                VStack(spacing: 10) {
+                    Spacer(minLength: 12)
+                    MarshmallowLogo(size: min(96, g.size.width * 0.15))
+                    OopsyMascot(pose: .peek, waving: true).frame(maxHeight: g.size.height * (wide ? 0.42 : 0.4))
+                    Spacer(minLength: 8)
+                    Text("Tap to play")
+                        .font(Wonder.body(26, .heavy)).foregroundStyle(.white)
+                        .padding(.horizontal, 40).frame(minHeight: 70)
+                        .background {
+                            ZStack {
+                                Capsule().fill(Enamel.darker(Enamel.magenta)).offset(y: 9)
+                                Capsule().fill(LinearGradient(colors: Enamel.magenta, startPoint: .top, endPoint: .bottom))
+                                Capsule().stroke(.white.opacity(0.8), lineWidth: 2.5)
+                            }
+                        }
+                        .padding(.bottom, 36)
+                }
+                .frame(width: g.size.width)
             }
-            .accessibilityElement()
-            .accessibilityLabel("OOPSY. Oops! I’m Learning! Tap anywhere to play.")
-            .accessibilityAddTraits(.isButton)
+        }
+        .ignoresSafeArea()
+        .contentShape(Rectangle())
+        .onTapGesture {
+            guard !leaving else { return }
+            leaving = true
+            SoundEngine.shared.play(.tada)
+            Haptics.success()
+            onStart()
+        }
+        .accessibilityElement()
+        .accessibilityLabel("Oopsy. Oops! I'm learning! Tap anywhere to play.")
+        .accessibilityAddTraits(.isButton)
     }
 }
 
