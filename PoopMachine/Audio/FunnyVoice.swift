@@ -35,23 +35,33 @@ final class FunnyVoice {
     /// A route line (RouteAudio invitation/reaction) in the silly voice. Unlike say(), it holds off the engine's tap
     /// chatter (say()) for its own length, so a cheer is not cut mid-word by "Wheee!"; teaching (teach(), Phonics,
     /// the narrator) still always wins.
-    func line(_ text: String) {
+    func line(_ text: String, as character: CharacterVoice = .oopsy) {
         guard AppSettings.soundEnabled, AppSettings.voiceEnabled else { return }
-        speak(text, pitch: 1.75, rate: 0.5)
+        let who = CharacterVoice.enabled ? character : .oopsy
+        let p = who.profile
+        speak(text, pitch: p.pitch, rate: p.rate, voice: who == .oopsy ? nil : CharacterVoice.deviceVoice(for: p.accent))
         teachingUntil = max(teachingUntil, CACurrentMediaTime() + Self.chatterHold(for: text))
     }
     static func chatterHold(for text: String) -> CFTimeInterval { 0.8 + Double(text.count) * 0.065 }
 
+    /// A parent previewing a character (grown-ups settings): plays even with the child's talking voice off, never with
+    /// Sounds off.
+    func preview(_ character: CharacterVoice) {
+        guard AppSettings.soundEnabled else { return }
+        let p = character.profile
+        speak(p.sample, pitch: p.pitch, rate: p.rate, voice: character == .oopsy ? nil : CharacterVoice.deviceVoice(for: p.accent))
+    }
+
     /// Stops anything mid-sentence (leaving, pausing or backgrounding a game).
     func stop() { synth.stopSpeaking(at: .immediate) }
 
-    private func speak(_ text: String, pitch: Float, rate: Float) {
+    private func speak(_ text: String, pitch: Float, rate: Float, voice override: AVSpeechSynthesisVoice? = nil) {
         guard !Self.suppressed else { return }
         lastSpoke = CACurrentMediaTime()
         RouteAudio.noteSpeech()
         if synth.isSpeaking { synth.stopSpeaking(at: .immediate) }
         let u = AVSpeechUtterance(string: text)
-        u.voice = voice
+        u.voice = override ?? voice
         u.pitchMultiplier = pitch
         u.rate = rate
         u.volume = Float(max(0.3, min(1, AppSettings.volume)))

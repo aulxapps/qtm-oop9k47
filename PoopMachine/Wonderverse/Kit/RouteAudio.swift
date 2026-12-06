@@ -65,7 +65,7 @@ final class RouteAudio {
     static func handsOver(now: TimeInterval, ownLineUntil: TimeInterval, emitting: Bool) -> Bool { !emitting && now < ownLineUntil }
     private static func speakOwn(_ line: String) {
         let before = speechStarts
-        emitting = true; FunnyVoice.shared.line(line); emitting = false
+        emitting = true; FunnyVoice.shared.line(line, as: CharacterVoice.forRoute(Self.shared.route ?? "")); emitting = false
         if speechStarts > before { ownLineUntil = CACurrentMediaTime() + ownLineHold }   // only a line that really started can be handed over
     }
     /// A route's exit only ends that route: SwiftUI may deliver the old game's onDisappear after the next game appeared.

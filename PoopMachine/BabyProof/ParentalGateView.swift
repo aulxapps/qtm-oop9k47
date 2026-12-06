@@ -218,6 +218,8 @@ struct ParentSettingsView: View {
                     Text("Sound & feel")
                 }
 
+                CharacterVoicesSection()   // every game speaks its invitation in a character voice, so parents can always switch it off
+
                 if GameCatalog.showsInDevelopment { ChildNameSection() }   // developer preview only
 
                 Section {
