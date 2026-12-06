@@ -9,7 +9,7 @@ final class Phonics: NSObject {
     /// One step of a spoken teaching sequence. Letter NAMES and WORDS use the approved recording of those exact words
     /// when there is one (VoiceLibrary: "A", "Zed" spoken as the teacher recorded it, "Apple"); letter SOUNDS are always
     /// the device voice reading IPA, so true phonics never depends on a recording. Steps play strictly one after another.
-    enum Step: Equatable { case name(Character), word(String, rate: Float), sound(Character, rate: Float) }
+    enum Step: Equatable { case name(Character), word(String, rate: Float), sound(Character, rate: Float), line(String) }
     private var queue: [Step] = []
     private var run = 0                          // a new sequence invalidates callbacks from the old one
     private var pending: AVSpeechUtterance?      // the utterance whose end continues the sequence
@@ -130,6 +130,10 @@ final class Phonics: NSObject {
             case .word(let w, let rate):
                 if VoiceLibrary.shared.playLineIfRecorded(w, then: after) { return }
                 speakStep(utterance(w, rate: rate))
+                return
+            case .line(let s):                                   // a whole sentence: its recording if there is one
+                if VoiceLibrary.shared.playLineIfRecorded(s, then: after) { return }
+                speakStep(utterance(s))
                 return
             case .sound(let l, let rate):
                 guard let ipa = Self.ipa[Character(l.lowercased())] else { continue }   // no sound for this letter: skip it

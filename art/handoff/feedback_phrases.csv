@@ -1,0 +1,28 @@
+n,key,voice,type_in_elevenlabs,delivery,filename,event
+1,feedback.correct.0,Oopsy SEY6HVuhAl7wbjIIBXi2,You did it! That was brilliant!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_0.mp3,right answer (every 2nd)
+2,feedback.correct.1,Oopsy SEY6HVuhAl7wbjIIBXi2,Yes! You're a super clever learner!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_1.mp3,right answer (every 2nd)
+3,feedback.correct.2,Oopsy SEY6HVuhAl7wbjIIBXi2,Woohoo! You got it right!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_2.mp3,right answer (every 2nd)
+4,feedback.correct.3,Oopsy SEY6HVuhAl7wbjIIBXi2,"Wow, you really know your stuff!","Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_3.mp3,right answer (every 2nd)
+5,feedback.correct.4,Oopsy SEY6HVuhAl7wbjIIBXi2,That's it! Give yourself a big clap!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_4.mp3,right answer (every 2nd)
+6,feedback.correct.5,Oopsy SEY6HVuhAl7wbjIIBXi2,Spot on! What a clever cookie!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_5.mp3,right answer (every 2nd)
+7,feedback.correct.6,Oopsy SEY6HVuhAl7wbjIIBXi2,Amazing! You found the right one!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_6.mp3,right answer (every 2nd)
+8,feedback.correct.7,Oopsy SEY6HVuhAl7wbjIIBXi2,Hooray! You're getting so good at this!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_7.mp3,right answer (every 2nd)
+9,feedback.correct.8,Oopsy SEY6HVuhAl7wbjIIBXi2,"Yes, yes, yes! That's the one!","Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_8.mp3,right answer (every 2nd)
+10,feedback.correct.9,Oopsy SEY6HVuhAl7wbjIIBXi2,Brilliant thinking! I'm so proud of you!,"Bright, delighted and warm; a big smile; quick and bouncy, not shouted",oopsy_vo_feedback_correct_9.mp3,right answer (every 2nd)
+11,feedback.retry.0,Oopsy SEY6HVuhAl7wbjIIBXi2,Oopsy daisy! Let's try another one!,"Gentle, playful and reassuring; a little silly; never disappointed",oopsy_vo_feedback_retry_0.mp3,wrong choice without a hint
+12,feedback.retry.1,Oopsy SEY6HVuhAl7wbjIIBXi2,"Hmm, not that one. Have another look!","Gentle, playful and reassuring; a little silly; never disappointed",oopsy_vo_feedback_retry_1.mp3,wrong choice without a hint
+13,feedback.retry.2,Oopsy SEY6HVuhAl7wbjIIBXi2,"Ooh, so close! Try again!","Gentle, playful and reassuring; a little silly; never disappointed",oopsy_vo_feedback_retry_2.mp3,wrong choice without a hint
+14,feedback.retry.3,Oopsy SEY6HVuhAl7wbjIIBXi2,That's a tricky one! Have another go!,"Gentle, playful and reassuring; a little silly; never disappointed",oopsy_vo_feedback_retry_3.mp3,wrong choice without a hint
+15,feedback.retry.4,Oopsy SEY6HVuhAl7wbjIIBXi2,That one's hiding! Let's look again!,"Gentle, playful and reassuring; a little silly; never disappointed",oopsy_vo_feedback_retry_4.mp3,wrong choice without a hint
+16,feedback.retry.5,Oopsy SEY6HVuhAl7wbjIIBXi2,No worries! Try a different one!,"Gentle, playful and reassuring; a little silly; never disappointed",oopsy_vo_feedback_retry_5.mp3,wrong choice without a hint
+17,feedback.step.0,Oopsy SEY6HVuhAl7wbjIIBXi2,Great work! On to the next bit!,"Encouraging and upbeat, medium energy",oopsy_vo_feedback_step_0.mp3,a make-it step finished
+18,feedback.step.1,Oopsy SEY6HVuhAl7wbjIIBXi2,Ta-da! That part's done!,"Encouraging and upbeat, medium energy",oopsy_vo_feedback_step_1.mp3,a make-it step finished
+19,feedback.step.2,Oopsy SEY6HVuhAl7wbjIIBXi2,Nice one! Let's keep going!,"Encouraging and upbeat, medium energy",oopsy_vo_feedback_step_2.mp3,a make-it step finished
+20,feedback.step.3,Oopsy SEY6HVuhAl7wbjIIBXi2,You did that part all by yourself!,"Encouraging and upbeat, medium energy",oopsy_vo_feedback_step_3.mp3,a make-it step finished
+21,feedback.trip.0,Oopsy SEY6HVuhAl7wbjIIBXi2,You finished the whole round! Hip hip hooray!,"Big happy celebration, cheering but soft, not shouted",oopsy_vo_feedback_trip_0.mp3,a whole round of questions finished
+22,feedback.trip.1,Oopsy SEY6HVuhAl7wbjIIBXi2,That was amazing! You got through them all!,"Big happy celebration, cheering but soft, not shouted",oopsy_vo_feedback_trip_1.mp3,a whole round of questions finished
+23,feedback.trip.2,Oopsy SEY6HVuhAl7wbjIIBXi2,What a superstar! Let's do some more!,"Big happy celebration, cheering but soft, not shouted",oopsy_vo_feedback_trip_2.mp3,a whole round of questions finished
+24,feedback.made.0,Oopsy SEY6HVuhAl7wbjIIBXi2,Look what you made! It's wonderful!,"Proud, amazed and warm",oopsy_vo_feedback_made_0.mp3,a creation finished
+25,feedback.made.1,Oopsy SEY6HVuhAl7wbjIIBXi2,Ta-da! You made it all by yourself!,"Proud, amazed and warm",oopsy_vo_feedback_made_1.mp3,a creation finished
+26,feedback.made.2,Oopsy SEY6HVuhAl7wbjIIBXi2,Wow! You made something really special!,"Proud, amazed and warm",oopsy_vo_feedback_made_2.mp3,a creation finished
+27,feedback.made.3,Oopsy SEY6HVuhAl7wbjIIBXi2,Hooray! All finished. What a clever maker!,"Proud, amazed and warm",oopsy_vo_feedback_made_3.mp3,a creation finished

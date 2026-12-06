@@ -72,15 +72,14 @@ enum MascotEvent: String, CaseIterable {
         case .oops: return .surprise
         }
     }
-    /// Oopsy's own recorded reactions for moments where the game itself is usually quiet. Recordings only: with no
+    /// Oopsy's own recorded reactions for fun moments and oopses, where the game itself is usually quiet. Recordings only: with no
     /// approved file nothing is said (no extra device chatter). Correct/retry/enter are left to the game's own words.
     var voiceKeys: [String] {
         switch self {
-        case .roundComplete, .tripComplete: return ["mascot.celebrate.0", "mascot.celebrate.1", "mascot.celebrate.2"]
-        case .madeSomething: return ["mascot.laugh.0", "mascot.laugh.1"]
-        case .funMoment: return ["mascot.giggle.0", "mascot.giggle.1", "mascot.giggle.2"]
+        case .funMoment: return ["mascot.giggle.0", "mascot.giggle.1", "mascot.giggle.2", "mascot.laugh.0", "mascot.laugh.1", "mascot.celebrate.0", "mascot.celebrate.2"]
         case .oops: return ["mascot.surprise.0", "mascot.surprise.1", "mascot.surprise.2"]
-        case .enterGame, .correct, .retry, .idleHint: return []
+        // the kits speak FeedbackVoice for these themselves (in order with the game's line), so Oopsy stays quiet here
+        case .enterGame, .correct, .retry, .idleHint, .roundComplete, .tripComplete, .madeSomething: return []
         }
     }
     static let notification = Notification.Name("OopsyMascotEvent")

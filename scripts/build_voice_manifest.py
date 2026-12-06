@@ -42,6 +42,9 @@ def arr(name): return re.findall(r'"([^"]+)"', re.search(r'static let ' + name +
 for name in ['effort', 'round', 'trip', 'made']:
     for i, t in enumerate(arr(name)): add(f'praise.{name}.{i}', t, 'oopsy', 'praise')
 for i, o in enumerate(arr('openers')): add(f'praise.opener.{i}', o + '!', 'oopsy', 'praise')
+# Oopsy's shared win / try-again voice (FeedbackVoice.swift): full sentences, each spoken only from its own kit event.
+FV = read('PoopMachine/Wonderverse/Learning/FeedbackVoice.swift')
+for k, t in re.findall(r'\("(feedback\.\w+\.\d+)", "([^"]+)"\)', FV): add(k, t, 'oopsy', 'feedback')
 for i, c in enumerate(arr('correct')): add(f'praise.correct.{i}', c[0].upper() + c[1:], 'oopsy', 'praise')
 for i, t in enumerate(["Let's try another one!", "Almost! Have another go!", "Oops! Let's look again!"]): add(f'retry.generic.{i}', t, 'teacher', 'gentle retry')
 add('oopsy.hooray', "Hooray! Let's play!", 'oopsy', 'celebration')
@@ -96,6 +99,7 @@ def batch(e):
     c = e['category']
     if c in ('letter name', 'number', 'shape', 'colour'): return 'B1'
     if c == 'word': return 'B2'
+    if c == 'feedback': return 'B5'
     if c in ('route invitation', 'route reaction'): return 'B4'
     return 'B3'
 VOICE_SOURCE = {'teacher': 'ElevenLabs Starter, teacher voice Emily (calm, clear female Australian), voice ID zMK1eWY5DTw3Jjb8efU8, Eleven v4',
@@ -104,7 +108,7 @@ def speak_as(e):
     if e['category'] == 'letter name': return AU_LETTERS[e['key'].split('.')[2]]
     t = e['text'].strip()
     return t if t[-1:] in '.!?' else t + '.'          # a full stop gives single words a natural, finished ending
-LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'route invitation', 'route reaction', 'letter name', 'number', 'shape', 'colour', 'word']
+LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'feedback', 'route invitation', 'route reaction', 'letter name', 'number', 'shape', 'colour', 'word']
 AUDIO_EXT = ('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac')
 budget = json.load(open(R('release/audio_budget.json'))); LAUNCH_WORDS = set(budget['launch_words'])
 bundled_other = [os.path.join(d, f) for d, _, fs in os.walk(R('PoopMachine')) for f in fs

@@ -31,6 +31,8 @@ final class FunnyVoice {
     }
 
     private var teachingUntil: CFTimeInterval = 0
+    /// Keeps silly chatter quiet while another voice teaches (used by FeedbackVoice sequences).
+    func holdChatter(_ seconds: Double) { teachingUntil = max(teachingUntil, CACurrentMediaTime() + seconds) }
 
     /// A route line (RouteAudio invitation/reaction) in the silly voice. Unlike say(), it holds off the engine's tap
     /// chatter (say()) for its own length, so a cheer is not cut mid-word by "Wheee!"; teaching (teach(), Phonics,

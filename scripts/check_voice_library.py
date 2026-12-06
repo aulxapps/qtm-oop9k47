@@ -90,7 +90,7 @@ check('VoiceLibrary.shared.isPlaying' in read('PoopMachine/Wonderverse/Oopsy/Oop
 PH = read('PoopMachine/Wonderverse/Kit/Phonics.swift')
 check('playTeacherLineIfRecorded' in PH, 'teaching lines cannot use recordings')
 seq = PH[PH.index('private func next('):PH.index('private func speakStep')]
-check(seq.count('playLineIfRecorded') == 2 and 'case .sound' in seq and 'VoiceLibrary' not in seq[seq.index('case .sound'):], 'ABC sequence: names/words may be recorded, sounds must stay device IPA')
+check(seq.count('playLineIfRecorded') == 3 and 'case .sound' in seq and 'VoiceLibrary' not in seq[seq.index('case .sound'):], 'ABC sequence: names/words may be recorded, sounds must stay device IPA')
 for f in ['func letterWord', 'func word(', 'func blend', 'func speak(_ parts']:
     body = PH[PH.index(f):PH.index('\n    }', PH.index(f))]
     check('play(' in body and 'synth.speak' not in body, f'{f} bypasses the ordered recording/IPA sequence')
@@ -105,6 +105,23 @@ for ev in ['correct', 'retry', 'tripComplete', 'roundComplete', 'madeSomething']
     check(f'MascotEvent.{ev}.post()' in kit, f'kits do not report {ev}')
 check('MascotEvent.funMoment.post()' in RA and 'MascotEvent.enterGame.post()' in RA, 'route audio does not report moments')
 check('.overlay { MascotCompanion() }' in read('PoopMachine/Wonderverse/Library/GamePlayerView.swift'), 'no companion in games')
+FVs = read('PoopMachine/Wonderverse/Learning/FeedbackVoice.swift'); KIT = read('PoopMachine/Wonderverse/Kit/PlayHelpers.swift')
+fkeys = re.findall(r'"(feedback\.\w+\.\d+)"', FVs)
+check(len(fkeys) == len(set(fkeys)) and 20 <= len(fkeys) <= 30, f'feedback phrases: {len(fkeys)} (20-30, unique keys)')
+check(all(any(e['key'] == k for e in man) for k in fkeys), 'a feedback phrase is missing from the manifest')
+# each list only from its own event (no false success), and always in order with the game's own line
+corr = KIT[KIT.index('case .correct'):KIT.index('case .tryAgain')]
+retr = KIT[KIT.index('case .tryAgain'):KIT.index('case .ignored')]
+check('FeedbackVoice.correctLine' in corr and 'FeedbackVoice' not in retr.replace('FeedbackVoice.pick(FeedbackVoice.retry)', ''), 'win lines must only follow right answers; retries only wrong ones')
+check(KIT.count('FeedbackVoice.correctLine') == 1 and KIT.count('FeedbackVoice.retry') == 1 and KIT.count('FeedbackVoice.trip') == 1
+      and KIT.count('FeedbackVoice.stepDone') == 1 and KIT.count('FeedbackVoice.made') == 1, 'each feedback list is used from exactly one event')
+check(all(l in KIT for l in ['Phonics.shared.play([.line(praise(k)), .line(FeedbackVoice.correctLine', 'Phonics.shared.play([.line(cheer), .line(line)])',
+                             'Phonics.shared.play([.line(cheer), .line(full)])', 'Phonics.shared.play([.line(doneLine), .line(FeedbackVoice.pick(FeedbackVoice.made))])']),
+      'feedback must play in one ordered sequence with the game line (no overlap)')
+LEG = ''.join(read(f) for f in ['PoopMachine/Games/LearningGames.swift', 'PoopMachine/Games/AdvancedLearningGames.swift'])
+check(LEG.count('FeedbackVoice.legacyWin(') == 5 and LEG.count('legacyWin("All sorted! Great job!", finished: true)') == 1, 'original learning games: wins only at their 5 success moments')
+check('FunnyVoice.shared.stop()' in FVs and 'holdChatter' in FVs, 'legacy cheers could overlap the silly voice')
+check(not re.search(r"wrong|bad|no!|incorrect|fail", ' '.join(t for _, t in re.findall(r'\("(feedback\.retry\.\d+)", "([^"]+)"\)', FVs)), re.I), 'retries must never shame')
 check('.allowsHitTesting(false)' in MS and 'min(s.duration, 2.4)' in MS, 'companion could block touches or stay too long')
 for t in ['testRecordingOnlyWhenApprovedLicensedAndBundled', 'testManifestCoversEveryRouteLine', 'testEveryStateHasABundledFrameAndIsBrief', 'testReduceMotionMeansStill']:
     check(t in read('PoopMachineTests/MascotAndVoiceLibraryTests.swift'), f'test {t} missing')

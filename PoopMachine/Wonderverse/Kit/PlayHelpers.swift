@@ -109,6 +109,7 @@ class ChoiceGameScene: PlaygroundScene {
     private var moving = false
     private var lastLine: TimeInterval = -9
     private var prefix = ""
+    private var celebration: String?            // FeedbackVoice line said before the next prompt (a finished trip)
 
     func say(_ line: String) {
         if LearningNarration.enabled { LearningNarrator.shared.say(line) } else { Phonics.shared.say(line) }
@@ -172,7 +173,10 @@ class ChoiceGameScene: PlaygroundScene {
             guard let self else { return }
             self.moving = false
             let line = self.prefix.isEmpty ? self.promptLine : self.prefix + " " + self.promptLine; self.prefix = ""
-            if LearningNarration.enabled { self.teachThenAsk(line) } else { self.say(line) }
+            let cheer = self.celebration; self.celebration = nil
+            if LearningNarration.enabled { self.teachThenAsk(line) }
+            else if let cheer { Phonics.shared.play([.line(cheer), .line(line)]); self.lastLine = self.t }   // in order, never overlapping
+            else { self.say(line) }
         }
         moving = true
         if choicesDelay > 0 {                                       // prompt first; the choices follow (a presentation delay, not pacing)
@@ -205,8 +209,9 @@ class ChoiceGameScene: PlaygroundScene {
                 rightAnswers += 1
                 // the game's own specific feedback first; every second right answer adds a varied, de-duplicated
                 // line from the praise bank (with the nickname now and then), spoken as ONE line so voices never overlap
-                let extra = rightAnswers % 2 == 0 ? " " + PraiseBank.line(.correct, name: ChildName.forRemarks()) : ""
-                say(praise(k) + extra)
+                if rightAnswers % 2 == 0 {                           // the game's own words, then Oopsy's cheer, in order
+                    Phonics.shared.play([.line(praise(k)), .line(FeedbackVoice.correctLine(name: ChildName.forRemarks()))]); lastLine = t
+                } else { say(praise(k)) }
             }
             celebrate(k)
         case .tryAgain(let hint):
@@ -219,7 +224,7 @@ class ChoiceGameScene: PlaygroundScene {
                 // warmly show and say the right one, then the child tries again (no "wrong", no lost progress)
                 LearningNarrator.shared.say(LearningLines.model(choiceName(right)).enumerated().map { ($0.element, $0.offset == 0 ? { [weak self] in self?.bounce(right) } : nil) })
                 lastLine = t
-            } else if t - lastLine > 2 { say(hint ? promptLine : "Hmm, try another one.") }
+            } else if t - lastLine > 2 { say(hint ? promptLine : FeedbackVoice.pick(FeedbackVoice.retry)) }   // kind, never "wrong"
             if hint { showHint() }
         case .ignored:
             break                                                    // still pausing after the last choice
@@ -253,7 +258,7 @@ class ChoiceGameScene: PlaygroundScene {
         if advanceRound() {
             if !tripsKey.isEmpty { let d = UserDefaults.standard; d.set(d.integer(forKey: tripsKey) + 1, forKey: tripsKey) }
             Sfx.chime(91); Burst.emit(.stars, at: .zero, in: self, count: 16)
-            prefix = tripLine
+            prefix = tripLine; celebration = FeedbackVoice.pick(FeedbackVoice.trip)
             MascotEvent.tripComplete.post()                          // Oopsy celebrates the finished trip
         }
         moving = true
@@ -316,6 +321,7 @@ class StepsGameScene: PlaygroundScene {
     private var heroTarget: PlayTarget!
     private var lastLine: TimeInterval = -9
     private var prefix = ""
+    private var celebration: String?            // FeedbackVoice line said before the next step
 
     /// Lays the things carried so far along the bottom of `rect` (a simple, readable default for the stage).
     func layOutPlaced(in node: SKNode, rect: CGRect, side: CGFloat) {
@@ -394,17 +400,21 @@ class StepsGameScene: PlaygroundScene {
             actionNode.addChild(PlayArt.disc(radius: SL.actionRadius, icon: actionIcon(for: step, side: SL.actionRadius * 1.2)))
             if !CalmMotion.enabled { actionNode.run(.repeatForever(.sequence([.scale(to: 1.08, duration: 0.55), .scale(to: 1, duration: 0.55)]))) }
         }
-        let l = line(for: step); say(prefix.isEmpty ? l : prefix + " " + l); prefix = ""
+        let l = line(for: step); let full = prefix.isEmpty ? l : prefix + " " + l; prefix = ""
+        let cheer = celebration; celebration = nil
+        if let cheer, !LearningNarration.enabled { Phonics.shared.play([.line(cheer), .line(full)]); lastLine = t } else { say(full) }
     }
 
     private func after(_ r: StepsGame.Result, step: MakeStep, item: String?) {
         switch r {
         case .more: redraw()
-        case .stepDone: Sfx.chime(79 + game.step * 2); showStep(); MascotEvent.roundComplete.post()
+        case .stepDone: Sfx.chime(79 + game.step * 2); celebration = FeedbackVoice.pick(FeedbackVoice.stepDone); showStep(); MascotEvent.roundComplete.post()
         case .allDone:
             items.clear(in: playground); actionNode.removeAllActions(); actionNode.removeAllChildren(); redraw()
             Sfx.chime(91); Burst.emit(.stars, at: heroCentre, in: self, count: 14)
-            say(doneLine); MascotEvent.madeSomething.post()
+            if LearningNarration.enabled { say(doneLine) }
+            else { Phonics.shared.play([.line(doneLine), .line(FeedbackVoice.pick(FeedbackVoice.made))]); lastLine = t }   // the game's line, then the cheer
+            MascotEvent.madeSomething.post()
         case .ignored: return
         }
         reacted(to: step, item: item)

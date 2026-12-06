@@ -81,12 +81,12 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `paintStudio` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a colour and paint!" | routeSound .paint (kit plays it at the main action) | 0 | pending |
 | `abc` | original | 4 own speech call sites; invitation: "Tap a letter to hear it!" | 2 own sound call sites | 0 | pending |
 | `traceLetters` | original | 3 own speech call sites; invitation: "Trace along the track with your finger." | 3 own sound call sites | 0 | pending |
-| `counting` | original | 5 own speech call sites; invitation: "Tap each one to count!" | 2 own sound call sites | 0 | pending |
-| `colorsShapes` | original | 3 own speech call sites; invitation: "Find the colour and the shape!" | 2 own sound call sites | 0 | pending |
-| `colorSort` | original | 5 own speech call sites; invitation: "Put each ball in its colour bucket." | 7 own sound call sites | 0 | pending |
+| `counting` | original | 4 own speech call sites; invitation: "Tap each one to count!" | 2 own sound call sites | 0 | pending |
+| `colorsShapes` | original | 2 own speech call sites; invitation: "Find the colour and the shape!" | 2 own sound call sites | 0 | pending |
+| `colorSort` | original | 4 own speech call sites; invitation: "Put each ball in its colour bucket." | 7 own sound call sites | 0 | pending |
 | `shadowMatch` | original | 5 own speech call sites; invitation: "Drag each friend to its shadow." | 5 own sound call sites | 0 | pending |
-| `bodyParts` | original | 6 own speech call sites; invitation: "Touch the face. What's that called?" | 8 own sound call sites | 0 | pending |
-| `feelings` | original | 5 own speech call sites; invitation: "Tap a face to show a feeling." | 1 own sound call sites | 0 | pending |
+| `bodyParts` | original | 5 own speech call sites; invitation: "Touch the face. What's that called?" | 8 own sound call sites | 0 | pending |
+| `feelings` | original | 4 own speech call sites; invitation: "Tap a face to show a feeling." | 1 own sound call sites | 0 | pending |
 | `animalSafari` | original | 5 own speech call sites; invitation: "Tap an animal to meet it!" | 3 own sound call sites | 0 | pending |
 | `bubblePop` | original | invitation: "Pop, pop, pop the bubbles!" | 1 own sound call sites | 3 | pending |
 | `flush` | original | 3 own speech call sites; invitation: "Pull the handle. Flush!" | 7 own sound call sites | 0 | pending |

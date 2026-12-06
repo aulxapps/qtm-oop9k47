@@ -1,0 +1,90 @@
+game,title,world,kit,feedback events
+alphabetVillage,Magical Alphabet Village,learn,own engine,free-roam play with its own spoken lines; Oopsy fun-moment reactions
+phonicsExpress,Phonics Express,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+first500Words,My First 500 Words,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+writingGarden,Magic Writing Garden,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+livingStorybooks,Living Storybooks,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+numberIsland,Number Adventure Island,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+littleSupermarket,Little Supermarket,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+shapeFactory,Shape Engineering Factory,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+patternRailway,Pattern Railway,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+bigSmallWorld,Big and Small World,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+numberConstruction,Number Construction Site,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+puzzleKingdom,Puzzle Kingdom,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+colourLab,Magical Colour Laboratory,learn,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+weatherScientist,Little Weather Scientist,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+discoverUniverse,Discover the Universe,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+seedToFlower,From Seed to Flower,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+wildlifeDiscovery,Australian Wildlife Discovery,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+oceanLab,Ocean Discovery Laboratory,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+feelingsVillage,Feelings Village,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+animalDoctor,Little Animal Doctor,learn,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+pottyAdventure,Potty Training Adventure,learn,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+healthyHabits,Happy Healthy Habits,learn,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+roadSafetyTown,Little Road Safety Town,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+recyclingCentre,Little Recycling Centre,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+memoryMansion,Memory Mansion,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+shadowTheatre,Shadow Theatre,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+animalOrchestra,Animal Orchestra,learn,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+musicalRainbow,Musical Rainbow,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+buildARobot,Build a Robot,learn,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+whatHappensNext,What Happens Next?,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+oppositesAdventure,Opposites Adventure,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+aroundTheWorld,Around the World,learn,choice,right answer: game line + Oopsy cheer every 2nd (feedback.correct.*); wrong: kind retry (feedback.retry.*) or the game's own hint; trip finished: celebration (feedback.trip.*) before the next question
+carWash,Ultimate Car Wash,fun,own engine,free-roam play with its own spoken lines; Oopsy fun-moment reactions
+wonderMachine,The Wonder Machine,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+oceanParadise,Ocean Paradise,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+dinoNursery,Dinosaur Nursery,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+trainJourney,Magical Train Journey,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+littleBakery,Little Bakery,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+myLittleDragon,My Little Dragon,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+constructionParadise,Construction Paradise,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+themePark,Magical Theme Park,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+iceCreamFactory,Ice Cream Factory,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+animalSpa,Animal Spa,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+bubbleUniverse,Bubble Universe,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+squishyMonsterLand,Squishy Monster Land,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+snowWonderland,Snow Wonderland,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+surpriseEggKingdom,Surprise Egg Kingdom,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+ultimatePoopMachine,Ultimate Poop Machine,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+miniatureAirport,Miniature Airport,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+interactiveDollhouse,Interactive Dollhouse,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+magicalBeach,Magical Beach,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+puppetTheatre,Puppet Theatre,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+animalFashionStudio,Animal Fashion Studio,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+robotWorkshop,Robot Workshop,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+pirateIsland,Pirate Discovery Island,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+kineticSand,Kinetic Sand Playground,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+spaceStation,Space Station,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+fantasyCastle,Fantasy Castle,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+happyFarm,Happy Little Farm,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+musicalWaterPark,Musical Water Park,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+animalKingdom,Enchanted Animal Kingdom,fun,playground,free play (no right/wrong): Oopsy giggles/laughs/cheers at fun moments and oopses only (mascot.*); no false success
+toyWorkshop,Interactive Toy Workshop,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+paintStudio,Magical Paint Studio,fun,steps,step finished: cheer before the next step (feedback.step.*); creation finished: game line + celebration (feedback.made.*)
+abc,ABC Party,learn,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+traceLetters,Letter Tracing,learn,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+counting,Counting Fun,learn,original learning,"its own success line, then Oopsy's cheer every 2nd success (feedback.correct.*); Colour Sort ""All sorted!"" + celebration (feedback.trip.*); misses keep the game's own gentle naming"
+colorsShapes,Colours & Shapes,learn,original learning,"its own success line, then Oopsy's cheer every 2nd success (feedback.correct.*); Colour Sort ""All sorted!"" + celebration (feedback.trip.*); misses keep the game's own gentle naming"
+colorSort,Colour Sort,learn,original learning,"its own success line, then Oopsy's cheer every 2nd success (feedback.correct.*); Colour Sort ""All sorted!"" + celebration (feedback.trip.*); misses keep the game's own gentle naming"
+shadowMatch,Shadow Match,learn,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+bodyParts,My Body,learn,original learning,"its own success line, then Oopsy's cheer every 2nd success (feedback.correct.*); Colour Sort ""All sorted!"" + celebration (feedback.trip.*); misses keep the game's own gentle naming"
+feelings,Feelings Faces,learn,original learning,"its own success line, then Oopsy's cheer every 2nd success (feedback.correct.*); Colour Sort ""All sorted!"" + celebration (feedback.trip.*); misses keep the game's own gentle naming"
+animalSafari,Animal Safari,learn,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+bubblePop,Bubble Pop,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+flush,Flush!,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+bath,Bath Time,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+dinoStomp,Dino Stomp,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+piano,Silly Piano,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+soundboard,Silly Sounds,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+fingerPaint,Finger Paint,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+balloon,Balloon Blast,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+fireworks,Fireworks,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+monster,Monster Munch,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+jelly,Wobbly Jelly,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+peekaboo,Peekaboo,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+chainPop,Chain Pop,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+spaceZoom,Space Zoom,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+shapeCatcher,Shape Catcher,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+spinningWheel,Spin the Wheel,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)
+kaleidoscope,Kaleidoscope,fun,own engine,free play or tracing with no right/wrong answers: its own sounds and route invitation/reactions; no win/retry lines (honest by design)

@@ -232,7 +232,7 @@ final class CountingGame: MiniGame {
         sparkles(at: things[i].p, count: 10, color: palette.swatch(counted).lighter(0.3))
         if counted == target {
             doneAt = time
-            FunnyVoice.shared.teach("\(Self.words[target])! \(Self.words[target]) \(target == 1 ? singular : thing.plural)! Well done!")
+            FeedbackVoice.legacyWin("\(Self.words[target])! \(Self.words[target]) \(target == 1 ? singular : thing.plural)! Well done!")
             play(.tada)
             for k in 0..<5 { confetti(at: CGPoint(x: width * CGFloat(k + 1) / 6, y: height * 0.25), count: 16) }
             Haptics.success()
@@ -390,7 +390,7 @@ final class ColorsShapesGame: MiniGame {
         if let ask = askIndex, ask == i, foundAt < 0 {
             foundAt = time
             askIndex = nil
-            FunnyVoice.shared.teach("Yes! \(name(items[i]).capitalized)! Well done!")
+            FeedbackVoice.legacyWin("Yes! \(name(items[i]).capitalized)! Well done!")
             play(.tada)
             confetti(at: items[i].p, count: 40, power: 1.2)
             Haptics.success()

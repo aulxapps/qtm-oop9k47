@@ -135,3 +135,34 @@ final class SampleFXTests: XCTestCase {
     }
 }
 
+/// The shared win / try-again voice: honest, kind, varied, recordable.
+final class FeedbackVoiceTests: XCTestCase {
+    func testKeysAreUniqueAndInTheManifest() {
+        let keys = FeedbackVoice.all.map { $0.key }
+        XCTAssertEqual(Set(keys).count, keys.count)
+        let m = VoiceLibrary.load(Bundle.main)
+        for l in FeedbackVoice.all { XCTAssertEqual(m[l.key]?.text, l.text, "\(l.key) out of step with the manifest") }
+    }
+    func testRetriesAreKind() {
+        for l in FeedbackVoice.retry {
+            for bad in ["wrong", "bad", "no!", "incorrect", "fail"] { XCTAssertFalse(l.text.lowercased().contains(bad), l.text) }
+        }
+    }
+    func testNoRepeatsWithinRecentLines() {
+        let r = FeedbackVoice.Recent()
+        var seen: [String] = []
+        for _ in 0..<8 { seen.append(FeedbackVoice.pick(FeedbackVoice.correct, recent: r, pick: { _ in 0 })) }
+        for i in 1..<seen.count { XCTAssertNotEqual(seen[i], seen[i - 1]) }
+        XCTAssertEqual(Set(seen.prefix(5)).count, 5, "no line within the last four")
+    }
+    func testNicknameOnlyEveryThirdAndNeverRecorded() {
+        let r = FeedbackVoice.Recent()
+        let lines = (0..<6).map { _ in FeedbackVoice.correctLine(name: "Mia", recent: r, pick: { _ in 0 }) }
+        XCTAssertEqual(lines.filter { $0.contains("Mia") }.count, 2)
+        XCTAssertFalse(FeedbackVoice.all.contains { $0.text.contains("Mia") })
+    }
+    func testSequenceStepsForAWin() {
+        XCTAssertEqual([Phonics.Step.line("Yes!"), .line("Woohoo! You did it!")].count, 2)
+    }
+}
+

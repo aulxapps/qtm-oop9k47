@@ -593,7 +593,7 @@ final class ColorSortGame: MiniGame {
             if !cheered, time - d > 0.8 {
                 cheered = true
                 play(.tada)
-                FunnyVoice.shared.teach("All sorted! Great job!")
+                FeedbackVoice.legacyWin("All sorted! Great job!", finished: true)
                 for b in buckets { confetti(at: b.p, count: 30, power: 1.3) }
             }
             if time - d > 4 { newRound(); play(.whoosh) }
@@ -746,7 +746,7 @@ final class BodyPartsGame: MiniGame {
             cheerAt = time
             target = nil
             askAt = time + 2.4
-            FunnyVoice.shared.teach("Yes! " + (hit.plural ? "Those are the \(hit.name)!" : "That's the \(hit.name)!"))
+            FeedbackVoice.legacyWin("Yes! " + (hit.plural ? "Those are the \(hit.name)!" : "That's the \(hit.name)!"))
             confetti(at: p, count: 30)
             Haptics.success()
             if stars % 5 == 0 { play(.tada); confetti(at: CGPoint(x: width / 2, y: height * 0.25), count: 50, power: 1.3) }
@@ -938,7 +938,7 @@ final class FeelingsGame: MiniGame {
         if let t = askTarget, t == i {
             askTarget = nil
             stars += 1
-            FunnyVoice.shared.teach("Yes! \(m.line)")
+            FeedbackVoice.legacyWin("Yes! \(m.line)")
             confetti(at: center, count: 40, power: 1.2)
             Haptics.success()
         } else {

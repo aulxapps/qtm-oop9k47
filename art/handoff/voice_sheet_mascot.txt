@@ -107,3 +107,30 @@ oopsy_vo_route_soundboard_reaction_2	Ha! Again?
 oopsy_vo_route_spinningWheel_reaction_0	Look what you spun!
 oopsy_vo_route_spinningWheel_reaction_1	Round and round and stop!
 oopsy_vo_route_spinningWheel_reaction_2	What a lucky spin!
+oopsy_vo_feedback_correct_0	You did it! That was brilliant!
+oopsy_vo_feedback_correct_1	Yes! You're a super clever learner!
+oopsy_vo_feedback_correct_2	Woohoo! You got it right!
+oopsy_vo_feedback_correct_3	Wow, you really know your stuff!
+oopsy_vo_feedback_correct_4	That's it! Give yourself a big clap!
+oopsy_vo_feedback_correct_5	Spot on! What a clever cookie!
+oopsy_vo_feedback_correct_6	Amazing! You found the right one!
+oopsy_vo_feedback_correct_7	Hooray! You're getting so good at this!
+oopsy_vo_feedback_correct_8	Yes, yes, yes! That's the one!
+oopsy_vo_feedback_correct_9	Brilliant thinking! I'm so proud of you!
+oopsy_vo_feedback_made_0	Look what you made! It's wonderful!
+oopsy_vo_feedback_made_1	Ta-da! You made it all by yourself!
+oopsy_vo_feedback_made_2	Wow! You made something really special!
+oopsy_vo_feedback_made_3	Hooray! All finished. What a clever maker!
+oopsy_vo_feedback_retry_0	Oopsy daisy! Let's try another one!
+oopsy_vo_feedback_retry_1	Hmm, not that one. Have another look!
+oopsy_vo_feedback_retry_2	Ooh, so close! Try again!
+oopsy_vo_feedback_retry_3	That's a tricky one! Have another go!
+oopsy_vo_feedback_retry_4	That one's hiding! Let's look again!
+oopsy_vo_feedback_retry_5	No worries! Try a different one!
+oopsy_vo_feedback_step_0	Great work! On to the next bit!
+oopsy_vo_feedback_step_1	Ta-da! That part's done!
+oopsy_vo_feedback_step_2	Nice one! Let's keep going!
+oopsy_vo_feedback_step_3	You did that part all by yourself!
+oopsy_vo_feedback_trip_0	You finished the whole round! Hip hip hooray!
+oopsy_vo_feedback_trip_1	That was amazing! You got through them all!
+oopsy_vo_feedback_trip_2	What a superstar! Let's do some more!

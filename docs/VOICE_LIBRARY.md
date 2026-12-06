@@ -82,3 +82,15 @@ elephant and bee stay synthesised. Routing (each matches the action it plays on)
 
 Ingest: `python3 scripts/ingest_effects.py <folder> --licence "..."` (accepts the producer's `oopsy_sfx_` names), trims silence,
 refuses >3 s / silent / clipped, keeps an installed effect unless `--replace`.
+
+## Win / try-again voice (owner, 6 Dec 2026 16:33)
+`FeedbackVoice` (Wonderverse/Learning/FeedbackVoice.swift): 28 full sentences in Oopsy's voice with stable keys
+(`feedback.correct.*` 10, `.retry.*` 6, `.step.*` 4, `.trip.*` 4, `.made.*` 4; `feedback.trip.3` shares its words and recording
+with `mascot.celebrate.1`, so 27 new recordings). Each list is spoken only from its own event, so a cheer can never follow a
+wrong answer: choice/quiz games (17) add a cheer after the game's own words on every second right answer, a kind retry on a
+wrong choice without a hint (the hint keeps the game's own question), and a celebration before the next question when a trip
+is finished; make-it games (28) cheer before the next step and celebrate after the game's own "done" line; the original
+learning games (Counting, Colours & Shapes, Colour Sort, My Body, Feelings) cheer after every second success. Each pair is one
+ordered sequence (`Phonics.play`), so voices never overlap; lines never repeat within the last four; nicknames only through the
+device voice. Free-play games (16 playground, 23 sensory/own-engine) have no right/wrong, so they get no win/retry lines, only
+Oopsy's fun-moment reactions. Per-game map: `art/handoff/feedback_coverage.csv`. Production sheet: `art/handoff/feedback_phrases.csv`.
