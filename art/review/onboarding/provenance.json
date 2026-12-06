@@ -24,6 +24,27 @@
    "bundled_sha256": "e7f9c102c51d543b0b1c993d7e1f8506af3eeda57a9b12c418cb8c7161f59b0b",
    "made_from": "copy of candidate cutout"
   },
+  "onb_oopsy_peek_giggle": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_peek_giggle.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_peek_giggle.png",
+   "bundled_sha256": "4177af7099764cd0dab1f5b1f93205df4090242dbd0e94ccbffd5258498ad6d6",
+   "made_from": "copy of candidate cutout"
+  },
+  "onb_oopsy_peek_book": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_peek_book.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_peek_book.png",
+   "bundled_sha256": "1394b74531e3fb18ca7e98678404aaed32c5f7d688b09b9a4a858144af5619bc",
+   "made_from": "copy of candidate cutout"
+  },
+  "onb_oopsy_peek_shoe": {
+   "game": "onboarding",
+   "source": "art/review/oopsy/source/oopsy_peek_shoe.png",
+   "bundled": "PoopMachine/Art/Onboarding/onb_oopsy_peek_shoe.png",
+   "bundled_sha256": "2882c00e7e03ca5d003fb02da0de1583910b878bc27b6c7950c10422afd71151",
+   "made_from": "copy of candidate cutout"
+  },
   "onb_oopsy_peek_blink": {
    "game": "onboarding",
    "source": "art/review/oopsy/source/oopsy_peek.png",

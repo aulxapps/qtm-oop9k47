@@ -195,6 +195,7 @@ class ChoiceGameScene: PlaygroundScene {
             if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.12, duration: 0.14), .scale(to: 1, duration: 0.18)])) }
             Sfx.chime(79 + roundIndex * 2); Burst.emit(.sparkles, at: CL.choices[k], in: self, count: 10)
             routeSound.play()                                       // the game's own sound with the shared chime
+            MascotEvent.correct.post()
             if LearningNarration.enabled {
                 rightAnswers += 1
                 // now and then (every third right answer) a supportive line with the child's name, if a grown-up set one
@@ -209,6 +210,7 @@ class ChoiceGameScene: PlaygroundScene {
             }
             celebrate(k)
         case .tryAgain(let hint):
+            MascotEvent.retry.post()                                 // an encouraging wave, never a sad face
             Sfx.boing()                                              // calm: nothing is lost, just try another one
             if !CalmMotion.enabled, let c = card(k), c.action(forKey: "no") == nil {
                 c.run(.sequence([.moveBy(x: -7, y: 0, duration: 0.05), .moveBy(x: 14, y: 0, duration: 0.1), .moveBy(x: -7, y: 0, duration: 0.05)]), withKey: "no")
@@ -252,6 +254,7 @@ class ChoiceGameScene: PlaygroundScene {
             if !tripsKey.isEmpty { let d = UserDefaults.standard; d.set(d.integer(forKey: tripsKey) + 1, forKey: tripsKey) }
             Sfx.chime(91); Burst.emit(.stars, at: .zero, in: self, count: 16)
             prefix = tripLine
+            MascotEvent.tripComplete.post()                          // Oopsy celebrates the finished trip
         }
         moving = true
         if CalmMotion.enabled { showRound() }
@@ -397,11 +400,11 @@ class StepsGameScene: PlaygroundScene {
     private func after(_ r: StepsGame.Result, step: MakeStep, item: String?) {
         switch r {
         case .more: redraw()
-        case .stepDone: Sfx.chime(79 + game.step * 2); showStep()
+        case .stepDone: Sfx.chime(79 + game.step * 2); showStep(); MascotEvent.roundComplete.post()
         case .allDone:
             items.clear(in: playground); actionNode.removeAllActions(); actionNode.removeAllChildren(); redraw()
             Sfx.chime(91); Burst.emit(.stars, at: heroCentre, in: self, count: 14)
-            say(doneLine)
+            say(doneLine); MascotEvent.madeSomething.post()
         case .ignored: return
         }
         reacted(to: step, item: item)

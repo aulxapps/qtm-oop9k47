@@ -27,7 +27,7 @@ struct OnboardingFlow: View {
             }
         }
         .animation(Wonder.calm(reduceMotion) ? .none : .spring(response: 0.55, dampingFraction: 0.86), value: step)
-        .onAppear { FunnyVoice.shared.line("Hi! I'm Oopsy!", as: .oopsy) }
+        .onAppear { if !VoiceLibrary.shared.playIfRecorded("oopsy.hello") { FunnyVoice.shared.line("Hi! I'm Oopsy!", as: .oopsy) } }
     }
 
     private var rainbowOpen: CGFloat { step == .welcome1 ? 1 : 1 }

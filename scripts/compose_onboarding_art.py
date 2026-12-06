@@ -14,7 +14,7 @@ EYES = {'oopsy_peek': [(440, 712, 106, 98), (788, 712, 106, 98)],
         'oopsy_reference_front': [(530, 533, 86, 72), (778, 522, 84, 74)]}
 def sha(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
 rec = []
-for name in ['oopsy_peek', 'oopsy_peek_wave', 'oopsy_reference_front']:
+for name in ['oopsy_peek', 'oopsy_peek_wave', 'oopsy_reference_front', 'oopsy_peek_giggle', 'oopsy_peek_book', 'oopsy_peek_shoe']:   # mascot state frames
     src = os.path.join(SRC, name + '.png'); dst = os.path.join(OUT, 'onb_' + name.replace('oopsy_', 'oopsy_') + '.png')
     shutil.copyfile(src, dst); rec.append(dict(file=os.path.basename(dst), source=name + '.png', sha256=sha(dst), kind='copy of candidate cutout'))
 for name, eyes in EYES.items():

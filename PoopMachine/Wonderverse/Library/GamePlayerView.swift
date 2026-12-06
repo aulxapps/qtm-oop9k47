@@ -32,6 +32,7 @@ struct GamePlayerView: View {
         }
         .onDisappear { if RouteAudio.shared.leave(entry.id) { OopsyMusic.shared.leave(); LearningNarrator.shared.stop() } }   // a late exit never ends the next game
         .onChange(of: paused) { _, p in RouteAudio.shared.setPaused(p); OopsyMusic.shared.setPaused(p) }   // pause, sheets and backgrounding
+        .overlay { MascotCompanion() }                       // Oopsy pops up briefly at real game events; never takes touches
         .accessibilityAction(named: "Hear what to do") { RouteAudio.shared.replay() }
     }
 }

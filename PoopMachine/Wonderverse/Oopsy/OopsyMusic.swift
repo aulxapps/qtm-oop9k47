@@ -76,7 +76,7 @@ final class OopsyMusic {
     /// Music may play only in the developer preview, with the master sound and music switches on.
     static var allowed: Bool { OopsyPreviewAudio.enabled && OopsyAudio.allowed(.music) }
     /// Any narration (teaching voice, phonics, Oopsy lines) silences the music until it ends.
-    static var narrating: Bool { Phonics.shared.isSpeaking || FunnyVoice.shared.isSpeaking || LearningNarrator.shared.isNarrating }
+    static var narrating: Bool { Phonics.shared.isSpeaking || FunnyVoice.shared.isSpeaking || LearningNarrator.shared.isNarrating || VoiceLibrary.shared.isPlaying }
 
     func enter(_ gameID: String) { wanted = GameMusic.loop(for: gameID); paused = false; apply(); startTicking() }
     func leave() { wanted = nil; apply(); tick?.invalidate(); tick = nil }

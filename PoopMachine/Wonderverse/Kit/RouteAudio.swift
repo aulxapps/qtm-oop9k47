@@ -63,15 +63,20 @@ final class RouteAudio {
         speechStarts += 1; lastSpeechStart = now
     }
     static func handsOver(now: TimeInterval, ownLineUntil: TimeInterval, emitting: Bool) -> Bool { !emitting && now < ownLineUntil }
-    private static func speakOwn(_ line: String) {
+    private static func speakOwn(_ line: String, key: String? = nil) {
         let before = speechStarts
-        emitting = true; FunnyVoice.shared.line(line, as: CharacterVoice.forRoute(Self.shared.route ?? "")); emitting = false
+        emitting = true
+        // an approved recording for this exact line (voice_manifest.json) plays instead of device speech, when present
+        if !(key.map { VoiceLibrary.shared.playIfRecorded($0) } ?? false) {
+            FunnyVoice.shared.line(line, as: CharacterVoice.forRoute(Self.shared.route ?? ""))
+        }
+        emitting = false
         if speechStarts > before { ownLineUntil = CACurrentMediaTime() + ownLineHold }   // only a line that really started can be handed over
     }
     /// A route's exit only ends that route: SwiftUI may deliver the old game's onDisappear after the next game appeared.
     static func shouldLeave(current: String?, leaving: String) -> Bool { current == leaving }
 
-    static var anyoneSpeaking: Bool { FunnyVoice.shared.isSpeaking || Phonics.shared.isSpeaking || LearningNarrator.shared.isNarrating }
+    static var anyoneSpeaking: Bool { FunnyVoice.shared.isSpeaking || Phonics.shared.isSpeaking || LearningNarrator.shared.isNarrating || VoiceLibrary.shared.isPlaying }
     static var voiceAllowed: Bool { AppSettings.soundEnabled && AppSettings.voiceEnabled && !FunnyVoice.suppressed }
 
     private(set) var route: String?
@@ -120,7 +125,7 @@ final class RouteAudio {
         return true
     }
 
-    private func stopVoices() { FunnyVoice.shared.stop(); Phonics.shared.stop() }
+    private func stopVoices() { FunnyVoice.shared.stop(); Phonics.shared.stop(); VoiceLibrary.shared.stop() }
 
     func setPaused(_ p: Bool) {
         paused = p
@@ -131,8 +136,10 @@ final class RouteAudio {
         pending = nil
         guard let r = route, let l = Self.lines[r],
               Self.shouldInvite(startsSinceEntry: Self.speechStarts - baseline, speaking: Self.anyoneSpeaking, allowed: Self.voiceAllowed, paused: paused) else { return }
-        Self.speakOwn(Self.welcome(l.invite, name: ChildName.forRemarks(), alreadyGreeted: Self.greeted))
+        let spoken = Self.welcome(l.invite, name: ChildName.forRemarks(), alreadyGreeted: Self.greeted)
+        Self.speakOwn(spoken, key: spoken == l.invite ? "route.\(r).invite" : nil)   // a greeting with the name is always device speech
         Self.greeted = true
+        MascotEvent.enterGame.post()
     }
 
     /// The first invitation of an app session greets the child by the nickname a grown-up entered (if any); later
@@ -149,7 +156,7 @@ final class RouteAudio {
         guard let r = route, let l = Self.lines[r], !Self.anyoneSpeaking,
               Self.shouldReplay(now: now, lastReplay: lastReplay, allowed: Self.voiceAllowed, paused: paused) else { return }
         lastReplay = now
-        Self.speakOwn(l.invite)
+        Self.speakOwn(l.invite, key: "route.\(r).invite")
     }
 
     /// A game calls this at a real gameplay moment; the rules above decide whether anything is said.
@@ -159,8 +166,9 @@ final class RouteAudio {
               Self.shouldReact(now: now, lastReaction: lastReaction, count: reactions, lastSpeech: Self.lastSpeechStart,
                                speaking: Self.anyoneSpeaking, allowed: Self.voiceAllowed, paused: paused) else { return }
         let line = l.reactions[reactions % l.reactions.count]
+        MascotEvent.funMoment.post()                                     // Oopsy giggles along with the real moment
         reactions += 1; lastReaction = now
-        Self.speakOwn(line)
+        Self.speakOwn(line, key: "route.\(r).reaction.\((reactions - 1) % l.reactions.count)")
     }
 
     // MARK: The 89 routes (exact catalogue IDs; checked by scripts/check_route_audio.py and RouteAudioTests)

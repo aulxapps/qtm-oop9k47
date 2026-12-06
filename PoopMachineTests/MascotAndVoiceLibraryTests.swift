@@ -1,0 +1,53 @@
+import XCTest
+@testable import PoopMachine
+
+final class MascotStateTests: XCTestCase {
+    func testEveryStateHasABundledFrameAndIsBrief() {
+        XCTAssertEqual(MascotState.allCases.count, 12)
+        for s in MascotState.allCases {
+            XCTAssertTrue(ArtLoader.exists(s.frame), "\(s): frame \(s.frame) missing")
+            if s != .idle { XCTAssertLessThanOrEqual(s.duration, 2.4, "\(s) lasts too long") }
+        }
+        XCTAssertTrue(ArtLoader.exists("onb_oopsy_peek_blink"))
+    }
+    func testReduceMotionMeansStill() {
+        for s in MascotState.allCases { for t in [0.0, 0.3, 1.1] { XCTAssertEqual(s.pose(at: t, calm: true), MascotState.Pose()) } }
+    }
+    func testMotionStaysGentle() {
+        for s in MascotState.allCases {
+            for k in 0..<100 {
+                let p = s.pose(at: Double(k) * 0.03, calm: false)
+                XCTAssertLessThanOrEqual(abs(p.rotation), 10, "\(s)"); XCTAssertLessThanOrEqual(abs(p.offsetY), 40.5, "\(s)")
+                XCTAssertTrue((0.85...1.2).contains(p.scaleX) && (0.85...1.2).contains(p.scaleY), "\(s)")
+            }
+        }
+    }
+    func testEventsMapToKindStates() {
+        XCTAssertEqual(MascotEvent.retry.state, .encourage, "a wrong answer gets encouragement, never a sad face")
+        XCTAssertEqual(MascotEvent.correct.state, .clap)
+        XCTAssertEqual(MascotEvent.tripComplete.state, .celebrate)
+        XCTAssertEqual(Set(MascotEvent.allCases.map(\.state)).count, MascotEvent.allCases.count, "each event has its own reaction")
+    }
+}
+
+final class VoiceLibraryTests: XCTestCase {
+    private func entry(_ status: String, file: String? = "a.m4a", licence: String? = "owner commissioned") -> VoiceLibrary.Entry {
+        .init(key: "k", text: "t", speaker: "oopsy", file: file, status: status, licence: licence)
+    }
+    func testRecordingOnlyWhenApprovedLicensedAndBundled() {
+        XCTAssertEqual(VoiceLibrary.recording(for: entry("approved"), exists: { _ in true }), "a.m4a")
+        XCTAssertNil(VoiceLibrary.recording(for: entry("device_speech"), exists: { _ in true }))
+        XCTAssertNil(VoiceLibrary.recording(for: entry("approved", licence: nil), exists: { _ in true }), "no licence, no recording")
+        XCTAssertNil(VoiceLibrary.recording(for: entry("approved", file: nil), exists: { _ in true }))
+        XCTAssertNil(VoiceLibrary.recording(for: entry("approved"), exists: { _ in false }), "missing file falls back to speech")
+        XCTAssertNil(VoiceLibrary.recording(for: nil, exists: { _ in true }))
+    }
+    func testManifestCoversEveryRouteLine() {
+        let m = VoiceLibrary.load(Bundle.main)
+        for (id, l) in RouteAudio.lines {
+            XCTAssertEqual(m["route.\(id).invite"]?.text, l.invite, id)
+            for (i, r) in l.reactions.enumerated() { XCTAssertEqual(m["route.\(id).reaction.\(i)"]?.text, r, id) }
+        }
+        XCTAssertNotNil(m["oopsy.hello"]); XCTAssertNotNil(m["teach.letter.a.name"])
+    }
+}

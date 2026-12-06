@@ -1,0 +1,61 @@
+route,template (composed at run time)
+alphabetVillage,Inside the \(String(l).uppercased()) house: \(words).
+alphabetVillage,Can you find the \(String(L.letter).uppercased()) house?
+phonicsExpress,Let's spell \(w)!
+phonicsExpress,Phonics Express. Spell \(currentWord).
+first500Words,"\(WordBook.categories[c].title), page \(page + 1) of \(WordBook.pageCount(category: c)): \(words)."
+first500Words,My First 500 Words. \(progress.total) of \(WordBook.totalWords) words heard. Group: \(WordBook.categories[cursor].title).
+writingGarden,Trace the letter \(ch)!
+writingGarden,Writing Garden. Trace the letter \(letters[index % letters.count]).
+numberIsland,\(n)! That's more than \(goal)!
+numberIsland,Yum! The \(eater.word) loves \(food.word)!
+numberIsland,"\(goal)! Hooray, all aboard!"
+littleSupermarket,\(word)! That's everything. Tap the till!
+littleSupermarket,\(word) is not on our list today.
+shapeFactory,Let's build a \(b.name)!
+shapeFactory,Let's build a \(builds[buildIndex % builds.count].name)!
+patternRailway,\(o.word)! Toot toot!
+patternRailway,Pattern Railway. Train \(game.index + 1) of \(PatternGame.trainsPerTrip). The train is moving.
+bigSmallWorld,Which \(s.thing) is big?
+bigSmallWorld,Which \(s.thing) is small?
+bigSmallWorld,Which \(s.thing) is the biggest?
+bigSmallWorld,Which \(s.thing) is the smallest?
+bigSmallWorld,Yes! The \(sizeWord(s.ranks[k])) \(s.thing)!
+puzzleKingdom,Which piece is missing from the \(PuzzleGame.parts(prompt).picture)?
+puzzleKingdom,It fits! The \(PuzzleGame.parts(shown.choices[k]).picture) is whole!
+colourLab,)) make \(mixName())!
+colourLab,A \(mixName()) one!
+colourLab,\(parts) make \(self.mixName())!
+carWash,"Car wash. A muddy \(vehicleName) is in the bay, \(clean) percent clean. Tool: \(tool.spoken.trimmingCharacters(in: .punctuationCharacters))."
+oceanParadise,Yum! The \(eater.word) loves fish food!
+dinoNursery,Munch munch! Yummy \(food.word)!
+littleBakery,Stir the bowl. \(Int(game.stirred * 100)) percent mixed.
+littleBakery,Baking. \(Int(game.bake * 100)) percent done.
+littleBakery,"Decorate, then serve. \(game.toppingCount) toppings on."
+myLittleDragon,\(word)! Yum!
+myLittleDragon,My Little Dragon. \(wishLine) \(care.step) of 3 hearts today.
+myLittleDragon,Playing ball with the dragon. \(care.plays) of \(DragonCare.playsToHappy) games.
+animalKingdom,Peekaboo! A \(o.word)!
+animalKingdom,Splish splash! The \(o.word) is swimming!
+animalKingdom,Yum! The \(eater.word) ate the \(food.word)!
+abc,\(entry.letter)! \(entry.letter) is for \(entry.word)!
+abc,\(entry.letter)!
+abc,\(entry.letter)! \(entry.letter)!
+traceLetters,Trace the \(kind) \(glyph.label)!
+traceLetters,Now trace \(glyph.label)!
+counting,Let's count the \(thing.plural)!
+counting,\(Self.words[target])! \(Self.words[target]) \(target == 1 ? singular : thing.plural)! Well done!
+colorsShapes,Can you find the \(name(items[i]))?
+colorsShapes,Yes! \(name(items[i]).capitalized)! Well done!
+colorSort,That's \(Self.colours[balls[i].colour].name.lowercased())!
+bodyParts,Where are the \(part.name)?
+bodyParts,Where is the \(part.name)?
+bodyParts,Those are the \(hit.name)!
+bodyParts,That's the \(hit.name)!
+feelings,Can you make me \(Self.moods[t].name)?
+animalSafari,Where is the \(Self.animals[index].name)?
+animalSafari,Yes! That's the \(a.name)! Well done!
+animalSafari,That's a \(a.name)! Where is the \(Self.animals[q.answer].name)?
+animalSafari,Where is the \(Self.animals[q.answer].name)?
+dinoStomp,\(spelled)... \(Self.wordNames[w] ?? w)!
+spaceZoom,\(word) stars!

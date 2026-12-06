@@ -49,7 +49,8 @@ final class Phonics {
     func say(_ text: String, interrupt: Bool = true) {
         guard !muted else { return }
         LearningNarrator.shared.stop()
-        if interrupt { stop() }
+        if interrupt { stop(); VoiceLibrary.shared.stop() }
+        if VoiceLibrary.shared.playTeacherLineIfRecorded(text) { return }   // approved recording of these exact words
         synth.speak(utterance(text))
     }
 

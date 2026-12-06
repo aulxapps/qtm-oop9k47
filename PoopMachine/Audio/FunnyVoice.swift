@@ -58,6 +58,7 @@ final class FunnyVoice {
     private func speak(_ text: String, pitch: Float, rate: Float, voice override: AVSpeechSynthesisVoice? = nil) {
         guard !Self.suppressed else { return }
         lastSpoke = CACurrentMediaTime()
+        if VoiceLibrary.shared.playLineIfRecorded(text) { return }      // approved recording of these exact words (offline)
         RouteAudio.noteSpeech()
         if synth.isSpeaking { synth.stopSpeaking(at: .immediate) }
         let u = AVSpeechUtterance(string: text)

@@ -1,0 +1,1667 @@
+priority,key,phrase,voice_role,event,filename,est_credits,cumulative,within_20000
+1,game.balloon.bigger,Bigger!,mascot,game line,oopsy_vo_game_balloon_bigger.m4a,7,7,yes
+1,game.balloon.puff_puff,Puff puff!,mascot,game line,oopsy_vo_game_balloon_puff_puff.m4a,10,17,yes
+1,game.balloon.squeak,Squeak!,mascot,game line,oopsy_vo_game_balloon_squeak.m4a,7,24,yes
+1,game.bubblePop.boop,Boop!,mascot,game line,oopsy_vo_game_bubblePop_boop.m4a,5,29,yes
+1,game.bubblePop.bubbles,Bubbles!,mascot,game line,oopsy_vo_game_bubblePop_bubbles.m4a,8,37,yes
+1,game.bubblePop.got_it,Got it!,mascot,game line,oopsy_vo_game_bubblePop_got_it.m4a,7,44,yes
+1,game.bubblePop.pop,Pop!,mascot,game line,oopsy_vo_game_bubblePop_pop.m4a,4,48,yes
+1,game.bubblePop.pop_pop_pop,Pop pop pop!,mascot,game line,oopsy_vo_game_bubblePop_pop_pop_pop.m4a,12,60,yes
+1,game.bubbleUniverse.pop_pop_pop_more_bubbles,"Pop, pop, pop! More bubbles!",mascot,game line,oopsy_vo_game_bubbleUniverse_pop_pop_pop_more_bubbles.m4a,28,88,yes
+1,game.bubbleUniverse.welcome_to_the_bubble_universe,Welcome to the bubble universe!,mascot,game line,oopsy_vo_game_bubbleUniverse_welcome_to_the_bubble_universe.m4a,31,119,yes
+1,game.chainPop.combo,Combo!,mascot,game line,oopsy_vo_game_chainPop_combo.m4a,6,125,yes
+1,game.chainPop.mega_pop,MEGA POP!,mascot,game line,oopsy_vo_game_chainPop_mega_pop.m4a,9,134,yes
+1,game.chainPop.pop_pop_pop,Pop pop pop!,mascot,game line,oopsy_vo_game_chainPop_pop_pop_pop.m4a,12,146,yes
+1,game.chainPop.super_duper,Super duper!,mascot,game line,oopsy_vo_game_chainPop_super_duper.m4a,12,158,yes
+1,game.chainPop.wow_wow_wow,Wow wow wow!,mascot,game line,oopsy_vo_game_chainPop_wow_wow_wow.m4a,12,170,yes
+1,game.chainPop.yay,Yay!,mascot,game line,oopsy_vo_game_chainPop_yay.m4a,4,174,yes
+1,game.fingerPaint.ooh_sparkly,"Ooh, sparkly!",mascot,game line,oopsy_vo_game_fingerPaint_ooh_sparkly.m4a,13,187,yes
+1,game.fingerPaint.pretty,Pretty!,mascot,game line,oopsy_vo_game_fingerPaint_pretty.m4a,7,194,yes
+1,game.fingerPaint.rainbow,Rainbow!,mascot,game line,oopsy_vo_game_fingerPaint_rainbow.m4a,8,202,yes
+1,game.fingerPaint.swirly,Swirly!,mascot,game line,oopsy_vo_game_fingerPaint_swirly.m4a,7,209,yes
+1,game.fingerPaint.wiggle_wiggle,Wiggle wiggle!,mascot,game line,oopsy_vo_game_fingerPaint_wiggle_wiggle.m4a,14,223,yes
+1,game.fireworks.aaaah,Aaaah!,mascot,game line,oopsy_vo_game_fireworks_aaaah.m4a,6,229,yes
+1,game.fireworks.bang,Bang!,mascot,game line,oopsy_vo_game_fireworks_bang.m4a,5,234,yes
+1,game.fireworks.ka_boom,Ka-boom!,mascot,game line,oopsy_vo_game_fireworks_ka_boom.m4a,8,242,yes
+1,game.fireworks.ooooh,Ooooh!,mascot,game line,oopsy_vo_game_fireworks_ooooh.m4a,6,248,yes
+1,game.fireworks.pretty,Pretty!,mascot,game line,oopsy_vo_game_fireworks_pretty.m4a,7,255,yes
+1,game.fireworks.sparkly,Sparkly!,mascot,game line,oopsy_vo_game_fireworks_sparkly.m4a,8,263,yes
+1,game.fireworks.wow,Wow!,mascot,game line,oopsy_vo_game_fireworks_wow.m4a,4,267,yes
+1,game.flush.all_gone,All gone!,mascot,game line,oopsy_vo_game_flush_all_gone.m4a,9,276,yes
+1,game.flush.bye_bye_poopy,Bye bye poopy!,mascot,game line,oopsy_vo_game_flush_bye_bye_poopy.m4a,14,290,yes
+1,game.flush.down_it_goes,Down it goes!,mascot,game line,oopsy_vo_game_flush_down_it_goes.m4a,13,303,yes
+1,game.flush.eww,Eww!,mascot,game line,oopsy_vo_game_flush_eww.m4a,4,307,yes
+1,game.flush.flush,Flush!,mascot,game line,oopsy_vo_game_flush_flush.m4a,6,313,yes
+1,game.flush.flush_it,Flush it!,mascot,game line,oopsy_vo_game_flush_flush_it.m4a,9,322,yes
+1,game.flush.flushed,Flushed!,mascot,game line,oopsy_vo_game_flush_flushed.m4a,8,330,yes
+1,game.flush.got_it,Got it!,mascot,game line,oopsy_vo_game_flush_got_it.m4a,7,337,yes
+1,game.flush.in_the_potty,In the potty!,mascot,game line,oopsy_vo_game_flush_in_the_potty.m4a,13,350,yes
+1,game.flush.it_s_full,It's full!,mascot,game line,oopsy_vo_game_flush_it_s_full.m4a,10,360,yes
+1,game.flush.plop,Plop!,mascot,game line,oopsy_vo_game_flush_plop.m4a,5,365,yes
+1,game.flush.poopy,Poopy!,mascot,game line,oopsy_vo_game_flush_poopy.m4a,6,371,yes
+1,game.flush.splash,Splash!,mascot,game line,oopsy_vo_game_flush_splash.m4a,7,378,yes
+1,game.flush.splat,Splat!,mascot,game line,oopsy_vo_game_flush_splat.m4a,6,384,yes
+1,game.flush.stinky,Stinky!,mascot,game line,oopsy_vo_game_flush_stinky.m4a,7,391,yes
+1,game.flush.toot_toot,Toot toot!,mascot,game line,oopsy_vo_game_flush_toot_toot.m4a,10,401,yes
+1,game.flush.uh_oh_full,Uh-oh! Full!,mascot,game line,oopsy_vo_game_flush_uh_oh_full.m4a,12,413,yes
+1,game.flush.wheee,Wheee!,mascot,game line,oopsy_vo_game_flush_wheee.m4a,6,419,yes
+1,game.flush.whoooosh,Whoooosh!,mascot,game line,oopsy_vo_game_flush_whoooosh.m4a,9,428,yes
+1,game.flush.yay,Yay!,mascot,game line,oopsy_vo_game_flush_yay.m4a,4,432,yes
+1,game.flush.yay_clean,Yay! Clean!,mascot,game line,oopsy_vo_game_flush_yay_clean.m4a,11,443,yes
+1,game.jelly.boing,Boing!,mascot,game line,oopsy_vo_game_jelly_boing.m4a,6,449,yes
+1,game.jelly.bouncy,Bouncy!,mascot,game line,oopsy_vo_game_jelly_bouncy.m4a,7,456,yes
+1,game.jelly.jiggle_jiggle,Jiggle jiggle!,mascot,game line,oopsy_vo_game_jelly_jiggle_jiggle.m4a,14,470,yes
+1,game.jelly.squishy,Squishy!,mascot,game line,oopsy_vo_game_jelly_squishy.m4a,8,478,yes
+1,game.jelly.wobble,Wobble!,mascot,game line,oopsy_vo_game_jelly_wobble.m4a,7,485,yes
+1,game.kaleidoscope.magic,Magic!,mascot,game line,oopsy_vo_game_kaleidoscope_magic.m4a,6,491,yes
+1,game.kaleidoscope.ooh_pretty,"Ooh, pretty!",mascot,game line,oopsy_vo_game_kaleidoscope_ooh_pretty.m4a,12,503,yes
+1,game.kaleidoscope.snowflake,Snowflake!,mascot,game line,oopsy_vo_game_kaleidoscope_snowflake.m4a,10,513,yes
+1,game.kaleidoscope.sparkly,Sparkly!,mascot,game line,oopsy_vo_game_kaleidoscope_sparkly.m4a,8,521,yes
+1,game.kaleidoscope.wow,Wow!,mascot,game line,oopsy_vo_game_kaleidoscope_wow.m4a,4,525,yes
+1,game.kineticSand.so_soft_and_squishy_lovely_shapes,So soft and squishy! Lovely shapes!,mascot,game line,oopsy_vo_game_kineticSand_so_soft_and_squishy_lovely_shapes.m4a,35,560,yes
+1,game.kineticSand.welcome_to_the_sand_playground,Welcome to the sand playground!,mascot,game line,oopsy_vo_game_kineticSand_welcome_to_the_sand_playground.m4a,31,591,yes
+1,game.paintStudio.welcome_to_the_magical_paint_studio,Welcome to the magical paint studio!,mascot,game line,oopsy_vo_game_paintStudio_welcome_to_the_magical_paint_studio.m4a,36,627,yes
+1,game.paintStudio.what_a_beautiful_painting,What a beautiful painting!,mascot,game line,oopsy_vo_game_paintStudio_what_a_beautiful_painting.m4a,26,653,yes
+1,game.shapeCatcher.catch_it,Catch it!,mascot,game line,oopsy_vo_game_shapeCatcher_catch_it.m4a,9,662,yes
+1,game.shapeCatcher.got_one,Got one!,mascot,game line,oopsy_vo_game_shapeCatcher_got_one.m4a,8,670,yes
+1,game.shapeCatcher.in_the_basket,In the basket!,mascot,game line,oopsy_vo_game_shapeCatcher_in_the_basket.m4a,14,684,yes
+1,game.shapeCatcher.yay,Yay!,mascot,game line,oopsy_vo_game_shapeCatcher_yay.m4a,4,688,yes
+1,game.spinningWheel.dizzy,Dizzy!,mascot,game line,oopsy_vo_game_spinningWheel_dizzy.m4a,6,694,yes
+1,game.spinningWheel.round_and_round,Round and round!,mascot,game line,oopsy_vo_game_spinningWheel_round_and_round.m4a,16,710,yes
+1,game.spinningWheel.spin_spin,Spin spin!,mascot,game line,oopsy_vo_game_spinningWheel_spin_spin.m4a,10,720,yes
+1,game.spinningWheel.wheee,Wheee!,mascot,game line,oopsy_vo_game_spinningWheel_wheee.m4a,6,726,yes
+1,game.themePark.welcome_to_the_theme_park,Welcome to the theme park!,mascot,game line,oopsy_vo_game_themePark_welcome_to_the_theme_park.m4a,26,752,yes
+1,game.themePark.what_a_ride_again_again,"What a ride! Again, again!",mascot,game line,oopsy_vo_game_themePark_what_a_ride_again_again.m4a,26,778,yes
+1,game.ultimatePoopMachine.plop_whoosh_all_gone_again,Plop! Whoosh! All gone! Again!,mascot,game line,oopsy_vo_game_ultimatePoopMachine_plop_whoosh_all_gone_again.m4a,30,808,yes
+1,game.ultimatePoopMachine.welcome_to_the_ultimate_poop_machine,Welcome to the Ultimate Poop Machine!,mascot,game line,oopsy_vo_game_ultimatePoopMachine_welcome_to_the_ultimate_poop_machine.m4a,37,845,yes
+1,mascot.celebrate.0,Hooray!,mascot,mascot reaction,oopsy_vo_mascot_celebrate_0.m4a,7,852,yes
+1,mascot.celebrate.1,Woohoo! You did it!,mascot,mascot reaction,oopsy_vo_mascot_celebrate_1.m4a,19,871,yes
+1,mascot.celebrate.2,Yippee!,mascot,mascot reaction,oopsy_vo_mascot_celebrate_2.m4a,7,878,yes
+1,mascot.giggle.0,Hee hee hee!,mascot,mascot reaction,oopsy_vo_mascot_giggle_0.m4a,12,890,yes
+1,mascot.giggle.1,"Hehe, that tickles!",mascot,mascot reaction,oopsy_vo_mascot_giggle_1.m4a,19,909,yes
+1,mascot.giggle.2,Teehee!,mascot,mascot reaction,oopsy_vo_mascot_giggle_2.m4a,7,916,yes
+1,mascot.greeting.0,Hi! I'm Oopsy!,mascot,mascot reaction,oopsy_vo_mascot_greeting_0.m4a,14,930,yes
+1,mascot.greeting.1,"Hello, friend! Ready to play?",mascot,mascot reaction,oopsy_vo_mascot_greeting_1.m4a,29,959,yes
+1,mascot.greeting.2,"Yay, you're here!",mascot,mascot reaction,oopsy_vo_mascot_greeting_2.m4a,17,976,yes
+1,mascot.laugh.0,Ha ha ha!,mascot,mascot reaction,oopsy_vo_mascot_laugh_0.m4a,9,985,yes
+1,mascot.laugh.1,"Ho ho, that's so funny!",mascot,mascot reaction,oopsy_vo_mascot_laugh_1.m4a,23,1008,yes
+1,mascot.surprise.0,Ooh!,mascot,mascot reaction,oopsy_vo_mascot_surprise_0.m4a,4,1012,yes
+1,mascot.surprise.1,Whoa!,mascot,mascot reaction,oopsy_vo_mascot_surprise_1.m4a,5,1017,yes
+1,mascot.surprise.2,Oops!,mascot,mascot reaction,oopsy_vo_mascot_surprise_2.m4a,5,1022,yes
+1,oopsy.hello,Hi! I'm Oopsy!,mascot,onboarding,oopsy_vo_oopsy_hello.m4a,14,1036,yes
+1,oopsy.hooray,Hooray! Let's play!,mascot,celebration,oopsy_vo_oopsy_hooray.m4a,19,1055,yes
+1,praise.correct.0,You did it!,mascot,praise,oopsy_vo_praise_correct_0.m4a,11,1066,yes
+1,praise.correct.1,That's right!,mascot,praise,oopsy_vo_praise_correct_1.m4a,13,1079,yes
+1,praise.correct.2,You found it!,mascot,praise,oopsy_vo_praise_correct_2.m4a,13,1092,yes
+1,praise.correct.3,Well spotted!,mascot,praise,oopsy_vo_praise_correct_3.m4a,13,1105,yes
+1,praise.correct.4,You got it!,mascot,praise,oopsy_vo_praise_correct_4.m4a,11,1116,yes
+1,praise.correct.5,Exactly right!,mascot,praise,oopsy_vo_praise_correct_5.m4a,14,1130,yes
+1,praise.correct.6,You knew it!,mascot,praise,oopsy_vo_praise_correct_6.m4a,12,1142,yes
+1,praise.correct.7,What a clever find!,mascot,praise,oopsy_vo_praise_correct_7.m4a,19,1161,yes
+1,praise.correct.8,Spot on!,mascot,praise,oopsy_vo_praise_correct_8.m4a,8,1169,yes
+1,praise.correct.9,You're a star!,mascot,praise,oopsy_vo_praise_correct_9.m4a,14,1183,yes
+1,praise.effort.0,Good trying!,mascot,praise,oopsy_vo_praise_effort_0.m4a,12,1195,yes
+1,praise.effort.1,You kept going!,mascot,praise,oopsy_vo_praise_effort_1.m4a,15,1210,yes
+1,praise.effort.2,Nice careful looking!,mascot,praise,oopsy_vo_praise_effort_2.m4a,21,1231,yes
+1,praise.effort.3,Great listening!,mascot,praise,oopsy_vo_praise_effort_3.m4a,16,1247,yes
+1,praise.effort.4,You worked that out!,mascot,praise,oopsy_vo_praise_effort_4.m4a,20,1267,yes
+1,praise.effort.5,Lovely thinking!,mascot,praise,oopsy_vo_praise_effort_5.m4a,16,1283,yes
+1,praise.made.0,Look what you made!,mascot,praise,oopsy_vo_praise_made_0.m4a,19,1302,yes
+1,praise.made.1,That's beautiful!,mascot,praise,oopsy_vo_praise_made_1.m4a,17,1319,yes
+1,praise.made.2,What a lovely creation!,mascot,praise,oopsy_vo_praise_made_2.m4a,23,1342,yes
+1,praise.made.3,I love your colours!,mascot,praise,oopsy_vo_praise_made_3.m4a,20,1362,yes
+1,praise.made.4,You made something special!,mascot,praise,oopsy_vo_praise_made_4.m4a,27,1389,yes
+1,praise.opener.0,Wow!,mascot,praise,oopsy_vo_praise_opener_0.m4a,4,1393,yes
+1,praise.opener.1,Yes!,mascot,praise,oopsy_vo_praise_opener_1.m4a,4,1397,yes
+1,praise.opener.2,Hooray!,mascot,praise,oopsy_vo_praise_opener_2.m4a,7,1404,yes
+1,praise.opener.3,Yay!,mascot,praise,oopsy_vo_praise_opener_3.m4a,4,1408,yes
+1,praise.opener.4,Brilliant!,mascot,praise,oopsy_vo_praise_opener_4.m4a,10,1418,yes
+1,praise.opener.5,Fantastic!,mascot,praise,oopsy_vo_praise_opener_5.m4a,10,1428,yes
+1,praise.opener.6,Super!,mascot,praise,oopsy_vo_praise_opener_6.m4a,6,1434,yes
+1,praise.opener.7,Woohoo!,mascot,praise,oopsy_vo_praise_opener_7.m4a,7,1441,yes
+1,praise.opener.8,Amazing!,mascot,praise,oopsy_vo_praise_opener_8.m4a,8,1449,yes
+1,praise.opener.9,Great!,mascot,praise,oopsy_vo_praise_opener_9.m4a,6,1455,yes
+1,praise.round.0,You finished the round!,mascot,praise,oopsy_vo_praise_round_0.m4a,23,1478,yes
+1,praise.round.1,That was amazing!,mascot,praise,oopsy_vo_praise_round_1.m4a,17,1495,yes
+1,praise.round.2,What a great round!,mascot,praise,oopsy_vo_praise_round_2.m4a,19,1514,yes
+1,praise.round.3,Look at all those stars!,mascot,praise,oopsy_vo_praise_round_3.m4a,24,1538,yes
+1,praise.round.4,You did every one!,mascot,praise,oopsy_vo_praise_round_4.m4a,18,1556,yes
+1,praise.round.5,Brilliant work!,mascot,praise,oopsy_vo_praise_round_5.m4a,15,1571,yes
+1,praise.trip.0,You did the whole thing!,mascot,praise,oopsy_vo_praise_trip_0.m4a,24,1595,yes
+1,praise.trip.1,That was amazing!,mascot,praise,oopsy_vo_praise_trip_1.m4a,17,1612,yes
+1,praise.trip.2,You're a superstar learner!,mascot,praise,oopsy_vo_praise_trip_2.m4a,27,1639,yes
+1,praise.trip.3,What a wonderful job!,mascot,praise,oopsy_vo_praise_trip_3.m4a,21,1660,yes
+1,praise.trip.4,You should be proud!,mascot,praise,oopsy_vo_praise_trip_4.m4a,20,1680,yes
+1,route.balloon.invite,"Pump the balloon. Bigger, bigger!",mascot,route invitation,oopsy_vo_route_balloon_invite.m4a,33,1713,yes
+1,route.balloon.reaction.0,Pop! What a big balloon!,mascot,route reaction,oopsy_vo_route_balloon_reaction_0.m4a,24,1737,yes
+1,route.balloon.reaction.1,Kaboom! Ha ha!,mascot,route reaction,oopsy_vo_route_balloon_reaction_1.m4a,14,1751,yes
+1,route.balloon.reaction.2,"Again, again!",mascot,route reaction,oopsy_vo_route_balloon_reaction_2.m4a,13,1764,yes
+1,route.bubblePop.invite,"Pop, pop, pop the bubbles!",mascot,route invitation,oopsy_vo_route_bubblePop_invite.m4a,26,1790,yes
+1,route.bubblePop.reaction.0,So many bubbles popped!,mascot,route reaction,oopsy_vo_route_bubblePop_reaction_0.m4a,23,1813,yes
+1,route.bubblePop.reaction.1,Pop pop hooray!,mascot,route reaction,oopsy_vo_route_bubblePop_reaction_1.m4a,15,1828,yes
+1,route.bubblePop.reaction.2,You're a bubble popper!,mascot,route reaction,oopsy_vo_route_bubblePop_reaction_2.m4a,23,1851,yes
+1,route.bubbleUniverse.invite,Pop the floating bubbles!,mascot,route invitation,oopsy_vo_route_bubbleUniverse_invite.m4a,25,1876,yes
+1,route.chainPop.invite,Pop one and watch them all go!,mascot,route invitation,oopsy_vo_route_chainPop_invite.m4a,30,1906,yes
+1,route.fingerPaint.invite,Draw with your finger!,mascot,route invitation,oopsy_vo_route_fingerPaint_invite.m4a,22,1928,yes
+1,route.fingerPaint.reaction.0,What a beautiful picture!,mascot,route reaction,oopsy_vo_route_fingerPaint_reaction_0.m4a,25,1953,yes
+1,route.fingerPaint.reaction.1,Swish! Lovely colours!,mascot,route reaction,oopsy_vo_route_fingerPaint_reaction_1.m4a,22,1975,yes
+1,route.fingerPaint.reaction.2,You're a real artist!,mascot,route reaction,oopsy_vo_route_fingerPaint_reaction_2.m4a,21,1996,yes
+1,route.fireworks.invite,Tap the sky for fireworks!,mascot,route invitation,oopsy_vo_route_fireworks_invite.m4a,26,2022,yes
+1,route.flush.invite,Pull the handle. Flush!,mascot,route invitation,oopsy_vo_route_flush_invite.m4a,23,2045,yes
+1,route.jelly.invite,Poke the jelly. Wibble wobble!,mascot,route invitation,oopsy_vo_route_jelly_invite.m4a,30,2075,yes
+1,route.jelly.reaction.0,Wibble wobble!,mascot,route reaction,oopsy_vo_route_jelly_reaction_0.m4a,14,2089,yes
+1,route.jelly.reaction.1,Such a wobbly jelly!,mascot,route reaction,oopsy_vo_route_jelly_reaction_1.m4a,20,2109,yes
+1,route.jelly.reaction.2,Boing! Ha ha!,mascot,route reaction,oopsy_vo_route_jelly_reaction_2.m4a,13,2122,yes
+1,route.kaleidoscope.invite,Draw and watch the pattern grow!,mascot,route invitation,oopsy_vo_route_kaleidoscope_invite.m4a,32,2154,yes
+1,route.kaleidoscope.reaction.0,"Ooh, so sparkly!",mascot,route reaction,oopsy_vo_route_kaleidoscope_reaction_0.m4a,16,2170,yes
+1,route.kaleidoscope.reaction.1,What a pretty pattern!,mascot,route reaction,oopsy_vo_route_kaleidoscope_reaction_1.m4a,22,2192,yes
+1,route.kaleidoscope.reaction.2,"Twinkle, twinkle, lovely!",mascot,route reaction,oopsy_vo_route_kaleidoscope_reaction_2.m4a,25,2217,yes
+1,route.kineticSand.invite,"Squish, roll and shape the sand!",mascot,route invitation,oopsy_vo_route_kineticSand_invite.m4a,32,2249,yes
+1,route.paintStudio.invite,Pick a colour and paint!,mascot,route invitation,oopsy_vo_route_paintStudio_invite.m4a,24,2273,yes
+1,route.shapeCatcher.invite,Catch the falling shapes!,mascot,route invitation,oopsy_vo_route_shapeCatcher_invite.m4a,25,2298,yes
+1,route.shapeCatcher.reaction.0,You caught them all!,mascot,route reaction,oopsy_vo_route_shapeCatcher_reaction_0.m4a,20,2318,yes
+1,route.shapeCatcher.reaction.1,What a great catcher!,mascot,route reaction,oopsy_vo_route_shapeCatcher_reaction_1.m4a,21,2339,yes
+1,route.shapeCatcher.reaction.2,All the shapes are home!,mascot,route reaction,oopsy_vo_route_shapeCatcher_reaction_2.m4a,24,2363,yes
+1,route.spinningWheel.invite,Spin the wheel. Where will it stop?,mascot,route invitation,oopsy_vo_route_spinningWheel_invite.m4a,35,2398,yes
+1,route.spinningWheel.reaction.0,Look what you spun!,mascot,route reaction,oopsy_vo_route_spinningWheel_reaction_0.m4a,19,2417,yes
+1,route.spinningWheel.reaction.1,Round and round and stop!,mascot,route reaction,oopsy_vo_route_spinningWheel_reaction_1.m4a,25,2442,yes
+1,route.spinningWheel.reaction.2,What a lucky spin!,mascot,route reaction,oopsy_vo_route_spinningWheel_reaction_2.m4a,18,2460,yes
+1,route.themePark.invite,Pick a ride. Whee!,mascot,route invitation,oopsy_vo_route_themePark_invite.m4a,18,2478,yes
+1,route.ultimatePoopMachine.invite,Pull the lever on the machine!,mascot,route invitation,oopsy_vo_route_ultimatePoopMachine_invite.m4a,30,2508,yes
+1,game.abc.five_ducks,Five ducks!,teacher,game line,oopsy_vo_game_abc_five_ducks.m4a,11,2519,yes
+1,game.abc.how_many,How many?,teacher,game line,oopsy_vo_game_abc_how_many.m4a,9,2528,yes
+1,game.abc.x_fox_ends_with_x,X! Fox ends with X!,teacher,game line,oopsy_vo_game_abc_x_fox_ends_with_x.m4a,19,2547,yes
+1,game.alphabetVillage.a_baby_chick,A baby chick!,teacher,game line,oopsy_vo_game_alphabetVillage_a_baby_chick.m4a,13,2560,yes
+1,game.alphabetVillage.explore_anywhere,Explore anywhere!,teacher,game line,oopsy_vo_game_alphabetVillage_explore_anywhere.m4a,17,2577,yes
+1,game.alphabetVillage.hooray_you_found_five_letters,Hooray! You found five letters!,teacher,game line,oopsy_vo_game_alphabetVillage_hooray_you_found_five_letters.m4a,31,2608,yes
+1,game.alphabetVillage.let_s_listen_to_letter_sounds_with_panda,Let's listen to letter sounds with Panda!,teacher,game line,oopsy_vo_game_alphabetVillage_let_s_listen_to_letter_sounds_with_panda.m4a,41,2649,yes
+1,game.alphabetVillage.welcome_to_alphabet_village_open_any_doo,Welcome to Alphabet Village! Open any door!,teacher,game line,oopsy_vo_game_alphabetVillage_welcome_to_alphabet_village_open_any_doo.m4a,43,2692,yes
+1,game.animalDoctor.all_better_thank_you_doctor,"All better! Thank you, doctor!",teacher,game line,oopsy_vo_game_animalDoctor_all_better_thank_you_doctor.m4a,30,2722,yes
+1,game.animalDoctor.the_little_animal_doctor_is_here,The little animal doctor is here!,teacher,game line,oopsy_vo_game_animalDoctor_the_little_animal_doctor_is_here.m4a,33,2755,yes
+1,game.animalFashionStudio.fabulous_say_cheese,Fabulous! Say cheese!,character:bunny,game line,oopsy_vo_game_animalFashionStudio_fabulous_say_cheese.m4a,21,2776,yes
+1,game.animalFashionStudio.welcome_to_the_animal_fashion_studio,Welcome to the animal fashion studio!,character:bunny,game line,oopsy_vo_game_animalFashionStudio_welcome_to_the_animal_fashion_studio.m4a,37,2813,yes
+1,game.animalKingdom.good_morning,Good morning!,character:elephant,game line,oopsy_vo_game_animalKingdom_good_morning.m4a,13,2826,yes
+1,game.animalKingdom.goodnight_animals,"Goodnight, animals!",character:elephant,game line,oopsy_vo_game_animalKingdom_goodnight_animals.m4a,19,2845,yes
+1,game.animalKingdom.welcome_to_the_animal_kingdom,Welcome to the animal kingdom!,character:elephant,game line,oopsy_vo_game_animalKingdom_welcome_to_the_animal_kingdom.m4a,30,2875,yes
+1,game.animalKingdom.you_found_everyone_hiding_hooray,You found everyone hiding! Hooray!,character:elephant,game line,oopsy_vo_game_animalKingdom_you_found_everyone_hiding_hooray.m4a,34,2909,yes
+1,game.animalOrchestra.bravo_what_lovely_music,Bravo! What lovely music!,teacher,game line,oopsy_vo_game_animalOrchestra_bravo_what_lovely_music.m4a,25,2934,yes
+1,game.animalOrchestra.the_animal_orchestra_is_ready,The animal orchestra is ready!,teacher,game line,oopsy_vo_game_animalOrchestra_the_animal_orchestra_is_ready.m4a,30,2964,yes
+1,game.animalSafari.baa,Baa!,teacher,game line,oopsy_vo_game_animalSafari_baa.m4a,4,2968,yes
+1,game.animalSafari.buzz,Buzz!,teacher,game line,oopsy_vo_game_animalSafari_buzz.m4a,5,2973,yes
+1,game.animalSafari.cluck_cluck,Cluck cluck!,teacher,game line,oopsy_vo_game_animalSafari_cluck_cluck.m4a,12,2985,yes
+1,game.animalSafari.meow,Meow!,teacher,game line,oopsy_vo_game_animalSafari_meow.m4a,5,2990,yes
+1,game.animalSafari.moo,Moo!,teacher,game line,oopsy_vo_game_animalSafari_moo.m4a,4,2994,yes
+1,game.animalSafari.neigh,Neigh!,teacher,game line,oopsy_vo_game_animalSafari_neigh.m4a,6,3000,yes
+1,game.animalSafari.oink_oink,Oink oink!,teacher,game line,oopsy_vo_game_animalSafari_oink_oink.m4a,10,3010,yes
+1,game.animalSafari.ooh_ooh_ah_ah,Ooh ooh ah ah!,teacher,game line,oopsy_vo_game_animalSafari_ooh_ooh_ah_ah.m4a,14,3024,yes
+1,game.animalSafari.pawoo,Pawoo!,teacher,game line,oopsy_vo_game_animalSafari_pawoo.m4a,6,3030,yes
+1,game.animalSafari.quack_quack,Quack quack!,teacher,game line,oopsy_vo_game_animalSafari_quack_quack.m4a,12,3042,yes
+1,game.animalSafari.ribbit,Ribbit!,teacher,game line,oopsy_vo_game_animalSafari_ribbit.m4a,7,3049,yes
+1,game.animalSafari.roar,Roar!,teacher,game line,oopsy_vo_game_animalSafari_roar.m4a,5,3054,yes
+1,game.animalSafari.tweet_tweet,Tweet tweet!,teacher,game line,oopsy_vo_game_animalSafari_tweet_tweet.m4a,12,3066,yes
+1,game.animalSafari.woof_woof,Woof woof!,teacher,game line,oopsy_vo_game_animalSafari_woof_woof.m4a,10,3076,yes
+1,game.animalSpa.so_clean_and_fluffy_lovely,So clean and fluffy! Lovely!,character:bunny,game line,oopsy_vo_game_animalSpa_so_clean_and_fluffy_lovely.m4a,28,3104,yes
+1,game.animalSpa.welcome_to_the_animal_spa,Welcome to the animal spa!,character:bunny,game line,oopsy_vo_game_animalSpa_welcome_to_the_animal_spa.m4a,26,3130,yes
+1,game.aroundTheWorld.let_s_travel_around_the_world,Let's travel around the world!,teacher,game line,oopsy_vo_game_aroundTheWorld_let_s_travel_around_the_world.m4a,30,3160,yes
+1,game.aroundTheWorld.you_travelled_all_around_the_world,You travelled all around the world!,teacher,game line,oopsy_vo_game_aroundTheWorld_you_travelled_all_around_the_world.m4a,35,3195,yes
+1,game.bath.bubbles,Bubbles!,character:duck,game line,oopsy_vo_game_bath_bubbles.m4a,8,3203,yes
+1,game.bath.eww_poopy_in_the_bath,Eww! Poopy in the bath!,character:duck,game line,oopsy_vo_game_bath_eww_poopy_in_the_bath.m4a,23,3226,yes
+1,game.bath.ka_sploosh,Ka-sploosh!,character:duck,game line,oopsy_vo_game_bath_ka_sploosh.m4a,11,3237,yes
+1,game.bath.quack_quack,Quack quack!,character:duck,game line,oopsy_vo_game_bath_quack_quack.m4a,12,3249,yes
+1,game.bath.splash,SPLASH!,character:duck,game line,oopsy_vo_game_bath_splash.m4a,7,3256,yes
+1,game.bath.splashy,Splashy!,character:duck,game line,oopsy_vo_game_bath_splashy.m4a,8,3264,yes
+1,game.bath.splish_splash,Splish splash!,character:duck,game line,oopsy_vo_game_bath_splish_splash.m4a,14,3278,yes
+1,game.bath.uh_oh_stinky,Uh-oh! Stinky!,character:duck,game line,oopsy_vo_game_bath_uh_oh_stinky.m4a,14,3292,yes
+1,game.bath.wheee,Wheee!,character:duck,game line,oopsy_vo_game_bath_wheee.m4a,6,3298,yes
+1,game.bath.whoa,Whoa!,character:duck,game line,oopsy_vo_game_bath_whoa.m4a,5,3303,yes
+1,game.bigSmallWorld.big_and_small,Big and small!,teacher,game line,oopsy_vo_game_bigSmallWorld_big_and_small.m4a,14,3317,yes
+1,game.bigSmallWorld.you_know_big_and_small,You know big and small!,teacher,game line,oopsy_vo_game_bigSmallWorld_you_know_big_and_small.m4a,23,3340,yes
+1,game.bodyParts.can_you_make_me_happy,Can you make me happy?,teacher,game line,oopsy_vo_game_bodyParts_can_you_make_me_happy.m4a,22,3362,yes
+1,game.bodyParts.hee_hee,Hee hee!,teacher,game line,oopsy_vo_game_bodyParts_hee_hee.m4a,8,3370,yes
+1,game.bodyParts.i_feel_sad_boo_hoo,I feel sad. Boo hoo.,teacher,game line,oopsy_vo_game_bodyParts_i_feel_sad_boo_hoo.m4a,20,3390,yes
+1,game.buildARobot.beep_boop_hello_friend,"Beep boop! Hello, friend!",teacher,game line,oopsy_vo_game_buildARobot_beep_boop_hello_friend.m4a,25,3415,yes
+1,game.buildARobot.let_s_build_a_robot,Let's build a robot!,teacher,game line,oopsy_vo_game_buildARobot_let_s_build_a_robot.m4a,20,3435,yes
+1,game.carWash.beep_beep,Beep beep!,character:captain,game line,oopsy_vo_game_carWash_beep_beep.m4a,10,3445,yes
+1,game.carWash.beep_beep_bye_bye,Beep beep! Bye bye!,character:captain,game line,oopsy_vo_game_carWash_beep_beep_bye_bye.m4a,19,3464,yes
+1,game.carWash.dry_it,Dry it!,character:captain,game line,oopsy_vo_game_carWash_dry_it.m4a,7,3471,yes
+1,game.carWash.hello_car_bath_time,Hello car! Bath time!,character:captain,game line,oopsy_vo_game_carWash_hello_car_bath_time.m4a,21,3492,yes
+1,game.carWash.oh_no_it_s_so_muddy_let_s_wash_it,"Oh no, it's so muddy! Let's wash it!",character:captain,game line,oopsy_vo_game_carWash_oh_no_it_s_so_muddy_let_s_wash_it.m4a,36,3528,yes
+1,game.carWash.ooh_pretty,"Ooh, pretty!",character:captain,game line,oopsy_vo_game_carWash_ooh_pretty.m4a,12,3540,yes
+1,game.carWash.paint,Paint!,character:captain,game line,oopsy_vo_game_carWash_paint.m4a,6,3546,yes
+1,game.carWash.polish,Polish!,character:captain,game line,oopsy_vo_game_carWash_polish.m4a,7,3553,yes
+1,game.carWash.scrub_scrub,Scrub scrub!,character:captain,game line,oopsy_vo_game_carWash_scrub_scrub.m4a,12,3565,yes
+1,game.carWash.shiny_wheel,Shiny wheel!,character:captain,game line,oopsy_vo_game_carWash_shiny_wheel.m4a,12,3577,yes
+1,game.carWash.soap,Soap!,character:captain,game line,oopsy_vo_game_carWash_soap.m4a,5,3582,yes
+1,game.carWash.sparkly_clean_pick_a_colour_or_say_beep_,"Sparkly clean! Pick a colour, or say beep beep!",character:captain,game line,oopsy_vo_game_carWash_sparkly_clean_pick_a_colour_or_say_beep_.m4a,47,3629,yes
+1,game.carWash.splish_splash_here_comes_a_muddy_car,"Splish splash, here comes a muddy car!",character:captain,game line,oopsy_vo_game_carWash_splish_splash_here_comes_a_muddy_car.m4a,38,3667,yes
+1,game.carWash.water,Water!,character:captain,game line,oopsy_vo_game_carWash_water.m4a,6,3673,yes
+1,game.colorSort.all_sorted_great_job,All sorted! Great job!,teacher,game line,oopsy_vo_game_colorSort_all_sorted_great_job.m4a,22,3695,yes
+1,game.colorSort.sort,Sort!,teacher,game line,oopsy_vo_game_colorSort_sort.m4a,5,3700,yes
+1,game.colorSort.sort_the_colours,Sort the colours!,teacher,game line,oopsy_vo_game_colorSort_sort_the_colours.m4a,17,3717,yes
+1,game.colorSort.where_is_the_nose,Where is the nose?,teacher,game line,oopsy_vo_game_colorSort_where_is_the_nose.m4a,18,3735,yes
+1,game.colourLab.all_clean_try_a_new_mix,All clean! Try a new mix.,teacher,game line,oopsy_vo_game_colourLab_all_clean_try_a_new_mix.m4a,25,3760,yes
+1,game.colourLab.k_t_cat,k-æ-t … cat!,teacher,game line,oopsy_vo_game_colourLab_k_t_cat.m4a,12,3772,yes
+1,game.colourLab.tap_the_colours_to_mix_them_in_the_bowl,Tap the colours to mix them in the bowl!,teacher,game line,oopsy_vo_game_colourLab_tap_the_colours_to_mix_them_in_the_bowl.m4a,40,3812,yes
+1,game.colourLab.you_made_orange_green_and_purple_what_a_,"You made orange, green and purple! What a colour scientist!",teacher,game line,oopsy_vo_game_colourLab_you_made_orange_green_and_purple_what_a_.m4a,59,3871,yes
+1,game.constructionParadise.we_built_it_well_done_builder,"We built it! Well done, builder!",character:captain,game line,oopsy_vo_game_constructionParadise_we_built_it_well_done_builder.m4a,32,3903,yes
+1,game.constructionParadise.welcome_to_the_building_site,Welcome to the building site!,character:captain,game line,oopsy_vo_game_constructionParadise_welcome_to_the_building_site.m4a,29,3932,yes
+1,game.counting.blue_star,Blue star!,teacher,game line,oopsy_vo_game_counting_blue_star.m4a,10,3942,yes
+1,game.counting.can_you_find_the_red_heart,Can you find the red heart?,teacher,game line,oopsy_vo_game_counting_can_you_find_the_red_heart.m4a,27,3969,yes
+1,game.dinoNursery.all_the_babies_have_hatched_welcome_litt,"All the babies have hatched! Welcome, little dinosaurs!",character:dragon,game line,oopsy_vo_game_dinoNursery_all_the_babies_have_hatched_welcome_litt.m4a,55,4024,yes
+1,game.dinoNursery.bath_time_rub_a_dub_dub,Bath time! Rub a dub dub!,character:dragon,game line,oopsy_vo_game_dinoNursery_bath_time_rub_a_dub_dub.m4a,25,4049,yes
+1,game.dinoNursery.hello_baby_dinosaur,"Hello, baby dinosaur!",character:dragon,game line,oopsy_vo_game_dinoNursery_hello_baby_dinosaur.m4a,21,4070,yes
+1,game.dinoNursery.tap_the_eggs_to_help_them_hatch,Tap the eggs to help them hatch!,character:dragon,game line,oopsy_vo_game_dinoNursery_tap_the_eggs_to_help_them_hatch.m4a,32,4102,yes
+1,game.dinoStomp.big_jump,Big jump!,character:elephant,game line,oopsy_vo_game_dinoStomp_big_jump.m4a,9,4111,yes
+1,game.dinoStomp.boom,Boom!,character:elephant,game line,oopsy_vo_game_dinoStomp_boom.m4a,5,4116,yes
+1,game.dinoStomp.crash,CRASH!,character:elephant,game line,oopsy_vo_game_dinoStomp_crash.m4a,6,4122,yes
+1,game.dinoStomp.ka_boom,Ka-boom!,character:elephant,game line,oopsy_vo_game_dinoStomp_ka_boom.m4a,8,4130,yes
+1,game.dinoStomp.roar,ROAR!,character:elephant,game line,oopsy_vo_game_dinoStomp_roar.m4a,5,4135,yes
+1,game.dinoStomp.stomp,STOMP!,character:elephant,game line,oopsy_vo_game_dinoStomp_stomp.m4a,6,4141,yes
+1,game.dinoStomp.stomp_stomp,Stomp stomp!,character:elephant,game line,oopsy_vo_game_dinoStomp_stomp_stomp.m4a,12,4153,yes
+1,game.dinoStomp.timber,Timber!,character:elephant,game line,oopsy_vo_game_dinoStomp_timber.m4a,7,4160,yes
+1,game.discoverUniverse.look_through_the_telescope,Look through the telescope!,teacher,game line,oopsy_vo_game_discoverUniverse_look_through_the_telescope.m4a,27,4187,yes
+1,game.discoverUniverse.you_found_them_all_space_explorer,"You found them all, space explorer!",teacher,game line,oopsy_vo_game_discoverUniverse_you_found_them_all_space_explorer.m4a,35,4222,yes
+1,game.fantasyCastle.hooray_a_royal_day,Hooray! A royal day!,character:dragon,game line,oopsy_vo_game_fantasyCastle_hooray_a_royal_day.m4a,20,4242,yes
+1,game.fantasyCastle.welcome_to_the_fantasy_castle,Welcome to the fantasy castle!,character:dragon,game line,oopsy_vo_game_fantasyCastle_welcome_to_the_fantasy_castle.m4a,30,4272,yes
+1,game.feelings.hee_hee_that_tickles,Hee hee! That tickles!,teacher,game line,oopsy_vo_game_feelings_hee_hee_that_tickles.m4a,22,4294,yes
+1,game.feelings.how_do_i_feel_tap_a_face,How do I feel? Tap a face!,teacher,game line,oopsy_vo_game_feelings_how_do_i_feel_tap_a_face.m4a,26,4320,yes
+1,game.feelings.i_feel_grumpy_hmph,I feel grumpy! Hmph!,teacher,game line,oopsy_vo_game_feelings_i_feel_grumpy_hmph.m4a,20,4340,yes
+1,game.feelings.i_feel_happy,I feel happy!,teacher,game line,oopsy_vo_game_feelings_i_feel_happy.m4a,13,4353,yes
+1,game.feelings.i_feel_sad_boo_hoo,I feel sad. Boo hoo.,teacher,game line,oopsy_vo_game_feelings_i_feel_sad_boo_hoo.m4a,20,4373,yes
+1,game.feelings.i_feel_sleepy_yawn,I feel sleepy. Yawn.,teacher,game line,oopsy_vo_game_feelings_i_feel_sleepy_yawn.m4a,20,4393,yes
+1,game.feelings.oh_i_m_surprised,Oh! I'm surprised!,teacher,game line,oopsy_vo_game_feelings_oh_i_m_surprised.m4a,18,4411,yes
+1,game.feelingsVillage.welcome_to_feelings_village,Welcome to Feelings Village!,teacher,game line,oopsy_vo_game_feelingsVillage_welcome_to_feelings_village.m4a,28,4439,yes
+1,game.feelingsVillage.you_understand_feelings,You understand feelings!,teacher,game line,oopsy_vo_game_feelingsVillage_you_understand_feelings.m4a,24,4463,yes
+1,game.first500Words.my_first_words_pick_a_picture,My first words! Pick a picture!,teacher,game line,oopsy_vo_game_first500Words_my_first_words_pick_a_picture.m4a,31,4494,yes
+1,game.first500Words.you_know_them_all_a_star_for_you,You know them all! A star for you!,teacher,game line,oopsy_vo_game_first500Words_you_know_them_all_a_star_for_you.m4a,34,4528,yes
+1,game.happyFarm.good_job_little_farmer,"Good job, little farmer!",character:bunny,game line,oopsy_vo_game_happyFarm_good_job_little_farmer.m4a,24,4552,yes
+1,game.happyFarm.welcome_to_the_happy_little_farm,Welcome to the happy little farm!,character:bunny,game line,oopsy_vo_game_happyFarm_welcome_to_the_happy_little_farm.m4a,33,4585,yes
+1,game.healthyHabits.let_s_do_our_healthy_habits,Let's do our healthy habits!,teacher,game line,oopsy_vo_game_healthyHabits_let_s_do_our_healthy_habits.m4a,28,4613,yes
+1,game.healthyHabits.sparkling_well_done,Sparkling! Well done!,teacher,game line,oopsy_vo_game_healthyHabits_sparkling_well_done.m4a,21,4634,yes
+1,game.iceCreamFactory.welcome_to_the_ice_cream_factory,Welcome to the ice cream factory!,character:baker,game line,oopsy_vo_game_iceCreamFactory_welcome_to_the_ice_cream_factory.m4a,33,4667,yes
+1,game.iceCreamFactory.yummy_here_you_are,Yummy! Here you are!,character:baker,game line,oopsy_vo_game_iceCreamFactory_yummy_here_you_are.m4a,20,4687,yes
+1,game.interactiveDollhouse.welcome_to_the_dollhouse,Welcome to the dollhouse!,character:teddy,game line,oopsy_vo_game_interactiveDollhouse_welcome_to_the_dollhouse.m4a,25,4712,yes
+1,game.interactiveDollhouse.what_a_lovely_home,What a lovely home!,character:teddy,game line,oopsy_vo_game_interactiveDollhouse_what_a_lovely_home.m4a,19,4731,yes
+1,game.littleBakery.a_topping,A topping!,character:baker,game line,oopsy_vo_game_littleBakery_a_topping.m4a,10,4741,yes
+1,game.littleBakery.all_in_now_stir_stir_stir,"All in! Now stir, stir, stir!",character:baker,game line,oopsy_vo_game_littleBakery_all_in_now_stir_stir_stir.m4a,29,4770,yes
+1,game.littleBakery.ding_time_to_decorate,Ding! Time to decorate!,character:baker,game line,oopsy_vo_game_littleBakery_ding_time_to_decorate.m4a,23,4793,yes
+1,game.littleBakery.into_the_oven,Into the oven!,character:baker,game line,oopsy_vo_game_littleBakery_into_the_oven.m4a,14,4807,yes
+1,game.littleBakery.lovely_tap_the_oven,Lovely! Tap the oven!,character:baker,game line,oopsy_vo_game_littleBakery_lovely_tap_the_oven.m4a,21,4828,yes
+1,game.littleBakery.put_everything_in_the_bowl,! Put everything in the bowl!,character:baker,game line,oopsy_vo_game_littleBakery_put_everything_in_the_bowl.m4a,29,4857,yes
+1,game.littleBakery.ready_for_the_oven,Ready for the oven.,character:baker,game line,oopsy_vo_game_littleBakery_ready_for_the_oven.m4a,19,4876,yes
+1,game.littleBakery.serving_to_panda,Serving to Panda.,character:baker,game line,oopsy_vo_game_littleBakery_serving_to_panda.m4a,17,4893,yes
+1,game.littleBakery.tap_the_oven,Tap the oven!,character:baker,game line,oopsy_vo_game_littleBakery_tap_the_oven.m4a,13,4906,yes
+1,game.littleBakery.what_shall_we_bake,What shall we bake?,character:baker,game line,oopsy_vo_game_littleBakery_what_shall_we_bake.m4a,19,4925,yes
+1,game.littleBakery.yum_thank_you,Yum! Thank you!,character:baker,game line,oopsy_vo_game_littleBakery_yum_thank_you.m4a,15,4940,yes
+1,game.littleSupermarket.everything_is_in_the_basket_ready_for_th,Everything is in the basket. Ready for the till.,teacher,game line,oopsy_vo_game_littleSupermarket_everything_is_in_the_basket_ready_for_th.m4a,48,4988,yes
+1,game.littleSupermarket.let_s_go_shopping_pick_a_list,Let's go shopping! Pick a list.,teacher,game line,oopsy_vo_game_littleSupermarket_let_s_go_shopping_pick_a_list.m4a,31,5019,yes
+1,game.littleSupermarket.panda_is_scanning_the_shopping,Panda is scanning the shopping.,teacher,game line,oopsy_vo_game_littleSupermarket_panda_is_scanning_the_shopping.m4a,31,5050,yes
+1,game.littleSupermarket.thank_you_see_you_next_time,Thank you! See you next time!,teacher,game line,oopsy_vo_game_littleSupermarket_thank_you_see_you_next_time.m4a,29,5079,yes
+1,game.littleSupermarket.that_s_everything_tap_the_till,That's everything. Tap the till!,teacher,game line,oopsy_vo_game_littleSupermarket_that_s_everything_tap_the_till.m4a,32,5111,yes
+1,game.livingStorybooks.livingstorybooks_finished,livingStorybooks.finished.,teacher,game line,oopsy_vo_game_livingStorybooks_livingstorybooks_finished.m4a,26,5137,yes
+1,game.magicalBeach.welcome_to_the_magical_beach,Welcome to the magical beach!,character:duck,game line,oopsy_vo_game_magicalBeach_welcome_to_the_magical_beach.m4a,29,5166,yes
+1,game.magicalBeach.what_a_sunny_beach_day,What a sunny beach day!,character:duck,game line,oopsy_vo_game_magicalBeach_what_a_sunny_beach_day.m4a,23,5189,yes
+1,game.memoryMansion.welcome_to_memory_mansion,Welcome to Memory Mansion!,teacher,game line,oopsy_vo_game_memoryMansion_welcome_to_memory_mansion.m4a,26,5215,yes
+1,game.memoryMansion.what_a_good_memory,What a good memory!,teacher,game line,oopsy_vo_game_memoryMansion_what_a_good_memory.m4a,19,5234,yes
+1,game.miniatureAirport.up_up_and_away_safe_travels,"Up, up and away! Safe travels!",character:captain,game line,oopsy_vo_game_miniatureAirport_up_up_and_away_safe_travels.m4a,30,5264,yes
+1,game.miniatureAirport.welcome_to_the_little_airport,Welcome to the little airport!,character:captain,game line,oopsy_vo_game_miniatureAirport_welcome_to_the_little_airport.m4a,30,5294,yes
+1,game.monster.bleh,Bleh!,character:elephant,game line,oopsy_vo_game_monster_bleh.m4a,5,5299,yes
+1,game.monster.buuurp,BUUURP!,character:elephant,game line,oopsy_vo_game_monster_buuurp.m4a,7,5306,yes
+1,game.monster.delicious,Delicious!,character:elephant,game line,oopsy_vo_game_monster_delicious.m4a,10,5316,yes
+1,game.monster.excuse_me,Excuse me!,character:elephant,game line,oopsy_vo_game_monster_excuse_me.m4a,10,5326,yes
+1,game.monster.feed_me,Feed me!,character:elephant,game line,oopsy_vo_game_monster_feed_me.m4a,8,5334,yes
+1,game.monster.hee_hee,Hee hee!,character:elephant,game line,oopsy_vo_game_monster_hee_hee.m4a,8,5342,yes
+1,game.monster.hungry,Hungry!,character:elephant,game line,oopsy_vo_game_monster_hungry.m4a,7,5349,yes
+1,game.monster.mmmm,Mmmm!,character:elephant,game line,oopsy_vo_game_monster_mmmm.m4a,5,5354,yes
+1,game.monster.more_please,More please!,character:elephant,game line,oopsy_vo_game_monster_more_please.m4a,12,5366,yes
+1,game.monster.no_thank_you,No thank you!,character:elephant,game line,oopsy_vo_game_monster_no_thank_you.m4a,13,5379,yes
+1,game.monster.num_num_num,Num num num!,character:elephant,game line,oopsy_vo_game_monster_num_num_num.m4a,12,5391,yes
+1,game.monster.oops_burp,Oops! Burp!,character:elephant,game line,oopsy_vo_game_monster_oops_burp.m4a,11,5402,yes
+1,game.monster.that_tickles,That tickles!,character:elephant,game line,oopsy_vo_game_monster_that_tickles.m4a,13,5415,yes
+1,game.monster.tickle_tickle,Tickle tickle!,character:elephant,game line,oopsy_vo_game_monster_tickle_tickle.m4a,14,5429,yes
+1,game.monster.yuck_broccoli,Yuck! Broccoli!,character:elephant,game line,oopsy_vo_game_monster_yuck_broccoli.m4a,15,5444,yes
+1,game.monster.yummy,Yummy!,character:elephant,game line,oopsy_vo_game_monster_yummy.m4a,6,5450,yes
+1,game.musicalRainbow.let_s_finish_the_rainbow,Let's finish the rainbow!,teacher,game line,oopsy_vo_game_musicalRainbow_let_s_finish_the_rainbow.m4a,25,5475,yes
+1,game.musicalRainbow.the_rainbow_is_singing,The rainbow is singing!,teacher,game line,oopsy_vo_game_musicalRainbow_the_rainbow_is_singing.m4a,23,5498,yes
+1,game.musicalWaterPark.splish_splash_what_a_song,"Splish, splash, what a song!",character:duck,game line,oopsy_vo_game_musicalWaterPark_splish_splash_what_a_song.m4a,28,5526,yes
+1,game.musicalWaterPark.welcome_to_the_musical_water_park,Welcome to the musical water park!,character:duck,game line,oopsy_vo_game_musicalWaterPark_welcome_to_the_musical_water_park.m4a,34,5560,yes
+1,game.myLittleDragon.all_full,All full!,character:dragon,game line,oopsy_vo_game_myLittleDragon_all_full.m4a,9,5569,yes
+1,game.myLittleDragon.all_tidy,All tidy!,character:dragon,game line,oopsy_vo_game_myLittleDragon_all_tidy.m4a,9,5578,yes
+1,game.myLittleDragon.dragon_is_hungry,Dragon is hungry.,character:dragon,game line,oopsy_vo_game_myLittleDragon_dragon_is_hungry.m4a,17,5595,yes
+1,game.myLittleDragon.dragon_is_sleepy,Dragon is sleepy.,character:dragon,game line,oopsy_vo_game_myLittleDragon_dragon_is_sleepy.m4a,17,5612,yes
+1,game.myLittleDragon.dragon_wants_to_play,Dragon wants to play.,character:dragon,game line,oopsy_vo_game_myLittleDragon_dragon_wants_to_play.m4a,21,5633,yes
+1,game.myLittleDragon.night_night_dragon,"Night night, Dragon.",character:dragon,game line,oopsy_vo_game_myLittleDragon_night_night_dragon.m4a,20,5653,yes
+1,game.myLittleDragon.play_ball_with_dragon,Play ball with Dragon!,character:dragon,game line,oopsy_vo_game_myLittleDragon_play_ball_with_dragon.m4a,22,5675,yes
+1,game.myLittleDragon.put_the_toys_in_the_box,Put the toys in the box.,character:dragon,game line,oopsy_vo_game_myLittleDragon_put_the_toys_in_the_box.m4a,24,5699,yes
+1,game.myLittleDragon.shh_dragon_is_sleeping,Shh. Dragon is sleeping.,character:dragon,game line,oopsy_vo_game_myLittleDragon_shh_dragon_is_sleeping.m4a,24,5723,yes
+1,game.myLittleDragon.that_was_fun,That was fun!,character:dragon,game line,oopsy_vo_game_myLittleDragon_that_was_fun.m4a,13,5736,yes
+1,game.myLittleDragon.the_dragon_is_having_a_nap,The dragon is having a nap.,character:dragon,game line,oopsy_vo_game_myLittleDragon_the_dragon_is_having_a_nap.m4a,27,5763,yes
+1,game.myLittleDragon.time_to_tidy_up,Time to tidy up.,character:dragon,game line,oopsy_vo_game_myLittleDragon_time_to_tidy_up.m4a,16,5779,yes
+1,game.myLittleDragon.wheee,Wheee!,character:dragon,game line,oopsy_vo_game_myLittleDragon_wheee.m4a,6,5785,yes
+1,game.myLittleDragon.yum_give_dragon_the_food,Yum! Give Dragon the food.,character:dragon,game line,oopsy_vo_game_myLittleDragon_yum_give_dragon_the_food.m4a,26,5811,yes
+1,game.numberConstruction.great_counting,Great counting!,teacher,game line,oopsy_vo_game_numberConstruction_great_counting.m4a,15,5826,yes
+1,game.numberConstruction.how_many_blocks,How many blocks?,teacher,game line,oopsy_vo_game_numberConstruction_how_many_blocks.m4a,16,5842,yes
+1,game.numberConstruction.let_s_count_the_blocks,Let's count the blocks!,teacher,game line,oopsy_vo_game_numberConstruction_let_s_count_the_blocks.m4a,23,5865,yes
+1,game.numberIsland.blue_and_yellow_make_green,Blue and yellow make green!,teacher,game line,oopsy_vo_game_numberIsland_blue_and_yellow_make_green.m4a,27,5892,yes
+1,game.numberIsland.in_the_boat,) in the boat?,teacher,game line,oopsy_vo_game_numberIsland_in_the_boat.m4a,14,5906,yes
+1,game.oceanLab.splash_you_are_a_water_scientist,Splash! You are a water scientist!,teacher,game line,oopsy_vo_game_oceanLab_splash_you_are_a_water_scientist.m4a,34,5940,yes
+1,game.oceanLab.welcome_to_the_ocean_lab,Welcome to the ocean lab!,teacher,game line,oopsy_vo_game_oceanLab_welcome_to_the_ocean_lab.m4a,25,5965,yes
+1,game.oceanParadise.splash_let_s_explore_the_ocean,Splash! Let's explore the ocean!,character:duck,game line,oopsy_vo_game_oceanParadise_splash_let_s_explore_the_ocean.m4a,32,5997,yes
+1,game.oceanParadise.you_said_hello_to_every_sea_friend_hoora,You said hello to every sea friend! Hooray!,character:duck,game line,oopsy_vo_game_oceanParadise_you_said_hello_to_every_sea_friend_hoora.m4a,43,6040,yes
+1,game.oppositesAdventure.big_and_small_up_and_down_you_know_oppos,"Big and small, up and down: you know opposites!",teacher,game line,oopsy_vo_game_oppositesAdventure_big_and_small_up_and_down_you_know_oppos.m4a,47,6087,yes
+1,game.oppositesAdventure.let_s_find_opposites,Let's find opposites!,teacher,game line,oopsy_vo_game_oppositesAdventure_let_s_find_opposites.m4a,21,6108,yes
+1,game.patternRailway.five_trains_well_done,Five trains! Well done!,teacher,game line,oopsy_vo_game_patternRailway_five_trains_well_done.m4a,23,6131,yes
+1,game.patternRailway.hmm_try_another_one,"Hmm, try another one.",teacher,game line,oopsy_vo_game_patternRailway_hmm_try_another_one.m4a,21,6152,yes
+1,game.patternRailway.what_comes_next,. What comes next?,teacher,game line,oopsy_vo_game_patternRailway_what_comes_next.m4a,18,6170,yes
+1,game.peekaboo.boo,Boo!,character:bunny,game line,oopsy_vo_game_peekaboo_boo.m4a,4,6174,yes
+1,game.peekaboo.found_you,Found you!,character:bunny,game line,oopsy_vo_game_peekaboo_found_you.m4a,10,6184,yes
+1,game.peekaboo.hello,Hello!,character:bunny,game line,oopsy_vo_game_peekaboo_hello.m4a,6,6190,yes
+1,game.peekaboo.peekaboo,Peekaboo!,character:bunny,game line,oopsy_vo_game_peekaboo_peekaboo.m4a,9,6199,yes
+1,game.peekaboo.where_is_it,Where is it?,character:bunny,game line,oopsy_vo_game_peekaboo_where_is_it.m4a,12,6211,yes
+1,game.piano.ding_dong,Ding dong!,character:monkey,game line,oopsy_vo_game_piano_ding_dong.m4a,10,6221,yes
+1,game.piano.music,Music!,character:monkey,game line,oopsy_vo_game_piano_music.m4a,6,6227,yes
+1,game.piano.sing_along,Sing along!,character:monkey,game line,oopsy_vo_game_piano_sing_along.m4a,11,6238,yes
+1,game.piano.toot_toot,Toot toot!,character:monkey,game line,oopsy_vo_game_piano_toot_toot.m4a,10,6248,yes
+1,game.pirateIsland.ahoy_welcome_to_discovery_island,Ahoy! Welcome to Discovery Island!,character:captain,game line,oopsy_vo_game_pirateIsland_ahoy_welcome_to_discovery_island.m4a,34,6282,yes
+1,game.pirateIsland.treasure_yo_ho_ho_well_done,"Treasure! Yo ho ho, well done!",character:captain,game line,oopsy_vo_game_pirateIsland_treasure_yo_ho_ho_well_done.m4a,30,6312,yes
+1,game.pottyAdventure.time_for_a_potty_adventure,Time for a potty adventure!,teacher,game line,oopsy_vo_game_pottyAdventure_time_for_a_potty_adventure.m4a,27,6339,yes
+1,game.pottyAdventure.you_did_it_hooray_for_you,You did it! Hooray for you!,teacher,game line,oopsy_vo_game_pottyAdventure_you_did_it_hooray_for_you.m4a,27,6366,yes
+1,game.puppetTheatre.bravo_clap_clap_clap,"Bravo! Clap, clap, clap!",character:teddy,game line,oopsy_vo_game_puppetTheatre_bravo_clap_clap_clap.m4a,24,6390,yes
+1,game.puppetTheatre.welcome_to_the_puppet_theatre,Welcome to the puppet theatre!,character:teddy,game line,oopsy_vo_game_puppetTheatre_welcome_to_the_puppet_theatre.m4a,30,6420,yes
+1,game.puzzleKingdom.all_the_puzzles_are_whole,All the puzzles are whole!,teacher,game line,oopsy_vo_game_puzzleKingdom_all_the_puzzles_are_whole.m4a,26,6446,yes
+1,game.puzzleKingdom.welcome_to_puzzle_kingdom,Welcome to Puzzle Kingdom!,teacher,game line,oopsy_vo_game_puzzleKingdom_welcome_to_puzzle_kingdom.m4a,26,6472,yes
+1,game.recyclingCentre.everything_is_sorted_thank_you,Everything is sorted. Thank you!,teacher,game line,oopsy_vo_game_recyclingCentre_everything_is_sorted_thank_you.m4a,32,6504,yes
+1,game.recyclingCentre.welcome_to_the_recycling_centre,Welcome to the recycling centre!,teacher,game line,oopsy_vo_game_recyclingCentre_welcome_to_the_recycling_centre.m4a,32,6536,yes
+1,game.roadSafetyTown.welcome_to_road_safety_town,Welcome to Road Safety Town!,teacher,game line,oopsy_vo_game_roadSafetyTown_welcome_to_road_safety_town.m4a,28,6564,yes
+1,game.roadSafetyTown.you_are_a_road_safety_star,You are a road safety star!,teacher,game line,oopsy_vo_game_roadSafetyTown_you_are_a_road_safety_star.m4a,27,6591,yes
+1,game.robotWorkshop.beep_beep_thank_you_mechanic,"Beep beep! Thank you, mechanic!",character:robot,game line,oopsy_vo_game_robotWorkshop_beep_beep_thank_you_mechanic.m4a,31,6622,yes
+1,game.robotWorkshop.welcome_to_the_robot_workshop,Welcome to the robot workshop!,character:robot,game line,oopsy_vo_game_robotWorkshop_welcome_to_the_robot_workshop.m4a,30,6652,yes
+1,game.seedToFlower.let_s_grow_a_flower,Let's grow a flower!,teacher,game line,oopsy_vo_game_seedToFlower_let_s_grow_a_flower.m4a,20,6672,yes
+1,game.seedToFlower.your_garden_is_growing,Your garden is growing!,teacher,game line,oopsy_vo_game_seedToFlower_your_garden_is_growing.m4a,23,6695,yes
+1,game.shadowMatch.blue,Blue!,teacher,game line,oopsy_vo_game_shadowMatch_blue.m4a,5,6700,yes
+1,game.shadowMatch.match,Match!,teacher,game line,oopsy_vo_game_shadowMatch_match.m4a,6,6706,yes
+1,game.shadowMatch.match_the_shadows,Match the shadows!,teacher,game line,oopsy_vo_game_shadowMatch_match_the_shadows.m4a,18,6724,yes
+1,game.shadowMatch.oops_try_another_one,Oops! Try another one!,teacher,game line,oopsy_vo_game_shadowMatch_oops_try_another_one.m4a,22,6746,yes
+1,game.shadowMatch.that_s_red,That's red!,teacher,game line,oopsy_vo_game_shadowMatch_that_s_red.m4a,11,6757,yes
+1,game.shadowMatch.you_matched_them_all,You matched them all!,teacher,game line,oopsy_vo_game_shadowMatch_you_matched_them_all.m4a,21,6778,yes
+1,game.shadowTheatre.welcome_to_the_shadow_theatre,Welcome to the shadow theatre!,teacher,game line,oopsy_vo_game_shadowTheatre_welcome_to_the_shadow_theatre.m4a,30,6808,yes
+1,game.shadowTheatre.you_matched_every_shadow,You matched every shadow!,teacher,game line,oopsy_vo_game_shadowTheatre_you_matched_every_shadow.m4a,25,6833,yes
+1,game.shapeFactory.a_house_hello_little_house,"A house! Hello, little house!",teacher,game line,oopsy_vo_game_shapeFactory_a_house_hello_little_house.m4a,29,6862,yes
+1,game.shapeFactory.three_two_one_blast_off,"Three, two, one, blast off!",teacher,game line,oopsy_vo_game_shapeFactory_three_two_one_blast_off.m4a,27,6889,yes
+1,game.shapeFactory.vroom_the_car_is_alive,Vroom! The car is alive!,teacher,game line,oopsy_vo_game_shapeFactory_vroom_the_car_is_alive.m4a,24,6913,yes
+1,game.snowWonderland.brrr_illiant_what_a_snowy_day,Brrr-illiant! What a snowy day!,character:penguin,game line,oopsy_vo_game_snowWonderland_brrr_illiant_what_a_snowy_day.m4a,31,6944,yes
+1,game.snowWonderland.welcome_to_snow_wonderland,Welcome to Snow Wonderland!,character:penguin,game line,oopsy_vo_game_snowWonderland_welcome_to_snow_wonderland.m4a,27,6971,yes
+1,game.soundboard.again,Again!,character:monkey,game line,oopsy_vo_game_soundboard_again.m4a,6,6977,yes
+1,game.soundboard.beep_beep,Beep beep!,character:monkey,game line,oopsy_vo_game_soundboard_beep_beep.m4a,10,6987,yes
+1,game.soundboard.bouncy,Bouncy!,character:monkey,game line,oopsy_vo_game_soundboard_bouncy.m4a,7,6994,yes
+1,game.soundboard.hee_hee,Hee hee!,character:monkey,game line,oopsy_vo_game_soundboard_hee_hee.m4a,8,7002,yes
+1,game.soundboard.moo,Moo!,character:monkey,game line,oopsy_vo_game_soundboard_moo.m4a,4,7006,yes
+1,game.soundboard.silly,Silly!,character:monkey,game line,oopsy_vo_game_soundboard_silly.m4a,6,7012,yes
+1,game.spaceStation.mission_complete_astronaut,"Mission complete, astronaut!",character:robot,game line,oopsy_vo_game_spaceStation_mission_complete_astronaut.m4a,28,7040,yes
+1,game.spaceStation.welcome_to_the_space_station,Welcome to the space station!,character:robot,game line,oopsy_vo_game_spaceStation_welcome_to_the_space_station.m4a,29,7069,yes
+1,game.spaceZoom.blast_off,Blast off!,character:robot,game line,oopsy_vo_game_spaceZoom_blast_off.m4a,10,7079,yes
+1,game.spaceZoom.boing,Boing!,character:robot,game line,oopsy_vo_game_spaceZoom_boing.m4a,6,7085,yes
+1,game.spaceZoom.bonk,Bonk!,character:robot,game line,oopsy_vo_game_spaceZoom_bonk.m4a,5,7090,yes
+1,game.spaceZoom.eww_space_poop,"Eww, space poop!",character:robot,game line,oopsy_vo_game_spaceZoom_eww_space_poop.m4a,16,7106,yes
+1,game.spaceZoom.faster,Faster!,character:robot,game line,oopsy_vo_game_spaceZoom_faster.m4a,7,7113,yes
+1,game.spaceZoom.hyperspace,HYPERSPACE!,character:robot,game line,oopsy_vo_game_spaceZoom_hyperspace.m4a,11,7124,yes
+1,game.spaceZoom.one_star,One star!,character:robot,game line,oopsy_vo_game_spaceZoom_one_star.m4a,9,7133,yes
+1,game.spaceZoom.ten_stars_warp_speed,Ten stars! Warp speed!,character:robot,game line,oopsy_vo_game_spaceZoom_ten_stars_warp_speed.m4a,22,7155,yes
+1,game.spaceZoom.whoosh,Whoosh!,character:robot,game line,oopsy_vo_game_spaceZoom_whoosh.m4a,7,7162,yes
+1,game.spaceZoom.zoom,Zoom!,character:robot,game line,oopsy_vo_game_spaceZoom_zoom.m4a,5,7167,yes
+1,game.squishyMonsterLand.squish_the_monster_loves_you,Squish! The monster loves you!,character:elephant,game line,oopsy_vo_game_squishyMonsterLand_squish_the_monster_loves_you.m4a,30,7197,yes
+1,game.squishyMonsterLand.welcome_to_squishy_monster_land,Welcome to Squishy Monster Land!,character:elephant,game line,oopsy_vo_game_squishyMonsterLand_welcome_to_squishy_monster_land.m4a,32,7229,yes
+1,game.surpriseEggKingdom.surprise_hello_little_friend,"Surprise! Hello, little friend!",character:teddy,game line,oopsy_vo_game_surpriseEggKingdom_surprise_hello_little_friend.m4a,31,7260,yes
+1,game.surpriseEggKingdom.welcome_to_surprise_egg_kingdom,Welcome to Surprise Egg Kingdom!,character:teddy,game line,oopsy_vo_game_surpriseEggKingdom_welcome_to_surprise_egg_kingdom.m4a,32,7292,yes
+1,game.toyWorkshop.a_brand_new_toy_ta_da,A brand new toy! Ta-da!,character:teddy,game line,oopsy_vo_game_toyWorkshop_a_brand_new_toy_ta_da.m4a,23,7315,yes
+1,game.toyWorkshop.welcome_to_the_toy_workshop,Welcome to the toy workshop!,character:teddy,game line,oopsy_vo_game_toyWorkshop_welcome_to_the_toy_workshop.m4a,28,7343,yes
+1,game.traceLetters.a_a_is_for_apple,A! A is for Apple!,teacher,game line,oopsy_vo_game_traceLetters_a_a_is_for_apple.m4a,18,7361,yes
+1,game.traceLetters.c_c_is_for_cow,C! C is for Cow!,teacher,game line,oopsy_vo_game_traceLetters_c_c_is_for_cow.m4a,16,7377,yes
+1,game.traceLetters.l_l_is_for_lion,L! L is for Lion!,teacher,game line,oopsy_vo_game_traceLetters_l_l_is_for_lion.m4a,17,7394,yes
+1,game.traceLetters.o_o_is_for_octopus,O! O is for Octopus!,teacher,game line,oopsy_vo_game_traceLetters_o_o_is_for_octopus.m4a,20,7414,yes
+1,game.traceLetters.one_you_wrote_number_one,One! You wrote number one!,teacher,game line,oopsy_vo_game_traceLetters_one_you_wrote_number_one.m4a,26,7440,yes
+1,game.traceLetters.seven_you_wrote_number_seven,Seven! You wrote number seven!,teacher,game line,oopsy_vo_game_traceLetters_seven_you_wrote_number_seven.m4a,30,7470,yes
+1,game.traceLetters.t_t_is_for_tiger,T! T is for Tiger!,teacher,game line,oopsy_vo_game_traceLetters_t_t_is_for_tiger.m4a,18,7488,yes
+1,game.traceLetters.two_you_wrote_number_two,Two! You wrote number two!,teacher,game line,oopsy_vo_game_traceLetters_two_you_wrote_number_two.m4a,26,7514,yes
+1,game.traceLetters.u_u_is_for_umbrella,U! U is for Umbrella!,teacher,game line,oopsy_vo_game_traceLetters_u_u_is_for_umbrella.m4a,21,7535,yes
+1,game.traceLetters.v_v_is_for_violin,V! V is for Violin!,teacher,game line,oopsy_vo_game_traceLetters_v_v_is_for_violin.m4a,19,7554,yes
+1,game.traceLetters.w_w_is_for_whale,W! W is for Whale!,teacher,game line,oopsy_vo_game_traceLetters_w_w_is_for_whale.m4a,18,7572,yes
+1,game.traceLetters.z_z_is_for_zebra,Z! Z is for Zebra!,teacher,game line,oopsy_vo_game_traceLetters_z_z_is_for_zebra.m4a,18,7590,yes
+1,game.trainJourney.all_aboard_tap_the_engine_to_go,All aboard! Tap the engine to go.,character:captain,game line,oopsy_vo_game_trainJourney_all_aboard_tap_the_engine_to_go.m4a,33,7623,yes
+1,game.trainJourney.big_loop_next,Big loop next!,character:captain,game line,oopsy_vo_game_trainJourney_big_loop_next.m4a,14,7637,yes
+1,game.trainJourney.choo_choo_off_we_go,Choo choo! Off we go!,character:captain,game line,oopsy_vo_game_trainJourney_choo_choo_off_we_go.m4a,21,7658,yes
+1,game.trainJourney.hop_on,Hop on!,character:captain,game line,oopsy_vo_game_trainJourney_hop_on.m4a,7,7665,yes
+1,game.trainJourney.little_loop_next,Little loop next!,character:captain,game line,oopsy_vo_game_trainJourney_little_loop_next.m4a,17,7682,yes
+1,game.trainJourney.stop,Stop!,character:captain,game line,oopsy_vo_game_trainJourney_stop.m4a,5,7687,yes
+1,game.trainJourney.welcome_to_the_farm,Welcome to the farm!,character:captain,game line,oopsy_vo_game_trainJourney_welcome_to_the_farm.m4a,20,7707,yes
+1,game.weatherScientist.let_s_look_at_the_weather,Let's look at the weather!,teacher,game line,oopsy_vo_game_weatherScientist_let_s_look_at_the_weather.m4a,26,7733,yes
+1,game.weatherScientist.you_are_a_weather_scientist,You are a weather scientist!,teacher,game line,oopsy_vo_game_weatherScientist_you_are_a_weather_scientist.m4a,28,7761,yes
+1,game.whatHappensNext.what_happens_next,What happens next?,teacher,game line,oopsy_vo_game_whatHappensNext_what_happens_next.m4a,18,7779,yes
+1,game.whatHappensNext.you_guessed_what_happens_next,You guessed what happens next!,teacher,game line,oopsy_vo_game_whatHappensNext_you_guessed_what_happens_next.m4a,30,7809,yes
+1,game.wildlifeDiscovery.who_lives_in_the_australian_bush,Who lives in the Australian bush?,teacher,game line,oopsy_vo_game_wildlifeDiscovery_who_lives_in_the_australian_bush.m4a,33,7842,yes
+1,game.wildlifeDiscovery.you_know_where_everyone_lives,You know where everyone lives!,teacher,game line,oopsy_vo_game_wildlifeDiscovery_you_know_where_everyone_lives.m4a,30,7872,yes
+1,game.wonderMachine.press_go_to_start_the_wonder_machine,Press go to start the wonder machine!,character:robot,game line,oopsy_vo_game_wonderMachine_press_go_to_start_the_wonder_machine.m4a,37,7909,yes
+1,game.wonderMachine.ten_marbles_hooray,Ten marbles! Hooray!,character:robot,game line,oopsy_vo_game_wonderMachine_ten_marbles_hooray.m4a,20,7929,yes
+1,game.writingGarden.beautiful,Beautiful!,teacher,game line,oopsy_vo_game_writingGarden_beautiful.m4a,10,7939,yes
+1,retry.generic.0,Let's try another one!,teacher,gentle retry,oopsy_vo_retry_generic_0.m4a,22,7961,yes
+1,retry.generic.1,Almost! Have another go!,teacher,gentle retry,oopsy_vo_retry_generic_1.m4a,24,7985,yes
+1,retry.generic.2,Oops! Let's look again!,teacher,gentle retry,oopsy_vo_retry_generic_2.m4a,23,8008,yes
+1,route.abc.invite,Tap a letter to hear it!,teacher,route invitation,oopsy_vo_route_abc_invite.m4a,24,8032,yes
+1,route.alphabetVillage.invite,Tap a house to meet a letter!,teacher,route invitation,oopsy_vo_route_alphabetVillage_invite.m4a,29,8061,yes
+1,route.animalDoctor.invite,Who needs a check-up today?,character:doctor,route invitation,oopsy_vo_route_animalDoctor_invite.m4a,27,8088,yes
+1,route.animalFashionStudio.invite,Dress up a friend in something fun!,character:bunny,route invitation,oopsy_vo_route_animalFashionStudio_invite.m4a,35,8123,yes
+1,route.animalKingdom.invite,Who's hiding in the bushes?,character:elephant,route invitation,oopsy_vo_route_animalKingdom_invite.m4a,27,8150,yes
+1,route.animalOrchestra.invite,Tap an animal to play its music!,character:monkey,route invitation,oopsy_vo_route_animalOrchestra_invite.m4a,32,8182,yes
+1,route.animalSafari.invite,Tap an animal to meet it!,character:lionCub,route invitation,oopsy_vo_route_animalSafari_invite.m4a,25,8207,yes
+1,route.animalSpa.invite,Bubbles ready! Let's wash a friend.,character:bunny,route invitation,oopsy_vo_route_animalSpa_invite.m4a,35,8242,yes
+1,route.aroundTheWorld.invite,Pack your bag! Let's travel the world.,character:penguin,route invitation,oopsy_vo_route_aroundTheWorld_invite.m4a,38,8280,yes
+1,route.bath.invite,"Splish splash, bath time!",character:duck,route invitation,oopsy_vo_route_bath_invite.m4a,25,8305,yes
+1,route.bigSmallWorld.invite,Big or small? Let's look!,teacher,route invitation,oopsy_vo_route_bigSmallWorld_invite.m4a,25,8330,yes
+1,route.bodyParts.invite,Touch the face. What's that called?,teacher,route invitation,oopsy_vo_route_bodyParts_invite.m4a,35,8365,yes
+1,route.buildARobot.invite,"Let's build a robot, piece by piece!",character:robot,route invitation,oopsy_vo_route_buildARobot_invite.m4a,36,8401,yes
+1,route.carWash.invite,"Scrub, rinse and shine the car!",character:captain,route invitation,oopsy_vo_route_carWash_invite.m4a,31,8432,yes
+1,route.colorSort.invite,Put each ball in its colour bucket.,teacher,route invitation,oopsy_vo_route_colorSort_invite.m4a,35,8467,yes
+1,route.colorsShapes.invite,Find the colour and the shape!,teacher,route invitation,oopsy_vo_route_colorsShapes_invite.m4a,30,8497,yes
+1,route.colourLab.invite,Pour two colours and see what happens!,teacher,route invitation,oopsy_vo_route_colourLab_invite.m4a,38,8535,yes
+1,route.constructionParadise.invite,Hard hats on! Let's build.,character:captain,route invitation,oopsy_vo_route_constructionParadise_invite.m4a,26,8561,yes
+1,route.counting.invite,Tap each one to count!,teacher,route invitation,oopsy_vo_route_counting_invite.m4a,22,8583,yes
+1,route.dinoNursery.invite,Tap the eggs to help them hatch!,character:dragon,route invitation,oopsy_vo_route_dinoNursery_invite.m4a,32,8615,yes
+1,route.dinoStomp.invite,"Stomp, stomp! Tap the dinosaurs.",character:elephant,route invitation,oopsy_vo_route_dinoStomp_invite.m4a,32,8647,yes
+1,route.discoverUniverse.invite,Let's fly up to the stars!,teacher,route invitation,oopsy_vo_route_discoverUniverse_invite.m4a,26,8673,yes
+1,route.fantasyCastle.invite,Open the castle doors!,character:dragon,route invitation,oopsy_vo_route_fantasyCastle_invite.m4a,22,8695,yes
+1,route.feelings.invite,Tap a face to show a feeling.,teacher,route invitation,oopsy_vo_route_feelings_invite.m4a,29,8724,yes
+1,route.feelingsVillage.invite,How do our friends feel today?,teacher,route invitation,oopsy_vo_route_feelingsVillage_invite.m4a,30,8754,yes
+1,route.first500Words.invite,Tap a picture to hear its word.,teacher,route invitation,oopsy_vo_route_first500Words_invite.m4a,31,8785,yes
+1,route.happyFarm.invite,"Good morning, farm! Who's hungry?",character:bunny,route invitation,oopsy_vo_route_happyFarm_invite.m4a,33,8818,yes
+1,route.healthyHabits.invite,Let's do healthy habits together!,teacher,route invitation,oopsy_vo_route_healthyHabits_invite.m4a,33,8851,yes
+1,route.iceCreamFactory.invite,Let's make a yummy ice cream!,character:baker,route invitation,oopsy_vo_route_iceCreamFactory_invite.m4a,29,8880,yes
+1,route.interactiveDollhouse.invite,Tap a room to play in the house.,character:teddy,route invitation,oopsy_vo_route_interactiveDollhouse_invite.m4a,32,8912,yes
+1,route.littleBakery.invite,Let's mix and bake a treat!,character:baker,route invitation,oopsy_vo_route_littleBakery_invite.m4a,27,8939,yes
+1,route.littleSupermarket.invite,Let's go shopping! Check the list.,character:baker,route invitation,oopsy_vo_route_littleSupermarket_invite.m4a,34,8973,yes
+1,route.livingStorybooks.invite,Tap a book and let's read together.,teacher,route invitation,oopsy_vo_route_livingStorybooks_invite.m4a,35,9008,yes
+1,route.magicalBeach.invite,Let's dig and splash at the beach!,character:duck,route invitation,oopsy_vo_route_magicalBeach_invite.m4a,34,9042,yes
+1,route.memoryMansion.invite,Remember what you saw!,teacher,route invitation,oopsy_vo_route_memoryMansion_invite.m4a,22,9064,yes
+1,route.miniatureAirport.invite,Get the plane ready for take-off!,character:captain,route invitation,oopsy_vo_route_miniatureAirport_invite.m4a,33,9097,yes
+1,route.monster.invite,Feed the hungry monster!,character:elephant,route invitation,oopsy_vo_route_monster_invite.m4a,24,9121,yes
+1,route.musicalRainbow.invite,Tap the colours to make music!,teacher,route invitation,oopsy_vo_route_musicalRainbow_invite.m4a,30,9151,yes
+1,route.musicalWaterPark.invite,Tap the fountains to make music!,character:duck,route invitation,oopsy_vo_route_musicalWaterPark_invite.m4a,32,9183,yes
+1,route.myLittleDragon.invite,Your little dragon wants to play!,character:dragon,route invitation,oopsy_vo_route_myLittleDragon_invite.m4a,33,9216,yes
+1,route.numberConstruction.invite,Let's build with numbers!,teacher,route invitation,oopsy_vo_route_numberConstruction_invite.m4a,25,9241,yes
+1,route.numberIsland.invite,Let's count on the island!,teacher,route invitation,oopsy_vo_route_numberIsland_invite.m4a,26,9267,yes
+1,route.oceanLab.invite,Let's explore under the sea!,character:duck,route invitation,oopsy_vo_route_oceanLab_invite.m4a,28,9295,yes
+1,route.oceanParadise.invite,Splash! Say hello to the sea friends.,character:duck,route invitation,oopsy_vo_route_oceanParadise_invite.m4a,37,9332,yes
+1,route.oppositesAdventure.invite,Up or down? Let's find opposites!,teacher,route invitation,oopsy_vo_route_oppositesAdventure_invite.m4a,33,9365,yes
+1,route.patternRailway.invite,What comes next on the train?,teacher,route invitation,oopsy_vo_route_patternRailway_invite.m4a,29,9394,yes
+1,route.peekaboo.invite,Who's hiding? Tap to find out!,character:bunny,route invitation,oopsy_vo_route_peekaboo_invite.m4a,30,9424,yes
+1,route.peekaboo.reaction.0,Peekaboo! You found everyone!,character:bunny,route reaction,oopsy_vo_route_peekaboo_reaction_0.m4a,29,9453,yes
+1,route.peekaboo.reaction.1,Found them all! Hooray!,character:bunny,route reaction,oopsy_vo_route_peekaboo_reaction_1.m4a,23,9476,yes
+1,route.peekaboo.reaction.2,Everyone came out to play!,character:bunny,route reaction,oopsy_vo_route_peekaboo_reaction_2.m4a,26,9502,yes
+1,route.phonicsExpress.invite,All aboard! Let's hear the letter sounds.,teacher,route invitation,oopsy_vo_route_phonicsExpress_invite.m4a,41,9543,yes
+1,route.piano.invite,Tap the keys to play a tune!,character:monkey,route invitation,oopsy_vo_route_piano_invite.m4a,28,9571,yes
+1,route.piano.reaction.0,What a lovely tune!,character:monkey,route reaction,oopsy_vo_route_piano_reaction_0.m4a,19,9590,yes
+1,route.piano.reaction.1,You made music!,character:monkey,route reaction,oopsy_vo_route_piano_reaction_1.m4a,15,9605,yes
+1,route.piano.reaction.2,"Bravo, little musician!",character:monkey,route reaction,oopsy_vo_route_piano_reaction_2.m4a,23,9628,yes
+1,route.pirateIsland.invite,Ahoy! Let's find the treasure.,character:captain,route invitation,oopsy_vo_route_pirateIsland_invite.m4a,30,9658,yes
+1,route.pottyAdventure.invite,"Let's practise potty time, step by step.",character:doctor,route invitation,oopsy_vo_route_pottyAdventure_invite.m4a,40,9698,yes
+1,route.puppetTheatre.invite,Pick a puppet and start the show!,character:teddy,route invitation,oopsy_vo_route_puppetTheatre_invite.m4a,33,9731,yes
+1,route.puzzleKingdom.invite,Find the piece that fits.,teacher,route invitation,oopsy_vo_route_puzzleKingdom_invite.m4a,25,9756,yes
+1,route.recyclingCentre.invite,Which bin does it go in?,teacher,route invitation,oopsy_vo_route_recyclingCentre_invite.m4a,24,9780,yes
+1,route.roadSafetyTown.invite,"Stop, look and listen!",teacher,route invitation,oopsy_vo_route_roadSafetyTown_invite.m4a,22,9802,yes
+1,route.robotWorkshop.invite,"Bolt it, spin it, beep it!",character:robot,route invitation,oopsy_vo_route_robotWorkshop_invite.m4a,26,9828,yes
+1,route.seedToFlower.invite,Help the little seed grow!,teacher,route invitation,oopsy_vo_route_seedToFlower_invite.m4a,26,9854,yes
+1,route.shadowMatch.invite,Drag each friend to its shadow.,teacher,route invitation,oopsy_vo_route_shadowMatch_invite.m4a,31,9885,yes
+1,route.shadowTheatre.invite,Whose shadow is that?,teacher,route invitation,oopsy_vo_route_shadowTheatre_invite.m4a,21,9906,yes
+1,route.shapeFactory.invite,Find the shape that fits!,teacher,route invitation,oopsy_vo_route_shapeFactory_invite.m4a,25,9931,yes
+1,route.snowWonderland.invite,Brr! Let's play in the snow.,character:penguin,route invitation,oopsy_vo_route_snowWonderland_invite.m4a,28,9959,yes
+1,route.soundboard.invite,Tap a pad to make a silly sound!,character:monkey,route invitation,oopsy_vo_route_soundboard_invite.m4a,32,9991,yes
+1,route.soundboard.reaction.0,What a silly song!,character:monkey,route reaction,oopsy_vo_route_soundboard_reaction_0.m4a,18,10009,yes
+1,route.soundboard.reaction.1,So many funny sounds!,character:monkey,route reaction,oopsy_vo_route_soundboard_reaction_1.m4a,21,10030,yes
+1,route.soundboard.reaction.2,Ha! Again?,character:monkey,route reaction,oopsy_vo_route_soundboard_reaction_2.m4a,10,10040,yes
+1,route.spaceStation.invite,"Three, two, one, blast off!",character:robot,route invitation,oopsy_vo_route_spaceStation_invite.m4a,27,10067,yes
+1,route.spaceZoom.invite,Zoom the rocket through the stars!,character:robot,route invitation,oopsy_vo_route_spaceZoom_invite.m4a,34,10101,yes
+1,route.squishyMonsterLand.invite,Squish and squeeze the monsters!,character:elephant,route invitation,oopsy_vo_route_squishyMonsterLand_invite.m4a,32,10133,yes
+1,route.surpriseEggKingdom.invite,Crack an egg. What's inside?,character:teddy,route invitation,oopsy_vo_route_surpriseEggKingdom_invite.m4a,28,10161,yes
+1,route.toyWorkshop.invite,Let's fix the toys together!,character:teddy,route invitation,oopsy_vo_route_toyWorkshop_invite.m4a,28,10189,yes
+1,route.traceLetters.invite,Trace along the track with your finger.,teacher,route invitation,oopsy_vo_route_traceLetters_invite.m4a,39,10228,yes
+1,route.trainJourney.invite,Lay the track and toot the train!,character:captain,route invitation,oopsy_vo_route_trainJourney_invite.m4a,33,10261,yes
+1,route.weatherScientist.invite,What's the weather today? Let's look.,teacher,route invitation,oopsy_vo_route_weatherScientist_invite.m4a,37,10298,yes
+1,route.whatHappensNext.invite,What happens next? You choose!,teacher,route invitation,oopsy_vo_route_whatHappensNext_invite.m4a,30,10328,yes
+1,route.wildlifeDiscovery.invite,Shh! Let's find Australian animals.,character:lionCub,route invitation,oopsy_vo_route_wildlifeDiscovery_invite.m4a,35,10363,yes
+1,route.wonderMachine.invite,Drop something in the wonder machine!,character:robot,route invitation,oopsy_vo_route_wonderMachine_invite.m4a,37,10400,yes
+1,route.writingGarden.invite,Follow the dots to draw a letter.,teacher,route invitation,oopsy_vo_route_writingGarden_invite.m4a,33,10433,yes
+2,teach.colour.black,Black,teacher,colour,oopsy_vo_teach_colour_black.m4a,5,10438,yes
+2,teach.colour.blue,Blue,teacher,colour,oopsy_vo_teach_colour_blue.m4a,4,10442,yes
+2,teach.colour.brown,Brown,teacher,colour,oopsy_vo_teach_colour_brown.m4a,5,10447,yes
+2,teach.colour.green,Green,teacher,colour,oopsy_vo_teach_colour_green.m4a,5,10452,yes
+2,teach.colour.grey,Grey,teacher,colour,oopsy_vo_teach_colour_grey.m4a,4,10456,yes
+2,teach.colour.orange,Orange,teacher,colour,oopsy_vo_teach_colour_orange.m4a,6,10462,yes
+2,teach.colour.pink,Pink,teacher,colour,oopsy_vo_teach_colour_pink.m4a,4,10466,yes
+2,teach.colour.purple,Purple,teacher,colour,oopsy_vo_teach_colour_purple.m4a,6,10472,yes
+2,teach.colour.red,Red,teacher,colour,oopsy_vo_teach_colour_red.m4a,3,10475,yes
+2,teach.colour.white,White,teacher,colour,oopsy_vo_teach_colour_white.m4a,5,10480,yes
+2,teach.colour.yellow,Yellow,teacher,colour,oopsy_vo_teach_colour_yellow.m4a,6,10486,yes
+2,teach.letter.a.name,A,teacher,letter name,oopsy_vo_teach_letter_a_name.m4a,1,10487,yes
+2,teach.letter.b.name,B,teacher,letter name,oopsy_vo_teach_letter_b_name.m4a,1,10488,yes
+2,teach.letter.c.name,C,teacher,letter name,oopsy_vo_teach_letter_c_name.m4a,1,10489,yes
+2,teach.letter.d.name,D,teacher,letter name,oopsy_vo_teach_letter_d_name.m4a,1,10490,yes
+2,teach.letter.e.name,E,teacher,letter name,oopsy_vo_teach_letter_e_name.m4a,1,10491,yes
+2,teach.letter.f.name,F,teacher,letter name,oopsy_vo_teach_letter_f_name.m4a,1,10492,yes
+2,teach.letter.g.name,G,teacher,letter name,oopsy_vo_teach_letter_g_name.m4a,1,10493,yes
+2,teach.letter.h.name,H,teacher,letter name,oopsy_vo_teach_letter_h_name.m4a,1,10494,yes
+2,teach.letter.i.name,I,teacher,letter name,oopsy_vo_teach_letter_i_name.m4a,1,10495,yes
+2,teach.letter.j.name,J,teacher,letter name,oopsy_vo_teach_letter_j_name.m4a,1,10496,yes
+2,teach.letter.k.name,K,teacher,letter name,oopsy_vo_teach_letter_k_name.m4a,1,10497,yes
+2,teach.letter.l.name,L,teacher,letter name,oopsy_vo_teach_letter_l_name.m4a,1,10498,yes
+2,teach.letter.m.name,M,teacher,letter name,oopsy_vo_teach_letter_m_name.m4a,1,10499,yes
+2,teach.letter.n.name,N,teacher,letter name,oopsy_vo_teach_letter_n_name.m4a,1,10500,yes
+2,teach.letter.o.name,O,teacher,letter name,oopsy_vo_teach_letter_o_name.m4a,1,10501,yes
+2,teach.letter.p.name,P,teacher,letter name,oopsy_vo_teach_letter_p_name.m4a,1,10502,yes
+2,teach.letter.q.name,Q,teacher,letter name,oopsy_vo_teach_letter_q_name.m4a,1,10503,yes
+2,teach.letter.r.name,R,teacher,letter name,oopsy_vo_teach_letter_r_name.m4a,1,10504,yes
+2,teach.letter.s.name,S,teacher,letter name,oopsy_vo_teach_letter_s_name.m4a,1,10505,yes
+2,teach.letter.t.name,T,teacher,letter name,oopsy_vo_teach_letter_t_name.m4a,1,10506,yes
+2,teach.letter.u.name,U,teacher,letter name,oopsy_vo_teach_letter_u_name.m4a,1,10507,yes
+2,teach.letter.v.name,V,teacher,letter name,oopsy_vo_teach_letter_v_name.m4a,1,10508,yes
+2,teach.letter.w.name,W,teacher,letter name,oopsy_vo_teach_letter_w_name.m4a,1,10509,yes
+2,teach.letter.x.name,X,teacher,letter name,oopsy_vo_teach_letter_x_name.m4a,1,10510,yes
+2,teach.letter.y.name,Y,teacher,letter name,oopsy_vo_teach_letter_y_name.m4a,1,10511,yes
+2,teach.letter.z.name,Z,teacher,letter name,oopsy_vo_teach_letter_z_name.m4a,1,10512,yes
+2,teach.number.0,Zero,teacher,number,oopsy_vo_teach_number_0.m4a,4,10516,yes
+2,teach.number.1,One,teacher,number,oopsy_vo_teach_number_1.m4a,3,10519,yes
+2,teach.number.10,Ten,teacher,number,oopsy_vo_teach_number_10.m4a,3,10522,yes
+2,teach.number.11,Eleven,teacher,number,oopsy_vo_teach_number_11.m4a,6,10528,yes
+2,teach.number.12,Twelve,teacher,number,oopsy_vo_teach_number_12.m4a,6,10534,yes
+2,teach.number.13,Thirteen,teacher,number,oopsy_vo_teach_number_13.m4a,8,10542,yes
+2,teach.number.14,Fourteen,teacher,number,oopsy_vo_teach_number_14.m4a,8,10550,yes
+2,teach.number.15,Fifteen,teacher,number,oopsy_vo_teach_number_15.m4a,7,10557,yes
+2,teach.number.16,Sixteen,teacher,number,oopsy_vo_teach_number_16.m4a,7,10564,yes
+2,teach.number.17,Seventeen,teacher,number,oopsy_vo_teach_number_17.m4a,9,10573,yes
+2,teach.number.18,Eighteen,teacher,number,oopsy_vo_teach_number_18.m4a,8,10581,yes
+2,teach.number.19,Nineteen,teacher,number,oopsy_vo_teach_number_19.m4a,8,10589,yes
+2,teach.number.2,Two,teacher,number,oopsy_vo_teach_number_2.m4a,3,10592,yes
+2,teach.number.20,Twenty,teacher,number,oopsy_vo_teach_number_20.m4a,6,10598,yes
+2,teach.number.3,Three,teacher,number,oopsy_vo_teach_number_3.m4a,5,10603,yes
+2,teach.number.4,Four,teacher,number,oopsy_vo_teach_number_4.m4a,4,10607,yes
+2,teach.number.5,Five,teacher,number,oopsy_vo_teach_number_5.m4a,4,10611,yes
+2,teach.number.6,Six,teacher,number,oopsy_vo_teach_number_6.m4a,3,10614,yes
+2,teach.number.7,Seven,teacher,number,oopsy_vo_teach_number_7.m4a,5,10619,yes
+2,teach.number.8,Eight,teacher,number,oopsy_vo_teach_number_8.m4a,5,10624,yes
+2,teach.number.9,Nine,teacher,number,oopsy_vo_teach_number_9.m4a,4,10628,yes
+2,teach.shape.circle,Circle,teacher,shape,oopsy_vo_teach_shape_circle.m4a,6,10634,yes
+2,teach.shape.cone,Cone,teacher,shape,oopsy_vo_teach_shape_cone.m4a,4,10638,yes
+2,teach.shape.crescent,Crescent,teacher,shape,oopsy_vo_teach_shape_crescent.m4a,8,10646,yes
+2,teach.shape.cube,Cube,teacher,shape,oopsy_vo_teach_shape_cube.m4a,4,10650,yes
+2,teach.shape.cylinder,Cylinder,teacher,shape,oopsy_vo_teach_shape_cylinder.m4a,8,10658,yes
+2,teach.shape.diamond,Diamond,teacher,shape,oopsy_vo_teach_shape_diamond.m4a,7,10665,yes
+2,teach.shape.heart,Heart,teacher,shape,oopsy_vo_teach_shape_heart.m4a,5,10670,yes
+2,teach.shape.hexagon,Hexagon,teacher,shape,oopsy_vo_teach_shape_hexagon.m4a,7,10677,yes
+2,teach.shape.oval,Oval,teacher,shape,oopsy_vo_teach_shape_oval.m4a,4,10681,yes
+2,teach.shape.pentagon,Pentagon,teacher,shape,oopsy_vo_teach_shape_pentagon.m4a,8,10689,yes
+2,teach.shape.pyramid,Pyramid,teacher,shape,oopsy_vo_teach_shape_pyramid.m4a,7,10696,yes
+2,teach.shape.rectangle,Rectangle,teacher,shape,oopsy_vo_teach_shape_rectangle.m4a,9,10705,yes
+2,teach.shape.sphere,Sphere,teacher,shape,oopsy_vo_teach_shape_sphere.m4a,6,10711,yes
+2,teach.shape.square,Square,teacher,shape,oopsy_vo_teach_shape_square.m4a,6,10717,yes
+2,teach.shape.star,Star,teacher,shape,oopsy_vo_teach_shape_star.m4a,4,10721,yes
+2,teach.shape.triangle,Triangle,teacher,shape,oopsy_vo_teach_shape_triangle.m4a,8,10729,yes
+3,character.oopsy.sample,Oops! Let's play!,mascot,character sample,oopsy_vo_character_oopsy_sample.m4a,17,10746,yes
+3,character.baker.sample,"Mix, mix, mix! Yum!",character:baker,character sample,oopsy_vo_character_baker_sample.m4a,19,10765,yes
+3,character.bunny.sample,"Hop, hop! Hello, friend!",character:bunny,character sample,oopsy_vo_character_bunny_sample.m4a,24,10789,yes
+3,character.captain.sample,Ahoy! Off we sail!,character:captain,character sample,oopsy_vo_character_captain_sample.m4a,18,10807,yes
+3,character.doctor.sample,Let's help our friend feel better.,character:doctor,character sample,oopsy_vo_character_doctor_sample.m4a,34,10841,yes
+3,character.dragon.sample,Puff! A tiny warm puff!,character:dragon,character sample,oopsy_vo_character_dragon_sample.m4a,23,10864,yes
+3,character.duck.sample,Splish splash! Quack!,character:duck,character sample,oopsy_vo_character_duck_sample.m4a,21,10885,yes
+3,character.elephant.sample,Hello! I'm big and gentle.,character:elephant,character sample,oopsy_vo_character_elephant_sample.m4a,26,10911,yes
+3,character.lionCub.sample,Rawr! That's my happy roar!,character:lionCub,character sample,oopsy_vo_character_lionCub_sample.m4a,27,10938,yes
+3,character.monkey.sample,Ooh! Swing with me!,character:monkey,character sample,oopsy_vo_character_monkey_sample.m4a,19,10957,yes
+3,character.penguin.sample,"Waddle, waddle! Brr, it's snowy!",character:penguin,character sample,oopsy_vo_character_penguin_sample.m4a,32,10989,yes
+3,character.robot.sample,Beep boop. Let's build!,character:robot,character sample,oopsy_vo_character_robot_sample.m4a,23,11012,yes
+3,character.teacher.sample,B is for ball. Find the ball!,teacher,character sample,oopsy_vo_character_teacher_sample.m4a,29,11041,yes
+3,character.teddy.sample,A big soft cuddle for you.,character:teddy,character sample,oopsy_vo_character_teddy_sample.m4a,26,11067,yes
+3,teach.word.aeroplane,Aeroplane,teacher,word,oopsy_vo_teach_word_aeroplane.m4a,9,11076,yes
+3,teach.word.airport,Airport,teacher,word,oopsy_vo_teach_word_airport.m4a,7,11083,yes
+3,teach.word.ambulance,Ambulance,teacher,word,oopsy_vo_teach_word_ambulance.m4a,9,11092,yes
+3,teach.word.ant,Ant,teacher,word,oopsy_vo_teach_word_ant.m4a,3,11095,yes
+3,teach.word.apple,Apple,teacher,word,oopsy_vo_teach_word_apple.m4a,5,11100,yes
+3,teach.word.apricot,Apricot,teacher,word,oopsy_vo_teach_word_apricot.m4a,7,11107,yes
+3,teach.word.apron,Apron,teacher,word,oopsy_vo_teach_word_apron.m4a,5,11112,yes
+3,teach.word.arm,Arm,teacher,word,oopsy_vo_teach_word_arm.m4a,3,11115,yes
+3,teach.word.arrow,Arrow,teacher,word,oopsy_vo_teach_word_arrow.m4a,5,11120,yes
+3,teach.word.aunty,Aunty,teacher,word,oopsy_vo_teach_word_aunty.m4a,5,11125,yes
+3,teach.word.avocado,Avocado,teacher,word,oopsy_vo_teach_word_avocado.m4a,7,11132,yes
+3,teach.word.baby,Baby,teacher,word,oopsy_vo_teach_word_baby.m4a,4,11136,yes
+3,teach.word.back,Back,teacher,word,oopsy_vo_teach_word_back.m4a,4,11140,yes
+3,teach.word.backpack,Backpack,teacher,word,oopsy_vo_teach_word_backpack.m4a,8,11148,yes
+3,teach.word.bakery,Bakery,teacher,word,oopsy_vo_teach_word_bakery.m4a,6,11154,yes
+3,teach.word.ball,Ball,teacher,word,oopsy_vo_teach_word_ball.m4a,4,11158,yes
+3,teach.word.balloon,Balloon,teacher,word,oopsy_vo_teach_word_balloon.m4a,7,11165,yes
+3,teach.word.banana,Banana,teacher,word,oopsy_vo_teach_word_banana.m4a,6,11171,yes
+3,teach.word.barn,Barn,teacher,word,oopsy_vo_teach_word_barn.m4a,4,11175,yes
+3,teach.word.bat,Bat,teacher,word,oopsy_vo_teach_word_bat.m4a,3,11178,yes
+3,teach.word.bath,Bath,teacher,word,oopsy_vo_teach_word_bath.m4a,4,11182,yes
+3,teach.word.bathers,Bathers,teacher,word,oopsy_vo_teach_word_bathers.m4a,7,11189,yes
+3,teach.word.beach,Beach,teacher,word,oopsy_vo_teach_word_beach.m4a,5,11194,yes
+3,teach.word.beanie,Beanie,teacher,word,oopsy_vo_teach_word_beanie.m4a,6,11200,yes
+3,teach.word.bear,Bear,teacher,word,oopsy_vo_teach_word_bear.m4a,4,11204,yes
+3,teach.word.bed,Bed,teacher,word,oopsy_vo_teach_word_bed.m4a,3,11207,yes
+3,teach.word.bee,Bee,teacher,word,oopsy_vo_teach_word_bee.m4a,3,11210,yes
+3,teach.word.beetle,Beetle,teacher,word,oopsy_vo_teach_word_beetle.m4a,6,11216,yes
+3,teach.word.beetroot,Beetroot,teacher,word,oopsy_vo_teach_word_beetroot.m4a,8,11224,yes
+3,teach.word.bell,Bell,teacher,word,oopsy_vo_teach_word_bell.m4a,4,11228,yes
+3,teach.word.bike,Bike,teacher,word,oopsy_vo_teach_word_bike.m4a,4,11232,yes
+3,teach.word.bilby,Bilby,teacher,word,oopsy_vo_teach_word_bilby.m4a,5,11237,yes
+3,teach.word.bin,Bin,teacher,word,oopsy_vo_teach_word_bin.m4a,3,11240,yes
+3,teach.word.bird,Bird,teacher,word,oopsy_vo_teach_word_bird.m4a,4,11244,yes
+3,teach.word.bird_cage,Bird cage,teacher,word,oopsy_vo_teach_word_bird_cage.m4a,9,11253,yes
+3,teach.word.birdbath,Birdbath,teacher,word,oopsy_vo_teach_word_birdbath.m4a,8,11261,yes
+3,teach.word.biscuit,Biscuit,teacher,word,oopsy_vo_teach_word_biscuit.m4a,7,11268,yes
+3,teach.word.blanket,Blanket,teacher,word,oopsy_vo_teach_word_blanket.m4a,7,11275,yes
+3,teach.word.blocks,Blocks,teacher,word,oopsy_vo_teach_word_blocks.m4a,6,11281,yes
+3,teach.word.blueberry,Blueberry,teacher,word,oopsy_vo_teach_word_blueberry.m4a,9,11290,yes
+3,teach.word.boat,Boat,teacher,word,oopsy_vo_teach_word_boat.m4a,4,11294,yes
+3,teach.word.bone,Bone,teacher,word,oopsy_vo_teach_word_bone.m4a,4,11298,yes
+3,teach.word.book,Book,teacher,word,oopsy_vo_teach_word_book.m4a,4,11302,yes
+3,teach.word.bookshelf,Bookshelf,teacher,word,oopsy_vo_teach_word_bookshelf.m4a,9,11311,yes
+3,teach.word.bottle,Bottle,teacher,word,oopsy_vo_teach_word_bottle.m4a,6,11317,yes
+3,teach.word.bowl,Bowl,teacher,word,oopsy_vo_teach_word_bowl.m4a,4,11321,yes
+3,teach.word.bread,Bread,teacher,word,oopsy_vo_teach_word_bread.m4a,5,11326,yes
+3,teach.word.brick,Brick,teacher,word,oopsy_vo_teach_word_brick.m4a,5,11331,yes
+3,teach.word.bridge,Bridge,teacher,word,oopsy_vo_teach_word_bridge.m4a,6,11337,yes
+3,teach.word.broccoli,Broccoli,teacher,word,oopsy_vo_teach_word_broccoli.m4a,8,11345,yes
+3,teach.word.broom,Broom,teacher,word,oopsy_vo_teach_word_broom.m4a,5,11350,yes
+3,teach.word.brother,Brother,teacher,word,oopsy_vo_teach_word_brother.m4a,7,11357,yes
+3,teach.word.bubbles,Bubbles,teacher,word,oopsy_vo_teach_word_bubbles.m4a,7,11364,yes
+3,teach.word.bucket,Bucket,teacher,word,oopsy_vo_teach_word_bucket.m4a,6,11370,yes
+3,teach.word.budgie,Budgie,teacher,word,oopsy_vo_teach_word_budgie.m4a,6,11376,yes
+3,teach.word.builder,Builder,teacher,word,oopsy_vo_teach_word_builder.m4a,7,11383,yes
+3,teach.word.bunting,Bunting,teacher,word,oopsy_vo_teach_word_bunting.m4a,7,11390,yes
+3,teach.word.bus,Bus,teacher,word,oopsy_vo_teach_word_bus.m4a,3,11393,yes
+3,teach.word.butter,Butter,teacher,word,oopsy_vo_teach_word_butter.m4a,6,11399,yes
+3,teach.word.butterfly,Butterfly,teacher,word,oopsy_vo_teach_word_butterfly.m4a,9,11408,yes
+3,teach.word.cafe,Cafe,teacher,word,oopsy_vo_teach_word_cafe.m4a,4,11412,yes
+3,teach.word.cake,Cake,teacher,word,oopsy_vo_teach_word_cake.m4a,4,11416,yes
+3,teach.word.calf,Calf,teacher,word,oopsy_vo_teach_word_calf.m4a,4,11420,yes
+3,teach.word.camel,Camel,teacher,word,oopsy_vo_teach_word_camel.m4a,5,11425,yes
+3,teach.word.candle,Candle,teacher,word,oopsy_vo_teach_word_candle.m4a,6,11431,yes
+3,teach.word.capsicum,Capsicum,teacher,word,oopsy_vo_teach_word_capsicum.m4a,8,11439,yes
+3,teach.word.car,Car,teacher,word,oopsy_vo_teach_word_car.m4a,3,11442,yes
+3,teach.word.card,Card,teacher,word,oopsy_vo_teach_word_card.m4a,4,11446,yes
+3,teach.word.carrot,Carrot,teacher,word,oopsy_vo_teach_word_carrot.m4a,6,11452,yes
+3,teach.word.castanets,Castanets,teacher,word,oopsy_vo_teach_word_castanets.m4a,9,11461,yes
+3,teach.word.cat,Cat,teacher,word,oopsy_vo_teach_word_cat.m4a,3,11464,yes
+3,teach.word.caterpillar,Caterpillar,teacher,word,oopsy_vo_teach_word_caterpillar.m4a,11,11475,yes
+3,teach.word.cave,Cave,teacher,word,oopsy_vo_teach_word_cave.m4a,4,11479,yes
+3,teach.word.celery,Celery,teacher,word,oopsy_vo_teach_word_celery.m4a,6,11485,yes
+3,teach.word.cereal,Cereal,teacher,word,oopsy_vo_teach_word_cereal.m4a,6,11491,yes
+3,teach.word.chair,Chair,teacher,word,oopsy_vo_teach_word_chair.m4a,5,11496,yes
+3,teach.word.cheese,Cheese,teacher,word,oopsy_vo_teach_word_cheese.m4a,6,11502,yes
+3,teach.word.chef,Chef,teacher,word,oopsy_vo_teach_word_chef.m4a,4,11506,yes
+3,teach.word.cherry,Cherry,teacher,word,oopsy_vo_teach_word_cherry.m4a,6,11512,yes
+3,teach.word.chick,Chick,teacher,word,oopsy_vo_teach_word_chick.m4a,5,11517,yes
+3,teach.word.chin,Chin,teacher,word,oopsy_vo_teach_word_chin.m4a,4,11521,yes
+3,teach.word.cinema,Cinema,teacher,word,oopsy_vo_teach_word_cinema.m4a,6,11527,yes
+3,teach.word.circle,Circle,teacher,word,oopsy_vo_teach_word_circle.m4a,6,11533,yes
+3,teach.word.clock,Clock,teacher,word,oopsy_vo_teach_word_clock.m4a,5,11538,yes
+3,teach.word.cloud,Cloud,teacher,word,oopsy_vo_teach_word_cloud.m4a,5,11543,yes
+3,teach.word.clownfish,Clownfish,teacher,word,oopsy_vo_teach_word_clownfish.m4a,9,11552,yes
+3,teach.word.cockatoo,Cockatoo,teacher,word,oopsy_vo_teach_word_cockatoo.m4a,8,11560,yes
+3,teach.word.coconut,Coconut,teacher,word,oopsy_vo_teach_word_coconut.m4a,7,11567,yes
+3,teach.word.collar,Collar,teacher,word,oopsy_vo_teach_word_collar.m4a,6,11573,yes
+3,teach.word.comb,Comb,teacher,word,oopsy_vo_teach_word_comb.m4a,4,11577,yes
+3,teach.word.compost_bin,Compost bin,teacher,word,oopsy_vo_teach_word_compost_bin.m4a,11,11588,yes
+3,teach.word.cone,Cone,teacher,word,oopsy_vo_teach_word_cone.m4a,4,11592,yes
+3,teach.word.confetti,Confetti,teacher,word,oopsy_vo_teach_word_confetti.m4a,8,11600,yes
+3,teach.word.coral,Coral,teacher,word,oopsy_vo_teach_word_coral.m4a,5,11605,yes
+3,teach.word.corn,Corn,teacher,word,oopsy_vo_teach_word_corn.m4a,4,11609,yes
+3,teach.word.cot,Cot,teacher,word,oopsy_vo_teach_word_cot.m4a,3,11612,yes
+3,teach.word.couch,Couch,teacher,word,oopsy_vo_teach_word_couch.m4a,5,11617,yes
+3,teach.word.cousin,Cousin,teacher,word,oopsy_vo_teach_word_cousin.m4a,6,11623,yes
+3,teach.word.cow,Cow,teacher,word,oopsy_vo_teach_word_cow.m4a,3,11626,yes
+3,teach.word.crab,Crab,teacher,word,oopsy_vo_teach_word_crab.m4a,4,11630,yes
+3,teach.word.crane,Crane,teacher,word,oopsy_vo_teach_word_crane.m4a,5,11635,yes
+3,teach.word.crayon,Crayon,teacher,word,oopsy_vo_teach_word_crayon.m4a,6,11641,yes
+3,teach.word.crescent,Crescent,teacher,word,oopsy_vo_teach_word_crescent.m4a,8,11649,yes
+3,teach.word.crocodile,Crocodile,teacher,word,oopsy_vo_teach_word_crocodile.m4a,9,11658,yes
+3,teach.word.cross,Cross,teacher,word,oopsy_vo_teach_word_cross.m4a,5,11663,yes
+3,teach.word.crown,Crown,teacher,word,oopsy_vo_teach_word_crown.m4a,5,11668,yes
+3,teach.word.cube,Cube,teacher,word,oopsy_vo_teach_word_cube.m4a,4,11672,yes
+3,teach.word.cucumber,Cucumber,teacher,word,oopsy_vo_teach_word_cucumber.m4a,8,11680,yes
+3,teach.word.cup,Cup,teacher,word,oopsy_vo_teach_word_cup.m4a,3,11683,yes
+3,teach.word.cupcake,Cupcake,teacher,word,oopsy_vo_teach_word_cupcake.m4a,7,11690,yes
+3,teach.word.cylinder,Cylinder,teacher,word,oopsy_vo_teach_word_cylinder.m4a,8,11698,yes
+3,teach.word.cymbals,Cymbals,teacher,word,oopsy_vo_teach_word_cymbals.m4a,7,11705,yes
+3,teach.word.dad,Dad,teacher,word,oopsy_vo_teach_word_dad.m4a,3,11708,yes
+3,teach.word.daisy,Daisy,teacher,word,oopsy_vo_teach_word_daisy.m4a,5,11713,yes
+3,teach.word.deer,Deer,teacher,word,oopsy_vo_teach_word_deer.m4a,4,11717,yes
+3,teach.word.diamond,Diamond,teacher,word,oopsy_vo_teach_word_diamond.m4a,7,11724,yes
+3,teach.word.digger,Digger,teacher,word,oopsy_vo_teach_word_digger.m4a,6,11730,yes
+3,teach.word.dingo,Dingo,teacher,word,oopsy_vo_teach_word_dingo.m4a,5,11735,yes
+3,teach.word.dinosaur,Dinosaur,teacher,word,oopsy_vo_teach_word_dinosaur.m4a,8,11743,yes
+3,teach.word.doctor,Doctor,teacher,word,oopsy_vo_teach_word_doctor.m4a,6,11749,yes
+3,teach.word.dog,Dog,teacher,word,oopsy_vo_teach_word_dog.m4a,3,11752,yes
+3,teach.word.doll,Doll,teacher,word,oopsy_vo_teach_word_doll.m4a,4,11756,yes
+3,teach.word.dolphin,Dolphin,teacher,word,oopsy_vo_teach_word_dolphin.m4a,7,11763,yes
+3,teach.word.donkey,Donkey,teacher,word,oopsy_vo_teach_word_donkey.m4a,6,11769,yes
+3,teach.word.donut,Donut,teacher,word,oopsy_vo_teach_word_donut.m4a,5,11774,yes
+3,teach.word.door,Door,teacher,word,oopsy_vo_teach_word_door.m4a,4,11778,yes
+3,teach.word.dot,Dot,teacher,word,oopsy_vo_teach_word_dot.m4a,3,11781,yes
+3,teach.word.dragonfly,Dragonfly,teacher,word,oopsy_vo_teach_word_dragonfly.m4a,9,11790,yes
+3,teach.word.dress,Dress,teacher,word,oopsy_vo_teach_word_dress.m4a,5,11795,yes
+3,teach.word.drum,Drum,teacher,word,oopsy_vo_teach_word_drum.m4a,4,11799,yes
+3,teach.word.duck,Duck,teacher,word,oopsy_vo_teach_word_duck.m4a,4,11803,yes
+3,teach.word.eagle,Eagle,teacher,word,oopsy_vo_teach_word_eagle.m4a,5,11808,yes
+3,teach.word.ears,Ears,teacher,word,oopsy_vo_teach_word_ears.m4a,4,11812,yes
+3,teach.word.echidna,Echidna,teacher,word,oopsy_vo_teach_word_echidna.m4a,7,11819,yes
+3,teach.word.egg,Egg,teacher,word,oopsy_vo_teach_word_egg.m4a,3,11822,yes
+3,teach.word.eggplant,Eggplant,teacher,word,oopsy_vo_teach_word_eggplant.m4a,8,11830,yes
+3,teach.word.elephant,Elephant,teacher,word,oopsy_vo_teach_word_elephant.m4a,8,11838,yes
+3,teach.word.emu,Emu,teacher,word,oopsy_vo_teach_word_emu.m4a,3,11841,yes
+3,teach.word.eyes,Eyes,teacher,word,oopsy_vo_teach_word_eyes.m4a,4,11845,yes
+3,teach.word.fairy_bread,Fairy bread,teacher,word,oopsy_vo_teach_word_fairy_bread.m4a,11,11856,yes
+3,teach.word.fan,Fan,teacher,word,oopsy_vo_teach_word_fan.m4a,3,11859,yes
+3,teach.word.farm,Farm,teacher,word,oopsy_vo_teach_word_farm.m4a,4,11863,yes
+3,teach.word.farmer,Farmer,teacher,word,oopsy_vo_teach_word_farmer.m4a,6,11869,yes
+3,teach.word.fence,Fence,teacher,word,oopsy_vo_teach_word_fence.m4a,5,11874,yes
+3,teach.word.ferry,Ferry,teacher,word,oopsy_vo_teach_word_ferry.m4a,5,11879,yes
+3,teach.word.fingers,Fingers,teacher,word,oopsy_vo_teach_word_fingers.m4a,7,11886,yes
+3,teach.word.fire_engine,Fire engine,teacher,word,oopsy_vo_teach_word_fire_engine.m4a,11,11897,yes
+3,teach.word.firefighter,Firefighter,teacher,word,oopsy_vo_teach_word_firefighter.m4a,11,11908,yes
+3,teach.word.fish,Fish,teacher,word,oopsy_vo_teach_word_fish.m4a,4,11912,yes
+3,teach.word.fish_tank,Fish tank,teacher,word,oopsy_vo_teach_word_fish_tank.m4a,9,11921,yes
+3,teach.word.flamingo,Flamingo,teacher,word,oopsy_vo_teach_word_flamingo.m4a,8,11929,yes
+3,teach.word.flour,Flour,teacher,word,oopsy_vo_teach_word_flour.m4a,5,11934,yes
+3,teach.word.flower,Flower,teacher,word,oopsy_vo_teach_word_flower.m4a,6,11940,yes
+3,teach.word.flowerpot,Flowerpot,teacher,word,oopsy_vo_teach_word_flowerpot.m4a,9,11949,yes
+3,teach.word.flute,Flute,teacher,word,oopsy_vo_teach_word_flute.m4a,5,11954,yes
+3,teach.word.fog,Fog,teacher,word,oopsy_vo_teach_word_fog.m4a,3,11957,yes
+3,teach.word.food_bowl,Food bowl,teacher,word,oopsy_vo_teach_word_food_bowl.m4a,9,11966,yes
+3,teach.word.foot,Foot,teacher,word,oopsy_vo_teach_word_foot.m4a,4,11970,yes
+3,teach.word.forest,Forest,teacher,word,oopsy_vo_teach_word_forest.m4a,6,11976,yes
+3,teach.word.fork,Fork,teacher,word,oopsy_vo_teach_word_fork.m4a,4,11980,yes
+3,teach.word.fox,Fox,teacher,word,oopsy_vo_teach_word_fox.m4a,3,11983,yes
+3,teach.word.fridge,Fridge,teacher,word,oopsy_vo_teach_word_fridge.m4a,6,11989,yes
+3,teach.word.friend,Friend,teacher,word,oopsy_vo_teach_word_friend.m4a,6,11995,yes
+3,teach.word.frog,Frog,teacher,word,oopsy_vo_teach_word_frog.m4a,4,11999,yes
+3,teach.word.frost,Frost,teacher,word,oopsy_vo_teach_word_frost.m4a,5,12004,yes
+3,teach.word.galah,Galah,teacher,word,oopsy_vo_teach_word_galah.m4a,5,12009,yes
+3,teach.word.garden_gnome,Garden gnome,teacher,word,oopsy_vo_teach_word_garden_gnome.m4a,12,12021,yes
+3,teach.word.garlic,Garlic,teacher,word,oopsy_vo_teach_word_garlic.m4a,6,12027,yes
+3,teach.word.gate,Gate,teacher,word,oopsy_vo_teach_word_gate.m4a,4,12031,yes
+3,teach.word.giraffe,Giraffe,teacher,word,oopsy_vo_teach_word_giraffe.m4a,7,12038,yes
+3,teach.word.gloves,Gloves,teacher,word,oopsy_vo_teach_word_gloves.m4a,6,12044,yes
+3,teach.word.glue,Glue,teacher,word,oopsy_vo_teach_word_glue.m4a,4,12048,yes
+3,teach.word.goanna,Goanna,teacher,word,oopsy_vo_teach_word_goanna.m4a,6,12054,yes
+3,teach.word.goat,Goat,teacher,word,oopsy_vo_teach_word_goat.m4a,4,12058,yes
+3,teach.word.goldfish,Goldfish,teacher,word,oopsy_vo_teach_word_goldfish.m4a,8,12066,yes
+3,teach.word.goose,Goose,teacher,word,oopsy_vo_teach_word_goose.m4a,5,12071,yes
+3,teach.word.gorilla,Gorilla,teacher,word,oopsy_vo_teach_word_gorilla.m4a,7,12078,yes
+3,teach.word.grandma,Grandma,teacher,word,oopsy_vo_teach_word_grandma.m4a,7,12085,yes
+3,teach.word.grandpa,Grandpa,teacher,word,oopsy_vo_teach_word_grandpa.m4a,7,12092,yes
+3,teach.word.grapes,Grapes,teacher,word,oopsy_vo_teach_word_grapes.m4a,6,12098,yes
+3,teach.word.grass,Grass,teacher,word,oopsy_vo_teach_word_grass.m4a,5,12103,yes
+3,teach.word.grasshopper,Grasshopper,teacher,word,oopsy_vo_teach_word_grasshopper.m4a,11,12114,yes
+3,teach.word.guinea_pig,Guinea pig,teacher,word,oopsy_vo_teach_word_guinea_pig.m4a,10,12124,yes
+3,teach.word.guitar,Guitar,teacher,word,oopsy_vo_teach_word_guitar.m4a,6,12130,yes
+3,teach.word.gum_tree,Gum tree,teacher,word,oopsy_vo_teach_word_gum_tree.m4a,8,12138,yes
+3,teach.word.gumboots,Gumboots,teacher,word,oopsy_vo_teach_word_gumboots.m4a,8,12146,yes
+3,teach.word.hail,Hail,teacher,word,oopsy_vo_teach_word_hail.m4a,4,12150,yes
+3,teach.word.hair,Hair,teacher,word,oopsy_vo_teach_word_hair.m4a,4,12154,yes
+3,teach.word.hairbrush,Hairbrush,teacher,word,oopsy_vo_teach_word_hairbrush.m4a,9,12163,yes
+3,teach.word.hammer,Hammer,teacher,word,oopsy_vo_teach_word_hammer.m4a,6,12169,yes
+3,teach.word.hamster,Hamster,teacher,word,oopsy_vo_teach_word_hamster.m4a,7,12176,yes
+3,teach.word.hand,Hand,teacher,word,oopsy_vo_teach_word_hand.m4a,4,12180,yes
+3,teach.word.hard_hat,Hard hat,teacher,word,oopsy_vo_teach_word_hard_hat.m4a,8,12188,yes
+3,teach.word.harmonica,Harmonica,teacher,word,oopsy_vo_teach_word_harmonica.m4a,9,12197,yes
+3,teach.word.harp,Harp,teacher,word,oopsy_vo_teach_word_harp.m4a,4,12201,yes
+3,teach.word.hat,Hat,teacher,word,oopsy_vo_teach_word_hat.m4a,3,12204,yes
+3,teach.word.hay,Hay,teacher,word,oopsy_vo_teach_word_hay.m4a,3,12207,yes
+3,teach.word.head,Head,teacher,word,oopsy_vo_teach_word_head.m4a,4,12211,yes
+3,teach.word.heart,Heart,teacher,word,oopsy_vo_teach_word_heart.m4a,5,12216,yes
+3,teach.word.heartmould,Heartmould,teacher,word,oopsy_vo_teach_word_heartmould.m4a,10,12226,yes
+3,teach.word.heater,Heater,teacher,word,oopsy_vo_teach_word_heater.m4a,6,12232,yes
+3,teach.word.hedgehog,Hedgehog,teacher,word,oopsy_vo_teach_word_hedgehog.m4a,8,12240,yes
+3,teach.word.helicopter,Helicopter,teacher,word,oopsy_vo_teach_word_helicopter.m4a,10,12250,yes
+3,teach.word.hen,Hen,teacher,word,oopsy_vo_teach_word_hen.m4a,3,12253,yes
+3,teach.word.hexagon,Hexagon,teacher,word,oopsy_vo_teach_word_hexagon.m4a,7,12260,yes
+3,teach.word.hill,Hill,teacher,word,oopsy_vo_teach_word_hill.m4a,4,12264,yes
+3,teach.word.hippo,Hippo,teacher,word,oopsy_vo_teach_word_hippo.m4a,5,12269,yes
+3,teach.word.honey,Honey,teacher,word,oopsy_vo_teach_word_honey.m4a,5,12274,yes
+3,teach.word.horse,Horse,teacher,word,oopsy_vo_teach_word_horse.m4a,5,12279,yes
+3,teach.word.hose,Hose,teacher,word,oopsy_vo_teach_word_hose.m4a,4,12283,yes
+3,teach.word.hospital,Hospital,teacher,word,oopsy_vo_teach_word_hospital.m4a,8,12291,yes
+3,teach.word.house,House,teacher,word,oopsy_vo_teach_word_house.m4a,5,12296,yes
+3,teach.word.hutch,Hutch,teacher,word,oopsy_vo_teach_word_hutch.m4a,5,12301,yes
+3,teach.word.ice_cream,Ice cream,teacher,word,oopsy_vo_teach_word_ice_cream.m4a,9,12310,yes
+3,teach.word.icing,Icing,teacher,word,oopsy_vo_teach_word_icing.m4a,5,12315,yes
+3,teach.word.iguana,Iguana,teacher,word,oopsy_vo_teach_word_iguana.m4a,6,12321,yes
+3,teach.word.insect,Insect,teacher,word,oopsy_vo_teach_word_insect.m4a,6,12327,yes
+3,teach.word.jacket,Jacket,teacher,word,oopsy_vo_teach_word_jacket.m4a,6,12333,yes
+3,teach.word.jeep,Jeep,teacher,word,oopsy_vo_teach_word_jeep.m4a,4,12337,yes
+3,teach.word.jelly,Jelly,teacher,word,oopsy_vo_teach_word_jelly.m4a,5,12342,yes
+3,teach.word.jellyfish,Jellyfish,teacher,word,oopsy_vo_teach_word_jellyfish.m4a,9,12351,yes
+3,teach.word.jug,Jug,teacher,word,oopsy_vo_teach_word_jug.m4a,3,12354,yes
+3,teach.word.juice,Juice,teacher,word,oopsy_vo_teach_word_juice.m4a,5,12359,yes
+3,teach.word.jumper,Jumper,teacher,word,oopsy_vo_teach_word_jumper.m4a,6,12365,yes
+3,teach.word.kangaroo,Kangaroo,teacher,word,oopsy_vo_teach_word_kangaroo.m4a,8,12373,yes
+3,teach.word.kennel,Kennel,teacher,word,oopsy_vo_teach_word_kennel.m4a,6,12379,yes
+3,teach.word.kettle,Kettle,teacher,word,oopsy_vo_teach_word_kettle.m4a,6,12385,yes
+3,teach.word.key,Key,teacher,word,oopsy_vo_teach_word_key.m4a,3,12388,yes
+3,teach.word.kindy,Kindy,teacher,word,oopsy_vo_teach_word_kindy.m4a,5,12393,yes
+3,teach.word.kite,Kite,teacher,word,oopsy_vo_teach_word_kite.m4a,4,12397,yes
+3,teach.word.kitten,Kitten,teacher,word,oopsy_vo_teach_word_kitten.m4a,6,12403,yes
+3,teach.word.kiwi_fruit,Kiwi fruit,teacher,word,oopsy_vo_teach_word_kiwi_fruit.m4a,10,12413,yes
+3,teach.word.knee,Knee,teacher,word,oopsy_vo_teach_word_knee.m4a,4,12417,yes
+3,teach.word.koala,Koala,teacher,word,oopsy_vo_teach_word_koala.m4a,5,12422,yes
+3,teach.word.kookaburra,Kookaburra,teacher,word,oopsy_vo_teach_word_kookaburra.m4a,10,12432,yes
+3,teach.word.ladder,Ladder,teacher,word,oopsy_vo_teach_word_ladder.m4a,6,12438,yes
+3,teach.word.ladybird,Ladybird,teacher,word,oopsy_vo_teach_word_ladybird.m4a,8,12446,yes
+3,teach.word.lake,Lake,teacher,word,oopsy_vo_teach_word_lake.m4a,4,12450,yes
+3,teach.word.lamb,Lamb,teacher,word,oopsy_vo_teach_word_lamb.m4a,4,12454,yes
+3,teach.word.lamington,Lamington,teacher,word,oopsy_vo_teach_word_lamington.m4a,9,12463,yes
+3,teach.word.lamp,Lamp,teacher,word,oopsy_vo_teach_word_lamp.m4a,4,12467,yes
+3,teach.word.lantern,Lantern,teacher,word,oopsy_vo_teach_word_lantern.m4a,7,12474,yes
+3,teach.word.lawnmower,Lawnmower,teacher,word,oopsy_vo_teach_word_lawnmower.m4a,9,12483,yes
+3,teach.word.lead,Lead,teacher,word,oopsy_vo_teach_word_lead.m4a,4,12487,yes
+3,teach.word.leaf,Leaf,teacher,word,oopsy_vo_teach_word_leaf.m4a,4,12491,yes
+3,teach.word.leg,Leg,teacher,word,oopsy_vo_teach_word_leg.m4a,3,12494,yes
+3,teach.word.lemon,Lemon,teacher,word,oopsy_vo_teach_word_lemon.m4a,5,12499,yes
+3,teach.word.leopard,Leopard,teacher,word,oopsy_vo_teach_word_leopard.m4a,7,12506,yes
+3,teach.word.letterbox,Letterbox,teacher,word,oopsy_vo_teach_word_letterbox.m4a,9,12515,yes
+3,teach.word.lettuce,Lettuce,teacher,word,oopsy_vo_teach_word_lettuce.m4a,7,12522,yes
+3,teach.word.library,Library,teacher,word,oopsy_vo_teach_word_library.m4a,7,12529,yes
+3,teach.word.lighthouse,Lighthouse,teacher,word,oopsy_vo_teach_word_lighthouse.m4a,10,12539,yes
+3,teach.word.lightning,Lightning,teacher,word,oopsy_vo_teach_word_lightning.m4a,9,12548,yes
+3,teach.word.lime,Lime,teacher,word,oopsy_vo_teach_word_lime.m4a,4,12552,yes
+3,teach.word.lion,Lion,teacher,word,oopsy_vo_teach_word_lion.m4a,4,12556,yes
+3,teach.word.lizard,Lizard,teacher,word,oopsy_vo_teach_word_lizard.m4a,6,12562,yes
+3,teach.word.lobster,Lobster,teacher,word,oopsy_vo_teach_word_lobster.m4a,7,12569,yes
+3,teach.word.log,Log,teacher,word,oopsy_vo_teach_word_log.m4a,3,12572,yes
+3,teach.word.lolly,Lolly,teacher,word,oopsy_vo_teach_word_lolly.m4a,5,12577,yes
+3,teach.word.lunchbox,Lunchbox,teacher,word,oopsy_vo_teach_word_lunchbox.m4a,8,12585,yes
+3,teach.word.lyrebird,Lyrebird,teacher,word,oopsy_vo_teach_word_lyrebird.m4a,8,12593,yes
+3,teach.word.magnet,Magnet,teacher,word,oopsy_vo_teach_word_magnet.m4a,6,12599,yes
+3,teach.word.magpie,Magpie,teacher,word,oopsy_vo_teach_word_magpie.m4a,6,12605,yes
+3,teach.word.mango,Mango,teacher,word,oopsy_vo_teach_word_mango.m4a,5,12610,yes
+3,teach.word.maracas,Maracas,teacher,word,oopsy_vo_teach_word_maracas.m4a,7,12617,yes
+3,teach.word.mask,Mask,teacher,word,oopsy_vo_teach_word_mask.m4a,4,12621,yes
+3,teach.word.microphone,Microphone,teacher,word,oopsy_vo_teach_word_microphone.m4a,10,12631,yes
+3,teach.word.milk,Milk,teacher,word,oopsy_vo_teach_word_milk.m4a,4,12635,yes
+3,teach.word.mirror,Mirror,teacher,word,oopsy_vo_teach_word_mirror.m4a,6,12641,yes
+3,teach.word.monkey,Monkey,teacher,word,oopsy_vo_teach_word_monkey.m4a,6,12647,yes
+3,teach.word.moon,Moon,teacher,word,oopsy_vo_teach_word_moon.m4a,4,12651,yes
+3,teach.word.motorbike,Motorbike,teacher,word,oopsy_vo_teach_word_motorbike.m4a,9,12660,yes
+3,teach.word.mountain,Mountain,teacher,word,oopsy_vo_teach_word_mountain.m4a,8,12668,yes
+3,teach.word.mouse,Mouse,teacher,word,oopsy_vo_teach_word_mouse.m4a,5,12673,yes
+3,teach.word.mouth,Mouth,teacher,word,oopsy_vo_teach_word_mouth.m4a,5,12678,yes
+3,teach.word.mud,Mud,teacher,word,oopsy_vo_teach_word_mud.m4a,3,12681,yes
+3,teach.word.mum,Mum,teacher,word,oopsy_vo_teach_word_mum.m4a,3,12684,yes
+3,teach.word.museum,Museum,teacher,word,oopsy_vo_teach_word_museum.m4a,6,12690,yes
+3,teach.word.mushroom,Mushroom,teacher,word,oopsy_vo_teach_word_mushroom.m4a,8,12698,yes
+3,teach.word.music_box,Music box,teacher,word,oopsy_vo_teach_word_music_box.m4a,9,12707,yes
+3,teach.word.nail,Nail,teacher,word,oopsy_vo_teach_word_nail.m4a,4,12711,yes
+3,teach.word.nappy,Nappy,teacher,word,oopsy_vo_teach_word_nappy.m4a,5,12716,yes
+3,teach.word.neck,Neck,teacher,word,oopsy_vo_teach_word_neck.m4a,4,12720,yes
+3,teach.word.nest,Nest,teacher,word,oopsy_vo_teach_word_nest.m4a,4,12724,yes
+3,teach.word.night_light,Night light,teacher,word,oopsy_vo_teach_word_night_light.m4a,11,12735,yes
+3,teach.word.nose,Nose,teacher,word,oopsy_vo_teach_word_nose.m4a,4,12739,yes
+3,teach.word.nurse,Nurse,teacher,word,oopsy_vo_teach_word_nurse.m4a,5,12744,yes
+3,teach.word.nuts,Nuts,teacher,word,oopsy_vo_teach_word_nuts.m4a,4,12748,yes
+3,teach.word.octopus,Octopus,teacher,word,oopsy_vo_teach_word_octopus.m4a,7,12755,yes
+3,teach.word.onion,Onion,teacher,word,oopsy_vo_teach_word_onion.m4a,5,12760,yes
+3,teach.word.orange,Orange,teacher,word,oopsy_vo_teach_word_orange.m4a,6,12766,yes
+3,teach.word.otter,Otter,teacher,word,oopsy_vo_teach_word_otter.m4a,5,12771,yes
+3,teach.word.oval,Oval,teacher,word,oopsy_vo_teach_word_oval.m4a,4,12775,yes
+3,teach.word.oven,Oven,teacher,word,oopsy_vo_teach_word_oven.m4a,4,12779,yes
+3,teach.word.owl,Owl,teacher,word,oopsy_vo_teach_word_owl.m4a,3,12782,yes
+3,teach.word.oyster,Oyster,teacher,word,oopsy_vo_teach_word_oyster.m4a,6,12788,yes
+3,teach.word.paint,Paint,teacher,word,oopsy_vo_teach_word_paint.m4a,5,12793,yes
+3,teach.word.paintbrush,Paintbrush,teacher,word,oopsy_vo_teach_word_paintbrush.m4a,10,12803,yes
+3,teach.word.pan,Pan,teacher,word,oopsy_vo_teach_word_pan.m4a,3,12806,yes
+3,teach.word.pancake,Pancake,teacher,word,oopsy_vo_teach_word_pancake.m4a,7,12813,yes
+3,teach.word.panda,Panda,teacher,word,oopsy_vo_teach_word_panda.m4a,5,12818,yes
+3,teach.word.park,Park,teacher,word,oopsy_vo_teach_word_park.m4a,4,12822,yes
+3,teach.word.parrot,Parrot,teacher,word,oopsy_vo_teach_word_parrot.m4a,6,12828,yes
+3,teach.word.party_hat,Party hat,teacher,word,oopsy_vo_teach_word_party_hat.m4a,9,12837,yes
+3,teach.word.passionfruit,Passionfruit,teacher,word,oopsy_vo_teach_word_passionfruit.m4a,12,12849,yes
+3,teach.word.pasta,Pasta,teacher,word,oopsy_vo_teach_word_pasta.m4a,5,12854,yes
+3,teach.word.paw,Paw,teacher,word,oopsy_vo_teach_word_paw.m4a,3,12857,yes
+3,teach.word.peach,Peach,teacher,word,oopsy_vo_teach_word_peach.m4a,5,12862,yes
+3,teach.word.peacock,Peacock,teacher,word,oopsy_vo_teach_word_peacock.m4a,7,12869,yes
+3,teach.word.pear,Pear,teacher,word,oopsy_vo_teach_word_pear.m4a,4,12873,yes
+3,teach.word.peas,Peas,teacher,word,oopsy_vo_teach_word_peas.m4a,4,12877,yes
+3,teach.word.pelican,Pelican,teacher,word,oopsy_vo_teach_word_pelican.m4a,7,12884,yes
+3,teach.word.penguin,Penguin,teacher,word,oopsy_vo_teach_word_penguin.m4a,7,12891,yes
+3,teach.word.pentagon,Pentagon,teacher,word,oopsy_vo_teach_word_pentagon.m4a,8,12899,yes
+3,teach.word.phone,Phone,teacher,word,oopsy_vo_teach_word_phone.m4a,5,12904,yes
+3,teach.word.piano,Piano,teacher,word,oopsy_vo_teach_word_piano.m4a,5,12909,yes
+3,teach.word.pie,Pie,teacher,word,oopsy_vo_teach_word_pie.m4a,3,12912,yes
+3,teach.word.pig,Pig,teacher,word,oopsy_vo_teach_word_pig.m4a,3,12915,yes
+3,teach.word.pillow,Pillow,teacher,word,oopsy_vo_teach_word_pillow.m4a,6,12921,yes
+3,teach.word.pilot,Pilot,teacher,word,oopsy_vo_teach_word_pilot.m4a,5,12926,yes
+3,teach.word.pineapple,Pineapple,teacher,word,oopsy_vo_teach_word_pineapple.m4a,9,12935,yes
+3,teach.word.pizza,Pizza,teacher,word,oopsy_vo_teach_word_pizza.m4a,5,12940,yes
+3,teach.word.planet,Planet,teacher,word,oopsy_vo_teach_word_planet.m4a,6,12946,yes
+3,teach.word.plank,Plank,teacher,word,oopsy_vo_teach_word_plank.m4a,5,12951,yes
+3,teach.word.plate,Plate,teacher,word,oopsy_vo_teach_word_plate.m4a,5,12956,yes
+3,teach.word.platypus,Platypus,teacher,word,oopsy_vo_teach_word_platypus.m4a,8,12964,yes
+3,teach.word.playdough,Playdough,teacher,word,oopsy_vo_teach_word_playdough.m4a,9,12973,yes
+3,teach.word.playground,Playground,teacher,word,oopsy_vo_teach_word_playground.m4a,10,12983,yes
+3,teach.word.plum,Plum,teacher,word,oopsy_vo_teach_word_plum.m4a,4,12987,yes
+3,teach.word.pony,Pony,teacher,word,oopsy_vo_teach_word_pony.m4a,4,12991,yes
+3,teach.word.pool,Pool,teacher,word,oopsy_vo_teach_word_pool.m4a,4,12995,yes
+3,teach.word.popcorn,Popcorn,teacher,word,oopsy_vo_teach_word_popcorn.m4a,7,13002,yes
+3,teach.word.possum,Possum,teacher,word,oopsy_vo_teach_word_possum.m4a,6,13008,yes
+3,teach.word.post_office,Post office,teacher,word,oopsy_vo_teach_word_post_office.m4a,11,13019,yes
+3,teach.word.pot,Pot,teacher,word,oopsy_vo_teach_word_pot.m4a,3,13022,yes
+3,teach.word.potato,Potato,teacher,word,oopsy_vo_teach_word_potato.m4a,6,13028,yes
+3,teach.word.potty,Potty,teacher,word,oopsy_vo_teach_word_potty.m4a,5,13033,yes
+3,teach.word.prawn,Prawn,teacher,word,oopsy_vo_teach_word_prawn.m4a,5,13038,yes
+3,teach.word.present,Present,teacher,word,oopsy_vo_teach_word_present.m4a,7,13045,yes
+3,teach.word.puddle,Puddle,teacher,word,oopsy_vo_teach_word_puddle.m4a,6,13051,yes
+3,teach.word.pumpkin,Pumpkin,teacher,word,oopsy_vo_teach_word_pumpkin.m4a,7,13058,yes
+3,teach.word.puppy,Puppy,teacher,word,oopsy_vo_teach_word_puppy.m4a,5,13063,yes
+3,teach.word.puzzle,Puzzle,teacher,word,oopsy_vo_teach_word_puzzle.m4a,6,13069,yes
+3,teach.word.pyjamas,Pyjamas,teacher,word,oopsy_vo_teach_word_pyjamas.m4a,7,13076,yes
+3,teach.word.pyramid,Pyramid,teacher,word,oopsy_vo_teach_word_pyramid.m4a,7,13083,yes
+3,teach.word.quail,Quail,teacher,word,oopsy_vo_teach_word_quail.m4a,5,13088,yes
+3,teach.word.queens_crown,Queens crown,teacher,word,oopsy_vo_teach_word_queens_crown.m4a,12,13100,yes
+3,teach.word.quokka,Quokka,teacher,word,oopsy_vo_teach_word_quokka.m4a,6,13106,yes
+3,teach.word.rabbit,Rabbit,teacher,word,oopsy_vo_teach_word_rabbit.m4a,6,13112,yes
+3,teach.word.radio,Radio,teacher,word,oopsy_vo_teach_word_radio.m4a,5,13117,yes
+3,teach.word.rain,Rain,teacher,word,oopsy_vo_teach_word_rain.m4a,4,13121,yes
+3,teach.word.rainbow,Rainbow,teacher,word,oopsy_vo_teach_word_rainbow.m4a,7,13128,yes
+3,teach.word.raincoat,Raincoat,teacher,word,oopsy_vo_teach_word_raincoat.m4a,8,13136,yes
+3,teach.word.rake,Rake,teacher,word,oopsy_vo_teach_word_rake.m4a,4,13140,yes
+3,teach.word.recorder,Recorder,teacher,word,oopsy_vo_teach_word_recorder.m4a,8,13148,yes
+3,teach.word.rectangle,Rectangle,teacher,word,oopsy_vo_teach_word_rectangle.m4a,9,13157,yes
+3,teach.word.rhino,Rhino,teacher,word,oopsy_vo_teach_word_rhino.m4a,5,13162,yes
+3,teach.word.ribbon,Ribbon,teacher,word,oopsy_vo_teach_word_ribbon.m4a,6,13168,yes
+3,teach.word.rice,Rice,teacher,word,oopsy_vo_teach_word_rice.m4a,4,13172,yes
+3,teach.word.rice_ball,Rice ball,teacher,word,oopsy_vo_teach_word_rice_ball.m4a,9,13181,yes
+3,teach.word.river,River,teacher,word,oopsy_vo_teach_word_river.m4a,5,13186,yes
+3,teach.word.robot,Robot,teacher,word,oopsy_vo_teach_word_robot.m4a,5,13191,yes
+3,teach.word.rock,Rock,teacher,word,oopsy_vo_teach_word_rock.m4a,4,13195,yes
+3,teach.word.rocket,Rocket,teacher,word,oopsy_vo_teach_word_rocket.m4a,6,13201,yes
+3,teach.word.rockmelon,Rockmelon,teacher,word,oopsy_vo_teach_word_rockmelon.m4a,9,13210,yes
+3,teach.word.roller,Roller,teacher,word,oopsy_vo_teach_word_roller.m4a,6,13216,yes
+3,teach.word.roof,Roof,teacher,word,oopsy_vo_teach_word_roof.m4a,4,13220,yes
+3,teach.word.rooster,Rooster,teacher,word,oopsy_vo_teach_word_rooster.m4a,7,13227,yes
+3,teach.word.rope,Rope,teacher,word,oopsy_vo_teach_word_rope.m4a,4,13231,yes
+3,teach.word.rose,Rose,teacher,word,oopsy_vo_teach_word_rose.m4a,4,13235,yes
+3,teach.word.rubber_duck,Rubber duck,teacher,word,oopsy_vo_teach_word_rubber_duck.m4a,11,13246,yes
+3,teach.word.rug,Rug,teacher,word,oopsy_vo_teach_word_rug.m4a,3,13249,yes
+3,teach.word.sand,Sand,teacher,word,oopsy_vo_teach_word_sand.m4a,4,13253,yes
+3,teach.word.sandals,Sandals,teacher,word,oopsy_vo_teach_word_sandals.m4a,7,13260,yes
+3,teach.word.sandwich,Sandwich,teacher,word,oopsy_vo_teach_word_sandwich.m4a,8,13268,yes
+3,teach.word.sausage,Sausage,teacher,word,oopsy_vo_teach_word_sausage.m4a,7,13275,yes
+3,teach.word.saw,Saw,teacher,word,oopsy_vo_teach_word_saw.m4a,3,13278,yes
+3,teach.word.saxophone,Saxophone,teacher,word,oopsy_vo_teach_word_saxophone.m4a,9,13287,yes
+3,teach.word.scarecrow,Scarecrow,teacher,word,oopsy_vo_teach_word_scarecrow.m4a,9,13296,yes
+3,teach.word.scarf,Scarf,teacher,word,oopsy_vo_teach_word_scarf.m4a,5,13301,yes
+3,teach.word.school,School,teacher,word,oopsy_vo_teach_word_school.m4a,6,13307,yes
+3,teach.word.scissors,Scissors,teacher,word,oopsy_vo_teach_word_scissors.m4a,8,13315,yes
+3,teach.word.scooter,Scooter,teacher,word,oopsy_vo_teach_word_scooter.m4a,7,13322,yes
+3,teach.word.screw,Screw,teacher,word,oopsy_vo_teach_word_screw.m4a,5,13327,yes
+3,teach.word.screwdriver,Screwdriver,teacher,word,oopsy_vo_teach_word_screwdriver.m4a,11,13338,yes
+3,teach.word.seahorse,Seahorse,teacher,word,oopsy_vo_teach_word_seahorse.m4a,8,13346,yes
+3,teach.word.seal,Seal,teacher,word,oopsy_vo_teach_word_seal.m4a,4,13350,yes
+3,teach.word.seed,Seed,teacher,word,oopsy_vo_teach_word_seed.m4a,4,13354,yes
+3,teach.word.shadow,Shadow,teacher,word,oopsy_vo_teach_word_shadow.m4a,6,13360,yes
+3,teach.word.shampoo,Shampoo,teacher,word,oopsy_vo_teach_word_shampoo.m4a,7,13367,yes
+3,teach.word.shark,Shark,teacher,word,oopsy_vo_teach_word_shark.m4a,5,13372,yes
+3,teach.word.shed,Shed,teacher,word,oopsy_vo_teach_word_shed.m4a,4,13376,yes
+3,teach.word.sheep,Sheep,teacher,word,oopsy_vo_teach_word_sheep.m4a,5,13381,yes
+3,teach.word.shell,Shell,teacher,word,oopsy_vo_teach_word_shell.m4a,5,13386,yes
+3,teach.word.shellmould,Shellmould,teacher,word,oopsy_vo_teach_word_shellmould.m4a,10,13396,yes
+3,teach.word.ship,Ship,teacher,word,oopsy_vo_teach_word_ship.m4a,4,13400,yes
+3,teach.word.shirt,Shirt,teacher,word,oopsy_vo_teach_word_shirt.m4a,5,13405,yes
+3,teach.word.shoes,Shoes,teacher,word,oopsy_vo_teach_word_shoes.m4a,5,13410,yes
+3,teach.word.shop,Shop,teacher,word,oopsy_vo_teach_word_shop.m4a,4,13414,yes
+3,teach.word.shorts,Shorts,teacher,word,oopsy_vo_teach_word_shorts.m4a,6,13420,yes
+3,teach.word.shoulders,Shoulders,teacher,word,oopsy_vo_teach_word_shoulders.m4a,9,13429,yes
+3,teach.word.shovel,Shovel,teacher,word,oopsy_vo_teach_word_shovel.m4a,6,13435,yes
+3,teach.word.sink,Sink,teacher,word,oopsy_vo_teach_word_sink.m4a,4,13439,yes
+3,teach.word.sister,Sister,teacher,word,oopsy_vo_teach_word_sister.m4a,6,13445,yes
+3,teach.word.skipping_rope,Skipping rope,teacher,word,oopsy_vo_teach_word_skipping_rope.m4a,13,13458,yes
+3,teach.word.skirt,Skirt,teacher,word,oopsy_vo_teach_word_skirt.m4a,5,13463,yes
+3,teach.word.sky,Sky,teacher,word,oopsy_vo_teach_word_sky.m4a,3,13466,yes
+3,teach.word.sloth,Sloth,teacher,word,oopsy_vo_teach_word_sloth.m4a,5,13471,yes
+3,teach.word.snail,Snail,teacher,word,oopsy_vo_teach_word_snail.m4a,5,13476,yes
+3,teach.word.snake,Snake,teacher,word,oopsy_vo_teach_word_snake.m4a,5,13481,yes
+3,teach.word.snow,Snow,teacher,word,oopsy_vo_teach_word_snow.m4a,4,13485,yes
+3,teach.word.snowman,Snowman,teacher,word,oopsy_vo_teach_word_snowman.m4a,7,13492,yes
+3,teach.word.soap,Soap,teacher,word,oopsy_vo_teach_word_soap.m4a,4,13496,yes
+3,teach.word.socks,Socks,teacher,word,oopsy_vo_teach_word_socks.m4a,5,13501,yes
+3,teach.word.soup,Soup,teacher,word,oopsy_vo_teach_word_soup.m4a,4,13505,yes
+3,teach.word.spade,Spade,teacher,word,oopsy_vo_teach_word_spade.m4a,5,13510,yes
+3,teach.word.spanner,Spanner,teacher,word,oopsy_vo_teach_word_spanner.m4a,7,13517,yes
+3,teach.word.sphere,Sphere,teacher,word,oopsy_vo_teach_word_sphere.m4a,6,13523,yes
+3,teach.word.spider,Spider,teacher,word,oopsy_vo_teach_word_spider.m4a,6,13529,yes
+3,teach.word.spinach,Spinach,teacher,word,oopsy_vo_teach_word_spinach.m4a,7,13536,yes
+3,teach.word.spiral,Spiral,teacher,word,oopsy_vo_teach_word_spiral.m4a,6,13542,yes
+3,teach.word.sponge,Sponge,teacher,word,oopsy_vo_teach_word_sponge.m4a,6,13548,yes
+3,teach.word.spoon,Spoon,teacher,word,oopsy_vo_teach_word_spoon.m4a,5,13553,yes
+3,teach.word.sprinkles,Sprinkles,teacher,word,oopsy_vo_teach_word_sprinkles.m4a,9,13562,yes
+3,teach.word.square,Square,teacher,word,oopsy_vo_teach_word_square.m4a,6,13568,yes
+3,teach.word.squid,Squid,teacher,word,oopsy_vo_teach_word_squid.m4a,5,13573,yes
+3,teach.word.squirrel,Squirrel,teacher,word,oopsy_vo_teach_word_squirrel.m4a,8,13581,yes
+3,teach.word.stairs,Stairs,teacher,word,oopsy_vo_teach_word_stairs.m4a,6,13587,yes
+3,teach.word.star,Star,teacher,word,oopsy_vo_teach_word_star.m4a,4,13591,yes
+3,teach.word.starfish,Starfish,teacher,word,oopsy_vo_teach_word_starfish.m4a,8,13599,yes
+3,teach.word.starmould,Starmould,teacher,word,oopsy_vo_teach_word_starmould.m4a,9,13608,yes
+3,teach.word.stick,Stick,teacher,word,oopsy_vo_teach_word_stick.m4a,5,13613,yes
+3,teach.word.stingray,Stingray,teacher,word,oopsy_vo_teach_word_stingray.m4a,8,13621,yes
+3,teach.word.storm,Storm,teacher,word,oopsy_vo_teach_word_storm.m4a,5,13626,yes
+3,teach.word.strawberry,Strawberry,teacher,word,oopsy_vo_teach_word_strawberry.m4a,10,13636,yes
+3,teach.word.streamer,Streamer,teacher,word,oopsy_vo_teach_word_streamer.m4a,8,13644,yes
+3,teach.word.sugar,Sugar,teacher,word,oopsy_vo_teach_word_sugar.m4a,5,13649,yes
+3,teach.word.sun,Sun,teacher,word,oopsy_vo_teach_word_sun.m4a,3,13652,yes
+3,teach.word.sunflower,Sunflower,teacher,word,oopsy_vo_teach_word_sunflower.m4a,9,13661,yes
+3,teach.word.sunrise,Sunrise,teacher,word,oopsy_vo_teach_word_sunrise.m4a,7,13668,yes
+3,teach.word.sunset,Sunset,teacher,word,oopsy_vo_teach_word_sunset.m4a,6,13674,yes
+3,teach.word.supermarket,Supermarket,teacher,word,oopsy_vo_teach_word_supermarket.m4a,11,13685,yes
+3,teach.word.swan,Swan,teacher,word,oopsy_vo_teach_word_swan.m4a,4,13689,yes
+3,teach.word.sweet_potato,Sweet potato,teacher,word,oopsy_vo_teach_word_sweet_potato.m4a,12,13701,yes
+3,teach.word.swing,Swing,teacher,word,oopsy_vo_teach_word_swing.m4a,5,13706,yes
+3,teach.word.table,Table,teacher,word,oopsy_vo_teach_word_table.m4a,5,13711,yes
+3,teach.word.tail,Tail,teacher,word,oopsy_vo_teach_word_tail.m4a,4,13715,yes
+3,teach.word.tambourine,Tambourine,teacher,word,oopsy_vo_teach_word_tambourine.m4a,10,13725,yes
+3,teach.word.tap,Tap,teacher,word,oopsy_vo_teach_word_tap.m4a,3,13728,yes
+3,teach.word.tape_measure,Tape measure,teacher,word,oopsy_vo_teach_word_tape_measure.m4a,12,13740,yes
+3,teach.word.tea_towel,Tea towel,teacher,word,oopsy_vo_teach_word_tea_towel.m4a,9,13749,yes
+3,teach.word.teacher,Teacher,teacher,word,oopsy_vo_teach_word_teacher.m4a,7,13756,yes
+3,teach.word.teddy,Teddy,teacher,word,oopsy_vo_teach_word_teddy.m4a,5,13761,yes
+3,teach.word.teeth,Teeth,teacher,word,oopsy_vo_teach_word_teeth.m4a,5,13766,yes
+3,teach.word.television,Television,teacher,word,oopsy_vo_teach_word_television.m4a,10,13776,yes
+3,teach.word.thongs,Thongs,teacher,word,oopsy_vo_teach_word_thongs.m4a,6,13782,yes
+3,teach.word.tiger,Tiger,teacher,word,oopsy_vo_teach_word_tiger.m4a,5,13787,yes
+3,teach.word.toaster,Toaster,teacher,word,oopsy_vo_teach_word_toaster.m4a,7,13794,yes
+3,teach.word.toes,Toes,teacher,word,oopsy_vo_teach_word_toes.m4a,4,13798,yes
+3,teach.word.toilet,Toilet,teacher,word,oopsy_vo_teach_word_toilet.m4a,6,13804,yes
+3,teach.word.tomato,Tomato,teacher,word,oopsy_vo_teach_word_tomato.m4a,6,13810,yes
+3,teach.word.tongs,Tongs,teacher,word,oopsy_vo_teach_word_tongs.m4a,5,13815,yes
+3,teach.word.tongue,Tongue,teacher,word,oopsy_vo_teach_word_tongue.m4a,6,13821,yes
+3,teach.word.toolbox,Toolbox,teacher,word,oopsy_vo_teach_word_toolbox.m4a,7,13828,yes
+3,teach.word.toothbrush,Toothbrush,teacher,word,oopsy_vo_teach_word_toothbrush.m4a,10,13838,yes
+3,teach.word.toothpaste,Toothpaste,teacher,word,oopsy_vo_teach_word_toothpaste.m4a,10,13848,yes
+3,teach.word.torch,Torch,teacher,word,oopsy_vo_teach_word_torch.m4a,5,13853,yes
+3,teach.word.tortoise,Tortoise,teacher,word,oopsy_vo_teach_word_tortoise.m4a,8,13861,yes
+3,teach.word.tow_truck,Tow truck,teacher,word,oopsy_vo_teach_word_tow_truck.m4a,9,13870,yes
+3,teach.word.towel,Towel,teacher,word,oopsy_vo_teach_word_towel.m4a,5,13875,yes
+3,teach.word.toy_car,Toy car,teacher,word,oopsy_vo_teach_word_toy_car.m4a,7,13882,yes
+3,teach.word.tractor,Tractor,teacher,word,oopsy_vo_teach_word_tractor.m4a,7,13889,yes
+3,teach.word.train,Train,teacher,word,oopsy_vo_teach_word_train.m4a,5,13894,yes
+3,teach.word.train_set,Train set,teacher,word,oopsy_vo_teach_word_train_set.m4a,9,13903,yes
+3,teach.word.train_station,Train station,teacher,word,oopsy_vo_teach_word_train_station.m4a,13,13916,yes
+3,teach.word.tram,Tram,teacher,word,oopsy_vo_teach_word_tram.m4a,4,13920,yes
+3,teach.word.tree,Tree,teacher,word,oopsy_vo_teach_word_tree.m4a,4,13924,yes
+3,teach.word.trex,T. rex,teacher,word,oopsy_vo_teach_word_trex.m4a,6,13930,yes
+3,teach.word.triangle,Triangle,teacher,word,oopsy_vo_teach_word_triangle.m4a,8,13938,yes
+3,teach.word.truck,Truck,teacher,word,oopsy_vo_teach_word_truck.m4a,5,13943,yes
+3,teach.word.trumpet,Trumpet,teacher,word,oopsy_vo_teach_word_trumpet.m4a,7,13950,yes
+3,teach.word.tummy,Tummy,teacher,word,oopsy_vo_teach_word_tummy.m4a,5,13955,yes
+3,teach.word.turkey,Turkey,teacher,word,oopsy_vo_teach_word_turkey.m4a,6,13961,yes
+3,teach.word.turtle,Turtle,teacher,word,oopsy_vo_teach_word_turtle.m4a,6,13967,yes
+3,teach.word.ufo,Ufo,teacher,word,oopsy_vo_teach_word_ufo.m4a,3,13970,yes
+3,teach.word.ukulele,Ukulele,teacher,word,oopsy_vo_teach_word_ukulele.m4a,7,13977,yes
+3,teach.word.umbrella,Umbrella,teacher,word,oopsy_vo_teach_word_umbrella.m4a,8,13985,yes
+3,teach.word.uncle,Uncle,teacher,word,oopsy_vo_teach_word_uncle.m4a,5,13990,yes
+3,teach.word.unicorn,Unicorn,teacher,word,oopsy_vo_teach_word_unicorn.m4a,7,13997,yes
+3,teach.word.ute,Ute,teacher,word,oopsy_vo_teach_word_ute.m4a,3,14000,yes
+3,teach.word.vacuum,Vacuum,teacher,word,oopsy_vo_teach_word_vacuum.m4a,6,14006,yes
+3,teach.word.van,Van,teacher,word,oopsy_vo_teach_word_van.m4a,3,14009,yes
+3,teach.word.vanilla,Vanilla,teacher,word,oopsy_vo_teach_word_vanilla.m4a,7,14016,yes
+3,teach.word.vegetable_patch,Vegetable patch,teacher,word,oopsy_vo_teach_word_vegetable_patch.m4a,15,14031,yes
+3,teach.word.vet,Vet,teacher,word,oopsy_vo_teach_word_vet.m4a,3,14034,yes
+3,teach.word.violin,Violin,teacher,word,oopsy_vo_teach_word_violin.m4a,6,14040,yes
+3,teach.word.volcano,Volcano,teacher,word,oopsy_vo_teach_word_volcano.m4a,7,14047,yes
+3,teach.word.wafer,Wafer,teacher,word,oopsy_vo_teach_word_wafer.m4a,5,14052,yes
+3,teach.word.wallaby,Wallaby,teacher,word,oopsy_vo_teach_word_wallaby.m4a,7,14059,yes
+3,teach.word.wand,Wand,teacher,word,oopsy_vo_teach_word_wand.m4a,4,14063,yes
+3,teach.word.watering_can,Watering can,teacher,word,oopsy_vo_teach_word_watering_can.m4a,12,14075,yes
+3,teach.word.watermelon,Watermelon,teacher,word,oopsy_vo_teach_word_watermelon.m4a,10,14085,yes
+3,teach.word.wattle,Wattle,teacher,word,oopsy_vo_teach_word_wattle.m4a,6,14091,yes
+3,teach.word.wave,Wave,teacher,word,oopsy_vo_teach_word_wave.m4a,4,14095,yes
+3,teach.word.whale,Whale,teacher,word,oopsy_vo_teach_word_whale.m4a,5,14100,yes
+3,teach.word.wheel,Wheel,teacher,word,oopsy_vo_teach_word_wheel.m4a,5,14105,yes
+3,teach.word.wheelbarrow,Wheelbarrow,teacher,word,oopsy_vo_teach_word_wheelbarrow.m4a,11,14116,yes
+3,teach.word.whisk,Whisk,teacher,word,oopsy_vo_teach_word_whisk.m4a,5,14121,yes
+3,teach.word.whiskers,Whiskers,teacher,word,oopsy_vo_teach_word_whiskers.m4a,8,14129,yes
+3,teach.word.whistle,Whistle,teacher,word,oopsy_vo_teach_word_whistle.m4a,7,14136,yes
+3,teach.word.wind,Wind,teacher,word,oopsy_vo_teach_word_wind.m4a,4,14140,yes
+3,teach.word.window,Window,teacher,word,oopsy_vo_teach_word_window.m4a,6,14146,yes
+3,teach.word.wolf,Wolf,teacher,word,oopsy_vo_teach_word_wolf.m4a,4,14150,yes
+3,teach.word.wombat,Wombat,teacher,word,oopsy_vo_teach_word_wombat.m4a,6,14156,yes
+3,teach.word.worm,Worm,teacher,word,oopsy_vo_teach_word_worm.m4a,4,14160,yes
+3,teach.word.xylophone,Xylophone,teacher,word,oopsy_vo_teach_word_xylophone.m4a,9,14169,yes
+3,teach.word.yacht,Yacht,teacher,word,oopsy_vo_teach_word_yacht.m4a,5,14174,yes
+3,teach.word.yak,Yak,teacher,word,oopsy_vo_teach_word_yak.m4a,3,14177,yes
+3,teach.word.yoghurt,Yoghurt,teacher,word,oopsy_vo_teach_word_yoghurt.m4a,7,14184,yes
+3,teach.word.yoyo,Yo-yo,teacher,word,oopsy_vo_teach_word_yoyo.m4a,5,14189,yes
+3,teach.word.zebra,Zebra,teacher,word,oopsy_vo_teach_word_zebra.m4a,5,14194,yes
+3,teach.word.zigzag,Zigzag,teacher,word,oopsy_vo_teach_word_zigzag.m4a,6,14200,yes
+3,teach.word.zoo,Zoo,teacher,word,oopsy_vo_teach_word_zoo.m4a,3,14203,yes
+3,teach.word.zucchini,Zucchini,teacher,word,oopsy_vo_teach_word_zucchini.m4a,8,14211,yes
+4,teach.fact.aeroplane,An aeroplane has wings that help it fly through the air.,teacher,word fact,oopsy_vo_teach_fact_aeroplane.m4a,56,14267,yes
+4,teach.fact.airport,An airport is where aeroplanes take off and land.,teacher,word fact,oopsy_vo_teach_fact_airport.m4a,49,14316,yes
+4,teach.fact.ambulance,An ambulance carries people who need medical help.,teacher,word fact,oopsy_vo_teach_fact_ambulance.m4a,50,14366,yes
+4,teach.fact.ant,An ant is a small insect that often lives with many other ants.,teacher,word fact,oopsy_vo_teach_fact_ant.m4a,63,14429,yes
+4,teach.fact.apple,An apple is a round crunchy fruit with seeds inside.,teacher,word fact,oopsy_vo_teach_fact_apple.m4a,52,14481,yes
+4,teach.fact.apricot,An apricot is a small orange fruit with a stone inside.,teacher,word fact,oopsy_vo_teach_fact_apricot.m4a,55,14536,yes
+4,teach.fact.apron,An apron helps protect clothes while cooking or making things.,teacher,word fact,oopsy_vo_teach_fact_apron.m4a,62,14598,yes
+4,teach.fact.arm,"Your arms help you reach, lift and hug.",teacher,word fact,oopsy_vo_teach_fact_arm.m4a,39,14637,yes
+4,teach.fact.arrow,An arrow points in a direction.,teacher,word fact,oopsy_vo_teach_fact_arrow.m4a,31,14668,yes
+4,teach.fact.aunty,An aunty is someone you may call part of your family.,teacher,word fact,oopsy_vo_teach_fact_aunty.m4a,53,14721,yes
+4,teach.fact.avocado,An avocado has soft flesh and a large seed inside.,teacher,word fact,oopsy_vo_teach_fact_avocado.m4a,50,14771,yes
+4,teach.fact.baby,A baby is a very young child.,teacher,word fact,oopsy_vo_teach_fact_baby.m4a,29,14800,yes
+4,teach.fact.back,Your back is the part of your body behind your tummy and chest.,teacher,word fact,oopsy_vo_teach_fact_back.m4a,63,14863,yes
+4,teach.fact.backpack,A backpack is a bag you can carry on your back.,teacher,word fact,oopsy_vo_teach_fact_backpack.m4a,47,14910,yes
+4,teach.fact.bakery,A bakery makes and sells bread and other baked foods.,teacher,word fact,oopsy_vo_teach_fact_bakery.m4a,53,14963,yes
+4,teach.fact.ball,A ball is a round object that can roll.,teacher,word fact,oopsy_vo_teach_fact_ball.m4a,39,15002,yes
+4,teach.fact.balloon,A balloon is a stretchy object that can be filled with air.,teacher,word fact,oopsy_vo_teach_fact_balloon.m4a,59,15061,yes
+4,teach.fact.banana,A banana is a curved fruit with a peel.,teacher,word fact,oopsy_vo_teach_fact_banana.m4a,39,15100,yes
+4,teach.fact.barn,A barn is a building on a farm.,teacher,word fact,oopsy_vo_teach_fact_barn.m4a,31,15131,yes
+4,teach.fact.bat,A bat is a mammal that can fly.,teacher,word fact,oopsy_vo_teach_fact_bat.m4a,31,15162,yes
+4,teach.fact.bath,A bath is a tub where you can wash with a grown-up helping.,teacher,word fact,oopsy_vo_teach_fact_bath.m4a,59,15221,yes
+4,teach.fact.bathers,Bathers are clothes for swimming.,teacher,word fact,oopsy_vo_teach_fact_bathers.m4a,33,15254,yes
+4,teach.fact.beach,"A beach is a place beside water, often with sand.",teacher,word fact,oopsy_vo_teach_fact_beach.m4a,49,15303,yes
+4,teach.fact.beanie,A beanie is a soft hat that helps keep your head warm.,teacher,word fact,oopsy_vo_teach_fact_beanie.m4a,54,15357,yes
+4,teach.fact.bear,A bear is a large furry animal with strong paws.,teacher,word fact,oopsy_vo_teach_fact_bear.m4a,48,15405,yes
+4,teach.fact.bed,A bed is a place to rest and sleep.,teacher,word fact,oopsy_vo_teach_fact_bed.m4a,35,15440,yes
+4,teach.fact.bee,A bee visits flowers.,teacher,word fact,oopsy_vo_teach_fact_bee.m4a,21,15461,yes
+4,teach.fact.beetle,A beetle is an insect with a hard pair of outer wings.,teacher,word fact,oopsy_vo_teach_fact_beetle.m4a,54,15515,yes
+4,teach.fact.beetroot,Beetroot is a vegetable that grows underground.,teacher,word fact,oopsy_vo_teach_fact_beetroot.m4a,47,15562,yes
+4,teach.fact.bell,A bell makes a ringing sound.,teacher,word fact,oopsy_vo_teach_fact_bell.m4a,29,15591,yes
+4,teach.fact.bike,A bike has pedals and two wheels.,teacher,word fact,oopsy_vo_teach_fact_bike.m4a,33,15624,yes
+4,teach.fact.bilby,A bilby is an Australian animal with big ears and a long nose.,teacher,word fact,oopsy_vo_teach_fact_bilby.m4a,62,15686,yes
+4,teach.fact.bin,A bin holds things we need to throw away.,teacher,word fact,oopsy_vo_teach_fact_bin.m4a,41,15727,yes
+4,teach.fact.bird,A bird has feathers and a beak.,teacher,word fact,oopsy_vo_teach_fact_bird.m4a,31,15758,yes
+4,teach.fact.bird_cage,A bird cage is a special enclosure for a pet bird.,teacher,word fact,oopsy_vo_teach_fact_bird_cage.m4a,50,15808,yes
+4,teach.fact.birdbath,A birdbath holds water where birds can drink or wash.,teacher,word fact,oopsy_vo_teach_fact_birdbath.m4a,53,15861,yes
+4,teach.fact.biscuit,A biscuit is a small baked food that can be crunchy.,teacher,word fact,oopsy_vo_teach_fact_biscuit.m4a,52,15913,yes
+4,teach.fact.blanket,A blanket is a soft covering that can help keep you warm.,teacher,word fact,oopsy_vo_teach_fact_blanket.m4a,57,15970,yes
+4,teach.fact.blocks,Blocks are toys you can stack and build with.,teacher,word fact,oopsy_vo_teach_fact_blocks.m4a,45,16015,yes
+4,teach.fact.blueberry,Blueberries are small round berries with blue-purple skin.,teacher,word fact,oopsy_vo_teach_fact_blueberry.m4a,58,16073,yes
+4,teach.fact.boat,A boat travels on water.,teacher,word fact,oopsy_vo_teach_fact_boat.m4a,24,16097,yes
+4,teach.fact.bone,A bone is a hard part inside many animals that helps support the body.,teacher,word fact,oopsy_vo_teach_fact_bone.m4a,70,16167,yes
+4,teach.fact.book,A book has pages with pictures or words.,teacher,word fact,oopsy_vo_teach_fact_book.m4a,40,16207,yes
+4,teach.fact.bookshelf,A bookshelf holds books.,teacher,word fact,oopsy_vo_teach_fact_bookshelf.m4a,24,16231,yes
+4,teach.fact.bottle,A bottle is a container that can hold liquid.,teacher,word fact,oopsy_vo_teach_fact_bottle.m4a,45,16276,yes
+4,teach.fact.bowl,A bowl is a round container that can hold food.,teacher,word fact,oopsy_vo_teach_fact_bowl.m4a,47,16323,yes
+4,teach.fact.bread,Bread is a food often made from flour and baked.,teacher,word fact,oopsy_vo_teach_fact_bread.m4a,48,16371,yes
+4,teach.fact.brick,A brick is a hard block used to build things.,teacher,word fact,oopsy_vo_teach_fact_brick.m4a,45,16416,yes
+4,teach.fact.bridge,A bridge helps people or vehicles cross over something.,teacher,word fact,oopsy_vo_teach_fact_bridge.m4a,55,16471,yes
+4,teach.fact.broccoli,Broccoli is a vegetable with little clustered florets.,teacher,word fact,oopsy_vo_teach_fact_broccoli.m4a,54,16525,yes
+4,teach.fact.broom,A broom helps sweep the floor.,teacher,word fact,oopsy_vo_teach_fact_broom.m4a,30,16555,yes
+4,teach.fact.brother,A brother is a boy or man who is your sibling.,teacher,word fact,oopsy_vo_teach_fact_brother.m4a,46,16601,yes
+4,teach.fact.bubbles,Bubbles are little pockets of air surrounded by a thin film of liquid.,teacher,word fact,oopsy_vo_teach_fact_bubbles.m4a,70,16671,yes
+4,teach.fact.bucket,A bucket is a container with a handle.,teacher,word fact,oopsy_vo_teach_fact_bucket.m4a,38,16709,yes
+4,teach.fact.budgie,A budgie is a small parrot.,teacher,word fact,oopsy_vo_teach_fact_budgie.m4a,27,16736,yes
+4,teach.fact.builder,A builder helps make houses and other buildings.,teacher,word fact,oopsy_vo_teach_fact_builder.m4a,48,16784,yes
+4,teach.fact.bunting,Bunting is a string of small flags used for decoration.,teacher,word fact,oopsy_vo_teach_fact_bunting.m4a,55,16839,yes
+4,teach.fact.bus,A bus carries people from place to place.,teacher,word fact,oopsy_vo_teach_fact_bus.m4a,41,16880,yes
+4,teach.fact.butter,Butter is made by churning cream.,teacher,word fact,oopsy_vo_teach_fact_butter.m4a,33,16913,yes
+4,teach.fact.butterfly,A butterfly has wings and starts life as a tiny egg.,teacher,word fact,oopsy_vo_teach_fact_butterfly.m4a,52,16965,yes
+4,teach.fact.cafe,A cafe is a place where people may have a drink or a snack.,teacher,word fact,oopsy_vo_teach_fact_cafe.m4a,59,17024,yes
+4,teach.fact.cake,A cake is a baked food often shared at celebrations.,teacher,word fact,oopsy_vo_teach_fact_cake.m4a,52,17076,yes
+4,teach.fact.calf,A calf is a baby cow.,teacher,word fact,oopsy_vo_teach_fact_calf.m4a,21,17097,yes
+4,teach.fact.camel,A camel has one or two humps on its back.,teacher,word fact,oopsy_vo_teach_fact_camel.m4a,41,17138,yes
+4,teach.fact.candle,A candle can give light when a grown-up lights it.,teacher,word fact,oopsy_vo_teach_fact_candle.m4a,50,17188,yes
+4,teach.fact.capsicum,"A capsicum is a crunchy vegetable that can be red, green or yellow.",teacher,word fact,oopsy_vo_teach_fact_capsicum.m4a,67,17255,yes
+4,teach.fact.car,A car takes people from one place to another.,teacher,word fact,oopsy_vo_teach_fact_car.m4a,45,17300,yes
+4,teach.fact.card,A card is thick paper that can hold a picture or message.,teacher,word fact,oopsy_vo_teach_fact_card.m4a,57,17357,yes
+4,teach.fact.carrot,A carrot is a root vegetable that is often orange.,teacher,word fact,oopsy_vo_teach_fact_carrot.m4a,50,17407,yes
+4,teach.fact.castanets,Castanets make a clicking sound when tapped together.,teacher,word fact,oopsy_vo_teach_fact_castanets.m4a,53,17460,yes
+4,teach.fact.cat,A cat is an animal that can purr.,teacher,word fact,oopsy_vo_teach_fact_cat.m4a,33,17493,yes
+4,teach.fact.caterpillar,A caterpillar crawls and can grow into a butterfly or moth.,teacher,word fact,oopsy_vo_teach_fact_caterpillar.m4a,59,17552,yes
+4,teach.fact.cave,A cave is a hollow space in rock or under the ground.,teacher,word fact,oopsy_vo_teach_fact_cave.m4a,53,17605,yes
+4,teach.fact.celery,Celery has crisp stalks and leaves.,teacher,word fact,oopsy_vo_teach_fact_celery.m4a,35,17640,yes
+4,teach.fact.cereal,Cereal is a food made from grains.,teacher,word fact,oopsy_vo_teach_fact_cereal.m4a,34,17674,yes
+4,teach.fact.chair,A chair is something you can sit on.,teacher,word fact,oopsy_vo_teach_fact_chair.m4a,36,17710,yes
+4,teach.fact.cheese,Cheese is a food made from milk.,teacher,word fact,oopsy_vo_teach_fact_cheese.m4a,32,17742,yes
+4,teach.fact.chef,A chef prepares and cooks food.,teacher,word fact,oopsy_vo_teach_fact_chef.m4a,31,17773,yes
+4,teach.fact.cherry,A cherry is a small round fruit with a stone inside.,teacher,word fact,oopsy_vo_teach_fact_cherry.m4a,52,17825,yes
+4,teach.fact.chick,A chick is a baby chicken.,teacher,word fact,oopsy_vo_teach_fact_chick.m4a,26,17851,yes
+4,teach.fact.chin,Your chin is the part of your face just below your mouth.,teacher,word fact,oopsy_vo_teach_fact_chin.m4a,57,17908,yes
+4,teach.fact.cinema,A cinema shows films on a big screen.,teacher,word fact,oopsy_vo_teach_fact_cinema.m4a,37,17945,yes
+4,teach.fact.circle,A circle is round and has no corners.,teacher,word fact,oopsy_vo_teach_fact_circle.m4a,37,17982,yes
+4,teach.fact.clock,A clock helps us tell the time.,teacher,word fact,oopsy_vo_teach_fact_clock.m4a,31,18013,yes
+4,teach.fact.cloud,A cloud is made of tiny drops of water or ice in the sky.,teacher,word fact,oopsy_vo_teach_fact_cloud.m4a,57,18070,yes
+4,teach.fact.clownfish,A clownfish often has orange and white stripes.,teacher,word fact,oopsy_vo_teach_fact_clownfish.m4a,47,18117,yes
+4,teach.fact.cockatoo,A cockatoo is a bird with a crest of feathers.,teacher,word fact,oopsy_vo_teach_fact_cockatoo.m4a,46,18163,yes
+4,teach.fact.coconut,A coconut has a hard shell and white flesh inside.,teacher,word fact,oopsy_vo_teach_fact_coconut.m4a,50,18213,yes
+4,teach.fact.collar,A collar can go around a pet's neck.,teacher,word fact,oopsy_vo_teach_fact_collar.m4a,36,18249,yes
+4,teach.fact.comb,A comb helps tidy hair.,teacher,word fact,oopsy_vo_teach_fact_comb.m4a,23,18272,yes
+4,teach.fact.compost_bin,A compost bin holds food scraps and plant material that can break down.,teacher,word fact,oopsy_vo_teach_fact_compost_bin.m4a,71,18343,yes
+4,teach.fact.cone,A cone has a round base and a point at the top.,teacher,word fact,oopsy_vo_teach_fact_cone.m4a,47,18390,yes
+4,teach.fact.confetti,Confetti is made of little colourful pieces used for celebrations.,teacher,word fact,oopsy_vo_teach_fact_confetti.m4a,66,18456,yes
+4,teach.fact.coral,Coral is made by tiny animals that live in the sea.,teacher,word fact,oopsy_vo_teach_fact_coral.m4a,51,18507,yes
+4,teach.fact.corn,Corn is a plant with rows of kernels on a cob.,teacher,word fact,oopsy_vo_teach_fact_corn.m4a,46,18553,yes
+4,teach.fact.cot,A cot is a small bed for a baby.,teacher,word fact,oopsy_vo_teach_fact_cot.m4a,32,18585,yes
+4,teach.fact.couch,A couch is a soft seat that can fit more than one person.,teacher,word fact,oopsy_vo_teach_fact_couch.m4a,57,18642,yes
+4,teach.fact.cousin,A cousin is one of your family members.,teacher,word fact,oopsy_vo_teach_fact_cousin.m4a,39,18681,yes
+4,teach.fact.cow,A cow is a large farm animal that can moo.,teacher,word fact,oopsy_vo_teach_fact_cow.m4a,42,18723,yes
+4,teach.fact.crab,A crab has a hard shell and claws.,teacher,word fact,oopsy_vo_teach_fact_crab.m4a,34,18757,yes
+4,teach.fact.crane,A crane lifts heavy things.,teacher,word fact,oopsy_vo_teach_fact_crane.m4a,27,18784,yes
+4,teach.fact.crayon,A crayon is a coloured stick for drawing.,teacher,word fact,oopsy_vo_teach_fact_crayon.m4a,41,18825,yes
+4,teach.fact.crescent,A crescent is a curved shape like a thin moon.,teacher,word fact,oopsy_vo_teach_fact_crescent.m4a,46,18871,yes
+4,teach.fact.crocodile,A crocodile is a reptile that spends time near water.,teacher,word fact,oopsy_vo_teach_fact_crocodile.m4a,53,18924,yes
+4,teach.fact.cross,A cross has two lines or bars that meet across each other.,teacher,word fact,oopsy_vo_teach_fact_cross.m4a,58,18982,yes
+4,teach.fact.crown,A crown is a special headpiece a king or queen may wear.,teacher,word fact,oopsy_vo_teach_fact_crown.m4a,56,19038,yes
+4,teach.fact.cube,A cube has six square faces.,teacher,word fact,oopsy_vo_teach_fact_cube.m4a,28,19066,yes
+4,teach.fact.cucumber,A cucumber has a long body and juicy pale flesh.,teacher,word fact,oopsy_vo_teach_fact_cucumber.m4a,48,19114,yes
+4,teach.fact.cup,A cup is a small container used for drinking.,teacher,word fact,oopsy_vo_teach_fact_cup.m4a,45,19159,yes
+4,teach.fact.cupcake,A cupcake is a small cake baked in its own little wrapper.,teacher,word fact,oopsy_vo_teach_fact_cupcake.m4a,58,19217,yes
+4,teach.fact.cylinder,A cylinder has two round flat ends and a curved side.,teacher,word fact,oopsy_vo_teach_fact_cylinder.m4a,53,19270,yes
+4,teach.fact.cymbals,Cymbals make a ringing sound when they are struck.,teacher,word fact,oopsy_vo_teach_fact_cymbals.m4a,50,19320,yes
+4,teach.fact.dad,A dad is a parent in some families.,teacher,word fact,oopsy_vo_teach_fact_dad.m4a,35,19355,yes
+4,teach.fact.daisy,A daisy is a flower that often has petals around a yellow centre.,teacher,word fact,oopsy_vo_teach_fact_daisy.m4a,65,19420,yes
+4,teach.fact.deer,A deer has hooves and often lives in forests or grasslands.,teacher,word fact,oopsy_vo_teach_fact_deer.m4a,59,19479,yes
+4,teach.fact.diamond,A diamond shape has four sides and often looks like a tilted square.,teacher,word fact,oopsy_vo_teach_fact_diamond.m4a,68,19547,yes
+4,teach.fact.digger,A digger uses a bucket to move dirt.,teacher,word fact,oopsy_vo_teach_fact_digger.m4a,36,19583,yes
+4,teach.fact.dingo,A dingo is a wild dog that lives in Australia.,teacher,word fact,oopsy_vo_teach_fact_dingo.m4a,46,19629,yes
+4,teach.fact.dinosaur,"Dinosaurs lived long, long ago.",teacher,word fact,oopsy_vo_teach_fact_dinosaur.m4a,31,19660,yes
+4,teach.fact.doctor,A doctor helps people who are hurt or unwell.,teacher,word fact,oopsy_vo_teach_fact_doctor.m4a,45,19705,yes
+4,teach.fact.dog,A dog is an animal that may bark.,teacher,word fact,oopsy_vo_teach_fact_dog.m4a,33,19738,yes
+4,teach.fact.doll,A doll is a toy shaped like a person.,teacher,word fact,oopsy_vo_teach_fact_doll.m4a,37,19775,yes
+4,teach.fact.dolphin,A dolphin is a mammal that swims in water and breathes air.,teacher,word fact,oopsy_vo_teach_fact_dolphin.m4a,59,19834,yes
+4,teach.fact.donkey,A donkey has long ears and strong hooves.,teacher,word fact,oopsy_vo_teach_fact_donkey.m4a,41,19875,yes
+4,teach.fact.donut,"A donut is a sweet baked or fried food, often shaped like a ring.",teacher,word fact,oopsy_vo_teach_fact_donut.m4a,65,19940,yes
+4,teach.fact.door,A door opens and closes an entrance.,teacher,word fact,oopsy_vo_teach_fact_door.m4a,36,19976,yes
+4,teach.fact.dot,A dot is a small round mark.,teacher,word fact,oopsy_vo_teach_fact_dot.m4a,28,20004,no
+4,teach.fact.dragonfly,A dragonfly has two pairs of wings.,teacher,word fact,oopsy_vo_teach_fact_dragonfly.m4a,35,20039,no
+4,teach.fact.dress,A dress is a piece of clothing that hangs down from the shoulders.,teacher,word fact,oopsy_vo_teach_fact_dress.m4a,66,20105,no
+4,teach.fact.drum,A drum makes a sound when its surface is tapped.,teacher,word fact,oopsy_vo_teach_fact_drum.m4a,48,20153,no
+4,teach.fact.duck,A duck is a bird with a flat bill and webbed feet.,teacher,word fact,oopsy_vo_teach_fact_duck.m4a,50,20203,no
+4,teach.fact.eagle,An eagle is a bird with strong wings and sharp eyesight.,teacher,word fact,oopsy_vo_teach_fact_eagle.m4a,56,20259,no
+4,teach.fact.ears,Your ears help you hear sounds.,teacher,word fact,oopsy_vo_teach_fact_ears.m4a,31,20290,no
+4,teach.fact.echidna,An echidna has spines and a long snout.,teacher,word fact,oopsy_vo_teach_fact_echidna.m4a,39,20329,no
+4,teach.fact.egg,An egg has a protective shell or covering.,teacher,word fact,oopsy_vo_teach_fact_egg.m4a,42,20371,no
+4,teach.fact.eggplant,An eggplant is a vegetable that often has purple skin.,teacher,word fact,oopsy_vo_teach_fact_eggplant.m4a,54,20425,no
+4,teach.fact.elephant,An elephant has a long trunk and large ears.,teacher,word fact,oopsy_vo_teach_fact_elephant.m4a,44,20469,no
+4,teach.fact.emu,An emu is a tall Australian bird that cannot fly.,teacher,word fact,oopsy_vo_teach_fact_emu.m4a,49,20518,no
+4,teach.fact.eyes,Your eyes help you see.,teacher,word fact,oopsy_vo_teach_fact_eyes.m4a,23,20541,no
+4,teach.fact.fairy_bread,Fairy bread is bread with butter and colourful sprinkles.,teacher,word fact,oopsy_vo_teach_fact_fairy_bread.m4a,57,20598,no
+4,teach.fact.fan,A fan moves air around.,teacher,word fact,oopsy_vo_teach_fact_fan.m4a,23,20621,no
+4,teach.fact.farm,A farm is a place where people grow food or care for animals.,teacher,word fact,oopsy_vo_teach_fact_farm.m4a,61,20682,no
+4,teach.fact.farmer,A farmer grows food or looks after farm animals.,teacher,word fact,oopsy_vo_teach_fact_farmer.m4a,48,20730,no
+4,teach.fact.fence,A fence makes a boundary around an area.,teacher,word fact,oopsy_vo_teach_fact_fence.m4a,40,20770,no
+4,teach.fact.ferry,A ferry carries people across water.,teacher,word fact,oopsy_vo_teach_fact_ferry.m4a,36,20806,no
+4,teach.fact.fingers,Your fingers help you hold and feel things.,teacher,word fact,oopsy_vo_teach_fact_fingers.m4a,43,20849,no
+4,teach.fact.fire_engine,A fire engine carries firefighters and their equipment.,teacher,word fact,oopsy_vo_teach_fact_fire_engine.m4a,55,20904,no
+4,teach.fact.firefighter,A firefighter helps keep people safe when there is a fire.,teacher,word fact,oopsy_vo_teach_fact_firefighter.m4a,58,20962,no
+4,teach.fact.fish,A fish lives in water and usually swims with fins.,teacher,word fact,oopsy_vo_teach_fact_fish.m4a,50,21012,no
+4,teach.fact.fish_tank,A fish tank is a container with water for fish to live in.,teacher,word fact,oopsy_vo_teach_fact_fish_tank.m4a,58,21070,no
+4,teach.fact.flamingo,A flamingo is a pink bird with long legs.,teacher,word fact,oopsy_vo_teach_fact_flamingo.m4a,41,21111,no
+4,teach.fact.flour,"Flour is a fine powder made from grains, often used in baking.",teacher,word fact,oopsy_vo_teach_fact_flour.m4a,62,21173,no
+4,teach.fact.flower,A flower is a part of a plant that can have colourful petals.,teacher,word fact,oopsy_vo_teach_fact_flower.m4a,61,21234,no
+4,teach.fact.flowerpot,A flowerpot holds soil and a plant.,teacher,word fact,oopsy_vo_teach_fact_flowerpot.m4a,35,21269,no
+4,teach.fact.flute,A flute makes music when air is blown across or into it.,teacher,word fact,oopsy_vo_teach_fact_flute.m4a,56,21325,no
+4,teach.fact.fog,Fog is like a low cloud that makes it harder to see far away.,teacher,word fact,oopsy_vo_teach_fact_fog.m4a,61,21386,no
+4,teach.fact.food_bowl,"A food bowl holds food, including food for a pet.",teacher,word fact,oopsy_vo_teach_fact_food_bowl.m4a,49,21435,no
+4,teach.fact.foot,Your foot helps you stand and walk.,teacher,word fact,oopsy_vo_teach_fact_foot.m4a,35,21470,no
+4,teach.fact.forest,A forest is a place with many trees.,teacher,word fact,oopsy_vo_teach_fact_forest.m4a,36,21506,no
+4,teach.fact.fork,A fork has little prongs that help pick up food.,teacher,word fact,oopsy_vo_teach_fact_fork.m4a,48,21554,no
+4,teach.fact.fox,A fox has a pointed nose and a bushy tail.,teacher,word fact,oopsy_vo_teach_fact_fox.m4a,42,21596,no
+4,teach.fact.fridge,A fridge keeps food cool.,teacher,word fact,oopsy_vo_teach_fact_fridge.m4a,25,21621,no
+4,teach.fact.friend,A friend is someone you enjoy spending time with.,teacher,word fact,oopsy_vo_teach_fact_friend.m4a,49,21670,no
+4,teach.fact.frog,A frog is an animal that often hops and lives near water.,teacher,word fact,oopsy_vo_teach_fact_frog.m4a,57,21727,no
+4,teach.fact.frost,Frost is a thin layer of ice that forms when it is very cold.,teacher,word fact,oopsy_vo_teach_fact_frost.m4a,61,21788,no
+4,teach.fact.galah,A galah is an Australian cockatoo with pink and grey feathers.,teacher,word fact,oopsy_vo_teach_fact_galah.m4a,62,21850,no
+4,teach.fact.garden_gnome,A garden gnome is a small figure that decorates a garden.,teacher,word fact,oopsy_vo_teach_fact_garden_gnome.m4a,57,21907,no
+4,teach.fact.garlic,A garlic bulb is made of little pieces called cloves.,teacher,word fact,oopsy_vo_teach_fact_garlic.m4a,53,21960,no
+4,teach.fact.gate,A gate opens and closes a gap in a fence.,teacher,word fact,oopsy_vo_teach_fact_gate.m4a,41,22001,no
+4,teach.fact.giraffe,A giraffe is a tall animal with a very long neck.,teacher,word fact,oopsy_vo_teach_fact_giraffe.m4a,49,22050,no
+4,teach.fact.gloves,Gloves cover your hands.,teacher,word fact,oopsy_vo_teach_fact_gloves.m4a,24,22074,no
+4,teach.fact.glue,Glue helps stick things together.,teacher,word fact,oopsy_vo_teach_fact_glue.m4a,33,22107,no
+4,teach.fact.goanna,A goanna is a large Australian lizard.,teacher,word fact,oopsy_vo_teach_fact_goanna.m4a,38,22145,no
+4,teach.fact.goat,A goat has hooves and loves to climb.,teacher,word fact,oopsy_vo_teach_fact_goat.m4a,37,22182,no
+4,teach.fact.goldfish,A goldfish is a fish that swims with fins.,teacher,word fact,oopsy_vo_teach_fact_goldfish.m4a,42,22224,no
+4,teach.fact.goose,A goose is a bird that can swim.,teacher,word fact,oopsy_vo_teach_fact_goose.m4a,32,22256,no
+4,teach.fact.gorilla,A gorilla is a large ape.,teacher,word fact,oopsy_vo_teach_fact_gorilla.m4a,25,22281,no
+4,teach.fact.grandma,A grandma is a grandparent.,teacher,word fact,oopsy_vo_teach_fact_grandma.m4a,27,22308,no
+4,teach.fact.grandpa,A grandpa is a grandparent.,teacher,word fact,oopsy_vo_teach_fact_grandpa.m4a,27,22335,no
+4,teach.fact.grapes,Grapes are small juicy fruits that grow in bunches.,teacher,word fact,oopsy_vo_teach_fact_grapes.m4a,51,22386,no
+4,teach.fact.grass,Grass is a plant with narrow leaves that often grows on the ground.,teacher,word fact,oopsy_vo_teach_fact_grass.m4a,67,22453,no
+4,teach.fact.grasshopper,A grasshopper has strong back legs for jumping.,teacher,word fact,oopsy_vo_teach_fact_grasshopper.m4a,47,22500,no
+4,teach.fact.guinea_pig,A guinea pig is a small furry animal.,teacher,word fact,oopsy_vo_teach_fact_guinea_pig.m4a,37,22537,no
+4,teach.fact.guitar,A guitar is a musical instrument with strings.,teacher,word fact,oopsy_vo_teach_fact_guitar.m4a,46,22583,no
+4,teach.fact.gum_tree,A gum tree is a kind of eucalyptus tree.,teacher,word fact,oopsy_vo_teach_fact_gum_tree.m4a,40,22623,no
+4,teach.fact.gumboots,Gumboots help keep your feet dry in wet weather.,teacher,word fact,oopsy_vo_teach_fact_gumboots.m4a,48,22671,no
+4,teach.fact.hail,Hail is little pieces of ice that fall from clouds.,teacher,word fact,oopsy_vo_teach_fact_hail.m4a,51,22722,no
+4,teach.fact.hair,Hair grows on your head and can look many different ways.,teacher,word fact,oopsy_vo_teach_fact_hair.m4a,57,22779,no
+4,teach.fact.hairbrush,A hairbrush helps tidy hair.,teacher,word fact,oopsy_vo_teach_fact_hairbrush.m4a,28,22807,no
+4,teach.fact.hammer,A hammer is a grown-up tool that can tap things into place.,teacher,word fact,oopsy_vo_teach_fact_hammer.m4a,59,22866,no
+4,teach.fact.hamster,A hamster is a little furry animal with round cheeks.,teacher,word fact,oopsy_vo_teach_fact_hamster.m4a,53,22919,no
+4,teach.fact.hand,"Your hands help you hold, touch and pick up things.",teacher,word fact,oopsy_vo_teach_fact_hand.m4a,51,22970,no
+4,teach.fact.hard_hat,A hard hat helps protect a grown-up's head at a work site.,teacher,word fact,oopsy_vo_teach_fact_hard_hat.m4a,58,23028,no
+4,teach.fact.harmonica,A harmonica makes music when air moves through it.,teacher,word fact,oopsy_vo_teach_fact_harmonica.m4a,50,23078,no
+4,teach.fact.harp,A harp makes music when its strings are plucked.,teacher,word fact,oopsy_vo_teach_fact_harp.m4a,48,23126,no
+4,teach.fact.hat,A hat is something you wear on your head.,teacher,word fact,oopsy_vo_teach_fact_hat.m4a,41,23167,no
+4,teach.fact.hay,Hay is dried grass or other plants used for animal feed.,teacher,word fact,oopsy_vo_teach_fact_hay.m4a,56,23223,no
+4,teach.fact.head,Your head is the part of your body above your neck.,teacher,word fact,oopsy_vo_teach_fact_head.m4a,51,23274,no
+4,teach.fact.heart,A heart shape has two round bumps on top and a point below.,teacher,word fact,oopsy_vo_teach_fact_heart.m4a,59,23333,no
+4,teach.fact.heartmould,A heart mould makes a heart shape in soft play material.,teacher,word fact,oopsy_vo_teach_fact_heartmould.m4a,56,23389,no
+4,teach.fact.heater,A heater makes a space warmer.,teacher,word fact,oopsy_vo_teach_fact_heater.m4a,30,23419,no
+4,teach.fact.hedgehog,A hedgehog has little spines on its back.,teacher,word fact,oopsy_vo_teach_fact_hedgehog.m4a,41,23460,no
+4,teach.fact.helicopter,A helicopter has spinning blades that help it fly.,teacher,word fact,oopsy_vo_teach_fact_helicopter.m4a,50,23510,no
+4,teach.fact.hen,A hen is an adult female chicken.,teacher,word fact,oopsy_vo_teach_fact_hen.m4a,33,23543,no
+4,teach.fact.hexagon,A hexagon is a shape with six sides.,teacher,word fact,oopsy_vo_teach_fact_hexagon.m4a,36,23579,no
+4,teach.fact.hill,A hill is a raised part of the land.,teacher,word fact,oopsy_vo_teach_fact_hill.m4a,36,23615,no
+4,teach.fact.hippo,A hippo is a large animal that spends time in water.,teacher,word fact,oopsy_vo_teach_fact_hippo.m4a,52,23667,no
+4,teach.fact.honey,Honey is a sweet food made by bees.,teacher,word fact,oopsy_vo_teach_fact_honey.m4a,35,23702,no
+4,teach.fact.horse,A horse has a mane and four hooves.,teacher,word fact,oopsy_vo_teach_fact_horse.m4a,35,23737,no
+4,teach.fact.hose,A hose is a long tube that carries water.,teacher,word fact,oopsy_vo_teach_fact_hose.m4a,41,23778,no
+4,teach.fact.hospital,A hospital is a place where people can get medical care.,teacher,word fact,oopsy_vo_teach_fact_hospital.m4a,56,23834,no
+4,teach.fact.house,A house is a building that people can live in.,teacher,word fact,oopsy_vo_teach_fact_house.m4a,46,23880,no
+4,teach.fact.hutch,A hutch is a sheltered home for some small pets.,teacher,word fact,oopsy_vo_teach_fact_hutch.m4a,48,23928,no
+4,teach.fact.ice_cream,Ice cream is a cold frozen food.,teacher,word fact,oopsy_vo_teach_fact_ice_cream.m4a,32,23960,no
+4,teach.fact.icing,Icing is a sweet topping for cakes.,teacher,word fact,oopsy_vo_teach_fact_icing.m4a,35,23995,no
+4,teach.fact.iguana,An iguana is a large lizard with scales.,teacher,word fact,oopsy_vo_teach_fact_iguana.m4a,40,24035,no
+4,teach.fact.insect,An insect has six legs.,teacher,word fact,oopsy_vo_teach_fact_insect.m4a,23,24058,no
+4,teach.fact.jacket,A jacket is a piece of clothing worn over other clothes.,teacher,word fact,oopsy_vo_teach_fact_jacket.m4a,56,24114,no
+4,teach.fact.jeep,A jeep is a type of vehicle that can travel on rough ground.,teacher,word fact,oopsy_vo_teach_fact_jeep.m4a,60,24174,no
+4,teach.fact.jelly,Jelly is a soft food that wobbles.,teacher,word fact,oopsy_vo_teach_fact_jelly.m4a,34,24208,no
+4,teach.fact.jellyfish,A jellyfish floats in the sea.,teacher,word fact,oopsy_vo_teach_fact_jellyfish.m4a,30,24238,no
+4,teach.fact.jug,A jug has a handle and is used for pouring.,teacher,word fact,oopsy_vo_teach_fact_jug.m4a,43,24281,no
+4,teach.fact.juice,Juice is liquid from fruit or vegetables.,teacher,word fact,oopsy_vo_teach_fact_juice.m4a,41,24322,no
+4,teach.fact.jumper,A jumper is a warm piece of clothing for your upper body.,teacher,word fact,oopsy_vo_teach_fact_jumper.m4a,57,24379,no
+4,teach.fact.kangaroo,A kangaroo hops with strong back legs.,teacher,word fact,oopsy_vo_teach_fact_kangaroo.m4a,38,24417,no
+4,teach.fact.kennel,A kennel is a small shelter for a dog.,teacher,word fact,oopsy_vo_teach_fact_kennel.m4a,38,24455,no
+4,teach.fact.kettle,A kettle heats water. Let a grown-up use it.,teacher,word fact,oopsy_vo_teach_fact_kettle.m4a,44,24499,no
+4,teach.fact.key,A key can open or lock something.,teacher,word fact,oopsy_vo_teach_fact_key.m4a,33,24532,no
+4,teach.fact.kindy,Kindy is a place where young children can play and learn.,teacher,word fact,oopsy_vo_teach_fact_kindy.m4a,57,24589,no
+4,teach.fact.kite,A kite can fly in the wind while held by a string.,teacher,word fact,oopsy_vo_teach_fact_kite.m4a,50,24639,no
+4,teach.fact.kitten,A kitten is a baby cat.,teacher,word fact,oopsy_vo_teach_fact_kitten.m4a,23,24662,no
+4,teach.fact.kiwi_fruit,A kiwi fruit has fuzzy brown skin and soft flesh with tiny seeds.,teacher,word fact,oopsy_vo_teach_fact_kiwi_fruit.m4a,65,24727,no
+4,teach.fact.knee,Your knee helps your leg bend.,teacher,word fact,oopsy_vo_teach_fact_knee.m4a,30,24757,no
+4,teach.fact.koala,A koala is an Australian animal that eats eucalyptus leaves.,teacher,word fact,oopsy_vo_teach_fact_koala.m4a,60,24817,no
+4,teach.fact.kookaburra,A kookaburra is an Australian bird with a laughing call.,teacher,word fact,oopsy_vo_teach_fact_kookaburra.m4a,56,24873,no
+4,teach.fact.ladder,A ladder has steps for climbing. Children need a grown-up nearby.,teacher,word fact,oopsy_vo_teach_fact_ladder.m4a,65,24938,no
+4,teach.fact.ladybird,"A ladybird is a little beetle, often with spots.",teacher,word fact,oopsy_vo_teach_fact_ladybird.m4a,48,24986,no
+4,teach.fact.lake,A lake is a large area of water surrounded by land.,teacher,word fact,oopsy_vo_teach_fact_lake.m4a,51,25037,no
+4,teach.fact.lamb,A lamb is a baby sheep.,teacher,word fact,oopsy_vo_teach_fact_lamb.m4a,23,25060,no
+4,teach.fact.lamington,A lamington is a sponge cake coated in chocolate and coconut.,teacher,word fact,oopsy_vo_teach_fact_lamington.m4a,61,25121,no
+4,teach.fact.lamp,A lamp gives us light.,teacher,word fact,oopsy_vo_teach_fact_lamp.m4a,22,25143,no
+4,teach.fact.lantern,A lantern holds or makes light.,teacher,word fact,oopsy_vo_teach_fact_lantern.m4a,31,25174,no
+4,teach.fact.lawnmower,A lawnmower cuts grass. It is a grown-up tool.,teacher,word fact,oopsy_vo_teach_fact_lawnmower.m4a,46,25220,no
+4,teach.fact.lead,A lead helps a grown-up guide a pet safely.,teacher,word fact,oopsy_vo_teach_fact_lead.m4a,43,25263,no
+4,teach.fact.leaf,A leaf is part of a plant that uses sunlight to help it grow.,teacher,word fact,oopsy_vo_teach_fact_leaf.m4a,61,25324,no
+4,teach.fact.leg,"Your legs help you move, stand and walk.",teacher,word fact,oopsy_vo_teach_fact_leg.m4a,40,25364,no
+4,teach.fact.lemon,A lemon is a yellow citrus fruit that tastes sour.,teacher,word fact,oopsy_vo_teach_fact_lemon.m4a,50,25414,no
+4,teach.fact.leopard,A leopard is a big cat with spotted fur.,teacher,word fact,oopsy_vo_teach_fact_leopard.m4a,40,25454,no
+4,teach.fact.letterbox,A letterbox holds letters and other mail.,teacher,word fact,oopsy_vo_teach_fact_letterbox.m4a,41,25495,no
+4,teach.fact.lettuce,Lettuce is a vegetable with lots of leaves.,teacher,word fact,oopsy_vo_teach_fact_lettuce.m4a,43,25538,no
+4,teach.fact.library,A library is a place where people can read or borrow books.,teacher,word fact,oopsy_vo_teach_fact_library.m4a,59,25597,no
+4,teach.fact.lighthouse,A lighthouse shines a light to help boats find their way.,teacher,word fact,oopsy_vo_teach_fact_lighthouse.m4a,57,25654,no
+4,teach.fact.lightning,Lightning is a bright flash in the sky during some storms.,teacher,word fact,oopsy_vo_teach_fact_lightning.m4a,58,25712,no
+4,teach.fact.lime,A lime is a small citrus fruit that often has green skin.,teacher,word fact,oopsy_vo_teach_fact_lime.m4a,57,25769,no
+4,teach.fact.lion,A lion is a large cat.,teacher,word fact,oopsy_vo_teach_fact_lion.m4a,22,25791,no
+4,teach.fact.lizard,A lizard is a reptile with scales.,teacher,word fact,oopsy_vo_teach_fact_lizard.m4a,34,25825,no
+4,teach.fact.lobster,A lobster lives in the sea and has claws.,teacher,word fact,oopsy_vo_teach_fact_lobster.m4a,41,25866,no
+4,teach.fact.log,A log is a piece of a tree trunk or large branch.,teacher,word fact,oopsy_vo_teach_fact_log.m4a,49,25915,no
+4,teach.fact.lolly,A lolly is a sweet treat.,teacher,word fact,oopsy_vo_teach_fact_lolly.m4a,25,25940,no
+4,teach.fact.lunchbox,A lunchbox holds food to take with you.,teacher,word fact,oopsy_vo_teach_fact_lunchbox.m4a,39,25979,no
+4,teach.fact.lyrebird,A lyrebird can copy many sounds.,teacher,word fact,oopsy_vo_teach_fact_lyrebird.m4a,32,26011,no
+4,teach.fact.magnet,A magnet can attract some kinds of metal.,teacher,word fact,oopsy_vo_teach_fact_magnet.m4a,41,26052,no
+4,teach.fact.magpie,An Australian magpie has black and white feathers.,teacher,word fact,oopsy_vo_teach_fact_magpie.m4a,50,26102,no
+4,teach.fact.mango,A mango is a juicy fruit with a big seed inside.,teacher,word fact,oopsy_vo_teach_fact_mango.m4a,48,26150,no
+4,teach.fact.maracas,Maracas make a rattling sound when shaken.,teacher,word fact,oopsy_vo_teach_fact_maracas.m4a,42,26192,no
+4,teach.fact.mask,A mask covers part or all of the face.,teacher,word fact,oopsy_vo_teach_fact_mask.m4a,38,26230,no
+4,teach.fact.microphone,A microphone picks up sound.,teacher,word fact,oopsy_vo_teach_fact_microphone.m4a,28,26258,no
+4,teach.fact.milk,Milk is a liquid food.,teacher,word fact,oopsy_vo_teach_fact_milk.m4a,22,26280,no
+4,teach.fact.mirror,A mirror shows a reflection.,teacher,word fact,oopsy_vo_teach_fact_mirror.m4a,28,26308,no
+4,teach.fact.monkey,A monkey is a clever animal that often climbs trees.,teacher,word fact,oopsy_vo_teach_fact_monkey.m4a,52,26360,no
+4,teach.fact.moon,The moon travels around the Earth and reflects sunlight.,teacher,word fact,oopsy_vo_teach_fact_moon.m4a,56,26416,no
+4,teach.fact.motorbike,A motorbike has two wheels and a motor.,teacher,word fact,oopsy_vo_teach_fact_motorbike.m4a,39,26455,no
+4,teach.fact.mountain,A mountain is a very high part of the land.,teacher,word fact,oopsy_vo_teach_fact_mountain.m4a,43,26498,no
+4,teach.fact.mouse,A mouse is a small furry animal with whiskers.,teacher,word fact,oopsy_vo_teach_fact_mouse.m4a,46,26544,no
+4,teach.fact.mouth,Your mouth helps you eat and make sounds.,teacher,word fact,oopsy_vo_teach_fact_mouth.m4a,41,26585,no
+4,teach.fact.mud,Mud is soil mixed with water.,teacher,word fact,oopsy_vo_teach_fact_mud.m4a,29,26614,no
+4,teach.fact.mum,A mum is a parent in some families.,teacher,word fact,oopsy_vo_teach_fact_mum.m4a,35,26649,no
+4,teach.fact.museum,A museum is a place to discover interesting things from the world.,teacher,word fact,oopsy_vo_teach_fact_museum.m4a,66,26715,no
+4,teach.fact.mushroom,A mushroom is a fungus. Never eat wild mushrooms you find.,teacher,word fact,oopsy_vo_teach_fact_mushroom.m4a,58,26773,no
+4,teach.fact.music_box,A music box plays a little tune.,teacher,word fact,oopsy_vo_teach_fact_music_box.m4a,32,26805,no
+4,teach.fact.nail,A nail is a small pointed fastener used to join things.,teacher,word fact,oopsy_vo_teach_fact_nail.m4a,55,26860,no
+4,teach.fact.nappy,A nappy helps keep a baby clean and dry.,teacher,word fact,oopsy_vo_teach_fact_nappy.m4a,40,26900,no
+4,teach.fact.neck,Your neck joins your head to your body.,teacher,word fact,oopsy_vo_teach_fact_neck.m4a,39,26939,no
+4,teach.fact.nest,A nest is a place some animals make to keep their eggs safe.,teacher,word fact,oopsy_vo_teach_fact_nest.m4a,60,26999,no
+4,teach.fact.night_light,A night light gives a gentle light in the dark.,teacher,word fact,oopsy_vo_teach_fact_night_light.m4a,47,27046,no
+4,teach.fact.nose,Your nose helps you smell things.,teacher,word fact,oopsy_vo_teach_fact_nose.m4a,33,27079,no
+4,teach.fact.nurse,A nurse helps care for people who need medical help.,teacher,word fact,oopsy_vo_teach_fact_nurse.m4a,52,27131,no
+4,teach.fact.nuts,Nuts are seeds with hard shells. Ask a grown-up before eating them.,teacher,word fact,oopsy_vo_teach_fact_nuts.m4a,67,27198,no
+4,teach.fact.octopus,An octopus lives in the sea and has eight arms.,teacher,word fact,oopsy_vo_teach_fact_octopus.m4a,47,27245,no
+4,teach.fact.onion,An onion has many layers inside.,teacher,word fact,oopsy_vo_teach_fact_onion.m4a,32,27277,no
+4,teach.fact.orange,An orange is a round citrus fruit with a peel.,teacher,word fact,oopsy_vo_teach_fact_orange.m4a,46,27323,no
+4,teach.fact.otter,An otter is a furry animal that swims.,teacher,word fact,oopsy_vo_teach_fact_otter.m4a,38,27361,no
+4,teach.fact.oval,An oval is a rounded shape that is longer in one direction.,teacher,word fact,oopsy_vo_teach_fact_oval.m4a,59,27420,no
+4,teach.fact.oven,An oven cooks food with heat. A grown-up uses it safely.,teacher,word fact,oopsy_vo_teach_fact_oven.m4a,56,27476,no
+4,teach.fact.owl,An owl is a bird with big eyes. Many owls are active at night.,teacher,word fact,oopsy_vo_teach_fact_owl.m4a,62,27538,no
+4,teach.fact.oyster,An oyster lives in water inside a hard shell.,teacher,word fact,oopsy_vo_teach_fact_oyster.m4a,45,27583,no
+4,teach.fact.paint,Paint adds colour to a surface.,teacher,word fact,oopsy_vo_teach_fact_paint.m4a,31,27614,no
+4,teach.fact.paintbrush,A paintbrush helps put paint on a surface.,teacher,word fact,oopsy_vo_teach_fact_paintbrush.m4a,42,27656,no
+4,teach.fact.pan,A pan holds food while a grown-up cooks it.,teacher,word fact,oopsy_vo_teach_fact_pan.m4a,43,27699,no
+4,teach.fact.pancake,A pancake is a flat cake cooked in a pan.,teacher,word fact,oopsy_vo_teach_fact_pancake.m4a,41,27740,no
+4,teach.fact.panda,A giant panda is a bear that eats lots of bamboo.,teacher,word fact,oopsy_vo_teach_fact_panda.m4a,49,27789,no
+4,teach.fact.park,A park is an outdoor place where people can relax and play.,teacher,word fact,oopsy_vo_teach_fact_park.m4a,59,27848,no
+4,teach.fact.parrot,A parrot is a bird with a curved beak; some copy sounds.,teacher,word fact,oopsy_vo_teach_fact_parrot.m4a,56,27904,no
+4,teach.fact.party_hat,A party hat is a fun hat for a celebration.,teacher,word fact,oopsy_vo_teach_fact_party_hat.m4a,43,27947,no
+4,teach.fact.passionfruit,Passionfruit has a hard outer skin and juicy seeds inside.,teacher,word fact,oopsy_vo_teach_fact_passionfruit.m4a,58,28005,no
+4,teach.fact.pasta,Pasta is a food made into many shapes and cooked in water.,teacher,word fact,oopsy_vo_teach_fact_pasta.m4a,58,28063,no
+4,teach.fact.paw,A paw is the foot of an animal like a cat or dog.,teacher,word fact,oopsy_vo_teach_fact_paw.m4a,49,28112,no
+4,teach.fact.peach,A peach is a soft juicy fruit with a stone inside.,teacher,word fact,oopsy_vo_teach_fact_peach.m4a,50,28162,no
+4,teach.fact.peacock,A peacock can spread its colourful tail feathers.,teacher,word fact,oopsy_vo_teach_fact_peacock.m4a,49,28211,no
+4,teach.fact.pear,A pear is a fruit that is often wider at the bottom.,teacher,word fact,oopsy_vo_teach_fact_pear.m4a,52,28263,no
+4,teach.fact.peas,Peas are little round seeds that grow inside pods.,teacher,word fact,oopsy_vo_teach_fact_peas.m4a,50,28313,no
+4,teach.fact.pelican,A pelican has a big bill with a pouch.,teacher,word fact,oopsy_vo_teach_fact_pelican.m4a,38,28351,no
+4,teach.fact.penguin,A penguin is a bird that swims but cannot fly.,teacher,word fact,oopsy_vo_teach_fact_penguin.m4a,46,28397,no
+4,teach.fact.pentagon,A pentagon is a shape with five sides.,teacher,word fact,oopsy_vo_teach_fact_pentagon.m4a,38,28435,no
+4,teach.fact.phone,A phone helps people talk to each other from far away.,teacher,word fact,oopsy_vo_teach_fact_phone.m4a,54,28489,no
+4,teach.fact.piano,A piano makes music when you press its keys.,teacher,word fact,oopsy_vo_teach_fact_piano.m4a,44,28533,no
+4,teach.fact.pie,A pie has pastry around a filling.,teacher,word fact,oopsy_vo_teach_fact_pie.m4a,34,28567,no
+4,teach.fact.pig,A pig is an animal with a round snout.,teacher,word fact,oopsy_vo_teach_fact_pig.m4a,38,28605,no
+4,teach.fact.pillow,A pillow is soft and can support your head when resting.,teacher,word fact,oopsy_vo_teach_fact_pillow.m4a,56,28661,no
+4,teach.fact.pilot,A pilot flies an aircraft.,teacher,word fact,oopsy_vo_teach_fact_pilot.m4a,26,28687,no
+4,teach.fact.pineapple,A pineapple has a tough patterned skin and sweet yellow flesh.,teacher,word fact,oopsy_vo_teach_fact_pineapple.m4a,62,28749,no
+4,teach.fact.pizza,Pizza is a flat baked bread with toppings.,teacher,word fact,oopsy_vo_teach_fact_pizza.m4a,42,28791,no
+4,teach.fact.planet,A planet is a large round object that travels around a star.,teacher,word fact,oopsy_vo_teach_fact_planet.m4a,60,28851,no
+4,teach.fact.plank,A plank is a long flat piece of wood.,teacher,word fact,oopsy_vo_teach_fact_plank.m4a,37,28888,no
+4,teach.fact.plate,A plate is a flat dish that holds food.,teacher,word fact,oopsy_vo_teach_fact_plate.m4a,39,28927,no
+4,teach.fact.platypus,A platypus has a flat bill and webbed feet.,teacher,word fact,oopsy_vo_teach_fact_platypus.m4a,43,28970,no
+4,teach.fact.playdough,Playdough is soft material you can shape and squish.,teacher,word fact,oopsy_vo_teach_fact_playdough.m4a,52,29022,no
+4,teach.fact.playground,A playground has places and equipment for children to play.,teacher,word fact,oopsy_vo_teach_fact_playground.m4a,59,29081,no
+4,teach.fact.plum,A plum is a juicy fruit with a stone inside.,teacher,word fact,oopsy_vo_teach_fact_plum.m4a,44,29125,no
+4,teach.fact.pony,A pony is a small horse.,teacher,word fact,oopsy_vo_teach_fact_pony.m4a,24,29149,no
+4,teach.fact.pool,A swimming pool is a place to swim with a grown-up watching.,teacher,word fact,oopsy_vo_teach_fact_pool.m4a,60,29209,no
+4,teach.fact.popcorn,Popcorn is made when special corn kernels pop.,teacher,word fact,oopsy_vo_teach_fact_popcorn.m4a,46,29255,no
+4,teach.fact.possum,Many Australian possums climb trees.,teacher,word fact,oopsy_vo_teach_fact_possum.m4a,36,29291,no
+4,teach.fact.post_office,A post office helps send letters and parcels.,teacher,word fact,oopsy_vo_teach_fact_post_office.m4a,45,29336,no
+4,teach.fact.pot,A pot is a container used for cooking or growing plants.,teacher,word fact,oopsy_vo_teach_fact_pot.m4a,56,29392,no
+4,teach.fact.potato,A potato grows underground.,teacher,word fact,oopsy_vo_teach_fact_potato.m4a,27,29419,no
+4,teach.fact.potty,A potty is a small toilet for young children learning to use one.,teacher,word fact,oopsy_vo_teach_fact_potty.m4a,65,29484,no
+4,teach.fact.prawn,A prawn is a small animal with a curved body and shell.,teacher,word fact,oopsy_vo_teach_fact_prawn.m4a,55,29539,no
+4,teach.fact.present,A present is something someone gives to another person.,teacher,word fact,oopsy_vo_teach_fact_present.m4a,55,29594,no
+4,teach.fact.puddle,A puddle is a small pool of water on the ground.,teacher,word fact,oopsy_vo_teach_fact_puddle.m4a,48,29642,no
+4,teach.fact.pumpkin,A pumpkin is a large fruit often used as a vegetable.,teacher,word fact,oopsy_vo_teach_fact_pumpkin.m4a,53,29695,no
+4,teach.fact.puppy,A puppy is a baby dog.,teacher,word fact,oopsy_vo_teach_fact_puppy.m4a,22,29717,no
+4,teach.fact.puzzle,A puzzle has pieces or clues you put together.,teacher,word fact,oopsy_vo_teach_fact_puzzle.m4a,46,29763,no
+4,teach.fact.pyjamas,Pyjamas are clothes for resting or sleeping.,teacher,word fact,oopsy_vo_teach_fact_pyjamas.m4a,44,29807,no
+4,teach.fact.pyramid,A pyramid has a flat base and sides that meet at a point.,teacher,word fact,oopsy_vo_teach_fact_pyramid.m4a,57,29864,no
+4,teach.fact.quail,A quail is a small round bird.,teacher,word fact,oopsy_vo_teach_fact_quail.m4a,30,29894,no
+4,teach.fact.queens_crown,A crown is a special headpiece a queen or king may wear.,teacher,word fact,oopsy_vo_teach_fact_queens_crown.m4a,56,29950,no
+4,teach.fact.quokka,A quokka is a small Australian marsupial.,teacher,word fact,oopsy_vo_teach_fact_quokka.m4a,41,29991,no
+4,teach.fact.rabbit,A rabbit has long ears and hops on its back legs.,teacher,word fact,oopsy_vo_teach_fact_rabbit.m4a,49,30040,no
+4,teach.fact.radio,A radio plays sounds such as music and people talking.,teacher,word fact,oopsy_vo_teach_fact_radio.m4a,54,30094,no
+4,teach.fact.rain,Rain is water that falls from clouds.,teacher,word fact,oopsy_vo_teach_fact_rain.m4a,37,30131,no
+4,teach.fact.rainbow,A rainbow can appear when sunlight shines through drops of water.,teacher,word fact,oopsy_vo_teach_fact_rainbow.m4a,65,30196,no
+4,teach.fact.raincoat,A raincoat helps keep your clothes dry in rain.,teacher,word fact,oopsy_vo_teach_fact_raincoat.m4a,47,30243,no
+4,teach.fact.rake,A rake has prongs that help gather leaves or smooth soil.,teacher,word fact,oopsy_vo_teach_fact_rake.m4a,57,30300,no
+4,teach.fact.recorder,A recorder is a wind instrument with little holes.,teacher,word fact,oopsy_vo_teach_fact_recorder.m4a,50,30350,no
+4,teach.fact.rectangle,A rectangle has four sides and four square corners.,teacher,word fact,oopsy_vo_teach_fact_rectangle.m4a,51,30401,no
+4,teach.fact.rhino,A rhino has thick skin and a horn on its nose.,teacher,word fact,oopsy_vo_teach_fact_rhino.m4a,46,30447,no
+4,teach.fact.ribbon,A ribbon is a long narrow strip of fabric or material.,teacher,word fact,oopsy_vo_teach_fact_ribbon.m4a,54,30501,no
+4,teach.fact.rice,Rice is a grain that people can cook and eat.,teacher,word fact,oopsy_vo_teach_fact_rice.m4a,45,30546,no
+4,teach.fact.rice_ball,A rice ball is made from rice shaped together.,teacher,word fact,oopsy_vo_teach_fact_rice_ball.m4a,46,30592,no
+4,teach.fact.river,A river is water that flows along the land.,teacher,word fact,oopsy_vo_teach_fact_river.m4a,43,30635,no
+4,teach.fact.robot,A robot is a machine that can do tasks.,teacher,word fact,oopsy_vo_teach_fact_robot.m4a,39,30674,no
+4,teach.fact.rock,A rock is a solid piece of natural material from the Earth.,teacher,word fact,oopsy_vo_teach_fact_rock.m4a,59,30733,no
+4,teach.fact.rocket,A rocket can travel up into space.,teacher,word fact,oopsy_vo_teach_fact_rocket.m4a,34,30767,no
+4,teach.fact.rockmelon,"A rockmelon is a melon with sweet flesh, often orange.",teacher,word fact,oopsy_vo_teach_fact_rockmelon.m4a,54,30821,no
+4,teach.fact.roller,A roller can help make soft play material flat.,teacher,word fact,oopsy_vo_teach_fact_roller.m4a,47,30868,no
+4,teach.fact.roof,A roof covers the top of a building.,teacher,word fact,oopsy_vo_teach_fact_roof.m4a,36,30904,no
+4,teach.fact.rooster,A rooster is a male chicken that can crow.,teacher,word fact,oopsy_vo_teach_fact_rooster.m4a,42,30946,no
+4,teach.fact.rope,A rope is made of strong strands twisted or woven together.,teacher,word fact,oopsy_vo_teach_fact_rope.m4a,59,31005,no
+4,teach.fact.rose,A rose is a flower that can have many colours.,teacher,word fact,oopsy_vo_teach_fact_rose.m4a,46,31051,no
+4,teach.fact.rubber_duck,A rubber duck is a toy that can float in the bath.,teacher,word fact,oopsy_vo_teach_fact_rubber_duck.m4a,50,31101,no
+4,teach.fact.rug,A rug is a soft covering for part of a floor.,teacher,word fact,oopsy_vo_teach_fact_rug.m4a,45,31146,no
+4,teach.fact.sand,Sand is made of many tiny grains.,teacher,word fact,oopsy_vo_teach_fact_sand.m4a,33,31179,no
+4,teach.fact.sandals,Sandals are open shoes that have straps.,teacher,word fact,oopsy_vo_teach_fact_sandals.m4a,40,31219,no
+4,teach.fact.sandwich,A sandwich has filling between pieces of bread.,teacher,word fact,oopsy_vo_teach_fact_sandwich.m4a,47,31266,no
+4,teach.fact.sausage,A sausage is food in a long rounded shape.,teacher,word fact,oopsy_vo_teach_fact_sausage.m4a,42,31308,no
+4,teach.fact.saw,A saw is a grown-up tool for cutting things.,teacher,word fact,oopsy_vo_teach_fact_saw.m4a,44,31352,no
+4,teach.fact.saxophone,A saxophone makes music when someone blows into it.,teacher,word fact,oopsy_vo_teach_fact_saxophone.m4a,51,31403,no
+4,teach.fact.scarecrow,A scarecrow is a figure that helps keep birds away from a garden.,teacher,word fact,oopsy_vo_teach_fact_scarecrow.m4a,65,31468,no
+4,teach.fact.scarf,A scarf is a cloth worn around the neck or head.,teacher,word fact,oopsy_vo_teach_fact_scarf.m4a,48,31516,no
+4,teach.fact.school,A school is a place where children learn.,teacher,word fact,oopsy_vo_teach_fact_school.m4a,41,31557,no
+4,teach.fact.scissors,Scissors have two blades for cutting. Use child-safe scissors with a grown-up.,teacher,word fact,oopsy_vo_teach_fact_scissors.m4a,78,31635,no
+4,teach.fact.scooter,A kick scooter has a handlebar and a place to stand.,teacher,word fact,oopsy_vo_teach_fact_scooter.m4a,52,31687,no
+4,teach.fact.screw,A screw is a small fastener with a spiral ridge.,teacher,word fact,oopsy_vo_teach_fact_screw.m4a,48,31735,no
+4,teach.fact.screwdriver,A screwdriver is a grown-up tool for turning screws.,teacher,word fact,oopsy_vo_teach_fact_screwdriver.m4a,52,31787,no
+4,teach.fact.seahorse,A seahorse is a fish with a curly tail.,teacher,word fact,oopsy_vo_teach_fact_seahorse.m4a,39,31826,no
+4,teach.fact.seal,A seal swims with flippers.,teacher,word fact,oopsy_vo_teach_fact_seal.m4a,27,31853,no
+4,teach.fact.seed,A seed can grow into a new plant.,teacher,word fact,oopsy_vo_teach_fact_seed.m4a,33,31886,no
+4,teach.fact.shadow,A shadow appears when something blocks light.,teacher,word fact,oopsy_vo_teach_fact_shadow.m4a,45,31931,no
+4,teach.fact.shampoo,Shampoo helps wash hair.,teacher,word fact,oopsy_vo_teach_fact_shampoo.m4a,24,31955,no
+4,teach.fact.shark,A shark is a fish that lives in water.,teacher,word fact,oopsy_vo_teach_fact_shark.m4a,38,31993,no
+4,teach.fact.shed,A shed is a small building where people can store things.,teacher,word fact,oopsy_vo_teach_fact_shed.m4a,57,32050,no
+4,teach.fact.sheep,A sheep often has a thick woolly coat.,teacher,word fact,oopsy_vo_teach_fact_sheep.m4a,38,32088,no
+4,teach.fact.shell,A shell is a hard covering that protects some animals.,teacher,word fact,oopsy_vo_teach_fact_shell.m4a,54,32142,no
+4,teach.fact.shellmould,A shell mould makes a shell shape in soft play material.,teacher,word fact,oopsy_vo_teach_fact_shellmould.m4a,56,32198,no
+4,teach.fact.ship,A ship is a large boat that travels on water.,teacher,word fact,oopsy_vo_teach_fact_ship.m4a,45,32243,no
+4,teach.fact.shirt,A shirt is a piece of clothing for the upper body.,teacher,word fact,oopsy_vo_teach_fact_shirt.m4a,50,32293,no
+4,teach.fact.shoes,Shoes cover and protect your feet.,teacher,word fact,oopsy_vo_teach_fact_shoes.m4a,34,32327,no
+4,teach.fact.shop,A shop is a place where people can buy things.,teacher,word fact,oopsy_vo_teach_fact_shop.m4a,46,32373,no
+4,teach.fact.shorts,Shorts are trousers that end above or near the knees.,teacher,word fact,oopsy_vo_teach_fact_shorts.m4a,53,32426,no
+4,teach.fact.shoulders,Your shoulders are where your arms join your upper body.,teacher,word fact,oopsy_vo_teach_fact_shoulders.m4a,56,32482,no
+4,teach.fact.shovel,A shovel helps move soil or sand.,teacher,word fact,oopsy_vo_teach_fact_shovel.m4a,33,32515,no
+4,teach.fact.sink,A sink holds water for washing hands or things.,teacher,word fact,oopsy_vo_teach_fact_sink.m4a,47,32562,no
+4,teach.fact.sister,A sister is a girl or woman who is your sibling.,teacher,word fact,oopsy_vo_teach_fact_sister.m4a,48,32610,no
+4,teach.fact.skipping_rope,A skipping rope is a rope used for jumping and play.,teacher,word fact,oopsy_vo_teach_fact_skipping_rope.m4a,52,32662,no
+4,teach.fact.skirt,A skirt is a piece of clothing that hangs from the waist.,teacher,word fact,oopsy_vo_teach_fact_skirt.m4a,57,32719,no
+4,teach.fact.sky,The sky is the space above us where we see clouds and stars.,teacher,word fact,oopsy_vo_teach_fact_sky.m4a,60,32779,no
+4,teach.fact.sloth,A sloth moves slowly and spends lots of time in trees.,teacher,word fact,oopsy_vo_teach_fact_sloth.m4a,54,32833,no
+4,teach.fact.snail,A snail moves slowly and many have a shell.,teacher,word fact,oopsy_vo_teach_fact_snail.m4a,43,32876,no
+4,teach.fact.snake,A snake moves without legs.,teacher,word fact,oopsy_vo_teach_fact_snake.m4a,27,32903,no
+4,teach.fact.snow,Snow is made of tiny ice crystals that fall from clouds.,teacher,word fact,oopsy_vo_teach_fact_snow.m4a,56,32959,no
+4,teach.fact.snowman,A snowman is a figure made from snow.,teacher,word fact,oopsy_vo_teach_fact_snowman.m4a,37,32996,no
+4,teach.fact.soap,Soap helps us wash away dirt.,teacher,word fact,oopsy_vo_teach_fact_soap.m4a,29,33025,no
+4,teach.fact.socks,Socks are soft clothes for your feet.,teacher,word fact,oopsy_vo_teach_fact_socks.m4a,37,33062,no
+4,teach.fact.soup,Soup is food made with liquid and other ingredients.,teacher,word fact,oopsy_vo_teach_fact_soup.m4a,52,33114,no
+4,teach.fact.spade,A spade is a tool for digging soil or sand.,teacher,word fact,oopsy_vo_teach_fact_spade.m4a,43,33157,no
+4,teach.fact.spanner,A spanner is a grown-up tool for turning nuts and bolts.,teacher,word fact,oopsy_vo_teach_fact_spanner.m4a,56,33213,no
+4,teach.fact.sphere,A sphere is a round solid shape like a ball.,teacher,word fact,oopsy_vo_teach_fact_sphere.m4a,44,33257,no
+4,teach.fact.spider,A spider has eight legs.,teacher,word fact,oopsy_vo_teach_fact_spider.m4a,24,33281,no
+4,teach.fact.spinach,Spinach is a vegetable with green leaves.,teacher,word fact,oopsy_vo_teach_fact_spinach.m4a,41,33322,no
+4,teach.fact.spiral,A spiral is a curve that winds around a centre.,teacher,word fact,oopsy_vo_teach_fact_spiral.m4a,47,33369,no
+4,teach.fact.sponge,A sponge has small holes that can soak up water.,teacher,word fact,oopsy_vo_teach_fact_sponge.m4a,48,33417,no
+4,teach.fact.spoon,A spoon has a rounded end that helps scoop food.,teacher,word fact,oopsy_vo_teach_fact_spoon.m4a,48,33465,no
+4,teach.fact.sprinkles,Sprinkles are tiny colourful pieces used to decorate sweet foods.,teacher,word fact,oopsy_vo_teach_fact_sprinkles.m4a,65,33530,no
+4,teach.fact.square,A square has four equal sides and four square corners.,teacher,word fact,oopsy_vo_teach_fact_square.m4a,54,33584,no
+4,teach.fact.squid,A squid is a sea animal with arms and two longer tentacles.,teacher,word fact,oopsy_vo_teach_fact_squid.m4a,59,33643,no
+4,teach.fact.squirrel,Many squirrels have bushy tails and climb trees.,teacher,word fact,oopsy_vo_teach_fact_squirrel.m4a,48,33691,no
+4,teach.fact.stairs,Stairs are steps that lead up or down.,teacher,word fact,oopsy_vo_teach_fact_stairs.m4a,38,33729,no
+4,teach.fact.star,A star is a huge ball of hot gas that gives light.,teacher,word fact,oopsy_vo_teach_fact_star.m4a,50,33779,no
+4,teach.fact.starfish,A starfish is a sea animal shaped like a star.,teacher,word fact,oopsy_vo_teach_fact_starfish.m4a,46,33825,no
+4,teach.fact.starmould,A star mould makes a star shape in soft play material.,teacher,word fact,oopsy_vo_teach_fact_starmould.m4a,54,33879,no
+4,teach.fact.stick,A stick is a small piece of wood from a tree or plant.,teacher,word fact,oopsy_vo_teach_fact_stick.m4a,54,33933,no
+4,teach.fact.stingray,A stingray is a flat fish that swims with wide fins.,teacher,word fact,oopsy_vo_teach_fact_stingray.m4a,52,33985,no
+4,teach.fact.storm,"A storm can bring strong wind, rain or thunder.",teacher,word fact,oopsy_vo_teach_fact_storm.m4a,47,34032,no
+4,teach.fact.strawberry,A strawberry is a red fruit with tiny seeds on its outside.,teacher,word fact,oopsy_vo_teach_fact_strawberry.m4a,59,34091,no
+4,teach.fact.streamer,A streamer is a long strip of colourful decoration.,teacher,word fact,oopsy_vo_teach_fact_streamer.m4a,51,34142,no
+4,teach.fact.sugar,Sugar is a sweet ingredient used in some foods.,teacher,word fact,oopsy_vo_teach_fact_sugar.m4a,47,34189,no
+4,teach.fact.sun,The sun gives us light and warmth.,teacher,word fact,oopsy_vo_teach_fact_sun.m4a,34,34223,no
+4,teach.fact.sunflower,A sunflower has a large flower that is often yellow.,teacher,word fact,oopsy_vo_teach_fact_sunflower.m4a,52,34275,no
+4,teach.fact.sunrise,Sunrise is when the sun appears in the morning.,teacher,word fact,oopsy_vo_teach_fact_sunrise.m4a,47,34322,no
+4,teach.fact.sunset,Sunset is when the sun goes down in the evening.,teacher,word fact,oopsy_vo_teach_fact_sunset.m4a,48,34370,no
+4,teach.fact.supermarket,A supermarket is a large shop that sells food and other things.,teacher,word fact,oopsy_vo_teach_fact_supermarket.m4a,63,34433,no
+4,teach.fact.swan,A swan is a bird with a long neck.,teacher,word fact,oopsy_vo_teach_fact_swan.m4a,34,34467,no
+4,teach.fact.sweet_potato,A sweet potato grows underground and can have orange flesh.,teacher,word fact,oopsy_vo_teach_fact_sweet_potato.m4a,59,34526,no
+4,teach.fact.swing,A swing is a seat that moves back and forth.,teacher,word fact,oopsy_vo_teach_fact_swing.m4a,44,34570,no
+4,teach.fact.table,A table has a flat top for putting things on.,teacher,word fact,oopsy_vo_teach_fact_table.m4a,45,34615,no
+4,teach.fact.tail,Many animals have a tail at the back of their body.,teacher,word fact,oopsy_vo_teach_fact_tail.m4a,51,34666,no
+4,teach.fact.tambourine,A tambourine makes sound when shaken or tapped.,teacher,word fact,oopsy_vo_teach_fact_tambourine.m4a,47,34713,no
+4,teach.fact.tap,A tap lets water flow from a pipe.,teacher,word fact,oopsy_vo_teach_fact_tap.m4a,34,34747,no
+4,teach.fact.tape_measure,A tape measure helps measure how long something is.,teacher,word fact,oopsy_vo_teach_fact_tape_measure.m4a,51,34798,no
+4,teach.fact.tea_towel,A tea towel is a cloth for drying dishes.,teacher,word fact,oopsy_vo_teach_fact_tea_towel.m4a,41,34839,no
+4,teach.fact.teacher,A teacher helps people learn new things.,teacher,word fact,oopsy_vo_teach_fact_teacher.m4a,40,34879,no
+4,teach.fact.teddy,A teddy is a soft toy bear.,teacher,word fact,oopsy_vo_teach_fact_teddy.m4a,27,34906,no
+4,teach.fact.teeth,Your teeth help you bite and chew food.,teacher,word fact,oopsy_vo_teach_fact_teeth.m4a,39,34945,no
+4,teach.fact.television,A television shows pictures and plays sounds.,teacher,word fact,oopsy_vo_teach_fact_television.m4a,45,34990,no
+4,teach.fact.thongs,Thongs are open shoes with a strap between the toes.,teacher,word fact,oopsy_vo_teach_fact_thongs.m4a,52,35042,no
+4,teach.fact.tiger,A tiger is a big cat with stripes.,teacher,word fact,oopsy_vo_teach_fact_tiger.m4a,34,35076,no
+4,teach.fact.toaster,A toaster warms and browns bread. Let a grown-up use it.,teacher,word fact,oopsy_vo_teach_fact_toaster.m4a,56,35132,no
+4,teach.fact.toes,Your toes help you balance when you stand and walk.,teacher,word fact,oopsy_vo_teach_fact_toes.m4a,51,35183,no
+4,teach.fact.toilet,A toilet is a place to use when you need to wee or poo.,teacher,word fact,oopsy_vo_teach_fact_toilet.m4a,55,35238,no
+4,teach.fact.tomato,A tomato is a juicy fruit often used as a vegetable.,teacher,word fact,oopsy_vo_teach_fact_tomato.m4a,52,35290,no
+4,teach.fact.tongs,Tongs help pick up things by squeezing their two sides.,teacher,word fact,oopsy_vo_teach_fact_tongs.m4a,55,35345,no
+4,teach.fact.tongue,Your tongue helps you taste food and make sounds.,teacher,word fact,oopsy_vo_teach_fact_tongue.m4a,49,35394,no
+4,teach.fact.toolbox,A toolbox holds tools.,teacher,word fact,oopsy_vo_teach_fact_toolbox.m4a,22,35416,no
+4,teach.fact.toothbrush,A toothbrush helps clean your teeth.,teacher,word fact,oopsy_vo_teach_fact_toothbrush.m4a,36,35452,no
+4,teach.fact.toothpaste,Toothpaste helps clean teeth. A grown-up can help you use it.,teacher,word fact,oopsy_vo_teach_fact_toothpaste.m4a,61,35513,no
+4,teach.fact.torch,A torch gives portable light.,teacher,word fact,oopsy_vo_teach_fact_torch.m4a,29,35542,no
+4,teach.fact.tortoise,A tortoise has a hard shell and lives on land.,teacher,word fact,oopsy_vo_teach_fact_tortoise.m4a,46,35588,no
+4,teach.fact.tow_truck,A tow truck helps move a car that cannot drive.,teacher,word fact,oopsy_vo_teach_fact_tow_truck.m4a,47,35635,no
+4,teach.fact.towel,A towel is a cloth used to dry things.,teacher,word fact,oopsy_vo_teach_fact_towel.m4a,38,35673,no
+4,teach.fact.toy_car,A toy car is a small car to play with.,teacher,word fact,oopsy_vo_teach_fact_toy_car.m4a,38,35711,no
+4,teach.fact.tractor,A tractor helps farmers do jobs on a farm.,teacher,word fact,oopsy_vo_teach_fact_tractor.m4a,42,35753,no
+4,teach.fact.train,A train travels along railway tracks.,teacher,word fact,oopsy_vo_teach_fact_train.m4a,37,35790,no
+4,teach.fact.train_set,A train set is a toy railway with little trains.,teacher,word fact,oopsy_vo_teach_fact_train_set.m4a,48,35838,no
+4,teach.fact.train_station,A train station is where people can get on and off trains.,teacher,word fact,oopsy_vo_teach_fact_train_station.m4a,58,35896,no
+4,teach.fact.tram,A tram carries people along tracks in a town or city.,teacher,word fact,oopsy_vo_teach_fact_tram.m4a,53,35949,no
+4,teach.fact.tree,"A tree has a trunk, branches and leaves or needles.",teacher,word fact,oopsy_vo_teach_fact_tree.m4a,51,36000,no
+4,teach.fact.trex,T. rex was a dinosaur with a big head and little arms.,teacher,word fact,oopsy_vo_teach_fact_trex.m4a,54,36054,no
+4,teach.fact.triangle,A triangle has three sides and three corners.,teacher,word fact,oopsy_vo_teach_fact_triangle.m4a,45,36099,no
+4,teach.fact.truck,A truck carries things from one place to another.,teacher,word fact,oopsy_vo_teach_fact_truck.m4a,49,36148,no
+4,teach.fact.trumpet,A trumpet makes music when someone blows into its mouthpiece.,teacher,word fact,oopsy_vo_teach_fact_trumpet.m4a,61,36209,no
+4,teach.fact.tummy,Your tummy is the front part of your body below your chest.,teacher,word fact,oopsy_vo_teach_fact_tummy.m4a,59,36268,no
+4,teach.fact.turkey,A turkey is a bird that can spread its tail feathers.,teacher,word fact,oopsy_vo_teach_fact_turkey.m4a,53,36321,no
+4,teach.fact.turtle,A turtle has a hard shell that helps protect its body.,teacher,word fact,oopsy_vo_teach_fact_turtle.m4a,54,36375,no
+4,teach.fact.ufo,UFO means an object in the sky that has not been identified.,teacher,word fact,oopsy_vo_teach_fact_ufo.m4a,60,36435,no
+4,teach.fact.ukulele,A ukulele is a small instrument with strings.,teacher,word fact,oopsy_vo_teach_fact_ukulele.m4a,45,36480,no
+4,teach.fact.umbrella,An umbrella helps shield us from rain or sun.,teacher,word fact,oopsy_vo_teach_fact_umbrella.m4a,45,36525,no
+4,teach.fact.uncle,An uncle is someone you may call part of your family.,teacher,word fact,oopsy_vo_teach_fact_uncle.m4a,53,36578,no
+4,teach.fact.unicorn,A unicorn is a make-believe animal with one horn.,teacher,word fact,oopsy_vo_teach_fact_unicorn.m4a,49,36627,no
+4,teach.fact.ute,A ute has an open space at the back for carrying things.,teacher,word fact,oopsy_vo_teach_fact_ute.m4a,56,36683,no
+4,teach.fact.vacuum,A vacuum cleaner helps pick up dust and dirt.,teacher,word fact,oopsy_vo_teach_fact_vacuum.m4a,45,36728,no
+4,teach.fact.van,A van is a vehicle with room for people or things.,teacher,word fact,oopsy_vo_teach_fact_van.m4a,50,36778,no
+4,teach.fact.vanilla,Vanilla is a flavour that comes from a plant.,teacher,word fact,oopsy_vo_teach_fact_vanilla.m4a,45,36823,no
+4,teach.fact.vegetable_patch,A vegetable patch is a place where vegetables grow.,teacher,word fact,oopsy_vo_teach_fact_vegetable_patch.m4a,51,36874,no
+4,teach.fact.vet,A vet helps look after animals when they are sick or hurt.,teacher,word fact,oopsy_vo_teach_fact_vet.m4a,58,36932,no
+4,teach.fact.violin,A violin makes music when its strings are played with a bow.,teacher,word fact,oopsy_vo_teach_fact_violin.m4a,60,36992,no
+4,teach.fact.volcano,A volcano is an opening in the Earth where hot melted rock comes out.,teacher,word fact,oopsy_vo_teach_fact_volcano.m4a,69,37061,no
+4,teach.fact.wafer,"A wafer is a thin, light, crisp food.",teacher,word fact,oopsy_vo_teach_fact_wafer.m4a,37,37098,no
+4,teach.fact.wallaby,A wallaby is an animal that hops on its strong back legs.,teacher,word fact,oopsy_vo_teach_fact_wallaby.m4a,57,37155,no
+4,teach.fact.wand,A wand is a little stick used in pretend magic play.,teacher,word fact,oopsy_vo_teach_fact_wand.m4a,52,37207,no
+4,teach.fact.watering_can,A watering can holds water for plants.,teacher,word fact,oopsy_vo_teach_fact_watering_can.m4a,38,37245,no
+4,teach.fact.watermelon,A watermelon is a large juicy fruit with a thick rind.,teacher,word fact,oopsy_vo_teach_fact_watermelon.m4a,54,37299,no
+4,teach.fact.wattle,Wattle is an Australian plant that often has little yellow flowers.,teacher,word fact,oopsy_vo_teach_fact_wattle.m4a,67,37366,no
+4,teach.fact.wave,A wave is water moving up and down.,teacher,word fact,oopsy_vo_teach_fact_wave.m4a,35,37401,no
+4,teach.fact.whale,A whale is a large mammal that lives in water and breathes air.,teacher,word fact,oopsy_vo_teach_fact_whale.m4a,63,37464,no
+4,teach.fact.wheel,A wheel is a round part that turns to help things move.,teacher,word fact,oopsy_vo_teach_fact_wheel.m4a,55,37519,no
+4,teach.fact.wheelbarrow,A wheelbarrow has a wheel and handles for carrying things.,teacher,word fact,oopsy_vo_teach_fact_wheelbarrow.m4a,58,37577,no
+4,teach.fact.whisk,A whisk helps mix ingredients together.,teacher,word fact,oopsy_vo_teach_fact_whisk.m4a,39,37616,no
+4,teach.fact.whiskers,A cat uses its whiskers to sense things nearby.,teacher,word fact,oopsy_vo_teach_fact_whiskers.m4a,47,37663,no
+4,teach.fact.whistle,A whistle makes a sound when air is blown through it.,teacher,word fact,oopsy_vo_teach_fact_whistle.m4a,53,37716,no
+4,teach.fact.wind,Wind is air moving around us.,teacher,word fact,oopsy_vo_teach_fact_wind.m4a,29,37745,no
+4,teach.fact.window,A window lets light into a building.,teacher,word fact,oopsy_vo_teach_fact_window.m4a,36,37781,no
+4,teach.fact.wolf,A wolf is a wild animal related to dogs.,teacher,word fact,oopsy_vo_teach_fact_wolf.m4a,40,37821,no
+4,teach.fact.wombat,A wombat is an Australian animal that digs burrows.,teacher,word fact,oopsy_vo_teach_fact_wombat.m4a,51,37872,no
+4,teach.fact.worm,An earthworm has a soft body and moves through soil.,teacher,word fact,oopsy_vo_teach_fact_worm.m4a,52,37924,no
+4,teach.fact.xylophone,A xylophone makes different notes when its bars are tapped.,teacher,word fact,oopsy_vo_teach_fact_xylophone.m4a,59,37983,no
+4,teach.fact.yacht,A yacht is a boat that people may use for fun or sport.,teacher,word fact,oopsy_vo_teach_fact_yacht.m4a,55,38038,no
+4,teach.fact.yak,A yak has long shaggy hair and lives in cold mountain areas.,teacher,word fact,oopsy_vo_teach_fact_yak.m4a,60,38098,no
+4,teach.fact.yoghurt,Yoghurt is a soft food made by culturing milk.,teacher,word fact,oopsy_vo_teach_fact_yoghurt.m4a,46,38144,no
+4,teach.fact.yoyo,A yo-yo is a toy that goes up and down on a string.,teacher,word fact,oopsy_vo_teach_fact_yoyo.m4a,51,38195,no
+4,teach.fact.zebra,A zebra is an African animal with black and white stripes.,teacher,word fact,oopsy_vo_teach_fact_zebra.m4a,58,38253,no
+4,teach.fact.zigzag,A zigzag is a line that turns one way and then the other.,teacher,word fact,oopsy_vo_teach_fact_zigzag.m4a,57,38310,no
+4,teach.fact.zoo,A zoo is a place where people can learn about different animals.,teacher,word fact,oopsy_vo_teach_fact_zoo.m4a,64,38374,no
+4,teach.fact.zucchini,A zucchini is a long summer squash.,teacher,word fact,oopsy_vo_teach_fact_zucchini.m4a,35,38409,no

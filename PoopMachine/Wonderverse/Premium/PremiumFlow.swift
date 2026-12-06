@@ -294,7 +294,7 @@ struct CelebrationView: View {
             start = Date()
             Sfx.tada()
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { Sfx.giggle() }
-            FunnyVoice.shared.line(name.map { "Hooray, \($0)! Let's play!" } ?? "Hooray! Let's play!", as: .oopsy)
+            if name != nil || !VoiceLibrary.shared.playIfRecorded("oopsy.hooray") { FunnyVoice.shared.line(name.map { "Hooray, \($0)! Let's play!" } ?? "Hooray! Let's play!", as: .oopsy) }   // a name is always device speech
             DispatchQueue.main.asyncAfter(deadline: .now() + 2.2) { withAnimation { showButton = true } }
         }
     }
