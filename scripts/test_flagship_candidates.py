@@ -133,7 +133,18 @@ shutil.copy(P(t.name, 'upm_machine_wobble_00.png'), P(t.name, 'upm_machine_wobbl
 check(not r['fails'] and any('identical bytes' in n for n in r['notes']), f'held frame: note only ({r["fails"]})')
 t.cleanup()
 
-print(f'Flagship candidate preflight (synthetic fixtures, 12 rule groups): {len(FAILS)} fails')
+# 13. the real sheet's other flagship rows parse to exact files (alternatives, letter ranges, '(exists)' skipped)
+CSV = os.path.join(C.ROOT, 'art/handoff/flagship_assets.csv')
+dino = {e['name']: e for e in C.load_spec('dinoNursery', CSV)}
+check(all(dino.get(n, {}).get('size') == (640, 820) and dino[n]['anchor'] == 'bottom-centre' for n in ('dino_egg_spotty', 'dino_egg_stripy', 'dino_egg_dotty')),
+      'dino eggs: three 640x820 bottom-centre files')
+check('obj_egg_cracked' not in dino and not any(n.startswith('obj_baby_') for n in dino), "'(exists)' rows are not expected again")
+cw = {e['name']: e for e in C.load_spec('carWash', CSV)}
+check(cw.get('carwash_drop', {}).get('size') == (64, 128) and 'Sprites' not in cw, 'carwash_drop 64x128; folder names never become files')
+abc = [n for n in C.load_spec('alphabetVillage', CSV) if n['name'].startswith('abc_block_') and n['kind'] == 'sprite']
+check(len(abc) == 26, f'abc_block_a..z = 26 files ({len(abc)})')
+
+print(f'Flagship candidate preflight (synthetic fixtures, 13 rule groups): {len(FAILS)} fails')
 if __name__ == '__main__':                      # check_logic loads this with runpy and reads FAILS: never exit there
     for f in FAILS: print('FAIL', f)
     sys.exit(1 if FAILS else 0)

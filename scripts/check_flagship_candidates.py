@@ -36,19 +36,34 @@ def load_spec(game, csv_path):
     for r in csv.DictReader(open(csv_path, encoding='utf-8')):
         if r['game'] != game or r['kind'] != 'art':
             continue
-        paths = [p.strip() for p in r['path or key'].split(' / ')]
-        sizes = [s.strip() for s in r['pixels'].split(' / ')]
-        folder = os.path.dirname(paths[0])
+        raw = [p.strip() for p in re.split(r' / | \+ ', r['path or key'])]
+        sizes = [re.sub(r'\s*\(.*?\)', '', s).strip() for s in r['pixels'].split(' / ')]
+        folder = re.match(r'((?:PoopMachine/)?(?:[A-Z][A-Za-z]*/)*)', raw[0]).group(1).rstrip('/')
+        paths = []
+        for p in raw:                                 # 'x (exists)' is already bundled; 'clips' is described in the clip column
+            if p == 'clips' or re.search(r'\(exists?\)', p):
+                continue
+            p = re.sub(r'\s*\(.*?\)', '', p)
+            m = re.match(r'((?:PoopMachine/)?(?:[A-Z][A-Za-z]*/)*)([a-z]\w*_\w+)((?:/[a-z]\w*)+)(\.\w+)$', p)
+            if m:                                     # 'dino_egg_spotty/stripy/dotty.png' = three files
+                head = m.group(2); stem = head.rsplit('_', 1)[0] + '_'
+                paths += [m.group(1) + n + m.group(4) for n in [head] + [stem + a for a in m.group(3).strip('/').split('/')]]
+            else:
+                paths.append(p)
+        if not paths:
+            continue
         fmt = r['format'].lower()
         anchor = ('bottom-centre' if 'bottom-centre' in fmt else 'hinge-bottom-left' if 'hinge at bottom-left' in fmt
                   else 'circular' if 'exactly circular' in fmt else 'centre' if 'centre pivot' in fmt or 'pivot at centre' in fmt else None)
         bases = []
         for i, p in enumerate(paths):
-            p = p if '/' in p else os.path.join(folder, p)
+            p = p if p.startswith('PoopMachine/') else os.path.join(folder, p)
             w, h = (int(v) for v in sizes[min(i, len(sizes) - 1)].split('x'))
             stem, ext = os.path.splitext(os.path.basename(p))
             m = re.match(r'(.*?)(\d+)\.\.(\d+)$', stem)
-            names = [f'{m.group(1)}{k}' for k in range(int(m.group(2)), int(m.group(3)) + 1)] if m else [stem]
+            ml = re.match(r'(.*?)([a-z])\.\.([a-z])$', stem)          # 'abc_block_a..z' = 26 files
+            names = ([f'{m.group(1)}{k}' for k in range(int(m.group(2)), int(m.group(3)) + 1)] if m else
+                     [ml.group(1) + chr(c) for c in range(ord(ml.group(2)), ord(ml.group(3)) + 1)] if ml else [stem])
             for n in names:
                 e = dict(name=n, ext=ext.lower(), path=os.path.join(os.path.dirname(p), n + ext), size=(w, h),
                          kind='scene' if ext.lower() in ('.jpg', '.jpeg') else 'sprite', anchor=anchor, clip=None)
