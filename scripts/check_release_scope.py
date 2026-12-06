@@ -63,6 +63,9 @@ for g in OWNER_LEARN + OWNER_FUN:
     if not scene: continue
     check(_covers(scene, 'accessibilityActionNames'), f'{g} ({scene}): no VoiceOver actions')
     check(_covers(scene, 'CalmMotion'), f'{g} ({scene}): ignores Reduce Motion')
+_dt = GPV[GPV.index('final class DirectTouchUIView'):GPV.index('override func touchesBegan', GPV.index('final class DirectTouchUIView'))]
+check('accessibilityTraits = .allowsDirectInteraction' in _dt and 'isAccessibilityElement = true' in _dt,
+      'classic release games: the touch canvas must allow VoiceOver direct interaction')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
     print(f'Release scope (25 games: 15 LEARN + 10 FUN; 89 in source): {len(FAILS)} fails')

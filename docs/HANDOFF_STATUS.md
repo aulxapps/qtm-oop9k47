@@ -185,6 +185,7 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
     - `WonderverseUITests` expected ABC, Bubble Pop and Flush in the child libraries. They now expect Counting in LEARN and no out-of-scope or unapproved game in FUN.
     - `CatalogAndAssetTests`' rule that an original stays until its replacement is ready now applies only to release games (`traceLetters` is outside the 25).
   - `check_release_scope.py` now also requires every release game's scene, or its kit, to offer VoiceOver actions and honour Reduce Motion. The two gaps it found, Dinosaur Nursery and Phonics Express, are fixed. New unit test: `PlaygroundPlaceTests`.
+  - The 6 classic release games (Colours & Shapes, Colour Sort, Shape Catcher, Animal Safari, Body Parts, Feelings) were invisible to VoiceOver. Their touch canvas now allows direct interaction, so VoiceOver passes touches to the game (guarded in `check_release_scope.py`).
   - It still can't type-check: a real compile is the only proof. That's not a compile: this branch hasn't been compiled since 436f8ba.
 - **Starting it:** Claude couldn't start it from here, because a permissions check refused the browser access. The owner or user starts it once in Codemagic: Apps → this app → Start new build → branch `premium/wonderverse` → workflow `oopsy-native-verification`.
 - **Result:** the run writes `release/verification.json` and diagnostics. Send the build log or artifacts and Claude fixes whatever fails, in one pass.

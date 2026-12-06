@@ -148,6 +148,12 @@ final class DirectTouchUIView: UIView {
         super.init(frame: frame)
         isMultipleTouchEnabled = true
         backgroundColor = .clear
+        // VoiceOver: the classic games are free-touch play, so the canvas passes touches straight to the game
+        // (direct interaction) instead of being invisible to VoiceOver and unplayable.
+        isAccessibilityElement = true
+        accessibilityTraits = .allowsDirectInteraction
+        accessibilityLabel = "Play area"
+        accessibilityHint = "Touch the screen to play."
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
 
