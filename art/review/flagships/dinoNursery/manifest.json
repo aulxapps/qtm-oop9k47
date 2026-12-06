@@ -6,18 +6,18 @@
   "files": [
     {
       "file": "dino_egg_dotty.png",
-      "sha256": "430375350f69490d1d4295e9cfb1ba422fe493aefe943e3776ab5be1d98c3c6d",
-      "source": "Original OpenAI image generation for OOPSY; mint glossy toy egg with coral dots; no sampled or third-party material"
+      "sha256": "96e1ca262c9234126dbcaf7183b03d4a17a767bc0518bb5d7e7aa0daba5b9a42",
+      "source": "Original OpenAI image generation for OOPSY; mint glossy toy egg with sky-blue dots; deterministic colour correction, alpha cleanup and bottom-anchor placement; no sampled or third-party material"
     },
     {
       "file": "dino_egg_spotty.png",
-      "sha256": "3c473d4628fa6f751b45d1c153713f39bfc18a040b3ca8bc312466b66f846f88",
-      "source": "Original OpenAI image generation for OOPSY; peach glossy toy egg with lilac and cream spots; no sampled or third-party material"
+      "sha256": "e2c89fcc26b24a48dc3109f184948c79a604f8d1886427c423edec455eafe988",
+      "source": "Original OpenAI image generation for OOPSY; peach glossy toy egg with lilac and cream spots; deterministic alpha cleanup and bottom-anchor placement; no sampled or third-party material"
     },
     {
       "file": "dino_egg_stripy.png",
-      "sha256": "6e5bbf94a7db6e9ab68156bd4659882626536082fd23dc1a146dc4c5538186b8",
-      "source": "Original OpenAI image generation for OOPSY; lavender glossy toy egg with mint, yellow and coral bands; no sampled or third-party material"
+      "sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+      "source": "Original OpenAI image generation for OOPSY; lavender glossy toy egg with mint, yellow and sky-blue bands; deterministic colour correction, alpha cleanup and bottom-anchor placement; no sampled or third-party material"
     }
   ]
 }
