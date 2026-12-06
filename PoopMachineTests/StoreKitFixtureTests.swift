@@ -62,7 +62,11 @@ final class StoreKitFixtureTests: XCTestCase {
         let tx = try XCTUnwrap(bought)
         let paid = await access(); XCTAssertTrue(paid.canPlay)
         try session.refundTransaction(identifier: UInt(tx.id))
-        let after = await access(); XCTAssertEqual(after, .locked)
+        // StoreKit delivers the revocation asynchronously (build 6b158dec read the entitlement ~immediately and still
+        // saw it): wait up to 10 s for it to land, as the app does via Transaction.updates, then require locked.
+        var after = await access()
+        for _ in 0..<40 where after != .locked { try await Task.sleep(nanoseconds: 250_000_000); after = await access() }
+        XCTAssertEqual(after, .locked)
     }
 
     func testAskToBuyIsPendingAndUnlocksNothing() async throws {
