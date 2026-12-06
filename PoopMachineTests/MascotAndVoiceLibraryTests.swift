@@ -107,7 +107,7 @@ final class MascotVoiceTests: XCTestCase {
 /// clips convert into the engine format on the device.
 final class SampleFXTests: XCTestCase {
     func testEveryEffectHasAFallbackAndAStableFile() {
-        XCTAssertEqual(SampleFX.allCases.filter(\.isNew).count, 34)
+        XCTAssertEqual(SampleFX.allCases.filter(\.isNew).count, 35)
         for e in SampleFX.allCases {
             XCTAssertFalse(Synth.samples(for: e.fallback).isEmpty, "\(e) has no audible fallback")
             XCTAssertTrue(e.file.hasPrefix(e.isNew ? "oopsy_fx_" : "oopsy_preview_"))

@@ -493,7 +493,10 @@ final class CarWashScene: WonderScene {
         if tool == .dryer, Int.random(in: 0..<4) == 0 { Burst.emit(.sparkles, at: scenePoint, in: self, count: 2, scale: 0.6) }
         if tool == .polish, touched, Int.random(in: 0..<3) == 0 { Burst.emit(.sparkles, at: scenePoint, in: self, count: 3, scale: 0.7) }
         if tool == .water, touched, drips.count < 40, Int.random(in: 0..<2) == 0 {
-            let d = SKSpriteNode.glow(color: UIColor(red: 0.75, green: 0.9, blue: 1, alpha: 1), radius: .random(in: 6...11))
+            let r = CGFloat.random(in: 6...11)
+            let d: SKSpriteNode
+            if let tex = ArtLoader.texture("carwash_drop") { d = SKSpriteNode(texture: tex); d.size = CGSize(width: r * 1.4, height: r * 2.8) }   // 3D drop art when supplied
+            else { d = SKSpriteNode.glow(color: UIColor(red: 0.75, green: 0.9, blue: 1, alpha: 1), radius: r) }
             d.blendMode = .alpha; d.alpha = 0.9; d.zPosition = 7
             d.position = CGPoint(x: p.x + .random(in: -30...30), y: p.y + .random(in: -20...20))
             car.addChild(d); drips.append(d)
@@ -502,9 +505,9 @@ final class CarWashScene: WonderScene {
             lastSqueak = t
             switch tool {
             case .soap, .brush: Sfx.fx(.scrub, minInterval: 2.0)
-            case .water: if Int.random(in: 0..<4) == 0 { Sfx.splash() }     // accents over the spray loop
+            case .water: if Int.random(in: 0..<4) == 0 { Sfx.fx(.splash, volume: 0.6, minInterval: 0.8) }   // real splash accents over the spray loop
             case .dryer: break                                                 // dryerAir loop
-            case .polish: Sfx.squeak()
+            case .polish: Sfx.fx(.polishSqueak, volume: 0.8, minInterval: 0.9)
             case .paint: break
             }
         }

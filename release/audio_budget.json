@@ -4,8 +4,8 @@
   "reserved": [
     {
       "owner": "ChatGPT (producer)",
-      "what": "game effects not yet delivered (art/handoff/effects_batch_30.csv: 9 optional + 3 Ultimate Poop Machine + munch)",
-      "count": 13
+      "what": "game effects not yet delivered (art/handoff/effects_batch_30.csv: 9 optional + 3 Poop Machine + munch + polish squeak)",
+      "count": 14
     }
   ],
   "voice_folder": "PoopMachine/Audio/VoiceLibrary",
@@ -51,7 +51,8 @@
       "oopsy_fx_machine_chomp.wav": "Ultimate Poop Machine: food goes into the hopper",
       "oopsy_fx_gear_churn.wav": "Ultimate Poop Machine: turning the crank",
       "oopsy_fx_plop_squish.wav": "Ultimate Poop Machine: a poop comes out of the chute",
-      "oopsy_fx_munch.wav": "Dinosaur Nursery: a baby eats"
+      "oopsy_fx_munch.wav": "Dinosaur Nursery: a baby eats",
+      "oopsy_fx_polish_squeak.wav": "Car Wash: polishing"
     },
     "reused_existing": {
       "oopsy_preview_duck_quack_cartoon.wav": "every synthesised quack",

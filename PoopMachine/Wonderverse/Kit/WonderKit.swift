@@ -297,7 +297,8 @@ enum SampleFX: String, CaseIterable {
          dinoRoar = "dino_roar", flush = "toilet_flush", toot = "cartoon_toot", scrub = "soap_scrub", sparkle = "magic_sparkle",
          stir = "cooking_stir",
          machineChomp = "machine_chomp", gearChurn = "gear_churn", plopSquish = "plop_squish",  // Ultimate Poop Machine (flagship set)
-         munch                                                                                     // Dinosaur Nursery (flagship set)
+         munch,                                                                                    // Dinosaur Nursery (flagship set)
+         polishSqueak = "polish_squeak"                                                            // Car Wash (flagship set)
     // existing original clips reused (OopsyPreview), no new file
     case quack, bloop
 
@@ -348,6 +349,7 @@ enum SampleFX: String, CaseIterable {
         case .gearChurn: return .wobble(1)
         case .plopSquish: return .plop(3)
         case .munch: return .chomp
+        case .polishSqueak: return .squeak(1)
         }
     }
 
