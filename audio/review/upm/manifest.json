@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-06",
+  "status": "review candidates; independent listening/content validation required before ingest",
+  "spending": "existing prepaid Starter credits only; no plan changes or purchases",
+  "note": "Prompt/voice and generation confirmed in web UI; audio decoded and screened for duration/levels/uniqueness. No independent human listening claim. Held batch 6 recordings not overwritten.",
+  "files": [
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_feed_me_first.m4a",
+      "key": "game.ultimatePoopMachine.feed_me_first",
+      "kind": "voice",
+      "prompt": "Feed me first!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "7afbe996e1c757857ff655ab014afbd7ffa4f567d9011c4545c2882eb99a150d",
+      "original_sha256": "c4b6730db7f7980b38e381386fa48bc0d98d7111d892809b22c65357713096fa",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.567007"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-18.1",
+        "max_volume": "-1.5"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_i_m_too_full_turn_the_crank_first.m4a",
+      "key": "game.ultimatePoopMachine.i_m_too_full_turn_the_crank_first",
+      "kind": "voice",
+      "prompt": "I'm too full! Turn the crank first!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "7823ce0e7df0ded55e9cf8e047768e8dd5998ba16cdeec10a8c6706559535567",
+      "original_sha256": "51bf05beb10a0b786c5e5e317ec53a6d48fd592f120c5e96f6826b11130812af",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.396009"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-20.0",
+        "max_volume": "-3.2"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_it_s_full_turn_the_crank_round_and_round.m4a",
+      "key": "game.ultimatePoopMachine.it_s_full_turn_the_crank_round_and_round",
+      "kind": "voice",
+      "prompt": "It's full! Turn the crank! Round and round!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "535826a7666f5b7cb1035ebb899cb1a4a42b43bc91a6397781b8ddbfe7371b8d",
+      "original_sha256": "f3e3a34396940e210bc83f1fafd125fbbb7911e56c64f2b3413b7158f76d8c3b",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "4.205011"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-19.3",
+        "max_volume": "-0.9"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_plop_out_it_comes_drag_it_to_the_toilet.m4a",
+      "key": "game.ultimatePoopMachine.plop_out_it_comes_drag_it_to_the_toilet",
+      "kind": "voice",
+      "prompt": "Plop! Out it comes! Drag it to the toilet!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "1458fd75179664c16fa154ea353f1b4db609090e298a01984615ccdfabcf558f",
+      "original_sha256": "896b60fd3987a8fd2fb2e00787458dfe98a4dc557fe670be93991a7594e0c525",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.709002"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-16.8",
+        "max_volume": "-0.9"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_three_poops_flushed_what_a_busy_machine.m4a",
+      "key": "game.ultimatePoopMachine.three_poops_flushed_what_a_busy_machine",
+      "kind": "voice",
+      "prompt": "Three poops flushed! What a busy machine!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "c9896d4616efa263bbcb4cb969c53e0668e1196a850b4a98a8d708631b234742",
+      "original_sha256": "bccfd42b6200cd90ea2c61c9315b9c01f71043dc959696593b6b5dc3c423bf8b",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.970000"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-20.1",
+        "max_volume": "-2.0"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_welcome_to_the_ultimate_poop_machine_fee.m4a",
+      "key": "game.ultimatePoopMachine.welcome_to_the_ultimate_poop_machine_fee",
+      "kind": "voice",
+      "prompt": "Welcome to the Ultimate Poop Machine! Feed it some yummy food!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "820a131a38a56b3d8a106dffe1776036cdb984a5ca8a93d064ce73d312e69ad0",
+      "original_sha256": "f2680990ebdd6b312fe7c62152515ecbd34baf0bc65ef27532d4bec03b98d5e3",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "4.989002"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-18.9",
+        "max_volume": "-1.0"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_whoosh_bye_bye_poop.m4a",
+      "key": "game.ultimatePoopMachine.whoosh_bye_bye_poop",
+      "kind": "voice",
+      "prompt": "Whoosh! Bye bye, poop!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "aa993e9172c14f3835c935e037c3f562f9fba303b5a65947ffd28818be0cdd6f",
+      "original_sha256": "7a109465a3ff3a0e0e13dd322108e6bc3474835c3852ad542b7c0f5c0118380f",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.271995"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-15.3",
+        "max_volume": "-0.9"
+      }
+    },
+    {
+      "file": "oopsy_vo_game_ultimatePoopMachine_yum_more_food_please.m4a",
+      "key": "game.ultimatePoopMachine.yum_more_food_please",
+      "kind": "voice",
+      "prompt": "Yum! More food, please!",
+      "voice": "OOPSY \u2013 Mascot candidate A",
+      "voice_id": "SEY6HVuhAl7wbjIIBXi2",
+      "source": "ElevenLabs existing Starter credit, generation 1; AAC conversion",
+      "date": "2026-12-06",
+      "sha256": "562433d5c46da626efea39e7be3c96e007fb57b9e0ec1e00daf91648e35c5717",
+      "original_sha256": "e6572ee4a7f9efb0e066d745fc37c2311440077e407a820672e559d18215c8fc",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.586009"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-15.9",
+        "max_volume": "-1.0"
+      }
+    },
+    {
+      "file": "oopsy_fx_machine_chomp.mp3",
+      "kind": "effect",
+      "prompt": "A soft cartoon machine mouth chomping once, rubbery and silly, no voice",
+      "source": "ElevenLabs Sound Effects v3, first candidate; trimmed to meet duration bound",
+      "date": "2026-12-06",
+      "sha256": "4b77492f89f17792d7fc459f7f203c8ff89975c39e28a54874463ded5094a6cc",
+      "original_sha256": "964974ff821c5791e2ed7a0a7b8fdada2458f8acef4dbdedc0fe76298ddbd7f9",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.488000"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-37.0",
+        "max_volume": "-10.8"
+      }
+    },
+    {
+      "file": "oopsy_fx_gear_churn.mp3",
+      "kind": "effect",
+      "prompt": "Small toy gears churning and burbling for 1.5 s, cute, no clanks",
+      "source": "ElevenLabs Sound Effects v3, first candidate; trimmed to meet duration bound",
+      "date": "2026-12-06",
+      "sha256": "6ea3e3ae2f5ca1f92956b4221240ea6cbdcf7bc9d657f6ddd312b12560aa3813",
+      "original_sha256": "9f797e4e60df9b1ced97292548a63a9a170fc2b24954d6be83f323ff098482b6",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.488000"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-41.1",
+        "max_volume": "-12.2"
+      }
+    },
+    {
+      "file": "oopsy_fx_plop_squish.mp3",
+      "kind": "effect",
+      "prompt": "One soft squishy plop landing on a toy tray, silly not gross",
+      "source": "ElevenLabs Sound Effects v3, first candidate; trimmed to meet duration bound",
+      "date": "2026-12-06",
+      "sha256": "6867a318bf2d2a669e42279e457a5723b9b2394b176bd133cd15fab143969fe3",
+      "original_sha256": "4d8f0771a36758f658bc047c381744284ce3ed86f4684b352fd5e25f6039c6e3",
+      "audio": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.488000"
+        }
+      },
+      "levels_db": {
+        "mean_volume": "-32.2",
+        "max_volume": "-5.1"
+      }
+    }
+  ]
+}
