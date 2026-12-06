@@ -19,7 +19,7 @@ final class FunnyVoice {
     func say(_ text: String, minGap: CFTimeInterval = 1.6) {
         guard AppSettings.soundEnabled, AppSettings.voiceEnabled else { return }
         let now = CACurrentMediaTime()
-        guard now - lastSpoke > minGap, now > teachingUntil else { return }
+        guard now - lastSpoke > minGap, now > teachingUntil, !VoiceLibrary.shared.isPlaying else { return }
         speak(text, pitch: 1.75, rate: 0.5)
     }
 
@@ -59,6 +59,7 @@ final class FunnyVoice {
         guard !Self.suppressed else { return }
         lastSpoke = CACurrentMediaTime()
         if VoiceLibrary.shared.playLineIfRecorded(text) { return }      // approved recording of these exact words (offline)
+        VoiceLibrary.shared.stop() // a device-speech fallback must not overlap a recorded line
         RouteAudio.noteSpeech()
         if synth.isSpeaking { synth.stopSpeaking(at: .immediate) }
         let u = AVSpeechUtterance(string: text)
