@@ -6,24 +6,11 @@ oopsy_vo_mascot_celebrate_2	Yippee!
 oopsy_vo_mascot_giggle_0	Hee hee hee!
 oopsy_vo_mascot_giggle_1	Hehe, that tickles!
 oopsy_vo_mascot_giggle_2	Teehee!
-oopsy_vo_mascot_greeting_1	Hello, friend! Ready to play?
-oopsy_vo_mascot_greeting_2	Yay, you're here!
 oopsy_vo_mascot_laugh_0	Ha ha ha!
 oopsy_vo_mascot_laugh_1	Ho ho, that's so funny!
 oopsy_vo_mascot_surprise_0	Ooh!
 oopsy_vo_mascot_surprise_1	Whoa!
 oopsy_vo_mascot_surprise_2	Oops!
-oopsy_vo_praise_effort_0	Good trying!
-oopsy_vo_praise_effort_1	You kept going!
-oopsy_vo_praise_effort_2	Nice careful looking!
-oopsy_vo_praise_effort_3	Great listening!
-oopsy_vo_praise_effort_4	You worked that out!
-oopsy_vo_praise_effort_5	Lovely thinking!
-oopsy_vo_praise_made_0	Look what you made!
-oopsy_vo_praise_made_1	That's beautiful!
-oopsy_vo_praise_made_2	What a lovely creation!
-oopsy_vo_praise_made_3	I love your colours!
-oopsy_vo_praise_made_4	You made something special!
 oopsy_vo_praise_opener_0	Wow!
 oopsy_vo_praise_opener_1	Yes!
 oopsy_vo_praise_opener_3	Yay!
@@ -33,16 +20,6 @@ oopsy_vo_praise_opener_6	Super!
 oopsy_vo_praise_opener_7	Woohoo!
 oopsy_vo_praise_opener_8	Amazing!
 oopsy_vo_praise_opener_9	Great!
-oopsy_vo_praise_round_0	You finished the round!
-oopsy_vo_praise_round_1	That was amazing!
-oopsy_vo_praise_round_2	What a great round!
-oopsy_vo_praise_round_3	Look at all those stars!
-oopsy_vo_praise_round_4	You did every one!
-oopsy_vo_praise_round_5	Brilliant work!
-oopsy_vo_praise_trip_0	You did the whole thing!
-oopsy_vo_praise_trip_2	You're a superstar learner!
-oopsy_vo_praise_trip_3	What a wonderful job!
-oopsy_vo_praise_trip_4	You should be proud!
 oopsy_vo_route_animalDoctor_invite	Who needs a check-up today?
 oopsy_vo_route_animalFashionStudio_invite	Dress up a friend in something fun!
 oopsy_vo_route_animalKingdom_invite	Who's hiding in the bushes?

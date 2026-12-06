@@ -98,7 +98,7 @@ def batch(e):
     if c == 'word': return 'B2'
     if c in ('route invitation', 'route reaction'): return 'B4'
     return 'B3'
-VOICE_SOURCE = {'teacher': 'ElevenLabs Starter, teacher voice (recommended: library voice "Clara - Australian Professional Female"; record its voice ID in --licence)',
+VOICE_SOURCE = {'teacher': 'ElevenLabs Starter, teacher voice Emily (calm, clear female Australian), voice ID zMK1eWY5DTw3Jjb8efU8, Eleven v4',
                 'mascot': 'ElevenLabs Starter, Oopsy mascot voice SEY6HVuhAl7wbjIIBXi2 (candidate A)'}
 def speak_as(e):
     if e['category'] == 'letter name': return AU_LETTERS[e['key'].split('.')[2]]
@@ -114,7 +114,10 @@ def launch_ok(e):
     if e['category'] not in LAUNCH_CATS: return False
     if e['category'] == 'number' and int(e['key'].split('.')[-1]) > 20: return False
     if e['category'] == 'word' and e['key'].split('.')[-1] not in LAUNCH_WORDS: return False
-    if e['category'] == 'praise' and e['key'].startswith('praise.correct.'): return False   # openers + bank lines cover these
+    # Praise: only lines the app can say verbatim today ("Yes!", "Brilliant!"...). Composed praise ("Wow, you did it!")
+    # stays device speech, and the effort/round/trip/made bank lines are not spoken by any game yet.
+    if e['category'] == 'praise' and not e['key'].startswith('praise.opener.'): return False
+    if e['category'] == 'mascot reaction' and e['key'].startswith('mascot.greeting.'): return False   # never spoken (oopsy.hello is)
     return True
 seen = set(); uniq = []
 for e in entries:
@@ -144,5 +147,35 @@ for v in ('teacher', 'mascot'):
 print(f'AUDIO BUDGET: cap {budget["total_cap"]} = {len(bundled_other)} bundled + {sum(r["count"] for r in budget["reserved"])} reserved + voice share {VOICE_CAP}; '
       f'voice launch set {len(lt)} (teacher {sum(e["launch_voice"] == "teacher" for e in lt)}, mascot {sum(e["launch_voice"] == "mascot" for e in lt)}); '
       f'combined if all delivered: {len(bundled_other) + sum(r["count"] for r in budget["reserved"]) + len(lt)}')
+# NEXT BATCH (50, highest reuse first): numbers 0-10 (Phonics.count), colours, basic shapes, Oopsy's verbatim praise
+# openers ("Yes!" follows most right answers), quiet-moment celebrations, the three generic retries, and the most-used
+# words after the fruit batch. Keys and filenames are the plan's own; letters/fruit/invitations already done are skipped.
+NEXT = ([f'teach.number.{n}' for n in range(11)] + [e['key'] for e in lt if e['category'] == 'colour'] +
+        [f'teach.shape.{x}' for x in ('circle', 'square', 'triangle', 'rectangle', 'oval', 'star', 'heart', 'diamond')] +
+        [e['key'] for e in lt if e['key'].startswith('praise.opener.')] + ['mascot.celebrate.0', 'mascot.celebrate.1', 'mascot.celebrate.2'] +
+        ['retry.generic.0', 'retry.generic.1', 'retry.generic.2'] + [f'teach.word.{w}' for w in ('aeroplane', 'ant', 'duck', 'ball', 'egg')])
+LTK = {e['key']: e for e in lt}
+assert len(NEXT) == 50 and all(k in LTK for k in NEXT), [k for k in NEXT if k not in LTK]
+with open(R('art/handoff/next_batch_50.csv'), 'w', newline='', encoding='utf-8') as fh:
+    w = csv.writer(fh); w.writerow(['n', 'key', 'voice', 'type_in_elevenlabs', 'filename', 'why'])
+    why = {'number': 'counting in every number game', 'colour': 'colour games and sorting', 'shape': 'shape games', 'praise': 'said verbatim after right answers',
+           'mascot reaction': 'Oopsy cheers at round/trip end', 'gentle retry': 'generic gentle retry', 'word': 'most-used word after fruit'}
+    for i, k in enumerate(NEXT, 1):
+        e = LTK[k]; w.writerow([i, k, e['launch_voice'], speak_as(e), e['planned_file'][:-4] + '.mp3', why[e['category']]])
+# Per-game coverage: what each of the 89 games can play as a recording and what stays device speech (offline).
+LK = {e['key']: e for e in uniq}
+with open(R('art/handoff/game_audio_coverage.csv'), 'w', newline='', encoding='utf-8') as fh:
+    w = csv.writer(fh); w.writerow(['game', 'title', 'world', 'invitation_key', 'invitation_voice', 'reaction_keys', 'recordable_words',
+                                    'words_recorded_now', 'recorded_now', 'device_speech_lines', 'fallback'])
+    games = [(r['id'], r['title'], r['world'], r.get('pending', []) + r.get('missing', [])) for r in INV['rows']] + \
+            [(g['id'], g['title'], g['world'], []) for g in INV['legacy']]
+    for gid, title, world, assets in games:
+        inv = LK.get(f'route.{gid}.invite'); rx = [k for k in LK if k.startswith(f'route.{gid}.reaction.')]
+        words = sorted({a[4:] for a in assets if a.startswith('obj_') and LK.get('teach.word.' + a[4:], {}).get('launch')})
+        rec = lambda k: LK.get(k, {}).get('status') == 'approved'
+        own = [k for k in [f'route.{gid}.invite'] + rx]
+        w.writerow([gid, title, world, inv and inv['key'], inv and inv['launch_voice'], ' '.join(rx), len(words),
+                    sum(rec('teach.word.' + x) for x in words), sum(rec(k) for k in own),
+                    sum(1 for k in LK if k.startswith(f'game.{gid}.')), 'device speech (en-AU) for every line without an approved recording'])
 from collections import Counter
 print('voice manifest:', len(uniq), 'lines;', dict(Counter(e['category'] for e in uniq)), '; approved recordings:', sum(e['status'] == 'approved' for e in uniq))

@@ -7,7 +7,7 @@ For each file in <dir> whose stem matches a LAUNCH entry's planned filename (any
     PoopMachine/Audio/VoiceLibrary/<planned_file>;
   - marks the entry approved with the licence evidence you pass (service, plan, commercial terms, voice ID, date).
 Files that fail a check are listed and NOT installed. Never calls any network service.
-Usage: python3 scripts/ingest_voice_recordings.py <dir> --licence "<source + exact licence (e.g. CC0 1.0 / own recording with written consent), URL or account, speaker/voice, date, who>" [--voice mascot|teacher] [--dry-run]"""
+Usage: python3 scripts/ingest_voice_recordings.py <dir> [--map files.csv] --licence "<source + exact licence (e.g. CC0 1.0 / own recording with written consent), URL or account, speaker/voice, date, who>" [--voice mascot|teacher] [--dry-run]"""
 import os, re, sys, json, subprocess, hashlib, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = lambda p: os.path.join(ROOT, p)
 MAN = R('PoopMachine/Audio/VoiceLibrary/voice_manifest.json')
@@ -18,19 +18,39 @@ voice = args[args.index('--voice') + 1] if '--voice' in args else None
 if len(licence) < 20: sys.exit('licence evidence too short: say source, exact licence, voice/speaker and date')
 if re.search(r'non.?commercial|\bNC\b|research only|personal use|unknown licen', licence, re.I): sys.exit('licence is not usable in a paid app: fall back to device speech')
 man = json.load(open(MAN)); by_stem = {os.path.splitext(e['planned_file'])[0]: e for e in man if e.get('launch')}
+by_key = {e['key']: e for e in man if e.get('launch')}
+# A file named for a key that shares its exact words with a launch line (e.g. teach.word.orange = teach.colour.orange,
+# both "Orange", teacher) installs as that launch line: one file per (voice, words), every game's lookup finds it.
+by_voice_text = {(e['launch_voice'], e['text']): e for e in man if e.get('launch')}
+for e in man:
+    stem = os.path.splitext(e['planned_file'])[0]
+    if stem not in by_stem and (e.get('launch_voice'), e['text']) in by_voice_text: by_stem[stem] = by_voice_text[(e['launch_voice'], e['text'])]
+# Optional --map CSV (columns file,key) for source files that keep other names (e.g. a producer's own manifest).
+if '--map' in args:
+    import csv
+    for row in csv.DictReader(open(args[args.index('--map') + 1], encoding='utf-8')):
+        e = by_key.get(row['key'].strip())
+        if not e and row['key'].strip() in {x['key'] for x in man}:
+            x = next(x for x in man if x['key'] == row['key'].strip()); e = by_voice_text.get((x.get('launch_voice'), x['text']))
+        if e: by_stem[os.path.splitext(row['file'].strip())[0]] = e
+        else: print('  map: key not in the launch set:', row['key'])
 
 def probe(path):
     d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True).stdout.strip() or 0)
     vol = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr
     mean = float((re.search(r'mean_volume: (-?[\d.]+) dB', vol) or re.search(r'(x)?', '')).group(1) or -99)
     peak = float((re.search(r'max_volume: (-?[\d.]+) dB', vol) or re.search(r'(x)?', '')).group(1) or -99)
-    return d, mean, peak
+    flat = 0.0
+    if peak >= -0.3:   # near full scale: only real clipping (flat-topped runs) is a fault, a clean 0 dBFS peak is normalised below
+        st = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-af', 'astats=measure_overall=Flat_factor:measure_perchannel=none', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        m = re.search(r'Flat factor: ([\d.]+)', st); flat = float(m.group(1)) if m else 0.0
+    return d, mean, peak, flat
 
-def check(d, mean, peak):
+def check(d, mean, peak, flat=0.0):
     errs = []
     if not 0.25 <= d <= 8: errs.append(f'duration {d:.2f}s outside 0.25–8 s')
     if mean < -45: errs.append(f'nearly silent (mean {mean} dB)')
-    if peak >= -0.3: errs.append(f'clipping (peak {peak} dBFS)')
+    if peak >= -0.3 and flat > 0: errs.append(f'clipping (peak {peak} dBFS, flat factor {flat})')
     if mean > -8: errs.append(f'too loud/compressed (mean {mean} dB)')
     return errs
 
@@ -41,7 +61,7 @@ for f in sorted(os.listdir(src_dir)):
     e = by_stem.get(stem)
     if not e: unknown.append(f); continue
     if voice and e['launch_voice'] != voice: unknown.append(f + ' (other voice)'); continue
-    path = os.path.join(src_dir, f); d, mean, peak = probe(path); errs = check(d, mean, peak)
+    path = os.path.join(src_dir, f); d, mean, peak, flat = probe(path); errs = check(d, mean, peak, flat)
     row = dict(file=f, key=e['key'], text=e['text'], duration=round(d, 2), mean_db=mean, peak_db=peak, problems=errs)
     if errs: rejected += 1; report.append(row); continue
     out = R('PoopMachine/Audio/VoiceLibrary/' + e['planned_file'])

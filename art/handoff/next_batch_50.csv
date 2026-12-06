@@ -1,0 +1,51 @@
+n,key,voice,type_in_elevenlabs,filename,why
+1,teach.number.0,teacher,Zero.,oopsy_vo_teach_number_0.mp3,counting in every number game
+2,teach.number.1,teacher,One.,oopsy_vo_teach_number_1.mp3,counting in every number game
+3,teach.number.2,teacher,Two.,oopsy_vo_teach_number_2.mp3,counting in every number game
+4,teach.number.3,teacher,Three.,oopsy_vo_teach_number_3.mp3,counting in every number game
+5,teach.number.4,teacher,Four.,oopsy_vo_teach_number_4.mp3,counting in every number game
+6,teach.number.5,teacher,Five.,oopsy_vo_teach_number_5.mp3,counting in every number game
+7,teach.number.6,teacher,Six.,oopsy_vo_teach_number_6.mp3,counting in every number game
+8,teach.number.7,teacher,Seven.,oopsy_vo_teach_number_7.mp3,counting in every number game
+9,teach.number.8,teacher,Eight.,oopsy_vo_teach_number_8.mp3,counting in every number game
+10,teach.number.9,teacher,Nine.,oopsy_vo_teach_number_9.mp3,counting in every number game
+11,teach.number.10,teacher,Ten.,oopsy_vo_teach_number_10.mp3,counting in every number game
+12,teach.colour.black,teacher,Black.,oopsy_vo_teach_colour_black.mp3,colour games and sorting
+13,teach.colour.blue,teacher,Blue.,oopsy_vo_teach_colour_blue.mp3,colour games and sorting
+14,teach.colour.brown,teacher,Brown.,oopsy_vo_teach_colour_brown.mp3,colour games and sorting
+15,teach.colour.green,teacher,Green.,oopsy_vo_teach_colour_green.mp3,colour games and sorting
+16,teach.colour.grey,teacher,Grey.,oopsy_vo_teach_colour_grey.mp3,colour games and sorting
+17,teach.colour.orange,teacher,Orange.,oopsy_vo_teach_colour_orange.mp3,colour games and sorting
+18,teach.colour.pink,teacher,Pink.,oopsy_vo_teach_colour_pink.mp3,colour games and sorting
+19,teach.colour.purple,teacher,Purple.,oopsy_vo_teach_colour_purple.mp3,colour games and sorting
+20,teach.colour.red,teacher,Red.,oopsy_vo_teach_colour_red.mp3,colour games and sorting
+21,teach.colour.white,teacher,White.,oopsy_vo_teach_colour_white.mp3,colour games and sorting
+22,teach.colour.yellow,teacher,Yellow.,oopsy_vo_teach_colour_yellow.mp3,colour games and sorting
+23,teach.shape.circle,teacher,Circle.,oopsy_vo_teach_shape_circle.mp3,shape games
+24,teach.shape.square,teacher,Square.,oopsy_vo_teach_shape_square.mp3,shape games
+25,teach.shape.triangle,teacher,Triangle.,oopsy_vo_teach_shape_triangle.mp3,shape games
+26,teach.shape.rectangle,teacher,Rectangle.,oopsy_vo_teach_shape_rectangle.mp3,shape games
+27,teach.shape.oval,teacher,Oval.,oopsy_vo_teach_shape_oval.mp3,shape games
+28,teach.shape.star,teacher,Star.,oopsy_vo_teach_shape_star.mp3,shape games
+29,teach.shape.heart,teacher,Heart.,oopsy_vo_teach_shape_heart.mp3,shape games
+30,teach.shape.diamond,teacher,Diamond.,oopsy_vo_teach_shape_diamond.mp3,shape games
+31,praise.opener.0,mascot,Wow!,oopsy_vo_praise_opener_0.mp3,said verbatim after right answers
+32,praise.opener.1,mascot,Yes!,oopsy_vo_praise_opener_1.mp3,said verbatim after right answers
+33,praise.opener.3,mascot,Yay!,oopsy_vo_praise_opener_3.mp3,said verbatim after right answers
+34,praise.opener.4,mascot,Brilliant!,oopsy_vo_praise_opener_4.mp3,said verbatim after right answers
+35,praise.opener.5,mascot,Fantastic!,oopsy_vo_praise_opener_5.mp3,said verbatim after right answers
+36,praise.opener.6,mascot,Super!,oopsy_vo_praise_opener_6.mp3,said verbatim after right answers
+37,praise.opener.7,mascot,Woohoo!,oopsy_vo_praise_opener_7.mp3,said verbatim after right answers
+38,praise.opener.8,mascot,Amazing!,oopsy_vo_praise_opener_8.mp3,said verbatim after right answers
+39,praise.opener.9,mascot,Great!,oopsy_vo_praise_opener_9.mp3,said verbatim after right answers
+40,mascot.celebrate.0,mascot,Hooray!,oopsy_vo_mascot_celebrate_0.mp3,Oopsy cheers at round/trip end
+41,mascot.celebrate.1,mascot,Woohoo! You did it!,oopsy_vo_mascot_celebrate_1.mp3,Oopsy cheers at round/trip end
+42,mascot.celebrate.2,mascot,Yippee!,oopsy_vo_mascot_celebrate_2.mp3,Oopsy cheers at round/trip end
+43,retry.generic.0,teacher,Let's try another one!,oopsy_vo_retry_generic_0.mp3,generic gentle retry
+44,retry.generic.1,teacher,Almost! Have another go!,oopsy_vo_retry_generic_1.mp3,generic gentle retry
+45,retry.generic.2,teacher,Oops! Let's look again!,oopsy_vo_retry_generic_2.mp3,generic gentle retry
+46,teach.word.aeroplane,teacher,Aeroplane.,oopsy_vo_teach_word_aeroplane.mp3,most-used word after fruit
+47,teach.word.ant,teacher,Ant.,oopsy_vo_teach_word_ant.mp3,most-used word after fruit
+48,teach.word.duck,teacher,Duck.,oopsy_vo_teach_word_duck.mp3,most-used word after fruit
+49,teach.word.ball,teacher,Ball.,oopsy_vo_teach_word_ball.mp3,most-used word after fruit
+50,teach.word.egg,teacher,Egg.,oopsy_vo_teach_word_egg.mp3,most-used word after fruit

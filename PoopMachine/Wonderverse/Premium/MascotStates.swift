@@ -1,4 +1,5 @@
 import SwiftUI
+import QuartzCore
 
 /// Oopsy's reusable animation states (the official mascot: purple and furry, golden horns, bronze aviator goggles with
 /// blue lenses, big blue eyes, pink cheeks, one little tooth). Each state = which bundled frame to show + a gentle
@@ -71,6 +72,17 @@ enum MascotEvent: String, CaseIterable {
         case .oops: return .surprise
         }
     }
+    /// Oopsy's own recorded reactions for moments where the game itself is usually quiet. Recordings only: with no
+    /// approved file nothing is said (no extra device chatter). Correct/retry/enter are left to the game's own words.
+    var voiceKeys: [String] {
+        switch self {
+        case .roundComplete, .tripComplete: return ["mascot.celebrate.0", "mascot.celebrate.1", "mascot.celebrate.2"]
+        case .madeSomething: return ["mascot.laugh.0", "mascot.laugh.1"]
+        case .funMoment: return ["mascot.giggle.0", "mascot.giggle.1", "mascot.giggle.2"]
+        case .oops: return ["mascot.surprise.0", "mascot.surprise.1", "mascot.surprise.2"]
+        case .enterGame, .correct, .retry, .idleHint: return []
+        }
+    }
     static let notification = Notification.Name("OopsyMascotEvent")
     /// Games call this (SpriteKit scenes and SwiftUI alike); the companion overlay listens.
     func post() { NotificationCenter.default.post(name: Self.notification, object: nil, userInfo: ["event": rawValue]) }
@@ -127,6 +139,7 @@ struct MascotCompanion: View {
         .onReceive(NotificationCenter.default.publisher(for: MascotEvent.notification)) { note in
             guard let raw = note.userInfo?["event"] as? String, let e = MascotEvent(rawValue: raw) else { return }
             show(e.state)
+            MascotVoice.react(to: e)
         }
     }
 
@@ -140,3 +153,20 @@ struct MascotCompanion: View {
         }
     }
 }
+
+/// Speaks one of Oopsy's recorded reactions after a short beat, only if nobody is talking (one voice at a time; the
+/// game's own words always win) and at most once every 8 seconds. Sound and voice switches are honoured by VoiceLibrary.
+enum MascotVoice {
+    private static var last: CFTimeInterval = -100
+    static func shouldSpeak(now: CFTimeInterval, last: CFTimeInterval, speaking: Bool) -> Bool { !speaking && now - last >= 8 }
+    static func react(to e: MascotEvent) {
+        let keys = e.voiceKeys
+        guard !keys.isEmpty else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) {
+            let now = CACurrentMediaTime()
+            guard Self.shouldSpeak(now: now, last: Self.last, speaking: RouteAudio.anyoneSpeaking) else { return }
+            for k in keys.shuffled() where VoiceLibrary.shared.playIfRecorded(k) { Self.last = now; return }
+        }
+    }
+}
+

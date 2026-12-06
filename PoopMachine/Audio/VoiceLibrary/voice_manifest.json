@@ -1764,7 +1764,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1777,7 +1777,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1933,7 +1933,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1946,7 +1946,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1959,7 +1959,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1972,7 +1972,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1985,7 +1985,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -1998,7 +1998,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2011,7 +2011,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2024,7 +2024,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2037,7 +2037,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2050,7 +2050,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2063,7 +2063,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2076,7 +2076,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2089,7 +2089,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2115,7 +2115,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2128,7 +2128,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2141,7 +2141,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2154,7 +2154,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2167,7 +2167,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2180,7 +2180,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2193,7 +2193,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {
@@ -2206,7 +2206,7 @@
   "file": null,
   "status": "device_speech",
   "licence": null,
-  "launch": true,
+  "launch": false,
   "launch_voice": "mascot"
  },
  {

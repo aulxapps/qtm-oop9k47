@@ -92,3 +92,14 @@ final class PhonicsSequenceTests: XCTestCase {
     }
 }
 
+final class MascotVoiceTests: XCTestCase {
+    func testReactionsNeverInterruptAndAreRare() {
+        XCTAssertFalse(MascotVoice.shouldSpeak(now: 100, last: 0, speaking: true), "never over someone talking")
+        XCTAssertFalse(MascotVoice.shouldSpeak(now: 100, last: 95, speaking: false), "at most once every 8 s")
+        XCTAssertTrue(MascotVoice.shouldSpeak(now: 100, last: 90, speaking: false))
+        XCTAssertTrue(MascotEvent.correct.voiceKeys.isEmpty && MascotEvent.retry.voiceKeys.isEmpty, "the game's own words own these moments")
+        let m = VoiceLibrary.load(Bundle.main)
+        for e in MascotEvent.allCases { for k in e.voiceKeys { XCTAssertNotNil(m[k], "\(k) missing from the manifest") } }
+    }
+}
+
