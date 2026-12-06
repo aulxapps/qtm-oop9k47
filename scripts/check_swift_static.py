@@ -155,6 +155,57 @@ for f, s in SRC.items():
             if not any(accepts(sg, got) or (sg and sg[-1][2] and accepts(sg[:-1], got)) for sg in sigs[key]):
                 problems.append(f'{f}:{line_of(s, m.start())}: {key[0]}.{key[1]}({", ".join(str(g) for g in got)}) matches no declaration')
 
+# ---------- 4. inherited names (first native build: LivingStorybooksScene `let next` vs UIResponder.next) ----------
+# A new stored or computed `let`/`var` (no `override`) in a SpriteKit/UIKit subclass must not reuse an inherited member's
+# name: the compiler rejects it ("cannot override with a stored property"). Only members of the roots below are listed.
+INHERITED = {
+    'UIResponder': 'next isFirstResponder canBecomeFirstResponder canResignFirstResponder inputView inputViewController undoManager keyCommands userActivity editingInteractionConfiguration',
+    'SKNode': 'name position zPosition zRotation xScale yScale alpha isHidden isPaused speed parent children scene physicsBody userData constraints reachConstraints isUserInteractionEnabled focusBehavior entity attributeValues frame inParentHierarchy',
+    'SKScene': 'size scaleMode camera listener audioEngine backgroundColor anchorPoint delegate physicsWorld view',
+    'SKSpriteNode': 'texture normalTexture centerRect colorBlendFactor color blendMode anchorPoint lightingBitMask shadowedBitMask shadowCastBitMask shader warpGeometry subdivisionLevels size',
+    'SKShapeNode': 'path strokeColor fillColor lineWidth glowWidth fillTexture lineCap lineJoin isAntialiased lineLength',
+    'SKLabelNode': 'text attributedText fontName fontSize fontColor numberOfLines preferredMaxLayoutWidth lineBreakMode horizontalAlignmentMode verticalAlignmentMode',
+    'UIView': 'frame bounds center transform alpha isHidden backgroundColor tintColor layer superview subviews window tag clipsToBounds contentMode isUserInteractionEnabled isMultipleTouchEnabled gestureRecognizers constraints safeAreaInsets layoutMargins',
+}
+ROOTS = {'SKScene': ['SKScene', 'SKNode', 'UIResponder'], 'SKNode': ['SKNode', 'UIResponder'], 'SKSpriteNode': ['SKSpriteNode', 'SKNode', 'UIResponder'],
+         'SKShapeNode': ['SKShapeNode', 'SKNode', 'UIResponder'], 'SKLabelNode': ['SKLabelNode', 'SKNode', 'UIResponder'], 'SKEmitterNode': ['SKNode', 'UIResponder'],
+         'SKCameraNode': ['SKNode', 'UIResponder'], 'SKEffectNode': ['SKNode', 'UIResponder'], 'SKCropNode': ['SKNode', 'UIResponder'],
+         'UIView': ['UIView', 'UIResponder'], 'UIViewController': ['UIResponder'], 'UIResponder': ['UIResponder']}
+supers, cbody = {}, {}
+for f, s in SRC.items():
+    for m in re.finditer(r'\bclass\s+([A-Z]\w*)\s*:\s*([A-Z]\w*)[^{]*\{', s):
+        i = m.end(); d = 1; j = i
+        while d and j < len(s): d += s[j] == '{'; d -= s[j] == '}'; j += 1
+        supers[m.group(1)] = m.group(2); cbody[m.group(1)] = (f, s, i, s[i:j])
+def roots_of(c, seen=()):
+    sup = supers.get(c)
+    if sup is None or c in seen: return ROOTS.get(c, [])
+    return ROOTS.get(sup) or roots_of(sup, seen + (c,))
+for c, (f, s, i, body) in cbody.items():
+    names = set(' '.join(INHERITED.get(r, '') for r in roots_of(c)).split())
+    if not names: continue
+    top, d = [], 0
+    for ch in body:
+        if ch == '{': d += 1
+        elif ch == '}': d -= 1
+        top.append(ch if d == 0 else ' ')
+    for m in re.finditer(r'^[ \t]*((?:@\w+\s+)*(?:(?:private|fileprivate|internal|public|lazy|weak|unowned|final)\s+)*)(?:let|var)\s+([^=:{\n]+?)\s*(?=[=:{])', ''.join(top), re.M):
+        if 'override' in m.group(1) or 'static' in m.group(1) or 'class ' in m.group(1): continue
+        T = ''.join(top); line_txt = T[m.end(1):T.find('\n', m.start())].split('//')[0]
+        decl = re.sub(r'^\s*(?:let|var)\s+', '', line_txt)
+        parts, depth, cur = [], 0, ''
+        for ch in decl:                                         # split on commas outside (), [], <>
+            if ch in '([<': depth += 1
+            elif ch in ')]>': depth -= 1
+            if ch == ',' and depth == 0: parts.append(cur); cur = ''
+            else: cur += ch
+        parts.append(cur)
+        for part in parts:
+            mm = re.match(r'\s*(\w+)\s*(?:[:=]|$)', part)
+            n = mm.group(1) if mm else None
+            if n in names:
+                problems.append(f'{f}:{line_of(s, i + m.start())}: {c} declares `{n}`, which it inherits ({", ".join(r for r in roots_of(c) if n in INHERITED.get(r, ""))}): rename it')
+
 for p in problems:
     print(p)
 print(f'{len(FILES)} Swift files; syntax {syntax}; {len(owned)} project types checked for members; '

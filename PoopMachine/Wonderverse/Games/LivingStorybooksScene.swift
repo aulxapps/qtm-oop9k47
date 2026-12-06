@@ -9,7 +9,7 @@ final class LivingStorybooksScene: PlaygroundScene {
     private var state = StoryState(StoryBook.stories[0])
     private var L = StoryLayout()
     private let caption = SKLabelNode(fontNamed: "AvenirNext-DemiBold")
-    private let previous = SKNode(), next = SKNode(), dots = SKNode()
+    private let previous = SKNode(), nextButton = SKNode(), dots = SKNode()
     private let spotGlow = SKSpriteNode.glow(color: UIColor(red: 1, green: 0.85, blue: 0.45, alpha: 1), radius: 80)
     private var spotTarget: PlayTarget!
     private var cast: [PlayObject] = []
@@ -45,7 +45,7 @@ final class LivingStorybooksScene: PlaygroundScene {
         addChild(spotGlow)
         spotTarget = PlayTarget(rect: L.spot, capacity: 3) { _ in true }
         playground.addTarget(spotTarget)
-        for (node, symbol, at) in [(previous, "arrow.left", L.previous), (next, "arrow.right", L.next)] {
+        for (node, symbol, at) in [(previous, "arrow.left", L.previous), (nextButton, "arrow.right", L.next)] {
             let disc = SKShapeNode(circleOfRadius: StoryLayout.buttonRadius); disc.fillColor = .white; disc.strokeColor = ink; disc.lineWidth = 5
             let ic = SKSpriteNode(texture: FXTexture.symbol(symbol)); ic.size = CGSize(width: 36, height: 36); ic.color = ink; ic.colorBlendFactor = 1; ic.name = "icon"
             node.addChild(disc); node.addChild(ic); node.position = at; node.zPosition = 60; addChild(node)
@@ -90,13 +90,13 @@ final class LivingStorybooksScene: PlaygroundScene {
     private func refreshControls() {
         previous.isHidden = !state.canGoBack
         // on the last page the right-hand button starts the story again
-        (next.childNode(withName: "icon") as? SKSpriteNode)?.texture = FXTexture.symbol(state.isLastPage ? "arrow.counterclockwise" : "arrow.right")
+        (nextButton.childNode(withName: "icon") as? SKSpriteNode)?.texture = FXTexture.symbol(state.isLastPage ? "arrow.counterclockwise" : "arrow.right")
         let show = state.canAdvance || state.isLastPage
-        if show && next.isHidden && !CalmMotion.enabled {
-            next.removeAllActions(); next.setScale(1)
-            next.run(.repeatForever(.sequence([.scale(to: 1.1, duration: 0.5), .scale(to: 1, duration: 0.5)])))
+        if show && nextButton.isHidden && !CalmMotion.enabled {
+            nextButton.removeAllActions(); nextButton.setScale(1)
+            nextButton.run(.repeatForever(.sequence([.scale(to: 1.1, duration: 0.5), .scale(to: 1, duration: 0.5)])))
         }
-        next.isHidden = !show
+        nextButton.isHidden = !show
         dots.removeAllChildren()
         let n = state.story.pages.count
         for d in 0..<n {
@@ -138,7 +138,7 @@ final class LivingStorybooksScene: PlaygroundScene {
     }
 
     override func handleTap(at p: CGPoint) -> Bool {
-        if !next.isHidden, hypot(p.x - next.position.x, p.y - next.position.y) < StoryLayout.buttonRadius + 6 { turn(forward: true); return true }
+        if !nextButton.isHidden, hypot(p.x - nextButton.position.x, p.y - nextButton.position.y) < StoryLayout.buttonRadius + 6 { turn(forward: true); return true }
         if !previous.isHidden, hypot(p.x - previous.position.x, p.y - previous.position.y) < StoryLayout.buttonRadius + 6 { turn(forward: false); return true }
         if L.caption.contains(p) { read(); return true }              // tap the words to hear them again
         return false
