@@ -4,7 +4,7 @@ import XCTest
 final class LearningNarrationUITests: XCTestCase {
     func testChildNameSettingsAreParentGatedAndDeveloperOnly() {
         let app = XCUIApplication()
-        app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-openScreen", "settings"]
+        app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES", "-devGames", "YES", "-openScreen", "settings"]
         app.launch()
         let field = app.textFields["childNameField"]
         guard field.waitForExistence(timeout: 8) else { return XCTFail("the learning voice section is missing from the grown-ups' settings") }

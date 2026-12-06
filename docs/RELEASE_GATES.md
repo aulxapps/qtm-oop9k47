@@ -1,0 +1,51 @@
+# OOPSY release gates (internal TestFlight)
+
+Before this change the TestFlight workflow went straight to signing, archiving and uploading; nothing stopped an
+unverified commit, the legacy icon or candidate art. Now there are two manual Codemagic workflows and an offline gate.
+
+## 1. `oopsy-native-verification` — build-only (no signing, no Apple integration, no upload)
+Runs on the exact commit chosen in Codemagic and records every result (it does not stop at the first failure):
+| Check | How | Required |
+|---|---|---|
+| build | `xcodebuild build-for-testing` for iPhone + iPad simulators, `CODE_SIGNING_ALLOWED=NO` | yes |
+| unit_tests | `PoopMachineTests` (entitlement rules, catalogue, route audio, voices, play rules…) | yes |
+| storekit_fixture_tests | `StoreKitFixtureTests` with the local `OOPSYPremium.storekit` (test IDs only): prices, trial eligibility, 57 % saving, trial → expiry locks, refund locks, Ask to Buy pending unlocks nothing, earlier unlock keeps playing | yes |
+| ui_tests_iphone | all `PoopMachineUITests` on the newest iPhone simulator | yes |
+| ui_tests_ipad | `PremiumReleaseUITests`, `CatalogueByIDUITests`, `WonderverseUITests` on the newest iPad simulator | yes |
+| ui_tests_iphone_duo | `PremiumReleaseUITests` on an iPhone Duo / foldable simulator **only if the installed SDK has one**; otherwise recorded `not_available` | when available |
+| accessibility_audits | `performAccessibilityAudit` (element descriptions, hit regions) on first launch and both libraries; must pass on iPhone AND iPad | yes |
+| screenshots | genuine simulator captures exported from the .xcresult attachments (`release-*`), hashed in the record | yes |
+| entitlement at the UI | `testDeepLinkWithoutPlanIsLocked`: a `game:` deep link with no plan shows "This game is locked" | part of UI tests |
+Output: `release/verification.json` (artifact) with the verified commit, tree, Xcode, devices, every check and the
+screenshot hashes. The build is red unless every required check passed.
+
+## 2. Recording the result (owner or Claude, after a green verification)
+Commit the downloaded `release/verification.json` as the **only** change on top of the verified commit.
+
+## 3. `oopsy-internal-testflight` — first step `scripts/release_gate.py --commit "$CM_COMMIT"`
+The build **stops before signing, archiving or uploading** if any of these is true:
+1. the commit being built is not the checked-out HEAD, or the tree is not clean;
+2. there is no `release/verification.json`, its result is not `passed`, a required check is not `passed`, there are no
+   screenshots, its verified commit is not an ancestor of HEAD, or HEAD differs from the verified commit by anything other
+   than `release/verification.json` (so the shipped tree is byte-for-byte the verified tree);
+3. the installed `AppIcon-1024.png` is not 1024×1024, has transparency, is the legacy Poop Machine logo
+   (`2bf3ce34…a828`), or does not match the owner-approved sha256 recorded in `release/gates.json`;
+4. any required gate in `release/gates.json` is not `done` with evidence: native_verification,
+   premium_and_oopsy_art_approved (no placeholder/candidate art in TestFlight), subscription_products, voices_chosen;
+5. `project.yml` carries `OOPSY_INTERNAL`/`unlockAll`, the bundle ID is not `com.deepaul.poopmachine`, or a StoreKit
+   test ID is in the release configuration.
+Order therefore: owner approvals + approved icon committed → verification on that commit → record committed → TestFlight.
+
+## Proof run here (static, offline)
+- `python3 scripts/release_gate.py --report` on the current branch: 8 stop conditions (legacy icon, icon gate open, no
+  verification, four owner gates open, and an uncommitted tree during development).
+- In a throwaway clone with TEST approvals and a TEST icon: the gate PASSED only for the verified commit plus its
+  record; it STOPPED for a different commit id, for a source change after verification, and for a record with a failed
+  iPad check. Nothing was signed, built or uploaded.
+- `scripts/check_release_workflow.py` (part of the static suite) asserts the workflow shape above and that the gate
+  currently stops.
+
+## Signing strategy (unchanged)
+Codemagic-managed identity: the existing Apple Distribution certificate imported once (or generated once only if none
+exists), App Store profile for `com.deepaul.poopmachine`, integration "Oopsy Apple". No keys, passwords or per-build
+certificates in the repo.

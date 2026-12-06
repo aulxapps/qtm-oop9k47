@@ -7,7 +7,7 @@ final class CarWashUITests: XCTestCase {
     override func setUp() {
         continueAfterFailure = false
         app = XCUIApplication()
-        app.launchArguments = ["-skipWelcome", "YES", "-devGames", "YES", "-startScreen", "game:carWash"]
+        app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES", "-devGames", "YES", "-startScreen", "game:carWash"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["back"].waitForExistence(timeout: 10))
         sleep(2)                                                   // car drives in

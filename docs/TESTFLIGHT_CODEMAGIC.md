@@ -2,6 +2,7 @@
 
 - App Store Connect app: **6841932192**, bundle ID **com.deepaul.poopmachine** (unchanged), name **Oopsy: Kids Learning
   Games**, subtitle **Little Games, Big Discoveries**. Home-screen name: **Oopsy**.
+- Release order and stop conditions: **docs/RELEASE_GATES.md** (build-only `oopsy-native-verification` first; the TestFlight workflow refuses to sign or upload until its gate passes).
 - Workflow: `codemagic.yaml` → **`oopsy-internal-testflight`** ("OOPSY internal TestFlight"), manual start only, branch
   `premium/wonderverse`. Upload only: available to INTERNAL testers after Apple processing; never submitted to beta
   review, external testers or the App Store. Nothing secret is in the repo.

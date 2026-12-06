@@ -1,13 +1,82 @@
-# Oopsy: Kids Learning Games — internal TestFlight only (Codemagic, personal account, private repo).
-# No App Store submission, no external testers, no secrets in this file. Expected setup (Codemagic UI, once):
-#   1. Teams/Personal → Integrations → Developer Portal / App Store Connect: add an App Store Connect API key named
-#      exactly "Oopsy Apple" (Issuer ID, Key ID and the .p8 file are entered in Codemagic, never in the repo).
-#   2. Code signing identities → iOS certificates: either import the EXISTING Apple Distribution certificate (.p12 +
-#      password) or, only if none is available, let Codemagic generate ONE distribution certificate once with the
-#      "Oopsy Apple" key. Reference name of your choice. Then iOS provisioning profiles → "Fetch profiles" (App Store
-#      profile for com.deepaul.poopmachine), or let the `ios_signing` block below fetch/create it automatically.
-#   3. Start "OOPSY internal TestFlight" manually on branch premium/wonderverse.
+# Oopsy: Kids Learning Games — private release pipeline (Codemagic, personal account). Two manual workflows:
+#   1. oopsy-native-verification  — BUILD-ONLY: compile, unit + StoreKit fixture tests, UI tests on iPhone and iPad (and
+#      iPhone Duo when the SDK has one), accessibility audits, genuine screenshots. No signing, no integration, no upload.
+#      Produces release/verification.json for the exact commit (artifact).
+#   2. oopsy-internal-testflight  — FAILS CLOSED: its first step, scripts/release_gate.py, stops the build before any
+#      signing, archive or upload unless that exact tree passed (1), the owner-approved 1024 icon is installed and every
+#      required gate in release/gates.json is done. Upload only to INTERNAL testers; never review or App Store.
+# No secrets in this file. Expected setup (Codemagic UI): App Store Connect integration named exactly "Oopsy Apple";
+# the EXISTING Apple Distribution certificate imported under Code signing identities (generate one only if none
+# exists, once); App Store profile for com.deepaul.poopmachine fetched or fetched by ios_signing. See
+# docs/TESTFLIGHT_CODEMAGIC.md and docs/RELEASE_GATES.md.
 workflows:
+  oopsy-native-verification:
+    name: OOPSY native verification (build-only)
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    environment:
+      xcode: latest
+      vars:
+        XCODE_PROJECT: PoopMachine.xcodeproj
+        XCODE_SCHEME: PoopMachine
+    triggering:
+      events: []                        # manual only
+    scripts:
+      - name: Portable preflight
+        script: |
+          set -e
+          python3 -m pip install --quiet pillow pyyaml
+          python3 scripts/rc_preflight.py
+          python3 scripts/check_premium_gate.py
+          python3 scripts/check_release_workflow.py
+      - name: Generate project and pick simulators
+        script: |
+          set -e
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+          python3 scripts/pick_simulators.py >> $CM_ENV
+          cat $CM_ENV | grep OOPSY_ || true
+      - name: Build, test, audit, capture (records every result; never signs or uploads)
+        script: |
+          set +e
+          RES=$CM_BUILD_DIR/oopsy_results.txt; : > $RES
+          OUT=$CM_BUILD_DIR/xcresults; mkdir -p $OUT
+          echo "devices=$OOPSY_IPHONE_NAME | $OOPSY_IPAD_NAME | ${OOPSY_DUO_NAME:-none}" >> $RES
+          run() { name=$1; shift; "$@"; rc=$?; [ $rc -eq 0 ] && echo "$name=passed" >> $RES || echo "$name=failed" >> $RES; }
+          run build xcodebuild build-for-testing -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -destination "id=$OOPSY_IPAD_ID" CODE_SIGNING_ALLOWED=NO
+          run unit_tests xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath $OUT/unit.xcresult CODE_SIGNING_ALLOWED=NO
+          run storekit_fixture_tests xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath $OUT/storekit.xcresult CODE_SIGNING_ALLOWED=NO
+          run ui_tests_iphone xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineUITests -resultBundlePath $OUT/ui-iphone.xcresult CODE_SIGNING_ALLOWED=NO
+          run ui_tests_ipad xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -resultBundlePath $OUT/ui-ipad.xcresult CODE_SIGNING_ALLOWED=NO
+          if [ -n "$OOPSY_DUO_ID" ]; then
+            run ui_tests_iphone_duo xcodebuild test-without-building -project $XCODE_PROJECT -scheme $XCODE_SCHEME -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath $OUT/ui-duo.xcresult CODE_SIGNING_ALLOWED=NO
+          else
+            echo "ui_tests_iphone_duo=not_available" >> $RES
+          fi
+          # the audits are inside PremiumReleaseUITests; they count only if those tests passed on BOTH required devices
+          A=passed
+          for b in ui-iphone ui-ipad; do
+            xcrun xcresulttool get test-results tests --path $OUT/$b.xcresult > $OUT/$b-tests.json 2>/dev/null || A=failed
+          done
+          python3 scripts/audit_result.py $OUT/ui-iphone-tests.json $OUT/ui-ipad-tests.json || A=failed
+          echo "accessibility_audits=$A" >> $RES
+          mkdir -p $CM_BUILD_DIR/screenshots
+          for b in $OUT/ui-*.xcresult; do
+            xcrun xcresulttool export attachments --path "$b" --output-path "$CM_BUILD_DIR/screenshots/$(basename $b .xcresult)" || true
+          done
+          cat $RES
+          exit 0
+      - name: Verification record (fails the build unless every required check passed)
+        script: |
+          python3 scripts/write_verification_record.py $CM_BUILD_DIR/oopsy_results.txt $CM_BUILD_DIR/screenshots
+    artifacts:
+      - release/verification.json
+      - xcresults/*.xcresult
+      - screenshots/**
+      - oopsy_results.txt
+      - /tmp/xcodebuild_logs/*.log
+    # no publishing section: nothing leaves this build except its artifacts
+
   oopsy-internal-testflight:
     name: OOPSY internal TestFlight
     instance_type: mac_mini_m2          # free-tier eligible Apple silicon
@@ -29,11 +98,15 @@ workflows:
     triggering:
       events: []                        # manual starts only
     scripts:
+      - name: RELEASE GATE (stops here unless the exact verified commit, approved icon and all owner gates are in place)
+        script: |
+          set -e
+          python3 -m pip install --quiet pillow pyyaml
+          python3 scripts/release_gate.py --commit "$CM_COMMIT"
       - name: Static release checks
         script: |
           set -e
           echo "Commit $(git rev-parse HEAD) · bundle $BUNDLE_ID · app $APP_STORE_APPLE_ID"
-          python3 -m pip install --quiet pillow pyyaml
           python3 scripts/rc_preflight.py
           python3 scripts/check_premium_gate.py
       - name: Generate the Xcode project

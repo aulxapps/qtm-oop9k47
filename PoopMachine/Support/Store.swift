@@ -192,7 +192,8 @@ final class Store: ObservableObject {
         s.append(String(id)); UserDefaults.standard.set(Array(s.suffix(20)), forKey: Self.celebratedKey)
     }
 
-    private static func record(_ tx: Transaction) -> EntitlementRules.Record {
+    /// Internal (not private) so the StoreKit fixture tests map real test transactions with the same code.
+    static func record(_ tx: Transaction) -> EntitlementRules.Record {
         let kind: EntitlementRules.Record.Kind
         switch tx.productType {
         case .autoRenewable: kind = .subscription

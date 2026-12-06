@@ -9,6 +9,11 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         AppSettings.registerDefaults()
+        #if DEBUG
+        if UserDefaults.standard.bool(forKey: "resetOnboarding") {     // UI tests only: a genuine first launch
+            UserDefaults.standard.removeObject(forKey: OnboardingFlow.doneKey); LearningProfile.forget()
+        }
+        #endif
         SoundEngine.shared.start()
         AccessState.fullAccess = LaunchOptions.unlockAll   // false in Release (see LaunchOptions)
         Store.shared.start()

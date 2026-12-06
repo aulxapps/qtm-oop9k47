@@ -9,7 +9,7 @@ final class WonderverseUITests: XCTestCase {
 
     private func launch(_ args: [String]) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-skipWelcome", "YES"] + args
+        app.launchArguments = ["-skipWelcome", "YES", "-unlockAll", "YES"] + args
         app.launch()
         return app
     }
