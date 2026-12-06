@@ -48,7 +48,8 @@ run() {      # run NAME command...  → full log, errors to $DIAG/NAME.txt and t
   local name=$1; shift
   if [ -n "$BLOCKED" ]; then record "$name" skipped_build_failed; return; fi
   echo "### $name: $*"
-  "$@" > "$LOGS/$name.log" 2>&1; local rc=$?
+  # Full log to a file; test results also stream to the console so a long UI run shows its progress live.
+  "$@" 2>&1 | tee "$LOGS/$name.log" | grep --line-buffered -E "^Test Case .*(passed|failed|skipped)|Restarting after unexpected exit|exceeded execution time" ; local rc=${PIPESTATUS[0]}
   if [ $rc -eq 0 ]; then record "$name" passed
   else
     record "$name" failed
@@ -103,9 +104,13 @@ if [ "${OOPSY_UI_SCOPE:-release}" != full ]; then
            LittleSupermarketUITests WeatherScientistUITests OceanLabUITests AroundTheWorldUITests RoadSafetyTownUITests; do
     UI_ONLY="$UI_ONLY -only-testing:PoopMachineUITests/$c"
   done
-else UI_ONLY="-only-testing:PoopMachineUITests"; fi
-run ui_tests_iphone $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
-run ui_tests_ipad $XB test-without-building -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
+  # These two open ALL 89 games one after another (63 premium + 26 originals, mostly NOT in the release): tens of
+  # minutes per device. The 25 release games are covered by their own tests above; full scope keeps these two.
+  UI_SKIP="-skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary -skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryLegacyGameStillOpensPlaysAndReturns"
+  UI_ONLY="$UI_ONLY $UI_SKIP"
+else UI_ONLY="-only-testing:PoopMachineUITests"; UI_SKIP=""; fi
+run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 300 -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
+run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 300 -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
 if [ -n "$OOPSY_DUO_ID" ]; then
   run ui_tests_iphone_duo $XB test-without-building -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath "$OUT/ui-duo.xcresult" CODE_SIGNING_ALLOWED=NO
 else
