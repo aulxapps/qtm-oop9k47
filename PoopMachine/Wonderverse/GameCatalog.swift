@@ -95,6 +95,17 @@ enum GameCatalog {
     }
     static func entry(id: String) -> CatalogEntry? { all.first { $0.id == id } ?? PrototypeCatalog.entry(id: id) }
 
+    /// Whether candidate (not yet owner-approved) art may be shown inside a Wonderverse scene: internal TestFlight
+    /// builds and the DEBUG developer switch only (the same rule as premium games). App Store builds never.
+    /// The original 26 games never ask for candidate art at all (scripts/check_art_isolation.py).
+    static var showsCandidateArt: Bool {
+        #if OOPSY_INTERNAL
+        return true
+        #else
+        return showsInDevelopment
+        #endif
+    }
+
     /// A game that may be opened (library, deep link, a game exiting): only what a child could see, unless the DEBUG
     /// developer switch is on. Direct routes to the other 64 games land nowhere in a Release build.
     static func routable(id: String) -> CatalogEntry? {

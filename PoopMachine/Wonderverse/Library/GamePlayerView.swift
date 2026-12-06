@@ -12,7 +12,13 @@ struct GamePlayerView: View {
             ZStack(alignment: .topLeading) {
                 switch entry.kind {
                 case .classic(let template):
-                    ClassicGameHost(template: template, paused: paused)
+                    // Counting Fun's premium rebuild takes the same route (reversible: CountingAdventure.replacesClassic);
+                    // the original CountingGame stays in the code as fallback and history.
+                    if entry.id == "counting", CountingAdventure.replacesClassic {
+                        SceneGameHost(make: { CountingAdventureScene(size: CGSize(width: 390, height: 844)) }, paused: paused)
+                    } else {
+                        ClassicGameHost(template: template, paused: paused)
+                    }
                 case .premium(let game):
                     PremiumGameHost(game: game, paused: paused)
                 case .prototype(let game):
@@ -272,3 +278,38 @@ struct PremiumGameHost: View {
         }
     }
 }
+
+/// Hosts one SpriteKit scene made by `make` (same behaviour as PremiumGameHost: pause, VoiceOver summary and actions,
+/// live window resizing). Used where a premium scene takes over a classic route (Counting Fun).
+struct SceneGameHost: View {
+    let make: () -> WonderScene
+    var paused: Bool = false
+    @State private var scene: WonderScene?
+
+    var body: some View {
+        ZStack {
+            Color(red: 0.98, green: 0.95, blue: 0.92)
+            if let scene {
+                SpriteView(scene: scene, isPaused: paused, preferredFramesPerSecond: 60, options: [.ignoresSiblingOrder])
+                    .transition(.opacity)
+                    .accessibilityElement()
+                    .accessibilityLabel(scene.accessibilitySummary)
+                    .accessibilityActions {
+                        ForEach(scene.accessibilityActionNames, id: \.self) { name in
+                            Button(name) { scene.performAccessibilityAction(name) }
+                        }
+                    }
+            }
+        }
+        .animation(.easeOut(duration: 0.3), value: scene != nil)
+        .onChange(of: paused) { _, now in scene?.isPaused = now }
+        .onAppear {
+            guard scene == nil else { return }
+            let s = make()
+            s.isPaused = paused
+            s.scaleMode = .resizeFill
+            scene = s
+        }
+    }
+}
+
