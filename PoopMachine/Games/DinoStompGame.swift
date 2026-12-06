@@ -89,7 +89,7 @@ final class DinoStompGame: MiniGame {
         guard !airborne else { return }
         airborne = true
         dinoVY = -900
-        play(.voice(.roar), volume: 0.8)
+        Sfx.fx(.dinoRoar, volume: 0.8)
         shout(["ROAR!", "Stomp stomp!", "Big jump!"], at: CGPoint(x: dinoX, y: dinoY - 200))
     }
 
@@ -111,7 +111,7 @@ final class DinoStompGame: MiniGame {
 
     private func stomp() {
         shake(0.5)
-        Sfx.fx(.dinoStomp)
+        play(.boom(7), volume: 0.9)
         Haptics.thump()
         for _ in 0..<26 {
             particles.add(Particle(kind: .dot, p: CGPoint(x: dinoX + CGFloat.random(in: -70...70), y: ground),
@@ -150,7 +150,7 @@ final class DinoStompGame: MiniGame {
         // Walking into a standing tower knocks it over
         for i in blocks.indices where !blocks[i].dynamic && abs(blocks[i].p.x - dinoX) < blockSize * 0.5 + 50 && blocks[i].slot == 2 {
             knock(i, from: CGPoint(x: dinoX, y: ground), power: 0.8)
-            play(.voice(.roar), volume: 0.6, minInterval: 1)
+            Sfx.fx(.dinoRoar, volume: 0.6, minInterval: 1)
         }
 
         // Tumbling blocks

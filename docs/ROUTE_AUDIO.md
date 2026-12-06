@@ -31,12 +31,12 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `colourLab` | premium | 8 own speech call sites; invitation: "Pour two colours and see what happens!" | 5 own sound call sites | 0 | pending |
 | `weatherScientist` | premium | kit lines: tripLine, welcomeLine; invitation: "What's the weather today? Let's look." | routeSound .rain (kit plays it at the main action) | 0 | pending |
 | `discoverUniverse` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's fly up to the stars!" | routeSound .rocket (kit plays it at the main action) | 0 | pending |
-| `seedToFlower` | premium | kit lines: tripLine, welcomeLine; invitation: "Help the little seed grow!" | routeSound .sprout (kit plays it at the main action) | 0 | pending |
+| `seedToFlower` | premium | kit lines: tripLine, welcomeLine; invitation: "Help the little seed grow!" | routeSound .pop (kit plays it at the main action) | 0 | pending |
 | `wildlifeDiscovery` | premium | kit lines: tripLine, welcomeLine; invitation: "Shh! Let's find Australian animals." | routeSound .squeak (kit plays it at the main action) | 0 | pending |
 | `oceanLab` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's explore under the sea!" | routeSound .bubbles (kit plays it at the main action) | 0 | pending |
 | `feelingsVillage` | premium | kit lines: tripLine, welcomeLine; invitation: "How do our friends feel today?" | routeSound .giggle (kit plays it at the main action) | 0 | pending |
 | `animalDoctor` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Who needs a check-up today?" | routeSound .heartbeat (kit plays it at the main action) | 0 | pending |
-| `pottyAdventure` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's practise potty time, step by step." | routeSound .splash (kit plays it at the main action) | 0 | pending |
+| `pottyAdventure` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's practise potty time, step by step." | routeSound .flush (kit plays it at the main action) | 0 | pending |
 | `healthyHabits` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's do healthy habits together!" | routeSound .sparkle (kit plays it at the main action) | 0 | pending |
 | `roadSafetyTown` | premium | kit lines: tripLine, welcomeLine; invitation: "Stop, look and listen!" | routeSound .engine (kit plays it at the main action) | 0 | pending |
 | `recyclingCentre` | premium | kit lines: tripLine, welcomeLine; invitation: "Which bin does it go in?" | routeSound .click (kit plays it at the main action) | 0 | pending |
@@ -53,15 +53,15 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `oceanParadise` | premium | 3 own speech call sites; invitation: "Splash! Say hello to the sea friends." | 2 own sound call sites | 0 | pending |
 | `dinoNursery` | premium | 5 own speech call sites; invitation: "Tap the eggs to help them hatch!" | 2 own sound call sites | 0 | pending |
 | `trainJourney` | premium | 5 own speech call sites; invitation: "Lay the track and toot the train!" | 5 own sound call sites | 0 | pending |
-| `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 10 own sound call sites | 0 | pending |
+| `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 11 own sound call sites | 0 | pending |
 | `myLittleDragon` | premium | 14 own speech call sites; invitation: "Your little dragon wants to play!" | 8 own sound call sites | 0 | pending |
 | `constructionParadise` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Hard hats on! Let's build." | routeSound .build (kit plays it at the main action) | 0 | pending |
 | `themePark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a ride. Whee!" | 2 own sound call sites | 0 | pending |
 | `iceCreamFactory` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's make a yummy ice cream!" | routeSound .iceCream (kit plays it at the main action) | 0 | pending |
-| `animalSpa` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bubbles ready! Let's wash a friend." | routeSound .splash (kit plays it at the main action) | 0 | pending |
+| `animalSpa` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bubbles ready! Let's wash a friend." | routeSound .scrub (kit plays it at the main action) | 0 | pending |
 | `bubbleUniverse` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pop the floating bubbles!" | 1 own sound call sites | 0 | pending |
 | `squishyMonsterLand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish and squeeze the monsters!" | 1 own sound call sites | 0 | pending |
-| `snowWonderland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Brr! Let's play in the snow." | routeSound .snow (kit plays it at the main action) | 0 | pending |
+| `snowWonderland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Brr! Let's play in the snow." | routeSound .whoosh (kit plays it at the main action) | 0 | pending |
 | `surpriseEggKingdom` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Crack an egg. What's inside?" | routeSound .egg (kit plays it at the main action) | 0 | pending |
 | `ultimatePoopMachine` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pull the lever on the machine!" | 3 own sound call sites | 0 | pending |
 | `miniatureAirport` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Get the plane ready for take-off!" | 1 own sound call sites | 0 | pending |
@@ -73,7 +73,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `pirateIsland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Ahoy! Let's find the treasure." | routeSound .treasure (kit plays it at the main action) | 0 | pending |
 | `kineticSand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish, roll and shape the sand!" | routeSound .sand (kit plays it at the main action) | 0 | pending |
 | `spaceStation` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Three, two, one, blast off!" | 1 own sound call sites | 0 | pending |
-| `fantasyCastle` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Open the castle doors!" | routeSound .sparkle (kit plays it at the main action) | 0 | pending |
+| `fantasyCastle` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Open the castle doors!" | routeSound .magic (kit plays it at the main action) | 0 | pending |
 | `happyFarm` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Good morning, farm! Who's hungry?" | routeSound .moo (kit plays it at the main action) | 0 | pending |
 | `musicalWaterPark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap the fountains to make music!" | 1 own sound call sites | 0 | pending |
 | `animalKingdom` | premium | 6 own speech call sites; invitation: "Who's hiding in the bushes?" | 4 own sound call sites | 0 | pending |

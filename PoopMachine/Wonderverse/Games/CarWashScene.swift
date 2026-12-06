@@ -501,7 +501,7 @@ final class CarWashScene: WonderScene {
         if t - lastSqueak > 0.22 {
             lastSqueak = t
             switch tool {
-            case .soap, .brush: Sfx.squeak()
+            case .soap, .brush: Sfx.fx(.scrub, minInterval: 2.0)
             case .water: if Int.random(in: 0..<4) == 0 { Sfx.splash() }     // accents over the spray loop
             case .dryer: break                                                 // dryerAir loop
             case .polish: Sfx.squeak()
@@ -666,7 +666,7 @@ final class CarWashScene: WonderScene {
             if let st = tapStart[touch], t - st.1 < 0.3, hypot(touch.location(in: self).x - st.0.x, touch.location(in: self).y - st.0.y) < 10,
                body.contains(car.convert(st.0, from: self)), state == .washing {
                 bounceAt = t
-                let funny: [() -> Void] = [{ Sfx.toot() }, { SoundEngine.shared.play(.burp) }, { Sfx.giggle() }, { Sfx.boing() }]
+                let funny: [() -> Void] = [{ Sfx.fx(.toot) }, { SoundEngine.shared.play(.burp) }, { Sfx.giggle() }, { Sfx.boing() }]
                 funny.randomElement()?()
             }
             tapStart[touch] = nil

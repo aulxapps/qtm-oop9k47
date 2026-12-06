@@ -2,7 +2,7 @@
 """Ingests game-specific sound effects (SampleFX, art/handoff/effects_batch_30.csv) into PoopMachine/Audio/OopsyEffects,
 offline. For each file named oopsy_fx_<name>.(mp3|wav|m4a|aac|flac) that the plan lists:
   - trims leading/trailing silence, refuses anything over 3 s, silent, or really clipped (flat-topped);
-  - 8 ms fades, mono 44.1 kHz 16-bit WAV, peak-normalised to -6 dBFS (gentle, the level of the synthesised sounds);
+  - 8 ms fades, mono 44.1 kHz 16-bit WAV, peak-normalised to -8 dBFS (gentle, just under the synthesised sounds);
   - records provenance (source file, sha256 before/after, licence evidence, date) in release/effects_provenance.json.
 An effect already installed is kept unless --replace. Never calls any network service.
 Usage: python3 scripts/ingest_effects.py <dir> --licence "<service, plan/licence, prompt source, date, who>" [--replace] [--dry-run]"""
@@ -25,6 +25,7 @@ def stats(p):
 done = rej = 0; notes = []
 for f in sorted(os.listdir(src)):
     stem, ext = os.path.splitext(f)
+    if stem.startswith('oopsy_sfx_'): stem = 'oopsy_fx_' + stem[len('oopsy_sfx_'):]   # producer's batch naming
     if ext.lower() not in ('.mp3', '.wav', '.m4a', '.aac', '.flac'): continue
     if stem not in PLAN: notes.append(f'{f}: not in the effects plan'); continue
     out = os.path.join(OUT, stem + '.wav')
@@ -41,7 +42,7 @@ for f in sorted(os.listdir(src)):
         if mean < -50: errs.append('nearly silent')
         if src_peak >= -0.3 and src_flat > 0: errs.append(f'clipped source (flat factor {src_flat})')
         if errs: rej += 1; notes.append(f'{f}: REJECTED ' + '; '.join(errs)); continue
-        gain = -6.0 - peak
+        gain = -8.0 - peak
         if not dry:
             os.makedirs(OUT, exist_ok=True)
             subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', tmp, '-af',

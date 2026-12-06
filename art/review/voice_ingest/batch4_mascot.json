@@ -1,0 +1,206 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-4/mascot",
+ "installed": 22,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_mascot_celebrate_0.mp3",
+   "key": "mascot.celebrate.0",
+   "text": "Hooray!",
+   "duration": 1.15,
+   "mean_db": -13.7,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_celebrate_1.mp3",
+   "key": "mascot.celebrate.1",
+   "text": "Woohoo! You did it!",
+   "duration": 2.04,
+   "mean_db": -12.7,
+   "peak_db": -0.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_celebrate_2.mp3",
+   "key": "mascot.celebrate.2",
+   "text": "Yippee!",
+   "duration": 1.41,
+   "mean_db": -16.6,
+   "peak_db": -0.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_giggle_0.mp3",
+   "key": "mascot.giggle.0",
+   "text": "Hee hee hee!",
+   "duration": 1.41,
+   "mean_db": -21.1,
+   "peak_db": -4.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_giggle_1.mp3",
+   "key": "mascot.giggle.1",
+   "text": "Hehe, that tickles!",
+   "duration": 1.88,
+   "mean_db": -17.9,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_giggle_2.mp3",
+   "key": "mascot.giggle.2",
+   "text": "Teehee!",
+   "duration": 0.91,
+   "mean_db": -22.1,
+   "peak_db": -4.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_laugh_0.mp3",
+   "key": "mascot.laugh.0",
+   "text": "Ha ha ha!",
+   "duration": 1.07,
+   "mean_db": -15.2,
+   "peak_db": -0.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_laugh_1.mp3",
+   "key": "mascot.laugh.1",
+   "text": "Ho ho, that's so funny!",
+   "duration": 2.43,
+   "mean_db": -16.0,
+   "peak_db": -0.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_surprise_0.mp3",
+   "key": "mascot.surprise.0",
+   "text": "Ooh!",
+   "duration": 1.23,
+   "mean_db": -20.7,
+   "peak_db": -8.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_surprise_1.mp3",
+   "key": "mascot.surprise.1",
+   "text": "Whoa!",
+   "duration": 0.91,
+   "mean_db": -16.0,
+   "peak_db": -2.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_mascot_surprise_2.mp3",
+   "key": "mascot.surprise.2",
+   "text": "Oops!",
+   "duration": 0.99,
+   "mean_db": -24.4,
+   "peak_db": -7.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_oopsy_hello.mp3",
+   "key": "oopsy.hello",
+   "text": "Hi! I'm Oopsy!",
+   "duration": 2.12,
+   "mean_db": -19.1,
+   "peak_db": -1.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_oopsy_hooray.mp3",
+   "key": "oopsy.hooray",
+   "text": "Hooray! Let's play!",
+   "duration": 2.19,
+   "mean_db": -15.3,
+   "peak_db": -1.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_0.mp3",
+   "key": "praise.opener.0",
+   "text": "Wow!",
+   "duration": 1.23,
+   "mean_db": -21.0,
+   "peak_db": -2.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_1.mp3",
+   "key": "praise.opener.1",
+   "text": "Yes!",
+   "duration": 0.84,
+   "mean_db": -17.4,
+   "peak_db": -0.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_3.mp3",
+   "key": "praise.opener.3",
+   "text": "Yay!",
+   "duration": 0.91,
+   "mean_db": -14.9,
+   "peak_db": -0.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_4.mp3",
+   "key": "praise.opener.4",
+   "text": "Brilliant!",
+   "duration": 1.07,
+   "mean_db": -17.3,
+   "peak_db": -2.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_5.mp3",
+   "key": "praise.opener.5",
+   "text": "Fantastic!",
+   "duration": 1.41,
+   "mean_db": -18.0,
+   "peak_db": -1.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_6.mp3",
+   "key": "praise.opener.6",
+   "text": "Super!",
+   "duration": 1.15,
+   "mean_db": -18.6,
+   "peak_db": -1.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_7.mp3",
+   "key": "praise.opener.7",
+   "text": "Woohoo!",
+   "duration": 1.41,
+   "mean_db": -14.5,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_8.mp3",
+   "key": "praise.opener.8",
+   "text": "Amazing!",
+   "duration": 1.49,
+   "mean_db": -20.9,
+   "peak_db": -6.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_praise_opener_9.mp3",
+   "key": "praise.opener.9",
+   "text": "Great!",
+   "duration": 1.07,
+   "mean_db": -20.9,
+   "peak_db": -2.0,
+   "problems": []
+  }
+ ]
+}

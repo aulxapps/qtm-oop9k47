@@ -71,7 +71,7 @@ final class FlushGame: MiniGame {
             return
         }
         addItem(at: p, inBowl: false)
-        play(.toot(rng.int(0..<5)), volume: 0.8, minInterval: 0.12)
+        Sfx.fx(.toot, volume: 0.8, minInterval: 0.12)
         maybeShout(funnyWords, at: p, chance: 0.2)
     }
 

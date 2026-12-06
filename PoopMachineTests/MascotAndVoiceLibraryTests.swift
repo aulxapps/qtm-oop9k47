@@ -114,6 +114,16 @@ final class SampleFXTests: XCTestCase {
         }
         XCTAssertEqual(SampleFX.animal(.moo), .moo)
         XCTAssertNil(SampleFX.animal(.siren), "no alarm sounds")
+        XCTAssertNil(SampleFX.animal(.roar), "the baby-dinosaur roar never plays for lions or tigers")
+        XCTAssertEqual(SampleFX.animal(.meow), .meow); XCTAssertEqual(SampleFX.animal(.woof), .woof); XCTAssertEqual(SampleFX.animal(.tweet), .chirp)
+    }
+    func testEveryBundledEffectDecodesInTheEngineFormat() {
+        let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!
+        for e in SampleFX.allCases where Bundle.main.url(forResource: e.file, withExtension: "wav") != nil {
+            let b = SoundEngine.loadSample(e.file, format: format)
+            XCTAssertNotNil(b, "\(e.file) is bundled but does not decode")
+            XCTAssertLessThan(Double(b?.frameLength ?? 0) / 44_100, 3, "\(e.file) longer than 3 s")
+        }
     }
     func testReusedPreviewClipsConvertToTheEngineFormat() {
         let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!

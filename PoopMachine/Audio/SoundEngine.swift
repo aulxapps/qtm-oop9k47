@@ -65,6 +65,7 @@ final class SoundEngine: NSObject {
         var sound = sound
         // Real animal recordings replace the synthesised voices wherever a game asks for one (moo, woof, quack…).
         if case .voice(let a) = sound, let fx = SampleFX.animal(a), canPlaySample(fx.file) { sound = .sample(fx.file) }
+        if case .flush = sound, canPlaySample(SampleFX.flush.file) { sound = .sample(SampleFX.flush.file) }   // the toilet flush clip
         let now = CACurrentMediaTime()
         if let last = lastPlayed[sound], now - last < minInterval { return }
         lastPlayed[sound] = now

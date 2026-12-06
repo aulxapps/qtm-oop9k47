@@ -20,6 +20,6 @@ final class UltimatePoopMachineScene: StepsGameScene {
     override func reacted(to step: MakeStep, item: String?) {
         super.reacted(to: step, item: item)
         guard item == nil, let tool = PoopMachineGame.tools[step.id] else { return }
-        if tool == "plop" { Sfx.toot(); Sfx.giggle() } else if tool == "flush" { Sfx.whoosh() }
+        if tool == "plop" { Sfx.fx(.toot); Sfx.giggle() } else if tool == "flush" { Sfx.fx(.flush) }
     }
 }

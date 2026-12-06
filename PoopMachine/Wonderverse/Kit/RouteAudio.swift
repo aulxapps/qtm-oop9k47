@@ -6,7 +6,7 @@ import QuartzCore
 enum RouteSound: String, CaseIterable {
     case none, splash, whoosh, sparkle, toot, boing, giggle, pop, squeak, drum, click, chime
     // game-specific clips (SampleFX), each with a synthesised fallback
-    case iceCream, sand, paint, build, egg, treasure, robot, rocket, snow, rain, bubbles, sprout, heartbeat, engine, moo
+    case iceCream, sand, paint, build, egg, treasure, robot, rocket, rain, bubbles, heartbeat, engine, moo, flush, scrub, magic
 
     func play() {
         switch self {
@@ -17,7 +17,7 @@ enum RouteSound: String, CaseIterable {
         case .toot: Sfx.toot()
         case .boing: Sfx.boing()
         case .giggle: Sfx.giggle()
-        case .pop: Sfx.fx(.bubbles)
+        case .pop: Sfx.pop()
         case .squeak: Sfx.squeak()
         case .drum: Sfx.drum()
         case .click: Sfx.click()
@@ -30,13 +30,14 @@ enum RouteSound: String, CaseIterable {
         case .treasure: Sfx.fx(.treasure)
         case .robot: Sfx.fx(.robot)
         case .rocket: Sfx.fx(.rocket)
-        case .snow: Sfx.fx(.snow)
         case .rain: Sfx.fx(.rain)
         case .bubbles: Sfx.fx(.bubbles)
-        case .sprout: Sfx.fx(.sprout)
         case .heartbeat: Sfx.fx(.heartbeat)
         case .engine: Sfx.fx(.engine)
         case .moo: Sfx.fx(.moo)
+        case .flush: Sfx.fx(.flush)
+        case .scrub: Sfx.fx(.scrub, minInterval: 2.0)
+        case .magic: Sfx.fx(.sparkle)
         }
     }
 }

@@ -226,7 +226,7 @@ final class LittleBakeryScene: PlaygroundScene {
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         if game.stage == .mix, stirTouch == nil, let touch = touches.first(where: { L.bowl.insetBy(dx: -20, dy: -20).contains($0.location(in: self)) }) {
-            stirTouch = touch; spoon.position = touch.location(in: self); spoon.alpha = 1
+            stirTouch = touch; spoon.position = touch.location(in: self); spoon.alpha = 1; Sfx.fx(.stir, minInterval: 1.5)
             SoundEngine.shared.startLoop(.scrub, volume: 0.6)
         }
         super.touchesBegan(touches.filter { $0 !== stirTouch }, with: event)
@@ -262,7 +262,7 @@ final class LittleBakeryScene: PlaygroundScene {
             fill.xScale = max(0.001, CGFloat(game.bake))
             if game.tick(dt) {
                 bowl.removeAction(forKey: "bake"); bowl.setScale(1)
-                Sfx.fx(.ovenDing); enter(); say("Ding! Time to decorate!")
+                Sfx.chime(91); enter(); say("Ding! Time to decorate!")
             }
         default: break
         }

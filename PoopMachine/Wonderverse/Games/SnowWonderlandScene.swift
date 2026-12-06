@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `snowWonderland` · Snow Wonderland. Plans in Logic/SnowGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Build a snowman, push the sledge and make an igloo cosy.
 final class SnowWonderlandScene: StepsGameScene {
-    override var routeSound: RouteSound { .snow }   // snowWonderland: its own sound for its main action
+    override var routeSound: RouteSound { .whoosh }   // snowWonderland: its own sound for its main action
     override var plans: [[MakeStep]] { SnowGame.plans }
     override var standIns: [String: String] { SnowGame.standIns }
     override var tripsKey: String { "snowWonderland.rounds" }

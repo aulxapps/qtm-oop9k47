@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `fantasyCastle` · Fantasy Castle. Plans in Logic/CastleGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Open the castle gate, dress for the royal ball and grow the castle garden.
 final class FantasyCastleScene: StepsGameScene {
-    override var routeSound: RouteSound { .sparkle }   // fantasyCastle: its own sound for its main action
+    override var routeSound: RouteSound { .magic }   // fantasyCastle: its own sound for its main action
     override var plans: [[MakeStep]] { CastleGame.plans }
     override var standIns: [String: String] { CastleGame.standIns }
     override var tripsKey: String { "fantasyCastle.rounds" }

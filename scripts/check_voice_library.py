@@ -60,9 +60,10 @@ for part in re.sub(r'//[^\n]*', '', cases).replace('case ', ',').replace('\n', '
     m = re.match(r'\s*(\w+)(?:\s*=\s*"(\w+)")?', part)
     if m and m.group(1): names.add(m.group(2) or m.group(1))
 names -= {'quack', 'bloop'}
-sheet = {r['filename'][len('oopsy_fx_'):-4] for r in _csv.DictReader(open(R('art/handoff/effects_batch_30.csv'), encoding='utf-8'))}
+sheet = {r['filename'][len('oopsy_fx_'):].rsplit('.', 1)[0] for r in _csv.DictReader(open(R('art/handoff/effects_batch_30.csv'), encoding='utf-8'))}
 check(names == sheet and len(sheet) <= 30, f'SampleFX names and the effects sheet differ: {sorted(names ^ sheet)}')
 check({f'oopsy_fx_{n}.wav' for n in sheet} == set(BUDGET['effects'].get('planned', {})), 'effects plan in the budget is out of date')
+check(not re.search(r'case \.roar: return \.', WKS), 'a roar clip must never replace lions or tigers')
 check(sum(r['count'] for r in BUDGET['reserved']) >= len(sheet) - sum(1 for n in sheet if os.path.exists(R(f'PoopMachine/Audio/OopsyEffects/oopsy_fx_{n}.wav'))), 'not enough budget reserved for the remaining effects')
 for f in BUDGET['effects']['reused_existing']: check(os.path.exists(R('PoopMachine/Audio/OopsyPreview/' + f)), f'reused clip {f} missing')
 check('Sfx.fx(.eggHatch)' in read('PoopMachine/Wonderverse/Kit/Playground.swift') and 'Sfx.fx(.eggTap)' in read('PoopMachine/Wonderverse/Kit/Playground.swift'), 'egg effects not wired')

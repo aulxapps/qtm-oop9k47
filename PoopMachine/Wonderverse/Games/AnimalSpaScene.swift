@@ -4,7 +4,7 @@ import UIKit
 /// FUN · `animalSpa` · Animal Spa. Plans in Logic/AnimalSpaGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Wash, dry and pamper a puppy, a kitten and a bunny.
 final class AnimalSpaScene: StepsGameScene {
-    override var routeSound: RouteSound { .splash }   // animalSpa: its own sound for its main action
+    override var routeSound: RouteSound { .scrub }   // animalSpa: its own sound for its main action
     override var plans: [[MakeStep]] { AnimalSpaGame.plans }
     override var standIns: [String: String] { AnimalSpaGame.standIns }
     override var tripsKey: String { "animalSpa.rounds" }

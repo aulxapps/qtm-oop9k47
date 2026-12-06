@@ -264,13 +264,14 @@ enum SfxSample {
 /// silences a game. Gentle only: nothing harsh or alarming; short (under 3 s); played through the same sound engine,
 /// so the parent Sound switch applies. Provenance: release/audio_budget.json + the producer's manifest.
 enum SampleFX: String, CaseIterable {
-    // animals (replace the synthesised voices everywhere)
-    case moo, meow, woof, oink, baa, roar = "dino_roar", ribbit, cluck, neigh, trumpet = "elephant_trumpet", buzz = "bee_buzz"
-    // game actions
+    // animals: each recording replaces only its own animal's synthesised voice (a cat clip is only ever a cat)
+    case moo, meow = "cat_meow", woof = "dog_bark", oink, baa, ribbit, cluck, neigh, chirp = "bird_chirp"
+    // game actions (names = the producer's files, oopsy_fx_<name>.wav)
     case eggTap = "egg_tap", eggHatch = "egg_hatch", iceCream = "icecream_scoop", sand = "sand_squish", paint = "paint_swish",
-         build = "hammer_build", trainWhistle = "train_whistle", treasure = "treasure_chest", robot = "robot_beep", rocket = "rocket_launch",
-         snow = "snow_crunch", rain = "gentle_rain", splash = "water_splash", bubbles = "bubble_pop", engine = "toy_engine", ovenDing = "oven_ding",
-         sprout = "sprout_pop", heartbeat, dinoStomp = "dino_stomp"
+         build = "wood_hammer", trainWhistle = "train_whistle", treasure = "treasure_chest", robot = "robot_beep", rocket = "rocket_whoosh",
+         rain = "rain_drops", splash = "water_splash", bubbles = "bubble_pop", engine = "toy_engine", heartbeat,
+         dinoRoar = "dino_roar", flush = "toilet_flush", toot = "cartoon_toot", scrub = "soap_scrub", sparkle = "magic_sparkle",
+         stir = "cooking_stir"
     // existing original clips reused (OopsyPreview), no new file
     case quack, bloop
 
@@ -281,7 +282,7 @@ enum SampleFX: String, CaseIterable {
         default: return "oopsy_fx_" + rawValue
         }
     }
-    /// True for clips that come from the new effects batch (the others already ship).
+    /// True for clips from the new effects batches (the others already ship).
     var isNew: Bool { self != .quack && self != .bloop }
 
     var fallback: Sound {
@@ -291,32 +292,38 @@ enum SampleFX: String, CaseIterable {
         case .woof: return .voice(.woof)
         case .oink: return .voice(.oink)
         case .baa: return .voice(.baa)
-        case .roar: return .voice(.roar)
         case .ribbit: return .voice(.ribbit)
         case .cluck: return .voice(.cluck)
         case .neigh: return .voice(.neigh)
-        case .trumpet: return .voice(.trumpet)
-        case .buzz: return .voice(.buzz)
+        case .chirp: return .voice(.tweet)
         case .quack: return .voice(.quack)
         case .bloop: return .voice(.bloop)
         case .eggTap: return .squeak(0)
         case .eggHatch: return .tada
-        case .iceCream, .sprout: return .pop(1)
+        case .iceCream: return .pop(1)
         case .sand: return .squeak(2)
         case .paint, .splash: return .splash(0)
-        case .engine: return .toot(0)
         case .build: return .plop(0)
         case .trainWhistle: return .toot(1)
-        case .treasure, .ovenDing: return .chime(88)
+        case .treasure: return .chime(88)
         case .robot: return .click
-        case .rocket, .snow, .rain: return .whoosh
+        case .rocket: return .whoosh
+        case .rain: return .splash(1)
         case .bubbles: return .pop(3)
+        case .engine: return .toot(0)
         case .heartbeat: return .plop(2)
-        case .dinoStomp: return .boom(7)
+        case .dinoRoar: return .voice(.roar)
+        case .flush: return .flush
+        case .toot: return .toot(2)
+        case .scrub: return .squeak(1)
+        case .sparkle: return .sparkle
+        case .stir: return .plop(1)
         }
     }
 
-    /// The recording that replaces a synthesised animal voice, if any (siren and tweet stay synthesised).
+    /// The recording that replaces a synthesised animal voice. Roar is NOT mapped: the only roar clip is a baby
+    /// dinosaur, so lions and tigers keep their own sound and dinosaurs ask for .dinoRoar explicitly. Elephant, bee,
+    /// car horn and siren stay synthesised.
     static func animal(_ a: AnimalVoice) -> SampleFX? {
         switch a {
         case .moo: return .moo
@@ -324,15 +331,13 @@ enum SampleFX: String, CaseIterable {
         case .woof: return .woof
         case .oink: return .oink
         case .baa: return .baa
-        case .roar: return .roar
         case .ribbit: return .ribbit
         case .cluck: return .cluck
         case .neigh: return .neigh
-        case .trumpet: return .trumpet
-        case .buzz: return .buzz
+        case .tweet: return .chirp
         case .quack: return .quack
         case .bloop: return .bloop
-        case .tweet, .siren, .honk: return nil
+        case .roar, .buzz, .honk, .siren, .trumpet: return nil
         }
     }
 }
@@ -351,9 +356,9 @@ enum Sfx {
     static func squeak() { SoundEngine.shared.play(.squeak(Int.random(in: 0...3)), minInterval: 0.09) }
     static func click() { SoundEngine.shared.play(.click) }
     /// A game-specific effect: the bundled clip when present, otherwise its synthesised fallback.
-    static func fx(_ e: SampleFX, volume: Float = 0.9) {
+    static func fx(_ e: SampleFX, volume: Float = 0.9, minInterval: CFTimeInterval = 0.15) {
         let engine = SoundEngine.shared
-        if engine.canPlaySample(e.file) { engine.play(.sample(e.file), volume: volume, minInterval: 0.15) } else { engine.play(e.fallback, volume: volume) }
+        if engine.canPlaySample(e.file) { engine.play(.sample(e.file), volume: volume, minInterval: minInterval) } else { engine.play(e.fallback, volume: volume, minInterval: minInterval) }
     }
     /// Soft "landed" tick when an object settles into a target (Kenney Interface Sounds drop_001, CC0; provenance in
     /// audio/review/oopsy-cc0-kenney/manifest.json). Quiet, so a game's own reaction stays on top.
