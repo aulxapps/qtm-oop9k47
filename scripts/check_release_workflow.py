@@ -2,7 +2,7 @@
 """Static check of codemagic.yaml and the release gate (offline). Exports FAILS for scripts/check_logic.py.
 - both workflows manual-only; the verification workflow cannot sign, use the Apple integration or publish;
 - the TestFlight workflow's FIRST step is the fail-closed release gate on $CM_COMMIT, before signing/archive/upload;
-- publishing is upload-only (no TestFlight review submission, no App Store); integration "Oopsy Apple"; bundle ID;
+- publishing is upload-only (no TestFlight review submission, no App Store); integration "Oopsy"; bundle ID;
 - no secrets in the file; the gate currently stops (owner gates open) — proving it fails closed.
 Usage: python3 scripts/check_release_workflow.py"""
 import os, re, json, subprocess, sys
@@ -22,7 +22,7 @@ for name, w in (('verification', v), ('testflight', t)):
 check('publishing' not in v and 'integrations' not in v and 'ios_signing' not in v.get('environment', {}), 'verification can sign or publish')
 vs = '\n'.join(s.get('script', '') for s in v.get('scripts', []))
 for need in ['CODE_SIGNING_ALLOWED=NO', '-only-testing:PoopMachineTests', 'StoreKitFixtureTests', 'OOPSY_IPHONE_ID', 'OOPSY_IPAD_ID',
-             'PremiumReleaseUITests', 'ui_tests_iphone_duo', 'audit_result.py', 'xcresulttool export attachments', 'write_verification_record.py']:
+             'PremiumReleaseUITests', 'ui_tests_iphone_duo', 'audit_result.py', 'xcresulttool export attachments', 'write_verification_record.py', 'pick_simulators.py > /tmp/oopsy_sims.env', 'test_pick_simulators.py']:
     check(need in vs, f'verification step missing {need}')
 check('OOPSY_INTERNAL' not in vs and 'archive' not in vs.replace('build-for-testing', ''), 'verification archives or uses the internal flag')
 check('release/verification.json' in v.get('artifacts', []), 'verification record is not an artifact')
@@ -33,7 +33,7 @@ later = '\n'.join(s.get('script', '') for s in ts[1:])
 check('use-profiles' in later and 'build-ipa' in later and 'release_gate' not in later, 'TestFlight step order changed')
 pub = t.get('publishing', {}).get('app_store_connect', {})
 check(pub.get('auth') == 'integration' and pub.get('submit_to_testflight') is False and pub.get('submit_to_app_store') is False, 'publishing is not upload-only')
-check(t.get('integrations', {}).get('app_store_connect') == 'Oopsy Apple', 'integration name is not "Oopsy Apple"')
+check(t.get('integrations', {}).get('app_store_connect') == 'Oopsy', 'integration name is not "Oopsy" (the connected Codemagic integration)')
 sig = t.get('environment', {}).get('ios_signing', {})
 check(sig == {'distribution_type': 'app_store', 'bundle_identifier': 'com.deepaul.poopmachine'}, f'signing changed: {sig}')
 check(t.get('environment', {}).get('vars', {}).get('APP_STORE_APPLE_ID') == 6841932192, 'App Store app ID changed')

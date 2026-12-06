@@ -58,7 +58,6 @@ targets:
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
     scheme:
-      shared: true
       testTargets:
         - PoopMachineTests
         - PoopMachineUITests

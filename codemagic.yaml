@@ -5,7 +5,7 @@
 #   2. oopsy-internal-testflight  — FAILS CLOSED: its first step, scripts/release_gate.py, stops the build before any
 #      signing, archive or upload unless that exact tree passed (1), the owner-approved 1024 icon is installed and every
 #      required gate in release/gates.json is done. Upload only to INTERNAL testers; never review or App Store.
-# No secrets in this file. Expected setup (Codemagic UI): App Store Connect integration named exactly "Oopsy Apple";
+# No secrets in this file. Expected setup (Codemagic UI): Apple Developer Portal / App Store Connect integration named exactly "Oopsy";
 # the EXISTING Apple Distribution certificate imported under Code signing identities (generate one only if none
 # exists, once); App Store profile for com.deepaul.poopmachine fetched or fetched by ios_signing. See
 # docs/TESTFLIGHT_CODEMAGIC.md and docs/RELEASE_GATES.md.
@@ -29,13 +29,17 @@ workflows:
           python3 scripts/rc_preflight.py
           python3 scripts/check_premium_gate.py
           python3 scripts/check_release_workflow.py
+          python3 scripts/test_pick_simulators.py
       - name: Generate project and pick simulators
         script: |
           set -e
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           xcodegen generate
-          python3 scripts/pick_simulators.py >> $CM_ENV
-          cat $CM_ENV | grep OOPSY_ || true
+          xcodebuild -version
+          xcrun simctl list runtimes available || true
+          python3 scripts/pick_simulators.py > /tmp/oopsy_sims.env      # exits 1 if no iPhone or no iPad (mandatory)
+          cat /tmp/oopsy_sims.env
+          cat /tmp/oopsy_sims.env >> $CM_ENV
       - name: Build, test, audit, capture (records every result; never signs or uploads)
         script: |
           set +e
@@ -82,7 +86,7 @@ workflows:
     instance_type: mac_mini_m2          # free-tier eligible Apple silicon
     max_build_duration: 60
     integrations:
-      app_store_connect: Oopsy Apple
+      app_store_connect: Oopsy
     environment:
       xcode: latest                     # latest Xcode/iOS SDK Apple accepts for uploads
       ios_signing:

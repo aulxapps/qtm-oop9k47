@@ -8,16 +8,16 @@
   review, external testers or the App Store. Nothing secret is in the repo.
 
 ## Expected Codemagic setup (no secret values here)
-1. **App Store Connect integration named exactly `Oopsy Apple`** (personal account → Integrations → Developer Portal).
+1. **App Store Connect integration named exactly `Oopsy`** (personal account → Integrations → Developer Portal).
    Needs an App Store Connect API key created by the account holder in App Store Connect → Users and Access →
    Integrations → App Store Connect API: Issuer ID, Key ID, and the one-time-download `.p8` file, entered only in
    Codemagic. Role: **App Manager** (enough to manage certificates/profiles for automatic signing and to upload builds;
-   Admin is not needed). The YAML's `integrations.app_store_connect: Oopsy Apple` must match the name character for
+   Admin is not needed). The YAML's `integrations.app_store_connect: Oopsy` must match the name character for
    character.
 2. **Signing identity (Codemagic → Code signing identities):**
    - **Preferred: reuse what exists.** If you have the existing *Apple Distribution* certificate as a `.p12` (with its
      password) from the earlier builds, upload it there. No new certificate is created.
-   - **Only if no `.p12` exists:** use Codemagic's "Generate certificate" with the `Oopsy Apple` key **once**. Codemagic
+   - **Only if no `.p12` exists:** use Codemagic's "Generate certificate" with the `Oopsy` key **once**. Codemagic
      keeps that private key securely and reuses it for every build. Apple allows only a few distribution certificates
      per account, so do not generate one per build, and do not use a freshly generated `CERTIFICATE_PRIVATE_KEY` per
      build (that is what creates unnecessary certificates). The earlier `CERTIFICATE_PRIVATE_KEY` approach has been

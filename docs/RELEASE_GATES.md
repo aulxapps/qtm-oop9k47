@@ -47,5 +47,5 @@ Order therefore: owner approvals + approved icon committed → verification on t
 
 ## Signing strategy (unchanged)
 Codemagic-managed identity: the existing Apple Distribution certificate imported once (or generated once only if none
-exists), App Store profile for `com.deepaul.poopmachine`, integration "Oopsy Apple". No keys, passwords or per-build
+exists), App Store profile for `com.deepaul.poopmachine`, integration "Oopsy". No keys, passwords or per-build
 certificates in the repo.
