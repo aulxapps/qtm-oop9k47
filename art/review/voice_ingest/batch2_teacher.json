@@ -1,0 +1,359 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-2/teacher",
+ "installed": 39,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_teach_colour_black.mp3",
+   "key": "teach.colour.black",
+   "text": "Black",
+   "duration": 0.91,
+   "mean_db": -31.3,
+   "peak_db": -12.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_blue.mp3",
+   "key": "teach.colour.blue",
+   "text": "Blue",
+   "duration": 0.99,
+   "mean_db": -27.5,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_brown.mp3",
+   "key": "teach.colour.brown",
+   "text": "Brown",
+   "duration": 0.84,
+   "mean_db": -25.1,
+   "peak_db": -8.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_green.mp3",
+   "key": "teach.colour.green",
+   "text": "Green",
+   "duration": 0.91,
+   "mean_db": -23.8,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_grey.mp3",
+   "key": "teach.colour.grey",
+   "text": "Grey",
+   "duration": 0.84,
+   "mean_db": -29.1,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_pink.mp3",
+   "key": "teach.colour.pink",
+   "text": "Pink",
+   "duration": 0.68,
+   "mean_db": -27.6,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_purple.mp3",
+   "key": "teach.colour.purple",
+   "text": "Purple",
+   "duration": 0.84,
+   "mean_db": -29.9,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_red.mp3",
+   "key": "teach.colour.red",
+   "text": "Red",
+   "duration": 0.76,
+   "mean_db": -24.7,
+   "peak_db": -6.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_white.mp3",
+   "key": "teach.colour.white",
+   "text": "White",
+   "duration": 0.99,
+   "mean_db": -31.0,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_colour_yellow.mp3",
+   "key": "teach.colour.yellow",
+   "text": "Yellow",
+   "duration": 0.84,
+   "mean_db": -24.3,
+   "peak_db": -7.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_0.mp3",
+   "key": "teach.number.0",
+   "text": "Zero",
+   "duration": 0.99,
+   "mean_db": -28.9,
+   "peak_db": -13.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_1.mp3",
+   "key": "teach.number.1",
+   "text": "One",
+   "duration": 0.76,
+   "mean_db": -25.0,
+   "peak_db": -10.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_10.mp3",
+   "key": "teach.number.10",
+   "text": "Ten",
+   "duration": 0.76,
+   "mean_db": -29.1,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_11.mp3",
+   "key": "teach.number.11",
+   "text": "Eleven",
+   "duration": 0.84,
+   "mean_db": -24.1,
+   "peak_db": -7.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_12.mp3",
+   "key": "teach.number.12",
+   "text": "Twelve",
+   "duration": 0.99,
+   "mean_db": -31.0,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_13.mp3",
+   "key": "teach.number.13",
+   "text": "Thirteen",
+   "duration": 0.99,
+   "mean_db": -30.2,
+   "peak_db": -12.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_14.mp3",
+   "key": "teach.number.14",
+   "text": "Fourteen",
+   "duration": 0.99,
+   "mean_db": -29.3,
+   "peak_db": -11.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_15.mp3",
+   "key": "teach.number.15",
+   "text": "Fifteen",
+   "duration": 0.99,
+   "mean_db": -32.3,
+   "peak_db": -14.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_16.mp3",
+   "key": "teach.number.16",
+   "text": "Sixteen",
+   "duration": 1.15,
+   "mean_db": -31.7,
+   "peak_db": -14.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_17.mp3",
+   "key": "teach.number.17",
+   "text": "Seventeen",
+   "duration": 1.07,
+   "mean_db": -28.3,
+   "peak_db": -11.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_18.mp3",
+   "key": "teach.number.18",
+   "text": "Eighteen",
+   "duration": 1.07,
+   "mean_db": -29.0,
+   "peak_db": -11.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_19.mp3",
+   "key": "teach.number.19",
+   "text": "Nineteen",
+   "duration": 1.07,
+   "mean_db": -23.6,
+   "peak_db": -10.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_2.mp3",
+   "key": "teach.number.2",
+   "text": "Two",
+   "duration": 0.68,
+   "mean_db": -25.3,
+   "peak_db": -11.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_20.mp3",
+   "key": "teach.number.20",
+   "text": "Twenty",
+   "duration": 0.84,
+   "mean_db": -25.2,
+   "peak_db": -8.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_3.mp3",
+   "key": "teach.number.3",
+   "text": "Three",
+   "duration": 0.76,
+   "mean_db": -29.6,
+   "peak_db": -12.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_4.mp3",
+   "key": "teach.number.4",
+   "text": "Four",
+   "duration": 0.91,
+   "mean_db": -29.4,
+   "peak_db": -12.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_5.mp3",
+   "key": "teach.number.5",
+   "text": "Five",
+   "duration": 0.91,
+   "mean_db": -27.1,
+   "peak_db": -9.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_6.mp3",
+   "key": "teach.number.6",
+   "text": "Six",
+   "duration": 0.84,
+   "mean_db": -29.2,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_7.mp3",
+   "key": "teach.number.7",
+   "text": "Seven",
+   "duration": 0.84,
+   "mean_db": -28.8,
+   "peak_db": -10.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_8.mp3",
+   "key": "teach.number.8",
+   "text": "Eight",
+   "duration": 0.84,
+   "mean_db": -31.1,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_number_9.mp3",
+   "key": "teach.number.9",
+   "text": "Nine",
+   "duration": 0.84,
+   "mean_db": -26.9,
+   "peak_db": -12.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_circle.mp3",
+   "key": "teach.shape.circle",
+   "text": "Circle",
+   "duration": 0.91,
+   "mean_db": -29.8,
+   "peak_db": -12.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_diamond.mp3",
+   "key": "teach.shape.diamond",
+   "text": "Diamond",
+   "duration": 0.91,
+   "mean_db": -23.9,
+   "peak_db": -8.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_heart.mp3",
+   "key": "teach.shape.heart",
+   "text": "Heart",
+   "duration": 0.84,
+   "mean_db": -24.9,
+   "peak_db": -7.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_oval.mp3",
+   "key": "teach.shape.oval",
+   "text": "Oval",
+   "duration": 0.84,
+   "mean_db": -27.3,
+   "peak_db": -10.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_rectangle.mp3",
+   "key": "teach.shape.rectangle",
+   "text": "Rectangle",
+   "duration": 1.15,
+   "mean_db": -31.9,
+   "peak_db": -11.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_square.mp3",
+   "key": "teach.shape.square",
+   "text": "Square",
+   "duration": 0.91,
+   "mean_db": -24.8,
+   "peak_db": -8.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_star.mp3",
+   "key": "teach.shape.star",
+   "text": "Star",
+   "duration": 0.84,
+   "mean_db": -24.9,
+   "peak_db": -9.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_triangle.mp3",
+   "key": "teach.shape.triangle",
+   "text": "Triangle",
+   "duration": 1.07,
+   "mean_db": -26.8,
+   "peak_db": -11.4,
+   "problems": []
+  }
+ ]
+}
