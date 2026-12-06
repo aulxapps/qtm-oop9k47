@@ -133,6 +133,7 @@ shutil.copy(P(t.name, 'upm_machine_wobble_00.png'), P(t.name, 'upm_machine_wobbl
 check(not r['fails'] and any('identical bytes' in n for n in r['notes']), f'held frame: note only ({r["fails"]})')
 t.cleanup()
 
-for f in FAILS: print('FAIL', f)
 print(f'Flagship candidate preflight (synthetic fixtures, 12 rule groups): {len(FAILS)} fails')
-sys.exit(1 if FAILS else 0)
+if __name__ == '__main__':                      # check_logic loads this with runpy and reads FAILS: never exit there
+    for f in FAILS: print('FAIL', f)
+    sys.exit(1 if FAILS else 0)
