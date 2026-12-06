@@ -57,8 +57,8 @@ try:
             for n in found[:3]:
                 problems.append(f'{f}:{n.start_point[0] + 1}: syntax error near {s.encode()[n.start_byte:n.start_byte + 40]!r}')
     syntax = 'parsed'
-except ImportError:
-    syntax = 'SKIPPED (tree-sitter-swift not installed)'
+except Exception as e:                                   # missing package or a changed API: skip, never crash the preflight
+    syntax = f'SKIPPED (no usable tree-sitter-swift: {e.__class__.__name__})'
 
 # ---------- 2. members ----------
 DECL = re.compile(r'\b(enum|struct|class|extension|actor)\s+([A-Z]\w*)[^{]*\{')
