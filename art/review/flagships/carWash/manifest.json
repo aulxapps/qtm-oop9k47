@@ -1,0 +1,12 @@
+{
+ "files": [
+  {
+   "file": "carwash_drop.png",
+   "sha256": "9659ccad0b99a353fc8b15bc2c30d3a070c89ddc67d4e125b99b723be794490b",
+   "source": "Original OOPSY art drawn procedurally by Claude with make_drop.py (teardrop curve, distance-field shading, specular highlights; numpy/scipy/Pillow, deterministic). No image generation service, no samples, no third-party material.",
+   "generator": "art/review/proposals/carwash_drop_fit/make_drop.py",
+   "generator_sha256": "87363458cbd450c76cd6d47560093d2e430ffc8f4bd21a359f359f61abdefd79",
+   "status": "review-only candidate; not bundled, not approved"
+  }
+ ]
+}
