@@ -1,0 +1,440 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-5/mascot",
+ "installed": 48,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_route_animalDoctor_invite.mp3",
+   "key": "route.animalDoctor.invite",
+   "text": "Who needs a check-up today?",
+   "duration": 1.65,
+   "mean_db": -17.7,
+   "peak_db": -1.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_animalFashionStudio_invite.mp3",
+   "key": "route.animalFashionStudio.invite",
+   "text": "Dress up a friend in something fun!",
+   "duration": 2.43,
+   "mean_db": -17.3,
+   "peak_db": -2.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_animalKingdom_invite.mp3",
+   "key": "route.animalKingdom.invite",
+   "text": "Who's hiding in the bushes?",
+   "duration": 2.04,
+   "mean_db": -22.4,
+   "peak_db": -7.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_animalOrchestra_invite.mp3",
+   "key": "route.animalOrchestra.invite",
+   "text": "Tap an animal to play its music!",
+   "duration": 2.27,
+   "mean_db": -18.7,
+   "peak_db": -1.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_animalSafari_invite.mp3",
+   "key": "route.animalSafari.invite",
+   "text": "Tap an animal to meet it!",
+   "duration": 1.8,
+   "mean_db": -17.4,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_animalSpa_invite.mp3",
+   "key": "route.animalSpa.invite",
+   "text": "Bubbles ready! Let's wash a friend.",
+   "duration": 2.85,
+   "mean_db": -16.1,
+   "peak_db": -0.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_aroundTheWorld_invite.mp3",
+   "key": "route.aroundTheWorld.invite",
+   "text": "Pack your bag! Let's travel the world.",
+   "duration": 3.4,
+   "mean_db": -19.1,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bath_invite.mp3",
+   "key": "route.bath.invite",
+   "text": "Splish splash, bath time!",
+   "duration": 2.77,
+   "mean_db": -18.9,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_buildARobot_invite.mp3",
+   "key": "route.buildARobot.invite",
+   "text": "Let's build a robot, piece by piece!",
+   "duration": 3.24,
+   "mean_db": -19.7,
+   "peak_db": -1.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_carWash_invite.mp3",
+   "key": "route.carWash.invite",
+   "text": "Scrub, rinse and shine the car!",
+   "duration": 2.85,
+   "mean_db": -16.8,
+   "peak_db": -1.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_constructionParadise_invite.mp3",
+   "key": "route.constructionParadise.invite",
+   "text": "Hard hats on! Let's build.",
+   "duration": 2.77,
+   "mean_db": -17.0,
+   "peak_db": -0.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_dinoStomp_invite.mp3",
+   "key": "route.dinoStomp.invite",
+   "text": "Stomp, stomp! Tap the dinosaurs.",
+   "duration": 3.16,
+   "mean_db": -16.4,
+   "peak_db": -0.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_fantasyCastle_invite.mp3",
+   "key": "route.fantasyCastle.invite",
+   "text": "Open the castle doors!",
+   "duration": 2.19,
+   "mean_db": -17.6,
+   "peak_db": -0.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_happyFarm_invite.mp3",
+   "key": "route.happyFarm.invite",
+   "text": "Good morning, farm! Who's hungry?",
+   "duration": 3.0,
+   "mean_db": -17.9,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_iceCreamFactory_invite.mp3",
+   "key": "route.iceCreamFactory.invite",
+   "text": "Let's make a yummy ice cream!",
+   "duration": 2.85,
+   "mean_db": -18.9,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_interactiveDollhouse_invite.mp3",
+   "key": "route.interactiveDollhouse.invite",
+   "text": "Tap a room to play in the house.",
+   "duration": 2.59,
+   "mean_db": -20.0,
+   "peak_db": -4.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_kaleidoscope_invite.mp3",
+   "key": "route.kaleidoscope.invite",
+   "text": "Draw and watch the pattern grow!",
+   "duration": 3.0,
+   "mean_db": -18.5,
+   "peak_db": -0.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_kineticSand_invite.mp3",
+   "key": "route.kineticSand.invite",
+   "text": "Squish, roll and shape the sand!",
+   "duration": 3.16,
+   "mean_db": -17.2,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_littleBakery_invite.mp3",
+   "key": "route.littleBakery.invite",
+   "text": "Let's mix and bake a treat!",
+   "duration": 2.69,
+   "mean_db": -20.2,
+   "peak_db": -2.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_littleSupermarket_invite.mp3",
+   "key": "route.littleSupermarket.invite",
+   "text": "Let's go shopping! Check the list.",
+   "duration": 2.69,
+   "mean_db": -17.8,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_magicalBeach_invite.mp3",
+   "key": "route.magicalBeach.invite",
+   "text": "Let's dig and splash at the beach!",
+   "duration": 2.93,
+   "mean_db": -20.9,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_miniatureAirport_invite.mp3",
+   "key": "route.miniatureAirport.invite",
+   "text": "Get the plane ready for take-off!",
+   "duration": 2.27,
+   "mean_db": -18.9,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_monster_invite.mp3",
+   "key": "route.monster.invite",
+   "text": "Feed the hungry monster!",
+   "duration": 2.27,
+   "mean_db": -19.0,
+   "peak_db": -1.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_musicalWaterPark_invite.mp3",
+   "key": "route.musicalWaterPark.invite",
+   "text": "Tap the fountains to make music!",
+   "duration": 2.51,
+   "mean_db": -19.8,
+   "peak_db": -4.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_myLittleDragon_invite.mp3",
+   "key": "route.myLittleDragon.invite",
+   "text": "Your little dragon wants to play!",
+   "duration": 2.43,
+   "mean_db": -20.4,
+   "peak_db": -4.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_oceanLab_invite.mp3",
+   "key": "route.oceanLab.invite",
+   "text": "Let's explore under the sea!",
+   "duration": 2.35,
+   "mean_db": -15.7,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_oceanParadise_invite.mp3",
+   "key": "route.oceanParadise.invite",
+   "text": "Splash! Say hello to the sea friends.",
+   "duration": 3.16,
+   "mean_db": -17.8,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_paintStudio_invite.mp3",
+   "key": "route.paintStudio.invite",
+   "text": "Pick a colour and paint!",
+   "duration": 1.96,
+   "mean_db": -20.5,
+   "peak_db": -1.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_peekaboo_invite.mp3",
+   "key": "route.peekaboo.invite",
+   "text": "Who's hiding? Tap to find out!",
+   "duration": 2.69,
+   "mean_db": -15.5,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_piano_invite.mp3",
+   "key": "route.piano.invite",
+   "text": "Tap the keys to play a tune!",
+   "duration": 2.12,
+   "mean_db": -17.8,
+   "peak_db": -0.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_pirateIsland_invite.mp3",
+   "key": "route.pirateIsland.invite",
+   "text": "Ahoy! Let's find the treasure.",
+   "duration": 3.08,
+   "mean_db": -18.8,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_pottyAdventure_invite.mp3",
+   "key": "route.pottyAdventure.invite",
+   "text": "Let's practise potty time, step by step.",
+   "duration": 3.24,
+   "mean_db": -18.9,
+   "peak_db": -0.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_puppetTheatre_invite.mp3",
+   "key": "route.puppetTheatre.invite",
+   "text": "Pick a puppet and start the show!",
+   "duration": 2.69,
+   "mean_db": -19.4,
+   "peak_db": -1.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_robotWorkshop_invite.mp3",
+   "key": "route.robotWorkshop.invite",
+   "text": "Bolt it, spin it, beep it!",
+   "duration": 2.51,
+   "mean_db": -16.5,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_shapeCatcher_invite.mp3",
+   "key": "route.shapeCatcher.invite",
+   "text": "Catch the falling shapes!",
+   "duration": 1.88,
+   "mean_db": -17.5,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_snowWonderland_invite.mp3",
+   "key": "route.snowWonderland.invite",
+   "text": "Brr! Let's play in the snow.",
+   "duration": 2.85,
+   "mean_db": -19.8,
+   "peak_db": -3.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_soundboard_invite.mp3",
+   "key": "route.soundboard.invite",
+   "text": "Tap a pad to make a silly sound!",
+   "duration": 2.51,
+   "mean_db": -16.3,
+   "peak_db": -0.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_spaceStation_invite.mp3",
+   "key": "route.spaceStation.invite",
+   "text": "Three, two, one, blast off!",
+   "duration": 3.63,
+   "mean_db": -18.6,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_spaceZoom_invite.mp3",
+   "key": "route.spaceZoom.invite",
+   "text": "Zoom the rocket through the stars!",
+   "duration": 2.69,
+   "mean_db": -16.1,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_spinningWheel_invite.mp3",
+   "key": "route.spinningWheel.invite",
+   "text": "Spin the wheel. Where will it stop?",
+   "duration": 2.93,
+   "mean_db": -20.0,
+   "peak_db": -3.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_squishyMonsterLand_invite.mp3",
+   "key": "route.squishyMonsterLand.invite",
+   "text": "Squish and squeeze the monsters!",
+   "duration": 2.43,
+   "mean_db": -18.1,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_surpriseEggKingdom_invite.mp3",
+   "key": "route.surpriseEggKingdom.invite",
+   "text": "Crack an egg. What's inside?",
+   "duration": 2.51,
+   "mean_db": -17.6,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_themePark_invite.mp3",
+   "key": "route.themePark.invite",
+   "text": "Pick a ride. Whee!",
+   "duration": 2.51,
+   "mean_db": -17.8,
+   "peak_db": -2.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_toyWorkshop_invite.mp3",
+   "key": "route.toyWorkshop.invite",
+   "text": "Let's fix the toys together!",
+   "duration": 2.12,
+   "mean_db": -21.0,
+   "peak_db": -2.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_trainJourney_invite.mp3",
+   "key": "route.trainJourney.invite",
+   "text": "Lay the track and toot the train!",
+   "duration": 2.77,
+   "mean_db": -19.8,
+   "peak_db": -2.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_ultimatePoopMachine_invite.mp3",
+   "key": "route.ultimatePoopMachine.invite",
+   "text": "Pull the lever on the machine!",
+   "duration": 2.12,
+   "mean_db": -18.9,
+   "peak_db": -5.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_wildlifeDiscovery_invite.mp3",
+   "key": "route.wildlifeDiscovery.invite",
+   "text": "Shh! Let's find Australian animals.",
+   "duration": 3.08,
+   "mean_db": -20.2,
+   "peak_db": -3.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_wonderMachine_invite.mp3",
+   "key": "route.wonderMachine.invite",
+   "text": "Drop something in the wonder machine!",
+   "duration": 2.43,
+   "mean_db": -19.5,
+   "peak_db": -1.3,
+   "problems": []
+  }
+ ]
+}
