@@ -258,7 +258,12 @@ final class Playground: SKNode {
         case .egg(let n, let into):
             o.taps += 1
             o.run(.sequence([.rotate(toAngle: 0.25, duration: 0.06), .rotate(toAngle: -0.25, duration: 0.08), .rotate(toAngle: 0, duration: 0.06)]))
-            if o.taps >= n { hatch(o, into: into) } else { Sfx.fx(.eggTap) }
+            if o.taps >= n { hatch(o, into: into) } else {
+                Sfx.fx(.eggTap)
+                // shared egg stages: the shell cracks on the last tap before hatching (obj_<word>_cracked, if bundled)
+                if o.taps == n - 1, let cracked = ArtLoader.texture("obj_\(o.word)_cracked") { o.texture = cracked; o.baseTexture = cracked }
+                Burst.emit(.sparkles, at: o.position, in: self, count: CalmMotion.enabled ? 0 : 4)
+            }
             return
         case .tapper(let fx):
             switch fx {

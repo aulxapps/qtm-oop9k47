@@ -285,7 +285,8 @@ final class DinoNurseryScene: PlaygroundScene {
 
     override func playgroundHatched(_ o: PlayObject) {
         hatched += 1
-        Phonics.shared.say("Hello, baby dinosaur!")
+        Sfx.fx(.dinoRoar, volume: 0.7)                                            // a tiny baby-dinosaur roar (dinosaurs only)
+        run(.wait(forDuration: 1.1)) { Phonics.shared.say("Hello, baby dinosaur!") }   // after the roar, never over it
         if PlayMilestone.allHatched(hatched, of: 3) {                              // every egg hatched: celebrate, then new eggs later
             run(.wait(forDuration: 1.4)) { [weak self] in
                 guard let self else { return }

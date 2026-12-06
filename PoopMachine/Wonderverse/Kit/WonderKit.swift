@@ -33,6 +33,30 @@ enum ArtLoader {
         Bundle.main.path(forResource: name, ofType: "png") != nil || Bundle.main.path(forResource: name, ofType: "jpg") != nil
     }
 
+    /// A pre-rendered animation clip: `<clip>_00`, `<clip>_01`, … (transparent PNGs, docs/FLAGSHIP_ASSETS.md), in order,
+    /// stopping at the first gap. Empty when the clip is not bundled, so callers keep their still frame / procedural motion.
+    static func frames(_ clip: String, max: Int = 48) -> [SKTexture] {
+        var out: [SKTexture] = []
+        for i in 0..<max {
+            guard let t = texture(String(format: "%@_%02d", clip, i)) else { break }
+            out.append(t)
+        }
+        return out
+    }
+
+    /// Plays a clip on a sprite at `fps` (12 by default), once or looping, and returns whether the clip exists.
+    /// Under Reduce Motion the first frame is shown and nothing animates.
+    @discardableResult
+    static func play(_ clip: String, on sprite: SKSpriteNode, fps: Double = 12, loop: Bool = false, key: String = "clip") -> Bool {
+        let f = frames(clip)
+        guard !f.isEmpty else { return false }
+        sprite.removeAction(forKey: key)
+        if CalmMotion.enabled { sprite.texture = f[0]; return true }
+        let a = SKAction.animate(with: f, timePerFrame: 1 / fps, resize: false, restore: !loop)
+        sprite.run(loop ? .repeatForever(a) : a, withKey: key)
+        return true
+    }
+
     static func mask(_ name: String) -> AlphaMask? {
         if let m = masks[name] { return m }
         guard let img = image(name), let m = AlphaMask(image: img) else { return nil }
