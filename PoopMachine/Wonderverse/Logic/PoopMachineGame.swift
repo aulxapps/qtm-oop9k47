@@ -94,6 +94,44 @@ enum PoopMachineGame {
                       foodSpawn: spawn, foodSide: foodSide)
     }
 
+    // MARK: Optional flagship art (art/handoff/flagship_assets.csv): hopper lid + chomp clip, flush handle
+
+    /// Canvas sizes and clear margin of the optional sprites, exactly as specified (24 px transparent margin).
+    static let lidCanvas = CGSize(width: 512, height: 320), handleCanvas = CGSize(width: 256, height: 256), artMargin: CGFloat = 24
+    /// The chomp clip plays only when all of upm_hopper_chomp_00..07 are bundled (never a stuttering partial clip).
+    static let lidChompFrames = 8
+    /// Largest lid lift, and the smallest touch target (pt) for anything a child taps.
+    static let lidMaxOpen: CGFloat = 0.6, minTouch: CGFloat = 44
+
+    /// Where the optional pieces sit. The lid is visual only (never a touch target): its content spans the hopper drop
+    /// zone's width and fills its top band, hinged at the content's bottom-left. The handle sits on the toilet's
+    /// upper right and is tappable (the same flush as the VoiceOver action), with at least a 44 pt target.
+    struct Extras: Equatable {
+        let lidHinge: CGPoint, lidSize: CGSize, lidAnchor: CGPoint
+        /// How far the lid may lift (radians) so its free corner stays below the top bar; 0 when there is no room.
+        let lidOpenAngle: CGFloat
+        let handle: CGPoint, handleSide: CGFloat, handleHitRadius: CGFloat
+    }
+
+    static func extras(_ L: Layout, _ s: CGSize) -> Extras {
+        let cw = lidCanvas.width - 2 * artMargin, ch = lidCanvas.height - 2 * artMargin
+        let k = L.hopper.width / cw                                       // points per pixel
+        let w = L.hopper.width, h = ch * k                                // the lid's visible content
+        let hinge = CGPoint(x: L.hopper.minX, y: L.hopper.maxY - h)       // content top = hopper top (already reachable)
+        // Rotating about the hinge, the free corner rises to r·sin(base + a); keep it below the top bar.
+        let room = s.height / 2 - playTopInset - hinge.y
+        let r = hypot(w, h), base = atan2(h, w)
+        let open = room >= r ? lidMaxOpen : max(0, min(lidMaxOpen, asin(max(-1, min(1, room / r))) - base))
+        let hs = L.toiletSide / 3                                         // 256 of the toilet's 768 px canvas
+        return Extras(lidHinge: hinge, lidSize: CGSize(width: lidCanvas.width * k, height: lidCanvas.height * k),
+                      lidAnchor: CGPoint(x: artMargin / lidCanvas.width, y: artMargin / lidCanvas.height), lidOpenAngle: open,
+                      handle: CGPoint(x: L.toilet.x + L.toiletSide * 0.40, y: L.toilet.y + L.toiletSide * 0.28),
+                      handleSide: hs, handleHitRadius: max(minTouch / 2, hs * 0.6))
+    }
+
+    /// True only when every frame 0..<count is available.
+    static func completeClip(_ count: Int, has: (Int) -> Bool) -> Bool { count > 0 && (0..<count).allSatisfy(has) }
+
     /// Smallest signed angle from a to b (−π…π), for turning the crank with a finger.
     static func angleDelta(_ a: Double, _ b: Double) -> Double {
         var d = b - a

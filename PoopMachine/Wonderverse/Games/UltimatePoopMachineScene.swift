@@ -38,6 +38,12 @@ final class UltimatePoopMachineScene: PlaygroundScene {
     private var churnSound: Double = 0
     private var lastSaid: TimeInterval = -10
     private var foodCount = 0
+    // optional flagship art: present only when bundled under its exact name (art/handoff/flagship_assets.csv)
+    private var X: PoopMachineGame.Extras!
+    private var lid: SKSpriteNode?                 // upm_hopper_lid (or the chomp clip's first frame)
+    private var lidFrames: [SKTexture] = []        // upm_hopper_chomp_00..07, only when all 8 are bundled
+    private var handle: SKSpriteNode?              // upm_flush_handle
+    private var handleTouch: UITouch?
 
     override var accessibilitySummary: String {
         "Ultimate Poop Machine. Food fed: \(game.fed) of \(PoopMachineGame.capacity). Poops waiting: \(game.waiting)."
@@ -58,6 +64,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         L = PoopMachineGame.layout(size)
         buildMachine()
         buildToilet()
+        buildOptionalArt()
         hopper = PlayTarget(rect: L.hopper, accepts: { $0.tags.contains("food") })
         playground.addTarget(hopper)
         bowl = PlayTarget(rect: CGRect(x: L.toilet.x - L.toiletSide * 0.55, y: L.toilet.y - L.toiletSide * 0.5, width: L.toiletSide * 1.1, height: L.toiletSide * 1.1),
@@ -100,6 +107,55 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         toilet.position = L.toilet; toilet.zPosition = 4; addChild(toilet)
     }
 
+    /// Hopper lid, its chomp clip and the flush handle drop in by exact name; with none bundled the scene is unchanged.
+    private func buildOptionalArt() {
+        X = PoopMachineGame.extras(L, size)
+        let clip = (0..<PoopMachineGame.lidChompFrames).map { String(format: "upm_hopper_chomp_%02d", $0) }
+        if PoopMachineGame.completeClip(clip.count, has: { ArtLoader.exists(clip[$0]) }) {
+            let f = clip.compactMap { ArtLoader.texture($0) }
+            if f.count == clip.count { lidFrames = f }                  // a partial clip is never played
+        }
+        if let tex = ArtLoader.texture("upm_hopper_lid") ?? lidFrames.first {
+            let n = SKSpriteNode(texture: tex, size: X.lidSize)
+            n.anchorPoint = X.lidAnchor; n.position = X.lidHinge; n.zPosition = 5.5   // over the body, under the food
+            addChild(n); lid = n                                      // visual only: touches pass through to the food
+        }
+        if let tex = ArtLoader.texture("upm_flush_handle") {
+            let n = SKSpriteNode(texture: tex, size: CGSize(width: X.handleSide, height: X.handleSide))
+            n.position = X.handle; n.zPosition = 5; addChild(n); handle = n
+        }
+    }
+
+    private func chompLid() {
+        guard let lid, !CalmMotion.enabled else { return }             // Reduce Motion: the lid stays still
+        lid.removeAction(forKey: "chomp")
+        if lidFrames.count == PoopMachineGame.lidChompFrames {
+            lid.run(.animate(with: lidFrames, timePerFrame: 1.0 / 12, resize: false, restore: true), withKey: "chomp")
+        } else if X.lidOpenAngle > 0.05 {
+            let a = X.lidOpenAngle
+            lid.run(.sequence([.rotate(toAngle: a, duration: 0.08), .rotate(toAngle: 0, duration: 0.10),
+                               .rotate(toAngle: a * 0.5, duration: 0.07), .rotate(toAngle: 0, duration: 0.08)]), withKey: "chomp")
+        }
+    }
+
+    private func pullHandle() {
+        guard let handle, !CalmMotion.enabled else { return }
+        handle.removeAction(forKey: "pull")
+        handle.run(.sequence([.rotate(toAngle: -0.45, duration: 0.1), .rotate(toAngle: 0, duration: 0.25)]), withKey: "pull")
+    }
+
+    /// A tap on the handle flushes a waiting poop (the same as the "Flush the toilet" VoiceOver action); with
+    /// nothing to flush it just clicks and jiggles.
+    private func tapHandle() {
+        if let p = playground.objects.first(where: { $0.tags.contains("poop") }) { flushAway(p); return }
+        Sfx.click(); pullHandle()
+    }
+
+    /// Something to drag is under this point (the handle never steals a touch that starts on food or a poop).
+    private func objectUnder(_ p: CGPoint) -> Bool {
+        playground.objects.contains { hypot($0.position.x - p.x, $0.position.y - p.y) < max($0.size.width, $0.size.height) * 0.6 }
+    }
+
     private func spawnFood(at p: CGPoint) {
         let word = PoopMachineGame.foods[foodCount % PoopMachineGame.foods.count]; foodCount += 1
         let o = PlayObject(word: word, art: PoopMachineGame.standIns[word] ?? "🍎", behaviour: .toy, size: L.foodSide, tags: ["food"])
@@ -122,6 +178,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         playground.release(o)
         o.run(.sequence([.group([.move(to: CGPoint(x: L.machine.x, y: L.hopper.midY), duration: 0.18), .scale(to: 0.2, duration: 0.18)]), .removeFromParent()]))
         Sfx.fx(.machineChomp, minInterval: 1.0)   // the clip is a 1.15 s nom-nom-nom: never stacked
+        chompLid()
         if !ArtLoader.play("upm_machine_wobble", on: body) { wobble(strength: 1) }
         refreshLights()
         say(game.phase == .full ? "full" : "more")
@@ -152,6 +209,8 @@ final class UltimatePoopMachineScene: PlaygroundScene {
             let p = t.location(in: self)
             if crankTouch == nil, hypot(p.x - L.crank.x, p.y - L.crank.y) < L.crankSide * 0.75 {
                 crankTouch = t; crankAngle = Double(atan2(p.y - L.crank.y, p.x - L.crank.x)); crankMoved = 0; Haptics.tap()
+            } else if handle != nil, handleTouch == nil, hypot(p.x - X.handle.x, p.y - X.handle.y) < X.handleHitRadius, !objectUnder(p) {
+                handleTouch = t; Haptics.tap()
             } else { rest.insert(t) }
         }
         if !rest.isEmpty { super.touchesBegan(rest, with: event) }
@@ -164,7 +223,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
             let d = PoopMachineGame.angleDelta(crankAngle, a); crankAngle = a; crankMoved += abs(d)
             turnCrank(by: d, at: p)
         }
-        let rest = touches.filter { $0 !== crankTouch }
+        let rest = touches.filter { $0 !== crankTouch && $0 !== handleTouch }
         if !rest.isEmpty { super.touchesMoved(rest, with: event) }
     }
 
@@ -173,13 +232,19 @@ final class UltimatePoopMachineScene: PlaygroundScene {
             if crankMoved < 0.2 { turnCrank(by: .pi / 2, at: L.crank) }      // a tap is a quarter turn (small hands, switch control)
             crankTouch = nil
         }
-        let rest = touches.filter { $0 !== crankTouch }
+        if let h = handleTouch, touches.contains(h) {
+            handleTouch = nil
+            let p = h.location(in: self)
+            if hypot(p.x - X.handle.x, p.y - X.handle.y) < X.handleHitRadius * 1.5 { tapHandle() }   // slid off: nothing
+        }
+        let rest = touches.filter { $0 !== crankTouch && $0 !== handleTouch }
         if !rest.isEmpty { super.touchesEnded(rest, with: event) }
     }
 
     override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
         if let c = crankTouch, touches.contains(c) { crankTouch = nil }
-        let rest = touches.filter { $0 !== crankTouch }
+        if let h = handleTouch, touches.contains(h) { handleTouch = nil }
+        let rest = touches.filter { $0 !== crankTouch && $0 !== handleTouch }
         if !rest.isEmpty { super.touchesCancelled(rest, with: event) }
     }
 
@@ -224,6 +289,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         o.run(.sequence([spin, .removeFromParent()]))
         if !ArtLoader.play("upm_toilet_swirl", on: toilet) { toilet.run(.sequence([.scale(to: 1.06, duration: 0.12), .scale(to: 1, duration: 0.2)])) }
         Sfx.fx(.flush)
+        pullHandle()
         Burst.emit(.bubbles, at: L.toilet, in: self, count: CalmMotion.enabled ? 0 : 16)
         let roundDone = game.flush()
         if roundDone { finishRound() } else { say("flush") }

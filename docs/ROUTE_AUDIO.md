@@ -63,7 +63,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `squishyMonsterLand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish and squeeze the monsters!" | 1 own sound call sites | 0 | pending |
 | `snowWonderland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Brr! Let's play in the snow." | routeSound .whoosh (kit plays it at the main action) | 0 | pending |
 | `surpriseEggKingdom` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Crack an egg. What's inside?" | routeSound .egg (kit plays it at the main action) | 0 | pending |
-| `ultimatePoopMachine` | premium | 9 own speech call sites; invitation: "Pull the lever on the machine!" | 9 own sound call sites | 0 | pending |
+| `ultimatePoopMachine` | premium | 9 own speech call sites; invitation: "Pull the lever on the machine!" | 10 own sound call sites | 0 | pending |
 | `miniatureAirport` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Get the plane ready for take-off!" | 1 own sound call sites | 0 | pending |
 | `interactiveDollhouse` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap a room to play in the house." | 1 own sound call sites | 0 | pending |
 | `magicalBeach` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's dig and splash at the beach!" | routeSound .splash (kit plays it at the main action) | 0 | pending |
