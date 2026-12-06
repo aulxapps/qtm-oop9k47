@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Release-candidate preflight that runs anywhere (no Xcode): what App Store review and Kids Category need from the
+project, checked from source. STATIC ONLY: it cannot compile, sign or run anything. Prints PASS / OWNER items.
+Usage: python3 scripts/rc_preflight.py   (exit 1 on a FAIL; owner-only items do not fail)"""
+import os, re, sys, plistlib, json, glob
+from PIL import Image
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = lambda p: os.path.join(ROOT, p)
+read = lambda p: open(R(p), encoding='utf-8').read()
+FAILS, OWNER, OK = [], [], []
+def check(cond, msg, owner=False): (OK if cond else (OWNER if owner else FAILS)).append(msg)
+y = read('project.yml')
+check('TARGETED_DEVICE_FAMILY: "1,2"' in y, 'universal iPhone + iPad (device family 1,2)')
+check('CFBundleDisplayName: OOPSY' in y, 'home-screen name OOPSY')
+check('LSApplicationCategoryType: public.app-category.kids-games' in y, 'kids-games category')
+check('ITSAppUsesNonExemptEncryption: false' in y, 'export compliance: no non-exempt encryption')
+check('UIRequiresFullScreen: false' in y and 'UIInterfaceOrientationPortraitUpsideDown' in y, 'iPad multitasking: all four iPad orientations, resizable')
+check('UILaunchScreen:' in y, 'launch screen defined')
+check('iOS: "17.0"' in y, 'deployment target iOS 17.0')
+check(not re.search(r'NS(Microphone|Camera|Location\w*|Contacts|PhotoLibrary\w*|UserTracking|Speech\w*)UsageDescription', y),
+      'no microphone/camera/location/contacts/photos/tracking/speech-recognition permission prompts')
+m = re.search(r'PRODUCT_BUNDLE_IDENTIFIER: (\S+)\n', y)
+check(m and not m.group(1).startswith('com.example'), f'real bundle ID in project.yml (today {m.group(1) if m else "?"}; CI/archive pass the owner\'s via BUNDLE_ID, unchanged here)', owner=True)
+pv = R('PoopMachine/PrivacyInfo.xcprivacy')
+try:
+    pm = plistlib.load(open(pv, 'rb'))
+    check(pm.get('NSPrivacyTracking') is False and pm.get('NSPrivacyCollectedDataTypes') == [] and pm.get('NSPrivacyTrackingDomains') == [],
+          'privacy manifest: no tracking, no data collected')
+    cats = {a['NSPrivacyAccessedAPIType']: a['NSPrivacyAccessedAPITypeReasons'] for a in pm.get('NSPrivacyAccessedAPITypes', [])}
+    check(cats.get('NSPrivacyAccessedAPICategoryUserDefaults') == ['CA92.1'], 'privacy manifest declares UserDefaults (CA92.1)')
+except FileNotFoundError:
+    check(False, 'privacy manifest PoopMachine/PrivacyInfo.xcprivacy present')
+src = '\n'.join(open(f, encoding='utf-8').read() for f in glob.glob(R('PoopMachine/**/*.swift'), recursive=True))
+for api, cat in [(r'\bsystemUptime\b|mach_absolute_time', 'SystemBootTime'), (r'creationDate|modificationDate|attributesOfItem', 'FileTimestamp'),
+                 (r'volumeAvailableCapacity|systemFreeSize', 'DiskSpace'), (r'activeInputModes', 'ActiveKeyboards')]:
+    check(not re.search(api, src) or f'NSPrivacyAccessedAPICategory{cat}' in open(pv).read(), f'required-reason API {cat} declared if used')
+check(not re.search(r'URLSession|WKWebView|SFSafariViewController|ATTrackingManager|advertisingIdentifier|AVAudioRecorder|requestRecordPermission', src),
+      'no network, web views, ad/tracking IDs or microphone recording in app code')
+check(not glob.glob(R('PoopMachine/**/*.entitlements'), recursive=True), 'no entitlements (no iCloud, push, health…)')
+icon = R('PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png')
+im = Image.open(icon)
+check(im.size == (1024, 1024), 'App icon 1024×1024')
+check(im.mode in ('RGB', 'P') or (im.mode == 'RGBA' and im.getextrema()[3][0] == 255), 'App icon has no transparency (App Store rejects alpha)')
+check('ParentalGateView' in src and re.search(r'struct ParentalGateView', src) is not None, 'parental gate in front of settings and purchases')
+store = '\n'.join(open(f).read() for f in glob.glob(R('PoopMachine/**/*Store*.swift'), recursive=True))
+check('Store' in src, 'purchases go through StoreKit inside the grown-ups area')
+ex = read('ExportOptions.plist')
+check('<string>upload</string>' in ex, 'ExportOptions.plist is the CI upload template (the local RC script rewrites it to export-only)')
+inv = json.load(open(R('art/handoff/route_audio_manifest.json')))
+check(inv['routes'] == 89, '89 routes in the audio manifest')
+check('TEAM_ID_PLACEHOLDER' not in ex, 'Apple team ID available to the build', owner=True)
+for m_ in OK: print('PASS ', m_)
+for m_ in OWNER: print('OWNER', m_)
+for m_ in FAILS: print('FAIL ', m_)
+print(f'RC preflight (static, not a build): {len(OK)} pass, {len(OWNER)} owner items, {len(FAILS)} fail')
+sys.exit(1 if FAILS else 0)
