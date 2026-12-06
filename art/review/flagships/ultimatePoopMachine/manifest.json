@@ -79,6 +79,12 @@
       "sha256": "1bc324b14e3e44b423a7f07364f8f2683a1e77406bfc5b2f42a441ff0f18e19a",
       "source": "Original procedural Blender 4.3 render; scripts/render_upm_lid_handle.py; no external assets",
       "branch": "chatgpt/upm-lid-handle-art"
+    },
+    {
+      "file": "upm_machine_body.png",
+      "sha256": "50d9f17593b36633b6c5d73a10f89ac8d16943b226f3685da92df664ff7e5fe9",
+      "source": "Original procedural Blender 4.3 glossy pastel enamel 3D render by ChatGPT; scripts/render_upm_body.py and scripts/finish_upm_body.py. No other assets or paid services. Still only; no moving parts baked in. Owner review pending.",
+      "branch": "chatgpt/upm-body-art"
     }
   ]
 }
