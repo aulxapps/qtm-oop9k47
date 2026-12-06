@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "file": "upm_crank.png",
+      "sha256": "b066380ce8f1144f06df5a18b69108e58a8b4e281691f28165b9b042eeecbfa2",
+      "source": "Original procedural Blender 4.3 mesh and studio render by ChatGPT; scripts/render_upm_mechanics.py; no external materials, assets or paid services."
+    },
+    {
+      "file": "upm_gear_big.png",
+      "sha256": "c304590d161d822e8958dff4fdb5772c3337c79e2cd02a53fe2d723a95993d07",
+      "source": "Original procedural Blender 4.3 mesh and studio render by ChatGPT; scripts/render_upm_mechanics.py; no external materials, assets or paid services."
+    },
+    {
+      "file": "upm_gear_small.png",
+      "sha256": "1446844f51f200f1ca91aeaff22838a94c834f68f972f3f0b28da55da5dfb02f",
+      "source": "Original procedural Blender 4.3 mesh and studio render by ChatGPT; scripts/render_upm_mechanics.py; no external materials, assets or paid services."
+    }
+  ]
+}
