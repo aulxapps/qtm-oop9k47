@@ -7,13 +7,13 @@ For each file in <dir> whose stem matches a LAUNCH entry's planned filename (any
     PoopMachine/Audio/VoiceLibrary/<planned_file>;
   - marks the entry approved with the licence evidence you pass (service, plan, commercial terms, voice ID, date).
 Files that fail a check are listed and NOT installed. Never calls any network service.
-Usage: python3 scripts/ingest_voice_recordings.py <dir> [--map files.csv] --licence "<source + exact licence (e.g. CC0 1.0 / own recording with written consent), URL or account, speaker/voice, date, who>" [--voice mascot|teacher] [--dry-run]"""
+Usage: python3 scripts/ingest_voice_recordings.py <dir> [--map files.csv] --licence "<source + exact licence (e.g. CC0 1.0 / own recording with written consent), URL or account, speaker/voice, date, who>" [--voice mascot|teacher] [--report name] [--replace] [--dry-run]"""
 import os, re, sys, json, subprocess, hashlib, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = lambda p: os.path.join(ROOT, p)
 MAN = R('PoopMachine/Audio/VoiceLibrary/voice_manifest.json')
 args = sys.argv[1:]
 if not args or '--licence' not in args: sys.exit(__doc__)
-src_dir = args[0]; licence = args[args.index('--licence') + 1]; dry = '--dry-run' in args
+src_dir = args[0]; licence = args[args.index('--licence') + 1]; dry = '--dry-run' in args; replace = '--replace' in args
 voice = args[args.index('--voice') + 1] if '--voice' in args else None
 if len(licence) < 20: sys.exit('licence evidence too short: say source, exact licence, voice/speaker and date')
 if re.search(r'non.?commercial|\bNC\b|research only|personal use|unknown licen', licence, re.I): sys.exit('licence is not usable in a paid app: fall back to device speech')
@@ -61,6 +61,8 @@ for f in sorted(os.listdir(src_dir)):
     e = by_stem.get(stem)
     if not e: unknown.append(f); continue
     if voice and e['launch_voice'] != voice: unknown.append(f + ' (other voice)'); continue
+    if e['status'] == 'approved' and not replace:   # one file per (voice, words): keep the recording already installed
+        unknown.append(f + f" (already recorded as {e['key']}; kept — pass --replace to swap)"); continue
     path = os.path.join(src_dir, f); d, mean, peak, flat = probe(path); errs = check(d, mean, peak, flat)
     row = dict(file=f, key=e['key'], text=e['text'], duration=round(d, 2), mean_db=mean, peak_db=peak, problems=errs)
     if errs: rejected += 1; report.append(row); continue
@@ -74,8 +76,10 @@ for f in sorted(os.listdir(src_dir)):
     installed += 1; report.append(row)
 if not dry: json.dump(man, open(MAN, 'w'), indent=1, ensure_ascii=False)
 os.makedirs(R('art/review/voice_ingest'), exist_ok=True)
+REPORT = R('art/review/voice_ingest/' + (args[args.index('--report') + 1] if '--report' in args else 'last_report') + '.json')
 json.dump(dict(source=os.path.abspath(src_dir), installed=installed, rejected=rejected, unknown=unknown, items=report),
-          open(R('art/review/voice_ingest/last_report.json'), 'w'), indent=1)
-print(f'voice ingest: {installed} installed, {rejected} rejected, {len(unknown)} not in the launch set' + (' (dry run)' if dry else ''))
+          open(REPORT, 'w'), indent=1)
+print(f'voice ingest: {installed} installed, {rejected} rejected, {len(unknown)} skipped' + (' (dry run)' if dry else ''))
+for u in unknown: print('  skipped', u)
 for r in report:
     if r['problems']: print('  REJECTED', r['file'], '—', '; '.join(r['problems']))

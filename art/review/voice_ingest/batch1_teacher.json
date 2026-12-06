@@ -1,0 +1,332 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-1/teacher",
+ "installed": 36,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_teach_letter_a_name.mp3",
+   "key": "teach.letter.a.name",
+   "text": "A",
+   "duration": 0.68,
+   "mean_db": -27.6,
+   "peak_db": -11.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_b_name.mp3",
+   "key": "teach.letter.b.name",
+   "text": "B",
+   "duration": 0.76,
+   "mean_db": -24.8,
+   "peak_db": -10.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_c_name.mp3",
+   "key": "teach.letter.c.name",
+   "text": "C",
+   "duration": 0.68,
+   "mean_db": -27.5,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_d_name.mp3",
+   "key": "teach.letter.d.name",
+   "text": "D",
+   "duration": 0.68,
+   "mean_db": -24.6,
+   "peak_db": -9.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_e_name.mp3",
+   "key": "teach.letter.e.name",
+   "text": "E",
+   "duration": 0.91,
+   "mean_db": -25.9,
+   "peak_db": -13.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_f_name.mp3",
+   "key": "teach.letter.f.name",
+   "text": "F",
+   "duration": 0.68,
+   "mean_db": -27.4,
+   "peak_db": -10.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_g_name.mp3",
+   "key": "teach.letter.g.name",
+   "text": "G",
+   "duration": 0.84,
+   "mean_db": -25.6,
+   "peak_db": -11.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_h_name.mp3",
+   "key": "teach.letter.h.name",
+   "text": "H",
+   "duration": 0.84,
+   "mean_db": -30.9,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_i_name.mp3",
+   "key": "teach.letter.i.name",
+   "text": "I",
+   "duration": 0.76,
+   "mean_db": -27.8,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_j_name.mp3",
+   "key": "teach.letter.j.name",
+   "text": "J",
+   "duration": 0.91,
+   "mean_db": -29.9,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_k_name.mp3",
+   "key": "teach.letter.k.name",
+   "text": "K",
+   "duration": 0.68,
+   "mean_db": -26.3,
+   "peak_db": -7.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_l_name.mp3",
+   "key": "teach.letter.l.name",
+   "text": "L",
+   "duration": 0.68,
+   "mean_db": -28.7,
+   "peak_db": -11.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_m_name.mp3",
+   "key": "teach.letter.m.name",
+   "text": "M",
+   "duration": 0.68,
+   "mean_db": -26.7,
+   "peak_db": -10.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_n_name.mp3",
+   "key": "teach.letter.n.name",
+   "text": "N",
+   "duration": 0.68,
+   "mean_db": -28.2,
+   "peak_db": -12.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_o_name.mp3",
+   "key": "teach.letter.o.name",
+   "text": "O",
+   "duration": 0.91,
+   "mean_db": -30.3,
+   "peak_db": -14.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_p_name.mp3",
+   "key": "teach.letter.p.name",
+   "text": "P",
+   "duration": 0.76,
+   "mean_db": -26.4,
+   "peak_db": -10.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_q_name.mp3",
+   "key": "teach.letter.q.name",
+   "text": "Q",
+   "duration": 0.68,
+   "mean_db": -23.5,
+   "peak_db": -7.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_r_name.mp3",
+   "key": "teach.letter.r.name",
+   "text": "R",
+   "duration": 0.68,
+   "mean_db": -26.8,
+   "peak_db": -10.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_s_name.mp3",
+   "key": "teach.letter.s.name",
+   "text": "S",
+   "duration": 0.76,
+   "mean_db": -25.8,
+   "peak_db": -8.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_t_name.mp3",
+   "key": "teach.letter.t.name",
+   "text": "T",
+   "duration": 0.76,
+   "mean_db": -26.5,
+   "peak_db": -11.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_u_name.mp3",
+   "key": "teach.letter.u.name",
+   "text": "U",
+   "duration": 0.84,
+   "mean_db": -27.6,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_v_name.mp3",
+   "key": "teach.letter.v.name",
+   "text": "V",
+   "duration": 0.76,
+   "mean_db": -24.6,
+   "peak_db": -9.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_w_name.mp3",
+   "key": "teach.letter.w.name",
+   "text": "W",
+   "duration": 1.15,
+   "mean_db": -28.8,
+   "peak_db": -12.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_x_name.mp3",
+   "key": "teach.letter.x.name",
+   "text": "X",
+   "duration": 0.91,
+   "mean_db": -32.6,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_y_name.mp3",
+   "key": "teach.letter.y.name",
+   "text": "Y",
+   "duration": 0.76,
+   "mean_db": -24.6,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_letter_z_name.mp3",
+   "key": "teach.letter.z.name",
+   "text": "Z",
+   "duration": 0.91,
+   "mean_db": -30.0,
+   "peak_db": -13.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_apple.mp3",
+   "key": "teach.word.apple",
+   "text": "Apple",
+   "duration": 0.76,
+   "mean_db": -25.6,
+   "peak_db": -5.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_banana.mp3",
+   "key": "teach.word.banana",
+   "text": "Banana",
+   "duration": 0.99,
+   "mean_db": -24.5,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_grapes.mp3",
+   "key": "teach.word.grapes",
+   "text": "Grapes",
+   "duration": 0.91,
+   "mean_db": -30.6,
+   "peak_db": -13.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_mango.mp3",
+   "key": "teach.word.mango",
+   "text": "Mango",
+   "duration": 0.91,
+   "mean_db": -22.6,
+   "peak_db": -7.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_orange.mp3",
+   "key": "teach.colour.orange",
+   "text": "Orange",
+   "duration": 0.99,
+   "mean_db": -27.9,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_peach.mp3",
+   "key": "teach.word.peach",
+   "text": "Peach",
+   "duration": 1.07,
+   "mean_db": -32.6,
+   "peak_db": -13.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_pear.mp3",
+   "key": "teach.word.pear",
+   "text": "Pear",
+   "duration": 0.76,
+   "mean_db": -25.9,
+   "peak_db": -9.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_pineapple.mp3",
+   "key": "teach.word.pineapple",
+   "text": "Pineapple",
+   "duration": 0.91,
+   "mean_db": -25.7,
+   "peak_db": -10.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_strawberry.mp3",
+   "key": "teach.word.strawberry",
+   "text": "Strawberry",
+   "duration": 1.07,
+   "mean_db": -26.4,
+   "peak_db": -9.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_watermelon.mp3",
+   "key": "teach.word.watermelon",
+   "text": "Watermelon",
+   "duration": 1.07,
+   "mean_db": -26.4,
+   "peak_db": -11.8,
+   "problems": []
+  }
+ ]
+}

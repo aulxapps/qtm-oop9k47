@@ -1,0 +1,89 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-1/mascot",
+ "installed": 9,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_route_balloon_invite.mp3",
+   "key": "route.balloon.invite",
+   "text": "Pump the balloon. Bigger, bigger!",
+   "duration": 3.32,
+   "mean_db": -19.0,
+   "peak_db": -2.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bubblePop_invite.mp3",
+   "key": "route.bubblePop.invite",
+   "text": "Pop, pop, pop the bubbles!",
+   "duration": 2.19,
+   "mean_db": -16.3,
+   "peak_db": -0.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bubbleUniverse_invite.mp3",
+   "key": "route.bubbleUniverse.invite",
+   "text": "Pop the floating bubbles!",
+   "duration": 2.19,
+   "mean_db": -18.4,
+   "peak_db": -1.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_chainPop_invite.mp3",
+   "key": "route.chainPop.invite",
+   "text": "Pop one and watch them all go!",
+   "duration": 2.77,
+   "mean_db": -16.1,
+   "peak_db": -0.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_dinoNursery_invite.mp3",
+   "key": "route.dinoNursery.invite",
+   "text": "Tap the eggs to help them hatch!",
+   "duration": 2.51,
+   "mean_db": -20.0,
+   "peak_db": -1.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_fingerPaint_invite.mp3",
+   "key": "route.fingerPaint.invite",
+   "text": "Draw with your finger!",
+   "duration": 1.88,
+   "mean_db": -20.0,
+   "peak_db": -5.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_fireworks_invite.mp3",
+   "key": "route.fireworks.invite",
+   "text": "Tap the sky for fireworks!",
+   "duration": 2.59,
+   "mean_db": -18.5,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_flush_invite.mp3",
+   "key": "route.flush.invite",
+   "text": "Pull the handle. Flush!",
+   "duration": 2.43,
+   "mean_db": -15.0,
+   "peak_db": -0.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_jelly_invite.mp3",
+   "key": "route.jelly.invite",
+   "text": "Poke the jelly. Wibble wobble!",
+   "duration": 3.08,
+   "mean_db": -20.5,
+   "peak_db": -2.9,
+   "problems": []
+  }
+ ]
+}
