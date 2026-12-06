@@ -36,10 +36,15 @@ else:
     if not v.get('screenshot_count'): stop('no genuine screenshots captured')
 # 3 approved icon
 g = json.load(open(R('release/gates.json')))
-icon = R('PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png'); ih = hashlib.sha256(open(icon, 'rb').read()).hexdigest()
-im = Image.open(icon)
-if im.size != (1024, 1024): stop(f'app icon is {im.size}, not 1024x1024')
-if im.mode in ('RGBA', 'LA', 'P') and im.convert('RGBA').getextrema()[3][0] < 255: stop('app icon has transparency')
+icon = R('PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png')
+ih = hashlib.sha256(open(icon, 'rb').read()).hexdigest() if os.path.exists(icon) else None
+try:
+    im = Image.open(icon); im.load()
+except Exception as e:                      # fail closed AND say why (never a silent traceback)
+    im = None; stop(f'app icon is missing or unreadable ({type(e).__name__})')
+if im is not None:
+    if im.size != (1024, 1024): stop(f'app icon is {im.size}, not 1024x1024')
+    if im.mode in ('RGBA', 'LA', 'P') and im.convert('RGBA').getextrema()[3][0] < 255: stop('app icon has transparency')
 if ih == g['legacy_icon_sha256']: stop('the installed app icon is still the legacy Poop Machine logo')
 ap = g['approved_icon']
 if ap['status'] != 'done' or not ap.get('approved_sha256') or not ap.get('evidence'): stop('approved icon gate is open (owner has not recorded the approved icon)')

@@ -96,10 +96,14 @@ class Gate(unittest.TestCase):
         for rel in ['scripts/release_gate.py', 'scripts/write_verification_record.py', 'release/gates.json', 'project.yml',
                     'PoopMachine/Wonderverse/Premium/SubscriptionConfig.swift', 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png']:
             os.makedirs(os.path.dirname(os.path.join(d, rel)), exist_ok=True); shutil.copy(os.path.join(ROOT, rel), os.path.join(d, rel))
-        if not approve:   # simulate the pre-approval state: legacy icon and an open icon gate
-            legacy = subprocess.run(['git', 'show', '2e8b913:PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png'], cwd=ROOT, capture_output=True).stdout
-            open(os.path.join(d, 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png'), 'wb').write(legacy)
+        if not approve:   # simulate the pre-approval state: a legacy icon and an open icon gate
+            # Self-contained fixture: CI clones are shallow, so the real legacy icon (from git history) is not available.
+            # A stand-in image plays the legacy icon, and the temp repo's gates.json records ITS hash as the legacy one,
+            # which exercises exactly the same comparison the gate makes against the real legacy hash.
+            icon = os.path.join(d, 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png')
+            Image.new('RGB', (1024, 1024), (139, 90, 43)).save(icon)
             gates = json.load(open(os.path.join(d, 'release/gates.json')))
+            gates['legacy_icon_sha256'] = hashlib.sha256(open(icon, 'rb').read()).hexdigest()
             gates['approved_icon'].update(status='open', approved_sha256=None, evidence=None)
             json.dump(gates, open(os.path.join(d, 'release/gates.json'), 'w'))
         if approve:   # the real approved icon is already installed and recorded; only the owner gates are faked here
@@ -140,6 +144,18 @@ class Gate(unittest.TestCase):
         rc, out = self.gate(d); self.assertEqual(rc, 1)
         for s in ['legacy Poop Machine logo', 'approved icon gate is open', 'premium_and_oopsy_art_approved', 'subscription_products', 'voices_chosen']:
             self.assertIn(s, out)
+
+    # Regression (Codemagic #3): an empty or unreadable icon must produce a visible STOP, never a silent crash.
+    def test_unreadable_icon_is_a_visible_stop(self):
+        d, g = self.repo(); self.record(d, g)
+        open(os.path.join(d, 'PoopMachine/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png'), 'wb').write(b'')
+        g('commit', '-qam', 'empty icon')
+        rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('app icon is missing or unreadable', out)
+    def test_repo_without_history_still_runs(self):
+        # the gate and these fixtures never need git history beyond the temp repo (shallow CI clones)
+        d, g = self.repo(approve=False); self.record(d, g)
+        self.assertEqual(g('rev-list', '--count', 'HEAD').stdout.strip(), '2')
+        rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('legacy Poop Machine logo', out)
 
 if __name__ == '__main__':
     unittest.main(verbosity=1)

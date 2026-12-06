@@ -43,6 +43,8 @@ check(not re.search(r'BEGIN [A-Z ]*PRIVATE KEY|CERTIFICATE_PRIVATE_KEY|--create|
 # the gate fails closed right now (owner gates open, legacy icon): it must refuse
 g = subprocess.run([sys.executable, R('scripts/release_gate.py')], cwd=ROOT, capture_output=True, text=True)
 check(g.returncode != 0 and 'STOP' in g.stdout, 'release gate did not stop with open owner gates')
+tp = open(R('scripts/test_release_pipeline.py')).read()
+check("'git', 'show'" not in tp and 'git show' not in tp.replace('# ', ''), 'release tests read git history (CI clones are shallow: Codemagic #3)')
 gates = json.load(open(R('release/gates.json')))
 check(gates['approved_icon']['required'] and all(x['required'] for x in gates['gates'] if x['id'] != 'privacy_policy_url') and not any(x['id'] == 'native_verification' for x in gates['gates']), 'a required gate was made optional')
 if __name__ == '__main__':
