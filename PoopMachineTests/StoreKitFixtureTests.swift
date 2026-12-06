@@ -16,6 +16,12 @@ final class StoreKitFixtureTests: XCTestCase {
         session.clearTransactions()
         session.disableDialogs = true
         session.askToBuyEnabled = false
+        // Diagnostic only: if StoreKit returns no fixture products, say where the configuration came from.
+        let loaded = try await Product.products(for: [q, w, legacy])
+        if loaded.isEmpty {
+            let url = Bundle(for: Self.self).url(forResource: "OOPSYPremium", withExtension: "storekit")
+            print("STOREKIT-DIAG products=0 configURL=\(url?.path ?? "nil") storefront=\(session.storefront) locale=\(session.locale.identifier)")
+        }
     }
 
     private func access() async -> EntitlementRules.Access {

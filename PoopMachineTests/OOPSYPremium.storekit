@@ -1,53 +1,113 @@
 {
-  "identifier" : "6F1B2C3D",
-  "nonRenewingSubscriptions" : [ ],
-  "products" : [
+  "appPolicies": {
+    "eula": "",
+    "policies": [
+      {
+        "locale": "en_US",
+        "policyText": "",
+        "policyURL": ""
+      }
+    ]
+  },
+  "identifier": "6F1B2C3D",
+  "nonRenewingSubscriptions": [],
+  "products": [
     {
-      "displayPrice" : "11.99",
-      "familyShareable" : false,
-      "internalID" : "7A100001",
-      "localizations" : [ { "description" : "Earlier one-time unlock (legacy, not sold)", "displayName" : "Unlock All Games", "locale" : "en_AU" } ],
-      "productID" : "oopsy.test.legacy.fullunlock",
-      "referenceName" : "Legacy unlock (fixture)",
-      "type" : "NonConsumable"
-    }
-  ],
-  "settings" : { "_storefront" : "AUS" },
-  "subscriptionGroups" : [
-    {
-      "id" : "7A200000",
-      "localizations" : [ ],
-      "name" : "OOPSY Premium",
-      "subscriptions" : [
+      "displayPrice": "11.99",
+      "familyShareable": false,
+      "internalID": "7A100001",
+      "localizations": [
         {
-          "adHocOffers" : [ ], "codeOffers" : [ ],
-          "displayPrice" : "38.99",
-          "familyShareable" : false,
-          "groupNumber" : 1,
-          "internalID" : "7A200001",
-          "introductoryOffer" : { "internalID" : "7A200101", "paymentMode" : "free", "subscriptionPeriod" : "P3D" },
-          "localizations" : [ { "description" : "Every LEARN and FUN game", "displayName" : "3 months", "locale" : "en_AU" } ],
-          "productID" : "oopsy.test.premium.quarterly",
-          "recurringSubscriptionPeriod" : "P3M",
-          "referenceName" : "OOPSY Premium 3 months (fixture)",
-          "subscriptionGroupID" : "7A200000",
-          "type" : "RecurringSubscription"
+          "description": "Earlier one-time unlock (legacy, not sold)",
+          "displayName": "Unlock All Games",
+          "locale": "en_AU"
         },
         {
-          "adHocOffers" : [ ], "codeOffers" : [ ],
-          "displayPrice" : "6.99",
-          "familyShareable" : false,
-          "groupNumber" : 2,
-          "internalID" : "7A200002",
-          "localizations" : [ { "description" : "Every LEARN and FUN game", "displayName" : "Weekly", "locale" : "en_AU" } ],
-          "productID" : "oopsy.test.premium.weekly",
-          "recurringSubscriptionPeriod" : "P1W",
-          "referenceName" : "OOPSY Premium weekly (fixture)",
-          "subscriptionGroupID" : "7A200000",
-          "type" : "RecurringSubscription"
+          "description": "Earlier one-time unlock (legacy, not sold)",
+          "displayName": "Unlock All Games",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "oopsy.test.legacy.fullunlock",
+      "referenceName": "Legacy unlock (fixture)",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_AU",
+    "_storeKitErrors": [],
+    "_storefront": "AUS"
+  },
+  "subscriptionGroups": [
+    {
+      "id": "7A200000",
+      "localizations": [],
+      "name": "OOPSY Premium",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "38.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "7A200001",
+          "introductoryOffer": {
+            "internalID": "7A200101",
+            "numberOfPeriods": 1,
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "Every LEARN and FUN game",
+              "displayName": "3 months",
+              "locale": "en_AU"
+            },
+            {
+              "description": "Every LEARN and FUN game",
+              "displayName": "3 months",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "oopsy.test.premium.quarterly",
+          "recurringSubscriptionPeriod": "P3M",
+          "referenceName": "OOPSY Premium 3 months (fixture)",
+          "subscriptionGroupID": "7A200000",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "6.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "7A200002",
+          "localizations": [
+            {
+              "description": "Every LEARN and FUN game",
+              "displayName": "Weekly",
+              "locale": "en_AU"
+            },
+            {
+              "description": "Every LEARN and FUN game",
+              "displayName": "Weekly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "oopsy.test.premium.weekly",
+          "recurringSubscriptionPeriod": "P1W",
+          "referenceName": "OOPSY Premium weekly (fixture)",
+          "subscriptionGroupID": "7A200000",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
         }
       ]
     }
   ],
-  "version" : { "major" : 3, "minor" : 0 }
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
 }
