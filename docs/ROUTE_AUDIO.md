@@ -51,7 +51,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `carWash` | premium | 6 own speech call sites; invitation: "Scrub, rinse and shine the car!" | 17 own sound call sites | 0 | pending |
 | `wonderMachine` | premium | 3 own speech call sites; invitation: "Drop something in the wonder machine!" | 5 own sound call sites | 0 | pending |
 | `oceanParadise` | premium | 3 own speech call sites; invitation: "Splash! Say hello to the sea friends." | 2 own sound call sites | 0 | pending |
-| `dinoNursery` | premium | 5 own speech call sites; invitation: "Tap the eggs to help them hatch!" | 3 own sound call sites | 0 | pending |
+| `dinoNursery` | premium | 5 own speech call sites; invitation: "Tap the eggs to help them hatch!" | 4 own sound call sites | 0 | pending |
 | `trainJourney` | premium | 5 own speech call sites; invitation: "Lay the track and toot the train!" | 5 own sound call sites | 0 | pending |
 | `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 11 own sound call sites | 0 | pending |
 | `myLittleDragon` | premium | 14 own speech call sites; invitation: "Your little dragon wants to play!" | 8 own sound call sites | 0 | pending |

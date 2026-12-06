@@ -321,7 +321,8 @@ final class Playground: SKNode {
         }
     }
 
-    static let hatchWords: [String: String] = ["🐥": "chick"]
+    /// Stand-in → bundled baby art. Dinosaur babies were showing emoji stand-ins although obj_baby_* art is bundled.
+    static let hatchWords: [String: String] = ["🐥": "chick", "🦕": "baby_longneck", "🦖": "baby_trex"]
     private func hatch(_ o: PlayObject, into art: String) {
         Sfx.fx(.eggHatch)
         Burst.emit(.stars, at: o.position, in: self, count: 20)

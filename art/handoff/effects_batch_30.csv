@@ -32,3 +32,4 @@ oopsy_fx_heartbeat.wav,"optional, not generated",,"A soft steady heartbeat throu
 oopsy_fx_machine_chomp.wav,flagship request (art/handoff/flagship_assets.csv),,"A soft cartoon machine mouth chomping once, rubbery and silly, no voice",<=1.5,Ultimate Poop Machine: food goes into the hopper,existing synthesised sound
 oopsy_fx_gear_churn.wav,flagship request (art/handoff/flagship_assets.csv),,"Small toy gears churning and burbling for 1.5 s, cute, no clanks",<=1.5,Ultimate Poop Machine: turning the crank,existing synthesised sound
 oopsy_fx_plop_squish.wav,flagship request (art/handoff/flagship_assets.csv),,"One soft squishy plop landing on a toy tray, silly not gross",<=1.5,Ultimate Poop Machine: a poop comes out of the chute,existing synthesised sound
+oopsy_fx_munch.wav,flagship request (art/handoff/flagship_assets.csv),,"A baby dinosaur happily munching leaves, 1 s, cute",<=1,Dinosaur Nursery: a baby eats,existing synthesised sound

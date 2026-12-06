@@ -276,8 +276,12 @@ final class DinoNurseryScene: PlaygroundScene {
         hatched = 0
         let sz = min(size.width, size.height) * 0.17
         for k in 0..<3 {
-            let babies = ["🦕", "🦖", "🦕"]
+            // three different babies (bundled obj_baby_* art), each from its own egg (dino_egg_* when supplied,
+            // otherwise the shared egg with its own gentle tint so the three eggs look different)
+            let babies = ["baby_longneck", "baby_trex", "baby_triceratops"]
             let o = PlayObject(word: "egg", art: "🥚", behaviour: .egg(taps: 3, hatchInto: babies[k]), size: sz, tags: ["egg"])
+            if let t = ArtLoader.texture(["dino_egg_spotty", "dino_egg_stripy", "dino_egg_dotty"][k]) { o.texture = t; o.baseTexture = t }
+            else { o.color = [UIColor(red: 0.75, green: 0.95, blue: 0.80, alpha: 1), UIColor(red: 1.0, green: 0.85, blue: 0.70, alpha: 1), UIColor(red: 0.85, green: 0.80, blue: 1.0, alpha: 1)][k]; o.colorBlendFactor = 0.35 }
             playground.add(o, at: CGPoint(x: -size.width * 0.3 + CGFloat(k) * sz * 1.1, y: -size.height * 0.02))
         }
         Phonics.shared.say("Tap the eggs to help them hatch!")
@@ -285,6 +289,8 @@ final class DinoNurseryScene: PlaygroundScene {
 
     override func playgroundHatched(_ o: PlayObject) {
         hatched += 1
+        o.colorBlendFactor = 0                                                     // the baby keeps its own colours
+        ArtLoader.play("\(o.art)_happy", on: o)
         Sfx.fx(.dinoRoar, volume: 0.7)                                            // a tiny baby-dinosaur roar (dinosaurs only)
         run(.wait(forDuration: 1.1)) { Phonics.shared.say("Hello, baby dinosaur!") }   // after the roar, never over it
         if PlayMilestone.allHatched(hatched, of: 3) {                              // every egg hatched: celebrate, then new eggs later
@@ -296,9 +302,15 @@ final class DinoNurseryScene: PlaygroundScene {
             run(.wait(forDuration: 20)) { [weak self] in self?.layEggs() }
         }
     }
-    override func playgroundFed(_ food: PlayObject, to eater: PlayObject) { Phonics.shared.say("Munch munch! Yummy \(food.word)!") }
+    override func playgroundFed(_ food: PlayObject, to eater: PlayObject) {
+        Sfx.fx(.munch)
+        if !ArtLoader.play("\(eater.art)_eat", on: eater) { eater.run(.sequence([.scaleX(to: 1.08, y: 0.94, duration: 0.1), .scale(to: 1, duration: 0.15)])) }
+        Phonics.shared.say("Munch munch! Yummy \(food.word)!")
+    }
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
-        Sfx.splash(); Burst.emit(.foam, at: o.position, in: playground, count: 16)
+        Sfx.fx(.splash); Burst.emit(.foam, at: o.position, in: playground, count: 16)
+        Burst.emit(.bubbles, at: o.position, in: playground, count: CalmMotion.enabled ? 0 : 10)
+        ArtLoader.play("\(o.art)_happy", on: o)
         Phonics.shared.say("Bath time! Rub a dub dub!")
     }
 }
