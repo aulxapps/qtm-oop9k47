@@ -8,6 +8,11 @@ final class SoundEngine: NSObject {
     static let shared = SoundEngine()
     /// Set while a game is being run off-screen (e.g. to snapshot a library cover).
     static var suppressed = false
+    /// True only while the app process is hosting the unit-test bundle (XCTest sets this variable in the host app;
+    /// UI tests and real launches never have it). Unit tests need no sound, and on a freshly booted CI simulator
+    /// touching the audio hardware during launch can abort the app (AURemoteIO::Initialize RPC timeout, found by
+    /// Codemagic build 6b155123). Both audio engines stay unconfigured and silent then; play() already no-ops.
+    static let hostsUnitTests = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
 
     private let engine = AVAudioEngine()
     private let format = AVAudioFormat(standardFormatWithSampleRate: Synth.sampleRate, channels: 1)!
@@ -18,6 +23,7 @@ final class SoundEngine: NSObject {
     private var configured = false
 
     func start() {
+        guard !Self.hostsUnitTests else { return }
         configureIfNeeded()
         startEngineIfNeeded()
         for s in [Sound.pop(0), .pop(2), .click, .whoosh, .boing, .toot(0), .giggle(0), .chime(84)] { _ = buffer(for: s) }
@@ -55,8 +61,8 @@ final class SoundEngine: NSObject {
     }
 
     func applySettings() {
-        // Capped below full scale to keep things gentle on little ears.
-        engine.mainMixerNode.outputVolume = Float(max(0, min(1, AppSettings.volume))) * 0.85
+        // Capped below full scale to keep things gentle on little ears. Never wakes the audio hardware just to set a volume.
+        if configured { engine.mainMixerNode.outputVolume = Float(max(0, min(1, AppSettings.volume))) * 0.85 }
         LoopChannel.shared.applySettings()
     }
 

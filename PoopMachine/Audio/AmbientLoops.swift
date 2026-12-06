@@ -128,7 +128,7 @@ final class LoopChannel {
     }
 
     func start(_ l: AmbientLoop, volume: Float) {
-        guard AppSettings.soundEnabled, !SoundEngine.suppressed else { return }
+        guard AppSettings.soundEnabled, !SoundEngine.suppressed, !SoundEngine.hostsUnitTests else { return }
         targets[l] = l.level * volume
         if players[l] == nil {
             guard let b = buffer(l) else { return }
@@ -150,6 +150,7 @@ final class LoopChannel {
 
     /// Parent Settings changed: follow the volume, and fall silent at once when sound is turned off.
     func applySettings() {
+        guard !players.isEmpty else { return }                // nothing playing yet: don't wake the audio hardware
         engine.mainMixerNode.outputVolume = Float(max(0, min(1, AppSettings.volume))) * 0.85
         if !AppSettings.soundEnabled { for l in players.keys { stop(l) } }
     }
