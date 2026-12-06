@@ -1,0 +1,109 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac",
+ "canvas": "512x512",
+ "files": [
+  {
+   "file": "count_number_0.png",
+   "sha256": "cd12ba4817b1168b69870ffb5d2d4fd3f56e1c57ec6c78de44f59c0d6bdf2daf",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_1.png",
+   "sha256": "af1367a624a415440ec33e8763dfcc76ebfe0e84a61c1ed2971f48a6ac187df2",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_2.png",
+   "sha256": "d9712efaa4192648972e6e2f18b7b0a69b36d2d590628ad4d28a08f6207524e2",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_3.png",
+   "sha256": "b57032f7788123b78cc5c5b41922363b13d6b7692a0c2f5e4721922f6d993313",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_4.png",
+   "sha256": "d76b2fe9177b2794220d7b31557ff9207a0615da208da7dedd7bc41a864b26e7",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_5.png",
+   "sha256": "1639dd5d8d91e96c0867c2d446fac511ff08786dad71ac97c1710f2f7c15e44e",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_6.png",
+   "sha256": "fbca9ee9da7ec56a17ba43c17aff246931dd2bb20d154710c0ec233973dc979b",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_7.png",
+   "sha256": "98f42534ce15431cfc68c46749f89e593d3d2516fd7347b50ad84df03dc68a3e",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_8.png",
+   "sha256": "d190276ac24490e7dea79add279eaf04233206fd71e821b55a50e7bd64183856",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_9.png",
+   "sha256": "eba5712002f902509d888b62f4a9b2ae2f2907010c0d6912a1e3b81c73a07011",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_10.png",
+   "sha256": "231f1cf04310a13d7d212cbde2045614a19a5c2448790015a88dc48a893395c3",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_pop_00.png",
+   "sha256": "4d7b3ae60a5977e28491201787c02c3093089a35380b9a5890b56bb475b558bf",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_pop_01.png",
+   "sha256": "2d62052904db9eccef0baa3b8ea3f217267256680b9c1344fb42d15d942d1145",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_pop_02.png",
+   "sha256": "dc0aedd9f4bfc371f742e89972d99273e3df579161ae567f9c014bfb1b06eeb5",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_pop_03.png",
+   "sha256": "214bd6affaf8fbf000120a85c7f010394484a55c5b6b1e455c95360e95148283",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_pop_04.png",
+   "sha256": "db910f1fbee6916ed7b532795365252c26dd77d4f6f9fc5742722c345336420a",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  },
+  {
+   "file": "count_number_pop_05.png",
+   "sha256": "da8054a891bddc29fd4247a2c6c15d8ba6d5dbf0693b4ddba747fa13c16b3e72",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/countNumbers/make_count_numbers.py: digit outlines from the locally installed Montserrat Black (SIL OFL 1.1), rounded, inflated, lit, extruded and outlined in code; numpy/scipy/Pillow, deterministic. No image generation service, no photos, no third-party artwork.",
+   "generator_sha256": "0519c64d97c52bf6cb51952ffbefbaee117a5231126ceedde41a757fde3a84d5"
+  }
+ ]
+}
