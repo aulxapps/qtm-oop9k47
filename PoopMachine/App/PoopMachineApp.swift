@@ -40,12 +40,23 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = scene as? UIWindowScene else { return }
         let window = UIWindow(windowScene: windowScene)
+        // Hosting the unit-test bundle only: an empty root, so launch never touches speech, sound, music or the
+        // home screen (on a fresh CI simulator those system services can stall launch until XCTest gives up:
+        // "test runner hung before establishing connection", Codemagic build 6b1558e2). Real launches and UI tests
+        // never set XCTestConfigurationFilePath, so they are unchanged.
+        if SoundEngine.hostsUnitTests {
+            window.rootViewController = UIViewController()
+            window.makeKeyAndVisible()
+            self.window = window
+            return
+        }
         window.rootViewController = BabyProofHostingController(rootView: BabyProofContainerView { AppRootView() })
         window.makeKeyAndVisible()
         self.window = window
     }
 
     func sceneDidBecomeActive(_ scene: UIScene) {
+        guard !SoundEngine.hostsUnitTests else { return }
         SoundEngine.shared.startEngineIfNeeded()
         Task { await Store.shared.refresh(origin: .launch) }   // re-checks expiry/revocation on every return
     }
