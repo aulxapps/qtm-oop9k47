@@ -84,6 +84,26 @@ The keys were mapped from download order, so I checked them independently and of
 | `musicalWaterPark` | FUN | steps | recorded | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
 | `littleBakery` | FUN | playground | recorded | candidate PNG (approval pending) | functional; shared systems + bespoke pass after the flagships |
 
+### Ultimate Poop Machine short-window fix (ChatGPT source QA of fcf440c, reproduced and fixed)
+- **Cause:** in short landscape windows the hopper sat above the highest point a dragged food can reach. The playground's physics top is H/2 − 90, and a food's radius is 0.42 × 0.12 × min(W, H).
+- **Fix** (`PoopMachineGame.layout`): in short windows only, the machine moves down until the whole hopper is reachable. It shrinks only if it would otherwise go through the floor.
+  - Portrait iPhone and iPad portrait, and 1366×1024: unchanged.
+  - 1024×768: the machine moves down 3.6 pt.
+  - Food, crank and toilet stay inside the play area.
+- **Not changed:** the crank's touch end/cancel routing. The finished touch is also handed to the base scene, but the base scene never owned it, so that's a no-op. No shared engine change.
+
+| Window | Hopper reachable before | After |
+|---|---|---|
+| 667×375 (iPhone landscape) | 20.25 of 66.15 pt (30.6%) | 66.15 of 66.15 pt (100%) |
+| 932×430 | 36.42 of 75.85 pt (48.0%) | 75.85 of 75.85 pt (100%) |
+| 568×320 | 4.08 of 56.45 pt (7.2%) | 56.45 of 56.45 pt (100%) |
+| 480×300 (small window) | 0 of 52.92 pt (0%) | 52.92 of 52.92 pt (100%) |
+| Portrait iPhone / iPad | 100% | 100%, same positions |
+
+The new checks hold the layout to these numbers:
+- **Tests:** `PoopMachineGameTests.testHopperIsPhysicallyReachableInEveryWindow` and `testTallWindowsKeepTheirLayout`.
+- **Portable check:** `scripts/check_ultimatePoopMachine.py` simulates the geometry and is tied to the playground's real bounds. It fails on the fcf440c source and passes on the fix.
+
 ## Flagships first (owner, 17:16): Ultimate Poop Machine, Car Wash, Alphabet Village, Dinosaur Nursery, Counting Adventure
 The shared systems are built once and reused by the other 20:
 

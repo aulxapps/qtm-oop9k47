@@ -53,8 +53,28 @@ lines = dict(re.findall(r'"(\w+)": "([^"]+)"', re.search(r'static let lines: \[S
 check(len(lines) == 8 and all(l[-1] in '.!?' for l in lines.values()), 'eight spoken lines, each a full sentence (recordable)')
 check(not re.search(r'gross|yuck|eww|stinky|dirty', ' '.join(lines.values()), re.I), 'friendly lines only (never gross or shaming)')
 check(not re.search(r'say\("[A-Z]', S), 'all speech goes through the keyed line table')
+# Geometry regression (ChatGPT source QA of fcf440c): the hopper must be physically reachable in every window.
+PG = read('PoopMachine/Wonderverse/Kit/Playground.swift')
+check('let b = CGRect(x: -size.width / 2, y: -size.height / 2 + 20, width: size.width, height: size.height - 110)' in PG
+      and 'SKPhysicsBody(circleOfRadius: min(size.width, size.height) * 0.42)' in PG, 'playground bounds or food radius changed: update PoopMachineGame.playTopInset/foodRadiusFactor')
+check('static let playTopInset: CGFloat = 90, playFloorInset: CGFloat = 20, foodRadiusFactor: CGFloat = 0.42' in G, 'layout constants out of step with PlaygroundScene')
+def layout(W, H):
+    ceiling = H / 2 - 90 - 0.42 * min(W, H) * 0.12 - 4; floor = -H / 2 + 20
+    side = min(W * 0.58, H * 0.42, (ceiling - floor) / 1.10); my = min(H * 0.08, ceiling - side * 0.60)
+    return side, my
+def reach(W, H, side, my):
+    lo, hi = my + side * 0.18, my + side * 0.60
+    return max(0, min(hi, H / 2 - 90 - 0.42 * min(W, H) * 0.12) - lo), hi - lo
+check('let side = min(W * 0.58, H * 0.42, (ceiling - floor) / 1.10)' in G and 'y: min(H * 0.08, ceiling - side * 0.60)' in G, 'the Swift layout no longer clamps the machine below the reachable ceiling')
+GEOM = []
+for W, H in [(375, 667), (430, 932), (320, 568), (1024, 1366), (768, 1024), (667, 375), (932, 430), (568, 320), (480, 300), (1366, 1024), (1024, 768), (320, 1024)]:
+    side, my = layout(W, H); r, h = reach(W, H, side, my); GEOM.append((W, H, r, h))
+    check(abs(r - h) < 0.01 and r >= 44, f'{W}x{H}: hopper reach {r:.2f} of {h:.2f} pt')
+    check(my - side / 2 >= -H / 2 + 20 - 0.5, f'{W}x{H}: machine below the floor')
 check('.init(id: "ultimatePoopMachine"' in read('PoopMachine/Wonderverse/GameCatalog.swift') and 'case .ultimatePoopMachine: s = UltimatePoopMachineScene(size: sz)' in read('PoopMachine/Wonderverse/Library/GamePlayerView.swift'), 'route wiring')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
+    if '-v' in sys.argv:
+        for W, H, r, h in GEOM: print(f'  {W}x{H}: hopper reachable {r:6.2f} of {h:6.2f} pt ({r / h:.0%})')
     print(f'Ultimate Poop Machine (bespoke: feed, crank, plop, flush): {len(FAILS)} fails')
     sys.exit(1 if FAILS else 0)

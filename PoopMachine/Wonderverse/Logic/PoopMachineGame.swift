@@ -66,10 +66,23 @@ enum PoopMachineGame {
         let toilet: CGPoint, toiletSide: CGFloat
         let foodSpawn: [CGPoint], foodSide: CGFloat
     }
+    /// Mirrors PlaygroundScene's physics bounds: the play area is CGRect(−W/2, −H/2 + 20, W, H − 110), so its top edge
+    /// is H/2 − 90 and its floor −H/2 + 20 (checked by scripts/check_ultimatePoopMachine.py). A food's body is a circle of
+    /// radius 0.42 × its smaller side, at most `foodRadiusFactor × foodSide`.
+    static let playTopInset: CGFloat = 90, playFloorInset: CGFloat = 20, foodRadiusFactor: CGFloat = 0.42
+    /// Highest point a dragged food's centre can physically reach in a window of height H.
+    static func foodCeiling(_ s: CGSize) -> CGFloat { s.height / 2 - playTopInset - foodRadiusFactor * min(s.width, s.height) * 0.12 }
+    /// How much of the hopper's height a dragged food's centre can actually reach (0 = unreachable).
+    static func hopperReach(_ L: Layout, _ s: CGSize) -> CGFloat { max(0, min(L.hopper.maxY, foodCeiling(s)) - L.hopper.minY) }
+
     static func layout(_ s: CGSize) -> Layout {
         let W = s.width, H = s.height
-        let side = min(W * 0.58, H * 0.42)
-        let m = CGPoint(x: W * 0.06, y: H * 0.08)
+        // Portrait / iPad: the machine sits slightly above centre. In short windows (iPhone landscape, small Split
+        // View) the hopper would rise above the reachable ceiling, so the machine moves down until the whole hopper
+        // (top at +0.60 × side) is reachable, and shrinks only if it would otherwise sink through the floor.
+        let ceiling = foodCeiling(s) - 4, floor = -H / 2 + playFloorInset
+        let side = min(W * 0.58, H * 0.42, (ceiling - floor) / 1.10)
+        let m = CGPoint(x: W * 0.06, y: min(H * 0.08, ceiling - side * 0.60))
         let hop = CGRect(x: m.x - side * 0.32, y: m.y + side * 0.18, width: side * 0.64, height: side * 0.42)   // generous drop zone
         let toiletSide = min(W, H) * 0.27
         let foodSide = min(W, H) * 0.12
