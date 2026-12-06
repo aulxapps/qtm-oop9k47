@@ -74,6 +74,7 @@ final class VoiceLibrary {
               let url = Bundle.main.url(forResource: file, withExtension: nil),
               let p = try? AVAudioPlayer(contentsOf: url) else { return false }
         FunnyVoice.shared.stop(); Phonics.shared.stop(); stop()       // one voice at a time
+        OopsyAudio.shared.stopVoice() // also stops the independent learning narrator and Oopsy cue
         RouteAudio.noteSpeech()
         p.volume = Float(max(0.3, min(1, AppSettings.volume)))
         player = p
