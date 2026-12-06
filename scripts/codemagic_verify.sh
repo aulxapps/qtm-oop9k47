@@ -64,7 +64,27 @@ run build $XB build-for-testing -destination "id=$OOPSY_IPHONE_ID" -destination 
 run release_internal_build $XB build -configuration Release -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) OOPSY_INTERNAL' || BLOCKED=${BLOCKED:-release_internal_build}
 [ -n "$BLOCKED" ] && echo "FAIL-FAST: $BLOCKED failed; every later check is recorded as skipped_build_failed (not passed)."
 run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/unit.xcresult" CODE_SIGNING_ALLOWED=NO
-run storekit_fixture_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
+# StoreKit fixture: Apple's xcodebuild CLI stopped syncing .storekit files to storekitd on newer simulator runtimes
+# (FB22237318, iOS 26.5+; iOS 26.1 and earlier work). Run these tests on the OLDEST installed iOS runtime that is
+# >= the deployment target (17), creating an iPhone there if needed; fall back to the main iPhone. Still must PASS.
+echo "-- installed iOS simulator runtimes:"; xcrun simctl list runtimes ios 2>/dev/null | grep -i ios
+SK_ID=$(python3 - <<'PY' 2>/dev/null
+import json, subprocess
+rt = json.loads(subprocess.run(['xcrun', 'simctl', 'list', '-j', 'runtimes'], capture_output=True, text=True).stdout)['runtimes']
+ok = [r for r in rt if r.get('platform', 'iOS') == 'iOS' and r.get('isAvailable') and tuple(map(int, r['version'].split('.')[:2])) >= (17, 0)
+      and tuple(map(int, r['version'].split('.')[:2])) < (26, 5)]
+if ok:
+    r = sorted(ok, key=lambda r: tuple(map(int, r['version'].split('.'))))[-1]   # newest runtime BEFORE the regression
+    devs = json.loads(subprocess.run(['xcrun', 'simctl', 'list', '-j', 'devices'], capture_output=True, text=True).stdout)['devices'].get(r['identifier'], [])
+    ph = [d for d in devs if d.get('isAvailable') and 'iPhone' in d['name']]
+    if ph: print(ph[0]['udid'])
+    else:
+        types = [t for t in r.get('supportedDeviceTypes', []) if 'iPhone' in t['name']]
+        if types: print(subprocess.run(['xcrun', 'simctl', 'create', 'OOPSY StoreKit', types[-1]['identifier'], r['identifier']], capture_output=True, text=True).stdout.strip())
+PY
+)
+SK_ID=${SK_ID:-$OOPSY_IPHONE_ID}; echo "-- StoreKit fixture tests on simulator $SK_ID"
+run storekit_fixture_tests $XB test-without-building -destination "id=$SK_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
 # iPhone UI scope: the shell (Home, catalogue, premium/paywall, narration, audits) plus every RELEASE game that has a
 # UI test (ReleaseScope, 25 games). The other 64 games are not in the build testers get; their tests run only with
 # OOPSY_UI_SCOPE=full (the full suite needs more than the free-tier build time).
