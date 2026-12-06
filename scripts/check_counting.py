@@ -57,7 +57,7 @@ def layout(W, H, n):
     reset = (-W / 2 + 24 + btn / 2 if narrow else bx - 20 - btn / 2, bY); again = (W / 2 - 24 - btn / 2 if narrow else bx + bw + 20 + btn / 2, bY)
     minY, maxY = by + bh + 16 + (btn + 8 if narrow else 0), top - 8; minX, maxX = -W / 2 + 24, W / 2 - 24
     rw, rh = max(1, maxX - minX), max(1, maxY - minY); c = max(1, min(10, n))
-    cols = max(1, min(c, math.floor(math.sqrt(c * rw / rh) + 0.5)))   # Swift .rounded(): halves away from zero; rows = math.ceil(c / cols); cw, ch = rw / cols, rh / rows
+    cols = max(1, min(c, math.floor(math.sqrt(c * rw / rh) + 0.5))); rows = math.ceil(c / cols); cw, ch = rw / cols, rh / rows   # Swift .rounded(): halves away from zero
     side = min(130, max(44, min(cw, ch) * 0.78)); spots = []
     for k in range(c):
         r, cc = divmod(k, cols); inrow = min(cols, c - r * cols)
