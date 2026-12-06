@@ -210,6 +210,36 @@
       "events": "Construction Paradise, Number Construction Site",
       "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
       "ingested": "2026-12-06"
+    },
+    "oopsy_fx_gear_churn.wav": {
+      "source_file": "oopsy_fx_gear_churn.mp3",
+      "source_sha256": "6ea3e3ae2f5ca1f92956b4221240ea6cbdcf7bc9d657f6ddd312b12560aa3813",
+      "sha256": "2c195ca90b666f9f31043d4112f9b7fc510df8a891521b3095c4cb8b4773789f",
+      "seconds": 1.33,
+      "prompt": "Small toy gears churning and burbling for 1.5 s, cute, no clanks",
+      "events": "Ultimate Poop Machine: turning the crank",
+      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
+      "ingested": "2026-12-06"
+    },
+    "oopsy_fx_machine_chomp.wav": {
+      "source_file": "oopsy_fx_machine_chomp.mp3",
+      "source_sha256": "4b77492f89f17792d7fc459f7f203c8ff89975c39e28a54874463ded5094a6cc",
+      "sha256": "65513e6b6456a2ce14cd882e5c4c8d2cc2e0842ab9c97fc85b745f287fd78032",
+      "seconds": 1.148,
+      "prompt": "A soft cartoon machine mouth chomping once, rubbery and silly, no voice",
+      "events": "Ultimate Poop Machine: food goes into the hopper",
+      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
+      "ingested": "2026-12-06"
+    },
+    "oopsy_fx_plop_squish.wav": {
+      "source_file": "oopsy_fx_plop_squish.mp3",
+      "source_sha256": "6867a318bf2d2a669e42279e457a5723b9b2394b176bd133cd15fab143969fe3",
+      "sha256": "2cee0b0140b8f4cd00ea589a69e48f99b6a955e4530834c52f1a13e30e9a1934",
+      "seconds": 0.302,
+      "prompt": "One soft squishy plop landing on a toy tray, silly not gross",
+      "events": "Ultimate Poop Machine: a poop comes out of the chute",
+      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
+      "ingested": "2026-12-06"
     }
   }
 }

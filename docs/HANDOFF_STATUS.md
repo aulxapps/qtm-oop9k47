@@ -149,6 +149,13 @@ Exact flagship asset specs are in **`art/handoff/flagship_assets.csv`** (path, p
 | `PoopMachine/Audio/VoiceLibrary/*.m4a`, `PoopMachine/Audio/OopsyEffects/*.wav` | Delivered and ingested (provenance in `voice_manifest.json` and `release/effects_provenance.json`) |
 
 ## Needed from ChatGPT (in priority order)
+> **UPM audio ingested (6 Dec 19:3x, source `audio/review/upm` @ 73facdb):**
+> - **8 Oopsy lines:** words confirmed by recognition against all 143 mascot phrases (8/8); voice confirmed by a calibrated fingerprint (92% leave-one-out) and pitch. "Welcome" was the closest call: margin 0.67, nearest to the same-session clips, 333 Hz.
+> - **3 effects:** checked by level, onset and spectrogram, then peak-normalised to -8 dBFS.
+>   - Plop: a single thump.
+>   - Gear churn: soft ratchet clicks.
+>   - Chomp: six bites rather than one. It's accepted and capped to one play per second; a single-bite regeneration would be nicer but is optional.
+> - Bundle: 321 of 500. The 3 held batch-6 clips stay held.
 > **Next job, paste-ready:** `docs/CHATGPT_NEXT.md` (Ultimate Poop Machine audio, then its art, then the other flagships).
 0. **Ultimate Poop Machine first** (it's rebuilt and waiting for its own assets). Everything goes in `art/review/flagships/ultimatePoopMachine/`:
    - **Art:** the `upm_*` rows of `art/handoff/flagship_assets.csv`. The code already loads these exact names and falls back to today's art when one is missing:

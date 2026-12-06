@@ -121,7 +121,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         o.physicsBody = nil
         playground.release(o)
         o.run(.sequence([.group([.move(to: CGPoint(x: L.machine.x, y: L.hopper.midY), duration: 0.18), .scale(to: 0.2, duration: 0.18)]), .removeFromParent()]))
-        Sfx.fx(.machineChomp)
+        Sfx.fx(.machineChomp, minInterval: 1.0)   // the clip is a 1.15 s nom-nom-nom: never stacked
         if !ArtLoader.play("upm_machine_wobble", on: body) { wobble(strength: 1) }
         refreshLights()
         say(game.phase == .full ? "full" : "more")

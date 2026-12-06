@@ -1,0 +1,80 @@
+{
+ "source": "/tmp/upm_v",
+ "installed": 8,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_feed_me_first.m4a",
+   "key": "game.ultimatePoopMachine.feed_me_first",
+   "text": "Feed me first!",
+   "duration": 1.57,
+   "mean_db": -18.1,
+   "peak_db": -1.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_i_m_too_full_turn_the_crank_first.m4a",
+   "key": "game.ultimatePoopMachine.i_m_too_full_turn_the_crank_first",
+   "text": "I'm too full! Turn the crank first!",
+   "duration": 3.4,
+   "mean_db": -20.0,
+   "peak_db": -3.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_it_s_full_turn_the_crank_round_and_round.m4a",
+   "key": "game.ultimatePoopMachine.it_s_full_turn_the_crank_round_and_round",
+   "text": "It's full! Turn the crank! Round and round!",
+   "duration": 4.21,
+   "mean_db": -19.3,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_plop_out_it_comes_drag_it_to_the_toilet.m4a",
+   "key": "game.ultimatePoopMachine.plop_out_it_comes_drag_it_to_the_toilet",
+   "text": "Plop! Out it comes! Drag it to the toilet!",
+   "duration": 3.71,
+   "mean_db": -16.8,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_three_poops_flushed_what_a_busy_machine.m4a",
+   "key": "game.ultimatePoopMachine.three_poops_flushed_what_a_busy_machine",
+   "text": "Three poops flushed! What a busy machine!",
+   "duration": 3.97,
+   "mean_db": -20.1,
+   "peak_db": -2.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_welcome_to_the_ultimate_poop_machine_fee.m4a",
+   "key": "game.ultimatePoopMachine.welcome_to_the_ultimate_poop_machine_fee",
+   "text": "Welcome to the Ultimate Poop Machine! Feed it some yummy food!",
+   "duration": 4.99,
+   "mean_db": -18.9,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_whoosh_bye_bye_poop.m4a",
+   "key": "game.ultimatePoopMachine.whoosh_bye_bye_poop",
+   "text": "Whoosh! Bye bye, poop!",
+   "duration": 2.27,
+   "mean_db": -15.3,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_game_ultimatePoopMachine_yum_more_food_please.m4a",
+   "key": "game.ultimatePoopMachine.yum_more_food_please",
+   "text": "Yum! More food, please!",
+   "duration": 2.59,
+   "mean_db": -15.9,
+   "peak_db": -1.0,
+   "problems": []
+  }
+ ]
+}

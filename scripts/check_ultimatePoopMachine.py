@@ -42,7 +42,7 @@ for fn in ['mutating func feed() -> Bool', 'mutating func crank(_ angle: Double)
 check('final class UltimatePoopMachineScene: PlaygroundScene' in S, 'not a bespoke playground scene')
 for needle, msg in [('accepts: { $0.tags.contains("food") }', 'hopper accepts dragged food'), ('accepts: { $0.tags.contains("poop") }', 'toilet accepts dragged poops'),
                     ('PoopMachineGame.angleDelta(crankAngle, a)', 'crank follows the finger around'), ('turnCrank(by: .pi / 2, at: L.crank)', 'a tap turns the crank a quarter (small hands, VoiceOver)'),
-                    ('Sfx.fx(.machineChomp)', 'chomp effect'), ('Sfx.fx(.gearChurn', 'gear effect'), ('Sfx.fx(.plopSquish)', 'plop effect'), ('Sfx.fx(.flush)', 'flush effect'),
+                    ('Sfx.fx(.machineChomp', 'chomp effect'), ('Sfx.fx(.gearChurn', 'gear effect'), ('Sfx.fx(.plopSquish)', 'plop effect'), ('Sfx.fx(.flush)', 'flush effect'),
                     ('Phonics.shared.play([.line(Self.lines["round"]!), .line(FeedbackVoice.pick(FeedbackVoice.made))])', 'round line then celebration, in order'),
                     ('MascotEvent.funMoment.post()', 'Oopsy reacts to the plop'), ('MascotEvent.madeSomething.post()', 'Oopsy reacts to a finished round'),
                     ('override var accessibilityActionNames', 'VoiceOver actions'), ('CalmMotion.enabled', 'Reduce Motion respected'),
