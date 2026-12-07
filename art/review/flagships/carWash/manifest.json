@@ -1,0 +1,66 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac",
+ "clip": {
+  "name": "carwash_brush_spin",
+  "frames": 8,
+  "loop": true,
+  "still": "carwash_brush_roller.png = frame 00"
+ },
+ "files": [
+  {
+   "file": "carwash_brush_roller.png",
+   "sha256": "c20fbf792e1b1d934ad2a794a549475e647de48860463df9f53f51d7ddd44fbc",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_00.png",
+   "sha256": "c20fbf792e1b1d934ad2a794a549475e647de48860463df9f53f51d7ddd44fbc",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_01.png",
+   "sha256": "f53837e4823c62318a977c422047826b1b00183727ff88a8be92536fa740af2d",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_02.png",
+   "sha256": "fae5876bab6a156b138e0ef3ae6ccb791f6302f2fde3dbe5aef073d8cfbfcae9",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_03.png",
+   "sha256": "10768a7ffab3b545ab314d32471787e4ff1a407bc0f74558dc8a25d37f6ac704",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_04.png",
+   "sha256": "7526cb5d8abb9478d2bcc5db6e1c849458bdc4072600eb32e3609a4d575b3878",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_05.png",
+   "sha256": "376c0cf6efc75be174a300ce9d3e1689c7fcc5ce5f06f24f3099d3bd3d42e3d7",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_06.png",
+   "sha256": "25943fba08998cb2cacc9ca0ffd6cc66cdc5f3ab227b93742dd3d1bc8c7cbfef",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  },
+  {
+   "file": "carwash_brush_spin_07.png",
+   "sha256": "f1c89b39f1ae93b520c2665292d848af51479327f4c18239353b41a41a40c679",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material.",
+   "generator_sha256": "f9d178001e6939db0a9773798c640d527d4bbe2a6712353c3cd41bc3346fe123"
+  }
+ ]
+}
