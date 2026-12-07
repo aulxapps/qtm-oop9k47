@@ -1,0 +1,28 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac",
+ "group": "carwash_mud_0..2 (progressive washing: heavy -> medium -> light; same canvas, same centre)",
+ "files": [
+  {
+   "file": "carwash_mud_0.png",
+   "state": "heavy",
+   "sha256": "f7dbc5a31d089ec7380439fbee4f6e14bc4ca2f260af09500456b54370af33e4",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashMud/make_mud.py (metaball height field, glossy diffuse + specular lighting, light caramel palette; numpy/scipy/Pillow, fixed seeds, deterministic). No image generation service, no photos, no third-party art.",
+   "generator_sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a"
+  },
+  {
+   "file": "carwash_mud_1.png",
+   "state": "medium",
+   "sha256": "dff8dbce3323748df6342cbcfac2a576b61db98ef6bc7a599157578881e8c210",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashMud/make_mud.py (metaball height field, glossy diffuse + specular lighting, light caramel palette; numpy/scipy/Pillow, fixed seeds, deterministic). No image generation service, no photos, no third-party art.",
+   "generator_sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a"
+  },
+  {
+   "file": "carwash_mud_2.png",
+   "state": "light (nearly washed off)",
+   "sha256": "ec729495a978bbee28eff0ee0ab4fc628ce086ebdfd66fb7b3da930e24a3acd5",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashMud/make_mud.py (metaball height field, glossy diffuse + specular lighting, light caramel palette; numpy/scipy/Pillow, fixed seeds, deterministic). No image generation service, no photos, no third-party art.",
+   "generator_sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a"
+  }
+ ]
+}
