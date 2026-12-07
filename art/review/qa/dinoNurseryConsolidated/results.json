@@ -1,0 +1,1918 @@
+{
+ "pinned": {
+  "base": "49326ac",
+  "checker": "8a38a65",
+  "candidates": {
+   "baby_longneck_happy": "dc28765",
+   "baby_longneck_eat": "065f901",
+   "baby_trex_happy": "c4c7d58",
+   "baby_trex_eat": "046ed10",
+   "baby_triceratops_happy": "9eca9a9",
+   "baby_triceratops_eat": "e0efe07"
+  },
+  "stills_accepted_at": "7aed325"
+ },
+ "scope": "offline static/image QA only; no build, simulator, XCTest, device or native test was run",
+ "checks": {
+  "six complete groups (exactly <clip>_00..07 in strict and fit, plus a manifest each)": {
+   "pass": true
+  },
+  "every frame matches its SHA-256 manifest (96 frames)": {
+   "pass": true
+  },
+  "three accepted stills unchanged since 7aed325 and identical to the hashes recorded in their clip manifests": {
+   "pass": true,
+   "detail": {
+    "baby_longneck": "e329aa02d3518b76",
+    "baby_trex": "1708db0b8b6b0701",
+    "baby_triceratops": "2f6283d2c4e1260e"
+   }
+  },
+  "checker 8a38a65 on the combined 48 strict frames: 48 pass, 0 fail, no baby clip missing": {
+   "pass": true,
+   "detail": "48 pass, 0 fail; still to deliver (not baby clips): 6"
+  },
+  "fit sets are REJECTED by the unchanged checker under current rules (0 pass, 8 size fails each)": {
+   "pass": true,
+   "detail": {
+    "baby_longneck_happy": "baby_longneck_happy_00.png: is 764x900, expected 760x900",
+    "baby_longneck_eat": "baby_longneck_eat_00.png: is 764x900, expected 760x900",
+    "baby_trex_happy": "baby_trex_happy_00.png: is 610x884, expected 760x900",
+    "baby_trex_eat": "baby_trex_eat_00.png: is 610x884, expected 760x900",
+    "baby_triceratops_happy": "baby_triceratops_happy_00.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat": "baby_triceratops_eat_00.png: is 689x848, expected 760x900"
+   }
+  },
+  "happy_00 and eat_00 byte-identical per baby (strict), and both fit rest frames byte-identical to the still": {
+   "pass": true
+  },
+  "straight alpha: 0 % fringe in all 96 frames; colourless clear pixels in every generated frame (a fit frame 00 is the still itself and keeps the still's own value); soft edges no darker than the still (3-level tolerance)": {
+   "pass": true,
+   "detail": {
+    "fit/baby_longneck_happy": 2,
+    "fit/baby_longneck_eat": 2
+   }
+  },
+  "8 unique frames per clip and loop seam 07->00 inside each clip's normal step range (12 clip sets)": {
+   "pass": true
+  },
+  "scene-loader names: babies [longneck, trex, triceratops], play(\"<art>_happy\") x2 + play(\"<art>_eat\") x1, frames \"%@_%02d\", resize:false": {
+   "pass": true
+  },
+  "14 adaptive layouts x 3 babies x both sets: every frame on screen, in the safe area, overlap-free": {
+   "pass": true
+  },
+  "fit sets have zero scale jump against the still (all windows)": {
+   "pass": true
+  }
+ },
+ "pinned_full": {
+  "base": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+  "checker": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "baby_longneck_happy": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+  "baby_longneck_eat": "065f90145f56dae0bac7ff77bf98de208e555a05",
+  "baby_trex_happy": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+  "baby_trex_eat": "046ed101d116dea8ba3197258f519e120fa79d20",
+  "baby_triceratops_happy": "9eca9a954fbdeb942108973ebe6e947888961598",
+  "baby_triceratops_eat": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be"
+ },
+ "manifests": {
+  "baby_longneck_happy": {
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "strict": {
+    "baby_longneck_happy_00.png": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+    "baby_longneck_happy_01.png": "433d3cbf62d8aef3644e8f2cba74b16cccfc299e7bb72637238a3937c8aa0ee6",
+    "baby_longneck_happy_02.png": "2e033b632b8a0b2ea4d45b063623e819d8fbb1304ce0b05d28d9fbc0d3fe6a5e",
+    "baby_longneck_happy_03.png": "f8285c52ff75b4a878fb2378c286b72e3201c2c445d7703208c6c9970f122940",
+    "baby_longneck_happy_04.png": "e9fac4043cdeae194b5bcaff6c59c74ab6fb48bc21758de8b5fb6ccc4d001cea",
+    "baby_longneck_happy_05.png": "531f459c228439d448b45aa8155ef1685001ff4fb61331524124af4865ab205c",
+    "baby_longneck_happy_06.png": "abdb8294e57343ea73e2a41e19e638283e8703aff27fd512102595e0e46888e6",
+    "baby_longneck_happy_07.png": "54b65c9144264378b35f8354f755989316190a4684f78b25ec85f89ee9bc2147"
+   },
+   "fit": {
+    "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_happy_01.png": "92e52fe1841c1dd3d62b464279196e4307d207286b79083ba877ce854761853e",
+    "baby_longneck_happy_02.png": "e2c3ebca43456c983156282b8d565bb85b9a08cccd8c9fa397345914bc2093f4",
+    "baby_longneck_happy_03.png": "5d5c82f37a6793e59bbf986bcf1447b87363d2957c2174c577167c0e91b41a91",
+    "baby_longneck_happy_04.png": "ce4aa4b9ae3b85ab85606f60e23dea4719758c858d15d22fdb17004c087f14fe",
+    "baby_longneck_happy_05.png": "ca48905833bea9d80927131b15a76731011b70ce2258022d6ca899a36fc514f9",
+    "baby_longneck_happy_06.png": "9b181e8c913b495c7b854cf0464e6fc8d528415c967b2c10bd112b3245c9cbf6",
+    "baby_longneck_happy_07.png": "ae8f6f571f589d3cda74e42c7205514ecf9ba10fb76e862c6175df85b2259fc1"
+   },
+   "problems": []
+  },
+  "baby_longneck_eat": {
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "strict": {
+    "baby_longneck_eat_00.png": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+    "baby_longneck_eat_01.png": "0999cef62647f071517e158594119c4746c5380974716b98960ea244317d52ff",
+    "baby_longneck_eat_02.png": "0da6486d444aa5a30f936de1bba4e8cf333b72b979d8ca552ccd9ba31851ca17",
+    "baby_longneck_eat_03.png": "ff12fac10d2761922f2b0d4efc0e790203c43a19e768cc3097f73798778cb107",
+    "baby_longneck_eat_04.png": "6204d3184542058794331bed4336b801a56b5f20de82e7ee4f7a54866e8eeeac",
+    "baby_longneck_eat_05.png": "87fe621c804e8f202a14b38b2925fde79911745a6726f8820e56a98df6459135",
+    "baby_longneck_eat_06.png": "34466c5ca4fe720d8006b82f205f8eaf5b7ff6d6ccdb723e7d18c02245b01d0d",
+    "baby_longneck_eat_07.png": "b7b8e8dc2f8123f8ac086df94109e96c82e38c86e622f6ea071449579b6d5d16"
+   },
+   "fit": {
+    "baby_longneck_eat_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_eat_01.png": "16f53ebbed8846a0ebbadeea2eef1d8ca5c18bf33314879babb8f62975d9691e",
+    "baby_longneck_eat_02.png": "bac33da7194358b9b8c1e0d455b8e1c3ea121a7ff742798ba334c7224de7ac4e",
+    "baby_longneck_eat_03.png": "e53ef3fc1813afea1727cfcf76a70051b508beb098fbd490bf2cbaf2f039630f",
+    "baby_longneck_eat_04.png": "0f016dc398496f637c9210c0e938ae14757cb313057d75283b07d72b58459328",
+    "baby_longneck_eat_05.png": "cbb474ab278b5e9a324225fc71a299f3493f37ac939966d914b186d8c9918816",
+    "baby_longneck_eat_06.png": "522dcacc1abd059bff420c29ac73906e712844c133f1f64ca458c93d4fd56f71",
+    "baby_longneck_eat_07.png": "e79ce6bc22494313c49080f77eb13aab9ab04b93760976548e89d6c57bccce4c"
+   },
+   "problems": []
+  },
+  "baby_trex_happy": {
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "strict": {
+    "baby_trex_happy_00.png": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+    "baby_trex_happy_01.png": "fe6dd37e3b009a70382a429505b22a2ca6b55f6e7e4a4c68c558fab8fe877b8a",
+    "baby_trex_happy_02.png": "4bc10c2c63844f001fa5ba1a2f502cfa3a245a62f958568470a80b49ee3e3e53",
+    "baby_trex_happy_03.png": "ab3ba5273f4d97cbc87f27e1e54fcf23a628b402a9d61a8e92c82aff88b1fe50",
+    "baby_trex_happy_04.png": "0ae3e0401b00f582559906f24051d358e4ea6b86156ec8ece44766f3009790b7",
+    "baby_trex_happy_05.png": "003786357cbae97975ff322b0978763ccd17eaf74ffc100cbb1cfa1cf96b084a",
+    "baby_trex_happy_06.png": "8241ef4996bb0e7ce01155d1911306cbf376f23b31ac5a6d9eda38d2ec2fc800",
+    "baby_trex_happy_07.png": "5c857200fd344824317b022e095593e5c55c90572344a89b83c51f578da4bfa6"
+   },
+   "fit": {
+    "baby_trex_happy_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "baby_trex_happy_01.png": "3acd8cbbf6b7e92de5e8ac47f15ad0c74af42ebacf717ca24bcb2693400e4a92",
+    "baby_trex_happy_02.png": "77cb92bb0016179ea25e6091a82c2e8eb5bee330c976790c564cdcdedd7daf7c",
+    "baby_trex_happy_03.png": "3af15ba0a83cdb98bca20e7268c36b38b9ba2e2da1c7b8521d2d17b1f5768728",
+    "baby_trex_happy_04.png": "106fa1d247a99f5731c49199b01ab99369aa08e8402af905fe64ebea1a3c619c",
+    "baby_trex_happy_05.png": "fade6c1aced3e79b8926981f1064fe2b792df865c3049bc43bb5fc7cd3204b73",
+    "baby_trex_happy_06.png": "2246351d099d013f288cca91ed0af77ba9c8380a0d4ecf666341f9391ba4ded3",
+    "baby_trex_happy_07.png": "07462e4c900874952faebe1d467b772a9c9128154a4f2079c1c91724b10e9ef2"
+   },
+   "problems": []
+  },
+  "baby_trex_eat": {
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "strict": {
+    "baby_trex_eat_00.png": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+    "baby_trex_eat_01.png": "811bcb7272233eeb99421da441ca1926532fa5b7d323d82a55c94aab6a2d7693",
+    "baby_trex_eat_02.png": "9204e54f53d2cd46b68cd6c1f4812401be9513aac48bf34ba842f8079241784c",
+    "baby_trex_eat_03.png": "f6f17487536600f2803726c79c01d237c0e22944f33f5918f308d45f424231d1",
+    "baby_trex_eat_04.png": "a298903e57ad865114984815de52ca03bf054213210fe09f79ecddac885ec67f",
+    "baby_trex_eat_05.png": "018ba8024eb384e0d877532bf2d4ba878801737f19d8b424dd7e68dc495317f0",
+    "baby_trex_eat_06.png": "a271e9870d92872ba415bf1d9e7e9ba2ca18f24770a95d66c76283877bfeb911",
+    "baby_trex_eat_07.png": "9e8a3ae4d33beba0fe738e9ac58ba753e8c5318d1d77a8179028ba301b67c33f"
+   },
+   "fit": {
+    "baby_trex_eat_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "baby_trex_eat_01.png": "f3178e052bef323e3afbae97e5150ed26de1ec348c68b7d76ff07dfe1012f0bd",
+    "baby_trex_eat_02.png": "a6982309aa634008893e090640f9d697d92f1f63da5f88523a16d45e70ef75d3",
+    "baby_trex_eat_03.png": "4c23770ab0e16944ed2fd3af1e2fd4ccd3379b0e9fcbf04f59df2a807b415b83",
+    "baby_trex_eat_04.png": "c2bb0398f7c88c648dac0b0fb6522bd6cbe91013451378f753e4250954927369",
+    "baby_trex_eat_05.png": "4793c5a5c81b80f7d167800c620ad616697e0e93edcde42fb589478f70019e65",
+    "baby_trex_eat_06.png": "5962f053debc5bdf4850a719783edb3f738f419d019b821bdfdbc4454b383eae",
+    "baby_trex_eat_07.png": "9bdac1e4122716933c3a821579cb70d7c67e03bc8f5186dbea82ea15b01ade28"
+   },
+   "problems": []
+  },
+  "baby_triceratops_happy": {
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "strict": {
+    "baby_triceratops_happy_00.png": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+    "baby_triceratops_happy_01.png": "10827fb2c77ed2acc186f8d2c79df7b8522f442043abc1d020c21958c1a78a98",
+    "baby_triceratops_happy_02.png": "8203def53b6c566bd1d54635a72b4962375cc92f608fd23c77d78f17a1a722c7",
+    "baby_triceratops_happy_03.png": "fbe0e3b0619aaf5ddd62e9a219827b9a78783083d8f0cd63be1ddba713220277",
+    "baby_triceratops_happy_04.png": "1cafee47b78579abc44982d2bd4598daafd958cbe21ce2d2862fdc81e493c738",
+    "baby_triceratops_happy_05.png": "f790d1af9386aa4ad6d84d7c1d2f187191665a75e2fec1659625a7f19f90b024",
+    "baby_triceratops_happy_06.png": "410b62539f0bf0b67ed0dbe9bfa05e5841852511f484913e056be382d3448374",
+    "baby_triceratops_happy_07.png": "33bb715b897a026d5ea240427b6d6c6d6abaa1982ff4686662d50a621d86205b"
+   },
+   "fit": {
+    "baby_triceratops_happy_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_happy_01.png": "c83efe6d329ab73e5ddba096787e09ff044058fe6f91ab2217abaa5527359008",
+    "baby_triceratops_happy_02.png": "b91f9d5c1c908053177dec154c0f86d60f8b5fc61b414876b9a75a6ad34cb4ae",
+    "baby_triceratops_happy_03.png": "ab795de5632286b926e13d96236271a503c2a07c90f32687571c78a4ecdfc634",
+    "baby_triceratops_happy_04.png": "0a86bd88737cfba6a74d5a8fa79b21e86f60f2e33a9b6bdc36abdc2de3a5bc9b",
+    "baby_triceratops_happy_05.png": "157cc9daeda39d5af65817dcaa778f1ca93086674fd9ae83fbbb1e9e68c65c5e",
+    "baby_triceratops_happy_06.png": "b4e2fdfd3e21f0b7971ade345d9796f8fb6080773e0fc1e538e7d2a42e7824b6",
+    "baby_triceratops_happy_07.png": "63d4093daad5487b7c40e1e2222a31f8bf6defa2e92e418c2288b985d5994284"
+   },
+   "problems": []
+  },
+  "baby_triceratops_eat": {
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "strict": {
+    "baby_triceratops_eat_00.png": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+    "baby_triceratops_eat_01.png": "29de8ec72acf68b9625cb264ec02a4e7911de9b5d9f07768b31452bb718733b0",
+    "baby_triceratops_eat_02.png": "58701b20b2e489b94d1a0bf3b8f21ba7b1af7a6412242b34858eb76657200817",
+    "baby_triceratops_eat_03.png": "0662028c089284aab8053db6e19c0ab2c20e55b0d668decfc820bf522a5648d8",
+    "baby_triceratops_eat_04.png": "44bb9123bf6203d2b6594b9555f47ca60436124b12fd21bb83b7652b04331476",
+    "baby_triceratops_eat_05.png": "01d47184ea301ca07b450258dff10a5a6f04cfbb399e6dc6f4b2f4b85f7f8a27",
+    "baby_triceratops_eat_06.png": "c8900eee80ec43a3fe9d584bc961386a2497d127594360c39589e09e5447790e",
+    "baby_triceratops_eat_07.png": "f188133070569ce04ce77acd8e1132e5dbc8b1e01aa160445b976d003d30cfff"
+   },
+   "fit": {
+    "baby_triceratops_eat_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_eat_01.png": "768fdc9edb40be25fc5d0fcee6667fd4e4321613f958cf6fc637d01fa731ebdb",
+    "baby_triceratops_eat_02.png": "2fa1976ecba6634799fb4c352cd7b2374010fc63664b4baacc0297d82d4404e3",
+    "baby_triceratops_eat_03.png": "1ce64e5b0dc3edacb01373e1de9f7b407f0cd777978a6c63f5733abaf1aa728e",
+    "baby_triceratops_eat_04.png": "0a5b930009edca5fd7c355f03d6f24d2e8f0dfd8076e7f68a76f957903376f62",
+    "baby_triceratops_eat_05.png": "a2fba4c547990c10023775506478760d3f55262ea9e18d10648e3b8b34c433ab",
+    "baby_triceratops_eat_06.png": "e4c64b9367d0d9c7551105db95bf41dea7ec06b32ccca5f370a49342c8eca4ef",
+    "baby_triceratops_eat_07.png": "fe8dda59582f989ed6ebe3d4b289efc5310095134ff637b953868acd43f4dbe9"
+   },
+   "problems": []
+  }
+ },
+ "stills": {
+  "baby_longneck": {
+   "path": "PoopMachine/Art/Objects/obj_baby_longneck.png",
+   "size": [
+    764,
+    900
+   ],
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "same_as_accepted_at_7aed325": true,
+   "recorded_in_both_clip_manifests": true
+  },
+  "baby_trex": {
+   "path": "PoopMachine/Art/Objects/obj_baby_trex.png",
+   "size": [
+    610,
+    884
+   ],
+   "sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "same_as_accepted_at_7aed325": true,
+   "recorded_in_both_clip_manifests": true
+  },
+  "baby_triceratops": {
+   "path": "PoopMachine/Art/Objects/obj_baby_triceratops.png",
+   "size": [
+    689,
+    848
+   ],
+   "sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "same_as_accepted_at_7aed325": true,
+   "recorded_in_both_clip_manifests": true
+  }
+ },
+ "checker": {
+  "commit": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "checker_sha256": "449136a573371d2090b50aa8216837d9b0247799c56ca223b52c126fdee7b7ed",
+  "csv_identical_to_base": true,
+  "strict48": {
+   "supplied": 48,
+   "pass": 48,
+   "fail": [],
+   "notes": [
+    "identical bytes: baby_longneck_eat_00.png, baby_longneck_happy_00.png (fine for a held frame; check it is intended)",
+    "identical bytes: baby_trex_eat_00.png, baby_trex_happy_00.png (fine for a held frame; check it is intended)",
+    "identical bytes: baby_triceratops_eat_00.png, baby_triceratops_happy_00.png (fine for a held frame; check it is intended)"
+   ],
+   "still_to_deliver": [
+    "dino_egg_wobble_00..05 (6 frames)",
+    "dino_egg_spotty.png",
+    "dino_egg_stripy.png",
+    "dino_egg_dotty.png",
+    "dino_nest.png",
+    "dino_tub.png"
+   ]
+  },
+  "fit": {
+   "baby_longneck_happy": {
+    "pass": 0,
+    "fail": [
+     "baby_longneck_happy_00.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_01.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_02.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_03.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_04.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_05.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_06.png: is 764x900, expected 760x900",
+     "baby_longneck_happy_07.png: is 764x900, expected 760x900"
+    ]
+   },
+   "baby_longneck_eat": {
+    "pass": 0,
+    "fail": [
+     "baby_longneck_eat_00.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_01.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_02.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_03.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_04.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_05.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_06.png: is 764x900, expected 760x900",
+     "baby_longneck_eat_07.png: is 764x900, expected 760x900"
+    ]
+   },
+   "baby_trex_happy": {
+    "pass": 0,
+    "fail": [
+     "baby_trex_happy_00.png: is 610x884, expected 760x900",
+     "baby_trex_happy_01.png: is 610x884, expected 760x900",
+     "baby_trex_happy_02.png: is 610x884, expected 760x900",
+     "baby_trex_happy_03.png: is 610x884, expected 760x900",
+     "baby_trex_happy_04.png: is 610x884, expected 760x900",
+     "baby_trex_happy_05.png: is 610x884, expected 760x900",
+     "baby_trex_happy_06.png: is 610x884, expected 760x900",
+     "baby_trex_happy_07.png: is 610x884, expected 760x900"
+    ]
+   },
+   "baby_trex_eat": {
+    "pass": 0,
+    "fail": [
+     "baby_trex_eat_00.png: is 610x884, expected 760x900",
+     "baby_trex_eat_01.png: is 610x884, expected 760x900",
+     "baby_trex_eat_02.png: is 610x884, expected 760x900",
+     "baby_trex_eat_03.png: is 610x884, expected 760x900",
+     "baby_trex_eat_04.png: is 610x884, expected 760x900",
+     "baby_trex_eat_05.png: is 610x884, expected 760x900",
+     "baby_trex_eat_06.png: is 610x884, expected 760x900",
+     "baby_trex_eat_07.png: is 610x884, expected 760x900"
+    ]
+   },
+   "baby_triceratops_happy": {
+    "pass": 0,
+    "fail": [
+     "baby_triceratops_happy_00.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_01.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_02.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_03.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_04.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_05.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_06.png: is 689x848, expected 760x900",
+     "baby_triceratops_happy_07.png: is 689x848, expected 760x900"
+    ]
+   },
+   "baby_triceratops_eat": {
+    "pass": 0,
+    "fail": [
+     "baby_triceratops_eat_00.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_01.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_02.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_03.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_04.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_05.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_06.png: is 689x848, expected 760x900",
+     "baby_triceratops_eat_07.png: is 689x848, expected 760x900"
+    ]
+   }
+  }
+ },
+ "rest_pairs": {
+  "baby_longneck": {
+   "strict_happy00_eq_eat00": true,
+   "strict_rest_sha256": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+   "fit_happy00_eq_eat00": true,
+   "fit_rest_eq_still": true
+  },
+  "baby_trex": {
+   "strict_happy00_eq_eat00": true,
+   "strict_rest_sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "fit_happy00_eq_eat00": true,
+   "fit_rest_eq_still": true
+  },
+  "baby_triceratops": {
+   "strict_happy00_eq_eat00": true,
+   "strict_rest_sha256": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+   "fit_happy00_eq_eat00": true,
+   "fit_rest_eq_still": true
+  }
+ },
+ "alpha": {
+  "strict/baby_longneck_happy": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -4.368799999999993,
+   "still_edge_rel": -1.718999999999994,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 2
+  },
+  "fit/baby_longneck_happy": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -4.524400000000014,
+   "still_edge_rel": -1.718999999999994,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 2,
+   "still_clear_px_colour": 2
+  },
+  "strict/baby_longneck_eat": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -4.207799999999992,
+   "still_edge_rel": -1.718999999999994,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 2
+  },
+  "fit/baby_longneck_eat": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -4.406199999999998,
+   "still_edge_rel": -1.718999999999994,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 2,
+   "still_clear_px_colour": 2
+  },
+  "strict/baby_trex_happy": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": 12.931600000000003,
+   "still_edge_rel": 11.869800000000026,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "fit/baby_trex_happy": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": 11.869800000000026,
+   "still_edge_rel": 11.869800000000026,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "strict/baby_trex_eat": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": 13.144199999999998,
+   "still_edge_rel": 11.869800000000026,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "fit/baby_trex_eat": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": 11.869800000000026,
+   "still_edge_rel": 11.869800000000026,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "strict/baby_triceratops_happy": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -7.965600000000052,
+   "still_edge_rel": -8.070399999999978,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "fit/baby_triceratops_happy": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -8.070399999999978,
+   "still_edge_rel": -8.070399999999978,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "strict/baby_triceratops_eat": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -7.965600000000052,
+   "still_edge_rel": -8.070399999999978,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  },
+  "fit/baby_triceratops_eat": {
+   "fringe_max_pct": 0.0,
+   "edge_rel_min": -8.070399999999978,
+   "still_edge_rel": -8.070399999999978,
+   "clear_px_colour_max_generated": 0,
+   "clear_px_colour_frame00": 0,
+   "still_clear_px_colour": 0
+  }
+ },
+ "loops": {
+  "strict/baby_longneck_happy": {
+   "distinct_frames": 8,
+   "step_min": 11.14,
+   "step_max": 22.05,
+   "seam_07_to_00": 7.02,
+   "seam_within_steps": true
+  },
+  "fit/baby_longneck_happy": {
+   "distinct_frames": 8,
+   "step_min": 11.14,
+   "step_max": 22.34,
+   "seam_07_to_00": 7.54,
+   "seam_within_steps": true
+  },
+  "strict/baby_longneck_eat": {
+   "distinct_frames": 8,
+   "step_min": 6.65,
+   "step_max": 11.76,
+   "seam_07_to_00": 9.07,
+   "seam_within_steps": true
+  },
+  "fit/baby_longneck_eat": {
+   "distinct_frames": 8,
+   "step_min": 6.73,
+   "step_max": 12.15,
+   "seam_07_to_00": 9.49,
+   "seam_within_steps": true
+  },
+  "strict/baby_trex_happy": {
+   "distinct_frames": 8,
+   "step_min": 7.95,
+   "step_max": 26.42,
+   "seam_07_to_00": 10.43,
+   "seam_within_steps": true
+  },
+  "fit/baby_trex_happy": {
+   "distinct_frames": 8,
+   "step_min": 8.15,
+   "step_max": 26.64,
+   "seam_07_to_00": 10.88,
+   "seam_within_steps": true
+  },
+  "strict/baby_trex_eat": {
+   "distinct_frames": 8,
+   "step_min": 9.51,
+   "step_max": 17.61,
+   "seam_07_to_00": 12.72,
+   "seam_within_steps": true
+  },
+  "fit/baby_trex_eat": {
+   "distinct_frames": 8,
+   "step_min": 9.53,
+   "step_max": 17.56,
+   "seam_07_to_00": 13.06,
+   "seam_within_steps": true
+  },
+  "strict/baby_triceratops_happy": {
+   "distinct_frames": 8,
+   "step_min": 5.28,
+   "step_max": 19.4,
+   "seam_07_to_00": 7.49,
+   "seam_within_steps": true
+  },
+  "fit/baby_triceratops_happy": {
+   "distinct_frames": 8,
+   "step_min": 5.31,
+   "step_max": 19.56,
+   "seam_07_to_00": 7.79,
+   "seam_within_steps": true
+  },
+  "strict/baby_triceratops_eat": {
+   "distinct_frames": 8,
+   "step_min": 7.18,
+   "step_max": 13.59,
+   "seam_07_to_00": 9.82,
+   "seam_within_steps": true
+  },
+  "fit/baby_triceratops_eat": {
+   "distinct_frames": 8,
+   "step_min": 7.2,
+   "step_max": 13.64,
+   "seam_07_to_00": 10.11,
+   "seam_within_steps": true
+  }
+ },
+ "scene_loader": {
+  "babies_in_scene": [
+   "baby_longneck",
+   "baby_trex",
+   "baby_triceratops"
+  ],
+  "happy_calls": 2,
+  "eat_calls": 1,
+  "frame_format": "%@_%02d",
+  "resize_false_restore": true,
+  "expected_names": [
+   "baby_longneck_happy_00..07",
+   "baby_longneck_eat_00..07",
+   "baby_trex_happy_00..07",
+   "baby_trex_eat_00..07",
+   "baby_triceratops_happy_00..07",
+   "baby_triceratops_eat_00..07"
+  ]
+ },
+ "layouts": {
+  "baby_longneck": [
+   {
+    "window": "iPhone 17 Pro portrait",
+    "W": 402,
+    "H": 874,
+    "baby_pt": [
+     53.3,
+     67.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 3.12,
+     "height_jump_pt": 4.25,
+     "feet_shift_pt": 1.67
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone 17 Pro landscape",
+    "W": 874,
+    "H": 402,
+    "baby_pt": [
+     53.3,
+     67.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 3.12,
+     "height_jump_pt": 4.25,
+     "feet_shift_pt": 1.67
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone SE portrait",
+    "W": 375,
+    "H": 667,
+    "baby_pt": [
+     49.8,
+     63.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 2.91,
+     "height_jump_pt": 3.97,
+     "feet_shift_pt": 1.56
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone SE landscape",
+    "W": 667,
+    "H": 375,
+    "baby_pt": [
+     49.8,
+     63.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 2.91,
+     "height_jump_pt": 3.97,
+     "feet_shift_pt": 1.56
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Pro Max portrait",
+    "W": 440,
+    "H": 956,
+    "baby_pt": [
+     58.4,
+     74.1
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 3.42,
+     "height_jump_pt": 4.65,
+     "feet_shift_pt": 1.83
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad 13\" portrait",
+    "W": 1032,
+    "H": 1376,
+    "baby_pt": [
+     137.0,
+     173.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 8.02,
+     "height_jump_pt": 10.92,
+     "feet_shift_pt": 4.29
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad 13\" landscape",
+    "W": 1376,
+    "H": 1032,
+    "baby_pt": [
+     137.0,
+     173.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 8.02,
+     "height_jump_pt": 10.92,
+     "feet_shift_pt": 4.29
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Split View 1/3",
+    "W": 320,
+    "H": 1032,
+    "baby_pt": [
+     42.5,
+     53.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 2.49,
+     "height_jump_pt": 3.38,
+     "feet_shift_pt": 1.33
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Split View 1/2 landscape",
+    "W": 678,
+    "H": 1032,
+    "baby_pt": [
+     90.0,
+     114.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 5.27,
+     "height_jump_pt": 7.17,
+     "feet_shift_pt": 2.82
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Slide Over",
+    "W": 320,
+    "H": 960,
+    "baby_pt": [
+     42.5,
+     53.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 2.49,
+     "height_jump_pt": 3.38,
+     "feet_shift_pt": 1.33
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "Stage Manager short window",
+    "W": 700,
+    "H": 420,
+    "baby_pt": [
+     55.7,
+     70.8
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 3.26,
+     "height_jump_pt": 4.44,
+     "feet_shift_pt": 1.75
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo outer (compact)",
+    "W": 390,
+    "H": 844,
+    "baby_pt": [
+     51.8,
+     65.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 3.03,
+     "height_jump_pt": 4.13,
+     "feet_shift_pt": 1.62
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo inner (asymmetric insets)",
+    "W": 900,
+    "H": 860,
+    "baby_pt": [
+     114.1,
+     144.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 6.68,
+     "height_jump_pt": 9.1,
+     "feet_shift_pt": 3.57
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo Split View half",
+    "W": 448,
+    "H": 860,
+    "baby_pt": [
+     59.5,
+     75.5
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 5.86,
+     "height_jump_pct": 6.28,
+     "width_jump_pt": 3.48,
+     "height_jump_pt": 4.74,
+     "feet_shift_pt": 1.86
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   }
+  ],
+  "baby_trex": [
+   {
+    "window": "iPhone 17 Pro portrait",
+    "W": 402,
+    "H": 874,
+    "baby_pt": [
+     53.2,
+     67.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 11.85,
+     "height_jump_pt": 3.33,
+     "feet_shift_pt": 1.67
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone 17 Pro landscape",
+    "W": 874,
+    "H": 402,
+    "baby_pt": [
+     53.2,
+     67.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 11.85,
+     "height_jump_pt": 3.33,
+     "feet_shift_pt": 1.67
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone SE portrait",
+    "W": 375,
+    "H": 667,
+    "baby_pt": [
+     49.6,
+     63.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 11.05,
+     "height_jump_pt": 3.11,
+     "feet_shift_pt": 1.55
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone SE landscape",
+    "W": 667,
+    "H": 375,
+    "baby_pt": [
+     49.6,
+     63.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 11.05,
+     "height_jump_pt": 3.11,
+     "feet_shift_pt": 1.55
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Pro Max portrait",
+    "W": 440,
+    "H": 956,
+    "baby_pt": [
+     58.2,
+     74.1
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 12.97,
+     "height_jump_pt": 3.64,
+     "feet_shift_pt": 1.82
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad 13\" portrait",
+    "W": 1032,
+    "H": 1376,
+    "baby_pt": [
+     136.6,
+     173.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 30.42,
+     "height_jump_pt": 8.55,
+     "feet_shift_pt": 4.27
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad 13\" landscape",
+    "W": 1376,
+    "H": 1032,
+    "baby_pt": [
+     136.6,
+     173.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 30.42,
+     "height_jump_pt": 8.55,
+     "feet_shift_pt": 4.27
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Split View 1/3",
+    "W": 320,
+    "H": 1032,
+    "baby_pt": [
+     42.4,
+     53.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 9.43,
+     "height_jump_pt": 2.65,
+     "feet_shift_pt": 1.33
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Split View 1/2 landscape",
+    "W": 678,
+    "H": 1032,
+    "baby_pt": [
+     89.7,
+     114.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 19.98,
+     "height_jump_pt": 5.62,
+     "feet_shift_pt": 2.81
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Slide Over",
+    "W": 320,
+    "H": 960,
+    "baby_pt": [
+     42.4,
+     53.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 9.43,
+     "height_jump_pt": 2.65,
+     "feet_shift_pt": 1.33
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "Stage Manager short window",
+    "W": 700,
+    "H": 420,
+    "baby_pt": [
+     55.6,
+     70.8
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 12.38,
+     "height_jump_pt": 3.48,
+     "feet_shift_pt": 1.74
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo outer (compact)",
+    "W": 390,
+    "H": 844,
+    "baby_pt": [
+     51.6,
+     65.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 11.5,
+     "height_jump_pt": 3.23,
+     "feet_shift_pt": 1.62
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo inner (asymmetric insets)",
+    "W": 900,
+    "H": 860,
+    "baby_pt": [
+     113.8,
+     144.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 25.35,
+     "height_jump_pt": 7.12,
+     "feet_shift_pt": 3.56
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo Split View half",
+    "W": 448,
+    "H": 860,
+    "baby_pt": [
+     59.3,
+     75.5
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 22.27,
+     "height_jump_pct": 4.92,
+     "width_jump_pt": 13.2,
+     "height_jump_pt": 3.71,
+     "feet_shift_pt": 1.86
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   }
+  ],
+  "baby_triceratops": [
+   {
+    "window": "iPhone 17 Pro portrait",
+    "W": 402,
+    "H": 874,
+    "baby_pt": [
+     53.3,
+     67.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.48,
+     "height_jump_pt": 3.3,
+     "feet_shift_pt": 1.65
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone 17 Pro landscape",
+    "W": 874,
+    "H": 402,
+    "baby_pt": [
+     53.3,
+     67.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.48,
+     "height_jump_pt": 3.3,
+     "feet_shift_pt": 1.65
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone SE portrait",
+    "W": 375,
+    "H": 667,
+    "baby_pt": [
+     49.7,
+     63.1
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.18,
+     "height_jump_pt": 3.08,
+     "feet_shift_pt": 1.54
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone SE landscape",
+    "W": 667,
+    "H": 375,
+    "baby_pt": [
+     49.7,
+     63.1
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.18,
+     "height_jump_pt": 3.08,
+     "feet_shift_pt": 1.54
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Pro Max portrait",
+    "W": 440,
+    "H": 956,
+    "baby_pt": [
+     58.3,
+     74.1
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.91,
+     "height_jump_pt": 3.62,
+     "feet_shift_pt": 1.81
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad 13\" portrait",
+    "W": 1032,
+    "H": 1376,
+    "baby_pt": [
+     136.8,
+     173.8
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 11.5,
+     "height_jump_pt": 8.48,
+     "feet_shift_pt": 4.24
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad 13\" landscape",
+    "W": 1376,
+    "H": 1032,
+    "baby_pt": [
+     136.8,
+     173.8
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 11.5,
+     "height_jump_pt": 8.48,
+     "feet_shift_pt": 4.24
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Split View 1/3",
+    "W": 320,
+    "H": 1032,
+    "baby_pt": [
+     42.4,
+     53.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 3.57,
+     "height_jump_pt": 2.63,
+     "feet_shift_pt": 1.31
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Split View 1/2 landscape",
+    "W": 678,
+    "H": 1032,
+    "baby_pt": [
+     89.9,
+     114.2
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 7.56,
+     "height_jump_pt": 5.57,
+     "feet_shift_pt": 2.79
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPad Slide Over",
+    "W": 320,
+    "H": 960,
+    "baby_pt": [
+     42.4,
+     53.9
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 3.57,
+     "height_jump_pt": 2.63,
+     "feet_shift_pt": 1.31
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "Stage Manager short window",
+    "W": 700,
+    "H": 420,
+    "baby_pt": [
+     55.7,
+     70.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.68,
+     "height_jump_pt": 3.45,
+     "feet_shift_pt": 1.73
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo outer (compact)",
+    "W": 390,
+    "H": 844,
+    "baby_pt": [
+     51.7,
+     65.7
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.35,
+     "height_jump_pt": 3.21,
+     "feet_shift_pt": 1.6
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo inner (asymmetric insets)",
+    "W": 900,
+    "H": 860,
+    "baby_pt": [
+     114.0,
+     144.8
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 9.59,
+     "height_jump_pt": 7.07,
+     "feet_shift_pt": 3.53
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   },
+   {
+    "window": "iPhone Duo Split View half",
+    "W": 448,
+    "H": 860,
+    "baby_pt": [
+     59.4,
+     75.4
+    ],
+    "strict": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 8.41,
+     "height_jump_pct": 4.88,
+     "width_jump_pt": 4.99,
+     "height_jump_pt": 3.68,
+     "feet_shift_pt": 1.84
+    },
+    "fit": {
+     "on_screen": true,
+     "in_safe": true,
+     "overlaps": [],
+     "width_jump_pct": 0.0,
+     "height_jump_pct": 0.0,
+     "width_jump_pt": 0.0,
+     "height_jump_pt": 0.0,
+     "feet_shift_pt": 0.0
+    }
+   }
+  ]
+ },
+ "scale_jump": {
+  "baby_longneck": {
+   "strict": {
+    "width_pct": 5.86,
+    "height_pct": 6.28,
+    "width_pt_range": [
+     2.49,
+     8.02
+    ],
+    "height_pt_range": [
+     3.38,
+     10.92
+    ],
+    "feet_pt_range": [
+     1.33,
+     4.29
+    ]
+   },
+   "fit": {
+    "width_pct": 0.0,
+    "height_pct": 0.0,
+    "width_pt_range": [
+     0.0,
+     0.0
+    ],
+    "height_pt_range": [
+     0.0,
+     0.0
+    ],
+    "feet_pt_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "still_canvas": "764x900"
+  },
+  "baby_trex": {
+   "strict": {
+    "width_pct": 22.27,
+    "height_pct": 4.92,
+    "width_pt_range": [
+     9.43,
+     30.42
+    ],
+    "height_pt_range": [
+     2.65,
+     8.55
+    ],
+    "feet_pt_range": [
+     1.33,
+     4.27
+    ]
+   },
+   "fit": {
+    "width_pct": 0.0,
+    "height_pct": 0.0,
+    "width_pt_range": [
+     0.0,
+     0.0
+    ],
+    "height_pt_range": [
+     0.0,
+     0.0
+    ],
+    "feet_pt_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "still_canvas": "610x884"
+  },
+  "baby_triceratops": {
+   "strict": {
+    "width_pct": 8.41,
+    "height_pct": 4.88,
+    "width_pt_range": [
+     3.57,
+     11.5
+    ],
+    "height_pt_range": [
+     2.63,
+     8.48
+    ],
+    "feet_pt_range": [
+     1.31,
+     4.24
+    ]
+   },
+   "fit": {
+    "width_pct": 0.0,
+    "height_pct": 0.0,
+    "width_pt_range": [
+     0.0,
+     0.0
+    ],
+    "height_pt_range": [
+     0.0,
+     0.0
+    ],
+    "feet_pt_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "still_canvas": "689x848"
+  }
+ },
+ "result": "pass",
+ "failed_checks": []
+}

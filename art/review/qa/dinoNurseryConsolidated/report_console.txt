@@ -1,0 +1,16 @@
+PASS  six complete groups (exactly <clip>_00..07 in strict and fit, plus a manifest each)
+PASS  every frame matches its SHA-256 manifest (96 frames)
+PASS  three accepted stills unchanged since 7aed325 and identical to the hashes recorded in their clip manifests
+PASS  checker 8a38a65 on the combined 48 strict frames: 48 pass, 0 fail, no baby clip missing  48 pass, 0 fail; still to deliver (not baby clips): 6
+PASS  fit sets are REJECTED by the unchanged checker under current rules (0 pass, 8 size fails each)
+PASS  happy_00 and eat_00 byte-identical per baby (strict), and both fit rest frames byte-identical to the still
+PASS  straight alpha: 0 % fringe in all 96 frames; colourless clear pixels in every generated frame (a fit frame 00 is the still itself and keeps the still's own value); soft edges no darker than the still (3-level tolerance)
+PASS  8 unique frames per clip and loop seam 07->00 inside each clip's normal step range (12 clip sets)
+PASS  scene-loader names: babies [longneck, trex, triceratops], play("<art>_happy") x2 + play("<art>_eat") x1, frames "%@_%02d", resize:false
+Car Wash layout: 14 window shapes; tools/pots/drive/Panda/back button/car overlap + safe-area checks; smallest tool hit radius 26.7 pt
+PASS  14 adaptive layouts x 3 babies x both sets: every frame on screen, in the safe area, overlap-free
+PASS  fit sets have zero scale jump against the still (all windows)
+   baby_longneck     still 764x900: strict jump 5.9% narrower (2.5-8.0 pt), 6.3% shorter (3.4-10.9 pt); fit 0.0 %
+   baby_trex         still 610x884: strict jump 22.3% narrower (9.4-30.4 pt), 4.9% shorter (2.6-8.6 pt); fit 0.0 %
+   baby_triceratops  still 689x848: strict jump 8.4% narrower (3.6-11.5 pt), 4.9% shorter (2.6-8.5 pt); fit 0.0 %
+RESULT: pass (11/11 checks pass)
