@@ -1,0 +1,71 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "clip": {
+  "name": "baby_longneck_happy",
+  "frames": 8,
+  "fps": 12,
+  "loop": false,
+  "played_by": "DinoNurseryScene: ArtLoader.play(\"baby_longneck_happy\") on hatch and after a bath; the still is restored afterwards"
+ },
+ "canvas": "764x900 RGBA, 4 px margin: the accepted still's own canvas (PROPOSAL; fails the CSV's 760x900/24 px rule by design)",
+ "files": [
+  {
+   "file": "baby_longneck_happy_00.png",
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit",
+   "note": "byte-identical to the accepted still"
+  },
+  {
+   "file": "baby_longneck_happy_01.png",
+   "sha256": "92e52fe1841c1dd3d62b464279196e4307d207286b79083ba877ce854761853e",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_happy_02.png",
+   "sha256": "e2c3ebca43456c983156282b8d565bb85b9a08cccd8c9fa397345914bc2093f4",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_happy_03.png",
+   "sha256": "5d5c82f37a6793e59bbf986bcf1447b87363d2957c2174c577167c0e91b41a91",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_happy_04.png",
+   "sha256": "ce4aa4b9ae3b85ab85606f60e23dea4719758c858d15d22fdb17004c087f14fe",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_happy_05.png",
+   "sha256": "ca48905833bea9d80927131b15a76731011b70ce2258022d6ca899a36fc514f9",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_happy_06.png",
+   "sha256": "9b181e8c913b495c7b854cf0464e6fc8d528415c967b2c10bd112b3245c9cbf6",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_happy_07.png",
+   "sha256": "ae8f6f571f589d3cda74e42c7205514ecf9ba10fb76e862c6175df85b2259fc1",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckHappy/make_happy.py: deterministic feet-anchored mesh warp (crouch, neck swing toward the body, head nod, settle), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "15f8d7b1404d98cc9748a511dff6326830150961a17085067cbc88d5293b4f09",
+   "mode": "fit"
+  }
+ ]
+}
