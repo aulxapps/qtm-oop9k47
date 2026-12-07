@@ -1,0 +1,72 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "clip": {
+  "name": "baby_triceratops_eat",
+  "frames": 8,
+  "fps": 12,
+  "loop": "complete (07 flows into 00); the scene plays it once and restores the still",
+  "played_by": "DinoNurseryScene.playgroundFed: ArtLoader.play(\"baby_triceratops_eat\") when the triceratops is fed"
+ },
+ "rest_pose": "frame 00 byte-identical to baby_triceratops_happy_00 at claude/dino-nursery-candidate-05@9eca9a9 (same canvas)",
+ "canvas": "689x848 RGBA, 4 px margin: the accepted still's own canvas (NO-JUMP PROPOSAL; fails the CSV's 760x900/24 px rule by design)",
+ "files": [
+  {
+   "file": "baby_triceratops_eat_00.png",
+   "sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit",
+   "note": "byte-identical to the accepted still"
+  },
+  {
+   "file": "baby_triceratops_eat_01.png",
+   "sha256": "768fdc9edb40be25fc5d0fcee6667fd4e4321613f958cf6fc637d01fa731ebdb",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_triceratops_eat_02.png",
+   "sha256": "2fa1976ecba6634799fb4c352cd7b2374010fc63664b4baacc0297d82d4404e3",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_triceratops_eat_03.png",
+   "sha256": "1ce64e5b0dc3edacb01373e1de9f7b407f0cd777978a6c63f5733abaf1aa728e",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_triceratops_eat_04.png",
+   "sha256": "0a5b930009edca5fd7c355f03d6f24d2e8f0dfd8076e7f68a76f957903376f62",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_triceratops_eat_05.png",
+   "sha256": "a2fba4c547990c10023775506478760d3f55262ea9e18d10648e3b8b34c433ab",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_triceratops_eat_06.png",
+   "sha256": "e4c64b9367d0d9c7551105db95bf41dea7ec06b32ccca5f370a49342c8eca4ef",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_triceratops_eat_07.png",
+   "sha256": "fe8dda59582f989ed6ebe3d4b289efc5310095134ff637b953868acd43f4dbe9",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeEat/make_trike_eat.py: deterministic feet-anchored mesh warp (food-directed head and frill dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "113174c058fd45c268e4b4e4470e7029052a6cfe930b06f29f1fb90f4a58d437",
+   "mode": "fit"
+  }
+ ]
+}
