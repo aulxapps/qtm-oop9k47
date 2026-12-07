@@ -1,0 +1,13 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac",
+ "files": [
+  {
+   "file": "carwash_arch.png",
+   "sha256": "4b80c1449c6f876a0bfd8b777b193e27e2fcfcdf135ab082265493adc08fa78c",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashArch/make_arch.py (shapes rasterised at 2x, enamel shading from distance fields, diffuse + specular light; numpy/scipy/Pillow, deterministic). No image generation service, photos or third-party art.",
+   "generator_sha256": "55519018e0b185c35cd4a4222713ab110fcc2a1d4af928faec2f6ce5b92aad66",
+   "layout": "bottom-centre: pillar feet on the bottom margin line, centred; transparent opening 73% of width between the pillars"
+  }
+ ]
+}
