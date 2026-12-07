@@ -48,10 +48,10 @@ final class CountingAdventureScene: PlaygroundScene {
         } else {
             backdrop("", top: UIColor(red: 0.84, green: 0.94, blue: 1, alpha: 1), bottom: UIColor(red: 0.90, green: 0.98, blue: 0.86, alpha: 1))
         }
-        L = CountingAdventure.layout(size, items: CountingAdventure.maxItems)
+        L = CountingAdventure.layout(size, items: CountingAdventure.maxItems, safeTop: SafeArea.top)
         buildBasket()
         buildButtons()
-        numberLabel = label("", size: min(96, size.height * 0.12), at: L.number, color: UIColor(red: 0.38, green: 0.28, blue: 0.76, alpha: 1))
+        numberLabel = label("", size: L.numberFont, at: L.number, color: UIColor(red: 0.38, green: 0.28, blue: 0.76, alpha: 1))
         startRound(announce: false)
     }
 
@@ -93,7 +93,7 @@ final class CountingAdventureScene: PlaygroundScene {
         items.values.forEach { $0.removeFromParent(); playground.remove($0) }
         items = [:]
         round = CountingAdventure.Round(target: CountingAdventure.target(round: roundIndex))
-        let here = CountingAdventure.layout(size, items: round.target)
+        let here = CountingAdventure.layout(size, items: round.target, safeTop: SafeArea.top)
         for k in 0..<round.target {
             let o = PlayObject(word: thing.word, texture: FXTexture.cartoon(thing.cartoon), behaviour: .toy, size: here.itemSide, tags: ["countable"])
             o.name = "count-\(k)"

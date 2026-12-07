@@ -48,6 +48,33 @@ final class CountingAdventureTests: XCTestCase {
             }
         }
     }
+    /// Safe-area prototype: the number (label or 1.4 x tile, popped 1.25 x) stays below the status bar / Dynamic Island
+    /// and above the waiting objects, clear of the 72 pt back button, in phone, tablet, Split View and (estimated) Duo
+    /// windows. Twin of the SAFE table in scripts/check_counting.py.
+    func testNumberClearsTheSafeTopTheBackButtonAndTheObjects() {
+        let windows: [(CGFloat, CGFloat, CGFloat)] = [(320, 568, 20), (375, 667, 20), (393, 852, 59), (440, 956, 62), (852, 393, 0), (667, 375, 0),
+                                                      (744, 1133, 24), (1032, 1376, 24), (1376, 1032, 24), (320, 1032, 24), (507, 1032, 24),
+                                                      (340, 740, 44), (820, 900, 32), (900, 820, 24), (480, 300, 0)]
+        for (w, h, safe) in windows {
+            for n in 1...10 {
+                let L = CountingAdventure.layout(CGSize(width: w, height: h), items: n, safeTop: safe)
+                let fs = L.numberFont
+                let halfH = fs * CountingAdventure.numberVisible * CountingAdventure.numberPop / 2, halfW = fs * 1.25 * CountingAdventure.numberPop / 2
+                XCTAssertLessThanOrEqual(L.number.y + halfH, h / 2 - safe + 0.01, "\(w)x\(h) safe \(safe): number under the status bar")
+                XCTAssertGreaterThanOrEqual(fs, CountingAdventure.minNumberFont, "\(w)x\(h): number too small")
+                XCTAssertLessThanOrEqual(halfW, w / 2 - 8, "\(w)x\(h): number wider than the window")
+                let objectsTop = L.spots.map { $0.y + L.itemSide / 2 }.max() ?? -h
+                XCTAssertLessThanOrEqual(objectsTop, L.number.y - halfH - 4, "\(w)x\(h) n=\(n): objects reach the number")
+                XCTAssertGreaterThanOrEqual(L.itemSide, 44, "\(w)x\(h) n=\(n): objects too small to touch")
+                let backRight = -w / 2 + 14 + 72, backBottom = h / 2 - safe - 10 - 72
+                XCTAssertTrue(L.number.x - halfW >= backRight + 4 || L.number.y + halfH <= backBottom, "\(w)x\(h): number under the back button")
+            }
+        }
+        // no safe inset given: the layout still works (defaults to the window top)
+        let plain = CountingAdventure.layout(CGSize(width: 393, height: 852), items: 10)
+        XCTAssertLessThanOrEqual(plain.number.y + plain.numberFont * CountingAdventure.numberPop / 2, 852 / 2)
+    }
+
     func testReversibleAndClassicKept() {
         XCTAssertTrue(CountingAdventure.replacesClassic)
         XCTAssertEqual(GameCatalog.entry(id: "counting")?.world, .learn)

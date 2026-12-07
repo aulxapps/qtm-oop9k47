@@ -58,12 +58,23 @@ enum CountingAdventure {
         let slotSide: CGFloat
         let resetButton: CGPoint, repeatButton: CGPoint, buttonSide: CGFloat
         let number: CGPoint
+        /// Font size of the big number label; the optional count_number tile is drawn at 1.4 x this (unchanged rule).
+        let numberFont: CGFloat
         let narrow: Bool
     }
 
     static let buttonSide: CGFloat = 64
+    /// The visible numeral (fallback label or tile) is at most 1 x the font size tall; the "pop" briefly scales it
+    /// to 1.25 x (skipped under Reduce Motion). The layout always keeps room for the popped size.
+    static let numberVisible: CGFloat = 1.0, numberPop: CGFloat = 1.25
+    /// Gaps: below the window's safe top, and between the number and the objects' area.
+    static let numberTopGap: CGFloat = 6, numberItemsGap: CGFloat = 8
+    /// Smallest number font, and the least height the waiting objects keep (two rows of fingertip-sized objects).
+    static let minNumberFont: CGFloat = 32, minItemsHeight: CGFloat = 120
 
-    static func layout(_ s: CGSize, items n: Int) -> Layout {
+    /// `safeTop`: the window's top safe-area inset (status bar, Dynamic Island, iPhone Duo hinge/camera). The game host
+    /// draws the scene under it, so the number is placed below it and the objects' area ends below the number.
+    static func layout(_ s: CGSize, items n: Int, safeTop: CGFloat = 0) -> Layout {
         let W = s.width, H = s.height
         let top = H / 2 - 90, floor = -H / 2 + 20
         let btn = buttonSide
@@ -77,7 +88,15 @@ enum CountingAdventure {
         let reset = CGPoint(x: narrow ? -W / 2 + 24 + btn / 2 : basket.minX - 20 - btn / 2, y: buttonsY)
         let again = CGPoint(x: narrow ? W / 2 - 24 - btn / 2 : basket.maxX + 20 + btn / 2, y: buttonsY)
         // objects wait in the region above the basket (and above the buttons in narrow windows)
-        let minY = basket.maxY + 16 + (narrow ? btn + 8 : 0), maxY = top - 8
+        let minY = basket.maxY + 16 + (narrow ? btn + 8 : 0)
+        // the big number sits just below the safe top; it shrinks (never below minNumberFont) only when the objects
+        // would otherwise get less than minItemsHeight
+        let bandTop = H / 2 - max(0, safeTop) - numberTopGap
+        let popHalf = numberVisible * numberPop / 2
+        let room = (bandTop - numberItemsGap - minY - minItemsHeight) / (2 * popHalf)
+        let numberFont = max(minNumberFont, min(96, H * 0.12, W * 0.22, room))   // W cap: clear of the 72 pt back button in narrow windows
+        let number = CGPoint(x: 0, y: bandTop - numberFont * popHalf)
+        let maxY = min(top - 8, number.y - numberFont * popHalf - numberItemsGap)
         let minX = -W / 2 + 24, maxX = W / 2 - 24
         let rw = max(1, maxX - minX), rh = max(1, maxY - minY)
         let count = max(1, min(maxItems, n))
@@ -97,6 +116,6 @@ enum CountingAdventure {
         let sw = bw / 5, sh = bh / 2
         let slots = (0..<maxItems).map { k in CGPoint(x: basket.minX + sw * (CGFloat(k % 5) + 0.5), y: basket.maxY - sh * (CGFloat(k / 5) + 0.5)) }
         return Layout(basket: basket, spots: spots, itemSide: side, slots: slots, slotSide: min(sw, sh) * 0.85,
-                      resetButton: reset, repeatButton: again, buttonSide: btn, number: CGPoint(x: 0, y: H / 2 - 52), narrow: narrow)
+                      resetButton: reset, repeatButton: again, buttonSide: btn, number: number, numberFont: numberFont, narrow: narrow)
     }
 }
