@@ -1,0 +1,58 @@
+Pinned refs (full SHA):
+  premium/wonderverse                      49326ac4a5487c8433b36b064008bad874e7e2ce
+  claude/flagship-checker-clip-groups      8a38a65cb542d9010216f4f0619c57b61772ff6e
+  chatgpt/dino-eggs-tier1                  a225b62f77f2e0c8bbcdab35161027c326a94cea
+  chatgpt/dino-nest-tier1                  f576884281f4aaa5954cd946f8731ef0b39d3df6
+  chatgpt/dino-tub-tier1                   3a0bd8259206d0dd4d066a78c53be0eabac1b0c9
+  claude/dino-egg-wobble-candidate         edb03a18a41e10d7e5bc6450d608b24f9d2e913a
+  claude/dino-nursery-candidate-01         dc287650ab5d014e9830c7788d1ac81285b3c5e2
+  claude/dino-nursery-candidate-02         065f90145f56dae0bac7ff77bf98de208e555a05
+  claude/dino-nursery-candidate-03         c4c7d58a71c4cde4ad02adec782ce5bac45e5675
+  claude/dino-nursery-candidate-04         046ed101d116dea8ba3197258f519e120fa79d20
+  claude/dino-nursery-candidate-05         9eca9a954fbdeb942108973ebe6e947888961598
+  claude/dino-nursery-candidate-06         e0efe07b7aecac6e1936d37d7fb560d1596fb7be
+  claude/dino-nursery-consolidated-qa      686dbdc7df63390106e68f1bdec113c5d2086d6b
+
+checker 8a38a65 sha256 449136a573371d2090b50aa8216837d9b0247799c56ca223b52c126fdee7b7ed; its CSV identical to base: True; dinoNursery expects 59 files
+
+Bundled Dino Nursery stills (base 49326ac, listed in AssetManifest.swift):
+  cover_dinoNursery      PoopMachine/Art/Covers/cover_dinoNursery.jpg 1024x1024 sha 04432b7d8ad3396f added ce04651 in approved_baseline.json: False
+  dinonursery_bg         PoopMachine/Art/Scenes/dinonursery_bg.jpg 1024x1536 sha e3778bef769e81b6 added ce04651 in approved_baseline.json: False
+  obj_egg                PoopMachine/Art/Objects/obj_egg.png 639x810 sha c25ed583c005ddb2 added ce04651 in approved_baseline.json: False
+  obj_egg_cracked        PoopMachine/Art/Objects/obj_egg_cracked.png 639x854 sha 1be3b53afc04f2a3 added ce04651 in approved_baseline.json: False
+  obj_baby_longneck      PoopMachine/Art/Objects/obj_baby_longneck.png 764x900 sha e329aa02d3518b76 added 7aed325 in approved_baseline.json: False
+  obj_baby_trex          PoopMachine/Art/Objects/obj_baby_trex.png 610x884 sha 1708db0b8b6b0701 added 7aed325 in approved_baseline.json: False
+  obj_baby_triceratops   PoopMachine/Art/Objects/obj_baby_triceratops.png 689x848 sha 2f6283d2c4e1260e added 7aed325 in approved_baseline.json: False
+  obj_leaves             PoopMachine/Art/Objects/obj_leaves.png 753x566 sha d97afd9101f447a5 added c36df5f in approved_baseline.json: False
+  obj_melon              PoopMachine/Art/Objects/obj_melon.png 900x455 sha 079751966d565fe5 added ce04651 in approved_baseline.json: False
+  obj_bubble_tub         PoopMachine/Art/Objects/obj_bubble_tub.png 900x758 sha 942067c2ee378a82 added ce04651 in approved_baseline.json: False
+
+Candidate groups, unchanged checker 8a38a65 (each group in its own temp folder with its committed manifest):
+  eggs (a225b62):   3/3 pass, fails []
+  nest (f576884):   1/1 pass, fails []
+  tub  (3a0bd82):   1/1 pass, fails []
+  egg wobble spotty  (edb03a1): 6/6 pass, 0 fail
+  egg wobble stripy  (edb03a1): 6/6 pass, 0 fail
+  egg wobble dotty   (edb03a1): 6/6 pass, 0 fail
+  baby_longneck_happy     strict: 8/8 pass, 0 fail
+  baby_longneck_eat       strict: 8/8 pass, 0 fail
+  baby_trex_happy         strict: 8/8 pass, 0 fail
+  baby_trex_eat           strict: 8/8 pass, 0 fail
+  baby_triceratops_happy  strict: 8/8 pass, 0 fail
+  baby_triceratops_eat    strict: 8/8 pass, 0 fail
+  baby_longneck_happy     fit   : 0/8 pass, 8 fail
+  baby_longneck_eat       fit   : 0/8 pass, 8 fail
+  baby_trex_happy         fit   : 0/8 pass, 8 fail
+  baby_trex_eat           fit   : 0/8 pass, 8 fail
+  baby_triceratops_happy  fit   : 0/8 pass, 8 fail
+  baby_triceratops_eat    fit   : 0/8 pass, 8 fail
+
+Completeness vs the CSV (59 expected dinoNursery files): 59 supplied by a candidate, 0 not supplied []; names supplied by more than one group (collisions): ['dino_egg_wobble_00', 'dino_egg_wobble_01', 'dino_egg_wobble_02', 'dino_egg_wobble_03', 'dino_egg_wobble_04', 'dino_egg_wobble_05']
+Manifests: 119 candidate files, every SHA-256 matches its committed manifest: True []
+
+Placement (14 windows; nest/tub textures aspect-fitted into the shapes the scene draws today):
+  nest/tub/eggs inside the safe area: 14/14; tub clear of back/food/ball: 14/14; nest clear of back: 14/14; eggs clear of back: 14/14; eggs sit on the nest: 14/14
+  drawing the textures at the shapes' own sizes would change their aspect ratio by: nest 0.72-5.07x, tub 0.42-2.92x (so integration must aspect-fit, not fill)
+  aspect-fitted nest narrower than the row of three eggs in 9/14 windows: ['iPhone 17 Pro landscape', 'iPhone SE portrait', 'iPhone SE landscape', 'iPad 13" portrait', 'iPad 13" landscape', 'iPad Split View 1/2 landscape', 'Stage Manager short window', 'iPhone Duo inner (asymmetric insets)', 'iPhone Duo Split View half']
+
+Decision matrix: 7 items written to decisions.json

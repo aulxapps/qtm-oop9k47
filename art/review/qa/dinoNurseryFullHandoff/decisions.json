@@ -1,0 +1,98 @@
+{
+ "refs": {
+  "premium/wonderverse": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+  "claude/flagship-checker-clip-groups": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "chatgpt/dino-eggs-tier1": "a225b62f77f2e0c8bbcdab35161027c326a94cea",
+  "chatgpt/dino-nest-tier1": "f576884281f4aaa5954cd946f8731ef0b39d3df6",
+  "chatgpt/dino-tub-tier1": "3a0bd8259206d0dd4d066a78c53be0eabac1b0c9",
+  "claude/dino-egg-wobble-candidate": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+  "claude/dino-nursery-candidate-01": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+  "claude/dino-nursery-candidate-02": "065f90145f56dae0bac7ff77bf98de208e555a05",
+  "claude/dino-nursery-candidate-03": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+  "claude/dino-nursery-candidate-04": "046ed101d116dea8ba3197258f519e120fa79d20",
+  "claude/dino-nursery-candidate-05": "9eca9a954fbdeb942108973ebe6e947888961598",
+  "claude/dino-nursery-candidate-06": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+  "claude/dino-nursery-consolidated-qa": "686dbdc7df63390106e68f1bdec113c5d2086d6b"
+ },
+ "decisions": [
+  {
+   "id": "D1",
+   "topic": "Baby clip canvas: strict vs fit",
+   "facts": "strict sets (CSV 760x900/24 px) pass 48/48 but jump at clip start: {'baby_longneck': {'strict_width_pct': 5.86, 'strict_height_pct': 6.28, 'strict_width_pt_max': 8.02, 'fit_pct': 0.0}, 'baby_trex': {'strict_width_pct': 22.27, 'strict_height_pct': 4.92, 'strict_width_pt_max': 30.42, 'fit_pct': 0.0}, 'baby_triceratops': {'strict_width_pct': 8.41, 'strict_height_pct': 4.88, 'strict_width_pt_max': 11.5, 'fit_pct': 0.0}}; fit sets (each still's own canvas) have 0 % jump but fail the current rule (0/8 each).",
+   "options": [
+    "A (recommended in 686dbdc): owner-approved scoped rule \"clips of existing stills use the still's own canvas and margin\" + CSV row edit + checker change with tests; fit sets then pass as delivered",
+    "B: change scene code to resize the sprite during clips (app-code change, native tests)",
+    "C: re-canvas approved stills (owner declined)",
+    "D: ship strict (owner: unacceptable, up to 30 pt jump)"
+   ],
+   "decision_needed_from": "owner",
+   "blocking": "bundling of any baby clip"
+  },
+  {
+   "id": "D2",
+   "topic": "Egg wobble per-egg filename collision",
+   "facts": "CSV row: \"dino_egg_wobble_00..05 (6 f per egg)\" = one shared name for three eggs; the checker validates one egg per folder (edb03a1: 6/6 per subfolder); proposed per-egg names fail closed as not in the CSV.",
+   "options": [
+    "A (proposed): dino_egg_<style>_wobble_00..05 (= <egg texture>_wobble, the scene's <texture>_<clip> pattern) + CSV row edit + checker expansion + loader call",
+    "B: one shared wobble clip for all eggs (loses each egg's pattern; not recommended)",
+    "C: no wobble clips; keep the coded rotation"
+   ],
+   "decision_needed_from": "owner",
+   "blocking": "any egg wobble bundling"
+  },
+  {
+   "id": "D3",
+   "topic": "Egg tap: current coded rotation vs proposed clip playback",
+   "facts": "Today an egg tap runs SKAction rotate +0.25/-0.25/0 rad (Playground.swift:298); no ArtLoader.play for eggs. Clips would need e.g. ArtLoader.play(\"\\(eggTexture)_wobble\") with the rotation kept as fallback when no frames exist (same pattern as the baby _eat fallback).",
+   "options": [
+    "A: keep rotation only (no change; wobble frames unused)",
+    "B: play the egg clip, fall back to rotation when absent (code change + native test)",
+    "C: play clip and rotation together (check the combined motion stays gentle)"
+   ],
+   "decision_needed_from": "owner, then code review",
+   "blocking": "egg wobble having any effect"
+  },
+  {
+   "id": "D4",
+   "topic": "Nest and tub textures are not loaded",
+   "facts": "The scene draws the nest as an SKShapeNode ellipse W*0.6 x H*0.1 and the tub as a rounded rect W*0.36 x H*0.13 (also the bath drop target); no code loads dino_nest (1536x512) or dino_tub (1024x768). Drawn at the shapes' sizes the textures' aspect ratio would change by 0.72-5.07x (nest) and 0.42-2.92x (tub) across windows (1 = undistorted); aspect-fitted (limited by the drawn shape's height) they stay inside the safe area and clear of controls in all 14 windows, but the fitted nest is narrower than the row of three eggs in 9/14 windows (iPhone 17 Pro landscape, iPhone SE portrait, iPhone SE landscape, iPad 13\" portrait, iPad 13\" landscape, iPad Split View 1/2 landscape, Stage Manager short window, iPhone Duo inner (asymmetric insets), iPhone Duo Split View half), so the nest's drawn size needs a sizing decision at integration.",
+   "options": [
+    "A: load each texture when bundled, aspect-fit and bottom-anchor it in the existing shape's rect, keep the shape as fallback; keep the bath PlayTarget rect unchanged",
+    "B: keep the drawn shapes"
+   ],
+   "decision_needed_from": "owner, then code review",
+   "blocking": "nest/tub art appearing in the game"
+  },
+  {
+   "id": "D5",
+   "topic": "Repaired egg stills (ChatGPT) approval",
+   "facts": "a225b62: 3/3 pass the checker; slightly translucent (interior alpha 250-254, no pixel at 255); stripy is a smaller egg (68 px side margins vs 24 px). The scene loads them by name once bundled.",
+   "options": [
+    "approve as is",
+    "ask ChatGPT for fully opaque interiors / a matched stripy size first"
+   ],
+   "decision_needed_from": "owner",
+   "blocking": "bundling eggs (and the wobble derived from them)"
+  },
+  {
+   "id": "D6",
+   "topic": "Asset gates for any bundling",
+   "facts": "AssetManifest.swift dinoNursery lists only the 10 bundled names (no dino_* or clips); art/approved_baseline.json contains none of the Dino Nursery files.",
+   "options": [
+    "on approval: copy approved files to their target paths, add names to AssetManifest, extend the art baseline, run art gates (check_art_isolation, check_flagship_candidates)"
+   ],
+   "decision_needed_from": "owner",
+   "blocking": "release"
+  },
+  {
+   "id": "D7",
+   "topic": "Native verification and release gates",
+   "facts": "All evidence here is offline (git objects, images, static code reading, layout model). No native build, simulator, XCTest or device run was done for any Dino asset. Hosted builds are paused (Codemagic free minutes exhausted; owner keeps A$0).",
+   "options": [
+    "after approval + integration on a branch: native build, scene UI test of hatch/feed/bath/egg tap, visual check on iPhone/iPad/Split View/Duo, then internal TestFlight only with owner approval"
+   ],
+   "decision_needed_from": "owner (spend/approval)",
+   "blocking": "any user-facing release"
+  }
+ ]
+}

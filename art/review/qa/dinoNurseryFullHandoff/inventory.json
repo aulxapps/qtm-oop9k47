@@ -1,0 +1,3335 @@
+{
+ "scope": "offline static/image evidence only; no build, simulator, XCTest, device or native test; nothing integrated",
+ "refs": {
+  "premium/wonderverse": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+  "claude/flagship-checker-clip-groups": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "chatgpt/dino-eggs-tier1": "a225b62f77f2e0c8bbcdab35161027c326a94cea",
+  "chatgpt/dino-nest-tier1": "f576884281f4aaa5954cd946f8731ef0b39d3df6",
+  "chatgpt/dino-tub-tier1": "3a0bd8259206d0dd4d066a78c53be0eabac1b0c9",
+  "claude/dino-egg-wobble-candidate": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+  "claude/dino-nursery-candidate-01": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+  "claude/dino-nursery-candidate-02": "065f90145f56dae0bac7ff77bf98de208e555a05",
+  "claude/dino-nursery-candidate-03": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+  "claude/dino-nursery-candidate-04": "046ed101d116dea8ba3197258f519e120fa79d20",
+  "claude/dino-nursery-candidate-05": "9eca9a954fbdeb942108973ebe6e947888961598",
+  "claude/dino-nursery-candidate-06": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+  "claude/dino-nursery-consolidated-qa": "686dbdc7df63390106e68f1bdec113c5d2086d6b"
+ },
+ "checker": {
+  "commit": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "csv_identical_to_base": true
+ },
+ "bundled_stills": [
+  {
+   "name": "cover_dinoNursery",
+   "path": "PoopMachine/Art/Covers/cover_dinoNursery.jpg",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "04432b7d8ad3396fe2b48e7017f22bbfdbb0d7820917e1311f9ddf9462caef9a",
+   "size": "1024x1024",
+   "mode": "RGB",
+   "margins_ltrb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_added_in": "ce04651"
+  },
+  {
+   "name": "dinonursery_bg",
+   "path": "PoopMachine/Art/Scenes/dinonursery_bg.jpg",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "e3778bef769e81b69f8dcc6f693c2ddf01c4b36b596667f256d4687e557344a5",
+   "size": "1024x1536",
+   "mode": "RGB",
+   "margins_ltrb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_added_in": "ce04651"
+  },
+  {
+   "name": "obj_egg",
+   "path": "PoopMachine/Art/Objects/obj_egg.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "c25ed583c005ddb2377ad1c6599ceee88a7a0beb6e06aecbc2b175723af4da47",
+   "size": "639x810",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "ce04651"
+  },
+  {
+   "name": "obj_egg_cracked",
+   "path": "PoopMachine/Art/Objects/obj_egg_cracked.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "1be3b53afc04f2a3aa173960ba9bbd500abf9d1f74ba3cc2d0453c0fe3deadb4",
+   "size": "639x854",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "ce04651"
+  },
+  {
+   "name": "obj_baby_longneck",
+   "path": "PoopMachine/Art/Objects/obj_baby_longneck.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "7aed325"
+  },
+  {
+   "name": "obj_baby_trex",
+   "path": "PoopMachine/Art/Objects/obj_baby_trex.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "7aed325"
+  },
+  {
+   "name": "obj_baby_triceratops",
+   "path": "PoopMachine/Art/Objects/obj_baby_triceratops.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "7aed325"
+  },
+  {
+   "name": "obj_leaves",
+   "path": "PoopMachine/Art/Objects/obj_leaves.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "d97afd9101f447a5693139b8d8a73bdda7d53896225e2f84383372a868b390a2",
+   "size": "753x566",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "c36df5f"
+  },
+  {
+   "name": "obj_melon",
+   "path": "PoopMachine/Art/Objects/obj_melon.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "079751966d565fe5b609b27aec1b5dec20011ab6f862665f20d4eb0f798909f6",
+   "size": "900x455",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "ce04651"
+  },
+  {
+   "name": "obj_bubble_tub",
+   "path": "PoopMachine/Art/Objects/obj_bubble_tub.png",
+   "in_AssetManifest_dinoNursery": true,
+   "in_art_approved_baseline": false,
+   "sha256": "942067c2ee378a82c47b78b35e1a828ee337303403cbe667d0ce6d61155e623a",
+   "size": "900x758",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "first_added_in": "ce04651"
+  }
+ ],
+ "candidate_files": [
+  {
+   "group": "eggs (repaired)",
+   "ref": "chatgpt/dino-eggs-tier1",
+   "commit": "a225b62f77f2e0c8bbcdab35161027c326a94cea",
+   "source_path": "art/review/flagships/dinoNursery/dino_egg_spotty.png",
+   "file": "dino_egg_spotty.png",
+   "sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    24,
+    29,
+    24,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_spotty.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:311)"
+  },
+  {
+   "group": "eggs (repaired)",
+   "ref": "chatgpt/dino-eggs-tier1",
+   "commit": "a225b62f77f2e0c8bbcdab35161027c326a94cea",
+   "source_path": "art/review/flagships/dinoNursery/dino_egg_stripy.png",
+   "file": "dino_egg_stripy.png",
+   "sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    68,
+    147,
+    68,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_stripy.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:311)"
+  },
+  {
+   "group": "eggs (repaired)",
+   "ref": "chatgpt/dino-eggs-tier1",
+   "commit": "a225b62f77f2e0c8bbcdab35161027c326a94cea",
+   "source_path": "art/review/flagships/dinoNursery/dino_egg_dotty.png",
+   "file": "dino_egg_dotty.png",
+   "sha256": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    24,
+    45,
+    24,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_dotty.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:311)"
+  },
+  {
+   "group": "nest",
+   "ref": "chatgpt/dino-nest-tier1",
+   "commit": "f576884281f4aaa5954cd946f8731ef0b39d3df6",
+   "source_path": "art/review/flagships/dinoNursery/dino_nest.png",
+   "file": "dino_nest.png",
+   "sha256": "d42a234f1f59610b5238400f55cd9a71a9818c1eef76bfaf7954d9291e34985e",
+   "manifest_sha256_match": true,
+   "size": "1536x512",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    171,
+    24,
+    171,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Sprites/dino_nest.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: the scene draws an SKShapeNode ellipse (FunGames.swift:287)"
+  },
+  {
+   "group": "tub",
+   "ref": "chatgpt/dino-tub-tier1",
+   "commit": "3a0bd8259206d0dd4d066a78c53be0eabac1b0c9",
+   "source_path": "art/review/flagships/dinoNursery/dino_tub.png",
+   "file": "dino_tub.png",
+   "sha256": "65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561",
+   "manifest_sha256_match": true,
+   "size": "1024x768",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    27,
+    268,
+    27,
+    29
+   ],
+   "proposed_target_path": "PoopMachine/Art/Sprites/dino_tub.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: the scene draws an SKShapeNode rounded rect (FunGames.swift:290)"
+  },
+  {
+   "group": "egg wobble (spotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/spotty/dino_egg_wobble_00.png",
+   "file": "dino_egg_wobble_00.png",
+   "sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    24,
+    29,
+    24,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_00.png  (COLLIDES across eggs; proposed: dino_egg_spotty_wobble_00.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (spotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/spotty/dino_egg_wobble_01.png",
+   "file": "dino_egg_wobble_01.png",
+   "sha256": "fb48cb6e529751132b190cf0d19d651b21277cc944f03e371ada87c018134080",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    70,
+    25,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_01.png  (COLLIDES across eggs; proposed: dino_egg_spotty_wobble_01.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (spotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/spotty/dino_egg_wobble_02.png",
+   "file": "dino_egg_wobble_02.png",
+   "sha256": "0d051e4518b1ea22bd88113cdd432889fe74c1f7c301682ead1bdc4a395842d1",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    43,
+    25,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_02.png  (COLLIDES across eggs; proposed: dino_egg_spotty_wobble_02.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (spotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/spotty/dino_egg_wobble_03.png",
+   "file": "dino_egg_wobble_03.png",
+   "sha256": "dd9c754fba29a23956368c3cf78b03379001d6a7b958e29c66ea715790319195",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    32,
+    25,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_03.png  (COLLIDES across eggs; proposed: dino_egg_spotty_wobble_03.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (spotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/spotty/dino_egg_wobble_04.png",
+   "file": "dino_egg_wobble_04.png",
+   "sha256": "fe8a7949195c7ca26261224ec195ba386fa5d826726cff107fa064d3c74e4adc",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    39,
+    25,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_04.png  (COLLIDES across eggs; proposed: dino_egg_spotty_wobble_04.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (spotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/spotty/dino_egg_wobble_05.png",
+   "file": "dino_egg_wobble_05.png",
+   "sha256": "0cea4792fb0a2817f01640db2180d6facc258ab9e8d1b3636302d957c68d4214",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    35,
+    25,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_05.png  (COLLIDES across eggs; proposed: dino_egg_spotty_wobble_05.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (stripy)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/stripy/dino_egg_wobble_00.png",
+   "file": "dino_egg_wobble_00.png",
+   "sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    68,
+    147,
+    68,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_00.png  (COLLIDES across eggs; proposed: dino_egg_stripy_wobble_00.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (stripy)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/stripy/dino_egg_wobble_01.png",
+   "file": "dino_egg_wobble_01.png",
+   "sha256": "4b1cb881c1293d6652f9d90fac8701e58cf41155e5b28d9f9fcd5f0d2b15287b",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    70,
+    183,
+    69,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_01.png  (COLLIDES across eggs; proposed: dino_egg_stripy_wobble_01.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (stripy)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/stripy/dino_egg_wobble_02.png",
+   "file": "dino_egg_wobble_02.png",
+   "sha256": "4563c152264dc49949c431872c9b299ec0f87a1c0edfd1d5f1ca03ab00c6d23c",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    70,
+    160,
+    69,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_02.png  (COLLIDES across eggs; proposed: dino_egg_stripy_wobble_02.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (stripy)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/stripy/dino_egg_wobble_03.png",
+   "file": "dino_egg_wobble_03.png",
+   "sha256": "4152b8c3be9f315505e428c91934758a0051f16624e2eb0ca6f740ff73d880d4",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    70,
+    150,
+    69,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_03.png  (COLLIDES across eggs; proposed: dino_egg_stripy_wobble_03.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (stripy)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/stripy/dino_egg_wobble_04.png",
+   "file": "dino_egg_wobble_04.png",
+   "sha256": "1563d3770434067227384aeea077981708dfd2cab7183873a71e23a70d4af600",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    70,
+    157,
+    69,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_04.png  (COLLIDES across eggs; proposed: dino_egg_stripy_wobble_04.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (stripy)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/stripy/dino_egg_wobble_05.png",
+   "file": "dino_egg_wobble_05.png",
+   "sha256": "5179c35ff731256d8505f3db865b56750658fb635d38f29d1577db25fad23e93",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    70,
+    154,
+    69,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_05.png  (COLLIDES across eggs; proposed: dino_egg_stripy_wobble_05.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (dotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/dotty/dino_egg_wobble_00.png",
+   "file": "dino_egg_wobble_00.png",
+   "sha256": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    24,
+    45,
+    24,
+    24
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_00.png  (COLLIDES across eggs; proposed: dino_egg_dotty_wobble_00.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (dotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/dotty/dino_egg_wobble_01.png",
+   "file": "dino_egg_wobble_01.png",
+   "sha256": "db01520dccf9d77ed04a4e2442201e81db436fd2de0d96f374cda3d4f291e2f4",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    25,
+    85,
+    26,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_01.png  (COLLIDES across eggs; proposed: dino_egg_dotty_wobble_01.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (dotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/dotty/dino_egg_wobble_02.png",
+   "file": "dino_egg_wobble_02.png",
+   "sha256": "aacc52b6fdd256c091d2594fce2de61f9763078ce5226a377ddcf3040957fb2b",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    25,
+    59,
+    26,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_02.png  (COLLIDES across eggs; proposed: dino_egg_dotty_wobble_02.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (dotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/dotty/dino_egg_wobble_03.png",
+   "file": "dino_egg_wobble_03.png",
+   "sha256": "3d0ba6226555ae794c9e8c091e45321172b94703bdb946ada9c9341211a0a636",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    25,
+    48,
+    26,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_03.png  (COLLIDES across eggs; proposed: dino_egg_dotty_wobble_03.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (dotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/dotty/dino_egg_wobble_04.png",
+   "file": "dino_egg_wobble_04.png",
+   "sha256": "e538fd6a7b88e58ce66b19a52c6295c5f1aaafad3d7d251f524d228d48d4cf7a",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    25,
+    55,
+    26,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_04.png  (COLLIDES across eggs; proposed: dino_egg_dotty_wobble_04.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "egg wobble (dotty)",
+   "ref": "claude/dino-egg-wobble-candidate",
+   "commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+   "source_path": "art/review/proposals/dino_egg_wobble/dotty/dino_egg_wobble_05.png",
+   "file": "dino_egg_wobble_05.png",
+   "sha256": "e2c5e3b3592b49d683ed04e0186d95d289266548d06993d69625ebd096273639",
+   "manifest_sha256_match": true,
+   "size": "640x820",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    25,
+    51,
+    26,
+    25
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/dino_egg_wobble_05.png  (COLLIDES across eggs; proposed: dino_egg_dotty_wobble_05.png)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "no: egg taps run a coded rotation (Playground.swift:298)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_00.png",
+   "file": "baby_longneck_happy_00.png",
+   "sha256": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    38,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_00.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_01.png",
+   "file": "baby_longneck_happy_01.png",
+   "sha256": "433d3cbf62d8aef3644e8f2cba74b16cccfc299e7bb72637238a3937c8aa0ee6",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    105,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_01.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_02.png",
+   "file": "baby_longneck_happy_02.png",
+   "sha256": "2e033b632b8a0b2ea4d45b063623e819d8fbb1304ce0b05d28d9fbc0d3fe6a5e",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    30,
+    69,
+    29,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_02.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_03.png",
+   "file": "baby_longneck_happy_03.png",
+   "sha256": "f8285c52ff75b4a878fb2378c286b72e3201c2c445d7703208c6c9970f122940",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    48,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_03.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_04.png",
+   "file": "baby_longneck_happy_04.png",
+   "sha256": "e9fac4043cdeae194b5bcaff6c59c74ab6fb48bc21758de8b5fb6ccc4d001cea",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    68,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_04.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_05.png",
+   "file": "baby_longneck_happy_05.png",
+   "sha256": "531f459c228439d448b45aa8155ef1685001ff4fb61331524124af4865ab205c",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    53,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_05.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_06.png",
+   "file": "baby_longneck_happy_06.png",
+   "sha256": "abdb8294e57343ea73e2a41e19e638283e8703aff27fd512102595e0e46888e6",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    67,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_06.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy strict",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_happy_07.png",
+   "file": "baby_longneck_happy_07.png",
+   "sha256": "54b65c9144264378b35f8354f755989316190a4684f78b25ec85f89ee9bc2147",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    42,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_07.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_00.png",
+   "file": "baby_longneck_happy_00.png",
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_00.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_01.png",
+   "file": "baby_longneck_happy_01.png",
+   "sha256": "92e52fe1841c1dd3d62b464279196e4307d207286b79083ba877ce854761853e",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    75,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_01.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_02.png",
+   "file": "baby_longneck_happy_02.png",
+   "sha256": "e2c3ebca43456c983156282b8d565bb85b9a08cccd8c9fa397345914bc2093f4",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    8,
+    37,
+    7,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_02.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_03.png",
+   "file": "baby_longneck_happy_03.png",
+   "sha256": "5d5c82f37a6793e59bbf986bcf1447b87363d2957c2174c577167c0e91b41a91",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    14,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_03.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_04.png",
+   "file": "baby_longneck_happy_04.png",
+   "sha256": "ce4aa4b9ae3b85ab85606f60e23dea4719758c858d15d22fdb17004c087f14fe",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    35,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_04.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_05.png",
+   "file": "baby_longneck_happy_05.png",
+   "sha256": "ca48905833bea9d80927131b15a76731011b70ce2258022d6ca899a36fc514f9",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    18,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_05.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_06.png",
+   "file": "baby_longneck_happy_06.png",
+   "sha256": "9b181e8c913b495c7b854cf0464e6fc8d528415c967b2c10bd112b3245c9cbf6",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    35,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_06.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-01",
+   "commit": "dc287650ab5d014e9830c7788d1ac81285b3c5e2",
+   "source_path": "art/review/proposals/baby_longneck_happy_fit/baby_longneck_happy_07.png",
+   "file": "baby_longneck_happy_07.png",
+   "sha256": "ae8f6f571f589d3cda74e42c7205514ecf9ba10fb76e862c6175df85b2259fc1",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    8,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_happy_07.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_00.png",
+   "file": "baby_longneck_eat_00.png",
+   "sha256": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    38,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_00.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_01.png",
+   "file": "baby_longneck_eat_01.png",
+   "sha256": "0999cef62647f071517e158594119c4746c5380974716b98960ea244317d52ff",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    74,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_01.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_02.png",
+   "file": "baby_longneck_eat_02.png",
+   "sha256": "0da6486d444aa5a30f936de1bba4e8cf333b72b979d8ca552ccd9ba31851ca17",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    105,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_02.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_03.png",
+   "file": "baby_longneck_eat_03.png",
+   "sha256": "ff12fac10d2761922f2b0d4efc0e790203c43a19e768cc3097f73798778cb107",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    119,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_03.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_04.png",
+   "file": "baby_longneck_eat_04.png",
+   "sha256": "6204d3184542058794331bed4336b801a56b5f20de82e7ee4f7a54866e8eeeac",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    108,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_04.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_05.png",
+   "file": "baby_longneck_eat_05.png",
+   "sha256": "87fe621c804e8f202a14b38b2925fde79911745a6726f8820e56a98df6459135",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    116,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_05.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_06.png",
+   "file": "baby_longneck_eat_06.png",
+   "sha256": "34466c5ca4fe720d8006b82f205f8eaf5b7ff6d6ccdb723e7d18c02245b01d0d",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    90,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_06.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat strict",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/flagships/dinoNursery/baby_longneck_eat_07.png",
+   "file": "baby_longneck_eat_07.png",
+   "sha256": "b7b8e8dc2f8123f8ac086df94109e96c82e38c86e622f6ea071449579b6d5d16",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    26,
+    58,
+    26,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_07.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_00.png",
+   "file": "baby_longneck_eat_00.png",
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_00.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_01.png",
+   "file": "baby_longneck_eat_01.png",
+   "sha256": "16f53ebbed8846a0ebbadeea2eef1d8ca5c18bf33314879babb8f62975d9691e",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    40,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_01.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_02.png",
+   "file": "baby_longneck_eat_02.png",
+   "sha256": "bac33da7194358b9b8c1e0d455b8e1c3ea121a7ff742798ba334c7224de7ac4e",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    72,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_02.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_03.png",
+   "file": "baby_longneck_eat_03.png",
+   "sha256": "e53ef3fc1813afea1727cfcf76a70051b508beb098fbd490bf2cbaf2f039630f",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    86,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_03.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_04.png",
+   "file": "baby_longneck_eat_04.png",
+   "sha256": "0f016dc398496f637c9210c0e938ae14757cb313057d75283b07d72b58459328",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    75,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_04.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_05.png",
+   "file": "baby_longneck_eat_05.png",
+   "sha256": "cbb474ab278b5e9a324225fc71a299f3493f37ac939966d914b186d8c9918816",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    84,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_05.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_06.png",
+   "file": "baby_longneck_eat_06.png",
+   "sha256": "522dcacc1abd059bff420c29ac73906e712844c133f1f64ca458c93d4fd56f71",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    56,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_06.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_longneck_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-02",
+   "commit": "065f90145f56dae0bac7ff77bf98de208e555a05",
+   "source_path": "art/review/proposals/baby_longneck_eat_fit/baby_longneck_eat_07.png",
+   "file": "baby_longneck_eat_07.png",
+   "sha256": "e79ce6bc22494313c49080f77eb13aab9ab04b93760976548e89d6c57bccce4c",
+   "manifest_sha256_match": true,
+   "size": "764x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    24,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_longneck_eat_07.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_00.png",
+   "file": "baby_trex_happy_00.png",
+   "sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    26,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_00.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_01.png",
+   "file": "baby_trex_happy_01.png",
+   "sha256": "fe6dd37e3b009a70382a429505b22a2ca6b55f6e7e4a4c68c558fab8fe877b8a",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    70,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_01.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_02.png",
+   "file": "baby_trex_happy_02.png",
+   "sha256": "4bc10c2c63844f001fa5ba1a2f502cfa3a245a62f958568470a80b49ee3e3e53",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    40,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_02.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_03.png",
+   "file": "baby_trex_happy_03.png",
+   "sha256": "ab3ba5273f4d97cbc87f27e1e54fcf23a628b402a9d61a8e92c82aff88b1fe50",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    38,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_03.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_04.png",
+   "file": "baby_trex_happy_04.png",
+   "sha256": "0ae3e0401b00f582559906f24051d358e4ea6b86156ec8ece44766f3009790b7",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    63,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_04.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_05.png",
+   "file": "baby_trex_happy_05.png",
+   "sha256": "003786357cbae97975ff322b0978763ccd17eaf74ffc100cbb1cfa1cf96b084a",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    32,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_05.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_06.png",
+   "file": "baby_trex_happy_06.png",
+   "sha256": "8241ef4996bb0e7ce01155d1911306cbf376f23b31ac5a6d9eda38d2ec2fc800",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    53,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_06.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy strict",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_happy_07.png",
+   "file": "baby_trex_happy_07.png",
+   "sha256": "5c857200fd344824317b022e095593e5c55c90572344a89b83c51f578da4bfa6",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    32,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_07.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_00.png",
+   "file": "baby_trex_happy_00.png",
+   "sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_00.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_01.png",
+   "file": "baby_trex_happy_01.png",
+   "sha256": "3acd8cbbf6b7e92de5e8ac47f15ad0c74af42ebacf717ca24bcb2693400e4a92",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    50,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_01.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_02.png",
+   "file": "baby_trex_happy_02.png",
+   "sha256": "77cb92bb0016179ea25e6091a82c2e8eb5bee330c976790c564cdcdedd7daf7c",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    19,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_02.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_03.png",
+   "file": "baby_trex_happy_03.png",
+   "sha256": "3af15ba0a83cdb98bca20e7268c36b38b9ba2e2da1c7b8521d2d17b1f5768728",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    16,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_03.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_04.png",
+   "file": "baby_trex_happy_04.png",
+   "sha256": "106fa1d247a99f5731c49199b01ab99369aa08e8402af905fe64ebea1a3c619c",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    42,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_04.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_05.png",
+   "file": "baby_trex_happy_05.png",
+   "sha256": "fade6c1aced3e79b8926981f1064fe2b792df865c3049bc43bb5fc7cd3204b73",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    10,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_05.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_06.png",
+   "file": "baby_trex_happy_06.png",
+   "sha256": "2246351d099d013f288cca91ed0af77ba9c8380a0d4ecf666341f9391ba4ded3",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    32,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_06.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-03",
+   "commit": "c4c7d58a71c4cde4ad02adec782ce5bac45e5675",
+   "source_path": "art/review/proposals/baby_trex_happy_fit/baby_trex_happy_07.png",
+   "file": "baby_trex_happy_07.png",
+   "sha256": "07462e4c900874952faebe1d467b772a9c9128154a4f2079c1c91724b10e9ef2",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    10,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_happy_07.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_00.png",
+   "file": "baby_trex_eat_00.png",
+   "sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    26,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_00.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_01.png",
+   "file": "baby_trex_eat_01.png",
+   "sha256": "811bcb7272233eeb99421da441ca1926532fa5b7d323d82a55c94aab6a2d7693",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    48,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_01.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_02.png",
+   "file": "baby_trex_eat_02.png",
+   "sha256": "9204e54f53d2cd46b68cd6c1f4812401be9513aac48bf34ba842f8079241784c",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    72,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_02.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_03.png",
+   "file": "baby_trex_eat_03.png",
+   "sha256": "f6f17487536600f2803726c79c01d237c0e22944f33f5918f308d45f424231d1",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    89,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_03.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_04.png",
+   "file": "baby_trex_eat_04.png",
+   "sha256": "a298903e57ad865114984815de52ca03bf054213210fe09f79ecddac885ec67f",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    76,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_04.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_05.png",
+   "file": "baby_trex_eat_05.png",
+   "sha256": "018ba8024eb384e0d877532bf2d4ba878801737f19d8b424dd7e68dc495317f0",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    86,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_05.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_06.png",
+   "file": "baby_trex_eat_06.png",
+   "sha256": "a271e9870d92872ba415bf1d9e7e9ba2ca18f24770a95d66c76283877bfeb911",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    62,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_06.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat strict",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/flagships/dinoNursery/baby_trex_eat_07.png",
+   "file": "baby_trex_eat_07.png",
+   "sha256": "9e8a3ae4d33beba0fe738e9ac58ba753e8c5318d1d77a8179028ba301b67c33f",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    89,
+    38,
+    88,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_07.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_00.png",
+   "file": "baby_trex_eat_00.png",
+   "sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_00.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_01.png",
+   "file": "baby_trex_eat_01.png",
+   "sha256": "f3178e052bef323e3afbae97e5150ed26de1ec348c68b7d76ff07dfe1012f0bd",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    27,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_01.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_02.png",
+   "file": "baby_trex_eat_02.png",
+   "sha256": "a6982309aa634008893e090640f9d697d92f1f63da5f88523a16d45e70ef75d3",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    51,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_02.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_03.png",
+   "file": "baby_trex_eat_03.png",
+   "sha256": "4c23770ab0e16944ed2fd3af1e2fd4ccd3379b0e9fcbf04f59df2a807b415b83",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    68,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_03.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_04.png",
+   "file": "baby_trex_eat_04.png",
+   "sha256": "c2bb0398f7c88c648dac0b0fb6522bd6cbe91013451378f753e4250954927369",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    55,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_04.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_05.png",
+   "file": "baby_trex_eat_05.png",
+   "sha256": "4793c5a5c81b80f7d167800c620ad616697e0e93edcde42fb589478f70019e65",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    64,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_05.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_06.png",
+   "file": "baby_trex_eat_06.png",
+   "sha256": "5962f053debc5bdf4850a719783edb3f738f419d019b821bdfdbc4454b383eae",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    41,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_06.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_trex_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-04",
+   "commit": "046ed101d116dea8ba3197258f519e120fa79d20",
+   "source_path": "art/review/proposals/baby_trex_eat_fit/baby_trex_eat_07.png",
+   "file": "baby_trex_eat_07.png",
+   "sha256": "9bdac1e4122716933c3a821579cb70d7c67e03bc8f5186dbea82ea15b01ade28",
+   "manifest_sha256_match": true,
+   "size": "610x884",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    16,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_trex_eat_07.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_00.png",
+   "file": "baby_triceratops_happy_00.png",
+   "sha256": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    26,
+    36,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_00.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_01.png",
+   "file": "baby_triceratops_happy_01.png",
+   "sha256": "10827fb2c77ed2acc186f8d2c79df7b8522f442043abc1d020c21958c1a78a98",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    76,
+    42,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_01.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_02.png",
+   "file": "baby_triceratops_happy_02.png",
+   "sha256": "8203def53b6c566bd1d54635a72b4962375cc92f608fd23c77d78f17a1a722c7",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    50,
+    46,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_02.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_03.png",
+   "file": "baby_triceratops_happy_03.png",
+   "sha256": "fbe0e3b0619aaf5ddd62e9a219827b9a78783083d8f0cd63be1ddba713220277",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    42,
+    40,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_03.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_04.png",
+   "file": "baby_triceratops_happy_04.png",
+   "sha256": "1cafee47b78579abc44982d2bd4598daafd958cbe21ce2d2862fdc81e493c738",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    63,
+    36,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_04.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_05.png",
+   "file": "baby_triceratops_happy_05.png",
+   "sha256": "f790d1af9386aa4ad6d84d7c1d2f187191665a75e2fec1659625a7f19f90b024",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    40,
+    44,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_05.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_06.png",
+   "file": "baby_triceratops_happy_06.png",
+   "sha256": "410b62539f0bf0b67ed0dbe9bfa05e5841852511f484913e056be382d3448374",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    62,
+    46,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_06.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy strict",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_happy_07.png",
+   "file": "baby_triceratops_happy_07.png",
+   "sha256": "33bb715b897a026d5ea240427b6d6c6d6abaa1982ff4686662d50a621d86205b",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    35,
+    39,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_07.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_00.png",
+   "file": "baby_triceratops_happy_00.png",
+   "sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_00.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_01.png",
+   "file": "baby_triceratops_happy_01.png",
+   "sha256": "c83efe6d329ab73e5ddba096787e09ff044058fe6f91ab2217abaa5527359008",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    53,
+    10,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_01.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_02.png",
+   "file": "baby_triceratops_happy_02.png",
+   "sha256": "b91f9d5c1c908053177dec154c0f86d60f8b5fc61b414876b9a75a6ad34cb4ae",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    28,
+    13,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_02.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_03.png",
+   "file": "baby_triceratops_happy_03.png",
+   "sha256": "ab795de5632286b926e13d96236271a503c2a07c90f32687571c78a4ecdfc634",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    20,
+    8,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_03.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_04.png",
+   "file": "baby_triceratops_happy_04.png",
+   "sha256": "0a86bd88737cfba6a74d5a8fa79b21e86f60f2e33a9b6bdc36abdc2de3a5bc9b",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    41,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_04.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_05.png",
+   "file": "baby_triceratops_happy_05.png",
+   "sha256": "157cc9daeda39d5af65817dcaa778f1ca93086674fd9ae83fbbb1e9e68c65c5e",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    18,
+    12,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_05.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_06.png",
+   "file": "baby_triceratops_happy_06.png",
+   "sha256": "b4e2fdfd3e21f0b7971ade345d9796f8fb6080773e0fc1e538e7d2a42e7824b6",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    40,
+    13,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_06.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_happy fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-05",
+   "commit": "9eca9a954fbdeb942108973ebe6e947888961598",
+   "source_path": "art/review/proposals/baby_triceratops_happy_fit/baby_triceratops_happy_07.png",
+   "file": "baby_triceratops_happy_07.png",
+   "sha256": "63d4093daad5487b7c40e1e2222a31f8bf6defa2e92e418c2288b985d5994284",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    13,
+    7,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_happy_07.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_00.png",
+   "file": "baby_triceratops_eat_00.png",
+   "sha256": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    26,
+    36,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_00.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_01.png",
+   "file": "baby_triceratops_eat_01.png",
+   "sha256": "29de8ec72acf68b9625cb264ec02a4e7911de9b5d9f07768b31452bb718733b0",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    50,
+    38,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_01.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_02.png",
+   "file": "baby_triceratops_eat_02.png",
+   "sha256": "58701b20b2e489b94d1a0bf3b8f21ba7b1af7a6412242b34858eb76657200817",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    76,
+    40,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_02.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_03.png",
+   "file": "baby_triceratops_eat_03.png",
+   "sha256": "0662028c089284aab8053db6e19c0ab2c20e55b0d668decfc820bf522a5648d8",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    95,
+    42,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_03.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_04.png",
+   "file": "baby_triceratops_eat_04.png",
+   "sha256": "44bb9123bf6203d2b6594b9555f47ca60436124b12fd21bb83b7652b04331476",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    79,
+    39,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_04.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_05.png",
+   "file": "baby_triceratops_eat_05.png",
+   "sha256": "01d47184ea301ca07b450258dff10a5a6f04cfbb399e6dc6f4b2f4b85f7f8a27",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    90,
+    41,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_05.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_06.png",
+   "file": "baby_triceratops_eat_06.png",
+   "sha256": "c8900eee80ec43a3fe9d584bc961386a2497d127594360c39589e09e5447790e",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    65,
+    39,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_06.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat strict",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/flagships/dinoNursery/baby_triceratops_eat_07.png",
+   "file": "baby_triceratops_eat_07.png",
+   "sha256": "f188133070569ce04ce77acd8e1132e5dbc8b1e01aa160445b976d003d30cfff",
+   "manifest_sha256_match": true,
+   "size": "760x900",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    36,
+    39,
+    37,
+    26
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_07.png",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_00.png",
+   "file": "baby_triceratops_eat_00.png",
+   "sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_00.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_01.png",
+   "file": "baby_triceratops_eat_01.png",
+   "sha256": "768fdc9edb40be25fc5d0fcee6667fd4e4321613f958cf6fc637d01fa731ebdb",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    28,
+    6,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_01.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_02.png",
+   "file": "baby_triceratops_eat_02.png",
+   "sha256": "2fa1976ecba6634799fb4c352cd7b2374010fc63664b4baacc0297d82d4404e3",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    54,
+    8,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_02.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_03.png",
+   "file": "baby_triceratops_eat_03.png",
+   "sha256": "1ce64e5b0dc3edacb01373e1de9f7b407f0cd777978a6c63f5733abaf1aa728e",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    72,
+    10,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_03.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_04.png",
+   "file": "baby_triceratops_eat_04.png",
+   "sha256": "0a5b930009edca5fd7c355f03d6f24d2e8f0dfd8076e7f68a76f957903376f62",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    57,
+    7,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_04.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_05.png",
+   "file": "baby_triceratops_eat_05.png",
+   "sha256": "a2fba4c547990c10023775506478760d3f55262ea9e18d10648e3b8b34c433ab",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    68,
+    9,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_05.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_06.png",
+   "file": "baby_triceratops_eat_06.png",
+   "sha256": "e4c64b9367d0d9c7551105db95bf41dea7ec06b32ccca5f370a49342c8eca4ef",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    43,
+    7,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_06.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  },
+  {
+   "group": "baby_triceratops_eat fit (proposal)",
+   "ref": "claude/dino-nursery-candidate-06",
+   "commit": "e0efe07b7aecac6e1936d37d7fb560d1596fb7be",
+   "source_path": "art/review/proposals/baby_triceratops_eat_fit/baby_triceratops_eat_07.png",
+   "file": "baby_triceratops_eat_07.png",
+   "sha256": "fe8dda59582f989ed6ebe3d4b289efc5310095134ff637b953868acd43f4dbe9",
+   "manifest_sha256_match": true,
+   "size": "689x848",
+   "mode": "RGBA",
+   "margins_ltrb": [
+    4,
+    17,
+    5,
+    4
+   ],
+   "proposed_target_path": "PoopMachine/Art/Objects/baby_triceratops_eat_07.png  (fit canvas; rejected by current rules)",
+   "status": "review-only candidate (not bundled)",
+   "scene_loads_today": "yes, by name when bundled (FunGames.swift:321/335/341)"
+  }
+ ],
+ "checker_results": {
+  "eggs": {
+   "checker": {
+    "pass": 3,
+    "fail": [],
+    "notes": []
+   },
+   "expected": 3
+  },
+  "nest": {
+   "checker": {
+    "pass": 1,
+    "fail": [],
+    "notes": []
+   },
+   "expected": 1
+  },
+  "tub": {
+   "checker": {
+    "pass": 1,
+    "fail": [],
+    "notes": []
+   },
+   "expected": 1
+  },
+  "egg_wobble": {
+   "expected": "6 per egg (CSV: one shared clip name dino_egg_wobble_00..05)",
+   "checker": {
+    "spotty": {
+     "pass": 6,
+     "fail": [],
+     "notes": []
+    },
+    "stripy": {
+     "pass": 6,
+     "fail": [],
+     "notes": []
+    },
+    "dotty": {
+     "pass": 6,
+     "fail": [],
+     "notes": []
+    }
+   }
+  },
+  "baby_clips": {
+   "strict": {
+    "baby_longneck_happy": {
+     "pass": 8,
+     "fail": [],
+     "notes": []
+    },
+    "baby_longneck_eat": {
+     "pass": 8,
+     "fail": [],
+     "notes": []
+    },
+    "baby_trex_happy": {
+     "pass": 8,
+     "fail": [],
+     "notes": []
+    },
+    "baby_trex_eat": {
+     "pass": 8,
+     "fail": [],
+     "notes": []
+    },
+    "baby_triceratops_happy": {
+     "pass": 8,
+     "fail": [],
+     "notes": []
+    },
+    "baby_triceratops_eat": {
+     "pass": 8,
+     "fail": [],
+     "notes": []
+    }
+   },
+   "fit": {
+    "baby_longneck_happy": {
+     "pass": 0,
+     "fail": [
+      "baby_longneck_happy_00.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_01.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_02.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_03.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_04.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_05.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_06.png: is 764x900, expected 760x900",
+      "baby_longneck_happy_07.png: is 764x900, expected 760x900"
+     ],
+     "notes": []
+    },
+    "baby_longneck_eat": {
+     "pass": 0,
+     "fail": [
+      "baby_longneck_eat_00.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_01.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_02.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_03.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_04.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_05.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_06.png: is 764x900, expected 760x900",
+      "baby_longneck_eat_07.png: is 764x900, expected 760x900"
+     ],
+     "notes": []
+    },
+    "baby_trex_happy": {
+     "pass": 0,
+     "fail": [
+      "baby_trex_happy_00.png: is 610x884, expected 760x900",
+      "baby_trex_happy_01.png: is 610x884, expected 760x900",
+      "baby_trex_happy_02.png: is 610x884, expected 760x900",
+      "baby_trex_happy_03.png: is 610x884, expected 760x900",
+      "baby_trex_happy_04.png: is 610x884, expected 760x900",
+      "baby_trex_happy_05.png: is 610x884, expected 760x900",
+      "baby_trex_happy_06.png: is 610x884, expected 760x900",
+      "baby_trex_happy_07.png: is 610x884, expected 760x900"
+     ],
+     "notes": []
+    },
+    "baby_trex_eat": {
+     "pass": 0,
+     "fail": [
+      "baby_trex_eat_00.png: is 610x884, expected 760x900",
+      "baby_trex_eat_01.png: is 610x884, expected 760x900",
+      "baby_trex_eat_02.png: is 610x884, expected 760x900",
+      "baby_trex_eat_03.png: is 610x884, expected 760x900",
+      "baby_trex_eat_04.png: is 610x884, expected 760x900",
+      "baby_trex_eat_05.png: is 610x884, expected 760x900",
+      "baby_trex_eat_06.png: is 610x884, expected 760x900",
+      "baby_trex_eat_07.png: is 610x884, expected 760x900"
+     ],
+     "notes": []
+    },
+    "baby_triceratops_happy": {
+     "pass": 0,
+     "fail": [
+      "baby_triceratops_happy_00.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_01.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_02.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_03.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_04.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_05.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_06.png: is 689x848, expected 760x900",
+      "baby_triceratops_happy_07.png: is 689x848, expected 760x900"
+     ],
+     "notes": []
+    },
+    "baby_triceratops_eat": {
+     "pass": 0,
+     "fail": [
+      "baby_triceratops_eat_00.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_01.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_02.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_03.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_04.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_05.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_06.png: is 689x848, expected 760x900",
+      "baby_triceratops_eat_07.png: is 689x848, expected 760x900"
+     ],
+     "notes": []
+    }
+   }
+  }
+ },
+ "completeness": {
+  "expected": 59,
+  "not_supplied": [],
+  "collisions": [
+   "dino_egg_wobble_00",
+   "dino_egg_wobble_01",
+   "dino_egg_wobble_02",
+   "dino_egg_wobble_03",
+   "dino_egg_wobble_04",
+   "dino_egg_wobble_05"
+  ],
+  "manifest_mismatches": []
+ },
+ "placement": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "W": 402,
+   "H": 874,
+   "nest_drawn_pt": [
+    241.2,
+    87.4
+   ],
+   "nest_texture_aspect_fit_pt": [
+    224.9,
+    87.4
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.07,
+   "tub_drawn_pt": [
+    144.7,
+    113.6
+   ],
+   "tub_texture_aspect_fit_pt": [
+    144.7,
+    70.3
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.62,
+   "egg_sprite_pt": [
+    53.9,
+    68.3
+   ],
+   "egg_row_pt": 204.3,
+   "nest_narrower_than_egg_row": false,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "W": 874,
+   "H": 402,
+   "nest_drawn_pt": [
+    524.4,
+    40.2
+   ],
+   "nest_texture_aspect_fit_pt": [
+    103.4,
+    40.2
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 5.07,
+   "tub_drawn_pt": [
+    314.6,
+    52.3
+   ],
+   "tub_texture_aspect_fit_pt": [
+    107.6,
+    52.3
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 2.92,
+   "egg_sprite_pt": [
+    53.9,
+    68.3
+   ],
+   "egg_row_pt": 204.3,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone SE portrait",
+   "W": 375,
+   "H": 667,
+   "nest_drawn_pt": [
+    225.0,
+    66.7
+   ],
+   "nest_texture_aspect_fit_pt": [
+    171.6,
+    66.7
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.31,
+   "tub_drawn_pt": [
+    135.0,
+    86.7
+   ],
+   "tub_texture_aspect_fit_pt": [
+    135.0,
+    65.6
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.76,
+   "egg_sprite_pt": [
+    50.3,
+    63.8
+   ],
+   "egg_row_pt": 190.5,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone SE landscape",
+   "W": 667,
+   "H": 375,
+   "nest_drawn_pt": [
+    400.2,
+    37.5
+   ],
+   "nest_texture_aspect_fit_pt": [
+    96.5,
+    37.5
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 4.15,
+   "tub_drawn_pt": [
+    240.1,
+    48.8
+   ],
+   "tub_texture_aspect_fit_pt": [
+    100.4,
+    48.8
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 2.39,
+   "egg_sprite_pt": [
+    50.3,
+    63.8
+   ],
+   "egg_row_pt": 190.5,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "W": 440,
+   "H": 956,
+   "nest_drawn_pt": [
+    264.0,
+    95.6
+   ],
+   "nest_texture_aspect_fit_pt": [
+    246.0,
+    95.6
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.07,
+   "tub_drawn_pt": [
+    158.4,
+    124.3
+   ],
+   "tub_texture_aspect_fit_pt": [
+    158.4,
+    76.9
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.62,
+   "egg_sprite_pt": [
+    59.0,
+    74.8
+   ],
+   "egg_row_pt": 223.6,
+   "nest_narrower_than_egg_row": false,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "W": 1032,
+   "H": 1376,
+   "nest_drawn_pt": [
+    619.2,
+    137.6
+   ],
+   "nest_texture_aspect_fit_pt": [
+    354.1,
+    137.6
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.75,
+   "tub_drawn_pt": [
+    371.5,
+    178.9
+   ],
+   "tub_texture_aspect_fit_pt": [
+    368.4,
+    178.9
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 1.01,
+   "egg_sprite_pt": [
+    138.4,
+    175.4
+   ],
+   "egg_row_pt": 524.4,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "W": 1376,
+   "H": 1032,
+   "nest_drawn_pt": [
+    825.6,
+    103.2
+   ],
+   "nest_texture_aspect_fit_pt": [
+    265.6,
+    103.2
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 3.11,
+   "tub_drawn_pt": [
+    495.4,
+    134.2
+   ],
+   "tub_texture_aspect_fit_pt": [
+    276.3,
+    134.2
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 1.79,
+   "egg_sprite_pt": [
+    138.4,
+    175.4
+   ],
+   "egg_row_pt": 524.4,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "W": 320,
+   "H": 1032,
+   "nest_drawn_pt": [
+    192.0,
+    103.2
+   ],
+   "nest_texture_aspect_fit_pt": [
+    192.0,
+    74.6
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 0.72,
+   "tub_drawn_pt": [
+    115.2,
+    134.2
+   ],
+   "tub_texture_aspect_fit_pt": [
+    115.2,
+    55.9
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.42,
+   "egg_sprite_pt": [
+    42.9,
+    54.4
+   ],
+   "egg_row_pt": 162.6,
+   "nest_narrower_than_egg_row": false,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "W": 678,
+   "H": 1032,
+   "nest_drawn_pt": [
+    406.8,
+    103.2
+   ],
+   "nest_texture_aspect_fit_pt": [
+    265.6,
+    103.2
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.53,
+   "tub_drawn_pt": [
+    244.1,
+    134.2
+   ],
+   "tub_texture_aspect_fit_pt": [
+    244.1,
+    118.5
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.88,
+   "egg_sprite_pt": [
+    90.9,
+    115.3
+   ],
+   "egg_row_pt": 344.5,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPad Slide Over",
+   "W": 320,
+   "H": 960,
+   "nest_drawn_pt": [
+    192.0,
+    96.0
+   ],
+   "nest_texture_aspect_fit_pt": [
+    192.0,
+    74.6
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 0.78,
+   "tub_drawn_pt": [
+    115.2,
+    124.8
+   ],
+   "tub_texture_aspect_fit_pt": [
+    115.2,
+    55.9
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.45,
+   "egg_sprite_pt": [
+    42.9,
+    54.4
+   ],
+   "egg_row_pt": 162.6,
+   "nest_narrower_than_egg_row": false,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "Stage Manager short window",
+   "W": 700,
+   "H": 420,
+   "nest_drawn_pt": [
+    420.0,
+    42.0
+   ],
+   "nest_texture_aspect_fit_pt": [
+    108.1,
+    42.0
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 3.89,
+   "tub_drawn_pt": [
+    252.0,
+    54.6
+   ],
+   "tub_texture_aspect_fit_pt": [
+    112.4,
+    54.6
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 2.24,
+   "egg_sprite_pt": [
+    56.3,
+    71.4
+   ],
+   "egg_row_pt": 213.4,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "W": 390,
+   "H": 844,
+   "nest_drawn_pt": [
+    234.0,
+    84.4
+   ],
+   "nest_texture_aspect_fit_pt": [
+    217.2,
+    84.4
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.08,
+   "tub_drawn_pt": [
+    140.4,
+    109.7
+   ],
+   "tub_texture_aspect_fit_pt": [
+    140.4,
+    68.2
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.62,
+   "egg_sprite_pt": [
+    52.3,
+    66.3
+   ],
+   "egg_row_pt": 198.2,
+   "nest_narrower_than_egg_row": false,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "W": 900,
+   "H": 860,
+   "nest_drawn_pt": [
+    540.0,
+    86.0
+   ],
+   "nest_texture_aspect_fit_pt": [
+    221.3,
+    86.0
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 2.44,
+   "tub_drawn_pt": [
+    324.0,
+    111.8
+   ],
+   "tub_texture_aspect_fit_pt": [
+    230.2,
+    111.8
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 1.41,
+   "egg_sprite_pt": [
+    115.3,
+    146.2
+   ],
+   "egg_row_pt": 437.0,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "W": 448,
+   "H": 860,
+   "nest_drawn_pt": [
+    268.8,
+    86.0
+   ],
+   "nest_texture_aspect_fit_pt": [
+    221.3,
+    86.0
+   ],
+   "nest_stretch_if_drawn_at_shape_size": 1.21,
+   "tub_drawn_pt": [
+    161.3,
+    111.8
+   ],
+   "tub_texture_aspect_fit_pt": [
+    161.3,
+    78.3
+   ],
+   "tub_stretch_if_drawn_at_shape_size": 0.7,
+   "egg_sprite_pt": [
+    60.1,
+    76.2
+   ],
+   "egg_row_pt": 227.6,
+   "nest_narrower_than_egg_row": true,
+   "in_safe": {
+    "nest": true,
+    "tub": true,
+    "eggs": true
+   },
+   "overlaps": {
+    "tub_vs_back": false,
+    "tub_vs_food": false,
+    "tub_vs_ball": false,
+    "nest_vs_back": false,
+    "eggs_vs_back": false,
+    "eggs_sit_on_nest": true
+   }
+  }
+ ]
+}
