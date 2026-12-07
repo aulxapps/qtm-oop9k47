@@ -1,0 +1,12 @@
+PASS  checker 8a38a65 (unchanged) on each egg subfolder: 6 pass, 0 fail
+PASS  checker naming limitation documented: the 18 proposed per-egg names are not in the CSV and are rejected (fail closed)  proposed names in one folder: 0 pass, 18 rejected as not in the CSV (+1 for the demo folder's missing manifest)
+PASS  each group: exactly dino_egg_wobble_00..05 + manifest, every SHA-256 matches its manifest
+PASS  source: frame 00 byte-identical to the a225b62 still whose hash the a225b62 manifest records
+PASS  640x820 RGBA; 24 px band fully clear (alpha 0) in all 18 frames
+PASS  bottom-centre anchor: base row and base centre steady (bottom within 3 px, centre within 2 px), still bottom on the 24 px line
+PASS  straight alpha: no new fringe, colourless clear pixels, edges no darker than the still (3-level tolerance)
+PASS  6 unique frames per egg; loop seam 05->00 inside the clip step range
+PASS  palette distance to the still below 0.05 in every frame
+PASS  scene loading status read from base code: egg stills loaded; egg tap = coded rotation; no egg wobble clip is played
+PASS  14 adaptive windows x 3 eggs: every frame on screen, in the safe area, overlap-free at its own egg slot
+RESULT: pass (11/11 checks pass)

@@ -1,0 +1,1004 @@
+{
+ "scope": "offline static/image QA only; no build, simulator, XCTest, device or native test",
+ "pinned": {
+  "source": "a225b62",
+  "checker": "8a38a65",
+  "base": "49326ac"
+ },
+ "checks": {
+  "checker 8a38a65 (unchanged) on each egg subfolder: 6 pass, 0 fail": {
+   "pass": true,
+   "detail": {
+    "spotty": "6 pass, 0 fail",
+    "stripy": "6 pass, 0 fail",
+    "dotty": "6 pass, 0 fail"
+   }
+  },
+  "checker naming limitation documented: the 18 proposed per-egg names are not in the CSV and are rejected (fail closed)": {
+   "pass": true,
+   "detail": "proposed names in one folder: 0 pass, 18 rejected as not in the CSV (+1 for the demo folder's missing manifest)"
+  },
+  "each group: exactly dino_egg_wobble_00..05 + manifest, every SHA-256 matches its manifest": {
+   "pass": true
+  },
+  "source: frame 00 byte-identical to the a225b62 still whose hash the a225b62 manifest records": {
+   "pass": true,
+   "detail": {
+    "spotty": "a540fb28d66e6cfd",
+    "stripy": "49f1b824dc0bc636",
+    "dotty": "1e7e99cb041b5008"
+   }
+  },
+  "640x820 RGBA; 24 px band fully clear (alpha 0) in all 18 frames": {
+   "pass": true
+  },
+  "bottom-centre anchor: base row and base centre steady (bottom within 3 px, centre within 2 px), still bottom on the 24 px line": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     [
+      795,
+      794,
+      794,
+      794,
+      794,
+      794
+     ],
+     [
+      314.0,
+      314.0,
+      314.0,
+      314.0,
+      314.0,
+      314.0
+     ]
+    ],
+    "stripy": [
+     [
+      795,
+      793,
+      793,
+      793,
+      793,
+      793
+     ],
+     [
+      316.0,
+      316.0,
+      316.0,
+      316.0,
+      316.0,
+      316.0
+     ]
+    ],
+    "dotty": [
+     [
+      795,
+      794,
+      794,
+      794,
+      794,
+      794
+     ],
+     [
+      318.5,
+      319.0,
+      319.0,
+      319.0,
+      319.0,
+      318.5
+     ]
+    ]
+   }
+  },
+  "straight alpha: no new fringe, colourless clear pixels, edges no darker than the still (3-level tolerance)": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     [
+      0.38,
+      0.29,
+      0.08,
+      0.12,
+      0.04,
+      0.08
+     ],
+     [
+      -19.8,
+      -16.4,
+      -16.3,
+      -16.1,
+      -16.4,
+      -16.2
+     ]
+    ],
+    "stripy": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      -2.1,
+      -1.2,
+      -1.0,
+      -1.3,
+      -1.1,
+      -1.2
+     ]
+    ],
+    "dotty": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.04,
+      0.0
+     ],
+     [
+      -6.8,
+      -6.4,
+      -6.4,
+      -6.3,
+      -6.2,
+      -6.4
+     ]
+    ]
+   }
+  },
+  "6 unique frames per egg; loop seam 05->00 inside the clip step range": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     [
+      9.52,
+      7.48,
+      5.46,
+      4.46,
+      2.74
+     ],
+     2.56
+    ],
+    "stripy": [
+     [
+      9.69,
+      7.1,
+      4.83,
+      3.71,
+      2.07
+     ],
+     1.99
+    ],
+    "dotty": [
+     [
+      7.37,
+      5.84,
+      5.01,
+      4.07,
+      2.46
+     ],
+     1.96
+    ]
+   }
+  },
+  "palette distance to the still below 0.05 in every frame": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     0.0,
+     0.002,
+     0.002,
+     0.002,
+     0.002,
+     0.002
+    ],
+    "stripy": [
+     0.0,
+     0.005,
+     0.005,
+     0.005,
+     0.005,
+     0.005
+    ],
+    "dotty": [
+     0.0,
+     0.002,
+     0.002,
+     0.002,
+     0.002,
+     0.001
+    ]
+   }
+  },
+  "scene loading status read from base code: egg stills loaded; egg tap = coded rotation; no egg wobble clip is played": {
+   "pass": true
+  },
+  "14 adaptive windows x 3 eggs: every frame on screen, in the safe area, overlap-free at its own egg slot": {
+   "pass": true,
+   "detail": {
+    "spotty": "14/14",
+    "stripy": "14/14",
+    "dotty": "14/14"
+   }
+  }
+ },
+ "checker": {
+  "commit": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "sha256": "449136a573371d2090b50aa8216837d9b0247799c56ca223b52c126fdee7b7ed",
+  "csv_identical_to_base": true,
+  "expects": [
+   [
+    "dino_egg_wobble_00",
+    [
+     640,
+     820
+    ]
+   ],
+   [
+    "dino_egg_wobble_01",
+    [
+     640,
+     820
+    ]
+   ],
+   [
+    "dino_egg_wobble_02",
+    [
+     640,
+     820
+    ]
+   ],
+   [
+    "dino_egg_wobble_03",
+    [
+     640,
+     820
+    ]
+   ],
+   [
+    "dino_egg_wobble_04",
+    [
+     640,
+     820
+    ]
+   ],
+   [
+    "dino_egg_wobble_05",
+    [
+     640,
+     820
+    ]
+   ]
+  ],
+  "groups": {
+   "spotty": {
+    "pass": [
+     "dino_egg_wobble_00.png",
+     "dino_egg_wobble_01.png",
+     "dino_egg_wobble_02.png",
+     "dino_egg_wobble_03.png",
+     "dino_egg_wobble_04.png",
+     "dino_egg_wobble_05.png"
+    ],
+    "fail": [],
+    "notes": []
+   },
+   "stripy": {
+    "pass": [
+     "dino_egg_wobble_00.png",
+     "dino_egg_wobble_01.png",
+     "dino_egg_wobble_02.png",
+     "dino_egg_wobble_03.png",
+     "dino_egg_wobble_04.png",
+     "dino_egg_wobble_05.png"
+    ],
+    "fail": [],
+    "notes": []
+   },
+   "dotty": {
+    "pass": [
+     "dino_egg_wobble_00.png",
+     "dino_egg_wobble_01.png",
+     "dino_egg_wobble_02.png",
+     "dino_egg_wobble_03.png",
+     "dino_egg_wobble_04.png",
+     "dino_egg_wobble_05.png"
+    ],
+    "fail": [],
+    "notes": []
+   }
+  },
+  "naming_limitation": {
+   "csv_expects": "one clip dino_egg_wobble_00..05 (6 frames) on the egg canvas; \"(6 f per egg)\" is not expressible",
+   "same_folder_collision": "three eggs share the file names dino_egg_wobble_00..05, so only one egg fits per folder",
+   "proposed_names_in_one_folder": {
+    "pass": 0,
+    "fail": 19,
+    "first_fail": [
+     "dino_egg_dotty_wobble_00.png: not in flagship_assets.csv for dinoNursery"
+    ]
+   },
+   "not_in_csv_rejections": 18
+  }
+ },
+ "groups": {
+  "spotty": {
+   "exact_files": true,
+   "hashes_match_manifest": true,
+   "source_still_sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+   "source_in_a225b62_manifest": true,
+   "frame00_is_still": true,
+   "size_mode": true,
+   "margin_band_alpha_max": 0,
+   "bottom_rows": [
+    795,
+    794,
+    794,
+    794,
+    794,
+    794
+   ],
+   "base_centre_x": [
+    314.0,
+    314.0,
+    314.0,
+    314.0,
+    314.0,
+    314.0
+   ],
+   "anchor_ok": true,
+   "fringe_pct": [
+    0.38,
+    0.29,
+    0.08,
+    0.12,
+    0.04,
+    0.08
+   ],
+   "still_fringe_pct": 0.38,
+   "edge_rel": [
+    -19.8,
+    -16.4,
+    -16.3,
+    -16.1,
+    -16.4,
+    -16.2
+   ],
+   "still_edge_rel": -19.8,
+   "clear_px_colour_max": 0,
+   "alpha_ok": true,
+   "distinct_frames": 6,
+   "steps": [
+    9.52,
+    7.48,
+    5.46,
+    4.46,
+    2.74
+   ],
+   "seam_05_to_00": 2.56,
+   "loop_ok": true,
+   "palette_distance": [
+    0.0,
+    0.002,
+    0.002,
+    0.002,
+    0.002,
+    0.002
+   ]
+  },
+  "stripy": {
+   "exact_files": true,
+   "hashes_match_manifest": true,
+   "source_still_sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+   "source_in_a225b62_manifest": true,
+   "frame00_is_still": true,
+   "size_mode": true,
+   "margin_band_alpha_max": 0,
+   "bottom_rows": [
+    795,
+    793,
+    793,
+    793,
+    793,
+    793
+   ],
+   "base_centre_x": [
+    316.0,
+    316.0,
+    316.0,
+    316.0,
+    316.0,
+    316.0
+   ],
+   "anchor_ok": true,
+   "fringe_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "still_fringe_pct": 0.0,
+   "edge_rel": [
+    -2.1,
+    -1.2,
+    -1.0,
+    -1.3,
+    -1.1,
+    -1.2
+   ],
+   "still_edge_rel": -2.1,
+   "clear_px_colour_max": 0,
+   "alpha_ok": true,
+   "distinct_frames": 6,
+   "steps": [
+    9.69,
+    7.1,
+    4.83,
+    3.71,
+    2.07
+   ],
+   "seam_05_to_00": 1.99,
+   "loop_ok": true,
+   "palette_distance": [
+    0.0,
+    0.005,
+    0.005,
+    0.005,
+    0.005,
+    0.005
+   ]
+  },
+  "dotty": {
+   "exact_files": true,
+   "hashes_match_manifest": true,
+   "source_still_sha256": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
+   "source_in_a225b62_manifest": true,
+   "frame00_is_still": true,
+   "size_mode": true,
+   "margin_band_alpha_max": 0,
+   "bottom_rows": [
+    795,
+    794,
+    794,
+    794,
+    794,
+    794
+   ],
+   "base_centre_x": [
+    318.5,
+    319.0,
+    319.0,
+    319.0,
+    319.0,
+    318.5
+   ],
+   "anchor_ok": true,
+   "fringe_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.04,
+    0.0
+   ],
+   "still_fringe_pct": 0.0,
+   "edge_rel": [
+    -6.8,
+    -6.4,
+    -6.4,
+    -6.3,
+    -6.2,
+    -6.4
+   ],
+   "still_edge_rel": -6.8,
+   "clear_px_colour_max": 0,
+   "alpha_ok": true,
+   "distinct_frames": 6,
+   "steps": [
+    7.37,
+    5.84,
+    5.01,
+    4.07,
+    2.46
+   ],
+   "seam_05_to_00": 1.96,
+   "loop_ok": true,
+   "palette_distance": [
+    0.0,
+    0.002,
+    0.002,
+    0.002,
+    0.002,
+    0.001
+   ]
+  }
+ },
+ "source_stills_translucency": "the a225b62 egg stills have interior alpha 250-254 (no pixel at 255): slightly translucent; a property of the source stills, reproduced unchanged in every frame",
+ "scene_loading": {
+  "egg_stills_loaded": true,
+  "egg_tap_is_coded_rotation": true,
+  "egg_wobble_clip_played": false,
+  "swift_wobble_references": [
+   "49326ac:PoopMachine/Audio/Synth.swift:32:    case wobble(Int)",
+   "49326ac:PoopMachine/Audio/Synth.swift:281:        case .wobble(let v):",
+   "49326ac:PoopMachine/Audio/VoiceLibrary/voice_manifest.json:1265:  \"text\": \"Poke the jelly. Wibble wobble!\",",
+   "49326ac:PoopMachine/Audio/VoiceLibrary/voice_manifest.json:1278:  \"text\": \"Wibble wobble!\",",
+   "49326ac:PoopMachine/Audio/VoiceLibrary/voice_manifest.json:8050:  \"key\": \"game.jelly.wobble\",",
+   "49326ac:PoopMachine/Audio/VoiceLibrary/voice_manifest.json:8055:  \"planned_file\": \"oopsy_vo_game_jelly_wobble.m4a\",",
+   "49326ac:PoopMachine/Audio/VoiceLibrary/voice_manifest.json:9065:  \"text\": \"Jelly is a soft food that wobbles.\",",
+   "49326ac:PoopMachine/Engine/ProceduralGameEngine.swift:65:    /// always feels like stepping into a new room. A small per-card hue wobble keeps repeats fresh.",
+   "49326ac:PoopMachine/Engine/ProceduralGameEngine.swift:103:        let wobble = rng.range(-0.015, 0.015)",
+   "49326ac:PoopMachine/Engine/ProceduralGameEngine.swift:104:        let bg = [Color(hue: frac(room.0 + wobble), saturation: room.1, brightness: room.4),",
+   "49326ac:PoopMachine/Engine/ProceduralGameEngine.swift:105:                  Color(hue: frac(room.2 + wobble), saturation: room.3, brightness: room.4 * 0.97)]",
+   "49326ac:PoopMachine/Engine/ProceduralGameEngine.swift:109:        return Palette(background: bg, swatches: swatches, isDark: room.5, roomHue: frac(room.0 + wobble))",
+   "49326ac:PoopMachine/Games/AdvancedLearningGames.swift:433:            let wobble = pc.placed || pc.held ? 0 : sin(time * 2.5 + Double(i)) * 0.08",
+   "49326ac:PoopMachine/Games/AdvancedLearningGames.swift:434:            ctx.emoji(pc.emoji, at: pc.p, size: pieceSize, rotation: wobble, scaleX: scale, scaleY: scale)",
+   "49326ac:PoopMachine/Games/AdvancedLearningGames.swift:742:        case .hair: play(.wobble(stars))",
+   "49326ac:PoopMachine/Games/AdvancedLearningGames.swift:896:        Mood(name: \"sleepy\", emoji: \"\ud83d\ude34\", line: \"I feel sleepy. Yawn.\", sound: .wobble(1), mouth: 0.1, open: 0.25, tilt: 0, lift: -0.2, eye: 0.08, hue: 0.7),",
+   "49326ac:PoopMachine/Games/FireworksGame.swift:74:        let wobble = CGFloat(sin(u * 18)) * 6 * (1 - e)",
+   "49326ac:PoopMachine/Games/FireworksGame.swift:75:        return CGPoint(x: r.from.x + (r.to.x - r.from.x) * e + wobble, y: r.from.y + (r.to.y - r.from.y) * e)",
+   "49326ac:PoopMachine/Games/FlushGame.swift:240:        let wobble = flushU.map { CGFloat(sin($0 * 40)) * 3 * CGFloat(1 - $0) } ?? 0",
+   "49326ac:PoopMachine/Games/FlushGame.swift:243:        c.translateBy(x: wobble, y: 0)",
+   "49326ac:PoopMachine/Games/JellyGame.swift:3:/// Squishy jelly friends with real soft-body wobble. Poke one and it dents and jiggles with a boing",
+   "49326ac:PoopMachine/Games/JellyGame.swift:66:            play(.wobble(pitch(blobs[i])))",
+   "49326ac:PoopMachine/Games/JellyGame.swift:75:            play(.wobble(pitch(blobs[i])), volume: 0.7)",
+   "49326ac:PoopMachine/Games/JellyGame.swift:96:            play(.wobble(pitch(blobs[i]) + 1))",
+   "49326ac:PoopMachine/Games/JellyGame.swift:137:                    play(.wobble(pitch(b)), volume: Float(min(1, speed / 1200)), minInterval: 0.08)",
+   "49326ac:PoopMachine/Games/JellyGame.swift:173:                        if imp > 200 { play(.wobble(pitch(blobs[j])), volume: 0.5, minInterval: 0.1) }",
+   "49326ac:PoopMachine/Wonderverse/Games/CarWashScene.swift:527:        SoundEngine.shared.play(.wobble(open ? 2 : 0))",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:5:/// Drag real food into the hopper (the machine chomps and wobbles), turn the crank with a finger (gears spin, the",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:212:        if !playClip(\"upm_machine_wobble\", on: body) { wobble(strength: 1) }",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:218:    private func wobble(strength: CGFloat) {",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:220:        body.removeAction(forKey: \"wobble\")",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:223:                            .scaleX(to: 1 + s * 0.3, y: 1 - s * 0.3, duration: 0.1), .scale(to: 1, duration: 0.12)]), withKey: \"wobble\")",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:284:            if abs(angle) > 0.3 { Sfx.click(); wobble(strength: 0.3) }",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:290:        if churnSound > .pi / 2 { churnSound = 0; Sfx.fx(.gearChurn, volume: 0.7, minInterval: 0.6); wobble(strength: 0.35) }",
+   "49326ac:PoopMachine/Wonderverse/Games/UltimatePoopMachineScene.swift:306:        wobble(strength: 1.4)",
+   "49326ac:PoopMachine/Wonderverse/Kit/PlayHelpers.swift:309:    /// stage picture wobble (not under Reduce Motion).",
+   "49326ac:PoopMachine/Wonderverse/Kit/RouteAudio.swift:281:        \"jelly\": Lines(invite: \"Poke the jelly. Wibble wobble!\", reactions: [\"Wibble wobble!\", \"Such a wobbly jelly!\", \"Boing! Ha ha!\"]),",
+   "49326ac:PoopMachine/Wonderverse/Kit/WonderKit.swift:125:/// Anticipation squash \u2192 jump & stretch \u2192 landing wobble. p = seconds since tap / duration.",
+   "49326ac:PoopMachine/Wonderverse/Kit/WonderKit.swift:355:        case .gearChurn: return .wobble(1)",
+   "49326ac:PoopMachine/Wonderverse/Learning/VocabularyFacts.json:119:      \"fact\": \"Jelly is a soft food that wobbles.\"",
+   "49326ac:PoopMachine/Wonderverse/Logic/PoopMachineGame.swift:20:    static let clipFrames: [String: Int] = [\"upm_machine_wobble\": 12, \"upm_hopper_chomp\": 8, \"upm_poop_plop\": 8, \"upm_toilet_swirl\": 12]",
+   "49326ac:PoopMachine/Wonderverse/Logic/SquishyMonsterGame.swift:18:        \"poke\": \"Press for a gentle poke. Wobble, wobble!\",",
+   "49326ac:PoopMachine/Wonderverse/Oopsy/OopsyPersonality.swift:96:        \"three little stars go wobble, four stars across the sky,\",",
+   "49326ac:PoopMachine/Wonderverse/Premium/MascotStates.swift:88:            // a happy squish, then a damped springy wobble back to rest"
+  ]
+ },
+ "placement": {
+  "spotty": [
+   {
+    "window": "iPhone 17 Pro portrait",
+    "egg_pt": [
+     53.9,
+     68.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone 17 Pro landscape",
+    "egg_pt": [
+     53.9,
+     68.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone SE portrait",
+    "egg_pt": [
+     50.3,
+     63.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone SE landscape",
+    "egg_pt": [
+     50.3,
+     63.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Pro Max portrait",
+    "egg_pt": [
+     59.0,
+     74.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad 13\" portrait",
+    "egg_pt": [
+     138.4,
+     175.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad 13\" landscape",
+    "egg_pt": [
+     138.4,
+     175.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Split View 1/3",
+    "egg_pt": [
+     42.9,
+     54.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Split View 1/2 landscape",
+    "egg_pt": [
+     90.9,
+     115.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Slide Over",
+    "egg_pt": [
+     42.9,
+     54.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "Stage Manager short window",
+    "egg_pt": [
+     56.3,
+     71.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo outer (compact)",
+    "egg_pt": [
+     52.3,
+     66.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo inner (asymmetric insets)",
+    "egg_pt": [
+     115.3,
+     146.2
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo Split View half",
+    "egg_pt": [
+     60.1,
+     76.2
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   }
+  ],
+  "stripy": [
+   {
+    "window": "iPhone 17 Pro portrait",
+    "egg_pt": [
+     53.9,
+     68.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone 17 Pro landscape",
+    "egg_pt": [
+     53.9,
+     68.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone SE portrait",
+    "egg_pt": [
+     50.3,
+     63.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone SE landscape",
+    "egg_pt": [
+     50.3,
+     63.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Pro Max portrait",
+    "egg_pt": [
+     59.0,
+     74.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad 13\" portrait",
+    "egg_pt": [
+     138.4,
+     175.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad 13\" landscape",
+    "egg_pt": [
+     138.4,
+     175.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Split View 1/3",
+    "egg_pt": [
+     42.9,
+     54.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Split View 1/2 landscape",
+    "egg_pt": [
+     90.9,
+     115.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Slide Over",
+    "egg_pt": [
+     42.9,
+     54.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "Stage Manager short window",
+    "egg_pt": [
+     56.3,
+     71.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo outer (compact)",
+    "egg_pt": [
+     52.3,
+     66.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo inner (asymmetric insets)",
+    "egg_pt": [
+     115.3,
+     146.2
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo Split View half",
+    "egg_pt": [
+     60.1,
+     76.2
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   }
+  ],
+  "dotty": [
+   {
+    "window": "iPhone 17 Pro portrait",
+    "egg_pt": [
+     53.9,
+     68.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone 17 Pro landscape",
+    "egg_pt": [
+     53.9,
+     68.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone SE portrait",
+    "egg_pt": [
+     50.3,
+     63.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone SE landscape",
+    "egg_pt": [
+     50.3,
+     63.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Pro Max portrait",
+    "egg_pt": [
+     59.0,
+     74.8
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad 13\" portrait",
+    "egg_pt": [
+     138.4,
+     175.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad 13\" landscape",
+    "egg_pt": [
+     138.4,
+     175.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Split View 1/3",
+    "egg_pt": [
+     42.9,
+     54.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Split View 1/2 landscape",
+    "egg_pt": [
+     90.9,
+     115.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPad Slide Over",
+    "egg_pt": [
+     42.9,
+     54.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "Stage Manager short window",
+    "egg_pt": [
+     56.3,
+     71.4
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo outer (compact)",
+    "egg_pt": [
+     52.3,
+     66.3
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo inner (asymmetric insets)",
+    "egg_pt": [
+     115.3,
+     146.2
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   },
+   {
+    "window": "iPhone Duo Split View half",
+    "egg_pt": [
+     60.1,
+     76.2
+    ],
+    "on_screen": true,
+    "in_safe": true,
+    "overlaps": []
+   }
+  ]
+ },
+ "result": "pass",
+ "failed_checks": []
+}
