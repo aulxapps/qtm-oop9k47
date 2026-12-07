@@ -144,7 +144,96 @@ check(cw.get('carwash_drop', {}).get('size') == (64, 128) and 'Sprites' not in c
 abc = [n for n in C.load_spec('alphabetVillage', CSV) if n['name'].startswith('abc_block_') and n['kind'] == 'sprite']
 check(len(abc) == 26, f'abc_block_a..z = 26 files ({len(abc)})')
 
-print(f'Flagship candidate preflight (synthetic fixtures, 13 rule groups): {len(FAILS)} fails')
+# 14. grouped clip notation ('a|b|c + _happy_00..07 and _eat_00..07'): exact expansion, fail-closed parsing, and
+#     complete / missing / unexpected / duplicate / malformed / wrong-size frames (synthetic fixtures only)
+REAL_CSV = os.path.join(C.ROOT, 'art/handoff/flagship_assets.csv')
+dino = C.load_spec('dinoNursery', REAL_CSV)
+grp = [e for e in dino if e.get('group')]
+want = {f'{b}_{s}_{k:02d}' for b in ('baby_longneck', 'baby_trex', 'baby_triceratops') for s in ('happy', 'eat') for k in range(8)}
+check({e['name'] for e in grp} == want and len(grp) == 48, f'14: real sheet should give the 48 baby clip frames, got {len(grp)}')
+check(all(tuple(e['size']) == (760, 900) and e['path'].startswith('PoopMachine/Art/Objects/') and e['kind'] == 'frame' for e in grp),
+      '14: baby clip frames should be 760x900 in Art/Objects')
+check(len(dino) == 59 and {'dino_egg_spotty', 'dino_nest', 'dino_tub', 'dino_egg_wobble_05'} <= {e['name'] for e in dino},
+      '14: the egg/nest/tub/wobble rows must stay as before')
+check(not any(e['name'].startswith('obj_baby') for e in dino), "14: the '(exist)' stills must not be expected")
+
+HDR = 'game,kind,path or key,pixels,format,animation clip (frames),purpose / prompt\n'
+# the real egg row first, as in the sheet: it makes 'dino_' the game prefix, so unknown baby_* files are judged by the
+# grouped-clip rule (fail closed), not by the prefix rule
+EGG = ('dinoNursery,art,PoopMachine/Art/Objects/obj_egg_cracked.png (exists) + dino_egg_spotty/stripy/dotty.png,640x820,'
+       '"sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, bottom-centre anchor",dino_egg_wobble_00..05 (6 f per egg),eggs\n')
+ROW = ('dinoNursery,art,PoopMachine/Art/Objects/obj_baby_longneck/trex/triceratops (exist) + clips,760x900,'
+       '"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, bottom-centre anchor, same canvas as the stills",'
+       '"{clip}",babies\n')
+
+
+def mini_csv(d, clip='baby_longneck|baby_trex|baby_triceratops + _happy_00..07 and _eat_00..07 (8 f each)', extra=''):
+    p = os.path.join(d, 'sheet.csv')
+    open(p, 'w', encoding='utf-8').write(HDR + EGG + ROW.format(clip=clip) + extra)
+    return p
+
+
+def frames(d, clip='baby_longneck_happy', n=8, size=(760, 900)):
+    W, H = size
+    for k in range(n):
+        sprite(os.path.join(d, f'{clip}_{k:02d}.png'), size, (100 + k, 60, W - 100 + k, H - 24))   # bottom on the margin line
+
+
+def drun(d, sheet):
+    return C.run(d, 'dinoNursery', csv_path=sheet, baseline_path=os.path.join(d, 'none.json'))
+
+
+with tempfile.TemporaryDirectory() as root:
+    sheet = mini_csv(root)
+    # complete clip: eight concrete passes, the other five clips listed as missing, nothing fails
+    d = os.path.join(root, 'complete'); os.mkdir(d); frames(d); manifest(d)
+    r = drun(d, sheet)
+    check(len(r['ok']) == 8 and not r['fails'], f'14 complete: expected 8 pass 0 fail, got {len(r["ok"])} / {r["fails"]}')
+    baby_missing = [m for m in r['missing'] if m.startswith('baby_')]
+    check(len(baby_missing) == 5 and 'baby_trex_eat_00..07 (8 frames)' in baby_missing, f'14 complete: missing list {r["missing"]}')
+    # all six clips complete: 48 passes
+    d = os.path.join(root, 'all'); os.mkdir(d)
+    for c in sorted({e['clip'] for e in C.load_spec('dinoNursery', sheet) if e.get('group')}): frames(d, c)
+    manifest(d); r = drun(d, sheet)
+    check(len(r['ok']) == 48 and not r['fails'] and not [m for m in r['missing'] if m.startswith('baby_')],
+          f'14 all: expected 48 pass, got {len(r["ok"])} / {r["fails"][:2]}')
+
+    def dcase(label, mutate, needle, sheet_=None):
+        d = os.path.join(root, label); os.mkdir(d); frames(d); mutate(d); manifest(d)
+        r = drun(d, sheet_ or sheet)
+        check(any(needle in f for f in r['fails']), f'14 {label}: expected a fail containing {needle!r}, got {r["fails"]}')
+        return r
+    # missing frame: a clip is delivered whole
+    dcase('missing', lambda d: os.remove(os.path.join(d, 'baby_longneck_happy_03.png')), 'clip baby_longneck_happy: 7/8 frames supplied, missing baby_longneck_happy_03')
+    # unexpected: a ninth frame, a stray copy, an unlisted clip of a grouped sprite
+    dcase('extra', lambda d: frames(d, n=9), 'baby_longneck_happy_08.png: beyond the 8-frame clip baby_longneck_happy_00..07')
+    dcase('copy', lambda d: sprite(os.path.join(d, 'baby_longneck_happy_00 copy.png'), (760, 900), (100, 60, 660, 876)),
+          'baby_longneck_happy_00 copy.png: not in flagship_assets.csv')
+    dcase('unlisted', lambda d: frames(d, 'baby_longneck_dance', 1), 'baby_longneck_dance_00.png: not in flagship_assets.csv')
+    # duplicate: one frame in two spellings
+    dcase('duplicate', lambda d: sprite(os.path.join(d, 'baby_longneck_happy_03.PNG'), (760, 900), (100, 60, 660, 876)), 'duplicate name')
+    # wrong size / mode / margin / undecodable frame
+    dcase('size', lambda d: sprite(os.path.join(d, 'baby_longneck_happy_05.png'), (764, 900), (4, 4, 760, 896)), 'baby_longneck_happy_05.png: is 764x900, expected 760x900')
+    dcase('mode', lambda d: Image.new('RGB', (760, 900), (240, 220, 200)).save(os.path.join(d, 'baby_longneck_happy_02.png')), 'expected RGBA')
+    dcase('margin', lambda d: sprite(os.path.join(d, 'baby_longneck_happy_06.png'), (760, 900), (4, 4, 756, 896)), 'clear margin')
+    dcase('broken', lambda d: open(os.path.join(d, 'baby_longneck_happy_01.png'), 'wb').write(b'not a png'), 'cannot be decoded')
+    # malformed notation stops the check (fail closed) instead of silently expecting nothing
+    for bad in ('baby_longneck|baby_trex + _happy_00..7', 'baby_longneck + _happy_07..00', 'baby_longneck|baby_longneck + _happy_00..07',
+                'baby_longneck + _happy_00..07 and _happy_00..07', 'baby_longneck + _happy_00..07 or _eat_00..07',
+                'baby_longneck + happy_00..07', 'happy frames 00..07'):
+        try:
+            C.load_spec('dinoNursery', mini_csv(root, bad)); check(False, f'14 malformed: {bad!r} should raise')
+        except ValueError:
+            pass
+    try:   # a simple clip on a row with no deliverable base sprite
+        C.load_spec('dinoNursery', mini_csv(root, 'baby_longneck_happy_00..07 (8 f)')); check(False, '14: clip without base sprite should raise')
+    except ValueError:
+        pass
+    # descriptive cells without a frame range stay accepted ('(rotated in code)', '6 f')
+    check(not [e for e in C.load_spec('dinoNursery', mini_csv(root, '(rotated in code)')) if e['name'].startswith('baby_')],
+          '14: descriptive clip cell should expect nothing from that row')
+
+print(f'Flagship candidate preflight (synthetic fixtures, 14 rule groups): {len(FAILS)} fails')
 if __name__ == '__main__':                      # check_logic loads this with runpy and reads FAILS: never exit there
     for f in FAILS: print('FAIL', f)
     sys.exit(1 if FAILS else 0)

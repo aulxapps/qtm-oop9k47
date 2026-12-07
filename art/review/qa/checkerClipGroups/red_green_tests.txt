@@ -1,0 +1,26 @@
+# The new tests (rule group 14) run against the ORIGINAL checker (premium/wonderverse@49326ac): expected to fail
+Flagship candidate preflight (synthetic fixtures, 14 rule groups): 21 fails
+FAIL 14: real sheet should give the 48 baby clip frames, got 0
+FAIL 14: the egg/nest/tub/wobble rows must stay as before
+FAIL 14 complete: expected 8 pass 0 fail, got 0 / []
+FAIL 14 complete: missing list ['dino_egg_wobble_00..05 (6 frames)', 'dino_egg_spotty.png', 'dino_egg_stripy.png', 'dino_egg_dotty.png']
+FAIL 14 all: expected 48 pass, got 0 / []
+FAIL 14 missing: expected a fail containing 'clip baby_longneck_happy: 7/8 frames supplied, missing baby_longneck_happy_03', got []
+FAIL 14 extra: expected a fail containing 'baby_longneck_happy_08.png: beyond the 8-frame clip baby_longneck_happy_00..07', got []
+FAIL 14 copy: expected a fail containing 'baby_longneck_happy_00 copy.png: not in flagship_assets.csv', got []
+FAIL 14 unlisted: expected a fail containing 'baby_longneck_dance_00.png: not in flagship_assets.csv', got []
+FAIL 14 size: expected a fail containing 'baby_longneck_happy_05.png: is 764x900, expected 760x900', got []
+FAIL 14 mode: expected a fail containing 'expected RGBA', got []
+FAIL 14 margin: expected a fail containing 'clear margin', got []
+FAIL 14 broken: expected a fail containing 'cannot be decoded', got []
+FAIL 14 malformed: 'baby_longneck|baby_trex + _happy_00..7' should raise
+FAIL 14 malformed: 'baby_longneck + _happy_07..00' should raise
+FAIL 14 malformed: 'baby_longneck|baby_longneck + _happy_00..07' should raise
+FAIL 14 malformed: 'baby_longneck + _happy_00..07 and _happy_00..07' should raise
+FAIL 14 malformed: 'baby_longneck + _happy_00..07 or _eat_00..07' should raise
+FAIL 14 malformed: 'baby_longneck + happy_00..07' should raise
+FAIL 14 malformed: 'happy frames 00..07' should raise
+FAIL 14: clip without base sprite should raise
+
+# The same tests against the fixed checker on this branch
+Flagship candidate preflight (synthetic fixtures, 14 rule groups): 0 fails

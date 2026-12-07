@@ -1,0 +1,22 @@
+default checker on the strict (CSV canvas): 8 supplied, 8 pass, 0 fail
+default checker on the fit proposal (still canvas): 8 supplied, 0 pass, 8 fail
+   FAIL baby_longneck_happy_00.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_01.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_02.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_03.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_04.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_05.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_06.png: is 764x900, expected 760x900
+   FAIL baby_longneck_happy_07.png: is 764x900, expected 760x900
+
+accepted still obj_baby_longneck.png: 764x900, clear margin left/top/right/bottom (4, 4, 4, 4)
+fit frame 00: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 4, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 01: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 75, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 02: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (8, 37, 7, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 03: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 14, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 04: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 35, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 05: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 18, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 06: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 35, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 07: 764x900 (CSV 760x900: DIFFERENT; still: same); margin l/t/r/b (4, 8, 4, 4) (CSV needs >= 24 on every side: NO); bottom-centre feet 4 px above the edge (CSV 24+-4)
+fit frame 00 byte-identical to the accepted still: True
+Exception, stated plainly: the fit frames are on the still's 764x900 canvas with a 4 px margin, so the default checker rejects every one on size (and would on margin). They are a review-only alternative that removes the 6.3 % size jump; the checker, the 24 px rule, the CSV and the stills are unchanged.

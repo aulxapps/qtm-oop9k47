@@ -1,0 +1,12 @@
+parsed spec alphabetVillage        identical
+parsed spec carWash                identical
+parsed spec counting               identical
+parsed spec dinoNursery            changed: 11 -> 59 expected files
+parsed spec ultimatePoopMachine    identical
+run carWash                        identical (full JSON)
+run counting                       identical (full JSON)
+run dinoNursery                    before: 0 pass 0 fail 8 notes -> after: 8 pass 0 fail 0 notes
+run dinoNursery (fit proposal)     before: 0 pass 0 fail 8 notes -> after: 0 pass 8 fail 0 notes
+run ultimatePoopMachine            identical (full JSON)
+dino entries from before kept unchanged: True
+strict dc28765 passes: baby_longneck_happy_00.png, baby_longneck_happy_01.png, baby_longneck_happy_02.png, baby_longneck_happy_03.png, baby_longneck_happy_04.png, baby_longneck_happy_05.png, baby_longneck_happy_06.png, baby_longneck_happy_07.png
