@@ -1,0 +1,19 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac",
+ "group": "Car Wash particle textures (foam, water drop, shine). This delivery adds the two missing ones; carwash_drop.png is reused unchanged from claude/carwash-drop-candidate@2f08c29 (sha256 9659ccad0b99a353fc8b15bc2c30d3a070c89ddc67d4e125b99b723be794490b) and is not copied here.",
+ "files": [
+  {
+   "file": "carwash_foam.png",
+   "sha256": "976eee305eb96c61b87adba4740a2482f6ebee5f4d427ca10693e3b9f525c0f1",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashParticles/make_particles.py (sphere / astroid-star height fields, diffuse + specular light, 8x supersampled; numpy + Pillow, deterministic). No image generation service, photos or third-party art.",
+   "generator_sha256": "36db7d201dd013691ce330a27d103b3cbf2845d7e6084c3ec9e9030af391a3c4"
+  },
+  {
+   "file": "carwash_sparkle.png",
+   "sha256": "fc2b4ce349c40cc6daf14946b04bdb82f5686366b51478cc6499fd668263305b",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashParticles/make_particles.py (sphere / astroid-star height fields, diffuse + specular light, 8x supersampled; numpy + Pillow, deterministic). No image generation service, photos or third-party art.",
+   "generator_sha256": "36db7d201dd013691ce330a27d103b3cbf2845d7e6084c3ec9e9030af391a3c4"
+  }
+ ]
+}
