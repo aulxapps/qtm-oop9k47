@@ -1,0 +1,50 @@
+{
+ "status": "review-only",
+ "egg": "stripy",
+ "clip": "dino_egg_wobble (CSV shared name)",
+ "proposed_name": "dino_egg_stripy_wobble",
+ "frames": 6,
+ "fps": 12,
+ "source_still": {
+  "file": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png",
+  "sha256": "c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069"
+ },
+ "files": [
+  {
+   "file": "dino_egg_wobble_00.png",
+   "sha256": "c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069",
+   "generator_sha256": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52",
+   "source": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png (sha256 c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069) - byte-identical copy (rest frame)"
+  },
+  {
+   "file": "dino_egg_wobble_01.png",
+   "sha256": "52faf7563320db6117ea8d3cd6e79a84bd226039d4055ffb57e514ca5a6bafee",
+   "generator_sha256": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52",
+   "source": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png (sha256 c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069) - deterministic bottom-anchored warp"
+  },
+  {
+   "file": "dino_egg_wobble_02.png",
+   "sha256": "115738ceb96e2109afdd5db646c772a0474aafb7b22b124006791a2870e11dc4",
+   "generator_sha256": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52",
+   "source": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png (sha256 c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069) - deterministic bottom-anchored warp"
+  },
+  {
+   "file": "dino_egg_wobble_03.png",
+   "sha256": "1ea92714aaf23b83b577380efd9732b8f08e2f836a89bbf7efa3bf05e6e3571c",
+   "generator_sha256": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52",
+   "source": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png (sha256 c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069) - deterministic bottom-anchored warp"
+  },
+  {
+   "file": "dino_egg_wobble_04.png",
+   "sha256": "a66fc0344e816d6c0b1b41fc730e1b1842243de50a093f8bf46ad417d55b3e85",
+   "generator_sha256": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52",
+   "source": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png (sha256 c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069) - deterministic bottom-anchored warp"
+  },
+  {
+   "file": "dino_egg_wobble_05.png",
+   "sha256": "93289ae2394afe2c105c86c8e8f2b721717b0c23cdb489076691cf0761689d19",
+   "generator_sha256": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52",
+   "source": "art/review/proposals/dino_eggs_opacity_balance/stills/dino_egg_stripy.png (sha256 c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069) - deterministic bottom-anchored warp"
+  }
+ ]
+}

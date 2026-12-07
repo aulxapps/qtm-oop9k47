@@ -1,0 +1,49 @@
+{
+ "status": "review-only",
+ "stills": {
+  "dino_egg_spotty.png": "0789acb281074a5d11fc3cbe0e83dc3b897e20825a09aea07fc6eca97af9daa1",
+  "dino_egg_stripy.png": "c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069",
+  "dino_egg_dotty.png": "48ea340c3ff2f3202bf91ab3b22d22fcad0262b0d9cce67a5d429cbfef96c898"
+ },
+ "source_stills_a225b62": {
+  "dino_egg_spotty.png": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+  "dino_egg_stripy.png": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+  "dino_egg_dotty.png": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1"
+ },
+ "generators": {
+  "art/review/qa/dinoEggsOpacityBalance/make_eggs_opaque_balanced.py": "5d0c30f41c44eb84bc7f2df4b5a344a6b82f6171ee7eeebaaf4ca2c03647ab73",
+  "art/review/qa/dinoEggsOpacityBalance/make_egg_wobble.py": "66383aaa5bedbf17b4ffa768ca1bf8721ccb8168991c1a26998b27dd0f118c52"
+ },
+ "csv_name": "dino_egg_wobble_00..05 (6 f per egg) is one shared name, so each egg keeps its own wobble subfolder",
+ "proposed_per_egg_names (documentation only)": {
+  "spotty": "dino_egg_spotty_wobble_00..05",
+  "stripy": "dino_egg_stripy_wobble_00..05",
+  "dotty": "dino_egg_dotty_wobble_00..05"
+ },
+ "wobble": {
+  "spotty": {
+   "dino_egg_wobble_00.png": "0789acb281074a5d11fc3cbe0e83dc3b897e20825a09aea07fc6eca97af9daa1",
+   "dino_egg_wobble_01.png": "5b585654028b204df37a3950c669415a53cda54f1def9e6e66be6d08574fcc3d",
+   "dino_egg_wobble_02.png": "00cade59d5c18def74b23b764af320721a8f96dc57c950d25f1cbb6da52dda3e",
+   "dino_egg_wobble_03.png": "108225f8d52f264cc07a6bce43ad477210ce4c39a7f4caf9c228b5b7127bfbca",
+   "dino_egg_wobble_04.png": "43b9771809acbfff5cf674dea31362b034538a7c928e10626264ee9bdee73252",
+   "dino_egg_wobble_05.png": "b590827f0e56e7e1d2cc833ca9e37e825b61eb3eb00223f55afb4ca9d8b5858b"
+  },
+  "stripy": {
+   "dino_egg_wobble_00.png": "c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069",
+   "dino_egg_wobble_01.png": "52faf7563320db6117ea8d3cd6e79a84bd226039d4055ffb57e514ca5a6bafee",
+   "dino_egg_wobble_02.png": "115738ceb96e2109afdd5db646c772a0474aafb7b22b124006791a2870e11dc4",
+   "dino_egg_wobble_03.png": "1ea92714aaf23b83b577380efd9732b8f08e2f836a89bbf7efa3bf05e6e3571c",
+   "dino_egg_wobble_04.png": "a66fc0344e816d6c0b1b41fc730e1b1842243de50a093f8bf46ad417d55b3e85",
+   "dino_egg_wobble_05.png": "93289ae2394afe2c105c86c8e8f2b721717b0c23cdb489076691cf0761689d19"
+  },
+  "dotty": {
+   "dino_egg_wobble_00.png": "48ea340c3ff2f3202bf91ab3b22d22fcad0262b0d9cce67a5d429cbfef96c898",
+   "dino_egg_wobble_01.png": "1b9921f2b2c198b13e6867a24ae70b74feb337d2bfdd475d74d779d61de010e1",
+   "dino_egg_wobble_02.png": "a41d0aeeb2cfb2c5a5c9d78b7e32ef0caab5dd03b6bf33c0a27f0b4a2979182a",
+   "dino_egg_wobble_03.png": "f2f3d0c9845f76dabe3366e4b1e70419739b1322b06017cc67c3ac2732e0b2a3",
+   "dino_egg_wobble_04.png": "b564f1e995c4840ffde59ad626c8202ee4d010cd8a30c89d8eecf7a586331e08",
+   "dino_egg_wobble_05.png": "755a1a0d1be0bc1035380037e172a0ab5086da2caabb84cb2bffbdc1b2d38b82"
+  }
+ }
+}

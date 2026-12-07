@@ -1,0 +1,15 @@
+PASS  checker 8a38a65 on the new stills folder: 3 pass, 0 fail  3 pass, 0 fail
+PASS  stills: SHA-256 manifest matches; sources are the exact a225b62 stills recorded in its manifest
+PASS  640x820 RGBA, 24 px band fully clear (alpha 0), bottom on the 24 px line (row 795), centred within 3 %  {'spotty': ((24, 29, 616, 796), 0), 'stripy': ((26, 37, 615, 796), 0), 'dotty': ((24, 45, 616, 796), 0)}
+PASS  shells solid: 100 % of each shell interior is alpha 255 (was 0 %); outline keeps an antialiased ramp  {'spotty': (0.0, 100.0, 4027, 4027), 'stripy': (0.0, 100.0, 6424, 11278), 'dotty': (0.0, 100.0, 4145, 4145)}
+PASS  spotty/dotty: RGB byte-identical wherever visible, alpha changed only where the source was >= 240 (pastel shading and patterns untouched)
+PASS  stripy proportions kept (content aspect within 0.5 %), colours kept (palette distance < 0.03)  (0.7766, 0.776, 0.004, 0.657)
+PASS  size balance: the tallest-to-shortest content height spread is within 3 % (was 18.2 %)  {'heights_before': {'spotty': 767, 'stripy': 649, 'dotty': 751}, 'heights_after': {'spotty': 767, 'stripy': 759, 'dotty': 751}, 'widths_before': {'spotty': 592, 'stripy': 504, 'dotty': 592}, 'widths_after': {'spotty': 592, 'stripy': 589, 'dotty': 592}, 'height_spread_before_pct': 18.2, 'height_spread_after_pct': 2.1, 'stripy_scale': 1.1695}
+PASS  straight alpha: no new fringe, colourless clear pixels, edges no darker than the source (3-level tolerance)  {'spotty': (0.38, 0.38, -19.8, -19.8), 'stripy': (0.0, 0.0, -2.1, -2.1), 'dotty': (0.0, 0.0, -6.8, -6.8)}
+PASS  checker 8a38a65 on each regenerated wobble subfolder: 6 pass, 0 fail  {'spotty': 6, 'stripy': 6, 'dotty': 6}
+PASS  wobble groups: exactly dino_egg_wobble_00..05 + manifest, hashes match, frame 00 byte-identical to the new still (continuity)
+PASS  wobble frames: 24 px band fully clear; base steady (bottom within 3 px, centre within 2 px); shells 100 % solid in every frame  {'spotty': ([795, 794, 794, 794, 794, 794], [314.0, 314.0, 314.0, 314.0, 314.0, 314.0], 100.0), 'stripy': ([795, 793, 793, 793, 793, 793], [315.5, 315.5, 315.5, 315.5, 315.5, 315.5], 100.0), 'dotty': ([795, 794, 794, 794, 794, 794], [318.5, 319.0, 319.0, 319.0, 319.0, 318.5], 100.0)}
+PASS  wobble alpha/loop: no new fringe, colourless clear pixels, edges within 3 levels of the still; 6 unique frames; 05->00 inside the step range; palette < 0.05  {'spotty': ([9.52, 7.49, 5.46, 4.47, 2.74], 2.57), 'stripy': ([9.7, 7.1, 4.69, 3.56, 1.99], 1.9), 'dotty': ([7.37, 5.84, 5.01, 4.07, 2.46], 1.96)}
+PASS  naming limitation (reported, not changed): the 18 proposed per-egg names are rejected as not in the CSV  0 pass, 18 rejected
+PASS  14 adaptive windows, before and after: all eggs inside the safe area, clear of the back button, tub and each other  stripy apparent height vs the mean of the other two: before -14.5 %, after 0.0 % (same in every window)
+RESULT: pass (14/14 checks pass)

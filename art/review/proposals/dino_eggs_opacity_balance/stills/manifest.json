@@ -1,0 +1,25 @@
+{
+ "status": "review-only candidates (opaque shells, balanced stripy size); not bundled, not approved",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "supersedes_for_review": "chatgpt/dino-eggs-tier1@a225b62f77f2e0c8bbcdab35161027c326a94cea stills (unchanged there)",
+ "files": [
+  {
+   "file": "dino_egg_spotty.png",
+   "sha256": "0789acb281074a5d11fc3cbe0e83dc3b897e20825a09aea07fc6eca97af9daa1",
+   "generator_sha256": "5d0c30f41c44eb84bc7f2df4b5a344a6b82f6171ee7eeebaaf4ca2c03647ab73",
+   "source": "chatgpt/dino-eggs-tier1@a225b62f77f2e0c8bbcdab35161027c326a94cea dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f): shell made solid (alpha >= 240 -> 255; lower alpha unchanged); RGB unchanged"
+  },
+  {
+   "file": "dino_egg_stripy.png",
+   "sha256": "c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069",
+   "generator_sha256": "5d0c30f41c44eb84bc7f2df4b5a344a6b82f6171ee7eeebaaf4ca2c03647ab73",
+   "source": "chatgpt/dino-eggs-tier1@a225b62f77f2e0c8bbcdab35161027c326a94cea dino_egg_stripy.png (sha256 49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f): uniform 1.1695x scale about the bottom-centre to the mean spotty/dotty height, then shell made solid (alpha >= 240 -> 255; lower alpha unchanged, incl. the soft contact shadow); RGB unchanged"
+  },
+  {
+   "file": "dino_egg_dotty.png",
+   "sha256": "48ea340c3ff2f3202bf91ab3b22d22fcad0262b0d9cce67a5d429cbfef96c898",
+   "generator_sha256": "5d0c30f41c44eb84bc7f2df4b5a344a6b82f6171ee7eeebaaf4ca2c03647ab73",
+   "source": "chatgpt/dino-eggs-tier1@a225b62f77f2e0c8bbcdab35161027c326a94cea dino_egg_dotty.png (sha256 1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1): shell made solid (alpha >= 240 -> 255; lower alpha unchanged); RGB unchanged"
+  }
+ ]
+}

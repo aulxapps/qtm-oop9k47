@@ -1,0 +1,1016 @@
+{
+ "scope": "offline static/image QA only; no build, simulator, XCTest, device or native test",
+ "checks": {
+  "checker 8a38a65 on the new stills folder: 3 pass, 0 fail": {
+   "pass": true,
+   "detail": "3 pass, 0 fail"
+  },
+  "stills: SHA-256 manifest matches; sources are the exact a225b62 stills recorded in its manifest": {
+   "pass": true
+  },
+  "640x820 RGBA, 24 px band fully clear (alpha 0), bottom on the 24 px line (row 795), centred within 3 %": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     [
+      24,
+      29,
+      616,
+      796
+     ],
+     0
+    ],
+    "stripy": [
+     [
+      26,
+      37,
+      615,
+      796
+     ],
+     0
+    ],
+    "dotty": [
+     [
+      24,
+      45,
+      616,
+      796
+     ],
+     0
+    ]
+   }
+  },
+  "shells solid: 100 % of each shell interior is alpha 255 (was 0 %); outline keeps an antialiased ramp": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     0.0,
+     100.0,
+     4027,
+     4027
+    ],
+    "stripy": [
+     0.0,
+     100.0,
+     6424,
+     11278
+    ],
+    "dotty": [
+     0.0,
+     100.0,
+     4145,
+     4145
+    ]
+   }
+  },
+  "spotty/dotty: RGB byte-identical wherever visible, alpha changed only where the source was >= 240 (pastel shading and patterns untouched)": {
+   "pass": true
+  },
+  "stripy proportions kept (content aspect within 0.5 %), colours kept (palette distance < 0.03)": {
+   "pass": true,
+   "detail": [
+    0.7766,
+    0.776,
+    0.004,
+    0.657
+   ]
+  },
+  "size balance: the tallest-to-shortest content height spread is within 3 % (was 18.2 %)": {
+   "pass": true,
+   "detail": {
+    "heights_before": {
+     "spotty": 767,
+     "stripy": 649,
+     "dotty": 751
+    },
+    "heights_after": {
+     "spotty": 767,
+     "stripy": 759,
+     "dotty": 751
+    },
+    "widths_before": {
+     "spotty": 592,
+     "stripy": 504,
+     "dotty": 592
+    },
+    "widths_after": {
+     "spotty": 592,
+     "stripy": 589,
+     "dotty": 592
+    },
+    "height_spread_before_pct": 18.2,
+    "height_spread_after_pct": 2.1,
+    "stripy_scale": 1.1695
+   }
+  },
+  "straight alpha: no new fringe, colourless clear pixels, edges no darker than the source (3-level tolerance)": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     0.38,
+     0.38,
+     -19.8,
+     -19.8
+    ],
+    "stripy": [
+     0.0,
+     0.0,
+     -2.1,
+     -2.1
+    ],
+    "dotty": [
+     0.0,
+     0.0,
+     -6.8,
+     -6.8
+    ]
+   }
+  },
+  "checker 8a38a65 on each regenerated wobble subfolder: 6 pass, 0 fail": {
+   "pass": true,
+   "detail": {
+    "spotty": 6,
+    "stripy": 6,
+    "dotty": 6
+   }
+  },
+  "wobble groups: exactly dino_egg_wobble_00..05 + manifest, hashes match, frame 00 byte-identical to the new still (continuity)": {
+   "pass": true
+  },
+  "wobble frames: 24 px band fully clear; base steady (bottom within 3 px, centre within 2 px); shells 100 % solid in every frame": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     [
+      795,
+      794,
+      794,
+      794,
+      794,
+      794
+     ],
+     [
+      314.0,
+      314.0,
+      314.0,
+      314.0,
+      314.0,
+      314.0
+     ],
+     100.0
+    ],
+    "stripy": [
+     [
+      795,
+      793,
+      793,
+      793,
+      793,
+      793
+     ],
+     [
+      315.5,
+      315.5,
+      315.5,
+      315.5,
+      315.5,
+      315.5
+     ],
+     100.0
+    ],
+    "dotty": [
+     [
+      795,
+      794,
+      794,
+      794,
+      794,
+      794
+     ],
+     [
+      318.5,
+      319.0,
+      319.0,
+      319.0,
+      319.0,
+      318.5
+     ],
+     100.0
+    ]
+   }
+  },
+  "wobble alpha/loop: no new fringe, colourless clear pixels, edges within 3 levels of the still; 6 unique frames; 05->00 inside the step range; palette < 0.05": {
+   "pass": true,
+   "detail": {
+    "spotty": [
+     [
+      9.52,
+      7.49,
+      5.46,
+      4.47,
+      2.74
+     ],
+     2.57
+    ],
+    "stripy": [
+     [
+      9.7,
+      7.1,
+      4.69,
+      3.56,
+      1.99
+     ],
+     1.9
+    ],
+    "dotty": [
+     [
+      7.37,
+      5.84,
+      5.01,
+      4.07,
+      2.46
+     ],
+     1.96
+    ]
+   }
+  },
+  "naming limitation (reported, not changed): the 18 proposed per-egg names are rejected as not in the CSV": {
+   "pass": true,
+   "detail": "0 pass, 18 rejected"
+  },
+  "14 adaptive windows, before and after: all eggs inside the safe area, clear of the back button, tub and each other": {
+   "pass": true,
+   "detail": "stripy apparent height vs the mean of the other two: before -14.5 %, after 0.0 % (same in every window)"
+  }
+ },
+ "checker": {
+  "commit": "8a38a65cb542d9010216f4f0619c57b61772ff6e",
+  "sha256": "449136a573371d2090b50aa8216837d9b0247799c56ca223b52c126fdee7b7ed",
+  "csv_identical_to_base": true,
+  "stills": {
+   "pass": [
+    "dino_egg_dotty.png",
+    "dino_egg_spotty.png",
+    "dino_egg_stripy.png"
+   ],
+   "fail": []
+  }
+ },
+ "stills": {
+  "spotty": {
+   "size_mode": true,
+   "margin_band_alpha_max": 0,
+   "box_before": [
+    24,
+    29,
+    616,
+    796
+   ],
+   "box_after": [
+    24,
+    29,
+    616,
+    796
+   ],
+   "content_before": [
+    592,
+    767
+   ],
+   "content_after": [
+    592,
+    767
+   ],
+   "aspect_before": 0.7718,
+   "aspect_after": 0.7718,
+   "bottom_row_after": 795,
+   "centre_x_after": 320.0,
+   "shell_alpha255_pct_before": 0.0,
+   "shell_alpha255_pct_after": 100.0,
+   "shell_alpha_before_range": [
+    249,
+    254
+   ],
+   "outline_partial_px_before": 4027,
+   "outline_partial_px_after": 4027,
+   "fringe_pct_before": 0.38,
+   "fringe_pct_after": 0.38,
+   "edge_rel_before": -19.8,
+   "edge_rel_after": -19.8,
+   "clear_px_colour_after": 0,
+   "rgb_identical_where_visible": true,
+   "alpha_changed_only_where_source_ge_240": true,
+   "palette_distance_to_source": 0.0,
+   "detail_ratio_to_source": 1.0
+  },
+  "stripy": {
+   "size_mode": true,
+   "margin_band_alpha_max": 0,
+   "box_before": [
+    68,
+    147,
+    572,
+    796
+   ],
+   "box_after": [
+    26,
+    37,
+    615,
+    796
+   ],
+   "content_before": [
+    504,
+    649
+   ],
+   "content_after": [
+    589,
+    759
+   ],
+   "aspect_before": 0.7766,
+   "aspect_after": 0.776,
+   "bottom_row_after": 795,
+   "centre_x_after": 320.5,
+   "shell_alpha255_pct_before": 0.0,
+   "shell_alpha255_pct_after": 100.0,
+   "shell_alpha_before_range": [
+    247,
+    254
+   ],
+   "outline_partial_px_before": 6424,
+   "outline_partial_px_after": 11278,
+   "fringe_pct_before": 0.0,
+   "fringe_pct_after": 0.0,
+   "edge_rel_before": -2.1,
+   "edge_rel_after": -2.1,
+   "clear_px_colour_after": 0,
+   "rgb_identical_where_visible": null,
+   "alpha_changed_only_where_source_ge_240": null,
+   "palette_distance_to_source": 0.004,
+   "detail_ratio_to_source": 0.657
+  },
+  "dotty": {
+   "size_mode": true,
+   "margin_band_alpha_max": 0,
+   "box_before": [
+    24,
+    45,
+    616,
+    796
+   ],
+   "box_after": [
+    24,
+    45,
+    616,
+    796
+   ],
+   "content_before": [
+    592,
+    751
+   ],
+   "content_after": [
+    592,
+    751
+   ],
+   "aspect_before": 0.7883,
+   "aspect_after": 0.7883,
+   "bottom_row_after": 795,
+   "centre_x_after": 320.0,
+   "shell_alpha255_pct_before": 0.0,
+   "shell_alpha255_pct_after": 100.0,
+   "shell_alpha_before_range": [
+    248,
+    254
+   ],
+   "outline_partial_px_before": 4145,
+   "outline_partial_px_after": 4145,
+   "fringe_pct_before": 0.0,
+   "fringe_pct_after": 0.0,
+   "edge_rel_before": -6.8,
+   "edge_rel_after": -6.8,
+   "clear_px_colour_after": 0,
+   "rgb_identical_where_visible": true,
+   "alpha_changed_only_where_source_ge_240": true,
+   "palette_distance_to_source": 0.0,
+   "detail_ratio_to_source": 1.0
+  }
+ },
+ "size_balance": {
+  "heights_before": {
+   "spotty": 767,
+   "stripy": 649,
+   "dotty": 751
+  },
+  "heights_after": {
+   "spotty": 767,
+   "stripy": 759,
+   "dotty": 751
+  },
+  "widths_before": {
+   "spotty": 592,
+   "stripy": 504,
+   "dotty": 592
+  },
+  "widths_after": {
+   "spotty": 592,
+   "stripy": 589,
+   "dotty": 592
+  },
+  "height_spread_before_pct": 18.2,
+  "height_spread_after_pct": 2.1,
+  "stripy_scale": 1.1695
+ },
+ "wobble": {
+  "spotty": {
+   "checker": {
+    "pass": 6,
+    "fail": []
+   },
+   "exact_files": true,
+   "hashes_match_manifest": true,
+   "frame00_is_new_still": true,
+   "margin_band_alpha_max": 0,
+   "bottom_rows": [
+    795,
+    794,
+    794,
+    794,
+    794,
+    794
+   ],
+   "base_centre_x": [
+    314.0,
+    314.0,
+    314.0,
+    314.0,
+    314.0,
+    314.0
+   ],
+   "shell_alpha255_pct": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "fringe_pct": [
+    0.38,
+    0.29,
+    0.08,
+    0.12,
+    0.04,
+    0.08
+   ],
+   "edge_rel": [
+    -19.8,
+    -18.0,
+    -18.2,
+    -17.9,
+    -18.0,
+    -18.0
+   ],
+   "clear_px_colour_max": 0,
+   "distinct_frames": 6,
+   "steps": [
+    9.52,
+    7.49,
+    5.46,
+    4.47,
+    2.74
+   ],
+   "seam_05_to_00": 2.57,
+   "palette_distance": [
+    0.0,
+    0.002,
+    0.002,
+    0.002,
+    0.002,
+    0.002
+   ]
+  },
+  "stripy": {
+   "checker": {
+    "pass": 6,
+    "fail": []
+   },
+   "exact_files": true,
+   "hashes_match_manifest": true,
+   "frame00_is_new_still": true,
+   "margin_band_alpha_max": 0,
+   "bottom_rows": [
+    795,
+    793,
+    793,
+    793,
+    793,
+    793
+   ],
+   "base_centre_x": [
+    315.5,
+    315.5,
+    315.5,
+    315.5,
+    315.5,
+    315.5
+   ],
+   "shell_alpha255_pct": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "fringe_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "edge_rel": [
+    -2.1,
+    -3.0,
+    -3.1,
+    -2.9,
+    -2.5,
+    -2.8
+   ],
+   "clear_px_colour_max": 0,
+   "distinct_frames": 6,
+   "steps": [
+    9.7,
+    7.1,
+    4.69,
+    3.56,
+    1.99
+   ],
+   "seam_05_to_00": 1.9,
+   "palette_distance": [
+    0.0,
+    0.002,
+    0.002,
+    0.002,
+    0.002,
+    0.002
+   ]
+  },
+  "dotty": {
+   "checker": {
+    "pass": 6,
+    "fail": []
+   },
+   "exact_files": true,
+   "hashes_match_manifest": true,
+   "frame00_is_new_still": true,
+   "margin_band_alpha_max": 0,
+   "bottom_rows": [
+    795,
+    794,
+    794,
+    794,
+    794,
+    794
+   ],
+   "base_centre_x": [
+    318.5,
+    319.0,
+    319.0,
+    319.0,
+    319.0,
+    318.5
+   ],
+   "shell_alpha255_pct": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "fringe_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.04,
+    0.0
+   ],
+   "edge_rel": [
+    -6.8,
+    -7.8,
+    -7.6,
+    -7.8,
+    -7.5,
+    -7.7
+   ],
+   "clear_px_colour_max": 0,
+   "distinct_frames": 6,
+   "steps": [
+    7.37,
+    5.84,
+    5.01,
+    4.07,
+    2.46
+   ],
+   "seam_05_to_00": 1.96,
+   "palette_distance": [
+    0.0,
+    0.002,
+    0.002,
+    0.002,
+    0.002,
+    0.002
+   ]
+  }
+ },
+ "naming_limitation": {
+  "csv": "dino_egg_wobble_00..05 (6 f per egg): one shared clip name; the checker validates one egg per folder",
+  "proposed_names_in_one_folder": {
+   "pass": 0,
+   "not_in_csv": 18
+  }
+ },
+ "layouts": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "egg_sprite_pt": [
+    53.9,
+    68.3
+   ],
+   "before": {
+    "egg_heights_pt": [
+     63.9,
+     54.1,
+     62.6
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     63.9,
+     63.3,
+     62.6
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "egg_sprite_pt": [
+    53.9,
+    68.3
+   ],
+   "before": {
+    "egg_heights_pt": [
+     63.9,
+     54.1,
+     62.6
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     63.9,
+     63.3,
+     62.6
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone SE portrait",
+   "egg_sprite_pt": [
+    50.3,
+    63.8
+   ],
+   "before": {
+    "egg_heights_pt": [
+     59.6,
+     50.5,
+     58.4
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     59.6,
+     59.0,
+     58.4
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone SE landscape",
+   "egg_sprite_pt": [
+    50.3,
+    63.8
+   ],
+   "before": {
+    "egg_heights_pt": [
+     59.6,
+     50.5,
+     58.4
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     59.6,
+     59.0,
+     58.4
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "egg_sprite_pt": [
+    59.0,
+    74.8
+   ],
+   "before": {
+    "egg_heights_pt": [
+     70.0,
+     59.2,
+     68.5
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     70.0,
+     69.2,
+     68.5
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "egg_sprite_pt": [
+    138.4,
+    175.4
+   ],
+   "before": {
+    "egg_heights_pt": [
+     164.1,
+     138.9,
+     160.7
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     164.1,
+     162.4,
+     160.7
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "egg_sprite_pt": [
+    138.4,
+    175.4
+   ],
+   "before": {
+    "egg_heights_pt": [
+     164.1,
+     138.9,
+     160.7
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     164.1,
+     162.4,
+     160.7
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "egg_sprite_pt": [
+    42.9,
+    54.4
+   ],
+   "before": {
+    "egg_heights_pt": [
+     50.9,
+     43.1,
+     49.8
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     50.9,
+     50.4,
+     49.8
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "egg_sprite_pt": [
+    90.9,
+    115.3
+   ],
+   "before": {
+    "egg_heights_pt": [
+     107.8,
+     91.2,
+     105.6
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     107.8,
+     106.7,
+     105.6
+    ],
+    "stripy_vs_mean_others_pct": -0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPad Slide Over",
+   "egg_sprite_pt": [
+    42.9,
+    54.4
+   ],
+   "before": {
+    "egg_heights_pt": [
+     50.9,
+     43.1,
+     49.8
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     50.9,
+     50.4,
+     49.8
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "Stage Manager short window",
+   "egg_sprite_pt": [
+    56.3,
+    71.4
+   ],
+   "before": {
+    "egg_heights_pt": [
+     66.8,
+     56.5,
+     65.4
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     66.8,
+     66.1,
+     65.4
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "egg_sprite_pt": [
+    52.3,
+    66.3
+   ],
+   "before": {
+    "egg_heights_pt": [
+     62.0,
+     52.5,
+     60.7
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     62.0,
+     61.4,
+     60.7
+    ],
+    "stripy_vs_mean_others_pct": -0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "egg_sprite_pt": [
+    115.3,
+    146.2
+   ],
+   "before": {
+    "egg_heights_pt": [
+     136.8,
+     115.7,
+     133.9
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     136.8,
+     135.3,
+     133.9
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "egg_sprite_pt": [
+    60.1,
+    76.2
+   ],
+   "before": {
+    "egg_heights_pt": [
+     71.2,
+     60.3,
+     69.8
+    ],
+    "stripy_vs_mean_others_pct": -14.5,
+    "in_safe": true,
+    "overlaps": false
+   },
+   "after": {
+    "egg_heights_pt": [
+     71.2,
+     70.5,
+     69.8
+    ],
+    "stripy_vs_mean_others_pct": 0.0,
+    "in_safe": true,
+    "overlaps": false
+   }
+  }
+ ],
+ "result": "pass",
+ "failed_checks": []
+}
