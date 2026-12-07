@@ -1,0 +1,427 @@
+{
+ "status": "review-only consolidation; not bundled, not approved, not integrated",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "note": "Exact blobs copied from the five source commits; no art regenerated or edited. The roller group comes from the alpha-export fix and supersedes claude/carwash-roller-candidate@f41f5d0 (premultiplied edge fringe). Every entry keeps its source manifest data and adds source_commit/source_branch.",
+ "superseded": [
+  {
+   "commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "branch": "claude/carwash-roller-candidate",
+   "replaced_by": "299632c5b4195c9b5845020794545a53ee05848f",
+   "reason": "grey premultiplied-alpha edge fringe on carwash_brush_roller + spin_00..07"
+  },
+  {
+   "commit": "9cd1e118a5beed7fe7c498fef7a6cc2fdb501fc8",
+   "branch": "claude/carwash-full-candidate-qa",
+   "replaced_by": "this branch",
+   "reason": "consolidated QA set rebuilt with the corrected roller"
+  }
+ ],
+ "clips": {
+  "carwash_brush_spin": {
+   "frames": 8,
+   "loop": true,
+   "still": "carwash_brush_roller.png = frame 00"
+  }
+ },
+ "groups": {
+  "carwash_mud_0..2": "progressive washing: heavy -> medium -> light; same canvas, same centre"
+ },
+ "sources": [
+  {
+   "commit": "2f08c29a4625030e1a99e542a9dd4d19025b89e8",
+   "branch": "claude/carwash-drop-candidate"
+  },
+  {
+   "commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "branch": "claude/carwash-arch-candidate"
+  }
+ ],
+ "files": [
+  {
+   "file": "carwash_arch.png",
+   "sha256": "4b80c1449c6f876a0bfd8b777b193e27e2fcfcdf135ab082265493adc08fa78c",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashArch/make_arch.py (shapes rasterised at 2x, enamel shading from distance fields, diffuse + specular light; numpy/scipy/Pillow, deterministic). No image generation service, photos or third-party art.",
+   "generator_sha256": "55519018e0b185c35cd4a4222713ab110fcc2a1d4af928faec2f6ce5b92aad66",
+   "layout": "bottom-centre: pillar feet on the bottom margin line, centred; transparent opening 73% of width between the pillars",
+   "source_commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "source_branch": "claude/carwash-arch-candidate"
+  },
+  {
+   "file": "carwash_brush_roller.png",
+   "sha256": "652cc8b793f0eddeb1e3c8748ec28219b92d01729fb93c774acf95544ea15937",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "c20fbf792e1b1d934ad2a794a549475e647de48860463df9f53f51d7ddd44fbc",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_00.png",
+   "sha256": "652cc8b793f0eddeb1e3c8748ec28219b92d01729fb93c774acf95544ea15937",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "c20fbf792e1b1d934ad2a794a549475e647de48860463df9f53f51d7ddd44fbc",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_01.png",
+   "sha256": "cac55ebac9f20082ea5abd7257503066bbd025c9855dd9e19bc9cc555f3052f7",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "f53837e4823c62318a977c422047826b1b00183727ff88a8be92536fa740af2d",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_02.png",
+   "sha256": "b531e437482f3f66ee37beb898e6668ae2269c050d8f7eeee5e18569d18ccb53",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "fae5876bab6a156b138e0ef3ae6ccb791f6302f2fde3dbe5aef073d8cfbfcae9",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_03.png",
+   "sha256": "e83ba02f59b6c4ec2de047294e4c93cdb92292e3b66665fef9524e8139782d82",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "10768a7ffab3b545ab314d32471787e4ff1a407bc0f74558dc8a25d37f6ac704",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_04.png",
+   "sha256": "cff99c828aab66764b14ba1b28a871a12042d544e2a95ca2f4fde7d99a69725a",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "7526cb5d8abb9478d2bcc5db6e1c849458bdc4072600eb32e3609a4d575b3878",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_05.png",
+   "sha256": "4fe6b711c9c9145e96a5bdb3e250f92cb88f9e47f97b9a5118edd929f1073651",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "376c0cf6efc75be174a300ce9d3e1689c7fcc5ce5f06f24f3099d3bd3d42e3d7",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_06.png",
+   "sha256": "83e4d1157ec1e6e55f73676b827708e6dd6926d4a9a7b160eded3006eeaf7900",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "25943fba08998cb2cacc9ca0ffd6cc66cdc5f3ab227b93742dd3d1bc8c7cbfef",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_brush_spin_07.png",
+   "sha256": "395b4211e6d00d33f085ed6ee0ceebb89ed665e753f1a533354974011185081a",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashRoller/make_roller.py (ray-cast plush cylinder, cloth strips, enamel caps, diffuse + specular lighting; numpy + Pillow, deterministic). No image generation service, no photos, no third-party material. Alpha export corrected: straight (un-premultiplied) RGB at soft edges.",
+   "generator_sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "supersedes_sha256": "f1c89b39f1ae93b520c2665292d848af51479327f4c18239353b41a41a40c679",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix",
+   "supersedes_commit": "f41f5d09f8ad75ae50c68db4ca919f63a95f2963",
+   "supersedes_branch": "claude/carwash-roller-candidate"
+  },
+  {
+   "file": "carwash_drop.png",
+   "sha256": "9659ccad0b99a353fc8b15bc2c30d3a070c89ddc67d4e125b99b723be794490b",
+   "source": "Original OOPSY art drawn procedurally by Claude with make_drop.py (teardrop curve, distance-field shading, specular highlights; numpy/scipy/Pillow, deterministic). No image generation service, no samples, no third-party material.",
+   "generator": "art/review/proposals/carwash_drop_fit/make_drop.py",
+   "generator_sha256": "87363458cbd450c76cd6d47560093d2e430ffc8f4bd21a359f359f61abdefd79",
+   "status": "review-only candidate; not bundled, not approved",
+   "source_commit": "2f08c29a4625030e1a99e542a9dd4d19025b89e8",
+   "source_branch": "claude/carwash-drop-candidate"
+  },
+  {
+   "file": "carwash_foam.png",
+   "sha256": "976eee305eb96c61b87adba4740a2482f6ebee5f4d427ca10693e3b9f525c0f1",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashParticles/make_particles.py (sphere / astroid-star height fields, diffuse + specular light, 8x supersampled; numpy + Pillow, deterministic). No image generation service, photos or third-party art.",
+   "generator_sha256": "36db7d201dd013691ce330a27d103b3cbf2845d7e6084c3ec9e9030af391a3c4",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "carwash_mud_0.png",
+   "state": "heavy",
+   "sha256": "f7dbc5a31d089ec7380439fbee4f6e14bc4ca2f260af09500456b54370af33e4",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashMud/make_mud.py (metaball height field, glossy diffuse + specular lighting, light caramel palette; numpy/scipy/Pillow, fixed seeds, deterministic). No image generation service, no photos, no third-party art.",
+   "generator_sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "carwash_mud_1.png",
+   "state": "medium",
+   "sha256": "dff8dbce3323748df6342cbcfac2a576b61db98ef6bc7a599157578881e8c210",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashMud/make_mud.py (metaball height field, glossy diffuse + specular lighting, light caramel palette; numpy/scipy/Pillow, fixed seeds, deterministic). No image generation service, no photos, no third-party art.",
+   "generator_sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "carwash_mud_2.png",
+   "state": "light (nearly washed off)",
+   "sha256": "ec729495a978bbee28eff0ee0ab4fc628ce086ebdfd66fb7b3da930e24a3acd5",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashMud/make_mud.py (metaball height field, glossy diffuse + specular lighting, light caramel palette; numpy/scipy/Pillow, fixed seeds, deterministic). No image generation service, no photos, no third-party art.",
+   "generator_sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "carwash_sparkle.png",
+   "sha256": "fc2b4ce349c40cc6daf14946b04bdb82f5686366b51478cc6499fd668263305b",
+   "source": "Original OOPSY art drawn procedurally by Claude with art/review/qa/carwashParticles/make_particles.py (sphere / astroid-star height fields, diffuse + specular light, 8x supersampled; numpy + Pillow, deterministic). No image generation service, photos or third-party art.",
+   "generator_sha256": "36db7d201dd013691ce330a27d103b3cbf2845d7e6084c3ec9e9030af391a3c4",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  }
+ ],
+ "supporting_files": [
+  {
+   "file": "art/review/proposals/carwash_drop_fit/README.md",
+   "sha256": "3849c869d86aeb8049088ad77911839e3d867ac44ec2c8dde93728cfb78c34eb",
+   "source_commit": "2f08c29a4625030e1a99e542a9dd4d19025b89e8",
+   "source_branch": "claude/carwash-drop-candidate"
+  },
+  {
+   "file": "art/review/proposals/carwash_drop_fit/carwash_drop.png",
+   "sha256": "0da9d3b09a9cece282e94f538babadf5c294b0fd1f31cc32042cf46c50c6ee22",
+   "source_commit": "2f08c29a4625030e1a99e542a9dd4d19025b89e8",
+   "source_branch": "claude/carwash-drop-candidate"
+  },
+  {
+   "file": "art/review/proposals/carwash_drop_fit/make_drop.py",
+   "sha256": "87363458cbd450c76cd6d47560093d2e430ffc8f4bd21a359f359f61abdefd79",
+   "source_commit": "2f08c29a4625030e1a99e542a9dd4d19025b89e8",
+   "source_branch": "claude/carwash-drop-candidate"
+  },
+  {
+   "file": "art/review/proposals/carwash_drop_fit/manifest.json",
+   "sha256": "b99875eab20bbcfbfc0857decfb89f857312fa953f0d84d052c55925ec48f025",
+   "source_commit": "2f08c29a4625030e1a99e542a9dd4d19025b89e8",
+   "source_branch": "claude/carwash-drop-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/README.md",
+   "sha256": "11afbdf70b9793399422594ea76ab31065e898da97a6c2b8630108237f704192",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/combined_layouts_1.jpg",
+   "sha256": "9278cd6af7107ec95c6177e5356382c88142300df9cb2385511abe523cace789",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/combined_layouts_2.jpg",
+   "sha256": "ca021571f5dd55fa61f148a899c306251b7f00853484e371ad6d5da965da1090",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/combined_qa_9cd1e11_output.txt",
+   "sha256": "36053aab1d108d62b747115ec561a0b6dead8534a261b0a6327666c7a1ff7ae8",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/compare_alpha_fix.py",
+   "sha256": "e8e4b2225ef699513d007ede411c1391c531c566216d7905311351f544df98fc",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/compare_alpha_fix_output.txt",
+   "sha256": "85e433d777885df44127a4b8c7dbbcd4f67706740063d796a3a459448feb45a6",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/make_roller.py",
+   "sha256": "4b885c209e094e378311b733d66f25f1a698c273d4e21d12a5308e96f157fc8e",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/qa_roller_layouts.py",
+   "sha256": "bf0acceb81dedd26c9ab63007fd5fed2c58579fbf7322de7a64ce496661c21a5",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/roller_alpha_before_after.png",
+   "sha256": "f751a2f99f44cb15b135dd8fc64d2d71a4a1f6ee7dbb45f2624a4af8c27c1662",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/roller_frames.jpg",
+   "sha256": "5689a12485dad3872d509b51b0e4681696c61b34fa6acb0b92095a562e5ae2fc",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/roller_layouts_1.jpg",
+   "sha256": "3e7c018c9104d0e2e438900b2724cd6dcf7a6c5a37bc7c1652fedb0fda8b86fc",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashRoller/roller_layouts_2.jpg",
+   "sha256": "c7567c582a41e8e5f03122405518959633864b9f564c8f107e4423327ebc0c17",
+   "source_commit": "299632c5b4195c9b5845020794545a53ee05848f",
+   "source_branch": "claude/carwash-roller-alpha-fix"
+  },
+  {
+   "file": "art/review/qa/carwashMud/README.md",
+   "sha256": "c9353772aa10a5847fcf72e9fb58ae89a0d85a1c2899053d06bb62ba9bcab8c5",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashMud/make_mud.py",
+   "sha256": "ed6be1e4f71694bc8b7826cab02edbf58135d0f1ba3f3f11c2764da969b7081a",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashMud/mud_layouts_1.jpg",
+   "sha256": "7540ddc3b08d721f542941c1b48b9a45bdd3ef3ac6805f00b3558dd4a2ede588",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashMud/mud_layouts_2.jpg",
+   "sha256": "0067e406194953f1c3fbdedee3683afde42addf5c0fde1e3191aa900772b1430",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashMud/mud_progressive.jpg",
+   "sha256": "719d81b8db78e32971f5fa08021ddde3e303b54d53eda014e5ead31382594b4c",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashMud/qa_mud.py",
+   "sha256": "2567b24b430219e98e069eb66266bc852d2d3459c3e56d977ac90707e59798ca",
+   "source_commit": "5872fd310a18618ec2a2edc7e2141458331f0d92",
+   "source_branch": "claude/carwash-mud-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/README.md",
+   "sha256": "547dfc9424ce6191122da3047d060c7e98486fd7836b7f0daad22d042fc9bffe",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/make_particles.py",
+   "sha256": "36db7d201dd013691ce330a27d103b3cbf2845d7e6084c3ec9e9030af391a3c4",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/particles_closeup_iphone.jpg",
+   "sha256": "8c4889d97d7ce4a8900665887d2eb896c5100ddfe325ec3d221accbeae336929",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/particles_layouts_1.jpg",
+   "sha256": "74c5709d6ab1ed83fc50e278b639b537be1e80aa8fcd926b1686ac76afe7b01d",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/particles_layouts_2.jpg",
+   "sha256": "65c351c36ce13bc6b4626d0e79d94d8260f90df9d5722c2690679fd20ae23bde",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/particles_on_backgrounds.png",
+   "sha256": "81c7195a98063321c02292ee573fa003ba4452467e4c4300255dd0678b484221",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashParticles/qa_particles.py",
+   "sha256": "d5f9af2f8f31fdd8b0e5d65682b3d9b88830f91c217aa83177db0b840e0bde37",
+   "source_commit": "3c9b1665fd7adfadbaaf525c3759a49e3730cf08",
+   "source_branch": "claude/carwash-particles-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashArch/README.md",
+   "sha256": "18cc2622c7793accef788e9bfb4db7c165c5ab5865b0ca2437b9499bdc1cb016",
+   "source_commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "source_branch": "claude/carwash-arch-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashArch/arch_layouts_1.jpg",
+   "sha256": "c1c4f816b34a41c7104b613fc4a7332acfa07136d35f286a10507e5ea1eccdd4",
+   "source_commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "source_branch": "claude/carwash-arch-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashArch/arch_layouts_2.jpg",
+   "sha256": "336741776c75fb4c90faed5cbc34bfbe6d60c80c2818f51a48e12d1868933082",
+   "source_commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "source_branch": "claude/carwash-arch-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashArch/make_arch.py",
+   "sha256": "55519018e0b185c35cd4a4222713ab110fcc2a1d4af928faec2f6ce5b92aad66",
+   "source_commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "source_branch": "claude/carwash-arch-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashArch/qa_arch.py",
+   "sha256": "bc7d78fda179b656c3954ccac35dd4f3338c5b15c867e2b2fa656379aabc0b38",
+   "source_commit": "121320262451a3d6179e9843796a503434cac3ed",
+   "source_branch": "claude/carwash-arch-candidate"
+  },
+  {
+   "file": "art/review/qa/carwashFullFixed/qa_full.py",
+   "sha256": "043558233015eedf87f3b670cf68eb1537ed63c13acb4c89211a08c0ca88f9fe",
+   "source_commit": "9cd1e118a5beed7fe7c498fef7a6cc2fdb501fc8",
+   "source_branch": "claude/carwash-full-candidate-qa",
+   "source_path": "art/review/qa/carwashFull/qa_full.py"
+  }
+ ]
+}
