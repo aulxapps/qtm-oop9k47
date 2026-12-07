@@ -1,0 +1,33 @@
+=== improved checker @8a38a65 (read-only) on the STRICT set
+  PASS baby_trex_happy_00.png
+  PASS baby_trex_happy_01.png
+  PASS baby_trex_happy_02.png
+  PASS baby_trex_happy_03.png
+  PASS baby_trex_happy_04.png
+  PASS baby_trex_happy_05.png
+  PASS baby_trex_happy_06.png
+  PASS baby_trex_happy_07.png
+  8 supplied, 8 pass, 0 fail, 11 still to deliver (59 expected)
+
+=== improved checker @8a38a65 (read-only) on the FIT proposal
+FAIL    baby_trex_happy_00.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_01.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_02.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_03.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_04.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_05.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_06.png: is 610x884, expected 760x900
+FAIL    baby_trex_happy_07.png: is 610x884, expected 760x900
+dinoNursery candidate art: 8 supplied, 0 pass, 8 fail, 11 still to deliver (59 expected files). Checks only; approval stays with the owner.
+
+Fit-proposal exception (review-only; the default checker above still rejects it):
+ accepted still (610, 884) (4, 4, 4, 4)
+  fit 00: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 4, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 01: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 50, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 02: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 19, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 03: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 16, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 04: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 42, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 05: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 10, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 06: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 32, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+  fit 07: 610x884 (CSV 760x900: different; still canvas: same); clear margin l/t/r/b (4, 10, 4, 4) (CSV needs >= 24 on every side: NO); feet 4 px above the edge (CSV 24+-4)
+ fit 00 byte-identical to the accepted still: True
