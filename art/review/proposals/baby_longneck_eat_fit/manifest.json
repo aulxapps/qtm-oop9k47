@@ -1,0 +1,71 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "clip": {
+  "name": "baby_longneck_eat",
+  "frames": 8,
+  "fps": 12,
+  "loop": "complete (07 flows into 00); the scene plays it once and restores the still",
+  "played_by": "DinoNurseryScene.playgroundFed: ArtLoader.play(\"baby_longneck_eat\") when the longneck is fed"
+ },
+ "canvas": "764x900 RGBA, 4 px margin: the accepted still's own canvas (NO-JUMP PROPOSAL; fails the CSV's 760x900/24 px rule by design)",
+ "files": [
+  {
+   "file": "baby_longneck_eat_00.png",
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit",
+   "note": "byte-identical to the accepted still"
+  },
+  {
+   "file": "baby_longneck_eat_01.png",
+   "sha256": "16f53ebbed8846a0ebbadeea2eef1d8ca5c18bf33314879babb8f62975d9691e",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_eat_02.png",
+   "sha256": "bac33da7194358b9b8c1e0d455b8e1c3ea121a7ff742798ba334c7224de7ac4e",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_eat_03.png",
+   "sha256": "e53ef3fc1813afea1727cfcf76a70051b508beb098fbd490bf2cbaf2f039630f",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_eat_04.png",
+   "sha256": "0f016dc398496f637c9210c0e938ae14757cb313057d75283b07d72b58459328",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_eat_05.png",
+   "sha256": "cbb474ab278b5e9a324225fc71a299f3493f37ac939966d914b186d8c9918816",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_eat_06.png",
+   "sha256": "522dcacc1abd059bff420c29ac73906e712844c133f1f64ca458c93d4fd56f71",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_longneck_eat_07.png",
+   "sha256": "e79ce6bc22494313c49080f77eb13aab9ab04b93760976548e89d6c57bccce4c",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_longneck.png (sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9, accepted at 7aed325) with art/review/qa/dinoLongneckEat/make_eat.py: deterministic feet-anchored mesh warp (head dips to the food, two gentle munches, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "4d52a75927d6b1a14fb68264abba9f5421bdb2dca19148cdda7398dbb7edcca6",
+   "mode": "fit"
+  }
+ ]
+}
