@@ -1,0 +1,72 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "clip": {
+  "name": "baby_trex_eat",
+  "frames": 8,
+  "fps": 12,
+  "loop": "complete (07 flows into 00); the scene plays it once and restores the still",
+  "played_by": "DinoNurseryScene.playgroundFed: ArtLoader.play(\"baby_trex_eat\") when the T-rex is fed"
+ },
+ "rest_pose": "frame 00 byte-identical to baby_trex_happy_00 at claude/dino-nursery-candidate-03@c4c7d58 (same canvas)",
+ "canvas": "610x884 RGBA, 4 px margin: the accepted still's own canvas (NO-JUMP PROPOSAL; fails the CSV's 760x900/24 px rule by design)",
+ "files": [
+  {
+   "file": "baby_trex_eat_00.png",
+   "sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit",
+   "note": "byte-identical to the accepted still"
+  },
+  {
+   "file": "baby_trex_eat_01.png",
+   "sha256": "f3178e052bef323e3afbae97e5150ed26de1ec348c68b7d76ff07dfe1012f0bd",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_trex_eat_02.png",
+   "sha256": "a6982309aa634008893e090640f9d697d92f1f63da5f88523a16d45e70ef75d3",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_trex_eat_03.png",
+   "sha256": "4c23770ab0e16944ed2fd3af1e2fd4ccd3379b0e9fcbf04f59df2a807b415b83",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_trex_eat_04.png",
+   "sha256": "c2bb0398f7c88c648dac0b0fb6522bd6cbe91013451378f753e4250954927369",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_trex_eat_05.png",
+   "sha256": "4793c5a5c81b80f7d167800c620ad616697e0e93edcde42fb589478f70019e65",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_trex_eat_06.png",
+   "sha256": "5962f053debc5bdf4850a719783edb3f738f419d019b821bdfdbc4454b383eae",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  },
+  {
+   "file": "baby_trex_eat_07.png",
+   "sha256": "9bdac1e4122716933c3a821579cb70d7c67e03bc8f5186dbea82ea15b01ade28",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexEat/make_trex_eat.py: deterministic feet-anchored mesh warp (food-directed head dip, two gentle chews, rises; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "127bf093595741d086f6b841c701e7a35c5627e99cb1aa1570dc9dd96ffc70f8",
+   "mode": "fit"
+  }
+ ]
+}
