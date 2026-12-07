@@ -1,0 +1,70 @@
+{
+ "status": "review-only",
+ "base_ref": "premium/wonderverse@49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "clip": {
+  "name": "baby_triceratops_happy",
+  "frames": 8,
+  "fps": 12,
+  "loop": "complete (07 flows into 00); the scene plays it once and restores the still",
+  "played_by": "DinoNurseryScene: ArtLoader.play(\"baby_triceratops_happy\") on hatch (third egg) and after a bath"
+ },
+ "canvas": "760x900 RGBA, 24 px clear margin, bottom-centre (art/handoff/flagship_assets.csv)",
+ "files": [
+  {
+   "file": "baby_triceratops_happy_00.png",
+   "sha256": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_01.png",
+   "sha256": "10827fb2c77ed2acc186f8d2c79df7b8522f442043abc1d020c21958c1a78a98",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_02.png",
+   "sha256": "8203def53b6c566bd1d54635a72b4962375cc92f608fd23c77d78f17a1a722c7",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_03.png",
+   "sha256": "fbe0e3b0619aaf5ddd62e9a219827b9a78783083d8f0cd63be1ddba713220277",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_04.png",
+   "sha256": "1cafee47b78579abc44982d2bd4598daafd958cbe21ce2d2862fdc81e493c738",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_05.png",
+   "sha256": "f790d1af9386aa4ad6d84d7c1d2f187191665a75e2fec1659625a7f19f90b024",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_06.png",
+   "sha256": "410b62539f0bf0b67ed0dbe9bfa05e5841852511f484913e056be382d3448374",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  },
+  {
+   "file": "baby_triceratops_happy_07.png",
+   "sha256": "33bb715b897a026d5ea240427b6d6c6d6abaa1982ff4686662d50a621d86205b",
+   "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_triceratops.png (sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934, accepted at 7aed325) with art/review/qa/dinoTrikeHappy/make_trike_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, frill puff, tail wag; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
+   "generator_sha256": "3857adb2a0ce885a8c5c19126d26d533202ae0fbaf011f2370196ac2c65eeeef",
+   "mode": "spec"
+  }
+ ]
+}
