@@ -1,0 +1,33 @@
+PASS  bundled dino_tub.png is byte-identical to 3a0bd825 and matches its manifest sha256  65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561
+PASS  exactly one bundle file is named dino_tub (ArtLoader finds pictures by name only)  ['PoopMachine/Art/Sprites/dino_tub.png']
+PASS  registered as an awaiting-approval candidate (manifest pendingApproval), game still developer-only
+PASS  unchanged checker 8a38a65 on the bundled tub and nest: 2 pass, 0 fail; tub spec 1024x768 at PoopMachine/Art/Sprites/dino_tub.png  (1024, 768)
+PASS  texture branch present exactly as modelled; tubRect and the bath drop target unchanged  all found
+PASS  fallback: the 2bc34b2 drawn tub verbatim, in the else branch (used when the texture is unavailable)
+PASS  ArtLoader.texture returns nil when no bundle file exists
+PASS  no other game or shared kit code changed (only DinoNurseryScene inside FunGames.swift)  ['PoopMachine/Wonderverse/Games/FunGames.swift']
+PASS  seat point used by place() is the drop target rect centre (unchanged kit)
+PASS  visible tub bounds in the PNG are the constants coded (x 26, y 266, 973x478 on 1024x768)  (26, 266, 999, 744)
+
+window                                  drawn tub pt  art visible pt    fit        seat px water babies safe  overlaps | drawn-in-safe
+iPhone 17 Pro portrait                  144.7x113.6    144.7x71.1     width [512.5, 505.0] True  True   True  -         | True
+iPhone 17 Pro landscape                 314.6x52.3     106.4x52.3    height [512.5, 505.0] True  True   True  -         | False
+iPhone SE portrait                      135.0x86.7     135.0x66.3     width [512.5, 505.0] True  True   True  -         | True
+iPhone SE landscape                     240.1x48.8      99.2x48.8    height [512.5, 505.0] True  True   True  -         | True
+iPhone Pro Max portrait                 158.4x124.3    158.4x77.8     width [512.5, 505.0] True  True   True  -         | True
+iPad 13" portrait                       371.5x178.9    364.1x178.9   height [512.5, 505.0] True  True   True  -         | True
+iPad 13" landscape                      495.4x134.2    273.1x134.2   height [512.5, 505.0] True  True   True  -         | True
+iPad Split View 1/3                     115.2x134.2    115.2x56.6     width [512.5, 505.0] True  True   True  -         | True
+iPad Split View 1/2 landscape           244.1x134.2    244.1x119.9    width [512.5, 505.0] True  True   True  -         | True
+iPad Slide Over                         115.2x124.8    115.2x56.6     width [512.5, 505.0] True  True   True  -         | True
+Stage Manager short window              252.0x54.6     111.1x54.6    height [512.5, 505.0] True  True   True  -         | True
+iPhone Duo outer (compact)              140.4x109.7    140.4x69.0     width [512.5, 505.0] True  True   True  -         | True
+iPhone Duo inner (asymmetric insets)    324.0x111.8    227.6x111.8   height [512.5, 505.0] True  True   True  -         | True
+iPhone Duo Split View half              161.3x111.8    161.3x79.2     width [512.5, 505.0] True  True   True  -         | True
+
+PASS  aspect-fit: visible tub touches the drawn footprint in one dimension and is centred on it (<= 0.5 pt) in 14/14  max fit error 0.0 pt, centre 0.0 pt
+PASS  never stretched: sprite aspect equals the texture aspect in 14/14
+PASS  no cropping and no growth: visible tub inside the old drawn tub footprint, on screen and inside the drop target in 14/14
+PASS  baby seating: the place() seat point lands on the tub water and each seated baby stays within the tub width in 14/14  all
+PASS  visible tub inside the safe area and clear of back button, ball, foods, eggs and nest in 14/14  all clear
+reference (unchanged fallback, not a candidate failure): drawn tub outside the safe area in 1/14: iPhone 17 Pro landscape

@@ -864,7 +864,8 @@
     "obj_leaves",
     "obj_melon",
     "obj_bubble_tub",
-    "dino_nest"
+    "dino_nest",
+    "dino_tub"
    ],
    "missing": []
   },

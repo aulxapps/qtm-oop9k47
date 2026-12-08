@@ -307,8 +307,19 @@ final class DinoNurseryScene: PlaygroundScene {
             nest.position = nestCenter; nest.zPosition = -5; addChild(nest)
         }
         let tubRect = CGRect(x: W * 0.12, y: -H * 0.43, width: W * 0.36, height: H * 0.13)
-        let tub = SKShapeNode(rect: tubRect, cornerRadius: 40); tub.fillColor = UIColor(red: 0.8, green: 0.92, blue: 1, alpha: 1); tub.strokeColor = .white; tub.lineWidth = 6; tub.zPosition = -5
-        addChild(tub)
+        if let art = ArtLoader.texture("dino_tub"), art.size().width > 0 {
+            // Visible tub of dino_tub.png: 973x478 px at (26, 266) on its 1024x768 canvas. Aspect-fit it inside the drawn
+            // tub's rect and centre it there, so it never reaches past the old footprint and the bath's seat point (the
+            // rect centre) stays on the tub; the texture keeps its own aspect ratio (never stretched).
+            let k = min(tubRect.width / 973.0, tubRect.height / 478.0)          // points per texture pixel
+            let canvasWidth = 1024.0 * k
+            let tub = SKSpriteNode(texture: art, size: CGSize(width: canvasWidth, height: canvasWidth * art.size().height / art.size().width))
+            tub.position = CGPoint(x: tubRect.midX - 0.5 * k, y: tubRect.midY + 121.0 * k)   // visible centre (512.5, 505) px -> rect centre
+            tub.zPosition = -5; addChild(tub)
+        } else {
+            let tub = SKShapeNode(rect: tubRect, cornerRadius: 40); tub.fillColor = UIColor(red: 0.8, green: 0.92, blue: 1, alpha: 1); tub.strokeColor = .white; tub.lineWidth = 6; tub.zPosition = -5
+            addChild(tub)
+        }
         bath = PlayTarget(rect: tubRect.insetBy(dx: 0, dy: -30), accepts: { $0.isCreature })
         playground.addTarget(bath)
         let sz = min(W, H) * 0.17

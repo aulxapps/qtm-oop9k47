@@ -1,0 +1,18 @@
+{
+ "bundled_path": "PoopMachine/Art/Sprites/dino_tub.png",
+ "sha256": "65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561",
+ "source_ref": "chatgpt/dino-tub-tier1",
+ "source_commit": "3a0bd8259206d0dd4d066a78c53be0eabac1b0c9",
+ "source_path": "art/review/flagships/dinoNursery/dino_tub.png",
+ "source_manifest_verbatim": {
+  "files": [
+   {
+    "file": "dino_tub.png",
+    "sha256": "65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561",
+    "source": "Original ChatGPT-generated review candidate; locally alpha-cleaned, resized and anchored to the repository specification."
+   }
+  ]
+ },
+ "copied": "byte-for-byte, no edits",
+ "status": "candidate, awaiting owner approval (art/manifest.json pendingApproval)"
+}

@@ -1,0 +1,499 @@
+{
+ "scope": "offline static/image verification; no build, simulator, XCTest or device",
+ "provenance": {
+  "source_ref": "chatgpt/dino-tub-tier1",
+  "source_commit": "3a0bd8259206d0dd4d066a78c53be0eabac1b0c9",
+  "source_path": "art/review/flagships/dinoNursery/dino_tub.png",
+  "source_manifest": {
+   "files": [
+    {
+     "file": "dino_tub.png",
+     "sha256": "65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561",
+     "source": "Original ChatGPT-generated review candidate; locally alpha-cleaned, resized and anchored to the repository specification."
+    }
+   ]
+  },
+  "bundled_path": "PoopMachine/Art/Sprites/dino_tub.png",
+  "bundled_sha256": "65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561"
+ },
+ "checks": {
+  "bundled dino_tub.png is byte-identical to 3a0bd825 and matches its manifest sha256": {
+   "pass": true,
+   "detail": "65255e76b554b780c22d680cf168e19ab43da4bdd9e09fbeb233eef080ee6561"
+  },
+  "exactly one bundle file is named dino_tub (ArtLoader finds pictures by name only)": {
+   "pass": true,
+   "detail": [
+    "PoopMachine/Art/Sprites/dino_tub.png"
+   ]
+  },
+  "registered as an awaiting-approval candidate (manifest pendingApproval), game still developer-only": {
+   "pass": true
+  },
+  "unchanged checker 8a38a65 on the bundled tub and nest: 2 pass, 0 fail; tub spec 1024x768 at PoopMachine/Art/Sprites/dino_tub.png": {
+   "pass": true,
+   "detail": [
+    1024,
+    768
+   ]
+  },
+  "texture branch present exactly as modelled; tubRect and the bath drop target unchanged": {
+   "pass": true,
+   "detail": "all found"
+  },
+  "fallback: the 2bc34b2 drawn tub verbatim, in the else branch (used when the texture is unavailable)": {
+   "pass": true
+  },
+  "ArtLoader.texture returns nil when no bundle file exists": {
+   "pass": true
+  },
+  "no other game or shared kit code changed (only DinoNurseryScene inside FunGames.swift)": {
+   "pass": true,
+   "detail": [
+    "PoopMachine/Wonderverse/Games/FunGames.swift"
+   ]
+  },
+  "seat point used by place() is the drop target rect centre (unchanged kit)": {
+   "pass": true
+  },
+  "visible tub bounds in the PNG are the constants coded (x 26, y 266, 973x478 on 1024x768)": {
+   "pass": true,
+   "detail": [
+    26,
+    266,
+    999,
+    744
+   ]
+  },
+  "aspect-fit: visible tub touches the drawn footprint in one dimension and is centred on it (<= 0.5 pt) in 14/14": {
+   "pass": true,
+   "detail": "max fit error 0.0 pt, centre 0.0 pt"
+  },
+  "never stretched: sprite aspect equals the texture aspect in 14/14": {
+   "pass": true
+  },
+  "no cropping and no growth: visible tub inside the old drawn tub footprint, on screen and inside the drop target in 14/14": {
+   "pass": true
+  },
+  "baby seating: the place() seat point lands on the tub water and each seated baby stays within the tub width in 14/14": {
+   "pass": true,
+   "detail": "all"
+  },
+  "visible tub inside the safe area and clear of back button, ball, foods, eggs and nest in 14/14": {
+   "pass": true,
+   "detail": "all clear"
+  }
+ },
+ "checker_8a38a65": {
+  "ok": [
+   "dino_nest.png",
+   "dino_tub.png"
+  ],
+  "fails": [],
+  "stdout": ""
+ },
+ "art_measurements": {
+  "canvas_px": [
+   1024,
+   768
+  ],
+  "visible_px": [
+   26,
+   266,
+   999,
+   744
+  ],
+  "water_opening_px": [
+   80,
+   367,
+   837,
+   521
+  ],
+  "water_rule": "alpha>240, blue>red+25, green>red+15, blue>=green-10, inside rows 360-540 / cols 60-860"
+ },
+ "windows": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "drawn_tub_pt": [
+    144.7,
+    113.6
+   ],
+   "art_visible_pt": [
+    144.7,
+    71.1
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "drawn_tub_pt": [
+    314.6,
+    52.3
+   ],
+   "art_visible_pt": [
+    106.4,
+    52.3
+   ],
+   "limited_by": "height",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": false
+  },
+  {
+   "window": "iPhone SE portrait",
+   "drawn_tub_pt": [
+    135.0,
+    86.7
+   ],
+   "art_visible_pt": [
+    135.0,
+    66.3
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPhone SE landscape",
+   "drawn_tub_pt": [
+    240.1,
+    48.8
+   ],
+   "art_visible_pt": [
+    99.2,
+    48.8
+   ],
+   "limited_by": "height",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "drawn_tub_pt": [
+    158.4,
+    124.3
+   ],
+   "art_visible_pt": [
+    158.4,
+    77.8
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "drawn_tub_pt": [
+    371.5,
+    178.9
+   ],
+   "art_visible_pt": [
+    364.1,
+    178.9
+   ],
+   "limited_by": "height",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "drawn_tub_pt": [
+    495.4,
+    134.2
+   ],
+   "art_visible_pt": [
+    273.1,
+    134.2
+   ],
+   "limited_by": "height",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "drawn_tub_pt": [
+    115.2,
+    134.2
+   ],
+   "art_visible_pt": [
+    115.2,
+    56.6
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "drawn_tub_pt": [
+    244.1,
+    134.2
+   ],
+   "art_visible_pt": [
+    244.1,
+    119.9
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPad Slide Over",
+   "drawn_tub_pt": [
+    115.2,
+    124.8
+   ],
+   "art_visible_pt": [
+    115.2,
+    56.6
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "Stage Manager short window",
+   "drawn_tub_pt": [
+    252.0,
+    54.6
+   ],
+   "art_visible_pt": [
+    111.1,
+    54.6
+   ],
+   "limited_by": "height",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "drawn_tub_pt": [
+    140.4,
+    109.7
+   ],
+   "art_visible_pt": [
+    140.4,
+    69.0
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "drawn_tub_pt": [
+    324.0,
+    111.8
+   ],
+   "art_visible_pt": [
+    227.6,
+    111.8
+   ],
+   "limited_by": "height",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "drawn_tub_pt": [
+    161.3,
+    111.8
+   ],
+   "art_visible_pt": [
+    161.3,
+    79.2
+   ],
+   "limited_by": "width",
+   "fit_err_pt": 0.0,
+   "centre_err_pt": 0.0,
+   "stretch": 1.0,
+   "inside_drawn_footprint": true,
+   "inside_drop_target": true,
+   "seat_px": [
+    512.5,
+    505.0
+   ],
+   "seat_on_water": true,
+   "babies_within_tub_width": true,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "drawn_tub_in_safe": true
+  }
+ ],
+ "reference_drawn_tub_outside_safe_area": [
+  "iPhone 17 Pro landscape"
+ ],
+ "result": "pass",
+ "failed_checks": []
+}
