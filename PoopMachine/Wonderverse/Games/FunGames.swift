@@ -284,8 +284,18 @@ final class DinoNurseryScene: PlaygroundScene {
     override func setUp() {
         backdrop("dinonursery_bg", top: UIColor(red: 1, green: 0.94, blue: 0.84, alpha: 1), bottom: UIColor(red: 0.88, green: 0.96, blue: 0.84, alpha: 1))
         let W = size.width, H = size.height
-        let nest = SKShapeNode(ellipseOf: CGSize(width: W * 0.6, height: H * 0.1)); nest.fillColor = UIColor(red: 0.93, green: 0.82, blue: 0.62, alpha: 1); nest.strokeColor = .white; nest.lineWidth = 6
-        nest.position = CGPoint(x: -W * 0.1, y: -H * 0.05); nest.zPosition = -5; addChild(nest)
+        // Keep the fallback nest centred under the adaptive three-egg row. Sizing it from the eggs,
+        // rather than the window, keeps the eggs supported in short landscape and split-window layouts.
+        let eggSize = min(W, H) * 0.17
+        let eggTextureSize = PlayObject.texture(word: "egg", art: "🥚").size()
+        let eggAspect = eggTextureSize.width / max(1, eggTextureSize.height)
+        let eggWidth = eggSize * min(1.4, eggAspect)
+        let eggRowWidth = eggSize * 2.2 + eggWidth
+        let eggRowCenterX = -W * 0.3 + eggSize * 1.1
+        let nestWidth = eggRowWidth * 1.12
+        let nestAspect: CGFloat = 1194.0 / 464.0
+        let nest = SKShapeNode(ellipseOf: CGSize(width: nestWidth, height: nestWidth / nestAspect)); nest.fillColor = UIColor(red: 0.93, green: 0.82, blue: 0.62, alpha: 1); nest.strokeColor = .white; nest.lineWidth = 6
+        nest.position = CGPoint(x: eggRowCenterX, y: -H * 0.05); nest.zPosition = -5; addChild(nest)
         let tubRect = CGRect(x: W * 0.12, y: -H * 0.43, width: W * 0.36, height: H * 0.13)
         let tub = SKShapeNode(rect: tubRect, cornerRadius: 40); tub.fillColor = UIColor(red: 0.8, green: 0.92, blue: 1, alpha: 1); tub.strokeColor = .white; tub.lineWidth = 6; tub.zPosition = -5
         addChild(tub)
