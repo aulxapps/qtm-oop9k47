@@ -1,0 +1,415 @@
+{
+ "scope": "offline static/image verification; no build, simulator, XCTest or device",
+ "checks": {
+  "bundled PoopMachine/Art/Sprites/dino_nest.png is byte-identical to the reviewed f576884 art": {
+   "pass": true,
+   "detail": "d42a234f1f59610b5238400f55cd9a71a9818c1eef76bfaf7954d9291e34985e"
+  },
+  "exactly one bundle file is named dino_nest (ArtLoader finds pictures by name only)": {
+   "pass": true,
+   "detail": [
+    "PoopMachine/Art/Sprites/dino_nest.png"
+   ]
+  },
+  "unchanged checker 8a38a65 on the bundled nest: 1 pass, 0 fail; CSV target path is PoopMachine/Art/Sprites/dino_nest.png": {
+   "pass": true,
+   "detail": "PoopMachine/Art/Sprites/dino_nest.png"
+  },
+  "texture branch present exactly as modelled (canvas-compensated width, height from the texture aspect, same centre and z)": {
+   "pass": true,
+   "detail": "all found"
+  },
+  "fallback branch: the b52af97 ellipse (same size, colours, 6 pt white stroke), same centre and z, used when the texture is unavailable": {
+   "pass": true
+  },
+  "ArtLoader.texture returns nil when no bundle file exists (Bundle.main.path(...) ?? UIImage(named:) -> guard ... else { return nil })": {
+   "pass": true
+  },
+  "visible nest shell equals the verified fallback ellipse (within 0.5 pt) and shares its centre (anchor within 0.5 pt) in 14/14": {
+   "pass": true,
+   "detail": "max error 0.0 pt, centre 0.0 pt"
+  },
+  "never stretched: sprite aspect equals the texture aspect (1536:512) in 14/14": {
+   "pass": true
+  },
+  "every egg base lands on opaque nest pixels in 14/14 windows (>= 80 % of each base width)": {
+   "pass": true,
+   "detail": "all 100 %"
+  },
+  "visible nest on screen and inside the safe area in 14/14; clear of back button, tub, foods and ball in 14/14": {
+   "pass": true
+  },
+  "fallback (texture unavailable) = b52af97 geometry, verified at 5e4dc97: all egg bases on the ellipse, safe and overlap-free in 14/14": {
+   "pass": true
+  }
+ },
+ "swift_diff_vs_b52af97": "diff --git a/PoopMachine/Wonderverse/Games/FunGames.swift b/PoopMachine/Wonderverse/Games/FunGames.swift\nindex 2194deb..389ec04 100644\n--- a/PoopMachine/Wonderverse/Games/FunGames.swift\n+++ b/PoopMachine/Wonderverse/Games/FunGames.swift\n@@ -293,9 +293,19 @@ final class DinoNurseryScene: PlaygroundScene {\n         let eggRowWidth = eggSize * 2.2 + eggWidth\n         let eggRowCenterX = -W * 0.3 + eggSize * 1.1\n         let nestWidth = eggRowWidth * 1.12\n+        // Visible nest shell of dino_nest.png (1194x464 px, centred on its 1536x512 canvas).\n         let nestAspect: CGFloat = 1194.0 / 464.0\n-        let nest = SKShapeNode(ellipseOf: CGSize(width: nestWidth, height: nestWidth / nestAspect)); nest.fillColor = UIColor(red: 0.93, green: 0.82, blue: 0.62, alpha: 1); nest.strokeColor = .white; nest.lineWidth = 6\n-        nest.position = CGPoint(x: eggRowCenterX, y: -H * 0.05); nest.zPosition = -5; addChild(nest)\n+        let nestCenter = CGPoint(x: eggRowCenterX, y: -H * 0.05)\n+        if let art = ArtLoader.texture(\"dino_nest\"), art.size().width > 0 {\n+            // Size the whole canvas so its visible shell matches the fallback ellipse exactly; keep the texture's\n+            // own aspect ratio (never stretched).\n+            let canvasWidth = nestWidth * 1536.0 / 1194.0\n+            let nest = SKSpriteNode(texture: art, size: CGSize(width: canvasWidth, height: canvasWidth * art.size().height / art.size().width))\n+            nest.position = nestCenter; nest.zPosition = -5; addChild(nest)\n+        } else {\n+            let nest = SKShapeNode(ellipseOf: CGSize(width: nestWidth, height: nestWidth / nestAspect)); nest.fillColor = UIColor(red: 0.93, green: 0.82, blue: 0.62, alpha: 1); nest.strokeColor = .white; nest.lineWidth = 6\n+            nest.position = nestCenter; nest.zPosition = -5; addChild(nest)\n+        }\n         let tubRect = CGRect(x: W * 0.12, y: -H * 0.43, width: W * 0.36, height: H * 0.13)\n         let tub = SKShapeNode(rect: tubRect, cornerRadius: 40); tub.fillColor = UIColor(red: 0.8, green: 0.92, blue: 1, alpha: 1); tub.strokeColor = .white; tub.lineWidth = 6; tub.zPosition = -5\n         addChild(tub)\n",
+ "windows": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "sprite_pt": [
+    294.3,
+    98.1
+   ],
+   "visible_shell_pt": [
+    228.8,
+    88.9
+   ],
+   "fallback_ellipse_pt": [
+    228.8,
+    88.9
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "sprite_pt": [
+    294.3,
+    98.1
+   ],
+   "visible_shell_pt": [
+    228.8,
+    88.9
+   ],
+   "fallback_ellipse_pt": [
+    228.8,
+    88.9
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone SE portrait",
+   "sprite_pt": [
+    274.5,
+    91.5
+   ],
+   "visible_shell_pt": [
+    213.4,
+    82.9
+   ],
+   "fallback_ellipse_pt": [
+    213.4,
+    82.9
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone SE landscape",
+   "sprite_pt": [
+    274.5,
+    91.5
+   ],
+   "visible_shell_pt": [
+    213.4,
+    82.9
+   ],
+   "fallback_ellipse_pt": [
+    213.4,
+    82.9
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "sprite_pt": [
+    322.1,
+    107.4
+   ],
+   "visible_shell_pt": [
+    250.4,
+    97.3
+   ],
+   "fallback_ellipse_pt": [
+    250.4,
+    97.3
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "sprite_pt": [
+    755.5,
+    251.8
+   ],
+   "visible_shell_pt": [
+    587.3,
+    228.2
+   ],
+   "fallback_ellipse_pt": [
+    587.3,
+    228.2
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "sprite_pt": [
+    755.5,
+    251.8
+   ],
+   "visible_shell_pt": [
+    587.3,
+    228.2
+   ],
+   "fallback_ellipse_pt": [
+    587.3,
+    228.2
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "sprite_pt": [
+    234.3,
+    78.1
+   ],
+   "visible_shell_pt": [
+    182.1,
+    70.8
+   ],
+   "fallback_ellipse_pt": [
+    182.1,
+    70.8
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "sprite_pt": [
+    496.4,
+    165.5
+   ],
+   "visible_shell_pt": [
+    385.8,
+    149.9
+   ],
+   "fallback_ellipse_pt": [
+    385.8,
+    149.9
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad Slide Over",
+   "sprite_pt": [
+    234.3,
+    78.1
+   ],
+   "visible_shell_pt": [
+    182.1,
+    70.8
+   ],
+   "fallback_ellipse_pt": [
+    182.1,
+    70.8
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "Stage Manager short window",
+   "sprite_pt": [
+    307.5,
+    102.5
+   ],
+   "visible_shell_pt": [
+    239.0,
+    92.9
+   ],
+   "fallback_ellipse_pt": [
+    239.0,
+    92.9
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "sprite_pt": [
+    285.5,
+    95.2
+   ],
+   "visible_shell_pt": [
+    221.9,
+    86.2
+   ],
+   "fallback_ellipse_pt": [
+    221.9,
+    86.2
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "sprite_pt": [
+    629.6,
+    209.9
+   ],
+   "visible_shell_pt": [
+    489.4,
+    190.2
+   ],
+   "fallback_ellipse_pt": [
+    489.4,
+    190.2
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "sprite_pt": [
+    328.0,
+    109.3
+   ],
+   "visible_shell_pt": [
+    254.9,
+    99.1
+   ],
+   "fallback_ellipse_pt": [
+    254.9,
+    99.1
+   ],
+   "visible_vs_ellipse_max_err_pt": 0.0,
+   "anchor_centre_err_pt": 0.0,
+   "egg_base_on_opaque_nest_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stretch": 1.0,
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": []
+  }
+ ],
+ "result": "pass",
+ "failed_checks": []
+}

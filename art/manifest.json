@@ -941,6 +941,10 @@
     [
      "obj_bubble_tub",
      "sprite"
+    ],
+    [
+     "dino_nest",
+     "sprite"
     ]
    ],
    "pendingApproval": [
@@ -953,7 +957,8 @@
     "obj_bubble_tub",
     "obj_baby_longneck",
     "obj_baby_trex",
-    "obj_baby_triceratops"
+    "obj_baby_triceratops",
+    "dino_nest"
    ]
   },
   "oceanParadise": {

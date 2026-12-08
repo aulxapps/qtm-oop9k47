@@ -293,9 +293,19 @@ final class DinoNurseryScene: PlaygroundScene {
         let eggRowWidth = eggSize * 2.2 + eggWidth
         let eggRowCenterX = -W * 0.3 + eggSize * 1.1
         let nestWidth = eggRowWidth * 1.12
+        // Visible nest shell of dino_nest.png (1194x464 px, centred on its 1536x512 canvas).
         let nestAspect: CGFloat = 1194.0 / 464.0
-        let nest = SKShapeNode(ellipseOf: CGSize(width: nestWidth, height: nestWidth / nestAspect)); nest.fillColor = UIColor(red: 0.93, green: 0.82, blue: 0.62, alpha: 1); nest.strokeColor = .white; nest.lineWidth = 6
-        nest.position = CGPoint(x: eggRowCenterX, y: -H * 0.05); nest.zPosition = -5; addChild(nest)
+        let nestCenter = CGPoint(x: eggRowCenterX, y: -H * 0.05)
+        if let art = ArtLoader.texture("dino_nest"), art.size().width > 0 {
+            // Size the whole canvas so its visible shell matches the fallback ellipse exactly; keep the texture's
+            // own aspect ratio (never stretched).
+            let canvasWidth = nestWidth * 1536.0 / 1194.0
+            let nest = SKSpriteNode(texture: art, size: CGSize(width: canvasWidth, height: canvasWidth * art.size().height / art.size().width))
+            nest.position = nestCenter; nest.zPosition = -5; addChild(nest)
+        } else {
+            let nest = SKShapeNode(ellipseOf: CGSize(width: nestWidth, height: nestWidth / nestAspect)); nest.fillColor = UIColor(red: 0.93, green: 0.82, blue: 0.62, alpha: 1); nest.strokeColor = .white; nest.lineWidth = 6
+            nest.position = nestCenter; nest.zPosition = -5; addChild(nest)
+        }
         let tubRect = CGRect(x: W * 0.12, y: -H * 0.43, width: W * 0.36, height: H * 0.13)
         let tub = SKShapeNode(rect: tubRect, cornerRadius: 40); tub.fillColor = UIColor(red: 0.8, green: 0.92, blue: 1, alpha: 1); tub.strokeColor = .white; tub.lineWidth = 6; tub.zPosition = -5
         addChild(tub)

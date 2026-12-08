@@ -1,0 +1,28 @@
+PASS  bundled PoopMachine/Art/Sprites/dino_nest.png is byte-identical to the reviewed f576884 art  d42a234f1f59610b5238400f55cd9a71a9818c1eef76bfaf7954d9291e34985e
+PASS  exactly one bundle file is named dino_nest (ArtLoader finds pictures by name only)  ['PoopMachine/Art/Sprites/dino_nest.png']
+PASS  unchanged checker 8a38a65 on the bundled nest: 1 pass, 0 fail; CSV target path is PoopMachine/Art/Sprites/dino_nest.png  PoopMachine/Art/Sprites/dino_nest.png
+PASS  texture branch present exactly as modelled (canvas-compensated width, height from the texture aspect, same centre and z)  all found
+PASS  fallback branch: the b52af97 ellipse (same size, colours, 6 pt white stroke), same centre and z, used when the texture is unavailable
+PASS  ArtLoader.texture returns nil when no bundle file exists (Bundle.main.path(...) ?? UIImage(named:) -> guard ... else { return nil })
+
+window                                 sprite (canvas) pt visible shell pt    ellipse pt   err  egg bases on opaque nest % safe overlaps
+iPhone 17 Pro portrait                    294.3x98.1       228.8x88.9     228.8x88.9    0.00       [100.0, 100.0, 100.0] True  -
+iPhone 17 Pro landscape                   294.3x98.1       228.8x88.9     228.8x88.9    0.00       [100.0, 100.0, 100.0] True  -
+iPhone SE portrait                        274.5x91.5       213.4x82.9     213.4x82.9    0.00       [100.0, 100.0, 100.0] True  -
+iPhone SE landscape                       274.5x91.5       213.4x82.9     213.4x82.9    0.00       [100.0, 100.0, 100.0] True  -
+iPhone Pro Max portrait                   322.1x107.4      250.4x97.3     250.4x97.3    0.00       [100.0, 100.0, 100.0] True  -
+iPad 13" portrait                         755.5x251.8      587.3x228.2    587.3x228.2   0.00       [100.0, 100.0, 100.0] True  -
+iPad 13" landscape                        755.5x251.8      587.3x228.2    587.3x228.2   0.00       [100.0, 100.0, 100.0] True  -
+iPad Split View 1/3                       234.3x78.1       182.1x70.8     182.1x70.8    0.00       [100.0, 100.0, 100.0] True  -
+iPad Split View 1/2 landscape             496.4x165.5      385.8x149.9    385.8x149.9   0.00       [100.0, 100.0, 100.0] True  -
+iPad Slide Over                           234.3x78.1       182.1x70.8     182.1x70.8    0.00       [100.0, 100.0, 100.0] True  -
+Stage Manager short window                307.5x102.5      239.0x92.9     239.0x92.9    0.00       [100.0, 100.0, 100.0] True  -
+iPhone Duo outer (compact)                285.5x95.2       221.9x86.2     221.9x86.2    0.00       [100.0, 100.0, 100.0] True  -
+iPhone Duo inner (asymmetric insets)      629.6x209.9      489.4x190.2    489.4x190.2   0.00       [100.0, 100.0, 100.0] True  -
+iPhone Duo Split View half                328.0x109.3      254.9x99.1     254.9x99.1    0.00       [100.0, 100.0, 100.0] True  -
+
+PASS  visible nest shell equals the verified fallback ellipse (within 0.5 pt) and shares its centre (anchor within 0.5 pt) in 14/14  max error 0.0 pt, centre 0.0 pt
+PASS  never stretched: sprite aspect equals the texture aspect (1536:512) in 14/14
+PASS  every egg base lands on opaque nest pixels in 14/14 windows (>= 80 % of each base width)  all 100 %
+PASS  visible nest on screen and inside the safe area in 14/14; clear of back button, tub, foods and ball in 14/14
+PASS  fallback (texture unavailable) = b52af97 geometry, verified at 5e4dc97: all egg bases on the ellipse, safe and overlap-free in 14/14
