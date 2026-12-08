@@ -1,0 +1,10 @@
+ok   T0 untouched copy: expected PASS, got PASS (rc 0) | PASS: 4 manifests (exact folders), 30 PNG hashes, 16 base pins to repaired files, 2 frame-00 byte copies, 16 m
+ok   T1 flip a byte in spec frame 04: expected FAIL, got FAIL (rc 1) | FAIL: art/review/proposals/baby_trex_happy_expression/spec/manifest.json: hash mismatch for baby_tre
+ok   T2 flip a byte in fit layer 03: expected FAIL, got FAIL (rc 1) | FAIL: art/review/proposals/baby_trex_happy_expression/fit_layers/manifest.json: hash mismatch for ex
+ok   T3 change one results.json contact value: expected FAIL, got FAIL (rc 1) | FAIL: spec: unexpected exact-contact tuple [873, 310, 361, 23]
+ok   T4 edit generator (one comment byte): expected FAIL, got FAIL (rc 1) | FAIL: generator file does not match the four pinned manifest hashes
+ok   T5 mark one results.json check as failed: expected FAIL, got FAIL (rc 1) | FAIL: results.json contains non-passing checks: inventory: no other T-rex blink/smile/expression wor
+ok   T6 stray extra PNG in the spec frame folder: expected FAIL, got FAIL (rc 1) | FAIL: art/review/proposals/baby_trex_happy_expression/spec: folder holds ['baby_trex_happy_00.png', 
+ok   T7 repaired base frame 00 changed (proposal copy no longer equals it): expected FAIL, got FAIL (rc 1) | FAIL: art/review/proposals/baby_trex_happy_expression/spec/manifest.json: base_sha256 for baby_trex_
+ok   T8 frame 00 edited + manifest(sha256, base_sha256) + results rehashed: expected FAIL, got FAIL (rc 1) | FAIL: art/review/proposals/baby_trex_happy_expression/spec/manifest.json: base_sha256 for baby_trex_
+ok   T9 spec frame 05 feet widened + manifest/results rehashed (contact drift): expected FAIL, got FAIL (rc 1) | FAIL: spec/baby_trex_happy_05.png: measured contact [873, 300, 361, 32] != expected [873, 310, 361, 
