@@ -1,0 +1,374 @@
+{
+ "scope": "offline image/static QA; review-only repair, nothing adopted; no build or device",
+ "inventory_other_branches": [],
+ "checks": {
+  "inventory: no other triceratops eat contact-repair work on any remote branch": {
+   "pass": true,
+   "detail": "50 branches scanned"
+  },
+  "originals untouched: candidate frames, manifests, generator, original QA and the still are byte-identical to e0efe07": {
+   "pass": true,
+   "detail": "21 files"
+  },
+  "spec: exactly frames 00..07; manifest sha256 match the files and original_sha256 match the original frames; repair tool hash pinned": {
+   "pass": true
+  },
+  "spec: frame 00 byte copy of the original frame 00": {
+   "pass": true,
+   "detail": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4"
+  },
+  "spec: exact contact: every frame's (row, first x, last x, pixels) equals frame 00": {
+   "pass": true,
+   "detail": "frame 00 [873, 369, 384, 8]; before (moving) [[873, 369, 384, 9], [873, 369, 384, 9], [873, 369, 384, 9], [873, 369, 384, 9], [873, 369, 384, 9], [873, 369, 384, 9], [873, 369, 384, 8]]; after (moving) [[873, 369, 384, 8], [873, 369, 384, 8], [873, 369, 384, 8], [873, 369, 384, 8], [873, 369, 384, 8], [873, 369, 384, 8], [873, 369, 384, 8]]"
+  },
+  "spec: above the correction boundary (rows < 850) every frame is byte-identical to the original; changes only in rows 850..899": {
+   "pass": true,
+   "detail": "changed rows 851..873; contact band rows >= 864"
+  },
+  "spec: canvas and margin band kept (760x900; 24 px band max alpha 0); visible silhouette changes only inside the foot band (163 px across 7 frames)": {
+   "pass": true
+  },
+  "spec: deterministic rebuild byte for byte": {
+   "pass": true
+  },
+  "spec: loop continuity: each step within 0.5 of the original; loop 07 -> 00 no larger than the original + 0.5": {
+   "pass": true,
+   "detail": "steps [13.29, 13.45, 9.49, 8.13, 7.18, 12.38, 13.58] vs [13.29, 13.46, 9.49, 8.14, 7.18, 12.39, 13.58]; loop 9.81 vs 9.81"
+  },
+  "fit: exactly frames 00..07; manifest sha256 match the files and original_sha256 match the original frames; repair tool hash pinned": {
+   "pass": true
+  },
+  "fit: frame 00 byte copy of the original frame 00 (= the accepted still)": {
+   "pass": true,
+   "detail": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934"
+  },
+  "fit: exact contact: every frame's (row, first x, last x, pixels) equals frame 00": {
+   "pass": true,
+   "detail": "frame 00 [843, 334, 348, 7]; before (moving) [[843, 333, 349, 9], [843, 333, 349, 9], [843, 333, 349, 9], [843, 333, 349, 9], [843, 333, 349, 9], [843, 333, 349, 9], [843, 333, 349, 9]]; after (moving) [[843, 334, 348, 7], [843, 334, 348, 7], [843, 334, 348, 7], [843, 334, 348, 7], [843, 334, 348, 7], [843, 334, 348, 7], [843, 334, 348, 7]]"
+  },
+  "fit: above the correction boundary (rows < 820) every frame is byte-identical to the original; changes only in rows 820..847": {
+   "pass": true,
+   "detail": "changed rows 821..844; contact band rows >= 834"
+  },
+  "fit: canvas and margin band kept (689x848; 4 px band faint alpha max [0, 4, 4, 4, 4, 4, 4, 4] (original [0, 4, 4, 4, 4, 4, 4, 4]; still 0), nothing visible (<= 8)); visible silhouette changes only inside the foot band (310 px across 7 frames)": {
+   "pass": true
+  },
+  "fit: deterministic rebuild byte for byte": {
+   "pass": true
+  },
+  "fit: loop continuity: each step within 0.5 of the original; loop 07 -> 00 no larger than the original + 0.5": {
+   "pass": true,
+   "detail": "steps [13.55, 13.49, 9.52, 8.15, 7.2, 12.42, 13.62] vs [13.56, 13.49, 9.52, 8.16, 7.2, 12.42, 13.62]; loop 10.10 vs 10.10"
+  },
+  "unchanged checker 8a38a65 on the repaired spec folder: 8 pass, 0 fail": {
+   "pass": true,
+   "detail": "ok 8, fails 0"
+  },
+  "unchanged checker 8a38a65 on the repaired fit folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)": {
+   "pass": true,
+   "detail": "baby_triceratops_eat_00.png: is 689x848, expected 760x900"
+  }
+ },
+ "sets": {
+  "spec": {
+   "frames": {
+    "baby_triceratops_eat_00.png": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+    "baby_triceratops_eat_01.png": "210057c86e64f04c10e696fdff7c1d99c55e25de505a773ccfc6db2a86177dbc",
+    "baby_triceratops_eat_02.png": "91263518d7e4fad96f77e9507b4c0e974f3d7b333ad9f426b428622c725aba72",
+    "baby_triceratops_eat_03.png": "2a8e514d95cb749009c364a8a0e94c17206beff3655d09fb1a055ab6e1974d98",
+    "baby_triceratops_eat_04.png": "60950f6459df86734eea90afcccab36dcbaf16383d36bb06f84f74f31350424b",
+    "baby_triceratops_eat_05.png": "b161d29ccb4ad1edff8f3c4a0aa496af656b49eae22c28d7085f045fa4dd2a29",
+    "baby_triceratops_eat_06.png": "5f393f29be81b1ecb70d70f318b6071be919a2423a17680ba5f8868a56c17891",
+    "baby_triceratops_eat_07.png": "db6deaca8f34aa95be2262e6de6eb905272f691afd6f886cb867eb50e3ca2443"
+   },
+   "contact_before": [
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     9
+    ],
+    [
+     873,
+     369,
+     384,
+     9
+    ],
+    [
+     873,
+     369,
+     384,
+     9
+    ],
+    [
+     873,
+     369,
+     384,
+     9
+    ],
+    [
+     873,
+     369,
+     384,
+     9
+    ],
+    [
+     873,
+     369,
+     384,
+     9
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ]
+   ],
+   "contact_after": [
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ],
+    [
+     873,
+     369,
+     384,
+     8
+    ]
+   ],
+   "boundary_row": 850,
+   "silhouette_px_changed": 163,
+   "steps": [
+    13.290798203123751,
+    13.45376756607989,
+    9.492386283983643,
+    8.134081939908917,
+    7.1796083384694205,
+    12.38376638073755,
+    13.57533493914434
+   ],
+   "steps_original": [
+    13.294041053186897,
+    13.456729981749625,
+    9.493618191836633,
+    8.135389247597335,
+    7.18059588814691,
+    12.38625663925352,
+    13.578529654403294
+   ],
+   "loop": 9.808793846018622,
+   "loop_original": 9.810376760275993
+  },
+  "fit": {
+   "frames": {
+    "baby_triceratops_eat_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_eat_01.png": "cc28c610e00c71f5e2f03726b852bf734782202d590f15660859df4c26512b46",
+    "baby_triceratops_eat_02.png": "fab5ac0a9f36479461c826cf1c5b9ceaefae7edeeaa45cc120bb5c6bb5c0838a",
+    "baby_triceratops_eat_03.png": "72d104838a1b8e4bfd15fd59ecb2123715199f82b763bb7224078216c71fd977",
+    "baby_triceratops_eat_04.png": "a719d38ce320a2f634cedd7fb15069279042cabbc75876350397a96c4c3659dc",
+    "baby_triceratops_eat_05.png": "5d6c09f40fb899abebfc2f1c2be5ee922525622f3345fb953c6c6e05528a2823",
+    "baby_triceratops_eat_06.png": "50359432d449fdc99446f13541d7d0a03a1441c0b0f591eb235b57b228b25677",
+    "baby_triceratops_eat_07.png": "82a6084a6cc7a6642de17038807561f9c63beca59e6e5804cbc1bb225e51bc9a"
+   },
+   "contact_before": [
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ],
+    [
+     843,
+     333,
+     349,
+     9
+    ]
+   ],
+   "contact_after": [
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ],
+    [
+     843,
+     334,
+     348,
+     7
+    ]
+   ],
+   "boundary_row": 820,
+   "silhouette_px_changed": 310,
+   "steps": [
+    13.551486752285086,
+    13.485831892020212,
+    9.520439964769464,
+    8.154616680510243,
+    7.196128993322729,
+    12.418500153871156,
+    13.620856924687727
+   ],
+   "steps_original": [
+    13.555707107372832,
+    13.489099148364343,
+    9.521970133230495,
+    8.156191904516412,
+    7.197360389811922,
+    12.421527567073207,
+    13.624281937973446
+   ],
+   "loop": 10.096862138065925,
+   "loop_original": 10.099912563007832
+  }
+ },
+ "checker_8a38a65": {
+  "spec": {
+   "ok": [
+    "baby_triceratops_eat_00.png",
+    "baby_triceratops_eat_01.png",
+    "baby_triceratops_eat_02.png",
+    "baby_triceratops_eat_03.png",
+    "baby_triceratops_eat_04.png",
+    "baby_triceratops_eat_05.png",
+    "baby_triceratops_eat_06.png",
+    "baby_triceratops_eat_07.png"
+   ],
+   "fails": [],
+   "stdout": ""
+  },
+  "fit": {
+   "ok": [],
+   "fails": [
+    "baby_triceratops_eat_00.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_01.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_02.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_03.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_04.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_05.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_06.png: is 689x848, expected 760x900",
+    "baby_triceratops_eat_07.png: is 689x848, expected 760x900"
+   ],
+   "stdout": ""
+  }
+ },
+ "result": "pass",
+ "failed_checks": []
+}
