@@ -1,0 +1,25 @@
+PASS  inventory: no other longneck blink/smile/expression work on any remote branch  49 branches scanned
+PASS  accepted production still unchanged  e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9
+-- spec set
+PASS  spec: exactly frames 00..07 + spec_layers/expr_01..07; every SHA-256 matches its manifest
+PASS  spec: frame 00 byte-identical to the repaired set (1ef6615)  949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88
+PASS  spec: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical
+PASS  spec: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact  contact row 873 span 228..269 px 42
+PASS  spec: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 849)
+PASS  spec: layers confined to the face (top 40 % of the character) and small (< 3 % of its pixels)  (lowest layer row, % of character) [(334, np.float64(0.02)), (307, np.float64(0.04)), (288, np.float64(2.09)), (300, np.float64(2.96)), (293, np.float64(1.85)), (307, np.float64(0.03)), (290, np.float64(0.02))]; face limit row 372
+PASS  spec: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range  lid vs ring mean diff per blink frame [10.29, 9.33, 11.11]; lash rgb [118.4, 71.3, 84.0], smile rgb [102.7, 57.6, 30.0]
+PASS  spec: deterministic rebuild byte for byte (frames and layers)
+PASS  spec: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)  steps [22.02, 17.83, 15.47, 12.24, 10.43, 13.83, 14.92] vs [22.02, 17.82, 15.8, 12.93, 11.12, 14.06, 14.91]; loop 7.02 vs 7.01
+-- fit set
+PASS  fit: exactly frames 00..07 + fit_layers/expr_01..07; every SHA-256 matches its manifest
+PASS  fit: frame 00 byte-identical to the repaired set (1ef6615) and to the accepted still  e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9
+PASS  fit: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical
+PASS  fit: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact  contact row 895 span 225..253 px 20
+PASS  fit: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 871)
+PASS  fit: layers confined to the face (top 40 % of the character) and small (< 3 % of its pixels)  (lowest layer row, % of character) [(320, np.float64(0.03)), (291, np.float64(0.04)), (270, np.float64(2.1)), (283, np.float64(2.97)), (276, np.float64(1.85)), (290, np.float64(0.03)), (273, np.float64(0.02))]; face limit row 360
+PASS  fit: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range  lid vs ring mean diff per blink frame [8.97, 9.35, 8.76]; lash rgb [118.4, 71.3, 84.0], smile rgb [102.7, 57.6, 30.0]
+PASS  fit: deterministic rebuild byte for byte (frames and layers)
+PASS  fit: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)  steps [22.31, 17.87, 15.5, 12.34, 10.51, 13.86, 15.0] vs [22.31, 17.86, 15.84, 13.01, 11.12, 14.09, 14.99]; loop 7.53 vs 7.53
+PASS  unchanged checker 8a38a65 on the spec proposal folder: baby_longneck_happy_00..07 8 pass, 0 fail  ok 8, fails 0
+PASS  unchanged checker 8a38a65 on the fit proposal folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)  baby_longneck_happy_00.png: is 764x900, expected 760x900
+NOTE  <set>_layers/expr_01..07.png are not checker files (their names are not in flagship_assets.csv and the checker is not run on those folders): UNVALIDATED by the checker, validated only by this QA

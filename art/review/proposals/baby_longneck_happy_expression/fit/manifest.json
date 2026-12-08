@@ -1,0 +1,61 @@
+{
+ "status": "review-only proposal; not adopted, not bundled, no canvas chosen",
+ "set": "fit",
+ "base_ref": "claude/dino-longneck-happy-exact-contact@1ef66150ec9c2cda6918880078b224b06d392bf7",
+ "generator": {
+  "path": "art/review/qa/dinoLongneckHappyExpression/make_expression.py",
+  "sha256": "96ccef2d58d3b7c3b6c7c56255d9cf9defd3880262d1ec8ca12c295102575973"
+ },
+ "canvas": "764x900 (still canvas; fails the 760x900 CSV rule by design)",
+ "still": "PoopMachine/Art/Objects/obj_baby_longneck.png sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+ "files": [
+  {
+   "file": "baby_longneck_happy_00.png",
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "base_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "source": "byte copy of the repaired frame 00"
+  },
+  {
+   "file": "baby_longneck_happy_01.png",
+   "sha256": "eb1416967be2b1f9b81db727c408fed9610b21b49b02f11247836af4f2dfe747",
+   "base_sha256": "febe17526a03b3f148d18d5abff5210f4582902f56468b2771cb84c5ec51b463",
+   "source": "repaired frame 01 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_01.png"
+  },
+  {
+   "file": "baby_longneck_happy_02.png",
+   "sha256": "7db32d96d1935cd9b3010cd5214fbaedf5d3036bb4e904f32d0ff04547d93b4d",
+   "base_sha256": "776a326531d0fc71ba1c020015a0a92ff6ef69f20a248f9fd7332833cc2a3963",
+   "source": "repaired frame 02 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_02.png"
+  },
+  {
+   "file": "baby_longneck_happy_03.png",
+   "sha256": "0c839182f615c880f627a622191398aff87de151df71ad9bbf7671546612f91c",
+   "base_sha256": "794d23347e7ed394f76eba882a3ac73c48235b1693153fe1dbce153dd2760e17",
+   "source": "repaired frame 03 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_03.png"
+  },
+  {
+   "file": "baby_longneck_happy_04.png",
+   "sha256": "0b5d367fe1a95e06b9e0f0a6f63d13304bc22c2f93121d874f7f4fd06e0667f0",
+   "base_sha256": "80c26b53ca7e83ce8f4037664fe13eb845fdb2ff90c22542a2684eac9ca44546",
+   "source": "repaired frame 04 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_04.png"
+  },
+  {
+   "file": "baby_longneck_happy_05.png",
+   "sha256": "ca68f12c3a531d3cb7ed0507b0ac5dde4778d518c0129abffd23c40e7432964c",
+   "base_sha256": "3202eaa03c01792dad3f91d11e645c98d0c90ae58ca692155c5bd483c420508b",
+   "source": "repaired frame 05 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_05.png"
+  },
+  {
+   "file": "baby_longneck_happy_06.png",
+   "sha256": "271a12f2faab6fd6f435c068f30f3ae3c2cf2b9ef84303e98009705c9d5535a2",
+   "base_sha256": "9468de7e4cb5ab6bcb1ee4a42b873844e9e0adece270a921f7fada4be3be9482",
+   "source": "repaired frame 06 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_06.png"
+  },
+  {
+   "file": "baby_longneck_happy_07.png",
+   "sha256": "a14d5be8595ec362910f780a3e8e484db01c41d23b8b763109cbff0cb24be8e2",
+   "base_sha256": "c316ddf968c0ec3762d8b9865ae55f05504bd8f4151586f4c5089fee509ae3d6",
+   "source": "repaired frame 07 (art/review/proposals/baby_longneck_happy_fit @ 1ef6615) + ../fit_layers/expr_07.png"
+  }
+ ]
+}

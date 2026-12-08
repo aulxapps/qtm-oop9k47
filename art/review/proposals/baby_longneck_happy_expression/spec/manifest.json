@@ -1,0 +1,61 @@
+{
+ "status": "review-only proposal; not adopted, not bundled, no canvas chosen",
+ "set": "spec",
+ "base_ref": "claude/dino-longneck-happy-exact-contact@1ef66150ec9c2cda6918880078b224b06d392bf7",
+ "generator": {
+  "path": "art/review/qa/dinoLongneckHappyExpression/make_expression.py",
+  "sha256": "96ccef2d58d3b7c3b6c7c56255d9cf9defd3880262d1ec8ca12c295102575973"
+ },
+ "canvas": "760x900",
+ "still": "PoopMachine/Art/Objects/obj_baby_longneck.png sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+ "files": [
+  {
+   "file": "baby_longneck_happy_00.png",
+   "sha256": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+   "base_sha256": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+   "source": "byte copy of the repaired frame 00"
+  },
+  {
+   "file": "baby_longneck_happy_01.png",
+   "sha256": "cd78f5a2532679451336c678a7f61d0c275b55dd713d042f1834f49275010ba0",
+   "base_sha256": "d225a2eb0a072c6ee46e1cccaef1bc2222e966a4b5631ce6fbb4539e3cededf4",
+   "source": "repaired frame 01 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_01.png"
+  },
+  {
+   "file": "baby_longneck_happy_02.png",
+   "sha256": "443b513efd0a18754a353c32ac794dd4fc19256e82bd0ea2eb4cda880ad9ac49",
+   "base_sha256": "8d14807e6f03289414e79c28f43c80d301a31e6e836eb0d44721b6e3e03bb84a",
+   "source": "repaired frame 02 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_02.png"
+  },
+  {
+   "file": "baby_longneck_happy_03.png",
+   "sha256": "d3eb014767db9ecf4fca653f98604660ce0c745f1fc6a31aa112a848eedf8c74",
+   "base_sha256": "f8285c52ff75b4a878fb2378c286b72e3201c2c445d7703208c6c9970f122940",
+   "source": "repaired frame 03 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_03.png"
+  },
+  {
+   "file": "baby_longneck_happy_04.png",
+   "sha256": "bd58c0949a81157b398c0292229eb0ab9294bb427118aada92a2490d7949d5ef",
+   "base_sha256": "bc4422174acc90543b30691ab5f1642bbc88a1e765aac2a577f5b140b339070c",
+   "source": "repaired frame 04 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_04.png"
+  },
+  {
+   "file": "baby_longneck_happy_05.png",
+   "sha256": "8f3c9e09f7ff7285befe59ef673d88df3aa7bedd3d6f2d2415c816d13de59be4",
+   "base_sha256": "c3167270894bd1960d7b00ff7aee441019a9613717058c073fe09a91079761ee",
+   "source": "repaired frame 05 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_05.png"
+  },
+  {
+   "file": "baby_longneck_happy_06.png",
+   "sha256": "d1ac87841472b80a49b65b4fd9a99f286ea8d3729d20e578c2d0bee6c29f1904",
+   "base_sha256": "efc8050f79aa6f3430d25c0a631faafa0c92bbaac7849be739a8c50305a6fc99",
+   "source": "repaired frame 06 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_06.png"
+  },
+  {
+   "file": "baby_longneck_happy_07.png",
+   "sha256": "80222b819d037962075c545e97aafd967008f9314f96f5c56321ca8d2e807a25",
+   "base_sha256": "f7b5c5fa860b65735f6885d0975c4b48c9c91f7e8878901153e90b475dd6c818",
+   "source": "repaired frame 07 (art/review/flagships/dinoNursery @ 1ef6615) + ../spec_layers/expr_07.png"
+  }
+ ]
+}

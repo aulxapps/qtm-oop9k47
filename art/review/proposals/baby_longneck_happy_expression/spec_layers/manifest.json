@@ -1,0 +1,47 @@
+{
+ "status": "review-only proposal; not adopted, not bundled, no canvas chosen",
+ "set": "spec",
+ "base_ref": "claude/dino-longneck-happy-exact-contact@1ef66150ec9c2cda6918880078b224b06d392bf7",
+ "generator": {
+  "path": "art/review/qa/dinoLongneckHappyExpression/make_expression.py",
+  "sha256": "96ccef2d58d3b7c3b6c7c56255d9cf9defd3880262d1ec8ca12c295102575973"
+ },
+ "layers_for": "../spec/",
+ "files": [
+  {
+   "file": "expr_01.png",
+   "sha256": "ad0b5f2603c9b31c593b931177b065f8ace9c00481b8ac4803223e8cc376fa4d",
+   "source": "expression layer (blink/smile) for frame 01: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_02.png",
+   "sha256": "f7e564d5eb5fe8c1ffe5b75c1e20d07153c4df000c5a505fbe3e93948fedffe2",
+   "source": "expression layer (blink/smile) for frame 02: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_03.png",
+   "sha256": "807bf6b6880572951178a6633212042f5726141c699acf4109d18faf31d1440f",
+   "source": "expression layer (blink/smile) for frame 03: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_04.png",
+   "sha256": "353cafaf4c545cc52517818cc3c4ad340c04afe124b7a7bd5d4648dd2df9d0b7",
+   "source": "expression layer (blink/smile) for frame 04: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_05.png",
+   "sha256": "d53241cc4aaf1a078c24100e628c404b00193cdec280db878de17e90546b46c0",
+   "source": "expression layer (blink/smile) for frame 05: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_06.png",
+   "sha256": "78ed7f0af086bf64ba3423604e308951bf9ceae88065487e902324e05902b4fa",
+   "source": "expression layer (blink/smile) for frame 06: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_07.png",
+   "sha256": "014141d43aa86fc90d10aa8a355f1b2bbe1ff1af69a7143f4bd0310ccab7665a",
+   "source": "expression layer (blink/smile) for frame 07: separate, reversible; eyelids from the character's own fur shading and fur texture, lash/smile in its own brow/mouth colours; warped with the clip's own mapping"
+  }
+ ]
+}

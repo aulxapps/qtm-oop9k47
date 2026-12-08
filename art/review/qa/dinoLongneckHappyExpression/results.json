@@ -1,0 +1,286 @@
+{
+ "scope": "offline image/static QA; review-only proposal, nothing adopted; no build or device",
+ "inventory_other_branches": [],
+ "checks": {
+  "inventory: no other longneck blink/smile/expression work on any remote branch": {
+   "pass": true,
+   "detail": "49 branches scanned"
+  },
+  "accepted production still unchanged": {
+   "pass": true,
+   "detail": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9"
+  },
+  "spec: exactly frames 00..07 + spec_layers/expr_01..07; every SHA-256 matches its manifest": {
+   "pass": true
+  },
+  "spec: frame 00 byte-identical to the repaired set (1ef6615)": {
+   "pass": true,
+   "detail": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88"
+  },
+  "spec: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical": {
+   "pass": true
+  },
+  "spec: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact": {
+   "pass": true,
+   "detail": "contact row 873 span 228..269 px 42"
+  },
+  "spec: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 849)": {
+   "pass": true
+  },
+  "spec: layers confined to the face (top 40 % of the character) and small (< 3 % of its pixels)": {
+   "pass": true,
+   "detail": "(lowest layer row, % of character) [(334, np.float64(0.02)), (307, np.float64(0.04)), (288, np.float64(2.09)), (300, np.float64(2.96)), (293, np.float64(1.85)), (307, np.float64(0.03)), (290, np.float64(0.02))]; face limit row 372"
+  },
+  "spec: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range": {
+   "pass": true,
+   "detail": "lid vs ring mean diff per blink frame [10.29, 9.33, 11.11]; lash rgb [118.4, 71.3, 84.0], smile rgb [102.7, 57.6, 30.0]"
+  },
+  "spec: deterministic rebuild byte for byte (frames and layers)": {
+   "pass": true
+  },
+  "spec: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)": {
+   "pass": true,
+   "detail": "steps [22.02, 17.83, 15.47, 12.24, 10.43, 13.83, 14.92] vs [22.02, 17.82, 15.8, 12.93, 11.12, 14.06, 14.91]; loop 7.02 vs 7.01"
+  },
+  "fit: exactly frames 00..07 + fit_layers/expr_01..07; every SHA-256 matches its manifest": {
+   "pass": true
+  },
+  "fit: frame 00 byte-identical to the repaired set (1ef6615) and to the accepted still": {
+   "pass": true,
+   "detail": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9"
+  },
+  "fit: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical": {
+   "pass": true
+  },
+  "fit: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact": {
+   "pass": true,
+   "detail": "contact row 895 span 225..253 px 20"
+  },
+  "fit: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 871)": {
+   "pass": true
+  },
+  "fit: layers confined to the face (top 40 % of the character) and small (< 3 % of its pixels)": {
+   "pass": true,
+   "detail": "(lowest layer row, % of character) [(320, np.float64(0.03)), (291, np.float64(0.04)), (270, np.float64(2.1)), (283, np.float64(2.97)), (276, np.float64(1.85)), (290, np.float64(0.03)), (273, np.float64(0.02))]; face limit row 360"
+  },
+  "fit: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range": {
+   "pass": true,
+   "detail": "lid vs ring mean diff per blink frame [8.97, 9.35, 8.76]; lash rgb [118.4, 71.3, 84.0], smile rgb [102.7, 57.6, 30.0]"
+  },
+  "fit: deterministic rebuild byte for byte (frames and layers)": {
+   "pass": true
+  },
+  "fit: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)": {
+   "pass": true,
+   "detail": "steps [22.31, 17.87, 15.5, 12.34, 10.51, 13.86, 15.0] vs [22.31, 17.86, 15.84, 13.01, 11.12, 14.09, 14.99]; loop 7.53 vs 7.53"
+  },
+  "unchanged checker 8a38a65 on the spec proposal folder: baby_longneck_happy_00..07 8 pass, 0 fail": {
+   "pass": true,
+   "detail": "ok 8, fails 0"
+  },
+  "unchanged checker 8a38a65 on the fit proposal folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)": {
+   "pass": true,
+   "detail": "baby_longneck_happy_00.png: is 764x900, expected 760x900"
+  }
+ },
+ "sets": {
+  "spec": {
+   "frames": {
+    "baby_longneck_happy_00.png": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+    "baby_longneck_happy_01.png": "cd78f5a2532679451336c678a7f61d0c275b55dd713d042f1834f49275010ba0",
+    "baby_longneck_happy_02.png": "443b513efd0a18754a353c32ac794dd4fc19256e82bd0ea2eb4cda880ad9ac49",
+    "baby_longneck_happy_03.png": "d3eb014767db9ecf4fca653f98604660ce0c745f1fc6a31aa112a848eedf8c74",
+    "baby_longneck_happy_04.png": "bd58c0949a81157b398c0292229eb0ab9294bb427118aada92a2490d7949d5ef",
+    "baby_longneck_happy_05.png": "8f3c9e09f7ff7285befe59ef673d88df3aa7bedd3d6f2d2415c816d13de59be4",
+    "baby_longneck_happy_06.png": "d1ac87841472b80a49b65b4fd9a99f286ea8d3729d20e578c2d0bee6c29f1904",
+    "baby_longneck_happy_07.png": "80222b819d037962075c545e97aafd967008f9314f96f5c56321ca8d2e807a25"
+   },
+   "layers": {
+    "layers/expr_01.png": "ad0b5f2603c9b31c593b931177b065f8ace9c00481b8ac4803223e8cc376fa4d",
+    "layers/expr_02.png": "f7e564d5eb5fe8c1ffe5b75c1e20d07153c4df000c5a505fbe3e93948fedffe2",
+    "layers/expr_03.png": "807bf6b6880572951178a6633212042f5726141c699acf4109d18faf31d1440f",
+    "layers/expr_04.png": "353cafaf4c545cc52517818cc3c4ad340c04afe124b7a7bd5d4648dd2df9d0b7",
+    "layers/expr_05.png": "d53241cc4aaf1a078c24100e628c404b00193cdec280db878de17e90546b46c0",
+    "layers/expr_06.png": "78ed7f0af086bf64ba3423604e308951bf9ceae88065487e902324e05902b4fa",
+    "layers/expr_07.png": "014141d43aa86fc90d10aa8a355f1b2bbe1ff1af69a7143f4bd0310ccab7665a"
+   },
+   "contact": [
+    873,
+    228,
+    269,
+    42
+   ],
+   "layer_extent": [
+    [
+     334,
+     0.02
+    ],
+    [
+     307,
+     0.04
+    ],
+    [
+     288,
+     2.09
+    ],
+    [
+     300,
+     2.96
+    ],
+    [
+     293,
+     1.85
+    ],
+    [
+     307,
+     0.03
+    ],
+    [
+     290,
+     0.02
+    ]
+   ],
+   "lid_ring_diff": [
+    10.29,
+    9.33,
+    11.11
+   ],
+   "steps": [
+    22.01915930299777,
+    17.825695809600617,
+    15.465426142199377,
+    12.242820431147708,
+    10.432644325852596,
+    13.825967680987363,
+    14.922613000643596
+   ],
+   "loop": 7.015168551082802,
+   "steps_repaired": [
+    22.01553834719249,
+    17.815023438681386,
+    15.799319615417375,
+    12.933355747980716,
+    11.122180449277375,
+    14.057934403889469,
+    14.914301698103866
+   ],
+   "loop_repaired": 7.013407796783651
+  },
+  "fit": {
+   "frames": {
+    "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_happy_01.png": "eb1416967be2b1f9b81db727c408fed9610b21b49b02f11247836af4f2dfe747",
+    "baby_longneck_happy_02.png": "7db32d96d1935cd9b3010cd5214fbaedf5d3036bb4e904f32d0ff04547d93b4d",
+    "baby_longneck_happy_03.png": "0c839182f615c880f627a622191398aff87de151df71ad9bbf7671546612f91c",
+    "baby_longneck_happy_04.png": "0b5d367fe1a95e06b9e0f0a6f63d13304bc22c2f93121d874f7f4fd06e0667f0",
+    "baby_longneck_happy_05.png": "ca68f12c3a531d3cb7ed0507b0ac5dde4778d518c0129abffd23c40e7432964c",
+    "baby_longneck_happy_06.png": "271a12f2faab6fd6f435c068f30f3ae3c2cf2b9ef84303e98009705c9d5535a2",
+    "baby_longneck_happy_07.png": "a14d5be8595ec362910f780a3e8e484db01c41d23b8b763109cbff0cb24be8e2"
+   },
+   "layers": {
+    "layers/expr_01.png": "8041bdf846fed5d7057313e23f1b0ac7fe29991786a38b9ec0667a6c02727e7f",
+    "layers/expr_02.png": "194555077e94e1617e73e7450f1fdad473f247229de11a58588484ec9b2e915a",
+    "layers/expr_03.png": "23f9c09fc2b085332ee8e3110124666311d2434fdb0033029791e46778003c83",
+    "layers/expr_04.png": "fa634fac0a76a2b97062b52d96761495e127029a023f3ad5d1f4869c36485974",
+    "layers/expr_05.png": "2ca577a997567f601c008e55b1633c4d20d171052db27d6e5dfd15b776da6c29",
+    "layers/expr_06.png": "5a68558ae6cf442557d9f221fce31c42a8b30f705ebe02efd627c3541f728177",
+    "layers/expr_07.png": "1a434228f5aafca1e0ee25ec7c5d8f578ddb302dcf9e95799787d00c2259f8c9"
+   },
+   "contact": [
+    895,
+    225,
+    253,
+    20
+   ],
+   "layer_extent": [
+    [
+     320,
+     0.03
+    ],
+    [
+     291,
+     0.04
+    ],
+    [
+     270,
+     2.1
+    ],
+    [
+     283,
+     2.97
+    ],
+    [
+     276,
+     1.85
+    ],
+    [
+     290,
+     0.03
+    ],
+    [
+     273,
+     0.02
+    ]
+   ],
+   "lid_ring_diff": [
+    8.97,
+    9.35,
+    8.76
+   ],
+   "steps": [
+    22.31351732716926,
+    17.87392235623896,
+    15.497629386820128,
+    12.338043833147687,
+    10.506663493164034,
+    13.8622933291608,
+    14.996344467512214
+   ],
+   "loop": 7.531970988238159,
+   "steps_repaired": [
+    22.309903361461554,
+    17.863299242863746,
+    15.844517989958929,
+    13.01244130181399,
+    11.121570159416766,
+    14.090268433039517,
+    14.988044411680685
+   ],
+   "loop_repaired": 7.530186945040794
+  }
+ },
+ "checker_8a38a65": {
+  "spec": {
+   "ok": [
+    "baby_longneck_happy_00.png",
+    "baby_longneck_happy_01.png",
+    "baby_longneck_happy_02.png",
+    "baby_longneck_happy_03.png",
+    "baby_longneck_happy_04.png",
+    "baby_longneck_happy_05.png",
+    "baby_longneck_happy_06.png",
+    "baby_longneck_happy_07.png"
+   ],
+   "fails": [],
+   "notes": [],
+   "stdout": ""
+  },
+  "fit": {
+   "ok": [],
+   "fails": [
+    "baby_longneck_happy_00.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_01.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_02.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_03.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_04.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_05.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_06.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_07.png: is 764x900, expected 760x900"
+   ],
+   "notes": [],
+   "stdout": ""
+  }
+ },
+ "result": "pass",
+ "failed_checks": []
+}
