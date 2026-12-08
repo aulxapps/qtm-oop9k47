@@ -1,19 +1,19 @@
 accepted still obj_baby_trex.png (610, 884): box (np.int64(4), np.int64(4), np.int64(606), np.int64(880)); fringe 0.00%; edge vs nearest opaque +12; dark (pupils) 8.03%
 names: 8 files, exactly baby_trex_happy_00..07 with no gap/extra: True
 baby_trex_happy_00: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.85%  ok
-baby_trex_happy_01: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.81%  ok
+baby_trex_happy_01: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.79%  ok
 baby_trex_happy_02: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.80%  ok
 baby_trex_happy_03: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.88%  ok
-baby_trex_happy_04: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.89%  ok
-baby_trex_happy_05: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.91%  ok
-baby_trex_happy_06: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.85%  ok
+baby_trex_happy_04: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.88%  ok
+baby_trex_happy_05: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.90%  ok
+baby_trex_happy_06: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.86%  ok
 baby_trex_happy_07: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.83%  ok
 one canvas for the clip: True
 frame 00 vs the still scaled to the same box: mean colour difference 3.61 levels on 384843 opaque px
 palette distance to the still per frame (0 = identical colour distribution): 0.009, 0.009, 0.010, 0.012, 0.010, 0.009, 0.010, 0.009
 head position (x, y) per frame: (366,196), (366,231), (366,208), (366,206), (366,226), (366,201), (366,218), (366,201)
 head travel per frame step (px): 36, 24, 2, 20, 25, 17, 17; largest 36 px; 07 vs 00 5 px (the scene then restores the still)
-loop: 07 -> 00 head step 5 px (other steps 2-36 px); mean colour change 07 -> 00 10.43 (other steps 7.95-26.42); 8 distinct frames True
+loop: 07 -> 00 head step 5 px (other steps 2-36 px); mean colour change 07 -> 00 10.37 (other steps 7.85-26.35); 8 distinct frames True
 Car Wash layout: 14 window shapes; tools/pots/drive/Panda/back button/car overlap + safe-area checks; smallest tool hit radius 26.7 pt
 
 iPhone 17 Pro portrait                 402x874: sprite 54x68 pt; baby 53x68 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.7 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest

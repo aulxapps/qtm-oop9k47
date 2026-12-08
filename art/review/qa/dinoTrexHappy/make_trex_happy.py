@@ -15,6 +15,12 @@ Maths as in claude/dino-nursery-candidate-01/02: premultiplied float RGBA, 2x su
 downsample, straight (un-premultiplied) RGB export, fully clear pixels set to 0. numpy/scipy/Pillow only;
 deterministic (identical bytes every run).
 
+Exact contact (revision, branch claude/dino-trex-happy-exact-contact, base c4c7d58; technique of the longneck repair
+1ef6615): frames 01-07 keep their own set's frame 00 bottom row, contact span and contact pixel count exactly (alpha > 8
+rule). The tail sway fades to zero over the lowest FEET_TAIL of the height (the tail tip stays planted while the curl
+wiggles), and the lowest CONTACT rows are frame 00's own pixels, cross-faded into the warp over BLEND rows above them.
+Frame 00 of each set is produced exactly as before.
+
 Two canvases:
   spec  (default, the candidate): 760x900, 24 px clear margin, bottom-centre (art/handoff/flagship_assets.csv).
   fit   (PROPOSAL only): the accepted still's own 610x884 / 4 px canvas at scale 1.0; frame 00 is byte-identical
@@ -28,6 +34,8 @@ from PIL import Image
 from scipy.ndimage import map_coordinates
 
 SS = 2
+CONTACT, BLEND = 10, 14               # rows held as frame 00's own pixels; cross-fade rows above them
+FEET_TAIL = 0.06                       # fraction of the height over which the tail sway fades in from the feet
 TAIL = (270.0, 810.0, 110.0, 50.0)       # tail region in the still's pixels: centre x, centre y, sigma x, sigma y
 # per frame: y scale about the feet (bounce), head nod in px (positive = lower), tail shift in px (positive = right)
 FRAMES = [(1.000, 0, 0), (0.950, 2, 8), (0.990, 6, 14), (1.000, 12, 0),
@@ -67,6 +75,8 @@ def build(still_path, mode):
         head = smoothstep(0.45, 0.62, k)                               # above the shoulders
         yr = feet - (feet - oy) / sy - B * head
         tail = np.exp(-(((ox - tx) / sgx) ** 2 + ((yr - ty) / sgy) ** 2) / 2)
+        if i:
+            tail = tail * smoothstep(0.0, FEET_TAIL, k)                  # revision: tail tip planted at the feet
         xr = ox - D * tail
         sy_ = (yr - feet) / s0 + b - 0.5
         sx_ = (xr - cx) / s0 + scx - 0.5
@@ -78,6 +88,19 @@ def build(still_path, mode):
         out_rgb = np.where(alpha[..., None] > 1e-3, sm[..., :3] / np.maximum(alpha[..., None], 1e-3) * 255, 0)
         out = np.dstack([out_rgb, alpha]).round().clip(0, 255).astype(np.uint8)
         out[out[..., 3] == 0, :3] = 0
+        if i:                                                          # revision: exact contact with this set's frame 00
+            f0 = np.asarray(frames[0]).astype(np.float64)
+            p0 = np.dstack([f0[..., :3] * f0[..., 3:4] / 255, f0[..., 3]])
+            po = np.dstack([out[..., :3] * out[..., 3:4].astype(np.float64) / 255, out[..., 3].astype(np.float64)])
+            bot = int(np.nonzero((f0[..., 3] > 8).any(axis=1))[0].max()) + 1      # exclusive bottom of frame 00
+            yy = np.arange(H)[:, None, None] + 0.5
+            tt = smoothstep(bot - CONTACT - BLEND, bot - CONTACT, yy)
+            mix = po * (1 - tt) + p0 * tt
+            a2 = mix[..., 3]
+            rgb2 = np.where(a2[..., None] > 1e-3, mix[..., :3] / np.maximum(a2[..., None], 1e-3) * 255, 0)
+            out = np.dstack([rgb2, a2]).round().clip(0, 255).astype(np.uint8)
+            out[out[..., 3] == 0, :3] = 0
+            out[bot - CONTACT:] = np.asarray(frames[0])[bot - CONTACT:]
         frames.append(Image.fromarray(out, 'RGBA'))
     return frames, dict(W=W, H=H, s0=s0)
 

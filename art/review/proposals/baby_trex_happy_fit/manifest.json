@@ -20,49 +20,49 @@
   },
   {
    "file": "baby_trex_happy_01.png",
-   "sha256": "3acd8cbbf6b7e92de5e8ac47f15ad0c74af42ebacf717ca24bcb2693400e4a92",
+   "sha256": "69e55387ad0dd5d1599746c94d07027a69def2e2d579a0716ff6ba27aec38e11",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"
   },
   {
    "file": "baby_trex_happy_02.png",
-   "sha256": "77cb92bb0016179ea25e6091a82c2e8eb5bee330c976790c564cdcdedd7daf7c",
+   "sha256": "a7cb6384ee991616c8b7ee5b91e631cb92d3b9a14ca06856b0a88ff8968bf4b0",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"
   },
   {
    "file": "baby_trex_happy_03.png",
-   "sha256": "3af15ba0a83cdb98bca20e7268c36b38b9ba2e2da1c7b8521d2d17b1f5768728",
+   "sha256": "3a74f9be89b8e0674d3ce5fcb51a84922ceea09e34feed1fc026f644aa9c84e1",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"
   },
   {
    "file": "baby_trex_happy_04.png",
-   "sha256": "106fa1d247a99f5731c49199b01ab99369aa08e8402af905fe64ebea1a3c619c",
+   "sha256": "382767b06188bfba2177445e3b0cb5d8b8b22d5b424614e55a89158265039902",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"
   },
   {
    "file": "baby_trex_happy_05.png",
-   "sha256": "fade6c1aced3e79b8926981f1064fe2b792df865c3049bc43bb5fc7cd3204b73",
+   "sha256": "7ad0435cc2bb7655b391a4586bf475ec57401d330dc18429580fd14fce6e67e8",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"
   },
   {
    "file": "baby_trex_happy_06.png",
-   "sha256": "2246351d099d013f288cca91ed0af77ba9c8380a0d4ecf666341f9391ba4ded3",
+   "sha256": "b646cc6b947fbcf6e8ea5f7781aca8be3fe5f13c239c19b0e7788e703edff01e",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"
   },
   {
    "file": "baby_trex_happy_07.png",
-   "sha256": "07462e4c900874952faebe1d467b772a9c9128154a4f2079c1c91724b10e9ef2",
+   "sha256": "2b6877ea0f8e99dd398687870717261346bae0cf59fb904d6f03b5aad5bb7842",
    "source": "Animated by Claude from the accepted still PoopMachine/Art/Objects/obj_baby_trex.png (sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55, accepted at 7aed325) with art/review/qa/dinoTrexHappy/make_trex_happy.py: deterministic feet-anchored mesh warp (soft bounce, small nod, tail wiggle; loops), premultiplied 2x cubic resampling, straight-alpha export; numpy/scipy/Pillow. Nothing redrawn; no image service, photos or third-party art.",
    "generator_sha256": "69a7412c693912c0b12b38db870fdad28ebc5be85152f658504097bef2b36c2c",
    "mode": "fit"

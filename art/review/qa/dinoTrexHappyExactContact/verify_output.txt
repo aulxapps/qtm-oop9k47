@@ -1,0 +1,17 @@
+PASS  accepted production still unchanged (same bytes as at 7aed325 and c4c7d58)  1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55
+-- spec set: art/review/flagships/dinoNursery
+PASS  spec: exactly baby_trex_happy_00..07, every SHA-256 matches the set manifest
+PASS  spec: frame 00 byte-identical to c4c7d58  0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38
+PASS  spec: exact contact: frames 01-07 have frame 00 bottom row, span and pixel count  frame 00 row 873 span 310..361 px 22; c4c7d58 moving frames had pixels [23, 23, 22, 25, 23, 24, 23]
+PASS  spec: 760x900 RGBA, 24 px band fully clear in all 8 frames
+PASS  spec: deterministic rebuild byte for byte
+PASS  spec: motion continuity: steps and loop 07->00 within c4c7d58 range + 0.5 (same design, no pose reset)  steps [26.36, 22.89, 7.86, 21.53, 22.09, 18.95, 18.72] vs [26.44, 22.96, 7.97, 21.63, 22.13, 19.04, 18.8]; loop 10.38 vs 10.45
+-- fit set: art/review/proposals/baby_trex_happy_fit
+PASS  fit: exactly baby_trex_happy_00..07, every SHA-256 matches the set manifest
+PASS  fit: frame 00 byte-identical to c4c7d58 and to the accepted still  1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55
+PASS  fit: exact contact: frames 01-07 have frame 00 bottom row, span and pixel count  frame 00 row 879 span 232..285 px 21; c4c7d58 moving frames had pixels [24, 23, 23, 23, 22, 23, 23]
+PASS  fit: 610x884 RGBA (the still's canvas); nothing visible (alpha > 8) in the still's 4 px band; no band pixel above the higher of c4c7d58's level and the still's own  faint band alpha max per frame [5, 5, 5, 5, 5, 5, 5, 5] (c4c7d58 [5, 5, 5, 5, 4, 5, 4, 4]; the still itself has 5)
+PASS  fit: deterministic rebuild byte for byte
+PASS  fit: motion continuity: steps and loop 07->00 within c4c7d58 range + 0.5 (same design, no pose reset)  steps [26.61, 22.95, 8.06, 21.61, 22.09, 18.94, 18.72] vs [26.68, 23.02, 8.17, 21.71, 22.14, 19.04, 18.8]; loop 10.83 vs 10.9
+PASS  unchanged checker 8a38a65 on the spec folder: baby_trex_happy_00..07 8 pass, 0 fail; no fail anywhere in the folder  folder ok 8, fails 0
+PASS  unchanged checker 8a38a65 on the fit folder: all 8 frames rejected against the 760x900 / 24 px CSV rule (recorded; fit set is a proposal only)  baby_trex_happy_00.png: is 610x884, expected 760x900
