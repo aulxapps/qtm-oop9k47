@@ -1,0 +1,723 @@
+{
+ "scope": "read-only offline review; no app change, build, simulator or device",
+ "pinned": {
+  "candidate": "b52af97b6a3e439cda9661998ac3851edffbb689",
+  "base": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+  "proposal": "9071e6f5ac87e7f25c8741ac312afbff48419ae2",
+  "nest": "f576884281f4aaa5954cd946f8731ef0b39d3df6",
+  "eggs": "46bd3ea2676711c6d556fc70f7fb466ee764151f",
+  "checker": "8a38a65cb542d9010216f4f0619c57b61772ff6e"
+ },
+ "checks": {
+  "candidate identity: b52af97 is a single-parent child of premium/wonderverse 49326ac, changes exactly one file (FunGames.swift), commit says [skip ci]": {
+   "pass": true,
+   "detail": {
+    "parent": "49326ac",
+    "changed": [
+     "PoopMachine/Wonderverse/Games/FunGames.swift"
+    ],
+    "subject": "Fix Dino Nursery nest sizing across adaptive layouts [skip ci]"
+   }
+  },
+  "candidate formulas present exactly as modelled here": {
+   "pass": true,
+   "detail": "all 10 found"
+  },
+  "scope: the candidate sizes the drawn FALLBACK ellipse only; it does not load the dino_nest art": {
+   "pass": true
+  },
+  "hashes: nest matches its manifest (d42a234f\u2026), obj_egg identical in base and candidate, checker 449136a5\u2026": {
+   "pass": true,
+   "detail": {
+    "nest": "d42a234f1f59610b",
+    "obj_egg": "c25ed583c005ddb2",
+    "checker": "449136a573371d20"
+   }
+  },
+  "unchanged checker 8a38a65 on the nest art: 1 pass, 0 fail": {
+   "pass": true
+  },
+  "fallback ellipse: every egg base centre sits inside the ellipse in all 14 windows": {
+   "pass": true
+  },
+  "fallback ellipse: each egg base fully on the ellipse (100 % of base width) in all 14 windows": {
+   "pass": true,
+   "detail": "all 100 %"
+  },
+  "fallback ellipse incl. 3 pt stroke: on screen and inside the safe area in 14/14; clear of back button, tub, foods and ball in 14/14": {
+   "pass": true,
+   "detail": "none"
+  },
+  "sizing basis: candidate measures the egg row on full SPRITE bounds (transparent margins included); nest = 1.12 x sprite row = 1.143-1.143 x the visible SHELL row; +2.0..+2.0 % vs the 9071e6f proposal (1.12 x shell row): acceptable, a slightly larger overhang": {
+   "pass": true
+  },
+  "integration pitfall, NOT a defect of b52af97 (it draws no art): if the nest art were later drawn at the ellipse size (SKSpriteNode size = nestWidth x nestWidth/nestAspect) it would cover the egg row in 0/14 windows; documented as a requirement": {
+   "pass": true,
+   "detail": "covers 0/14; visible width only 77.7 % of the ellipse and the art squashed to 0.858x its width (canvas 3.0:1 drawn into a 2.573:1 box)"
+  },
+  "nest ART drawn correctly (sprite width = nestWidth x 1536/1194, canvas aspect 3.0, centred): visible nest equals the ellipse and covers the egg row in 14/14": {
+   "pass": true,
+   "detail": "covers 14/14"
+  }
+ },
+ "hashes": {
+  "nest_f576884": "d42a234f1f59610b5238400f55cd9a71a9818c1eef76bfaf7954d9291e34985e",
+  "nest_manifest": "d42a234f1f59610b5238400f55cd9a71a9818c1eef76bfaf7954d9291e34985e",
+  "eggs_46bd3ea": {
+   "spotty": "0789acb281074a5d11fc3cbe0e83dc3b897e20825a09aea07fc6eca97af9daa1",
+   "stripy": "c51f474748645520e9513b40605a7ac1277069ac25ed04f6408424fb16aec069",
+   "dotty": "48ea340c3ff2f3202bf91ab3b22d22fcad0262b0d9cce67a5d429cbfef96c898"
+  },
+  "obj_egg_base": "c25ed583c005ddb2377ad1c6599ceee88a7a0beb6e06aecbc2b175723af4da47",
+  "obj_egg_candidate": "c25ed583c005ddb2377ad1c6599ceee88a7a0beb6e06aecbc2b175723af4da47",
+  "checker_8a38a65": "449136a573371d2090b50aa8216837d9b0247799c56ca223b52c126fdee7b7ed"
+ },
+ "windows": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "W": 402,
+   "H": 874,
+   "egg_sprite_row_pt": 204.3,
+   "egg_shell_row_pt": 200.2,
+   "candidate_nest_pt": [
+    228.8,
+    88.9
+   ],
+   "proposal_nest_pt": [
+    224.2,
+    87.1
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 177.8,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    294.3,
+    98.1
+   ],
+   "art_B_visible_width_pt": 228.8,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "W": 874,
+   "H": 402,
+   "egg_sprite_row_pt": 204.3,
+   "egg_shell_row_pt": 200.2,
+   "candidate_nest_pt": [
+    228.8,
+    88.9
+   ],
+   "proposal_nest_pt": [
+    224.2,
+    87.1
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 177.8,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    294.3,
+    98.1
+   ],
+   "art_B_visible_width_pt": 228.8,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone SE portrait",
+   "W": 375,
+   "H": 667,
+   "egg_sprite_row_pt": 190.5,
+   "egg_shell_row_pt": 186.8,
+   "candidate_nest_pt": [
+    213.4,
+    82.9
+   ],
+   "proposal_nest_pt": [
+    209.2,
+    81.3
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 165.9,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    274.5,
+    91.5
+   ],
+   "art_B_visible_width_pt": 213.4,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone SE landscape",
+   "W": 667,
+   "H": 375,
+   "egg_sprite_row_pt": 190.5,
+   "egg_shell_row_pt": 186.8,
+   "candidate_nest_pt": [
+    213.4,
+    82.9
+   ],
+   "proposal_nest_pt": [
+    209.2,
+    81.3
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 165.9,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    274.5,
+    91.5
+   ],
+   "art_B_visible_width_pt": 213.4,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "W": 440,
+   "H": 956,
+   "egg_sprite_row_pt": 223.6,
+   "egg_shell_row_pt": 219.1,
+   "candidate_nest_pt": [
+    250.4,
+    97.3
+   ],
+   "proposal_nest_pt": [
+    245.4,
+    95.4
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 194.6,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    322.1,
+    107.4
+   ],
+   "art_B_visible_width_pt": 250.4,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "W": 1032,
+   "H": 1376,
+   "egg_sprite_row_pt": 524.4,
+   "egg_shell_row_pt": 514.0,
+   "candidate_nest_pt": [
+    587.3,
+    228.2
+   ],
+   "proposal_nest_pt": [
+    575.7,
+    223.7
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 456.5,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    755.5,
+    251.8
+   ],
+   "art_B_visible_width_pt": 587.3,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "W": 1376,
+   "H": 1032,
+   "egg_sprite_row_pt": 524.4,
+   "egg_shell_row_pt": 514.0,
+   "candidate_nest_pt": [
+    587.3,
+    228.2
+   ],
+   "proposal_nest_pt": [
+    575.7,
+    223.7
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 456.5,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    755.5,
+    251.8
+   ],
+   "art_B_visible_width_pt": 587.3,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "W": 320,
+   "H": 1032,
+   "egg_sprite_row_pt": 162.6,
+   "egg_shell_row_pt": 159.4,
+   "candidate_nest_pt": [
+    182.1,
+    70.8
+   ],
+   "proposal_nest_pt": [
+    178.5,
+    69.4
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 141.6,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    234.3,
+    78.1
+   ],
+   "art_B_visible_width_pt": 182.1,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "W": 678,
+   "H": 1032,
+   "egg_sprite_row_pt": 344.5,
+   "egg_shell_row_pt": 337.7,
+   "candidate_nest_pt": [
+    385.8,
+    149.9
+   ],
+   "proposal_nest_pt": [
+    378.2,
+    147.0
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 299.9,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    496.4,
+    165.5
+   ],
+   "art_B_visible_width_pt": 385.8,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPad Slide Over",
+   "W": 320,
+   "H": 960,
+   "egg_sprite_row_pt": 162.6,
+   "egg_shell_row_pt": 159.4,
+   "candidate_nest_pt": [
+    182.1,
+    70.8
+   ],
+   "proposal_nest_pt": [
+    178.5,
+    69.4
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 141.6,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    234.3,
+    78.1
+   ],
+   "art_B_visible_width_pt": 182.1,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "Stage Manager short window",
+   "W": 700,
+   "H": 420,
+   "egg_sprite_row_pt": 213.4,
+   "egg_shell_row_pt": 209.2,
+   "candidate_nest_pt": [
+    239.0,
+    92.9
+   ],
+   "proposal_nest_pt": [
+    234.3,
+    91.0
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 185.8,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    307.5,
+    102.5
+   ],
+   "art_B_visible_width_pt": 239.0,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "W": 390,
+   "H": 844,
+   "egg_sprite_row_pt": 198.2,
+   "egg_shell_row_pt": 194.2,
+   "candidate_nest_pt": [
+    221.9,
+    86.2
+   ],
+   "proposal_nest_pt": [
+    217.5,
+    84.5
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 172.5,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    285.5,
+    95.2
+   ],
+   "art_B_visible_width_pt": 221.9,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "W": 900,
+   "H": 860,
+   "egg_sprite_row_pt": 437.0,
+   "egg_shell_row_pt": 428.3,
+   "candidate_nest_pt": [
+    489.4,
+    190.2
+   ],
+   "proposal_nest_pt": [
+    479.7,
+    186.4
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 380.4,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    629.6,
+    209.9
+   ],
+   "art_B_visible_width_pt": 489.4,
+   "art_B_covers_shell_row": true
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "W": 448,
+   "H": 860,
+   "egg_sprite_row_pt": 227.6,
+   "egg_shell_row_pt": 223.1,
+   "candidate_nest_pt": [
+    254.9,
+    99.1
+   ],
+   "proposal_nest_pt": [
+    249.9,
+    97.1
+   ],
+   "candidate_vs_proposal_width_pct": 2.0,
+   "overhang_vs_shell_row": 1.143,
+   "support": [
+    {
+     "egg": "spotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "stripy",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    },
+    {
+     "egg": "dotty",
+     "base_centre_inside": true,
+     "base_width_inside_pct": 100.0
+    }
+   ],
+   "on_screen": true,
+   "in_safe": true,
+   "overlaps": [],
+   "art_A_naive_visible_width_pt": 198.2,
+   "art_A_covers_shell_row": false,
+   "art_A_horizontal_distortion": 0.858,
+   "art_B_sprite_pt": [
+    328.0,
+    109.3
+   ],
+   "art_B_visible_width_pt": 254.9,
+   "art_B_covers_shell_row": true
+  }
+ ],
+ "result": "pass",
+ "failed_checks": []
+}

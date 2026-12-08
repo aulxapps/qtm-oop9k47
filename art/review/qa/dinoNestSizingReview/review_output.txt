@@ -1,0 +1,28 @@
+PASS  candidate identity: b52af97 is a single-parent child of premium/wonderverse 49326ac, changes exactly one file (FunGames.swift), commit says [skip ci]  {'parent': '49326ac', 'changed': ['PoopMachine/Wonderverse/Games/FunGames.swift'], 'subject': 'Fix Dino Nursery nest sizing across adaptive layouts [skip ci]'}
+PASS  candidate formulas present exactly as modelled here  all 10 found
+PASS  scope: the candidate sizes the drawn FALLBACK ellipse only; it does not load the dino_nest art
+PASS  hashes: nest matches its manifest (d42a234f…), obj_egg identical in base and candidate, checker 449136a5…  {'nest': 'd42a234f1f59610b', 'obj_egg': 'c25ed583c005ddb2', 'checker': '449136a573371d20'}
+PASS  unchanged checker 8a38a65 on the nest art: 1 pass, 0 fail
+
+window                                 sprite row shell row   nest (cand) vs 9071e6f bases on nest  safe overlaps | art naive vis  covers | art correct vis covers
+iPhone 17 Pro portrait                      204.3     200.2  228.8x88.9        +2.0%   100/100/100  True        - |     177.8  False |      228.8  True 
+iPhone 17 Pro landscape                     204.3     200.2  228.8x88.9        +2.0%   100/100/100  True        - |     177.8  False |      228.8  True 
+iPhone SE portrait                          190.5     186.8  213.4x82.9        +2.0%   100/100/100  True        - |     165.9  False |      213.4  True 
+iPhone SE landscape                         190.5     186.8  213.4x82.9        +2.0%   100/100/100  True        - |     165.9  False |      213.4  True 
+iPhone Pro Max portrait                     223.6     219.1  250.4x97.3        +2.0%   100/100/100  True        - |     194.6  False |      250.4  True 
+iPad 13" portrait                           524.4     514.0  587.3x228.2       +2.0%   100/100/100  True        - |     456.5  False |      587.3  True 
+iPad 13" landscape                          524.4     514.0  587.3x228.2       +2.0%   100/100/100  True        - |     456.5  False |      587.3  True 
+iPad Split View 1/3                         162.6     159.4  182.1x70.8        +2.0%   100/100/100  True        - |     141.6  False |      182.1  True 
+iPad Split View 1/2 landscape               344.5     337.7  385.8x149.9       +2.0%   100/100/100  True        - |     299.9  False |      385.8  True 
+iPad Slide Over                             162.6     159.4  182.1x70.8        +2.0%   100/100/100  True        - |     141.6  False |      182.1  True 
+Stage Manager short window                  213.4     209.2  239.0x92.9        +2.0%   100/100/100  True        - |     185.8  False |      239.0  True 
+iPhone Duo outer (compact)                  198.2     194.2  221.9x86.2        +2.0%   100/100/100  True        - |     172.5  False |      221.9  True 
+iPhone Duo inner (asymmetric insets)        437.0     428.3  489.4x190.2       +2.0%   100/100/100  True        - |     380.4  False |      489.4  True 
+iPhone Duo Split View half                  227.6     223.1  254.9x99.1        +2.0%   100/100/100  True        - |     198.2  False |      254.9  True 
+
+PASS  fallback ellipse: every egg base centre sits inside the ellipse in all 14 windows
+PASS  fallback ellipse: each egg base fully on the ellipse (100 % of base width) in all 14 windows  all 100 %
+PASS  fallback ellipse incl. 3 pt stroke: on screen and inside the safe area in 14/14; clear of back button, tub, foods and ball in 14/14  none
+PASS  sizing basis: candidate measures the egg row on full SPRITE bounds (transparent margins included); nest = 1.12 x sprite row = 1.143-1.143 x the visible SHELL row; +2.0..+2.0 % vs the 9071e6f proposal (1.12 x shell row): acceptable, a slightly larger overhang
+PASS  integration pitfall, NOT a defect of b52af97 (it draws no art): if the nest art were later drawn at the ellipse size (SKSpriteNode size = nestWidth x nestWidth/nestAspect) it would cover the egg row in 0/14 windows; documented as a requirement  covers 0/14; visible width only 77.7 % of the ellipse and the art squashed to 0.858x its width (canvas 3.0:1 drawn into a 2.573:1 box)
+PASS  nest ART drawn correctly (sprite width = nestWidth x 1536/1194, canvas aspect 3.0, centred): visible nest equals the ellipse and covers the egg row in 14/14  covers 14/14
