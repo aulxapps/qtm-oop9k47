@@ -64,3 +64,40 @@ manifest.json   (source still hashes, every frame hash, generator hash, proposed
 - **Scope:** offline static/image QA only. Nothing was built, run on a simulator or device, or tested natively.
 
 Contact sheet: `egg_wobble_contact.jpg` (rows: spotty, stripy, dotty; columns: frames 00–05).
+
+
+## Exact-anchor revision (branch `claude/dino-egg-wobble-exact-anchor`, base `chatgpt/dino-egg-wobble-exact-anchor-qa` @ 20cafd3)
+- **Why.** In edb03a1, every moving frame lifted the base: spotty and dotty to row 794, stripy to 793 (still: 795). The base contact also narrowed, for example dotty 54 to 6–10 contact pixels. The cause was the generator's 2 px inset, which was there to stop 2D cubic resampling blurring the margin-touching rows into the 24 px band.
+- **Fix (generator `make_egg_wobble.py`, sha256 `70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9`).**
+  - **No inset:** columns are sampled at exact pixel centres, so rows that don't bend are never resampled sideways. Supersampling is 2x vertical only.
+  - **Margin:** the bend fades to zero in rows with less than 2–6 px to the margin.
+  - **Contact patch:** the lowest 10 rows are the still's own bytes, cross-faded over 14 rows into the squash, which moves those rows by under 1 px.
+  - **Edges:** translucent edge samples (alpha < 153) take their colour from linear sampling. Without the old horizontal supersampling, cubic overshoot had darkened spotty's faint rim to 1.35%, over the QA's 1.0% limit.
+  - **Unchanged:** the frame table, rock amplitude (30 px), squash values, fps and loop.
+- **Results.**
+  - Exact-anchor QA (`verify_exact_anchor.py`, unchanged): pass, 18/18 frames. Every frame has bottom row 795 and frame 00's exact contact span and pixel count (spotty 51, stripy 12, dotty 54). Output: `../dinoEggWobbleExactAnchor/exact_anchor_result.json`.
+  - Original QA (`qa_egg_wobble.py`, unchanged): 11/11.
+  - Frame 00 is still the exact a225b62 still. The motion steps are within 0.1 of edb03a1, and the deterministic rebuild is byte-identical.
+- **Grouping kept.** The `art/review/proposals/dino_egg_wobble/<egg>/dino_egg_wobble_00..05.png` layout is unchanged, so the CSV's shared clip name can't collide.
+- **Proposed flagship-folder mapping (documented, not adopted).** `art/review/flagships/dinoNursery/dino_egg_<egg>_wobble_00..05.png`, bundled later as `PoopMachine/Art/Sprites/dino_egg_<egg>_wobble_00..05.png`. That would need an owner-approved sheet row change (`dino_egg_spotty/stripy/dotty_wobble_00..05`, 6 f each), plus checker and scene code changes. None was made. Under today's sheet, the unchanged checker rejects those 18 names (see check 2).
+
+| egg | frame | sha256 |
+|---|---|---|
+| spotty | `dino_egg_wobble_00.png` | `a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f` |
+| spotty | `dino_egg_wobble_01.png` | `3d926bbd9f5647087f79971f4228e1b4a083f664fc4c5648f038075caf7df4c8` |
+| spotty | `dino_egg_wobble_02.png` | `e7b1c0e2f573c493f3eb0acecd4a5a112cc2474bf2e022616ec0fc815946ad13` |
+| spotty | `dino_egg_wobble_03.png` | `388c301be99a7865eb2ab9013275c71d4a996f7875b7811dfdb3990a9a59a5ae` |
+| spotty | `dino_egg_wobble_04.png` | `347180e59f06ebdbb79069ccace6cc8c441c9d5b0ec12f8429ce786fdfb2682d` |
+| spotty | `dino_egg_wobble_05.png` | `205cb145a5368ac28bc1fc41dcb0b2322b787905d067aba7da394c10f2d41735` |
+| stripy | `dino_egg_wobble_00.png` | `49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f` |
+| stripy | `dino_egg_wobble_01.png` | `f5c4749d1e6962ff640c6599b6aa98026bf1b571082370d0856719704a06e79c` |
+| stripy | `dino_egg_wobble_02.png` | `36ab2895a69adca1d62725dd670c6ae82b922f839106e8deec8a8b2ae23f536c` |
+| stripy | `dino_egg_wobble_03.png` | `f01cb0a4d6cffc019aa2418ff41d413a3e4a2ff61e55629d66e913bb19208df4` |
+| stripy | `dino_egg_wobble_04.png` | `58be3a6ef40571f9b95caac06dcdfb59485d4abb6d412db120e02c1961168ab4` |
+| stripy | `dino_egg_wobble_05.png` | `22dcf1248374707c3131d8434c9dd5cb1b57368d2d88493814049cbbbf5895b9` |
+| dotty | `dino_egg_wobble_00.png` | `1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1` |
+| dotty | `dino_egg_wobble_01.png` | `cb8f4f8a89a9a25d65464fafeeb89b3b61e36890bac8967364c880611f81f117` |
+| dotty | `dino_egg_wobble_02.png` | `b9cc4735d7fd2a6ea1af202fea00ad2b580a91b0fae6df9e2c27d01c8e773c11` |
+| dotty | `dino_egg_wobble_03.png` | `df8621836ea3717d02b2b0f54ee5e6a492252a9065309975ecd0f2cf440b23a7` |
+| dotty | `dino_egg_wobble_04.png` | `e97badbd698be64f6f7d79dfa50217c1cca37937d31d863ca41844ecfbd9a9cc` |
+| dotty | `dino_egg_wobble_05.png` | `fcd74502a103333ff142ccfcaf99c49aec8f3f183738e327bf2234cda2255509` |

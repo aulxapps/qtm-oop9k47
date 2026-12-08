@@ -1,0 +1,375 @@
+{
+  "eggs": {
+    "dotty": {
+      "frames": [
+        {
+          "bottom_row": 795,
+          "contact_pixels": 54,
+          "contact_span": [
+            292,
+            345
+          ],
+          "frame": 0,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 54,
+          "contact_span": [
+            292,
+            345
+          ],
+          "frame": 1,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "cb8f4f8a89a9a25d65464fafeeb89b3b61e36890bac8967364c880611f81f117",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 54,
+          "contact_span": [
+            292,
+            345
+          ],
+          "frame": 2,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "b9cc4735d7fd2a6ea1af202fea00ad2b580a91b0fae6df9e2c27d01c8e773c11",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 54,
+          "contact_span": [
+            292,
+            345
+          ],
+          "frame": 3,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "df8621836ea3717d02b2b0f54ee5e6a492252a9065309975ecd0f2cf440b23a7",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 54,
+          "contact_span": [
+            292,
+            345
+          ],
+          "frame": 4,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "e97badbd698be64f6f7d79dfa50217c1cca37937d31d863ca41844ecfbd9a9cc",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 54,
+          "contact_span": [
+            292,
+            345
+          ],
+          "frame": 5,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "fcd74502a103333ff142ccfcaf99c49aec8f3f183738e327bf2234cda2255509",
+          "size": [
+            640,
+            820
+          ]
+        }
+      ],
+      "neutral": {
+        "bottom_row": 795,
+        "contact_pixels": 54,
+        "contact_span": [
+          292,
+          345
+        ],
+        "margin_alpha_max": 0,
+        "mode": "RGBA",
+        "sha256": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
+        "size": [
+          640,
+          820
+        ]
+      },
+      "pass": true
+    },
+    "spotty": {
+      "frames": [
+        {
+          "bottom_row": 795,
+          "contact_pixels": 51,
+          "contact_span": [
+            287,
+            337
+          ],
+          "frame": 0,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 51,
+          "contact_span": [
+            287,
+            337
+          ],
+          "frame": 1,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "3d926bbd9f5647087f79971f4228e1b4a083f664fc4c5648f038075caf7df4c8",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 51,
+          "contact_span": [
+            287,
+            337
+          ],
+          "frame": 2,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "e7b1c0e2f573c493f3eb0acecd4a5a112cc2474bf2e022616ec0fc815946ad13",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 51,
+          "contact_span": [
+            287,
+            337
+          ],
+          "frame": 3,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "388c301be99a7865eb2ab9013275c71d4a996f7875b7811dfdb3990a9a59a5ae",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 51,
+          "contact_span": [
+            287,
+            337
+          ],
+          "frame": 4,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "347180e59f06ebdbb79069ccace6cc8c441c9d5b0ec12f8429ce786fdfb2682d",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 51,
+          "contact_span": [
+            287,
+            337
+          ],
+          "frame": 5,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "205cb145a5368ac28bc1fc41dcb0b2322b787905d067aba7da394c10f2d41735",
+          "size": [
+            640,
+            820
+          ]
+        }
+      ],
+      "neutral": {
+        "bottom_row": 795,
+        "contact_pixels": 51,
+        "contact_span": [
+          287,
+          337
+        ],
+        "margin_alpha_max": 0,
+        "mode": "RGBA",
+        "sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
+        "size": [
+          640,
+          820
+        ]
+      },
+      "pass": true
+    },
+    "stripy": {
+      "frames": [
+        {
+          "bottom_row": 795,
+          "contact_pixels": 12,
+          "contact_span": [
+            312,
+            326
+          ],
+          "frame": 0,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 12,
+          "contact_span": [
+            312,
+            326
+          ],
+          "frame": 1,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "f5c4749d1e6962ff640c6599b6aa98026bf1b571082370d0856719704a06e79c",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 12,
+          "contact_span": [
+            312,
+            326
+          ],
+          "frame": 2,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "36ab2895a69adca1d62725dd670c6ae82b922f839106e8deec8a8b2ae23f536c",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 12,
+          "contact_span": [
+            312,
+            326
+          ],
+          "frame": 3,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "f01cb0a4d6cffc019aa2418ff41d413a3e4a2ff61e55629d66e913bb19208df4",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 12,
+          "contact_span": [
+            312,
+            326
+          ],
+          "frame": 4,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "58be3a6ef40571f9b95caac06dcdfb59485d4abb6d412db120e02c1961168ab4",
+          "size": [
+            640,
+            820
+          ]
+        },
+        {
+          "bottom_row": 795,
+          "contact_pixels": 12,
+          "contact_span": [
+            312,
+            326
+          ],
+          "frame": 5,
+          "margin_alpha_max": 0,
+          "mode": "RGBA",
+          "pass": true,
+          "sha256": "22dcf1248374707c3131d8434c9dd5cb1b57368d2d88493814049cbbbf5895b9",
+          "size": [
+            640,
+            820
+          ]
+        }
+      ],
+      "neutral": {
+        "bottom_row": 795,
+        "contact_pixels": 12,
+        "contact_span": [
+          312,
+          326
+        ],
+        "margin_alpha_max": 0,
+        "mode": "RGBA",
+        "sha256": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
+        "size": [
+          640,
+          820
+        ]
+      },
+      "pass": true
+    }
+  },
+  "failed_count": 0,
+  "failed_frames": [],
+  "result": "pass",
+  "rule": "frames 01..05 must match frame 00 bottom row and contact span exactly",
+  "scope": "review-only exact-anchor QA; no app, art, manifest or approval changes"
+}

@@ -16,42 +16,42 @@
    "sha256": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
    "mode": "clip frame, 640x820 RGBA, 24 px margin, bottom-centre",
    "source": "chatgpt/dino-eggs-tier1@a225b62 dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f) \u2014 byte-identical copy (rest frame)",
-   "generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+   "generator_sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
   },
   {
    "file": "dino_egg_wobble_01.png",
-   "sha256": "fb48cb6e529751132b190cf0d19d651b21277cc944f03e371ada87c018134080",
+   "sha256": "3d926bbd9f5647087f79971f4228e1b4a083f664fc4c5648f038075caf7df4c8",
    "mode": "clip frame, 640x820 RGBA, 24 px margin, bottom-centre",
    "source": "chatgpt/dino-eggs-tier1@a225b62 dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f) \u2014 deterministic bottom-anchored warp by art/review/qa/dinoEggWobble/make_egg_wobble.py",
-   "generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+   "generator_sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
   },
   {
    "file": "dino_egg_wobble_02.png",
-   "sha256": "0d051e4518b1ea22bd88113cdd432889fe74c1f7c301682ead1bdc4a395842d1",
+   "sha256": "e7b1c0e2f573c493f3eb0acecd4a5a112cc2474bf2e022616ec0fc815946ad13",
    "mode": "clip frame, 640x820 RGBA, 24 px margin, bottom-centre",
    "source": "chatgpt/dino-eggs-tier1@a225b62 dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f) \u2014 deterministic bottom-anchored warp by art/review/qa/dinoEggWobble/make_egg_wobble.py",
-   "generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+   "generator_sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
   },
   {
    "file": "dino_egg_wobble_03.png",
-   "sha256": "dd9c754fba29a23956368c3cf78b03379001d6a7b958e29c66ea715790319195",
+   "sha256": "388c301be99a7865eb2ab9013275c71d4a996f7875b7811dfdb3990a9a59a5ae",
    "mode": "clip frame, 640x820 RGBA, 24 px margin, bottom-centre",
    "source": "chatgpt/dino-eggs-tier1@a225b62 dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f) \u2014 deterministic bottom-anchored warp by art/review/qa/dinoEggWobble/make_egg_wobble.py",
-   "generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+   "generator_sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
   },
   {
    "file": "dino_egg_wobble_04.png",
-   "sha256": "fe8a7949195c7ca26261224ec195ba386fa5d826726cff107fa064d3c74e4adc",
+   "sha256": "347180e59f06ebdbb79069ccace6cc8c441c9d5b0ec12f8429ce786fdfb2682d",
    "mode": "clip frame, 640x820 RGBA, 24 px margin, bottom-centre",
    "source": "chatgpt/dino-eggs-tier1@a225b62 dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f) \u2014 deterministic bottom-anchored warp by art/review/qa/dinoEggWobble/make_egg_wobble.py",
-   "generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+   "generator_sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
   },
   {
    "file": "dino_egg_wobble_05.png",
-   "sha256": "0cea4792fb0a2817f01640db2180d6facc258ab9e8d1b3636302d957c68d4214",
+   "sha256": "205cb145a5368ac28bc1fc41dcb0b2322b787905d067aba7da394c10f2d41735",
    "mode": "clip frame, 640x820 RGBA, 24 px margin, bottom-centre",
    "source": "chatgpt/dino-eggs-tier1@a225b62 dino_egg_spotty.png (sha256 a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f) \u2014 deterministic bottom-anchored warp by art/review/qa/dinoEggWobble/make_egg_wobble.py",
-   "generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+   "generator_sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
   }
  ]
 }

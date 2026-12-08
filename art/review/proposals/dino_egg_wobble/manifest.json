@@ -18,41 +18,47 @@
  },
  "generator": {
   "path": "art/review/qa/dinoEggWobble/make_egg_wobble.py",
-  "sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d"
+  "sha256": "70360db565d30badf2a45a7d4c269e35a4a1bef24b74d0e08413700ee8fbf9e9"
  },
  "groups": {
   "spotty": {
    "folder": "art/review/proposals/dino_egg_wobble/spotty",
    "frames": {
     "dino_egg_wobble_00.png": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f",
-    "dino_egg_wobble_01.png": "fb48cb6e529751132b190cf0d19d651b21277cc944f03e371ada87c018134080",
-    "dino_egg_wobble_02.png": "0d051e4518b1ea22bd88113cdd432889fe74c1f7c301682ead1bdc4a395842d1",
-    "dino_egg_wobble_03.png": "dd9c754fba29a23956368c3cf78b03379001d6a7b958e29c66ea715790319195",
-    "dino_egg_wobble_04.png": "fe8a7949195c7ca26261224ec195ba386fa5d826726cff107fa064d3c74e4adc",
-    "dino_egg_wobble_05.png": "0cea4792fb0a2817f01640db2180d6facc258ab9e8d1b3636302d957c68d4214"
+    "dino_egg_wobble_01.png": "3d926bbd9f5647087f79971f4228e1b4a083f664fc4c5648f038075caf7df4c8",
+    "dino_egg_wobble_02.png": "e7b1c0e2f573c493f3eb0acecd4a5a112cc2474bf2e022616ec0fc815946ad13",
+    "dino_egg_wobble_03.png": "388c301be99a7865eb2ab9013275c71d4a996f7875b7811dfdb3990a9a59a5ae",
+    "dino_egg_wobble_04.png": "347180e59f06ebdbb79069ccace6cc8c441c9d5b0ec12f8429ce786fdfb2682d",
+    "dino_egg_wobble_05.png": "205cb145a5368ac28bc1fc41dcb0b2322b787905d067aba7da394c10f2d41735"
    }
   },
   "stripy": {
    "folder": "art/review/proposals/dino_egg_wobble/stripy",
    "frames": {
     "dino_egg_wobble_00.png": "49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f",
-    "dino_egg_wobble_01.png": "4b1cb881c1293d6652f9d90fac8701e58cf41155e5b28d9f9fcd5f0d2b15287b",
-    "dino_egg_wobble_02.png": "4563c152264dc49949c431872c9b299ec0f87a1c0edfd1d5f1ca03ab00c6d23c",
-    "dino_egg_wobble_03.png": "4152b8c3be9f315505e428c91934758a0051f16624e2eb0ca6f740ff73d880d4",
-    "dino_egg_wobble_04.png": "1563d3770434067227384aeea077981708dfd2cab7183873a71e23a70d4af600",
-    "dino_egg_wobble_05.png": "5179c35ff731256d8505f3db865b56750658fb635d38f29d1577db25fad23e93"
+    "dino_egg_wobble_01.png": "f5c4749d1e6962ff640c6599b6aa98026bf1b571082370d0856719704a06e79c",
+    "dino_egg_wobble_02.png": "36ab2895a69adca1d62725dd670c6ae82b922f839106e8deec8a8b2ae23f536c",
+    "dino_egg_wobble_03.png": "f01cb0a4d6cffc019aa2418ff41d413a3e4a2ff61e55629d66e913bb19208df4",
+    "dino_egg_wobble_04.png": "58be3a6ef40571f9b95caac06dcdfb59485d4abb6d412db120e02c1961168ab4",
+    "dino_egg_wobble_05.png": "22dcf1248374707c3131d8434c9dd5cb1b57368d2d88493814049cbbbf5895b9"
    }
   },
   "dotty": {
    "folder": "art/review/proposals/dino_egg_wobble/dotty",
    "frames": {
     "dino_egg_wobble_00.png": "1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1",
-    "dino_egg_wobble_01.png": "db01520dccf9d77ed04a4e2442201e81db436fd2de0d96f374cda3d4f291e2f4",
-    "dino_egg_wobble_02.png": "aacc52b6fdd256c091d2594fce2de61f9763078ce5226a377ddcf3040957fb2b",
-    "dino_egg_wobble_03.png": "3d0ba6226555ae794c9e8c091e45321172b94703bdb946ada9c9341211a0a636",
-    "dino_egg_wobble_04.png": "e538fd6a7b88e58ce66b19a52c6295c5f1aaafad3d7d251f524d228d48d4cf7a",
-    "dino_egg_wobble_05.png": "e2c5e3b3592b49d683ed04e0186d95d289266548d06993d69625ebd096273639"
+    "dino_egg_wobble_01.png": "cb8f4f8a89a9a25d65464fafeeb89b3b61e36890bac8967364c880611f81f117",
+    "dino_egg_wobble_02.png": "b9cc4735d7fd2a6ea1af202fea00ad2b580a91b0fae6df9e2c27d01c8e773c11",
+    "dino_egg_wobble_03.png": "df8621836ea3717d02b2b0f54ee5e6a492252a9065309975ecd0f2cf440b23a7",
+    "dino_egg_wobble_04.png": "e97badbd698be64f6f7d79dfa50217c1cca37937d31d863ca41844ecfbd9a9cc",
+    "dino_egg_wobble_05.png": "fcd74502a103333ff142ccfcaf99c49aec8f3f183738e327bf2234cda2255509"
    }
   }
+ },
+ "exact_anchor_revision": {
+  "qa_base": "chatgpt/dino-egg-wobble-exact-anchor-qa@20cafd3fa9b160bac8334e4f5091d5fde574848d",
+  "previous_candidate": "claude/dino-egg-wobble-candidate@edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+  "previous_generator_sha256": "43dfa4a52fc83e46d62203c82cc968ccd8e2590261df1db08a2443643e4a872d",
+  "change": "frames 01-05 regenerated: base row, contact span and contact pixels held exactly (no inset); frame 00 unchanged"
  }
 }

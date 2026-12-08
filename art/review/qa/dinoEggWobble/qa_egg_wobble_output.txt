@@ -8,5 +8,6 @@ PASS  straight alpha: no new fringe, colourless clear pixels, edges no darker th
 PASS  6 unique frames per egg; loop seam 05->00 inside the clip step range
 PASS  palette distance to the still below 0.05 in every frame
 PASS  scene loading status read from base code: egg stills loaded; egg tap = coded rotation; no egg wobble clip is played
+Car Wash layout: 14 window shapes; tools/pots/drive/Panda/back button/car overlap + safe-area checks; smallest tool hit radius 26.7 pt
 PASS  14 adaptive windows x 3 eggs: every frame on screen, in the safe area, overlap-free at its own egg slot
 RESULT: pass (11/11 checks pass)
