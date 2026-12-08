@@ -12,6 +12,11 @@ squash only narrows, so no frame needs more room than the rest pose.
 Maths: premultiplied float RGBA, 2x supersampled cubic resampling, box downsample, then un-premultiplied (straight
 RGB) with fully clear pixels set to 0. numpy/scipy/Pillow only; deterministic (identical bytes every run).
 
+Exact contact (revision, branch claude/dino-longneck-happy-exact-contact, base dc28765): frames 01-07 keep their own
+set's frame 00 bottom row, contact span and contact pixel count exactly (alpha > 8 rule). The x-scale fades in from the
+feet over the lowest 12 % of the height (no narrowing at the feet), and the lowest CONTACT rows are frame 00's own
+pixels, cross-faded into the warp over BLEND rows above them. Frame 00 of each set is produced exactly as before.
+
 Two canvases are written:
   spec  (default): 760x900, 24 px clear margin, bottom-centre anchor (art/handoff/flagship_assets.csv). The still is
         764x900 with a 4 px margin, so the character is scaled by 0.9418 to fit; see README for the size jump.
@@ -25,6 +30,8 @@ from PIL import Image
 from scipy.ndimage import map_coordinates
 
 SS = 2
+CONTACT, BLEND = 10, 14               # rows held as frame 00's own pixels; cross-fade rows above them
+FEET_X = 0.12                          # fraction of the height over which the x-scale fades in from the feet
 # per frame: x scale, y scale (both about the feet), neck swing at the top in canvas px (negative = toward the body),
 # head nod in canvas px (positive = head lower)
 FRAMES = [(1.000, 1.000, 0, 0), (1.000, 0.920, 0, 0), (0.990, 0.965, -24, 2), (1.000, 1.000, -52, 10),
@@ -61,7 +68,8 @@ def build(still_path, mode):
         k = (feet - oy) / Hc
         w = smoothstep(0.45, 1.0, k) ** 2
         yr = feet - (feet - oy) / sy - B * w
-        xr = cx + (ox - cx - A * w) / sx
+        sx_k = 1 + (sx - 1) * smoothstep(0.0, FEET_X, k) if i else sx    # revision: no narrowing at the feet
+        xr = cx + (ox - cx - A * w) / sx_k
         sy_ = (yr - feet) / s0 + b - 0.5                               # back to still pixel coordinates (centres)
         sx_ = (xr - cx) / s0 + scx - 0.5
         ch = [map_coordinates(pm[..., c], [sy_, sx_], order=3, mode='constant', cval=0.0) for c in range(4)]
@@ -72,6 +80,19 @@ def build(still_path, mode):
         out_rgb = np.where(alpha[..., None] > 1e-3, sm[..., :3] / np.maximum(alpha[..., None], 1e-3) * 255, 0)
         out = np.dstack([out_rgb, alpha]).round().clip(0, 255).astype(np.uint8)
         out[out[..., 3] == 0, :3] = 0
+        if i:                                                          # revision: exact contact with this set's frame 00
+            f0 = np.asarray(frames[0]).astype(np.float64)
+            p0 = np.dstack([f0[..., :3] * f0[..., 3:4] / 255, f0[..., 3]])
+            po = np.dstack([out[..., :3] * out[..., 3:4].astype(np.float64) / 255, out[..., 3].astype(np.float64)])
+            bot = int(np.nonzero((f0[..., 3] > 8).any(axis=1))[0].max()) + 1      # exclusive bottom of frame 00
+            yy = np.arange(H)[:, None, None] + 0.5
+            tt = smoothstep(bot - CONTACT - BLEND, bot - CONTACT, yy)
+            mix = po * (1 - tt) + p0 * tt
+            a2 = mix[..., 3]
+            rgb2 = np.where(a2[..., None] > 1e-3, mix[..., :3] / np.maximum(a2[..., None], 1e-3) * 255, 0)
+            out = np.dstack([rgb2, a2]).round().clip(0, 255).astype(np.uint8)
+            out[out[..., 3] == 0, :3] = 0
+            out[bot - CONTACT:] = np.asarray(frames[0])[bot - CONTACT:]
         frames.append(Image.fromarray(out, 'RGBA'))
     return frames, dict(W=W, H=H, s0=s0)
 

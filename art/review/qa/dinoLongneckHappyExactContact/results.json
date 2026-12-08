@@ -1,0 +1,455 @@
+{
+ "scope": "offline image/static QA; review-only, not bundled, no canvas adopted; no build or device",
+ "checks": {
+  "accepted production still unchanged (same bytes as at 7aed325 and dc28765)": {
+   "pass": true,
+   "detail": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9"
+  },
+  "spec: exactly baby_longneck_happy_00..07, every SHA-256 matches the set manifest": {
+   "pass": true
+  },
+  "spec: frame 00 byte-identical to dc28765": {
+   "pass": true,
+   "detail": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88"
+  },
+  "spec: exact contact: frames 01-07 have frame 00 bottom row, span and pixel count": {
+   "pass": true,
+   "detail": "frame 00 row 873 span 228..269 px 42; dc28765 moving frames had pixels [44, 42, 42, 43, 43, 44, 42]"
+  },
+  "spec: 760x900 RGBA, 24 px band fully clear in all 8 frames": {
+   "pass": true
+  },
+  "spec: deterministic rebuild byte for byte": {
+   "pass": true
+  },
+  "spec: motion continuity: steps and loop 07->00 within dc28765 range + 0.5 (same design, no pose reset)": {
+   "pass": true,
+   "detail": "steps [22.02, 17.82, 15.8, 12.93, 11.12, 14.06, 14.91] vs [22.05, 17.9, 15.89, 12.94, 11.13, 14.07, 14.93]; loop 7.01 vs 7.02"
+  },
+  "fit: exactly baby_longneck_happy_00..07, every SHA-256 matches the set manifest": {
+   "pass": true
+  },
+  "fit: frame 00 byte-identical to dc28765 and to the accepted still": {
+   "pass": true,
+   "detail": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9"
+  },
+  "fit: exact contact: frames 01-07 have frame 00 bottom row, span and pixel count": {
+   "pass": true,
+   "detail": "frame 00 row 895 span 225..253 px 20; dc28765 moving frames had pixels [45, 30, 22, 24, 24, 28, 24]"
+  },
+  "fit: 764x900 RGBA (the still's canvas); nothing visible (alpha > 8) in the still's 4 px band, and no band pixel above dc28765's level": {
+   "pass": true,
+   "detail": "faint band alpha max per frame [2, 6, 2, 6, 6, 6, 6, 6] (dc28765 [2, 6, 6, 7, 6, 7, 6, 7]; the still itself has 2)"
+  },
+  "fit: deterministic rebuild byte for byte": {
+   "pass": true
+  },
+  "fit: motion continuity: steps and loop 07->00 within dc28765 range + 0.5 (same design, no pose reset)": {
+   "pass": true,
+   "detail": "steps [22.31, 17.86, 15.84, 13.01, 11.12, 14.09, 14.99] vs [22.34, 17.95, 15.93, 13.02, 11.13, 14.1, 15.0]; loop 7.53 vs 7.53"
+  },
+  "unchanged checker 8a38a65 on the spec folder: baby_longneck_happy_00..07 8 pass, 0 fail; no fail anywhere in the folder": {
+   "pass": true,
+   "detail": "folder ok 8, fails 0"
+  },
+  "unchanged checker 8a38a65 on the fit folder: all 8 frames rejected against the 760x900 / 24 px CSV rule (recorded; fit set is a proposal only)": {
+   "pass": true,
+   "detail": "baby_longneck_happy_00.png: is 764x900, expected 760x900"
+  }
+ },
+ "sets": {
+  "spec": {
+   "frames": {
+    "baby_longneck_happy_00.png": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+    "baby_longneck_happy_01.png": "d225a2eb0a072c6ee46e1cccaef1bc2222e966a4b5631ce6fbb4539e3cededf4",
+    "baby_longneck_happy_02.png": "8d14807e6f03289414e79c28f43c80d301a31e6e836eb0d44721b6e3e03bb84a",
+    "baby_longneck_happy_03.png": "f8285c52ff75b4a878fb2378c286b72e3201c2c445d7703208c6c9970f122940",
+    "baby_longneck_happy_04.png": "bc4422174acc90543b30691ab5f1642bbc88a1e765aac2a577f5b140b339070c",
+    "baby_longneck_happy_05.png": "c3167270894bd1960d7b00ff7aee441019a9613717058c073fe09a91079761ee",
+    "baby_longneck_happy_06.png": "efc8050f79aa6f3430d25c0a631faafa0c92bbaac7849be739a8c50305a6fc99",
+    "baby_longneck_happy_07.png": "f7b5c5fa860b65735f6885d0975c4b48c9c91f7e8878901153e90b475dd6c818"
+   },
+   "contact": [
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    }
+   ],
+   "contact_dc28765": [
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      223,
+      269
+     ],
+     "pixels": 44
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      229,
+      270
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      227,
+      269
+     ],
+     "pixels": 43
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      227,
+      269
+     ],
+     "pixels": 43
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      223,
+      269
+     ],
+     "pixels": 44
+    },
+    {
+     "bottom_row": 873,
+     "span": [
+      228,
+      269
+     ],
+     "pixels": 42
+    }
+   ],
+   "steps": [
+    22.02,
+    17.82,
+    15.8,
+    12.93,
+    11.12,
+    14.06,
+    14.91
+   ],
+   "loop_07_00": 7.01,
+   "steps_dc28765": [
+    22.05,
+    17.9,
+    15.89,
+    12.94,
+    11.13,
+    14.07,
+    14.93
+   ],
+   "loop_dc28765": 7.02
+  },
+  "fit": {
+   "frames": {
+    "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_happy_01.png": "febe17526a03b3f148d18d5abff5210f4582902f56468b2771cb84c5ec51b463",
+    "baby_longneck_happy_02.png": "776a326531d0fc71ba1c020015a0a92ff6ef69f20a248f9fd7332833cc2a3963",
+    "baby_longneck_happy_03.png": "794d23347e7ed394f76eba882a3ac73c48235b1693153fe1dbce153dd2760e17",
+    "baby_longneck_happy_04.png": "80c26b53ca7e83ce8f4037664fe13eb845fdb2ff90c22542a2684eac9ca44546",
+    "baby_longneck_happy_05.png": "3202eaa03c01792dad3f91d11e645c98d0c90ae58ca692155c5bd483c420508b",
+    "baby_longneck_happy_06.png": "9468de7e4cb5ab6bcb1ee4a42b873844e9e0adece270a921f7fada4be3be9482",
+    "baby_longneck_happy_07.png": "c316ddf968c0ec3762d8b9865ae55f05504bd8f4151586f4c5089fee509ae3d6"
+   },
+   "contact": [
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    }
+   ],
+   "contact_dc28765": [
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      253
+     ],
+     "pixels": 20
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      219,
+      263
+     ],
+     "pixels": 45
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      225,
+      264
+     ],
+     "pixels": 30
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      224,
+      253
+     ],
+     "pixels": 22
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      224,
+      253
+     ],
+     "pixels": 24
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      224,
+      253
+     ],
+     "pixels": 24
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      223,
+      263
+     ],
+     "pixels": 28
+    },
+    {
+     "bottom_row": 895,
+     "span": [
+      224,
+      253
+     ],
+     "pixels": 24
+    }
+   ],
+   "steps": [
+    22.31,
+    17.86,
+    15.84,
+    13.01,
+    11.12,
+    14.09,
+    14.99
+   ],
+   "loop_07_00": 7.53,
+   "steps_dc28765": [
+    22.34,
+    17.95,
+    15.93,
+    13.02,
+    11.13,
+    14.1,
+    15.0
+   ],
+   "loop_dc28765": 7.53,
+   "band_4px_alpha_max": [
+    2,
+    6,
+    2,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "band_4px_alpha_max_dc28765": [
+    2,
+    6,
+    6,
+    7,
+    6,
+    7,
+    6,
+    7
+   ]
+  }
+ },
+ "checker_8a38a65": {
+  "spec": {
+   "longneck_happy_ok": [
+    "baby_longneck_happy_00.png",
+    "baby_longneck_happy_01.png",
+    "baby_longneck_happy_02.png",
+    "baby_longneck_happy_03.png",
+    "baby_longneck_happy_04.png",
+    "baby_longneck_happy_05.png",
+    "baby_longneck_happy_06.png",
+    "baby_longneck_happy_07.png"
+   ],
+   "longneck_happy_fails": [],
+   "all_ok": 8,
+   "all_fails": [],
+   "stdout": ""
+  },
+  "fit": {
+   "longneck_happy_ok": [],
+   "longneck_happy_fails": [
+    "baby_longneck_happy_00.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_01.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_02.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_03.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_04.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_05.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_06.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_07.png: is 764x900, expected 760x900"
+   ],
+   "all_ok": 0,
+   "all_fails": [
+    "baby_longneck_happy_00.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_01.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_02.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_03.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_04.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_05.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_06.png: is 764x900, expected 760x900",
+    "baby_longneck_happy_07.png: is 764x900, expected 760x900"
+   ],
+   "stdout": ""
+  }
+ },
+ "result": "pass",
+ "failed_checks": []
+}

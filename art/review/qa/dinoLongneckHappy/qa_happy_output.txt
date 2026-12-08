@@ -10,7 +10,7 @@ baby_longneck_happy_06: (760, 900) RGBA; margin clear True; bottom-centre (botto
 baby_longneck_happy_07: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque -4; dark 1.95%  ok
 one canvas for the clip: True
 frame 00 vs the still scaled to the same box: mean colour difference 1.95 levels on 351937 opaque px
-palette distance to the still per frame (0 = identical colour distribution): 0.011, 0.011, 0.011, 0.012, 0.012, 0.012, 0.011, 0.011
+palette distance to the still per frame (0 = identical colour distribution): 0.011, 0.011, 0.011, 0.012, 0.012, 0.012, 0.011, 0.010
 head position (x, y) per frame: (537,200), (537,253), (525,224), (511,206), (509,222), (520,210), (533,223), (536,203)
 head travel per frame step (px): 54, 31, 23, 16, 16, 18, 21; largest 54 px; 07 vs 00 3 px (the scene then restores the still)
 Car Wash layout: 14 window shapes; tools/pots/drive/Panda/back button/car overlap + safe-area checks; smallest tool hit radius 26.7 pt
