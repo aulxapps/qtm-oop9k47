@@ -1,0 +1,64 @@
+{
+ "status": "review-only repair candidate; not adopted, not bundled, no canvas chosen",
+ "set": "spec",
+ "canvas": "760x900",
+ "original_ref": "claude/dino-nursery-candidate-05@9eca9a954fbdeb942108973ebe6e947888961598",
+ "original_dir": "art/review/flagships/dinoNursery",
+ "still": "PoopMachine/Art/Objects/obj_baby_triceratops.png sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+ "repair": {
+  "path": "art/review/qa/dinoTrikeHappyExactContact/repair_contact.py",
+  "sha256": "0d9274d7e65af86a4f70475314be283963472d7ec85caca19050fb79b3359035",
+  "contact_rows": 10,
+  "blend_rows": 14
+ },
+ "files": [
+  {
+   "file": "baby_triceratops_happy_00.png",
+   "sha256": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+   "original_sha256": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+   "source": "byte copy of the original frame 00"
+  },
+  {
+   "file": "baby_triceratops_happy_01.png",
+   "sha256": "679bfe318457c49d15d49fa4d74101337c9c2e2fdb795fa702e3cf1c96b1121d",
+   "original_sha256": "10827fb2c77ed2acc186f8d2c79df7b8522f442043abc1d020c21958c1a78a98",
+   "source": "original frame 01 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_triceratops_happy_02.png",
+   "sha256": "ddfc847a3e99f8a4271f97526c8b417fc34d86ee01f0cc34e66370880608246c",
+   "original_sha256": "8203def53b6c566bd1d54635a72b4962375cc92f608fd23c77d78f17a1a722c7",
+   "source": "original frame 02 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_triceratops_happy_03.png",
+   "sha256": "fbe0e3b0619aaf5ddd62e9a219827b9a78783083d8f0cd63be1ddba713220277",
+   "original_sha256": "fbe0e3b0619aaf5ddd62e9a219827b9a78783083d8f0cd63be1ddba713220277",
+   "source": "original frame 03 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_triceratops_happy_04.png",
+   "sha256": "0e2b1c91ec895fb18794dab5bef4085962908364dcddd26074bf9d981acbdc56",
+   "original_sha256": "1cafee47b78579abc44982d2bd4598daafd958cbe21ce2d2862fdc81e493c738",
+   "source": "original frame 04 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_triceratops_happy_05.png",
+   "sha256": "c97679870bf58544fda548928816ceeaff821b309c4df918a5d09be2d1fe7ce7",
+   "original_sha256": "f790d1af9386aa4ad6d84d7c1d2f187191665a75e2fec1659625a7f19f90b024",
+   "source": "original frame 05 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_triceratops_happy_06.png",
+   "sha256": "23ae8b6ffde0138baf5cd2e6129f436055def0036e4e17f041d991ac08382d59",
+   "original_sha256": "410b62539f0bf0b67ed0dbe9bfa05e5841852511f484913e056be382d3448374",
+   "source": "original frame 06 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_triceratops_happy_07.png",
+   "sha256": "28e4b6707e09c1307d6b548ca1ae45caa60270a4097cdfe08fb4141d1918fa43",
+   "original_sha256": "33bb715b897a026d5ea240427b6d6c6d6abaa1982ff4686662d50a621d86205b",
+   "source": "original frame 07 (art/review/flagships/dinoNursery @ 9eca9a9) with exact planted-foot contact (repair_contact.py)"
+  }
+ ]
+}
