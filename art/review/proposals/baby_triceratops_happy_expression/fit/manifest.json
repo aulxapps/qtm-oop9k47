@@ -1,0 +1,61 @@
+{
+ "status": "review-only proposal; not adopted, not bundled, no canvas chosen",
+ "set": "fit",
+ "base_ref": "claude/dino-trike-happy-exact-contact@ac487e364f36b851735d484862e77c0d386ea8f3",
+ "generator": {
+  "path": "art/review/qa/dinoTrikeHappyExpression/make_trike_expression.py",
+  "sha256": "0485bb471b902a4415b4c1920ae0032be855ee221028edd93acd5f55fe395310"
+ },
+ "canvas": "689x848 (still canvas; fails the 760x900 CSV rule by design)",
+ "still": "PoopMachine/Art/Objects/obj_baby_triceratops.png sha256 2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+ "files": [
+  {
+   "file": "baby_triceratops_happy_00.png",
+   "sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "base_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "source": "byte copy of the repaired frame 00"
+  },
+  {
+   "file": "baby_triceratops_happy_01.png",
+   "sha256": "fff7ea8d4fb5e3192e7ce4276910b53142616c4aeb18334757b46524a43b4031",
+   "base_sha256": "1e3cb5787cf3162213180ebf5fc3650261443c504b64bb87ec34b63b6ce64507",
+   "source": "repaired frame 01 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_01.png"
+  },
+  {
+   "file": "baby_triceratops_happy_02.png",
+   "sha256": "dacf2e76c235ebf540e947e98f811893fbd81052a28c0e04fb3e07a93cf0e358",
+   "base_sha256": "f3d8c28572c23648ef9e129703ba032849b9d14b5964ccfd4eb9b0b9897b8f29",
+   "source": "repaired frame 02 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_02.png"
+  },
+  {
+   "file": "baby_triceratops_happy_03.png",
+   "sha256": "96d43afe5a108e18409e4cb43078ce5e1257e059ce6bd782047538f1af2c337d",
+   "base_sha256": "cf9aeed1e1146882bace5788dd399d328e5c984c3e1cb463fbf12041c65f2dc9",
+   "source": "repaired frame 03 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_03.png"
+  },
+  {
+   "file": "baby_triceratops_happy_04.png",
+   "sha256": "b0f6719283c12a30380d59dcc462afe427e6aa790269bc7b9de38b23b1b98995",
+   "base_sha256": "5e498f2ec106d241c9737e57a3cfd81b4b96fe9f15672d7b47be39cb0948897c",
+   "source": "repaired frame 04 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_04.png"
+  },
+  {
+   "file": "baby_triceratops_happy_05.png",
+   "sha256": "a9630f915f6b285fd6bb728fe79190ec7adc5c8803d94094e190ca24efcc00f6",
+   "base_sha256": "731920c3f84471027c42293b350d4a66cf7c794eeb0e040accd9d1f781c909ef",
+   "source": "repaired frame 05 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_05.png"
+  },
+  {
+   "file": "baby_triceratops_happy_06.png",
+   "sha256": "6c1bf3d2d04b3ca51a137e1fa818f8e55a55ae48187f38ef69baec7dedec45f7",
+   "base_sha256": "831a89726e4d525dacb6960d6da3c9d46301443cfb1b33411fcb0b0813f28e3f",
+   "source": "repaired frame 06 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_06.png"
+  },
+  {
+   "file": "baby_triceratops_happy_07.png",
+   "sha256": "5c47b15239a11afcc6422dae3b5c220408d590b3904c393fb1372c1f9cfe5367",
+   "base_sha256": "5d804118763dd147ab285b1d0727c712de3143dab2f00ef6067338ee95ad4193",
+   "source": "repaired frame 07 (art/review/proposals/baby_triceratops_happy_exact_contact/fit @ ac487e3) + ../fit_layers/expr_07.png"
+  }
+ ]
+}

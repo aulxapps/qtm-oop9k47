@@ -1,0 +1,286 @@
+{
+ "scope": "offline image/static QA; review-only proposal, nothing adopted; no build or device",
+ "inventory_other_branches": [],
+ "checks": {
+  "inventory: no other triceratops blink/smile/expression work on any remote branch": {
+   "pass": true,
+   "detail": "50 branches scanned"
+  },
+  "accepted production still unchanged": {
+   "pass": true,
+   "detail": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934"
+  },
+  "spec: exactly frames 00..07 + spec_layers/expr_01..07; every SHA-256 matches its manifest": {
+   "pass": true
+  },
+  "spec: frame 00 byte-identical to the repaired set (ac487e3)": {
+   "pass": true,
+   "detail": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4"
+  },
+  "spec: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical": {
+   "pass": true
+  },
+  "spec: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact": {
+   "pass": true,
+   "detail": "contact row 873 span 369..384 px 8"
+  },
+  "spec: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 849)": {
+   "pass": true
+  },
+  "spec: face-only layers: every layer pixel inside the warped face region (eye hulls + 10 px, smile corners r 16), which lies inside the clip's untouched face radius (235 px; region max 219 px)": {
+   "pass": true,
+   "detail": "pixels outside the face region per frame [0, 0, 0, 0, 0, 0, 0]; (lowest layer row, % of character) [(503, np.float64(0.02)), (488, np.float64(0.03)), (485, np.float64(2.78)), (497, np.float64(4.04)), (485, np.float64(2.46)), (493, np.float64(0.03)), (486, np.float64(0.02))]; top-40 % row 365"
+  },
+  "spec: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range": {
+   "pass": true,
+   "detail": "lid vs ring mean diff per blink frame [4.23, 2.27, 3.76]; lash rgb [122.8, 64.8, 15.6], smile rgb [182.5, 107.4, 37.3]"
+  },
+  "spec: deterministic rebuild byte for byte (frames and layers)": {
+   "pass": true
+  },
+  "spec: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)": {
+   "pass": true,
+   "detail": "steps [19.38, 16.44, 6.51, 14.74, 15.84, 13.18, 13.69] vs [19.38, 16.43, 5.29, 15.08, 16.33, 13.44, 13.68]; loop 7.49 vs 7.49"
+  },
+  "fit: exactly frames 00..07 + fit_layers/expr_01..07; every SHA-256 matches its manifest": {
+   "pass": true
+  },
+  "fit: frame 00 byte-identical to the repaired set (ac487e3) and to the accepted still": {
+   "pass": true,
+   "detail": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934"
+  },
+  "fit: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical": {
+   "pass": true
+  },
+  "fit: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact": {
+   "pass": true,
+   "detail": "contact row 843 span 334..348 px 7"
+  },
+  "fit: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 819)": {
+   "pass": true
+  },
+  "fit: face-only layers: every layer pixel inside the warped face region (eye hulls + 10 px, smile corners r 16), which lies inside the clip's untouched face radius (235 px; region max 219 px)": {
+   "pass": true,
+   "detail": "pixels outside the face region per frame [0, 0, 0, 0, 0, 0, 0]; (lowest layer row, % of character) [(477, np.float64(0.03)), (461, np.float64(0.04)), (458, np.float64(2.8)), (471, np.float64(4.06)), (459, np.float64(2.48)), (467, np.float64(0.03)), (460, np.float64(0.02))]; top-40 % row 340"
+  },
+  "fit: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range": {
+   "pass": true,
+   "detail": "lid vs ring mean diff per blink frame [8.11, 6.74, 5.83]; lash rgb [122.8, 64.8, 15.6], smile rgb [182.5, 107.4, 37.3]"
+  },
+  "fit: deterministic rebuild byte for byte (frames and layers)": {
+   "pass": true
+  },
+  "fit: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)": {
+   "pass": true,
+   "detail": "steps [19.56, 16.43, 6.52, 14.75, 15.85, 13.2, 13.71] vs [19.55, 16.42, 5.32, 15.09, 16.35, 13.46, 13.7]; loop 7.78 vs 7.78"
+  },
+  "unchanged checker 8a38a65 on the spec proposal folder: baby_triceratops_happy_00..07 8 pass, 0 fail": {
+   "pass": true,
+   "detail": "ok 8, fails 0"
+  },
+  "unchanged checker 8a38a65 on the fit proposal folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)": {
+   "pass": true,
+   "detail": "baby_triceratops_happy_00.png: is 689x848, expected 760x900"
+  }
+ },
+ "sets": {
+  "spec": {
+   "frames": {
+    "baby_triceratops_happy_00.png": "62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4",
+    "baby_triceratops_happy_01.png": "cef683d6fdaae6da390ef62e2aec42bba0bf3142eb4d1a93f4b4990a822afa62",
+    "baby_triceratops_happy_02.png": "57d19c89c43f81b76a18f740d7f78ab308275193a7e9b543f0dc927de3a5ab78",
+    "baby_triceratops_happy_03.png": "4e0feba1b933d15ae13abea961687b04ee2404faf4fc0b6bf5042023671b2a71",
+    "baby_triceratops_happy_04.png": "47adc1dc728f45e8638797d25a9a5462763c1c113dfd1b1ae24a32fad84658e5",
+    "baby_triceratops_happy_05.png": "17faf5d9d9cbfee593054518136837a361f3b2570bcc4cb38b7770d22d5cd2f5",
+    "baby_triceratops_happy_06.png": "7e2d2ce99c67a0ba12c959d79693f1a031ffce4d00f7bf7766d0d95b15600173",
+    "baby_triceratops_happy_07.png": "16fc910aeda6352afa756d409bb5ef9b406e0562e89e354f55e8c2e0c5a358d4"
+   },
+   "layers": {
+    "layers/expr_01.png": "f6d04809adadc6fa990ae7ae67fa701fe927741a2f72c3f5fd7979f254391d0f",
+    "layers/expr_02.png": "7b7da3a799ff6e9ab52f2926c81ac301907d5f8f5b65359313335cc57a9eab57",
+    "layers/expr_03.png": "2b2c35641f01201c50a0efe43b7d85b5da5e1d03f6d49e390398df90c070eac3",
+    "layers/expr_04.png": "2df941dc437e3c6c112d0f6a181e1c528ceae4b83e7a244a85f71e18f0b0d193",
+    "layers/expr_05.png": "41e853eaa4c277ecce9fb129a501eca36b49b200485f0355ba99560ba3d4512e",
+    "layers/expr_06.png": "c73d472d28e4aeaf9fe11804a539183dec17847c272cc2ec0330ba1fcedc6b0d",
+    "layers/expr_07.png": "2620e5581c674df14b3b10dca1860d5b58dfa5f129722ab7f4640d776b3d5a8f"
+   },
+   "contact": [
+    873,
+    369,
+    384,
+    8
+   ],
+   "layer_extent": [
+    [
+     503,
+     0.02
+    ],
+    [
+     488,
+     0.03
+    ],
+    [
+     485,
+     2.78
+    ],
+    [
+     497,
+     4.04
+    ],
+    [
+     485,
+     2.46
+    ],
+    [
+     493,
+     0.03
+    ],
+    [
+     486,
+     0.02
+    ]
+   ],
+   "lid_ring_diff": [
+    4.23,
+    2.27,
+    3.76
+   ],
+   "steps": [
+    19.384577098224316,
+    16.43625602901667,
+    6.505007291467653,
+    14.738873738873739,
+    15.837690862746452,
+    13.1782537652217,
+    13.685132053081839
+   ],
+   "loop": 7.487075726279708,
+   "steps_repaired": [
+    19.381021217534215,
+    16.42564731493211,
+    5.290353577736558,
+    15.077364077364077,
+    16.32668487576563,
+    13.436017314310266,
+    13.677603957945598
+   ],
+   "loop_repaired": 7.485862036357555
+  },
+  "fit": {
+   "frames": {
+    "baby_triceratops_happy_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_happy_01.png": "fff7ea8d4fb5e3192e7ce4276910b53142616c4aeb18334757b46524a43b4031",
+    "baby_triceratops_happy_02.png": "dacf2e76c235ebf540e947e98f811893fbd81052a28c0e04fb3e07a93cf0e358",
+    "baby_triceratops_happy_03.png": "96d43afe5a108e18409e4cb43078ce5e1257e059ce6bd782047538f1af2c337d",
+    "baby_triceratops_happy_04.png": "b0f6719283c12a30380d59dcc462afe427e6aa790269bc7b9de38b23b1b98995",
+    "baby_triceratops_happy_05.png": "a9630f915f6b285fd6bb728fe79190ec7adc5c8803d94094e190ca24efcc00f6",
+    "baby_triceratops_happy_06.png": "6c1bf3d2d04b3ca51a137e1fa818f8e55a55ae48187f38ef69baec7dedec45f7",
+    "baby_triceratops_happy_07.png": "5c47b15239a11afcc6422dae3b5c220408d590b3904c393fb1372c1f9cfe5367"
+   },
+   "layers": {
+    "layers/expr_01.png": "5d0941e0090fe765b4a5e94b5156c385fb8f510ab59b24daba61f3b3c68b6360",
+    "layers/expr_02.png": "10671e5bf0c883899fb0c21a648b17ebd2f85c98a466beefb031eadce21d44ae",
+    "layers/expr_03.png": "a14edde19ecd5b9a59052e60b48e20cbf34632e9308b90ac5e11c321bb2dcb2b",
+    "layers/expr_04.png": "8582236bbd6a7ee9c6360e9b87581935801464bdc1cda659bee88a15f24a60e2",
+    "layers/expr_05.png": "9578760e6a63a7941649ed35c072ceefc26fca23eb742c5480ec74bcb727f307",
+    "layers/expr_06.png": "5b8d8b64c0e1bcf3d8752226d27e0924eafe4c0a499636330b1dbae033d62e66",
+    "layers/expr_07.png": "6de3b7ed22f82be53efad43d26ddc7a9e74a6df90f014806e29cb4a104edab6a"
+   },
+   "contact": [
+    843,
+    334,
+    348,
+    7
+   ],
+   "layer_extent": [
+    [
+     477,
+     0.03
+    ],
+    [
+     461,
+     0.04
+    ],
+    [
+     458,
+     2.8
+    ],
+    [
+     471,
+     4.06
+    ],
+    [
+     459,
+     2.48
+    ],
+    [
+     467,
+     0.03
+    ],
+    [
+     460,
+     0.02
+    ]
+   ],
+   "lid_ring_diff": [
+    8.11,
+    6.74,
+    5.83
+   ],
+   "steps": [
+    19.557460242879554,
+    16.434803114495438,
+    6.522519434704489,
+    14.749817947043235,
+    15.854773949749484,
+    13.19905458973734,
+    13.707312651071001
+   ],
+   "loop": 7.7811836359494215,
+   "steps_repaired": [
+    19.553892039723497,
+    16.42416135007203,
+    5.31662992607497,
+    15.085089841987209,
+    16.345934077717157,
+    13.458531515210904,
+    13.699818109052687
+   ],
+   "loop_repaired": 7.779991174029342
+  }
+ },
+ "checker_8a38a65": {
+  "spec": {
+   "ok": [
+    "baby_triceratops_happy_00.png",
+    "baby_triceratops_happy_01.png",
+    "baby_triceratops_happy_02.png",
+    "baby_triceratops_happy_03.png",
+    "baby_triceratops_happy_04.png",
+    "baby_triceratops_happy_05.png",
+    "baby_triceratops_happy_06.png",
+    "baby_triceratops_happy_07.png"
+   ],
+   "fails": [],
+   "notes": [],
+   "stdout": ""
+  },
+  "fit": {
+   "ok": [],
+   "fails": [
+    "baby_triceratops_happy_00.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_01.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_02.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_03.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_04.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_05.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_06.png: is 689x848, expected 760x900",
+    "baby_triceratops_happy_07.png: is 689x848, expected 760x900"
+   ],
+   "notes": [],
+   "stdout": ""
+  }
+ },
+ "result": "pass",
+ "failed_checks": []
+}

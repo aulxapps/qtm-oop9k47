@@ -1,0 +1,25 @@
+PASS  inventory: no other triceratops blink/smile/expression work on any remote branch  50 branches scanned
+PASS  accepted production still unchanged  2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934
+-- spec set
+PASS  spec: exactly frames 00..07 + spec_layers/expr_01..07; every SHA-256 matches its manifest
+PASS  spec: frame 00 byte-identical to the repaired set (ac487e3)  62ad8aecaac7121769cb5df26a44187d75b375555b55fec3ddee1802862df7b4
+PASS  spec: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical
+PASS  spec: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact  contact row 873 span 369..384 px 8
+PASS  spec: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 849)
+PASS  spec: face-only layers: every layer pixel inside the warped face region (eye hulls + 10 px, smile corners r 16), which lies inside the clip's untouched face radius (235 px; region max 219 px)  pixels outside the face region per frame [0, 0, 0, 0, 0, 0, 0]; (lowest layer row, % of character) [(503, np.float64(0.02)), (488, np.float64(0.03)), (485, np.float64(2.78)), (497, np.float64(4.04)), (485, np.float64(2.46)), (493, np.float64(0.03)), (486, np.float64(0.02))]; top-40 % row 365
+PASS  spec: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range  lid vs ring mean diff per blink frame [4.23, 2.27, 3.76]; lash rgb [122.8, 64.8, 15.6], smile rgb [182.5, 107.4, 37.3]
+PASS  spec: deterministic rebuild byte for byte (frames and layers)
+PASS  spec: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)  steps [19.38, 16.44, 6.51, 14.74, 15.84, 13.18, 13.69] vs [19.38, 16.43, 5.29, 15.08, 16.33, 13.44, 13.68]; loop 7.49 vs 7.49
+-- fit set
+PASS  fit: exactly frames 00..07 + fit_layers/expr_01..07; every SHA-256 matches its manifest
+PASS  fit: frame 00 byte-identical to the repaired set (ac487e3) and to the accepted still  2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934
+PASS  fit: reversible: frame = repaired frame + its layer, byte for byte; pixels the layer does not touch are identical
+PASS  fit: alpha channel identical to the repaired frames (canvas, margins, contact unchanged); layers only on opaque pixels; exact contact  contact row 843 span 334..348 px 7
+PASS  fit: tracking: the shared mapping applied to the still reproduces every repaired frame above the contact band (rows < 819)
+PASS  fit: face-only layers: every layer pixel inside the warped face region (eye hulls + 10 px, smile corners r 16), which lies inside the clip's untouched face radius (235 px; region max 219 px)  pixels outside the face region per frame [0, 0, 0, 0, 0, 0, 0]; (lowest layer row, % of character) [(477, np.float64(0.03)), (461, np.float64(0.04)), (458, np.float64(2.8)), (471, np.float64(4.06)), (459, np.float64(2.48)), (467, np.float64(0.03)), (460, np.float64(0.02))]; top-40 % row 340
+PASS  fit: colours: eyelids within 12 levels (mean) of the surrounding fur; all new pixels inside the accepted still's colour range  lid vs ring mean diff per blink frame [8.11, 6.74, 5.83]; lash rgb [122.8, 64.8, 15.6], smile rgb [182.5, 107.4, 37.3]
+PASS  fit: deterministic rebuild byte for byte (frames and layers)
+PASS  fit: loop continuity: largest step within repaired max + 2.0; loop 07 -> 00 within repaired loop + 0.5 (no pose reset)  steps [19.56, 16.43, 6.52, 14.75, 15.85, 13.2, 13.71] vs [19.55, 16.42, 5.32, 15.09, 16.35, 13.46, 13.7]; loop 7.78 vs 7.78
+PASS  unchanged checker 8a38a65 on the spec proposal folder: baby_triceratops_happy_00..07 8 pass, 0 fail  ok 8, fails 0
+PASS  unchanged checker 8a38a65 on the fit proposal folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)  baby_triceratops_happy_00.png: is 689x848, expected 760x900
+NOTE  <set>_layers/expr_01..07.png are not checker files (their names are not in flagship_assets.csv and the checker is not run on those folders): UNVALIDATED by the checker, validated only by this QA
