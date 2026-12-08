@@ -1,0 +1,338 @@
+{
+ "scope": "offline image/static QA; review-only art, not bundled, no build, simulator, XCTest or device",
+ "inventory": {
+  "remote_branches_scanned": 48,
+  "files": {
+   "PoopMachine/Art/Objects/obj_egg.png": [
+    "c942ce437dbdfe5edaeca4f056ce0e44a978095e"
+   ],
+   "PoopMachine/Art/Objects/obj_egg_cracked.png": [
+    "e0b72820cf57bd693eb7095c334e093cac1f60fa"
+   ],
+   "art/incoming/obj_egg.png": [
+    "7e23fa045585794f16f5a35c3cc97e827644d90c"
+   ],
+   "art/incoming/obj_egg_cracked.png": [
+    "c7b7f42d2d729e6e41aaf51a6e02031e11d93c8c"
+   ],
+   "art/review/batch15/obj_egg.png": [
+    "7e23fa045585794f16f5a35c3cc97e827644d90c"
+   ],
+   "art/review/batch15/obj_egg_cracked.png": [
+    "c7b7f42d2d729e6e41aaf51a6e02031e11d93c8c"
+   ]
+  }
+ },
+ "checks": {
+  "inventory: every remote branch has one version of each flat pair file and no other premium cracked state": {
+   "pass": true,
+   "detail": "48 branches; files: ['PoopMachine/Art/Objects/obj_egg.png', 'PoopMachine/Art/Objects/obj_egg_cracked.png', 'art/incoming/obj_egg.png', 'art/incoming/obj_egg_cracked.png', 'art/review/batch15/obj_egg.png', 'art/review/batch15/obj_egg_cracked.png']"
+  },
+  "counterpart in this folder is the verified a225b62 dino_egg_spotty.png (unchanged)": {
+   "pass": true,
+   "detail": "a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f"
+  },
+  "flagship sheet row (2bc34b2): obj_egg_cracked is the reused cracked stage of the 640x820, transparent, 24 px margin, bottom-centre egg row": {
+   "pass": true
+  },
+  "640x820 RGBA PNG, no non-sRGB ICC profile, transparent corners": {
+   "pass": true,
+   "detail": "RGBA"
+  },
+  "trimmed with >= 24 px clear margin on every side (bottom exactly 24, like the counterpart)": {
+   "pass": true,
+   "detail": "L 24 T 28 R 24 B 24"
+  },
+  "bottom-centre anchor: same base row and base span as the counterpart, silhouette centred on the canvas (<= 1 px)": {
+   "pass": true,
+   "detail": "base row 795, span 286..338 (counterpart 286..338), bbox centre 319.5"
+  },
+  "deterministic: the generator rebuilds the candidate byte for byte from the counterpart": {
+   "pass": true,
+   "detail": "bb9b8dd3840493d51dd6c91825a3ea82929ab007c97a9cc846652c000c1351a9"
+  },
+  "continuity: every row below the crack and hairlines is byte-identical to the counterpart (lower shell unchanged)": {
+   "pass": true,
+   "detail": "identical from row 395 to the base (401 of 767 egg rows)"
+  },
+  "continuity: lower outline identical (same covered pixels in every row from the crack line + 30 px to the base)": {
+   "pass": true
+  },
+  "opacity matches the counterpart (interior alpha median equal)": {
+   "pass": true,
+   "detail": "253 vs 253"
+  },
+  "palette: changed pixels stay light (luminance >= 120; no black, dark blue/grey/brown) and none are red": {
+   "pass": true,
+   "detail": "min luminance 194, red px 0"
+  },
+  "clean edges: no alpha-1 noise; every new translucent pixel is edge anti-aliasing within 4 px of solid shell (none detached)": {
+   "pass": true,
+   "detail": "alpha-1 px 0, new anti-aliased edge px 2119, detached px 0"
+  },
+  "unchanged checker 8a38a65 on the folder: 0 fails; the three eggs pass": {
+   "pass": true,
+   "detail": "ok 3, fails 0"
+  },
+  "swap continuity in 14/14: the cracked state keeps the whole egg's base line and width in the same egg node": {
+   "pass": true
+  },
+  "alignment with the nest in 14/14: the cracked egg's base rests on opaque nest pixels (>= 80 % of samples)": {
+   "pass": true,
+   "detail": "all 100 %"
+  },
+  "separation in 14/14: on screen, inside the safe area, clear of back button, foods, ball, tub and the other two eggs": {
+   "pass": true,
+   "detail": "all clear"
+  }
+ },
+ "continuity": {
+  "crack_line_y": 322,
+  "last_changed_row": 394,
+  "identical_rows_from": 395,
+  "identical_share_of_egg_height": 0.523
+ },
+ "checker_8a38a65": {
+  "ok": [
+   "dino_egg_dotty.png",
+   "dino_egg_spotty.png",
+   "dino_egg_stripy.png"
+  ],
+  "fails": [],
+  "notes": [
+   "obj_egg_cracked.png: not in flagship_assets.csv for dinoNursery"
+  ],
+  "stdout": ""
+ },
+ "checker_gap": [
+  "obj_egg_cracked.png: not in flagship_assets.csv for dinoNursery"
+ ],
+ "windows": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "egg_node_pt": [
+    53.9,
+    68.3
+   ],
+   "cracked_visible_pt": [
+    49.9,
+    64.0
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "egg_node_pt": [
+    53.9,
+    68.3
+   ],
+   "cracked_visible_pt": [
+    49.9,
+    64.0
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone SE portrait",
+   "egg_node_pt": [
+    50.3,
+    63.8
+   ],
+   "cracked_visible_pt": [
+    46.5,
+    59.7
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone SE landscape",
+   "egg_node_pt": [
+    50.3,
+    63.8
+   ],
+   "cracked_visible_pt": [
+    46.5,
+    59.7
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "egg_node_pt": [
+    59.0,
+    74.8
+   ],
+   "cracked_visible_pt": [
+    54.6,
+    70.1
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "egg_node_pt": [
+    138.4,
+    175.4
+   ],
+   "cracked_visible_pt": [
+    128.0,
+    164.3
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "egg_node_pt": [
+    138.4,
+    175.4
+   ],
+   "cracked_visible_pt": [
+    128.0,
+    164.3
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "egg_node_pt": [
+    42.9,
+    54.4
+   ],
+   "cracked_visible_pt": [
+    39.7,
+    51.0
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "egg_node_pt": [
+    90.9,
+    115.3
+   ],
+   "cracked_visible_pt": [
+    84.1,
+    108.0
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPad Slide Over",
+   "egg_node_pt": [
+    42.9,
+    54.4
+   ],
+   "cracked_visible_pt": [
+    39.7,
+    51.0
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "Stage Manager short window",
+   "egg_node_pt": [
+    56.3,
+    71.4
+   ],
+   "cracked_visible_pt": [
+    52.1,
+    66.9
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "egg_node_pt": [
+    52.3,
+    66.3
+   ],
+   "cracked_visible_pt": [
+    48.4,
+    62.1
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "egg_node_pt": [
+    115.3,
+    146.2
+   ],
+   "cracked_visible_pt": [
+    106.7,
+    136.9
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "egg_node_pt": [
+    60.1,
+    76.2
+   ],
+   "cracked_visible_pt": [
+    55.6,
+    71.3
+   ],
+   "same_base_and_width_as_whole": true,
+   "base_on_nest_pct": 100.0,
+   "in_safe": true,
+   "on_screen": true,
+   "overlaps": []
+  }
+ ],
+ "result": "pass",
+ "failed_checks": []
+}

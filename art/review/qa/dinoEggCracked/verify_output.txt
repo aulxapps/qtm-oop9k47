@@ -1,0 +1,34 @@
+PASS  inventory: every remote branch has one version of each flat pair file and no other premium cracked state  48 branches; files: ['PoopMachine/Art/Objects/obj_egg.png', 'PoopMachine/Art/Objects/obj_egg_cracked.png', 'art/incoming/obj_egg.png', 'art/incoming/obj_egg_cracked.png', 'art/review/batch15/obj_egg.png', 'art/review/batch15/obj_egg_cracked.png']
+PASS  counterpart in this folder is the verified a225b62 dino_egg_spotty.png (unchanged)  a540fb28d66e6cfd5542a62ae64ee20eef4a00b8a31ec2e7b61800b5c0d7281f
+PASS  flagship sheet row (2bc34b2): obj_egg_cracked is the reused cracked stage of the 640x820, transparent, 24 px margin, bottom-centre egg row
+PASS  640x820 RGBA PNG, no non-sRGB ICC profile, transparent corners  RGBA
+PASS  trimmed with >= 24 px clear margin on every side (bottom exactly 24, like the counterpart)  L 24 T 28 R 24 B 24
+PASS  bottom-centre anchor: same base row and base span as the counterpart, silhouette centred on the canvas (<= 1 px)  base row 795, span 286..338 (counterpart 286..338), bbox centre 319.5
+PASS  deterministic: the generator rebuilds the candidate byte for byte from the counterpart  bb9b8dd3840493d51dd6c91825a3ea82929ab007c97a9cc846652c000c1351a9
+PASS  continuity: every row below the crack and hairlines is byte-identical to the counterpart (lower shell unchanged)  identical from row 395 to the base (401 of 767 egg rows)
+PASS  continuity: lower outline identical (same covered pixels in every row from the crack line + 30 px to the base)
+PASS  opacity matches the counterpart (interior alpha median equal)  253 vs 253
+PASS  palette: changed pixels stay light (luminance >= 120; no black, dark blue/grey/brown) and none are red  min luminance 194, red px 0
+PASS  clean edges: no alpha-1 noise; every new translucent pixel is edge anti-aliasing within 4 px of solid shell (none detached)  alpha-1 px 0, new anti-aliased edge px 2119, detached px 0
+PASS  unchanged checker 8a38a65 on the folder: 0 fails; the three eggs pass  ok 3, fails 0
+NOTE  checker 8a38a65 has no rule for obj_egg_cracked (sheet marks it '(exists)'): ['obj_egg_cracked.png: not in flagship_assets.csv for dinoNursery']; the sheet's row values are checked above instead
+
+window                                  egg node pt cracked visible pt same-base base-on-nest% safe overlaps
+iPhone 17 Pro portrait                  53.9x68.3       49.9x64.0      True             100.0 True  -
+iPhone 17 Pro landscape                 53.9x68.3       49.9x64.0      True             100.0 True  -
+iPhone SE portrait                      50.3x63.8       46.5x59.7      True             100.0 True  -
+iPhone SE landscape                     50.3x63.8       46.5x59.7      True             100.0 True  -
+iPhone Pro Max portrait                 59.0x74.8       54.6x70.1      True             100.0 True  -
+iPad 13" portrait                      138.4x175.4     128.0x164.3     True             100.0 True  -
+iPad 13" landscape                     138.4x175.4     128.0x164.3     True             100.0 True  -
+iPad Split View 1/3                     42.9x54.4       39.7x51.0      True             100.0 True  -
+iPad Split View 1/2 landscape           90.9x115.3      84.1x108.0     True             100.0 True  -
+iPad Slide Over                         42.9x54.4       39.7x51.0      True             100.0 True  -
+Stage Manager short window              56.3x71.4       52.1x66.9      True             100.0 True  -
+iPhone Duo outer (compact)              52.3x66.3       48.4x62.1      True             100.0 True  -
+iPhone Duo inner (asymmetric insets)   115.3x146.2     106.7x136.9     True             100.0 True  -
+iPhone Duo Split View half              60.1x76.2       55.6x71.3      True             100.0 True  -
+
+PASS  swap continuity in 14/14: the cracked state keeps the whole egg's base line and width in the same egg node
+PASS  alignment with the nest in 14/14: the cracked egg's base rests on opaque nest pixels (>= 80 % of samples)  all 100 %
+PASS  separation in 14/14: on screen, inside the safe area, clear of back button, foods, ball, tub and the other two eggs  all clear
