@@ -1,0 +1,45 @@
+PASS  inventory: no cracked stripy/dotty variant on any remote branch (before this branch)  48 branches scanned
+PASS  spotty candidate kept byte for byte (a1c23b2) and rebuilt byte for byte by the same mapped generator (one shared treatment)  bb9b8dd3840493d51dd6c91825a3ea82929ab007c97a9cc846652c000c1351a9
+PASS  sheet egg row (2bc34b2) gives the values checked here: 640x820, transparent, 24 px clear margin, bottom-centre anchor
+-- dino_egg_stripy_cracked.png  sha256 c83f17f6ca2b2a9dc618f40c4a5a96173555838189c0ed54a7f213b43a2485f8
+PASS  stripy: 640x820 RGBA PNG, no ICC profile, transparent corners
+PASS  stripy: >= 24 px clear margin on every side, bottom exactly 24 (as its whole egg)  L 68 T 146 R 68 B 24
+PASS  stripy: bottom-centre anchor: same base row and span as its whole egg; silhouette centred (<= 1 px); same width  base row 795, span 312..326, bbox x 68..571 (whole 68..571)
+PASS  stripy: deterministic rebuild byte for byte
+PASS  stripy: lower shell byte-identical to its whole egg from below the crack and hairlines to the base  crack y 395; identical from row 459 (337 of 649 egg rows)
+PASS  stripy: lower outline identical from crack + 30 px to the base; same opacity  interior alpha median 253 vs 253
+PASS  stripy: pattern continuity: cracked egg colours (whole visible egg) match its own whole egg (>= 0.85) and clearly not the other eggs (own - best other >= 0.5)  {'spotty': 0.174, 'stripy': 0.918, 'dotty': 0.302}
+PASS  stripy: changed pixels light (luminance >= 120) and none red  min luminance 171
+PASS  stripy: clean edges: no alpha-1 noise; no new translucent pixel detached from the shell  new anti-aliased edge px 1777
+-- dino_egg_dotty_cracked.png  sha256 86059bf2cab57de90f1b16e3c8aa534f6375b33684480a32356fad0604f255a4
+PASS  dotty: 640x820 RGBA PNG, no ICC profile, transparent corners
+PASS  dotty: >= 24 px clear margin on every side, bottom exactly 24 (as its whole egg)  L 24 T 44 R 24 B 24
+PASS  dotty: bottom-centre anchor: same base row and span as its whole egg; silhouette centred (<= 1 px); same width  base row 795, span 291..346, bbox x 24..615 (whole 24..615)
+PASS  dotty: deterministic rebuild byte for byte
+PASS  dotty: lower shell byte-identical to its whole egg from below the crack and hairlines to the base  crack y 332; identical from row 406 (390 of 751 egg rows)
+PASS  dotty: lower outline identical from crack + 30 px to the base; same opacity  interior alpha median 253 vs 253
+PASS  dotty: pattern continuity: cracked egg colours (whole visible egg) match its own whole egg (>= 0.85) and clearly not the other eggs (own - best other >= 0.5)  {'spotty': 0.049, 'stripy': 0.287, 'dotty': 0.941}
+PASS  dotty: changed pixels light (luminance >= 120) and none red  min luminance 161
+PASS  dotty: clean edges: no alpha-1 noise; no new translucent pixel detached from the shell  new anti-aliased edge px 2141
+PASS  unchanged checker 8a38a65: the three whole eggs pass; its only findings are the three cracked files it has no rule for (no other fail)  ok 3; fails ['dino_egg_dotty_cracked.png: not in flagship_assets.csv for dinoNursery', 'dino_egg_stripy_cracked.png: not in flagship_assets.csv for dinoNursery']; notes ['obj_egg_cracked.png: not in flagship_assets.csv for dinoNursery']
+UNVALIDATED by the unchanged checker (not in flagship_assets.csv): dino_egg_dotty_cracked.png, dino_egg_stripy_cracked.png, obj_egg_cracked.png  -> covered by this variant QA (stripy/dotty) and a1c23b2 QA (obj_egg_cracked)
+
+window                                 per egg (spotty, stripy, dotty): same-base, base-on-nest %, safe, overlaps
+iPhone 17 Pro portrait                 sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone 17 Pro landscape                sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone SE portrait                     sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone SE landscape                    sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone Pro Max portrait                sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPad 13" portrait                      sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPad 13" landscape                     sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPad Split View 1/3                    sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPad Split View 1/2 landscape          sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPad Slide Over                        sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+Stage Manager short window             sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone Duo outer (compact)             sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone Duo inner (asymmetric insets)   sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+iPhone Duo Split View half             sp:Y 100% safe -  st:Y 100% safe -  do:Y 100% safe -
+
+PASS  14/14 windows, all three cracked states in their own slots: same base line and width as the whole egg
+PASS  14/14 windows: every cracked egg rests on opaque nest pixels (>= 80 %)  all 100 %
+PASS  14/14 windows: on screen, inside the safe area, clear of back button, foods, ball, tub and each other

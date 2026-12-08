@@ -19,6 +19,16 @@
       "file": "obj_egg_cracked.png",
       "sha256": "bb9b8dd3840493d51dd6c91825a3ea82929ab007c97a9cc846652c000c1351a9",
       "source": "Original OOPSY premium cracked stage (review-only, not bundled, not approved); built deterministically by art/review/qa/dinoEggCracked/make_egg_cracked.py (Pillow + numpy, no services or imported art) from this folder's dino_egg_spotty.png (sha256 a540fb28...7281f, chatgpt/dino-eggs-tier1 @ a225b62): same egg on the same base, top tipped open along a zigzag crack, soft cream inside. Target per art/handoff/flagship_assets.csv: PoopMachine/Art/Objects/obj_egg_cracked.png (cracked stage reused for all three eggs)."
+    },
+    {
+      "file": "dino_egg_stripy_cracked.png",
+      "sha256": "c83f17f6ca2b2a9dc618f40c4a5a96173555838189c0ed54a7f213b43a2485f8",
+      "source": "Original OOPSY premium cracked stage for the stripy egg (review-only, not bundled, not approved, not in the flagship sheet). Built deterministically by art/review/qa/dinoEggCrackedVariants/make_egg_cracked_variants.py, which runs the unchanged spotty generator (a1c23b2) with its geometry mapped onto this folder's dino_egg_stripy.png (sha256 49f1b824dc0bc63654261d87b2235ac935318b88b245ba930b4b94236901a17f, chatgpt/dino-eggs-tier1 @ a225b62). Proposed target: PoopMachine/Art/Objects/dino_egg_stripy_cracked.png (see the variants README addendum)."
+    },
+    {
+      "file": "dino_egg_dotty_cracked.png",
+      "sha256": "86059bf2cab57de90f1b16e3c8aa534f6375b33684480a32356fad0604f255a4",
+      "source": "Original OOPSY premium cracked stage for the dotty egg (review-only, not bundled, not approved, not in the flagship sheet). Built deterministically by art/review/qa/dinoEggCrackedVariants/make_egg_cracked_variants.py, which runs the unchanged spotty generator (a1c23b2) with its geometry mapped onto this folder's dino_egg_dotty.png (sha256 1e7e99cb041b500824e2a60b38c6cdd8096433d01f25f7426c647340b6eb16d1, chatgpt/dino-eggs-tier1 @ a225b62). Proposed target: PoopMachine/Art/Objects/dino_egg_dotty_cracked.png (see the variants README addendum)."
     }
   ]
 }
