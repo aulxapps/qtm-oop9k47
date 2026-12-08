@@ -1,0 +1,16 @@
+{
+  "source_branch": "claude/dino-egg-wobble-candidate",
+  "source_commit": "edb03a18a41e10d7e5bc6450d608b24f9d2e913a",
+  "source_results": "art/review/qa/dinoEggWobble/results.json",
+  "scope": "read-only interpretation of the committed result; exact contact-span script not run in this environment",
+  "rule": "every moving frame must keep frame 00 bottom row and contact geometry exactly",
+  "observed_bottom_rows": {
+    "spotty": [795, 794, 794, 794, 794, 794],
+    "stripy": [795, 793, 793, 793, 793, 793],
+    "dotty": [795, 794, 794, 794, 794, 794]
+  },
+  "bottom_row_result": "fail",
+  "bottom_row_failed_frames": 15,
+  "contact_span_result": "pending execution of verify_exact_anchor.py against the committed PNGs",
+  "overall_result": "fail-closed"
+}
