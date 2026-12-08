@@ -1,0 +1,47 @@
+{
+ "status": "review-only proposal; not adopted, not bundled, no canvas chosen",
+ "set": "spec",
+ "base_ref": "claude/dino-trex-happy-exact-contact@88e2513ee7a84e99a3b3e4e5a18b4081ea8f0d76",
+ "generator": {
+  "path": "art/review/qa/dinoTrexHappyExpression/make_trex_expression.py",
+  "sha256": "9851c08f687c6f1b9523f272a78a23ef3ac4f17f0a58167e43db65896067cfd7"
+ },
+ "layers_for": "../spec/",
+ "files": [
+  {
+   "file": "expr_01.png",
+   "sha256": "c1f5cd1d5a29ea95c4b1e87d41daddb5c59e34295c56125b8ab1adff0bb79b45",
+   "source": "face-only expression layer (blink/smile) for frame 01: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_02.png",
+   "sha256": "d84e344fbdc92d7972166349f1bda6846a2b8d342761d4ba817e7c2a3a81a391",
+   "source": "face-only expression layer (blink/smile) for frame 02: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_03.png",
+   "sha256": "ccff186363be9cadacbe8c00ad34508bf3b1dcf95150fc205018147acea8edbb",
+   "source": "face-only expression layer (blink/smile) for frame 03: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_04.png",
+   "sha256": "833db669fdd3008ddb3fc5d652ca4fcf91db37634691f59f161c0559e23d7a6a",
+   "source": "face-only expression layer (blink/smile) for frame 04: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_05.png",
+   "sha256": "a92c7ef568adc540a752528760773fd9f92430856148a169b285287a3a0c69ac",
+   "source": "face-only expression layer (blink/smile) for frame 05: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_06.png",
+   "sha256": "27eee73988a633d759054c33afc97aaa04537e33007380687f3c718cd05c6704",
+   "source": "face-only expression layer (blink/smile) for frame 06: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  },
+  {
+   "file": "expr_07.png",
+   "sha256": "2a2040ae6a189b5013180e4aea2e98637f7d2536cd2ca4682a56cc8e745311ab",
+   "source": "face-only expression layer (blink/smile) for frame 07: separate, reversible; eyelids from the character's own fur shading and snout fur texture, lid line in the eye rim's own colour, smile curls in the dimples' own colour; warped with the clip's own mapping"
+  }
+ ]
+}

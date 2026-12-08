@@ -1,0 +1,61 @@
+{
+ "status": "review-only proposal; not adopted, not bundled, no canvas chosen",
+ "set": "spec",
+ "base_ref": "claude/dino-trex-happy-exact-contact@88e2513ee7a84e99a3b3e4e5a18b4081ea8f0d76",
+ "generator": {
+  "path": "art/review/qa/dinoTrexHappyExpression/make_trex_expression.py",
+  "sha256": "9851c08f687c6f1b9523f272a78a23ef3ac4f17f0a58167e43db65896067cfd7"
+ },
+ "canvas": "760x900",
+ "still": "PoopMachine/Art/Objects/obj_baby_trex.png sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+ "files": [
+  {
+   "file": "baby_trex_happy_00.png",
+   "sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "base_sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "source": "byte copy of the repaired frame 00"
+  },
+  {
+   "file": "baby_trex_happy_01.png",
+   "sha256": "ab6b1cc4628d0148e0566c30ef6f1f6271acfea62d79f835094489d6eb502c7f",
+   "base_sha256": "7ef75ac37bad1c09ba3203b30493e6dd72dc2c708a0e8fe7488c1b65e91779ea",
+   "source": "repaired frame 01 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_01.png"
+  },
+  {
+   "file": "baby_trex_happy_02.png",
+   "sha256": "83516146f8c1dbe60d3b1a3a9879a1277bd585b02dcf855524c3e971e04b50ef",
+   "base_sha256": "1cc0eb0e4d764c972657c45c2c327cf9825f82bee2aa4cc3fab8dbd587533c53",
+   "source": "repaired frame 02 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_02.png"
+  },
+  {
+   "file": "baby_trex_happy_03.png",
+   "sha256": "4b9a539a47c0e167155fc11bc5ee3c4fc5a80eca1dc85baef42d474602eef5eb",
+   "base_sha256": "ab3ba5273f4d97cbc87f27e1e54fcf23a628b402a9d61a8e92c82aff88b1fe50",
+   "source": "repaired frame 03 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_03.png"
+  },
+  {
+   "file": "baby_trex_happy_04.png",
+   "sha256": "457aa56fc23d811102b9978f6c82779290e4519e4c416e65143c89071bf864ed",
+   "base_sha256": "6ee0b248cd7e510b51a080edd174eb20dfc946acf2d2f307df6f6c44912fce2f",
+   "source": "repaired frame 04 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_04.png"
+  },
+  {
+   "file": "baby_trex_happy_05.png",
+   "sha256": "a52d33aa16fd0a35d4dcc71da877d864763697afffb870d41356c3df86bf5ed1",
+   "base_sha256": "54f1bb6c5945b2735556c1cdb7c96e7977262682a3893dbacbcee554f5cb3a9a",
+   "source": "repaired frame 05 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_05.png"
+  },
+  {
+   "file": "baby_trex_happy_06.png",
+   "sha256": "c6ebb81b96f0f52ea8c36c1c3ca0bc47fcd2ba5af12225a25514535c323dbbbe",
+   "base_sha256": "10b7ccaa305fef926a02eb49e35298edaddc32580c9a128b41cfe87066a00e02",
+   "source": "repaired frame 06 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_06.png"
+  },
+  {
+   "file": "baby_trex_happy_07.png",
+   "sha256": "f3e02e5dba4d12cd4e9d4806409998b2951099b1a7954d2fe60d8099c910d232",
+   "base_sha256": "4115ed4eaeb9247e9996121d395598f0e3c29b6edf51d96f23ddd040c826c48a",
+   "source": "repaired frame 07 (art/review/flagships/dinoNursery @ 88e2513) + ../spec_layers/expr_07.png"
+  }
+ ]
+}
