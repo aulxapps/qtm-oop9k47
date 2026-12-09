@@ -1,0 +1,13 @@
+source facts @ 313f367: 39/39 asserted verbatim; camera writes only position(x, y: 0) and position.x: True
+sign proof (SE landscape): door top 109.3 -> 91.5 (scene y up) = 78.2 -> 96.0 pt from the top (SwiftUI y down); back button bottom 82.0 pt from the top; clearance to back -3.8 -> 14.0, to stars -13.8 -> 4.0; SwiftUI back button == layout model: True; OK True
+14 windows: problems 0; changed line only in ['iPhone SE landscape']; 182 resize pairs (both directions): problems 0
+classes: phone portrait 11 cases, problems 0; phone landscape 11 cases, problems 0; rotation 22 cases, problems 0; stage manager 544 cases, problems 0; stage manager resize 364 cases, problems 0; duo 5 cases, problems 0; duo fold 20 cases, problems 0
+thresholds: 576 cases at +-1, 0.5, 0.01, 1e-6 pt around each branch point; problems 0; line continuous across every branch: True
+resize walks: 400 seeded walks (2203 steps), return-to-start identical: True; camera x scroll never moves doors vertically: True; doors sweep the full width: True; nudge (4.32 pt) covered by the 8 pt clearance: True; cases with doors < 44 pt: 56 (all pre-existing: True)
+seeded fuzz (seed 20261209): realistic iPad windows + resizes 3000 cases, contract/regression problems 0; short-window band resizes 19934 cases, problems 70; arbitrary stress 2000 cases, contract/regression problems 1
+finding: drawn-vs-touch mode button: 151 first-layout cases where the candidate moves door art into the 70 pt mode touch circle (e.g. [('14:iPhone SE landscape', -78.5, -70.5, -60.7)])
+tamper (each must be rejected): T1 rejected (319); T2 rejected (53); T3 rejected (26); T4 rejected (27); T5 rejected (13); T6 rejected (319); T7 rejected (13); T8 rejected (319); T9 rejected (1); genuine candidate problems 0
+CANDIDATE: first-layout contract breaches 0; regressions vs baseline 71 (e.g. [('stress resize (795.687, 361.016, (20, 0, 0, 0))->(816.886, 345.395, (20, 0, 0, 0))', ['REG: door now within 4 pt of the drawn mode button (0.28, baseline 35.03)']), ('band resize (896, 390, (24, 20, 0, 0))->(1344, 385, (24, 20, 0, 0))', ['REG: door now within 4 pt of the drawn mode button (2.64, baseline 27.91)'])]); resize shortfalls 1830 (887 identical to baseline, 943 improved but not cleared)
+REGRESSION CLASS (confirmed): 71 cases, all after a live resize to a shorter window from a street lowered at build (True, True, True); built H [361.0, 395], shown H [345.4, 385]; worst door-to-drawn-mode clearance -0.077 pt, actual overlaps 12
+AUDIT RESULT: pass (harness consistency: source facts, sign proof, thresholds, idempotence, tamper detection; 26683 cases; 0 fails)
+exit 0

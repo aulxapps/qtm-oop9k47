@@ -5,7 +5,12 @@ Mirror of VillageControlsLayout.streetGroundY + the door rectangle in AlphabetVi
 scripts/check_carwash_layout.py, plus safe-area/size sweeps and live resizes (camera refit: scale
 max(built W / new W, built H / new H), controls re-laid out in screen points). The baseline house line -0.18 H is kept
 here only to prove the test sees the old iPhone SE landscape overlap. The street backdrop must still cover the window and
-stay on the (possibly lowered) house line, first layout and after resizes."""
+stay on the (possibly lowered) house line, first layout and after resizes.
+Live resize / rotation: the line is recomputed from scratch for the current window and safe area (relayoutStreetLine:
+streetGroundY with usual = build line / k), so it cannot drift or oscillate and never brings a door onto the drawn mode
+button. Touch priority: the mode button keeps its 70 pt circle and always wins on its drawn capsule; inside the circle
+but off the capsule, a visible door wins (modeTakesTouch)."""
+import math
 import itertools
 import os
 import runpy
@@ -27,25 +32,42 @@ for needle in ('static let groundFraction: CGFloat = 0.18, doorTopFraction: CGFl
                'static let doorBackClearance: CGFloat = 8, doorStarsClearance: CGFloat = 4, doorModeClearance: CGFloat = 4',
                'let topBar = min(L.backButton.minY - doorBackClearance, L.hud.y - hudSize.height / 2 - doorStarsClearance)',
                'let modeTop = L.mode.y + modeSize.height / 2 + doorModeClearance',
-               'return max(min(usual, topBar - doorTopFraction * houseW), min(usual, modeTop - doorBottomFraction * houseW))'):
+               'let usual = preferred ?? -H * groundFraction',
+               'return max(min(usual, topBar - doorTopFraction * houseW), min(usual, modeTop - doorBottomFraction * houseW))',
+               'static let modeCornerRadius: CGFloat = 35, modeStrokeWidth: CGFloat = 5',
+               'guard (dx * dx + dy * dy).squareRoot() < modeHitRadius else { return false }',
+               'return isOnModeSurface(p, modeCentre: m) || !onVisibleDoor'):
     check(needle in layout, f'VillageControlsLayout.swift no longer matches this mirror: {needle!r}')
 for needle in ('houseW = min(W * 0.56, 340)',
                'groundY = VillageControlsLayout.streetGroundY(width: W, height: H,',
                'houseWidth: houseW)',
                'door.size = CGSize(width: houseW * 0.42, height: houseW * 0.5); door.anchorPoint = .zero',
                'door.position = CGPoint(x: -houseW * 0.21, y: houseW * 0.02)',
-               'groundScreenY: groundY / k'):
+               'groundScreenY: groundY / k',
+               'if built { refitForWindowChange(); relayoutStreetLine(); layoutControls() }',
+               'usual: -designSize.height * VillageControlsLayout.groundFraction / k)',
+               'groundY = line * k', 'for h in houses { h.door.parent?.position.y = groundY }',
+               'let mb = SKShapeNode(rectOf: CGSize(width: 150, height: 70), cornerRadius: 35)', 'mb.lineWidth = 5',
+               'if VillageControlsLayout.modeTakesTouch(p, modeCentre: m, onVisibleDoor: door != nil) { toggleMode(); continue }',
+               'haloDoorHouse = door', 'panTouch = nil; haloDoorHouse = nil', 'if let h = haloDoor { openRoom(h); return }'):
     check(needle in scene, f'AlphabetVillageScene.swift no longer matches this mirror: {needle!r}')
 
 def top_bar(Wd, Hd, ins):
     L = compute(Wd, Hd, ins); return L, min(L['back'][1] - BACK_CLR, L['hud'][1] - 22 - STARS_CLR)
 def house_w(Wd, Hd, ins, baseline=False):
     return min(Wd * 0.56, 340)                                  # unchanged by the candidate
-def ground(Wd, Hd, ins, baseline=False):
-    usual = -Hd * GROUND
+def ground(Wd, Hd, ins, baseline=False, hw=None, usual=None):
+    usual = -Hd * GROUND if usual is None else usual
     if baseline: return usual
-    L, tb = top_bar(Wd, Hd, ins); hw = house_w(Wd, Hd, ins); mode_top = rect(L['mode'], 150, 70)[3] + MODE_CLR
+    L, tb = top_bar(Wd, Hd, ins); hw = house_w(Wd, Hd, ins) if hw is None else hw; mode_top = rect(L['mode'], 150, 70)[3] + MODE_CLR
     return max(min(usual, tb - DOOR_TOP * hw), min(usual, mode_top - DOOR_BOT * hw))
+def shown_line(built, shown, baseline=False):
+    """(screen line, k): first layout = streetGroundY; after a resize = recomputed from scratch (baseline: camera only)."""
+    Wb, Hb, ib = built; Ws, Hs, is_ = shown; g = ground(Wb, Hb, ib, baseline)
+    if built == shown: return g, 1.0
+    k = max(Wb / Ws, Hb / Hs)
+    if baseline: return g / k, k
+    return ground(Ws, Hs, is_, hw=house_w(Wb, Hb, ib) / k, usual=-Hb * GROUND / k), k
 def door_band(Wd, Hd, hw, k=1.0, g=None):
     """screen y of a door's bottom and top (any house: the street scrolls sideways)."""
     g = -Hd * GROUND if g is None else g; return (g + 0.02 * hw) / k, (g + DOOR_TOP * hw) / k
@@ -54,7 +76,7 @@ SHORT = []   # windows where a full-size door does not fit between the top bar a
 def problems(shown, built=None, baseline=False):
     """{'topbar': [...], 'other': [...]} when the street was built in `built` and is shown in `shown` (same window: no resize)."""
     built = built or shown; Wb, Hb, ib = built; Ws, Hs, is_ = shown
-    hw = house_w(Wb, Hb, ib); g = ground(Wb, Hb, ib, baseline); k = max(Wb / Ws, Hb / Hs) if built != shown else 1.0
+    hw = house_w(Wb, Hb, ib); gs, k = shown_line(built, shown, baseline); g = gs * k
     L, tb = top_bar(Ws, Hs, is_); lo, hi = door_band(Wb, Hb, hw, k, g)
     t, b, l, r = is_; safe_top, safe_bot = Hs / 2 - t, -Hs / 2 + b
     top, other = [], []
@@ -120,11 +142,44 @@ for Wd, Hd, (t, b_, l, r) in CLASSES['phone portrait']:
     for a, b in (((Wd, Hd, (t, b_, l, r)), land), (land, (Wd, Hd, (t, b_, l, r)))):
         resizes += 1; p_ = verdict(f'rotation {a} -> {b}', b, a)
         if p_: pre[f'rotation {a} -> {b}'] = p_
+# 5. short-window resizes (the adeb017 regression class: built and shown 345..460 pt tall): never nearer the drawn mode
+#    button than 4 pt where the old layout was clear of it; repeated resizes come back to exactly the build line
+BAND = [(Wd, Hd, ins) for Wd in range(320, 1377, 64) for Hd in range(345, 461, 5) for ins in ((0, 0, 0, 0), (24, 20, 0, 0))]
+band = drift = 0
+for i, a in enumerate(BAND):
+    for j in (7, 101, 433):
+        b = BAND[(i * j + 5) % len(BAND)]; b = (b[0], b[1], a[2])
+        if a == b: continue
+        band += 1; p_ = verdict(f'short resize {a} -> {b}', b, a)
+        if p_: pre[f'short resize {a} -> {b}'] = p_
+        g1, k1 = shown_line(a, b); g2, _ = shown_line(a, b); back, _ = shown_line(a, a)
+        drift += abs(g1 - g2) > 1e-12 or abs(back - ground(*a)) > 1e-12
+check(not drift, f'{drift} resizes not idempotent / drifting')
+ex = shown_line((896, 390, (24, 20, 0, 0)), (1344, 385, (24, 20, 0, 0)))
+ex_lo = ex[0] + 0.02 * house_w(896, 390, (24, 20, 0, 0)) / ex[1]; ex_mode = rect(compute(1344, 385, (24, 20, 0, 0))['mode'], 150, 70)[3]
+check(ex_lo - ex_mode >= MODE_CLR - EPS, f'896x390 -> 1344x385: door bottom {ex_lo - ex_mode:.2f} pt from the mode button')
+# 6. touch priority: 70 pt circle kept, drawn capsule (150 x 70 r35 + half the 5 pt stroke) always wins, a visible door
+#    wins inside the circle off the capsule; outside the circle the mode button never takes the touch
+def capsule(dx, dy):
+    dx, dy = abs(dx), abs(dy); return dx <= 77.5 and dy <= 37.5 and (dx <= 40 or (dx - 40) ** 2 + dy ** 2 <= 37.5 ** 2)
+def mode_takes(dx, dy, on_door): return math.hypot(dx, dy) < 70 and (capsule(dx, dy) or not on_door)
+tp = 0
+for dx in range(-80, 81, 2):
+    for dy in range(-80, 81, 2):
+        for od in (False, True):
+            tp += 1; got = mode_takes(dx, dy, od); inc = math.hypot(dx, dy) < 70
+            check(got == (inc and (capsule(dx, dy) or not od)), f'touch ({dx},{dy}) door {od}')
+            if inc and capsule(dx, dy): check(got, f'mode surface lost at ({dx},{dy})')
+            if not inc: check(not got, f'mode took a touch outside its circle at ({dx},{dy})')
+check(capsule(0, 37.5) and capsule(77.5, 0) and not capsule(77.5, 37.5) and capsule(40 + 37.5 * math.cos(.7), 37.5 * math.sin(.7) - 1e-6),
+      'capsule model sanity')
 changed = [r for r in rows if abs(r[1] - r[2]) > 1e-9]; se = next(r for r in rows if r[0] == 'iPhone SE landscape')
 print(f'Village street doors: 14 window shapes + {pairs} live-resize pairs + {sweeps} realistic size/inset sweeps + {resizes} realistic resizes (iPad/Stage Manager, Duo fold, phone rotation); '
       f'old formula fails only iPhone SE landscape (door top {se[3]:.1f} pt vs back button bottom {se[5]:.1f}, stars bottom {se[6]:.1f}); '
       f'candidate changes only {", ".join(f"{r[0]} house line {r[1]:.1f}->{r[2]:.1f} pt (door top {r[3]:.1f}->{r[4]:.1f}), house size unchanged" for r in changed)}; '
       f'pre-existing, unchanged (old layout identical): {len(pre)} cases; '
+      f'{band} short-window resizes recomputed from scratch (no drift; 896x390->1344x385 door bottom {ex_lo - ex_mode:.2f} pt above the drawn mode button); '
+      f'touch priority {tp} grid cases (capsule always mode, door wins off it inside the 70 pt circle); '
       f'windows too short for a full-size door between top bar and mode button (improved, never worse, not claimed fixed): {len(SHORT)}; {len(FAILS)} fails')
 if __name__ == '__main__':
     for f in FAILS[:40]: print('FAIL', f)

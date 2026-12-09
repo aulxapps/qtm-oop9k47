@@ -50,4 +50,33 @@ final class VillageControlsLayoutTests: XCTestCase {
         XCTAssertGreaterThan(-375 * V.groundFraction + V.doorTopFraction * 340, se.hud.y - V.hudSize.height / 2)
         XCTAssertGreaterThan(-375 * V.groundFraction + V.doorTopFraction * 340, se.backButton.minY)
     }
+
+    /// Twin of the resize section of scripts/check_village_street_layout.py: after a live resize the line is recomputed from
+    /// scratch (build line / k as `usual`), so 896x390 -> 1344x385 keeps the doors 4 pt above the drawn mode button and a
+    /// repeated resize gives exactly the same line (no drift).
+    func testStreetLineRecomputedOnResizeWithoutDrift() {
+        typealias V = VillageControlsLayout
+        let ins = V.Insets(top: 24, bottom: 20, left: 0, right: 0)
+        let houseW: CGFloat = min(896 * 0.56, 340), k: CGFloat = max(896 / 1344.0, 390 / 385.0)
+        let usual = -390 * V.groundFraction / k
+        let a = V.streetGroundY(width: 1344, height: 385, insets: ins, houseWidth: houseW / k, usual: usual)
+        let b = V.streetGroundY(width: 1344, height: 385, insets: ins, houseWidth: houseW / k, usual: usual)
+        XCTAssertEqual(a, b)
+        let L = V.compute(width: 1344, height: 385, insets: ins)
+        XCTAssertGreaterThanOrEqual(a + V.doorBottomFraction * houseW / k, L.mode.y + V.modeSize.height / 2 + V.doorModeClearance - 0.001)
+        XCTAssertEqual(V.streetGroundY(width: 896, height: 390, insets: ins, houseWidth: houseW, usual: -390 * V.groundFraction),
+                       V.streetGroundY(width: 896, height: 390, insets: ins, houseWidth: houseW), accuracy: 0.0001)
+    }
+
+    /// Mode button keeps its 70 pt touch circle and always wins on its drawn capsule; a visible door wins off the capsule.
+    func testModeTouchPriority() {
+        typealias V = VillageControlsLayout
+        let m = CGPoint(x: 100, y: -100)
+        XCTAssertTrue(V.modeTakesTouch(m, modeCentre: m, onVisibleDoor: true))                          // capsule centre
+        XCTAssertTrue(V.modeTakesTouch(CGPoint(x: 100, y: -100 + 37), modeCentre: m, onVisibleDoor: true))   // capsule top edge
+        XCTAssertFalse(V.modeTakesTouch(CGPoint(x: 100, y: -100 + 60), modeCentre: m, onVisibleDoor: true))  // circle, off capsule, door
+        XCTAssertTrue(V.modeTakesTouch(CGPoint(x: 100, y: -100 + 60), modeCentre: m, onVisibleDoor: false))  // circle, no door
+        XCTAssertFalse(V.modeTakesTouch(CGPoint(x: 100, y: -100 + 71), modeCentre: m, onVisibleDoor: false)) // outside circle
+        XCTAssertFalse(V.isOnModeSurface(CGPoint(x: 100 + 77, y: -100 + 37), modeCentre: m))           // rounded corner
+    }
 }
