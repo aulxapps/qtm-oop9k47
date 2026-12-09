@@ -232,6 +232,9 @@ final class CarWashScene: WonderScene {
         // Brush (follows the finger and spins)
         brush.texture = ArtLoader.texture("obj_sponge") ?? Self.brushTexture()      // the scrubber that follows the finger
         brush.size = CGSize(width: 150, height: 150); brush.zPosition = 50; brush.alpha = 0
+        rollerTextures = CarWashArt.complete([CarWashArt.rollerStill] + CarWashArt.rollerSpin, load: ArtLoader.texture)
+        mudTextures = CarWashArt.complete(CarWashArt.mudStages, load: ArtLoader.texture)
+        if let r = rollerTextures { brush.texture = r[0]; brush.size = CarWashArt.followerSize(width: W, height: H) }   // the spinning brush roller
         addChild(brush)
         // Water spray
         nozzle.particleTexture = FXTexture.glow
@@ -321,6 +324,7 @@ final class CarWashScene: WonderScene {
             g.setScale(max(0.01, L.guideHeight / guideBaseHeight)); g.position = L.guide
         }
         toolHitRadius = L.toolHitRadius
+        if rollerTextures != nil { brush.size = CarWashArt.followerSize(width: W, height: H) }
         layoutBackplate(visible: CGRect(x: -W / 2, y: -H / 2, width: W, height: H))
     }
 
@@ -336,6 +340,10 @@ final class CarWashScene: WonderScene {
     private var paintLayer: SKSpriteNode?
     private var layeredBody: String?                 // art name of the current layered body (for its alpha mask)
     private var mudClip: SKCropNode?                 // keeps mud and water sheen inside the car silhouette
+    /// Contracted art, used only as whole sets (CarWashArt.complete): roller still + 8 spin frames, and the three mud weights.
+    private var rollerTextures: [SKTexture]?
+    private var mudTextures: [SKTexture]?
+    private var mudDecals: [(node: SKSpriteNode, c: Int, r: Int)] = []
     private var layeredCount: Int {
         (0..<8).filter { ArtLoader.exists("vehicle_\($0)_body") }.count
     }
@@ -432,9 +440,35 @@ final class CarWashScene: WonderScene {
         surfaceSprite.size = body.size; surfaceSprite.anchorPoint = body.anchorPoint
         surfaceSprite.position = .zero; surfaceSprite.zPosition = 0     // inside the body-shaped clip (z 3 overall)
         (mudClip ?? car).addChild(surfaceSprite)
+        addMudDecals()
         surfaceDirty = true; drawSurface(force: true)
         let base = -body.anchorPoint.y * bh
         shine.removeFromParent(); shine.position = CGPoint(x: -carW * 0.3, y: base + bh * 0.55); car.addChild(shine)
+    }
+
+    /// Glossy mud splats over the heaviest mud, only on layered vehicles (inside the body-shaped clip) and only when all
+    /// three weights are bundled. Each splat shows the weight of the mud under it and disappears once that spot is clean.
+    private func addMudDecals() {
+        mudDecals.forEach { $0.node.removeFromParent() }; mudDecals = []
+        guard let tex = mudTextures, let clip = mudClip else { return }
+        let bw = body.size.width, bh = body.size.height, side = bw * 0.2
+        for s in CarWashArt.decalSpots(mud: surface.mud, solid: surface.solid, cols: surface.cols, rows: surface.rows) {
+            let n = SKSpriteNode(texture: tex[0])
+            n.size = CGSize(width: side, height: side)
+            n.position = CGPoint(x: ((CGFloat(s.c) + 0.5) / CGFloat(surface.cols) - body.anchorPoint.x) * bw,
+                                 y: ((CGFloat(s.r) + 0.5) / CGFloat(surface.rows) - body.anchorPoint.y) * bh)
+            n.zPosition = 0.5                              // over the mud grid, under the sheen
+            clip.addChild(n); mudDecals.append((n, s.c, s.r))
+        }
+        updateMudDecals()
+    }
+
+    private func updateMudDecals() {
+        guard let tex = mudTextures else { return }
+        for d in mudDecals {
+            let level = CarWashArt.localMud(surface.mud, solid: surface.solid, cols: surface.cols, rows: surface.rows, c: d.c, r: d.r, radius: 4)
+            if let k = CarWashArt.mudStage(level) { d.node.texture = tex[k]; d.node.alpha = 1 } else { d.node.alpha = 0 }
+        }
     }
 
     /// Uploads the grid as a small RGBA texture (linear filtering gives soft, organic edges), at most 30×/s.
@@ -446,6 +480,7 @@ final class CarWashScene: WonderScene {
         let tex = SKTexture(data: Data(px), size: CGSize(width: surface.cols, height: surface.rows))
         tex.filteringMode = .linear
         surfaceSprite.texture = tex
+        updateMudDecals()
     }
 
     private func arrive() {
@@ -603,8 +638,13 @@ final class CarWashScene: WonderScene {
         if let p = fingers.values.first {
             brush.position = p
             brush.alpha = tool == .brush ? 1 : 0
-            // the interim round brush spins; a supplied sponge scrubs back and forth instead
-            if CalmMotion.enabled { brush.zRotation = 0 }
+            // the contracted roller plays its spin loop while scrubbing (still under Reduce Motion); otherwise
+            // the interim round brush spins and a supplied sponge scrubs back and forth
+            if let r = rollerTextures {
+                brush.zRotation = 0
+                let f = CarWashArt.spinFrame(time: t, scrubbing: tool == .brush && state == .washing, calm: CalmMotion.enabled)
+                brush.texture = f.map { r[1 + $0] } ?? r[0]
+            } else if CalmMotion.enabled { brush.zRotation = 0 }
             else if ArtLoader.exists("obj_sponge") { brush.zRotation = 0.18 * CGFloat(sin(t * 18)) } else { brush.zRotation += d * 14 }
             nozzle.position = CGPoint(x: p.x, y: p.y + 160)
             nozzle.particleBirthRate = tool == .water ? 260 : 0
