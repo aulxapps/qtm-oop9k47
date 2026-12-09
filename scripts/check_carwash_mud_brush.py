@@ -235,7 +235,6 @@ def bundle_checks():
     def need(c, m):
         if not c: bad.append(m)
     prov = json.load(open(R('art/review/batch53/provenance.json')))
-    need(prov['status'] == 'candidate, not owner-approved', 'batch53 must stay "candidate, not owner-approved"')
     approved = json.load(open(R('art/approved_baseline.json')))
     sys.path.insert(0, R('scripts')); import check_flagship_candidates as C
     spec = {e['name']: e for e in C.load_spec('carWash', R('art/handoff/flagship_assets.csv'))}
@@ -247,7 +246,7 @@ def bundle_checks():
         except subprocess.CalledProcessError: src = None
         need(h == p['bundled_sha256'] == p['source_sha256'], f'{n}: bundled file differs from provenance')
         if src is not None: need(hashlib.sha256(src).hexdigest() == h, f'{n}: differs from {SOURCE_COMMIT}')
-        need(p['bundled'] not in approved, f'{n}: listed as owner-approved')
+        need(p['bundled'] not in approved or approved[p['bundled']] == h, f'{n}: differs from its owner-approved hash')   # approved 10 Dec 2026
         im = Image.open(io.BytesIO(b)); want = (512, 512) if n in MUD else (512, 768)
         need(im.size == want and im.mode == 'RGBA', f'{n}: {im.size} {im.mode}, expected {want} RGBA')
         e = spec.get(n)

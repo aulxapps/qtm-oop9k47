@@ -14,8 +14,8 @@ check(set(prov) == {'vehicle_2', 'vehicle_3'}, 'only vehicle_2 and vehicle_3 bel
 facts = {}
 for n, p in prov.items():
     src = R(f'art/review/batch14/{n}.png'); check(sha(src) == p['source_sha256'], f'{n}: source differs from its recorded hash')
-    for path, h in p['layers'].items(): check(os.path.exists(R(path)) and sha(R(path)) == h, f'{n}: {path} differs from its recorded hash'); check(path not in base, f'{n}: {path} is an approved file')
-    check(n in man.get('pendingApproval', []), f'{n}: must be listed as awaiting approval')
+    for path, h in p['layers'].items(): check(os.path.exists(R(path)) and sha(R(path)) == h, f'{n}: {path} differs from its recorded hash'); check(path not in base or base[path] == h, f'{n}: {path} differs from its approved hash')
+    check(n in man.get('pendingApproval', []) or p['bundled'] in base if 'bundled' in p else n in man.get('pendingApproval', []) or all(x in base for x in p['layers']), f'{n}: must be awaiting approval or owner-approved')
     im = Image.open(src); a = np.asarray(im.convert('RGB')).astype(int); check(im.size == (1536, 1024) and im.mode == 'RGB', f'{n}: source must be 1536×1024 RGB'); check(np.abs(a[:4].reshape(-1, 3) - MINT).max() <= 4, f'{n}: backdrop is not the flat mint')
     non = np.abs(a - MINT).max(axis=2) > 12; ys, xs = np.where(non); x0, x1, bottom = int(xs.min()), int(xs.max()), int(ys.max())
     check(100 <= x0 <= 160 and 1370 <= x1 <= 1430, f'{n}: should span about x 130–1400 (spans {x0}–{x1})'); check(900 <= bottom <= 925, f'{n}: tyre bottoms must be near rows 900–925 (row {bottom})')

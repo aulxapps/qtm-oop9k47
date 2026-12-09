@@ -10,9 +10,13 @@ FAILS = []
 def check(c, m):
     if not c: FAILS.append('art isolation: ' + m)
 R = lambda p: os.path.join(G.ROOT, p); sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+# a candidate is a recorded batch file that is not (yet) owner-approved; approved files are hash-locked in
+# art/approved_baseline.json (owner decision 10 Dec 2026: art/owner_approvals_2026-12-10.json)
+_approved = set(json.load(open(R('art/approved_baseline.json'))))
 cands = {}
 for pj in sorted(glob.glob(R('art/review/*/provenance.json'))):
-    for n, p in json.load(open(pj))['files'].items(): cands[n] = p
+    for n, p in json.load(open(pj))['files'].items():
+        if p['bundled'] not in _approved: cands[n] = p
 swift = {os.path.relpath(f, G.ROOT): open(f).read() for f in glob.glob(R('PoopMachine/**/*.swift'), recursive=True)}
 legacy = {f: t for f, t in swift.items() if not f.startswith('PoopMachine/Wonderverse/')}
 home = {f: t for f, t in swift.items() if f.startswith('PoopMachine/Wonderverse/Home') or f.endswith('HomeLayout.swift')}
@@ -57,7 +61,7 @@ print(f'Art isolation: {len(cands)} candidate files in {len(glob.glob(R("art/rev
 
 # Nothing becomes "approved" by accident: a bundled file that is not pending must be on the owner-approved list.
 import csv as _csv, subprocess as _sp, sys as _sys; ROOT = G.ROOT
-OWNER_APPROVED = {'obj_alligator', 'obj_apple', 'cover_alphabetVillage', 'cover_carWash', 'carwash_bg', 'obj_aeroplane', 'obj_ant', 'vehicle_0', 'vehicle_1', 'village_interior'}
+OWNER_APPROVED = __import__('approved').NAMES | {'obj_alligator', 'obj_apple', 'cover_alphabetVillage', 'cover_carWash', 'carwash_bg', 'obj_aeroplane', 'obj_ant', 'vehicle_0', 'vehicle_1', 'village_interior'}
 _r = _sp.run([_sys.executable, os.path.join(ROOT, 'scripts/art_handoff.py')], cwd=ROOT, capture_output=True, text=True)
 for _row in _csv.DictReader(open(os.path.join(ROOT, 'art/handoff/pending_art.csv'))):
     _n = _row['file'].rsplit('.', 1)[0]

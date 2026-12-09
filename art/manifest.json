@@ -412,104 +412,6 @@
      "obj_chick",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_butterfly",
-    "obj_duck",
-    "obj_flower",
-    "obj_giraffe",
-    "obj_kangaroo",
-    "obj_kite",
-    "obj_monkey",
-    "obj_penguin",
-    "obj_turtle",
-    "obj_teddy",
-    "obj_umbrella",
-    "obj_whale",
-    "obj_box",
-    "obj_egg",
-    "obj_banana",
-    "obj_strawberry",
-    "obj_watermelon",
-    "obj_ball",
-    "obj_cow",
-    "obj_pig",
-    "obj_rabbit",
-    "obj_leaf",
-    "obj_drum",
-    "obj_guitar",
-    "obj_violin",
-    "obj_cat",
-    "obj_frog",
-    "obj_koala",
-    "obj_grapes",
-    "obj_honey",
-    "obj_orange",
-    "obj_tomato",
-    "obj_fish",
-    "obj_octopus",
-    "obj_kiwi_fruit",
-    "obj_lemon",
-    "obj_mango",
-    "obj_moon",
-    "obj_nest",
-    "obj_noodles",
-    "obj_lion",
-    "obj_elephant",
-    "obj_zebra",
-    "obj_parrot",
-    "obj_bear",
-    "obj_mouse",
-    "obj_fox",
-    "obj_owl",
-    "obj_otter",
-    "obj_snake",
-    "obj_trex",
-    "obj_unicorn",
-    "obj_yak",
-    "obj_chick",
-    "obj_dog",
-    "obj_goat",
-    "obj_hippo",
-    "obj_jellyfish",
-    "obj_snail",
-    "obj_horse",
-    "obj_ladybird",
-    "village_bg",
-    "obj_eagle",
-    "obj_worm",
-    "obj_car",
-    "obj_helicopter",
-    "obj_rocket",
-    "obj_train",
-    "obj_van",
-    "obj_iguana",
-    "obj_insect",
-    "obj_jeep",
-    "obj_quail",
-    "obj_ufo",
-    "obj_volcano",
-    "obj_yacht",
-    "obj_yoyo",
-    "obj_rainbow",
-    "obj_sun",
-    "obj_cake",
-    "obj_donut",
-    "obj_ice_cream",
-    "obj_juice",
-    "obj_nuts",
-    "obj_pear",
-    "obj_rice_ball",
-    "obj_yoghurt",
-    "obj_zucchini",
-    "obj_queens_crown",
-    "village_house_0",
-    "village_house_1",
-    "village_house_2",
-    "village_house_3",
-    "village_house_4",
-    "village_house_5",
-    "village_door"
    ]
   },
   "numberIsland": {
@@ -563,20 +465,6 @@
      "obj_watermelon",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_duck",
-    "cover_numberIsland",
-    "island_bg",
-    "obj_boat",
-    "obj_banana",
-    "obj_strawberry",
-    "obj_watermelon",
-    "obj_rabbit",
-    "obj_pig",
-    "obj_frog",
-    "obj_cat",
-    "obj_koala"
    ]
   },
   "colourLab": {
@@ -602,13 +490,6 @@
      "obj_paintbrush",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_colourLab",
-    "colourlab_bg",
-    "obj_flask",
-    "obj_mixing_bowl",
-    "obj_paintbrush"
    ]
   },
   "phonicsExpress": {
@@ -634,13 +515,6 @@
      "obj_letter_block",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_phonicsExpress",
-    "phonics_bg",
-    "obj_locomotive",
-    "obj_carriage",
-    "obj_letter_block"
    ]
   },
   "shapeFactory": {
@@ -678,16 +552,6 @@
      "obj_shape_heart",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_shapeFactory",
-    "factory_bg",
-    "obj_shape_circle",
-    "obj_shape_square",
-    "obj_shape_triangle",
-    "obj_shape_rectangle",
-    "obj_shape_star",
-    "obj_shape_heart"
    ]
   },
   "writingGarden": {
@@ -709,12 +573,6 @@
      "obj_butterfly",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_writingGarden",
-    "garden_bg",
-    "obj_flower",
-    "obj_butterfly"
    ]
   },
   "carWash": {
@@ -768,16 +626,6 @@
      "obj_paint_bucket",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_soap_bottle",
-    "obj_sponge",
-    "obj_hose_nozzle",
-    "obj_blower",
-    "obj_polish_cloth",
-    "obj_paint_bucket",
-    "vehicle_2",
-    "vehicle_3"
    ]
   },
   "wonderMachine": {
@@ -823,18 +671,6 @@
      "obj_marble",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_wonderMachine",
-    "machine_bg",
-    "obj_hopper",
-    "obj_ramp",
-    "obj_paddle_wheel",
-    "obj_gear",
-    "obj_bell",
-    "obj_bucket",
-    "obj_go_button",
-    "obj_marble"
    ]
   },
   "animalKingdom": {
@@ -884,19 +720,6 @@
      "obj_bush",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_giraffe",
-    "obj_monkey",
-    "cover_animalKingdom",
-    "kingdom_bg",
-    "obj_bush",
-    "obj_lion",
-    "obj_elephant",
-    "obj_zebra",
-    "obj_parrot",
-    "obj_tiger",
-    "obj_bear"
    ]
   },
   "dinoNursery": {
@@ -942,18 +765,6 @@
      "obj_bubble_tub",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_leaves",
-    "cover_dinoNursery",
-    "dinonursery_bg",
-    "obj_egg",
-    "obj_egg_cracked",
-    "obj_melon",
-    "obj_bubble_tub",
-    "obj_baby_longneck",
-    "obj_baby_trex",
-    "obj_baby_triceratops"
    ]
   },
   "oceanParadise": {
@@ -999,18 +810,6 @@
      "obj_fish_food",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_turtle",
-    "cover_oceanParadise",
-    "ocean_bg",
-    "obj_treasure_chest",
-    "obj_treasure_chest_open",
-    "obj_fish_food",
-    "obj_fish",
-    "obj_crab",
-    "obj_dolphin",
-    "obj_octopus"
    ]
   },
   "trainJourney": {
@@ -1056,18 +855,6 @@
      "obj_lever",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_locomotive",
-    "obj_carriage",
-    "cover_trainJourney",
-    "train_bg",
-    "obj_station_sign",
-    "obj_lever",
-    "obj_rabbit",
-    "obj_pig",
-    "obj_cow",
-    "obj_hen"
    ]
   },
   "first500Words": {
@@ -3085,508 +2872,6 @@
      "obj_crane",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_duck",
-    "obj_giraffe",
-    "obj_monkey",
-    "obj_panda",
-    "obj_camel",
-    "obj_kangaroo",
-    "obj_whale",
-    "obj_turtle",
-    "obj_penguin",
-    "obj_butterfly",
-    "obj_backpack",
-    "obj_bottle",
-    "obj_teddy",
-    "obj_kite",
-    "obj_balloon",
-    "obj_bucket",
-    "obj_flower",
-    "obj_umbrella",
-    "obj_bell",
-    "obj_paintbrush",
-    "obj_egg",
-    "obj_sponge",
-    "obj_banana",
-    "obj_strawberry",
-    "obj_watermelon",
-    "obj_boat",
-    "obj_cow",
-    "obj_pig",
-    "obj_hen",
-    "obj_rabbit",
-    "obj_ball",
-    "obj_key",
-    "obj_spoon",
-    "obj_towel",
-    "obj_soap",
-    "obj_leaf",
-    "obj_rock",
-    "obj_drum",
-    "obj_star",
-    "obj_guitar",
-    "obj_violin",
-    "obj_trumpet",
-    "obj_flute",
-    "obj_wand",
-    "obj_shell",
-    "obj_spade",
-    "obj_koala",
-    "obj_frog",
-    "obj_cat",
-    "obj_carrot",
-    "obj_cup",
-    "obj_blanket",
-    "obj_toothbrush",
-    "obj_toothpaste",
-    "obj_orange",
-    "obj_grapes",
-    "obj_tomato",
-    "obj_corn",
-    "obj_bread",
-    "obj_cheese",
-    "obj_milk",
-    "obj_honey",
-    "obj_hat",
-    "obj_scarf",
-    "obj_lantern",
-    "obj_fish",
-    "obj_crab",
-    "obj_dolphin",
-    "obj_octopus",
-    "obj_pillow",
-    "obj_plate",
-    "obj_kiwi_fruit",
-    "obj_lemon",
-    "obj_mango",
-    "obj_moon",
-    "obj_nest",
-    "obj_crown",
-    "obj_lion",
-    "obj_elephant",
-    "obj_zebra",
-    "obj_parrot",
-    "obj_tiger",
-    "obj_bear",
-    "obj_mouse",
-    "obj_fox",
-    "obj_owl",
-    "obj_hay",
-    "obj_wheel",
-    "obj_ribbon",
-    "obj_chick",
-    "obj_dog",
-    "obj_goat",
-    "obj_hippo",
-    "obj_jellyfish",
-    "obj_snail",
-    "obj_donkey",
-    "obj_echidna",
-    "obj_guinea_pig",
-    "obj_hedgehog",
-    "obj_kitten",
-    "obj_kookaburra",
-    "obj_lamb",
-    "obj_leopard",
-    "obj_baby",
-    "obj_bat",
-    "obj_bee",
-    "obj_bird",
-    "obj_calf",
-    "obj_pony",
-    "obj_peacock",
-    "obj_puppy",
-    "obj_rooster",
-    "obj_robot",
-    "obj_platypus",
-    "obj_rubber_duck",
-    "obj_rhino",
-    "obj_shark",
-    "obj_wolf",
-    "obj_seahorse",
-    "obj_turkey",
-    "obj_wombat",
-    "obj_seal",
-    "obj_swan",
-    "obj_sheep",
-    "obj_squirrel",
-    "obj_cockatoo",
-    "obj_goose",
-    "obj_jelly",
-    "obj_caterpillar",
-    "obj_lobster",
-    "obj_starfish",
-    "obj_deer",
-    "obj_dinosaur",
-    "obj_emu",
-    "obj_flamingo",
-    "obj_gorilla",
-    "obj_horse",
-    "obj_ladybird",
-    "obj_possum",
-    "cover_first500Words",
-    "words_bg",
-    "obj_bilby",
-    "obj_budgie",
-    "obj_clownfish",
-    "obj_crocodile",
-    "obj_dingo",
-    "obj_dragonfly",
-    "obj_eagle",
-    "obj_galah",
-    "obj_goldfish",
-    "obj_grasshopper",
-    "obj_hamster",
-    "obj_lizard",
-    "obj_pelican",
-    "obj_quokka",
-    "obj_sloth",
-    "obj_spider",
-    "obj_tortoise",
-    "obj_wallaby",
-    "obj_worm",
-    "obj_brother",
-    "obj_builder",
-    "obj_chef",
-    "obj_dad",
-    "obj_doctor",
-    "obj_farmer",
-    "obj_firefighter",
-    "obj_friend",
-    "obj_grandma",
-    "obj_grandpa",
-    "obj_mum",
-    "obj_nurse",
-    "obj_pilot",
-    "obj_teacher",
-    "obj_uncle",
-    "obj_vet",
-    "obj_goanna",
-    "obj_lyrebird",
-    "obj_magpie",
-    "obj_ambulance",
-    "obj_aunty",
-    "obj_bike",
-    "obj_bus",
-    "obj_car",
-    "obj_cousin",
-    "obj_digger",
-    "obj_ferry",
-    "obj_fire_engine",
-    "obj_helicopter",
-    "obj_motorbike",
-    "obj_rocket",
-    "obj_ship",
-    "obj_sister",
-    "obj_tow_truck",
-    "obj_toy_car",
-    "obj_tractor",
-    "obj_train",
-    "obj_train_set",
-    "obj_tram",
-    "obj_truck",
-    "obj_ute",
-    "obj_van",
-    "obj_circle",
-    "obj_square",
-    "obj_triangle",
-    "obj_rectangle",
-    "obj_oval",
-    "obj_heart",
-    "obj_diamond",
-    "obj_crescent",
-    "obj_cross",
-    "obj_arrow",
-    "obj_hexagon",
-    "obj_pentagon",
-    "obj_cube",
-    "obj_cone",
-    "obj_sphere",
-    "obj_cylinder",
-    "obj_pyramid",
-    "obj_spiral",
-    "obj_zigzag",
-    "obj_dot",
-    "obj_airport",
-    "obj_bakery",
-    "obj_barn",
-    "obj_beach",
-    "obj_bridge",
-    "obj_cafe",
-    "obj_castanets",
-    "obj_cave",
-    "obj_cinema",
-    "obj_cymbals",
-    "obj_farm",
-    "obj_forest",
-    "obj_harmonica",
-    "obj_harp",
-    "obj_hospital",
-    "obj_house",
-    "obj_kindy",
-    "obj_lake",
-    "obj_library",
-    "obj_lighthouse",
-    "obj_maracas",
-    "obj_microphone",
-    "obj_mountain",
-    "obj_museum",
-    "obj_music_box",
-    "obj_park",
-    "obj_piano",
-    "obj_playground",
-    "obj_pool",
-    "obj_post_office",
-    "obj_river",
-    "obj_school",
-    "obj_shed",
-    "obj_shop",
-    "obj_supermarket",
-    "obj_tambourine",
-    "obj_train_station",
-    "obj_ukulele",
-    "obj_whistle",
-    "obj_xylophone",
-    "obj_zoo",
-    "obj_arm",
-    "obj_chin",
-    "obj_crane",
-    "obj_ears",
-    "obj_foot",
-    "obj_head",
-    "obj_knee",
-    "obj_leg",
-    "obj_mouth",
-    "obj_neck",
-    "obj_nose",
-    "obj_paw",
-    "obj_tail",
-    "obj_recorder",
-    "obj_saxophone",
-    "obj_vegetable_patch",
-    "obj_beetle",
-    "obj_blocks",
-    "obj_garden_gnome",
-    "obj_oyster",
-    "obj_planet",
-    "obj_prawn",
-    "obj_puzzle",
-    "obj_scarecrow",
-    "obj_snowman",
-    "obj_squid",
-    "obj_stingray",
-    "obj_yoyo",
-    "obj_cloud",
-    "obj_coral",
-    "obj_daisy",
-    "obj_flowerpot",
-    "obj_fog",
-    "obj_frost",
-    "obj_grass",
-    "obj_gum_tree",
-    "obj_hail",
-    "obj_hill",
-    "obj_lightning",
-    "obj_log",
-    "obj_mud",
-    "obj_puddle",
-    "obj_rain",
-    "obj_rainbow",
-    "obj_rose",
-    "obj_sand",
-    "obj_seed",
-    "obj_shadow",
-    "obj_sky",
-    "obj_snow",
-    "obj_storm",
-    "obj_sun",
-    "obj_sunflower",
-    "obj_sunrise",
-    "obj_sunset",
-    "obj_tree",
-    "obj_wattle",
-    "obj_wave",
-    "obj_wind",
-    "obj_brick",
-    "obj_hammer",
-    "obj_hard_hat",
-    "obj_ladder",
-    "obj_nail",
-    "obj_plank",
-    "obj_rope",
-    "obj_screw",
-    "obj_tape_measure",
-    "obj_toolbox",
-    "obj_apricot",
-    "obj_avocado",
-    "obj_biscuit",
-    "obj_blueberry",
-    "obj_broccoli",
-    "obj_butter",
-    "obj_cake",
-    "obj_capsicum",
-    "obj_celery",
-    "obj_cereal",
-    "obj_cherry",
-    "obj_coconut",
-    "obj_cucumber",
-    "obj_cupcake",
-    "obj_donut",
-    "obj_eggplant",
-    "obj_fairy_bread",
-    "obj_garlic",
-    "obj_ice_cream",
-    "obj_juice",
-    "obj_lamington",
-    "obj_lettuce",
-    "obj_lime",
-    "obj_lolly",
-    "obj_mushroom",
-    "obj_onion",
-    "obj_pancake",
-    "obj_pasta",
-    "obj_peach",
-    "obj_pear",
-    "obj_peas",
-    "obj_pie",
-    "obj_pineapple",
-    "obj_pizza",
-    "obj_plum",
-    "obj_popcorn",
-    "obj_potato",
-    "obj_pumpkin",
-    "obj_rice",
-    "obj_rockmelon",
-    "obj_sandwich",
-    "obj_sausage",
-    "obj_soup",
-    "obj_spinach",
-    "obj_sweet_potato",
-    "obj_yoghurt",
-    "obj_zucchini",
-    "obj_bin",
-    "obj_book",
-    "obj_bookshelf",
-    "obj_bowl",
-    "obj_candle",
-    "obj_chair",
-    "obj_clock",
-    "obj_compost_bin",
-    "obj_cot",
-    "obj_food_bowl",
-    "obj_lamp",
-    "obj_mirror",
-    "obj_phone",
-    "obj_radio",
-    "obj_table",
-    "obj_television",
-    "obj_window",
-    "obj_sprinkles",
-    "obj_apron",
-    "obj_bathers",
-    "obj_beanie",
-    "obj_dress",
-    "obj_gloves",
-    "obj_gumboots",
-    "obj_jacket",
-    "obj_jumper",
-    "obj_mask",
-    "obj_nappy",
-    "obj_party_hat",
-    "obj_pyjamas",
-    "obj_raincoat",
-    "obj_sandals",
-    "obj_shirt",
-    "obj_shoes",
-    "obj_shorts",
-    "obj_skirt",
-    "obj_socks",
-    "obj_thongs",
-    "obj_back",
-    "obj_bed",
-    "obj_beetroot",
-    "obj_couch",
-    "obj_doll",
-    "obj_eyes",
-    "obj_hair",
-    "obj_hand",
-    "obj_passionfruit",
-    "obj_roof",
-    "obj_screwdriver",
-    "obj_shoulders",
-    "obj_teeth",
-    "obj_toes",
-    "obj_tongue",
-    "obj_tummy",
-    "obj_whiskers",
-    "obj_birdbath",
-    "obj_bone",
-    "obj_card",
-    "obj_door",
-    "obj_fence",
-    "obj_fish_tank",
-    "obj_fridge",
-    "obj_glue",
-    "obj_bubbles",
-    "obj_confetti",
-    "obj_fingers",
-    "obj_hose",
-    "obj_hutch",
-    "obj_kennel",
-    "obj_kettle",
-    "obj_lunchbox",
-    "obj_magnet",
-    "obj_night_light",
-    "obj_oven",
-    "obj_paint",
-    "obj_pan",
-    "obj_playdough",
-    "obj_pot",
-    "obj_potty",
-    "obj_present",
-    "obj_rug",
-    "obj_saw",
-    "obj_scooter",
-    "obj_shampoo",
-    "obj_sink",
-    "obj_stairs",
-    "obj_tap",
-    "obj_tea_towel",
-    "obj_toaster",
-    "obj_toilet",
-    "obj_torch",
-    "obj_watering_can",
-    "words_basket",
-    "obj_bath",
-    "obj_bird_cage",
-    "obj_collar",
-    "obj_comb",
-    "obj_crayon",
-    "obj_fan",
-    "obj_fork",
-    "obj_gate",
-    "obj_hairbrush",
-    "obj_heater",
-    "obj_jug",
-    "obj_letterbox",
-    "obj_broom",
-    "obj_bunting",
-    "obj_lawnmower",
-    "obj_rake",
-    "obj_scissors",
-    "obj_shovel",
-    "obj_skipping_rope",
-    "obj_spanner",
-    "obj_streamer",
-    "obj_swing",
-    "obj_vacuum",
-    "obj_wheelbarrow",
-    "obj_whisk",
-    "obj_lead",
-    "obj_stick",
-    "obj_tongs"
    ]
   },
   "livingStorybooks": {
@@ -3616,9 +2901,6 @@
      "obj_alligator",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_livingStorybooks"
    ]
   },
   "littleSupermarket": {
@@ -3688,23 +2970,6 @@
      "obj_cheese",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_egg",
-    "obj_banana",
-    "obj_carrot",
-    "cover_littleSupermarket",
-    "market_bg",
-    "market_basket",
-    "market_till",
-    "obj_orange",
-    "obj_grapes",
-    "obj_bread",
-    "obj_milk",
-    "obj_honey",
-    "obj_tomato",
-    "obj_corn",
-    "obj_cheese"
    ]
   },
   "patternRailway": {
@@ -3743,12 +3008,6 @@
      "obj_alligator",
      "object"
     ]
-   ],
-   "pendingApproval": [
-    "cover_patternRailway",
-    "railway_bg",
-    "railway_engine",
-    "railway_carriage"
    ]
   },
   "bigSmallWorld": {
@@ -3779,10 +3038,6 @@
      "obj_alligator",
      "object"
     ]
-   ],
-   "pendingApproval": [
-    "cover_bigSmallWorld",
-    "bigsmall_bg"
    ]
   },
   "numberConstruction": {
@@ -3805,12 +3060,6 @@
      "numcon_block",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_numberConstruction",
-    "numcon_bg",
-    "numcon_digger",
-    "numcon_block"
    ]
   },
   "puzzleKingdom": {
@@ -3841,10 +3090,6 @@
      "obj_alligator",
      "object"
     ]
-   ],
-   "pendingApproval": [
-    "cover_puzzleKingdom",
-    "puzzle_bg"
    ]
   },
   "weatherScientist": {
@@ -3891,18 +3136,6 @@
      "obj_kite",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_weatherScientist",
-    "weather_bg",
-    "weather_sunny",
-    "weather_rainy",
-    "weather_snowy",
-    "weather_windy",
-    "obj_sunhat",
-    "obj_umbrella",
-    "obj_mittens",
-    "obj_kite"
    ]
   },
   "discoverUniverse": {
@@ -3953,19 +3186,6 @@
      "universe_telescope",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_discoverUniverse",
-    "universe_bg",
-    "universe_sun",
-    "universe_moon",
-    "universe_earth",
-    "universe_star",
-    "universe_rocket",
-    "universe_saturn",
-    "universe_comet",
-    "universe_astronaut",
-    "universe_telescope"
    ]
   },
   "seedToFlower": {
@@ -4020,20 +3240,6 @@
      "seed_bee",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_seedToFlower",
-    "seed_bg",
-    "seed_seed",
-    "seed_sprout",
-    "seed_bud",
-    "seed_flower",
-    "seed_thirsty",
-    "seed_shade",
-    "seed_pot",
-    "seed_water",
-    "seed_sun",
-    "seed_bee"
    ]
   },
   "wildlifeDiscovery": {
@@ -4116,27 +3322,6 @@
      "wildlife_hollow",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_wildlifeDiscovery",
-    "wildlife_cockatoo",
-    "wildlife_echidna",
-    "wildlife_emu",
-    "wildlife_kangaroo",
-    "wildlife_koala",
-    "wildlife_kookaburra",
-    "wildlife_platypus",
-    "wildlife_possum",
-    "wildlife_wombat",
-    "wildlife_bg",
-    "wildlife_gumtree",
-    "wildlife_burrow",
-    "wildlife_creek",
-    "wildlife_grassland",
-    "wildlife_branch",
-    "wildlife_log",
-    "wildlife_hollow",
-    "wildlife_frog"
    ]
   },
   "oceanLab": {
@@ -4199,22 +3384,6 @@
      "obj_anchor",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_duck",
-    "obj_boat",
-    "obj_ball",
-    "cover_oceanLab",
-    "oceanlab_bg",
-    "oceanlab_float",
-    "oceanlab_sink",
-    "obj_rock",
-    "obj_leaf",
-    "obj_key",
-    "obj_coin",
-    "obj_spoon",
-    "obj_feather",
-    "obj_anchor"
    ]
   },
   "feelingsVillage": {
@@ -4285,24 +3454,6 @@
      "feelings_lost",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "feelings_happy",
-    "feelings_sad",
-    "feelings_sleepy",
-    "feelings_surprised",
-    "cover_feelingsVillage",
-    "feelings_bg",
-    "feelings_bedtime",
-    "feelings_birthday",
-    "feelings_broken",
-    "feelings_gift",
-    "feelings_hug",
-    "feelings_jackbox",
-    "feelings_lost",
-    "feelings_rainpicnic",
-    "feelings_yawn",
-    "feelings_balloon"
    ]
   },
   "animalDoctor": {
@@ -4365,22 +3516,6 @@
      "obj_carrot",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_water",
-    "obj_carrot",
-    "doctor_puppy",
-    "doctor_kitten",
-    "doctor_bunny",
-    "doctor_bg",
-    "doctor_heart",
-    "doctor_hug",
-    "doctor_torch",
-    "obj_stethoscope",
-    "obj_thermometer",
-    "obj_bandage",
-    "obj_cotton",
-    "cover_animalDoctor"
    ]
   },
   "pottyAdventure": {
@@ -4431,19 +3566,6 @@
      "obj_stool",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_pottyAdventure",
-    "potty_bg",
-    "potty_little",
-    "potty_big",
-    "potty_wait",
-    "potty_flush",
-    "obj_paper",
-    "obj_soap",
-    "obj_towel",
-    "obj_stool",
-    "potty_sit"
    ]
   },
   "healthyHabits": {
@@ -4514,23 +3636,6 @@
      "obj_water",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_soap",
-    "obj_towel",
-    "obj_water",
-    "cover_healthyHabits",
-    "habits_bg",
-    "habits_teeth",
-    "habits_hands",
-    "habits_plate",
-    "habits_brush",
-    "habits_bubbles",
-    "habits_munch",
-    "obj_toothbrush",
-    "obj_toothpaste",
-    "obj_cup",
-    "obj_carrot"
    ]
   },
   "roadSafetyTown": {
@@ -4621,29 +3726,6 @@
      "road_bright",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_roadSafetyTown",
-    "road_bg",
-    "road_greenlight",
-    "road_zebra",
-    "road_road",
-    "road_helmet",
-    "road_seatbelt",
-    "road_cap",
-    "road_bright",
-    "road_car",
-    "road_chase",
-    "road_crossing",
-    "road_dark",
-    "road_redlight",
-    "road_scooter",
-    "road_ask",
-    "road_ballroad",
-    "road_bike",
-    "road_run",
-    "road_stop",
-    "road_walk"
    ]
   },
   "recyclingCentre": {
@@ -4710,23 +3792,6 @@
      "obj_eggshell",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_recyclingCentre",
-    "recycling_bg",
-    "recycling_paper",
-    "recycling_bottles",
-    "recycling_food",
-    "obj_newspaper",
-    "obj_bottle",
-    "obj_peel",
-    "obj_box",
-    "obj_jar",
-    "obj_core",
-    "obj_envelope",
-    "obj_can",
-    "obj_leaves",
-    "obj_eggshell"
    ]
   },
   "memoryMansion": {
@@ -4761,11 +3826,6 @@
      "obj_alligator",
      "object"
     ]
-   ],
-   "pendingApproval": [
-    "cover_memoryMansion",
-    "memory_bg",
-    "memory_door"
    ]
   },
   "shadowTheatre": {
@@ -4796,10 +3856,6 @@
      "obj_alligator",
      "object"
     ]
-   ],
-   "pendingApproval": [
-    "cover_shadowTheatre",
-    "shadow_bg"
    ]
   },
   "animalOrchestra": {
@@ -4850,19 +3906,6 @@
      "obj_flute",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_animalOrchestra",
-    "orchestra_bg",
-    "orchestra_baton",
-    "obj_drum",
-    "obj_trumpet",
-    "obj_guitar",
-    "obj_violin",
-    "obj_flute",
-    "orchestra_cats",
-    "orchestra_frogs",
-    "orchestra_bears"
    ]
   },
   "musicalRainbow": {
@@ -4877,10 +3920,6 @@
      "rainbow_bg",
      "background"
     ]
-   ],
-   "pendingApproval": [
-    "cover_musicalRainbow",
-    "rainbow_bg"
    ]
   },
   "buildARobot": {
@@ -4943,22 +3982,6 @@
      "obj_wheels",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "robot_bg",
-    "obj_antenna",
-    "obj_wheels",
-    "robot_blueprint",
-    "robot_button",
-    "robot_spanner",
-    "cover_buildARobot",
-    "obj_roboarms",
-    "obj_robobody",
-    "obj_robohead",
-    "obj_robolegs",
-    "robot_helper",
-    "robot_roller",
-    "robot_walker"
    ]
   },
   "whatHappensNext": {
@@ -5053,30 +4076,6 @@
      "next_night",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_whatHappensNext",
-    "next_egg",
-    "next_chick",
-    "next_caterpillar",
-    "next_butterfly",
-    "next_frog",
-    "next_bg",
-    "next_clean",
-    "next_muddy",
-    "next_tadpole",
-    "next_candles",
-    "next_blownout",
-    "next_dough",
-    "next_bread",
-    "next_icecube",
-    "next_water",
-    "next_snowman",
-    "next_melted",
-    "next_raincloud",
-    "next_puddle",
-    "next_sunset",
-    "next_night"
    ]
   },
   "oppositesAdventure": {
@@ -5171,30 +4170,6 @@
      "opposites_asleep",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_oppositesAdventure",
-    "opposites_bg",
-    "opposites_asleep",
-    "opposites_awake",
-    "opposites_big",
-    "opposites_dry",
-    "opposites_slow",
-    "opposites_small",
-    "opposites_wet",
-    "opposites_closed",
-    "opposites_open",
-    "opposites_cold",
-    "opposites_hot",
-    "opposites_day",
-    "opposites_night",
-    "opposites_up",
-    "opposites_down",
-    "opposites_empty",
-    "opposites_full",
-    "opposites_long",
-    "opposites_short",
-    "opposites_fast"
    ]
   },
   "aroundTheWorld": {
@@ -5289,29 +4264,6 @@
      "obj_turtle",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_aroundTheWorld",
-    "world_bg",
-    "world_snow",
-    "world_desert",
-    "world_jungle",
-    "world_ocean",
-    "world_savanna",
-    "world_bamboo",
-    "world_river",
-    "world_outback",
-    "world_arctic",
-    "world_reef",
-    "obj_panda",
-    "obj_camel",
-    "obj_monkey",
-    "obj_penguin",
-    "obj_whale",
-    "obj_giraffe",
-    "obj_kangaroo",
-    "obj_polarbear",
-    "obj_turtle"
    ]
   },
   "littleBakery": {
@@ -5397,28 +4349,6 @@
      "obj_cherry",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_egg",
-    "obj_strawberry",
-    "obj_milk",
-    "obj_honey",
-    "cover_littleBakery",
-    "bakery_bg",
-    "obj_butter",
-    "obj_cherry",
-    "bakery_bowl",
-    "bakery_bowl_batter",
-    "bakery_oven",
-    "bakery_spoon",
-    "bakery_treat_biscuit",
-    "bakery_treat_bread",
-    "bakery_treat_cake",
-    "bakery_treat_cupcake",
-    "obj_flour",
-    "obj_icing",
-    "obj_sugar",
-    "obj_sprinkles"
    ]
   },
   "myLittleDragon": {
@@ -5489,23 +4419,6 @@
      "obj_teddy",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_teddy",
-    "obj_banana",
-    "obj_ball",
-    "obj_carrot",
-    "cover_myLittleDragon",
-    "dragon_bg",
-    "dragon_box",
-    "dragon_moon",
-    "obj_block",
-    "dragon_front",
-    "dragon_laugh",
-    "dragon_surprised",
-    "dragon_sleepy",
-    "dragon_wave",
-    "dragon_shy"
    ]
   },
   "constructionParadise": {
@@ -5580,25 +4493,6 @@
      "obj_rope",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_flag",
-    "obj_block",
-    "cover_constructionParadise",
-    "construction_bg",
-    "obj_brick",
-    "obj_plank",
-    "obj_rope",
-    "obj_window",
-    "obj_roof",
-    "obj_door",
-    "construction_house",
-    "construction_tower",
-    "construction_bridge",
-    "construction_crane",
-    "construction_brush",
-    "construction_digger",
-    "construction_hammer"
    ]
   },
   "themePark": {
@@ -5645,18 +4539,6 @@
      "obj_balloon",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_bunny",
-    "obj_duck",
-    "cover_themePark",
-    "themepark_bg",
-    "themepark_carousel",
-    "themepark_train",
-    "themepark_slide",
-    "themepark_go",
-    "obj_balloon",
-    "obj_teddy"
    ]
   },
   "iceCreamFactory": {
@@ -5727,24 +4609,6 @@
      "obj_wafer",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_strawberry",
-    "obj_banana",
-    "cover_iceCreamFactory",
-    "icecream_bg",
-    "obj_blueberry",
-    "obj_cherry",
-    "obj_sprinkles",
-    "icecream_bell",
-    "icecream_churn",
-    "icecream_cone",
-    "icecream_freezer",
-    "icecream_jug",
-    "icecream_lolly",
-    "icecream_sundae",
-    "obj_vanilla",
-    "obj_wafer"
    ]
   },
   "animalSpa": {
@@ -5803,21 +4667,6 @@
      "obj_sponge",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_sponge",
-    "obj_towel",
-    "obj_soap",
-    "cover_animalSpa",
-    "spa_bg",
-    "spa_shower",
-    "spa_dryer",
-    "spa_comb",
-    "obj_brush",
-    "obj_bow",
-    "spa_puppy",
-    "spa_kitten",
-    "spa_bunny"
    ]
   },
   "bubbleUniverse": {
@@ -5872,20 +4721,6 @@
      "obj_fish",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_soap",
-    "cover_bubbleUniverse",
-    "bubbles_bg",
-    "bubbles_bowl",
-    "bubbles_giant",
-    "bubbles_machine",
-    "bubbles_blow",
-    "bubbles_pop",
-    "obj_water",
-    "obj_wand",
-    "obj_star",
-    "obj_fish"
    ]
   },
   "squishyMonsterLand": {
@@ -5952,23 +4787,6 @@
      "obj_ball",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_ball",
-    "obj_star",
-    "obj_hat",
-    "obj_glasses",
-    "monster_blob",
-    "monster_jelly",
-    "monster_fluff",
-    "cover_squishyMonsterLand",
-    "monster_bg",
-    "monster_hand",
-    "monster_feather",
-    "monster_spring",
-    "monster_hug",
-    "obj_cookie",
-    "obj_pudding"
    ]
   },
   "snowWonderland": {
@@ -6039,24 +4857,6 @@
      "obj_lantern",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_teddy",
-    "obj_bunny",
-    "obj_flag",
-    "obj_carrot",
-    "cover_snowWonderland",
-    "snow_bg",
-    "snow_snowman",
-    "snow_sledge",
-    "snow_igloo",
-    "snow_snowball",
-    "snow_cloud",
-    "snow_push",
-    "snow_block",
-    "obj_hat",
-    "obj_scarf",
-    "obj_lantern"
    ]
   },
   "surpriseEggKingdom": {
@@ -6115,21 +4915,6 @@
      "obj_bow",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_star",
-    "obj_bow",
-    "cover_surpriseEggKingdom",
-    "eggs_bg",
-    "eggs_golden",
-    "eggs_spotted",
-    "eggs_striped",
-    "eggs_knock",
-    "eggs_crack",
-    "obj_blanket",
-    "eggs_toy0",
-    "eggs_toy1",
-    "eggs_toy2"
    ]
   },
   "ultimatePoopMachine": {
@@ -6196,22 +4981,6 @@
      "obj_soap",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_banana",
-    "obj_paper",
-    "obj_soap",
-    "obj_carrot",
-    "obj_corn",
-    "obj_cheese",
-    "cover_ultimatePoopMachine",
-    "machine_classic",
-    "machine_turbo",
-    "machine_rainbow",
-    "machine_crank",
-    "machine_flush",
-    "machine_plop",
-    "poopmachine_bg"
    ]
   },
   "miniatureAirport": {
@@ -6278,22 +5047,6 @@
      "obj_aeroplane",
      "object"
     ]
-   ],
-   "pendingApproval": [
-    "cover_miniatureAirport",
-    "airport_bg",
-    "airport_gate",
-    "airport_runway",
-    "airport_belt",
-    "airport_go",
-    "airport_landing",
-    "airport_wave",
-    "obj_suitcase",
-    "obj_backpack",
-    "obj_ticket",
-    "obj_teddy",
-    "obj_bunny",
-    "obj_duck"
    ]
   },
   "interactiveDollhouse": {
@@ -6376,27 +5129,6 @@
      "obj_duck",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_teddy",
-    "obj_duck",
-    "obj_spoon",
-    "obj_soap",
-    "obj_towel",
-    "obj_blanket",
-    "obj_cup",
-    "cover_interactiveDollhouse",
-    "dollhouse_bg",
-    "dollhouse_bedroom",
-    "dollhouse_kitchen",
-    "dollhouse_bathroom",
-    "dollhouse_lamp",
-    "dollhouse_music",
-    "dollhouse_pot",
-    "dollhouse_bell",
-    "dollhouse_splash",
-    "obj_pillow",
-    "obj_plate"
    ]
   },
   "magicalBeach": {
@@ -6463,23 +5195,6 @@
      "obj_star",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_bucket",
-    "obj_duck",
-    "obj_boat",
-    "obj_star",
-    "cover_magicalBeach",
-    "beach_bg",
-    "beach_castle",
-    "beach_bay",
-    "beach_hole",
-    "beach_digging",
-    "beach_hand",
-    "beach_wave",
-    "obj_spade",
-    "obj_shell",
-    "obj_flag"
    ]
   },
   "puppetTheatre": {
@@ -6546,23 +5261,6 @@
      "obj_bunny",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_bunny",
-    "obj_lion",
-    "obj_mouse",
-    "obj_fox",
-    "obj_owl",
-    "cover_puppetTheatre",
-    "puppet_bg",
-    "puppet_stage",
-    "puppet_woods",
-    "puppet_night",
-    "puppet_curtain",
-    "puppet_dance",
-    "puppet_clap",
-    "puppet_music",
-    "puppet_lamp"
    ]
   },
   "animalFashionStudio": {
@@ -6629,23 +5327,6 @@
      "obj_boots",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_bow",
-    "obj_hat",
-    "obj_scarf",
-    "fashion_cat",
-    "fashion_puppy",
-    "fashion_bunny",
-    "fashion_bg",
-    "fashion_twirl",
-    "fashion_camera",
-    "fashion_mirror",
-    "obj_glasses",
-    "obj_crown",
-    "obj_cape",
-    "obj_boots",
-    "cover_animalFashionStudio"
    ]
   },
   "robotWorkshop": {
@@ -6708,22 +5389,6 @@
      "obj_spring",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_battery",
-    "workshop_bg",
-    "obj_bulb",
-    "obj_oilcan",
-    "obj_spring",
-    "obj_wheel",
-    "workshop_button",
-    "workshop_cloth",
-    "workshop_music",
-    "workshop_screwdriver",
-    "workshop_sleepy",
-    "workshop_squeaky",
-    "cover_robotWorkshop",
-    "workshop_dancer"
    ]
   },
   "pirateIsland": {
@@ -6786,22 +5451,6 @@
      "obj_gem",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_coin",
-    "obj_spade",
-    "pirate_bg",
-    "pirate_ship",
-    "pirate_island",
-    "pirate_chest",
-    "pirate_wind",
-    "pirate_oar",
-    "pirate_digging",
-    "pirate_cheer",
-    "obj_map",
-    "obj_telescope",
-    "obj_gem",
-    "cover_pirateIsland"
    ]
   },
   "kineticSand": {
@@ -6868,23 +5517,6 @@
      "obj_roller",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "cover_kineticSand",
-    "sand_bg",
-    "obj_rake",
-    "obj_heartmould",
-    "obj_roller",
-    "obj_shellmould",
-    "obj_starmould",
-    "sand_block",
-    "sand_heap",
-    "sand_tray",
-    "sand_cutter",
-    "sand_pour",
-    "sand_press",
-    "sand_rolling",
-    "sand_squish"
    ]
   },
   "spaceStation": {
@@ -6951,23 +5583,6 @@
      "obj_flag",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_star",
-    "obj_flag",
-    "obj_boots",
-    "cover_spaceStation",
-    "station_bg",
-    "station_rocket",
-    "station_orbit",
-    "station_moon",
-    "station_countdown",
-    "station_launch",
-    "station_dock",
-    "station_float",
-    "station_hop",
-    "obj_spacehelmet",
-    "obj_battery"
    ]
   },
   "fantasyCastle": {
@@ -7038,24 +5653,6 @@
      "obj_flower",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_flower",
-    "obj_key",
-    "obj_flag",
-    "obj_lantern",
-    "obj_crown",
-    "obj_cape",
-    "cover_fantasyCastle",
-    "castle_bg",
-    "castle_gatehouse",
-    "castle_hall",
-    "castle_garden",
-    "castle_gate",
-    "castle_horn",
-    "castle_dance",
-    "castle_can",
-    "castle_wand"
    ]
   },
   "happyFarm": {
@@ -7130,25 +5727,6 @@
      "obj_carrot",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_bucket",
-    "obj_egg",
-    "obj_carrot",
-    "obj_corn",
-    "farm_cow",
-    "farm_hens",
-    "cover_happyFarm",
-    "farm_bg",
-    "farm_field",
-    "farm_milking",
-    "farm_hand",
-    "farm_nest",
-    "farm_can",
-    "farm_sun",
-    "obj_hay",
-    "obj_basket",
-    "obj_seeds"
    ]
   },
   "musicalWaterPark": {
@@ -7203,20 +5781,6 @@
      "obj_floatring",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_duck",
-    "obj_boat",
-    "cover_musicalWaterPark",
-    "waterpark_bg",
-    "waterpark_fountain",
-    "waterpark_slide",
-    "waterpark_pool",
-    "waterpark_drop",
-    "waterpark_go",
-    "waterpark_jet",
-    "obj_ball",
-    "obj_floatring"
    ]
   },
   "toyWorkshop": {
@@ -7287,24 +5851,6 @@
      "obj_ribbon",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "obj_bow",
-    "obj_block",
-    "obj_wheel",
-    "toyshop_bg",
-    "toyshop_car",
-    "toyshop_boat",
-    "toyshop_brush",
-    "toyshop_fluff",
-    "toyshop_hammer",
-    "toyshop_hug",
-    "toyshop_sandpaper",
-    "obj_buttons",
-    "obj_ribbon",
-    "obj_sail",
-    "cover_toyWorkshop",
-    "toyshop_bear"
    ]
   },
   "paintStudio": {
@@ -7367,22 +5913,6 @@
      "obj_frame",
      "sprite"
     ]
-   ],
-   "pendingApproval": [
-    "paint_bg",
-    "paint_flower",
-    "obj_pinkpaint",
-    "obj_yellowpaint",
-    "obj_bluepaint",
-    "obj_greenpaint",
-    "obj_glitter",
-    "obj_frame",
-    "paint_brush",
-    "paint_pencil",
-    "paint_wand",
-    "cover_paintStudio",
-    "paint_butterfly",
-    "paint_fish"
    ]
   }
  }

@@ -20,7 +20,7 @@ for n, h in SHA.items():
     check(os.path.exists(cut), f'{n}: not bundled'); 
     if not os.path.exists(cut): continue
     for g, v in games.items():
-        if any(a[0] == n for a in v['assets']): check(n in v.get('pendingApproval', []), f'{n}: not pending in {g}')
+        if any(a[0] == n for a in v['assets']): check(n in v.get('pendingApproval', []) or n in __import__('approved').NAMES, f'{n}: neither pending nor owner-approved in {g}')
     im = Image.open(cut); sizes.add(im.size); a = np.asarray(im)[..., 3] > 127
     ys, xs = np.where(a); feet.append(ys.max() / im.size[1])
     f = xs[ys > ys.max() - 30]; check(abs((f.min() + f.max()) / 2 / im.size[0] - 0.5) < 0.06, f'{n}: feet not centred')

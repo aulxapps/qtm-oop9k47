@@ -16,6 +16,7 @@ def run(batch, calm, complete_games=(), min_fill=0.7, min_overlap=0.95):
         if not c: FAILS.append(f'art {batch}: ' + m)
     R = lambda p: os.path.join(G.ROOT, p); sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
     prov = json.load(open(R(f'art/review/{batch}/provenance.json')))['files']
+    BASE = json.load(open(R('art/approved_baseline.json')))
     sup = json.load(open(R('art/review/superseded.json')))['files'] if os.path.exists(R('art/review/superseded.json')) else {}
     prov = {n: p for n, p in prov.items() if n not in sup or sup[n]['now_batch'] == batch}      # a superseded candidate is checked in its new batch only (old record kept for rollback)
     manifest = json.load(open(R('art/manifest.json')))['games']; cat = G.read('PoopMachine/Wonderverse/GameCatalog.swift')
@@ -25,8 +26,11 @@ def run(batch, calm, complete_games=(), min_fill=0.7, min_overlap=0.95):
         check(os.path.exists(path) and os.path.exists(src), f'{name}: file missing')
         if not (os.path.exists(path) and os.path.exists(src)): continue
         check(sha(src) == p['source_sha256'] and sha(path) == p['bundled_sha256'], f'{name}: file differs from its recorded hash (re-run the script and the pipeline, or update provenance)')
-        check(name in manifest[game].get('pendingApproval', []), f'{name}: must be listed as awaiting approval'); check(name in [a[0] for a in manifest[game]['assets']], f'{name}: not in the game\'s manifest')
-        check(re.search(rf'id: "{game}".*inDevelopment: true', cat) is not None, f'{game}: must stay developer-only while its art is a candidate')
+        approved = p['bundled'] in BASE                    # owner-approved (art/approved_baseline.json, hash-locked)
+        if approved: check(BASE[p['bundled']] == sha(path), f'{name}: approved file changed')
+        else: check(name in manifest[game].get('pendingApproval', []), f'{name}: must be listed as awaiting approval')
+        check(name in [a[0] for a in manifest[game]['assets']], f'{name}: not in the game\'s manifest')
+        if not approved: check(re.search(rf'id: "{game}".*inDevelopment: true', cat) is not None, f'{game}: must stay developer-only while its art is a candidate')
         im = Image.open(path); a = np.asarray(im.convert('RGB')).astype(np.float32); total += os.path.getsize(path)
         kind = 'cover' if name.startswith('cover_') else 'bg' if name.endswith('_bg') else 'sprite'
         if kind != 'sprite':
