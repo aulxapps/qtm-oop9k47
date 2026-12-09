@@ -90,6 +90,28 @@ enum EmojiArt {
         "\u{1F433}": "obj_whale",   // 🐳
         "\u{26F5}": "obj_yacht",   // ⛵
         "\u{1F993}": "obj_zebra",   // 🦓
+        // generated OOPSY art (art/review/generated), wired after owner approval
+        "\u{1F620}": "feelings_grumpy",   // 😠
+        "\u{1F487}": "obj_haircut",   // 💇
+        "\u{1F442}": "obj_ear",   // 👂
+        "\u{1F47D}": "obj_alien",   // 👽
+        "\u{1F3E1}": "obj_cottage",   // 🏡
+        "\u{1F30E}": "obj_earth",   // 🌎
+        "\u{261D}\u{FE0F}": "obj_finger_one",   // ☝️
+        "\u{270C}\u{FE0F}": "obj_finger_two",   // ✌️
+        "\u{1F6F8}": "obj_flying_saucer",   // 🛸
+        "\u{1F354}": "obj_hamburger",   // 🍔
+        "\u{1F9F9}": "obj_mop",   // 🧹
+        "\u{1F3B5}": "obj_musical_note",   // 🎵
+        "\u{1F3B6}": "obj_musical_notes",   // 🎶
+        "\u{1F446}": "obj_pointing_hand",   // 👆
+        "\u{1F478}": "obj_queen",   // 👸
+        "\u{1F331}": "obj_seedling",   // 🌱
+        "\u{1F6BF}": "obj_shower",   // 🚿
+        "\u{1F4A4}": "obj_sleeping_symbol",   // 💤
+        "\u{1F337}": "obj_tulip",   // 🌷
+        "\u{1F33E}": "obj_wheat",   // 🌾
+        "\u{1FA80}": "obj_yo_yo",   // 🪀
     ]
 
     /// Approved file name for an emoji (variation selector ignored), or nil.
