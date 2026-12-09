@@ -188,6 +188,7 @@ enum FXTexture {
 
     /// Renders one of the 44 CartoonKit characters into a texture (used until supplied artwork replaces it).
     static func cartoon(_ key: String, size: CGFloat = 220) -> SKTexture {
+        if let n = EmojiArt.name(for: key), let t = ArtLoader.texture(n) { return t }      // owner-approved picture
         if let t = cache["cartoon-\(key)-\(size)"] { return t }
         let img: UIImage = MainActor.assumeIsolated { renderCartoon(key, size: size) }
         let t = SKTexture(image: img)

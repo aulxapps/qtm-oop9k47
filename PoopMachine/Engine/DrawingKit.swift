@@ -166,6 +166,7 @@ extension GraphicsContext {
         c.translateBy(x: p.x, y: p.y)
         if rotation != 0 { c.rotate(by: .radians(rotation)) }
         if scaleX != 1 || scaleY != 1 { c.scaleBy(x: scaleX, y: scaleY) }
+        if EmojiArt.draw(s, in: c, size: size) { return }          // owner-approved picture for this emoji
         if Cartoon.draw(s, in: c, size: size) { return }
         c.draw(Text(s).font(.system(size: size)), at: .zero, anchor: .center)
     }

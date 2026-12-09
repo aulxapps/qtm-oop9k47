@@ -42,6 +42,9 @@ for base, _, fs in os.walk(R('PoopMachine')):
     for f in sorted(fs):
         if f.lower().endswith(('.png', '.jpg', '.jpeg')): bundle.setdefault(os.path.splitext(f)[0], os.path.relpath(os.path.join(base, f), ROOT))
 approved_names = {os.path.splitext(os.path.basename(p))[0] for p in approved}
+_ea = open(R('PoopMachine/Engine/EmojiArt.swift'), encoding='utf-8').read() if os.path.exists(R('PoopMachine/Engine/EmojiArt.swift')) else ''
+WIRED = {''.join(chr(int(h, 16)) for h in re.findall(r'\\u\{([0-9A-F]+)\}', k)): v
+         for k, v in re.findall(r'^\s*"((?:\\u\{[0-9A-F]+\})+)": "(\w+)",', _ea, re.M)}      # emoji drawn with approved art
 
 games = []
 for ln in cat.splitlines():
@@ -117,7 +120,7 @@ for g in games:
                 if EMOJI.search(e): em |= set(EMOJI.findall(e))
         for w, e in re.findall(r'T\("(\w[\w ]*)", "([^"]+)"', code):              # word data with its own obj_ art
             if EMOJI.search(e) and 'obj_' + w.lower().replace(' ', '_') not in bundle: em |= set(EMOJI.findall(e))
-    em = sorted(em)
+    em = sorted(e for e in em if e.replace('\uFE0F', '') not in WIRED)       # wired emoji now draw approved art
     for e in em:
         a = assets.setdefault(e, dict(emoji=e, games=set()))
         a['games'].add(gid)
@@ -147,6 +150,10 @@ STYLE_REF = 'approved homepage + PoopMachine/Art/Objects/obj_apple.png and obj_a
 arows = []
 for e, a in sorted(assets.items(), key=lambda kv: (-len(kv[1]['games']), kv[0])):
     fname, word = WORDS.get(e) or WORDS.get(e.replace('\uFE0F', '')) or ('obj_' + emoji_subject(e), emoji_subject(e).replace('_', ' '))
+    POSTED = {'🌷': 'obj_tulip', '🌼': 'obj_daisy', '🌾': 'obj_wheat', '💨': 'obj_puff', '🌎': 'obj_earth', '👽': 'obj_alien', '🏡': 'obj_cottage',
+              '💤': 'obj_sleeping_symbol', '👆': 'obj_pointing_hand', '☝': 'obj_finger_one', '✌': 'obj_finger_two', '💛': 'obj_heart',
+              '🎶': 'obj_musical_notes'}                     # names of the requests posted to the creative director, 10 Dec 2026
+    fname = POSTED.get(e.replace('\uFE0F', ''), fname)
     subj = emoji_subject(e); a['subject'] = word
     SYN = {'cat': 'obj_cat', 'dog': 'obj_dog', 'red_apple': 'obj_apple', 'crescent_moon': 'obj_moon', 'spouting_whale': 'obj_whale',
            'steam_locomotive': 'obj_locomotive', 'wrapped_present': 'obj_present', 'deciduous_tree': 'obj_tree', 'soccer_ball': 'obj_ball',

@@ -1,0 +1,68 @@
+"""Emoji drawn by games use owner-approved OOPSY art (PoopMachine/Engine/EmojiArt.swift); exports FAILS for check_logic.py.
+
+Checks: every mapped file is bundled and listed (hash-locked) in art/approved_baseline.json; the two hooks are wired
+(GraphicsContext.emoji before CartoonKit, FXTexture.cartoon before its drawn fallback); 💩 and 💨 are never mapped and the
+welcome screen / Home / library covers draw no mapped emoji through a hooked path (approved homepage unchanged); every
+REUSE row of art/handoff/priority_asset_manifest.csv is wired. Tampers that must fail: 💩 mapped, an unapproved file
+mapped, a hook removed, a covers path routed through the hook."""
+import csv
+import hashlib
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = lambda p: os.path.join(ROOT, p)
+FAILS = []
+
+
+def table(src):
+    return {''.join(chr(int(h, 16)) for h in re.findall(r'\\u\{([0-9A-F]+)\}', k)): v for k, v in re.findall(r'^\s*"((?:\\u\{[0-9A-F]+\})+)": "(\w+)",', src, re.M)}
+
+
+def suite(art, draw, kit, library, welcome):
+    bad = []
+    def need(c, m):
+        if not c: bad.append(m)
+    t = table(art)
+    base = json.load(open(R('art/approved_baseline.json')))
+    by_name = {os.path.splitext(os.path.basename(p))[0]: p for p in base}
+    need(len(t) >= 80, f'only {len(t)} emoji mapped')
+    for e, n in t.items():
+        p = by_name.get(n)
+        need(p is not None, f'{e} -> {n}: not an owner-approved file')
+        if p: need(os.path.exists(R(p)) and hashlib.sha256(open(R(p), 'rb').read()).hexdigest() == base[p], f'{e} -> {n}: bundled file differs from its approved hash')
+    for e in ('💩', '💨'): need(e not in t, f'{e} must never be mapped (approved welcome screen / Home)')
+    need('        if EmojiArt.draw(s, in: c, size: size) { return }' in draw and draw.index('EmojiArt.draw(s') < draw.index('if Cartoon.draw(s, in: c, size: size) { return }'),
+         'GraphicsContext.emoji does not use the approved art first')
+    need('if let n = EmojiArt.name(for: key), let t = ArtLoader.texture(n) { return t }' in kit, 'FXTexture.cartoon does not use the approved art')
+    need('if !Cartoon.draw(e.hero, in: c, size: sz.width * 0.9) {' in library and 'EmojiArt' not in library and '.emoji(' not in library, 'library covers would change')
+    used = set(re.findall(r'\.emoji\("([^"]+)"\)', welcome))
+    need(not ({e.replace('\ufe0f', '') for e in used} & set(t)), f'welcome screen draws mapped emoji {used & set(t)}')
+    rows = [r for r in csv.DictReader(open(R('art/handoff/priority_asset_manifest.csv'))) if r['action'].startswith('REUSE approved ') or r['action'].startswith('WIRED')]
+    unwired = [r['replaces_emoji'] for r in rows if r['replaces_emoji'].replace('\ufe0f', '') not in t and r['replaces_emoji'] not in ('💩',)]
+    need(not unwired, f'reusable emoji not wired: {unwired}')
+    return bad, t
+
+
+SRC = [open(R(p), encoding='utf-8').read() for p in ('PoopMachine/Engine/EmojiArt.swift', 'PoopMachine/Engine/DrawingKit.swift',
+                                                    'PoopMachine/Wonderverse/Kit/WonderKit.swift', 'PoopMachine/Wonderverse/Library/LibraryView.swift',
+                                                    'PoopMachine/Feed/WelcomeView.swift')]
+bad, T = suite(*SRC)
+FAILS += ['emoji art: ' + b for b in bad]
+art, draw, kit, lib, wel = SRC
+TAMP = {
+    'poo mapped': (art.replace('    ]\n\n    /// Approved file name', '        "\\u{1F4A9}": "obj_apple",\n    ]\n\n    /// Approved file name'), draw, kit, lib, wel),
+    'unapproved file': (art.replace('"obj_apple",', '"oopsy_home_plate",', 1), draw, kit, lib, wel),
+    'context hook removed': (art, draw.replace('        if EmojiArt.draw(s, in: c, size: size) { return }', ''), kit, lib, wel),
+    'texture hook removed': (art, draw, kit.replace('if let n = EmojiArt.name(for: key), let t = ArtLoader.texture(n) { return t }', ''), lib, wel),
+    'covers routed through the hook': (art, draw, kit, lib.replace('if !Cartoon.draw(e.hero', 'if !EmojiArt.draw(e.hero, in: c, size: sz.width * 0.9), !Cartoon.draw(e.hero'), wel),
+}
+caught = {k: bool(suite(*v)[0]) for k, v in TAMP.items()}
+for k, v in caught.items():
+    if not v: FAILS.append(f'emoji art: tamper not caught: {k}')
+print(f'Emoji art: {len(T)} emoji drawn with owner-approved OOPSY files (hash-checked) through GraphicsContext.emoji and FXTexture.cartoon; '
+      f'💩/💨, welcome screen, Home and library covers unchanged; tampers caught {sum(caught.values())}/{len(caught)}; {len(FAILS)} fails')
+if __name__ == '__main__':
+    for f in FAILS: print('FAIL', f)
+    raise SystemExit(1 if FAILS else 0)
