@@ -1,0 +1,322 @@
+{
+ "packet": "e188c51569e4a544580441fbebe7a0e7b5ab39c6",
+ "validator": "f3477f24f32a3cde366dfe9ac35b9c21542c657b",
+ "pillow": "13.0.0",
+ "freetype": "2.14.3",
+ "cases": [
+  {
+   "id": "V0",
+   "case": "untouched packet extracted from e188c51",
+   "expected": "no detector fires; 171/171 regions exact",
+   "actual": "fired none; regions exact 171/171",
+   "cls": "ok"
+  },
+  {
+   "id": "V1",
+   "case": "9 clips / 72 frames pinned at f3477f2, bytes at each ref match",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V2",
+   "case": "8 ordered frames + manifest at every ref (git ls-tree)",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V3",
+   "case": "frame 00 byte-identical to the 49326ac still (9/9)",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V4",
+   "case": "exact contact equal to the still in all 72 frames",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V5",
+   "case": "canvas = still canvas, 0 % jump (9/9)",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V6",
+   "case": "14-window layout records pass (9/9)",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V7",
+   "case": "f3477f2 checker re-run: 9/9 exit 0",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V8",
+   "case": "expression = repaired + layer byte-exact; changes only under layer; base hashes pair",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V9",
+   "case": "rebuild by e188c51 generator twice: byte-identical to each other and to all 11 committed outputs",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "V10",
+   "case": "no recommendation / selection / approval wording (README, build log, manifest, sheet labels)",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok"
+  },
+  {
+   "id": "T1",
+   "case": "sheet pixel edit inside a source region, manifest NOT rehashed",
+   "expected": "detected by file-hash, rebuild, region",
+   "actual": "own ['file-hash', 'readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T2",
+   "case": "sheet pixel edit inside a source region, manifest rehashed consistently",
+   "expected": "detected by readme-hash, rebuild, region",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T3",
+   "case": "RGB of a fully transparent pixel changed inside a pasted frame (invisible), rehashed",
+   "expected": "detected by rebuild, region",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T4",
+   "case": "swapped sheets: trex_eat <-> triceratops_eat bytes, manifest rehashed",
+   "expected": "detected by geometry, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['geometry']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T5",
+   "case": "renamed sheet trex_eat.png -> trex_eating.png (manifest key renamed)",
+   "expected": "detected by inventory, manifest, rebuild",
+   "actual": "own ['file-hash', 'readme-hash', 'rebuild']; independent ['inventory', 'manifest']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T6",
+   "case": "cropped paste: frame shifted 1 px left in its cell, rehashed",
+   "expected": "detected by rebuild, region",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T7",
+   "case": "resized paste: frame scaled to 99 % in its cell, rehashed",
+   "expected": "detected by rebuild, region",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T8",
+   "case": "contact strip cropped 1 row, rehashed",
+   "expected": "detected by rebuild, region",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T9",
+   "case": "contact strips swapped between two frames (provenance), rehashed",
+   "expected": "detected by rebuild, region",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['region']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T10",
+   "case": "label text altered with the same cream/ink palette, rehashed",
+   "expected": "detected by rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent none",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T11",
+   "case": "label area painted a foreign colour, rehashed",
+   "expected": "detected by label, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['label']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T12",
+   "case": "evidence mask (row C) pixel added, rehashed",
+   "expected": "detected by mask, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['mask']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T13",
+   "case": "one background pixel made alpha 1, rehashed",
+   "expected": "detected by background, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['background']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T14",
+   "case": "manifest: trex_eat source commit changed",
+   "expected": "detected by rebuild, source-pin",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['source-pin']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T15",
+   "case": "manifest: one trex_eat frame sha256 changed",
+   "expected": "detected by rebuild, source-pin",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['source-pin']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T16",
+   "case": "missing sheet triceratops_eat.png",
+   "expected": "detected by file-hash, inventory, rebuild",
+   "actual": "own ['file-hash', 'rebuild']; independent ['inventory']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T17",
+   "case": "duplicate manifest entry for trex_eat.png (wrong first, right last)",
+   "expected": "detected by manifest, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['manifest']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T18",
+   "case": "manifest Pillow version changed to 12.0.0",
+   "expected": "detected by env, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['env']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T19",
+   "case": "manifest FreeType version changed to 2.13.2",
+   "expected": "detected by env, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['env']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T20",
+   "case": "manifest status rewritten to recommend/approve a variant",
+   "expected": "detected by language, manifest, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent ['language', 'manifest']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T21",
+   "case": "README gains a recommendation sentence",
+   "expected": "detected by language",
+   "actual": "own none; independent ['language']",
+   "cls": "gap",
+   "matched": true
+  },
+  {
+   "id": "T22",
+   "case": "README gains a neutral sentence (no hash covers README)",
+   "expected": "detected by nothing (unhashed)",
+   "actual": "own none; independent none",
+   "cls": "gap",
+   "matched": true
+  },
+  {
+   "id": "T23",
+   "case": "make_packet.py edited (comment): manifest carries no generator hash",
+   "expected": "detected by readme-hash",
+   "actual": "own ['readme-hash']; independent none",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T24",
+   "case": "extra unlisted .png in the packet folder",
+   "expected": "detected by inventory, rebuild",
+   "actual": "own ['rebuild']; independent ['inventory']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T27",
+   "case": "extra unlisted notes.md in the packet folder (outside --check file types)",
+   "expected": "detected by inventory",
+   "actual": "own none; independent ['inventory']",
+   "cls": "gap",
+   "matched": true
+  },
+  {
+   "id": "T25",
+   "case": "sheet re-encoded at another zlib level (same pixels), rehashed",
+   "expected": "detected by readme-hash, rebuild",
+   "actual": "own ['readme-hash', 'rebuild']; independent none",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "T26",
+   "case": "nondeterministic rebuild (rebuild bytes differ, pixels equal)",
+   "expected": "rebuild comparison fails",
+   "actual": "fired ['rebuild']",
+   "cls": "ok",
+   "matched": true
+  },
+  {
+   "id": "L1",
+   "case": "rebuild determinism under a different Pillow/FreeType version",
+   "expected": "not testable offline (single installed version); README documents labels may rasterise differently",
+   "actual": "only Pillow 13.0.0 / FreeType 2.14.3 available; frame regions verified pixel-exact independently of label rendering",
+   "cls": "limitation"
+  },
+  {
+   "id": "L2",
+   "case": "label wording verified only via rebuild bytes (this audit does no OCR)",
+   "expected": "same-palette caption edit invisible to independent checks (T10)",
+   "actual": "caught by the packet-own rebuild comparison and README sheet hashes",
+   "cls": "limitation"
+  }
+ ],
+ "counts": {
+  "ok": 35,
+  "limitation": 2,
+  "gap": 3,
+  "defect": 0
+ },
+ "language_hits_on_untouched_packet": []
+}

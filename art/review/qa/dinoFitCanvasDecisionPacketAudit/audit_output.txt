@@ -1,0 +1,45 @@
+independent facts: pins sha ok True, checker sha ok True, checker exits [0], clip facts all true True, pairs base/composite/under-layer all true True
+documented layout: 171 paste regions, 147 source regions + 24 evidence masks
+rebuild by e188c51 make_packet.py twice: exits 0,0; files 11; rebuild 1 == rebuild 2 byte-identical: True
+V0   ok         untouched packet: fired none; regions exact 171/171; rebuild == committed: True
+V1   ok         9 clips / 72 frames pinned at f3477f2, bytes at each ref match: True
+V2   ok         8 ordered frames + manifest at every ref (git ls-tree): True
+V3   ok         frame 00 byte-identical to the 49326ac still (9/9): True
+V4   ok         exact contact equal to the still in all 72 frames: True
+V5   ok         canvas = still canvas, 0 % jump (9/9): True
+V6   ok         14-window layout records pass (9/9): True
+V7   ok         f3477f2 checker re-run: 9/9 exit 0: True
+V8   ok         expression = repaired + layer byte-exact; changes only under layer; base hashes pair: True
+V9   ok         rebuild by e188c51 generator twice: byte-identical to each other and to all 11 committed outputs: True
+V10  ok         no recommendation / selection / approval wording (README, build log, manifest, sheet labels): True
+-- tamper cases (disposable copies; "own" = manifest hashes / --check rebuild / README hashes):
+T1   ok         sheet pixel edit inside a source region, manifest NOT rehashed: own ['file-hash', 'readme-hash', 'rebuild'] | independent ['region']
+T2   ok         sheet pixel edit inside a source region, manifest rehashed consistently: own ['readme-hash', 'rebuild'] | independent ['region']
+T3   ok         RGB of a fully transparent pixel changed inside a pasted frame (invisible), rehashed: own ['readme-hash', 'rebuild'] | independent ['region']
+T4   ok         swapped sheets: trex_eat <-> triceratops_eat bytes, manifest rehashed: own ['readme-hash', 'rebuild'] | independent ['geometry']
+T5   ok         renamed sheet trex_eat.png -> trex_eating.png (manifest key renamed): own ['file-hash', 'readme-hash', 'rebuild'] | independent ['inventory', 'manifest']
+T6   ok         cropped paste: frame shifted 1 px left in its cell, rehashed: own ['readme-hash', 'rebuild'] | independent ['region']
+T7   ok         resized paste: frame scaled to 99 % in its cell, rehashed: own ['readme-hash', 'rebuild'] | independent ['region']
+T8   ok         contact strip cropped 1 row, rehashed: own ['readme-hash', 'rebuild'] | independent ['region']
+T9   ok         contact strips swapped between two frames (provenance), rehashed: own ['readme-hash', 'rebuild'] | independent ['region']
+T10  ok         label text altered with the same cream/ink palette, rehashed: own ['readme-hash', 'rebuild'] | independent none
+T11  ok         label area painted a foreign colour, rehashed: own ['readme-hash', 'rebuild'] | independent ['label']
+T12  ok         evidence mask (row C) pixel added, rehashed: own ['readme-hash', 'rebuild'] | independent ['mask']
+T13  ok         one background pixel made alpha 1, rehashed: own ['readme-hash', 'rebuild'] | independent ['background']
+T14  ok         manifest: trex_eat source commit changed: own ['readme-hash', 'rebuild'] | independent ['source-pin']
+T15  ok         manifest: one trex_eat frame sha256 changed: own ['readme-hash', 'rebuild'] | independent ['source-pin']
+T16  ok         missing sheet triceratops_eat.png: own ['file-hash', 'rebuild'] | independent ['inventory']
+T17  ok         duplicate manifest entry for trex_eat.png (wrong first, right last): own ['readme-hash', 'rebuild'] | independent ['manifest']
+T18  ok         manifest Pillow version changed to 12.0.0: own ['readme-hash', 'rebuild'] | independent ['env']
+T19  ok         manifest FreeType version changed to 2.13.2: own ['readme-hash', 'rebuild'] | independent ['env']
+T20  ok         manifest status rewritten to recommend/approve a variant: own ['readme-hash', 'rebuild'] | independent ['language', 'manifest']
+T21  gap        README gains a recommendation sentence: own none | independent ['language']
+T22  gap        README gains a neutral sentence (no hash covers README): own none | independent none
+T23  ok         make_packet.py edited (comment): manifest carries no generator hash: own ['readme-hash'] | independent none
+T24  ok         extra unlisted .png in the packet folder: own ['rebuild'] | independent ['inventory']
+T27  gap        extra unlisted notes.md in the packet folder (outside --check file types): own none | independent ['inventory']
+T25  ok         sheet re-encoded at another zlib level (same pixels), rehashed: own ['readme-hash', 'rebuild'] | independent none
+T26  ok         nondeterministic rebuild simulated: fired ['rebuild']
+L1   limitation rebuild determinism checked only under the installed Pillow/FreeType (documented by the packet)
+L2   limitation label wording verified by rebuild bytes only (no OCR in this audit; see T10)
+SUMMARY: 40 cases: ok 35, limitations 2, unclaimed gaps 3, defects 0
