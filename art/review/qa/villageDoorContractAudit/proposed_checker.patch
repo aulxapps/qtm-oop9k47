@@ -1,0 +1,35 @@
+--- a/scripts/check_flagship_candidates.py
++++ b/scripts/check_flagship_candidates.py
+@@ -62,11 +62,17 @@
+             stem, ext = os.path.splitext(os.path.basename(p))
+             m = re.match(r'(.*?)(\d+)\.\.(\d+)$', stem)
+             ml = re.match(r'(.*?)([a-z])\.\.([a-z])$', stem)          # 'abc_block_a..z' = 26 files
+-            names = ([f'{m.group(1)}{k}' for k in range(int(m.group(2)), int(m.group(3)) + 1)] if m else
++            pad = len(m.group(2)) if m and len(m.group(2)) > 1 and m.group(2).startswith('0') else 0   # '00..05' keeps its padding (loader: <clip>_%02d)
++            names = ([f'{m.group(1)}{k:0{pad}d}' for k in range(int(m.group(2)), int(m.group(3)) + 1)] if m else
+                      [ml.group(1) + chr(c) for c in range(ord(ml.group(2)), ord(ml.group(3)) + 1)] if ml else [stem])
++            as_clip = bool(pad) and re.match(r'\s*\d+\s*f\b', r['animation clip (frames)'] or '')   # padded range + 'N f' = one whole clip
++            same_as = re.search(r'silhouette as (\w+\.png)', r['format'])
+             for n in names:
+                 e = dict(name=n, ext=ext.lower(), path=os.path.join(os.path.dirname(p), n + ext), size=(w, h),
+                          kind='scene' if ext.lower() in ('.jpg', '.jpeg') else 'sprite', anchor=anchor, clip=None)
++                if as_clip:
++                    e.update(kind='frame', anchor=None, clip=m.group(1).rstrip('_'), frame=int(n[len(m.group(1)):]), last=int(m.group(3)),
++                             same_as=same_as.group(1) if same_as else None)
+                 out.append(e); bases.append(e)
+         clip = re.match(r'"?(\w+?)_(\d+)\.\.(\d+)', r['animation clip (frames)'] or '')
+         if clip:
+@@ -119,7 +125,12 @@
+     if not box:
+         return ['is fully transparent (empty)']
+     l, t, r, b = box                                  # r, b exclusive
+-    if l < MARGIN or t < MARGIN or r > W - MARGIN or b > H - MARGIN:
++    ref = os.path.join(ROOT, os.path.dirname(e['path']), e['same_as']) if e.get('same_as') else None
++    if ref and os.path.exists(ref):                   # spec: same canvas, anchor and silhouette as a bundled still (its own edge)
++        sb = Image.open(ref).getchannel('A').point(lambda v: 255 if v > ALPHA_CLEAR else 0).getbbox()
++        if box != sb: errs.append(f'content box {l},{t}–{r},{b} differs from {e["same_as"]} {sb[0]},{sb[1]}–{sb[2]},{sb[3]} (size jump)')
++        if e.get('frame') == 0 and open(p, 'rb').read() != open(ref, 'rb').read(): errs.append(f'frame 00 is not byte-identical to {e["same_as"]}')
++    elif l < MARGIN or t < MARGIN or r > W - MARGIN or b > H - MARGIN:
+         errs.append(f'picture enters the {MARGIN} px clear margin (content box {l},{t}–{r},{b})')
+     anc = e['anchor']
+     if anc == 'bottom-centre':

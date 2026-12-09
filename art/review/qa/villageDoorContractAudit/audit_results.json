@@ -1,0 +1,1348 @@
+{
+ "pins": {
+  "sources": {
+   "scripts/check_flagship_candidates.py": {
+    "sha256": "f85f4fc9005ae027c788362a08c4400dcb52775cefbb116d4d13d774fd7de724",
+    "pinned_ok": true
+   },
+   "art/handoff/flagship_assets.csv": {
+    "sha256": "7b59601078833205b6b3ba5661e3870d7acb9395ab12a33ad1943cff15b85d42",
+    "pinned_ok": true
+   },
+   "scripts/test_flagship_candidates.py": {
+    "sha256": "8a8f51cef27120c51bc09cbbaea2f1f9ac997166b6aa38cb037ac52328be37cd",
+    "pinned_ok": true
+   },
+   "PoopMachine/Art/Sprites/village_door.png": {
+    "sha256": "9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a",
+    "pinned_ok": true
+   },
+   "PoopMachine/Wonderverse/Kit/WonderKit.swift": {
+    "sha256": "2a431cafa861598203061d4f45547236528ec6a9d837f20dde08cf823a2ea07a",
+    "pinned_ok": true
+   },
+   "art/approved_baseline.json": {
+    "sha256": "aa426a3e3a9303092d5b4c7406569efd69a2702ffc5a007596bb65b7d3cfc677",
+    "pinned_ok": true
+   },
+   "art/handoff/next_3d_batch.csv": {
+    "sha256": "b283c28d2c8c16e555953643d20911c80850c5b0d18a1952076669696d8197f1",
+    "pinned_ok": true
+   }
+  },
+  "clip_ref": "7eee1a8357837c5caafa59bbc0dfc08583909d16",
+  "clip_frames_ok": true,
+  "sheet_row": "alphabetVillage,art,PoopMachine/Art/Sprites/village_door_open_00..05.png,718x855 (same as village_door),\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, same canvas/anchor as village_door.png\",6 f,doors swing open",
+  "next_3d_batch_names": [
+   "village_door_open_00.png",
+   "village_door_open_01.png",
+   "village_door_open_02.png",
+   "village_door_open_03.png",
+   "village_door_open_04.png",
+   "village_door_open_05.png"
+  ],
+  "loader_uses_%02d": true
+ },
+ "patches": {
+  "checker_patch_sha256": "5466654ba9ee3f0e1d0a91c752519fe6081bf43fdca0bdea939a4ce2cbaadb53",
+  "sheet_patch_sha256": "8c3b3467f35582e53dc6a438ffa328c94bb9e00849dd2c941a43e8a4f72a7560",
+  "sheet_rows_changed": [
+   15
+  ],
+  "applied_to_repo": false,
+  "apply_cleanly_dry_run": true
+ },
+ "existing_checker_tests": {
+  "C0": "Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails",
+  "C1": "Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails",
+  "C2": "Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails"
+ },
+ "fixtures": [
+  {
+   "id": "X0",
+   "case": "exact 7eee1a8 clip, _00.._05",
+   "expected_contract_A": "conforms",
+   "contract_A": [
+    "conforms"
+   ],
+   "contract_B": [
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "PASS",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X1",
+   "case": "same frames renamed unpadded _0.._5",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "name not <clip>_%02d in 00..05: village_door_open_0.png, village_door_open_1.png, village_door_open_2.png, village_door_open_3.png, village_door_open_4.png, village_door_open_5.png",
+    "missing village_door_open_00.png, village_door_open_01.png, village_door_open_02.png, village_door_open_03.png, village_door_open_04.png, village_door_open_05.png"
+   ],
+   "contract_B": [
+    "name not <clip>_%02d in 00..05: village_door_open_0.png, village_door_open_1.png, village_door_open_2.png, village_door_open_3.png, village_door_open_4.png, village_door_open_5.png",
+    "missing village_door_open_00.png, village_door_open_01.png, village_door_open_02.png, village_door_open_03.png, village_door_open_04.png, village_door_open_05.png"
+   ],
+   "loader_frames": 0,
+   "loader_expected": 0,
+   "C0": "FAIL",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_0.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_1.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_2.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_3.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_4.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_5.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_0.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_1.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_2.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_3.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_4.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_5.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "missing": [
+      "village_door_open_00..05 (6 frames)"
+     ],
+     "notes": [
+      "village_door_open_0.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_1.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_2.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_3.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_4.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_5.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_0.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_1.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_2.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_3.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_4.png: beyond the 6-frame clip village_door_open_00..05",
+      "village_door_open_5.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "missing": [
+      "village_door_open_00..05 (6 frames)"
+     ],
+     "notes": [
+      "village_door_open_0.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_1.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_2.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_3.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_4.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_5.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X2",
+   "case": "mixed padding: _02 spelled _2",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "name not <clip>_%02d in 00..05: village_door_open_2.png",
+    "missing village_door_open_02.png"
+   ],
+   "contract_B": [
+    "name not <clip>_%02d in 00..05: village_door_open_2.png",
+    "missing village_door_open_02.png",
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 2,
+   "loader_expected": 2,
+   "C0": "FAIL",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_2.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ],
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "clip village_door_open: 5/6 frames supplied, missing village_door_open_02 (a clip is delivered whole)",
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_2.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "notes": [
+      "village_door_open_2.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "clip village_door_open: 5/6 frames supplied, missing village_door_open_02 (a clip is delivered whole)",
+      "village_door_open_2.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "notes": [
+      "village_door_open_2.png: not in flagship_assets.csv for alphabetVillage"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X3",
+   "case": "missing _03",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "missing village_door_open_03.png"
+   ],
+   "contract_B": [
+    "missing village_door_open_03.png",
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 3,
+   "loader_expected": 3,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "clip village_door_open: 5/6 frames supplied, missing village_door_open_03 (a clip is delivered whole)",
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "clip village_door_open: 5/6 frames supplied, missing village_door_open_03 (a clip is delivered whole)"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X4",
+   "case": "duplicate: _02 and _2 both present",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "duplicate frame index (padded and unpadded spellings)",
+    "name not <clip>_%02d in 00..05: village_door_open_2.png"
+   ],
+   "contract_B": [
+    "duplicate frame index (padded and unpadded spellings)",
+    "name not <clip>_%02d in 00..05: village_door_open_2.png",
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "FAIL",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_2.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ],
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "identical bytes: village_door_open_02.png, village_door_open_2.png (fine for a held frame; check it is intended)",
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_2.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "notes": [
+      "identical bytes: village_door_open_02.png, village_door_open_2.png (fine for a held frame; check it is intended)",
+      "village_door_open_2.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_2.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "notes": [
+      "identical bytes: village_door_open_02.png, village_door_open_2.png (fine for a held frame; check it is intended)",
+      "village_door_open_2.png: not in flagship_assets.csv for alphabetVillage"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X5",
+   "case": "extra frame _06",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "name not <clip>_%02d in 00..05: village_door_open_06.png"
+   ],
+   "contract_B": [
+    "name not <clip>_%02d in 00..05: village_door_open_06.png",
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 7,
+   "loader_expected": 7,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "identical bytes: village_door_open_05.png, village_door_open_06.png (fine for a held frame; check it is intended)",
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_06.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_06.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "notes": [
+      "identical bytes: village_door_open_05.png, village_door_open_06.png (fine for a held frame; check it is intended)",
+      "village_door_open_06.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_06.png: beyond the 6-frame clip village_door_open_00..05"
+     ],
+     "notes": [
+      "identical bytes: village_door_open_05.png, village_door_open_06.png (fine for a held frame; check it is intended)",
+      "village_door_open_06.png: not in flagship_assets.csv for alphabetVillage"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X6",
+   "case": "frame 00 re-encoded (same pixels, different bytes)",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "village_door_open_00.png: not byte-identical to village_door.png"
+   ],
+   "contract_B": [
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: frame 00 is not byte-identical to village_door.png"
+     ],
+     "ok": [
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X7",
+   "case": "frame 00 one pixel changed",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "village_door_open_00.png: not byte-identical to village_door.png"
+   ],
+   "contract_B": [
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: frame 00 is not byte-identical to village_door.png"
+     ],
+     "ok": [
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X8",
+   "case": "frame 03 re-margined to 24 px (canvas/anchor jump)",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "village_door_open_03.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)"
+   ],
+   "contract_B": [
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ],
+     "ok": [
+      "village_door_open_03.png"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_03.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X9",
+   "case": "all frames re-margined to 24 px (policy B shape; frame 00 no longer the still)",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "village_door_open_00.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)",
+    "village_door_open_00.png: not byte-identical to village_door.png",
+    "village_door_open_01.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)",
+    "village_door_open_02.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)",
+    "village_door_open_03.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)",
+    "village_door_open_04.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)",
+    "village_door_open_05.png: content box (24, 32, 694, 831) != still (4, 4, 714, 851) (jump 5.6% w, 5.7% h)"
+   ],
+   "contract_B": [
+    "conforms"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "PASS",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)",
+      "village_door_open_00.png: frame 00 is not byte-identical to village_door.png",
+      "village_door_open_01.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)",
+      "village_door_open_02.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)",
+      "village_door_open_03.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)",
+      "village_door_open_04.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)",
+      "village_door_open_05.png: content box 24,32\u2013694,831 differs from village_door.png 4,4\u2013714,851 (size jump)"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X10",
+   "case": "frame 03 on a 760x900 canvas",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "village_door_open_03.png: 760x900 RGBA (want 718x855 RGBA)"
+   ],
+   "contract_B": [
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: 760x900 RGBA (want 718x855 RGBA)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: is 760x900, expected 718x855",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_03.png: is 760x900, expected 718x855"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X11",
+   "case": "frame 04 visible pixel at x=1 (outside the still edge)",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "village_door_open_04.png: content box (1, 4, 714, 851) != still (4, 4, 714, 851) (jump -0.4% w, 0.0% h)"
+   ],
+   "contract_B": [
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (1, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 1,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_04.png: content box 1,4\u2013714,851 differs from village_door.png 4,4\u2013714,851 (size jump)"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X12",
+   "case": "production still alone as _00 (partial clip)",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "missing village_door_open_01.png, village_door_open_02.png, village_door_open_03.png, village_door_open_04.png, village_door_open_05.png"
+   ],
+   "contract_B": [
+    "missing village_door_open_01.png, village_door_open_02.png, village_door_open_03.png, village_door_open_04.png, village_door_open_05.png",
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 1,
+   "loader_expected": 1,
+   "C0": "NOT-CHECKED",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "clip village_door_open: 1/6 frames supplied, missing village_door_open_01, village_door_open_02, village_door_open_03, village_door_open_04, village_door_open_05 (a clip is delivered whole)",
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "clip village_door_open: 1/6 frames supplied, missing village_door_open_01, village_door_open_02, village_door_open_03, village_door_open_04, village_door_open_05 (a clip is delivered whole)"
+     ],
+     "ok": [
+      "village_door_open_00.png"
+     ]
+    }
+   },
+   "ok": true
+  },
+  {
+   "id": "X13",
+   "case": "manifest hash wrong for _01",
+   "expected_contract_A": "violates",
+   "contract_A": [
+    "manifest sha256 mismatch"
+   ],
+   "contract_B": [
+    "manifest sha256 mismatch",
+    "village_door_open_00.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_01.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_02.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_03.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_04.png: inside the 24 px margin (4, 4, 714, 851)",
+    "village_door_open_05.png: inside the 24 px margin (4, 4, 714, 851)"
+   ],
+   "loader_frames": 6,
+   "loader_expected": 6,
+   "C0": "FAIL",
+   "C1": "FAIL",
+   "C2": "FAIL",
+   "C2_agrees_with_contract_A": true,
+   "detail": {
+    "C0": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_01.png: SHA-256 differs from manifest.json"
+     ],
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: SHA-256 differs from manifest.json",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "exit": 1,
+     "fails": [
+      "village_door_open_01.png: SHA-256 differs from manifest.json"
+     ],
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "ok": true
+  }
+ ],
+ "spec_regression": {
+  "changed_names_by_config_and_game": {
+   "C1:ultimatePoopMachine": [],
+   "C1:carWash": [],
+   "C1:counting": [],
+   "C1:dinoNursery": [],
+   "C1:alphabetVillage": [
+    "village_door_open_0",
+    "village_door_open_00",
+    "village_door_open_01",
+    "village_door_open_02",
+    "village_door_open_03",
+    "village_door_open_04",
+    "village_door_open_05",
+    "village_door_open_1",
+    "village_door_open_2",
+    "village_door_open_3",
+    "village_door_open_4",
+    "village_door_open_5"
+   ],
+   "C2:ultimatePoopMachine": [],
+   "C2:carWash": [],
+   "C2:counting": [],
+   "C2:dinoNursery": [],
+   "C2:alphabetVillage": [
+    "village_door_open_0",
+    "village_door_open_00",
+    "village_door_open_01",
+    "village_door_open_02",
+    "village_door_open_03",
+    "village_door_open_04",
+    "village_door_open_05",
+    "village_door_open_1",
+    "village_door_open_2",
+    "village_door_open_3",
+    "village_door_open_4",
+    "village_door_open_5"
+   ]
+  },
+  "non_door_changes": {
+   "C1:ultimatePoopMachine": [],
+   "C1:carWash": [],
+   "C1:counting": [],
+   "C1:dinoNursery": [],
+   "C1:alphabetVillage": [],
+   "C2:ultimatePoopMachine": [],
+   "C2:carWash": [],
+   "C2:counting": [],
+   "C2:dinoNursery": [],
+   "C2:alphabetVillage": []
+  },
+  "padded_range_rows_in_sheet": [
+   "PoopMachine/Art/Sprites/village_door_open_00..05.png"
+  ],
+  "unpadded_ranges_unchanged (count_number_0..10, carwash_mud_0..2)": true
+ },
+ "existing_candidates": [
+  {
+   "game": "ultimatePoopMachine",
+   "ref": "49326ac",
+   "files": 53,
+   "exits": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 52,
+    "C1": 52,
+    "C2": 52
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {},
+    "C1": {},
+    "C2": {}
+   },
+   "non_door_identical": true
+  },
+  {
+   "game": "carWash",
+   "ref": "f34b7df",
+   "files": 17,
+   "exits": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 16,
+    "C1": 16,
+    "C2": 16
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {},
+    "C1": {},
+    "C2": {}
+   },
+   "non_door_identical": true
+  },
+  {
+   "game": "counting",
+   "ref": "d259919",
+   "files": 18,
+   "exits": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 17,
+    "C1": 17,
+    "C2": 17
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {},
+    "C1": {},
+    "C2": {}
+   },
+   "non_door_identical": true
+  },
+  {
+   "game": "dinoNursery",
+   "ref": "fb156ce",
+   "files": 9,
+   "exits": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {},
+    "C1": {},
+    "C2": {}
+   },
+   "non_door_identical": true
+  },
+  {
+   "game": "dinoNursery",
+   "ref": "e0efe07",
+   "files": 9,
+   "exits": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {},
+    "C1": {},
+    "C2": {}
+   },
+   "non_door_identical": true
+  },
+  {
+   "game": "alphabetVillage",
+   "ref": "adbbc33",
+   "files": 33,
+   "exits": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 32,
+    "C1": 32,
+    "C2": 32
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ]
+    },
+    "C1": {
+     "missing": [
+      "village_door_open_00..05 (6 frames)"
+     ]
+    },
+    "C2": {
+     "missing": [
+      "village_door_open_00..05 (6 frames)"
+     ]
+    }
+   },
+   "non_door_identical": true
+  },
+  {
+   "game": "alphabetVillage",
+   "ref": "7eee1a8",
+   "files": 7,
+   "exits": {
+    "C0": 0,
+    "C1": 1,
+    "C2": 0
+   },
+   "ok": {
+    "C0": 0,
+    "C1": 0,
+    "C2": 6
+   },
+   "fails": {
+    "C0": 0,
+    "C1": 6,
+    "C2": 0
+   },
+   "door_lines": {
+    "C0": {
+     "missing": [
+      "village_door_open_0.png",
+      "village_door_open_1.png",
+      "village_door_open_2.png",
+      "village_door_open_3.png",
+      "village_door_open_4.png",
+      "village_door_open_5.png"
+     ],
+     "notes": [
+      "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+      "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+     ]
+    },
+    "C1": {
+     "fails": [
+      "village_door_open_00.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_01.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_02.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_03.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_04.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+      "village_door_open_05.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+     ]
+    },
+    "C2": {
+     "ok": [
+      "village_door_open_00.png",
+      "village_door_open_01.png",
+      "village_door_open_02.png",
+      "village_door_open_03.png",
+      "village_door_open_04.png",
+      "village_door_open_05.png"
+     ]
+    }
+   },
+   "non_door_identical": true
+  }
+ ],
+ "classification": {
+  "confirmed_defects": [
+   "D1 checker: numbered-range parser drops zero padding (village_door_open_00..05 -> _0.._5), contradicting the sheet literal, next_3d_batch.csv and the loader; a correct _00.._05 delivery is never checked (C0: notes only), a loader-invisible _0.._5 delivery is what the checker evaluates",
+   "D1b checker: the \"6 f\" clip column is not parsed as a clip, so partial, gapped or extra door frames are not failed as a clip (C0 X3/X5 never FAIL on clip continuity)",
+   "D2 sheet: the door row is self-contradictory (24 px margin vs the same canvas/anchor as village_door.png, whose content reaches 4 px); no delivery can satisfy both"
+  ],
+  "documented_limitations": [
+   "loader WonderKit.frames stops at the first gap (documented in its comment): a gapped or unpadded clip silently plays fewer frames or none",
+   "the proposed same-silhouette rule compares content boxes (alpha > 8), not every alpha value; frame-by-frame alpha identity stays a QA-script check",
+   "proposed patch is against production 49326ac; unmerged branch claude/flagship-checker-clip-groups (8a38a65) edits the same load_spec and needs a rebase"
+  ],
+  "owner_policy_choices": [
+   "D2 policy A (proposed wording): the door clip keeps village_door.png canvas, anchor and silhouette (its 4 px edge) with frame 00 byte-identical - zero in-game jump, matches 7eee1a8",
+   "D2 policy B: keep the 24 px margin - requires re-rendering village_door.png itself (not owner-approved yet) or accepting a visible size jump when the clip starts (fixtures X8/X9)",
+   "whether frame 00 must be byte-identical to the still (proposed: yes, as for the Dino clips)"
+  ]
+ },
+ "result": "pass"
+}

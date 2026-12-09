@@ -1,0 +1,27 @@
+pins: all sources match True; clip @ 7eee1a8 6/6 frames match True; loader "<clip>_%02d" True; next_3d_batch names village_door_open_00.png..village_door_open_05.png
+patches written, not applied: checker +11 lines, sheet file lines changed [15] (the door row only)
+patches apply cleanly (patch --dry-run): True; production checker tests under C0/C1/C2: C0: Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails | C1: Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails | C2: Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails
+-- fixtures: independent contract (policy A = still geometry, B = 24 px margin), loader frames, checkers C0/C1/C2
+X0   ok   exact 7eee1a8 clip, _00.._05                               | A conforms B violates | loader 6 | C0 NOT-CHECKED C1 FAIL        C2 PASS
+X1   ok   same frames renamed unpadded _0.._5                        | A violates B violates | loader 0 | C0 FAIL        C1 FAIL        C2 FAIL
+X2   ok   mixed padding: _02 spelled _2                              | A violates B violates | loader 2 | C0 FAIL        C1 FAIL        C2 FAIL
+X3   ok   missing _03                                                | A violates B violates | loader 3 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X4   ok   duplicate: _02 and _2 both present                         | A violates B violates | loader 6 | C0 FAIL        C1 FAIL        C2 FAIL
+X5   ok   extra frame _06                                            | A violates B violates | loader 7 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X6   ok   frame 00 re-encoded (same pixels, different bytes)         | A violates B violates | loader 6 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X7   ok   frame 00 one pixel changed                                 | A violates B violates | loader 6 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X8   ok   frame 03 re-margined to 24 px (canvas/anchor jump)         | A violates B violates | loader 6 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X9   ok   all frames re-margined to 24 px (policy B shape; frame 00  | A violates B conforms | loader 6 | C0 NOT-CHECKED C1 PASS        C2 FAIL
+X10  ok   frame 03 on a 760x900 canvas                               | A violates B violates | loader 6 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X11  ok   frame 04 visible pixel at x=1 (outside the still edge)     | A violates B violates | loader 6 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X12  ok   production still alone as _00 (partial clip)               | A violates B violates | loader 1 | C0 NOT-CHECKED C1 FAIL        C2 FAIL
+X13  ok   manifest hash wrong for _01                                | A violates B violates | loader 6 | C0 FAIL        C1 FAIL        C2 FAIL
+spec parse, every game: non-door entries changed by the patch: 0; padded-range rows in the sheet: ['PoopMachine/Art/Sprites/village_door_open_00..05.png']; unpadded ranges kept: True; door names C0 ['village_door_open_0', 'village_door_open_1'].. C2 ['village_door_open_00', 'village_door_open_01']..
+cand ultimatePoopMachine  @49326ac: files  53; exits [0, 0, 0]; pass [52, 52, 52]; fails [0, 0, 0]; non-door results identical C0=C1=C2: True
+cand carWash              @f34b7df: files  17; exits [0, 0, 0]; pass [16, 16, 16]; fails [0, 0, 0]; non-door results identical C0=C1=C2: True
+cand counting             @d259919: files  18; exits [0, 0, 0]; pass [17, 17, 17]; fails [0, 0, 0]; non-door results identical C0=C1=C2: True
+cand dinoNursery          @fb156ce: files   9; exits [0, 0, 0]; pass [0, 0, 0]; fails [0, 0, 0]; non-door results identical C0=C1=C2: True
+cand dinoNursery          @e0efe07: files   9; exits [0, 0, 0]; pass [0, 0, 0]; fails [0, 0, 0]; non-door results identical C0=C1=C2: True
+cand alphabetVillage      @adbbc33: files  33; exits [0, 0, 0]; pass [32, 32, 32]; fails [0, 0, 0]; non-door results identical C0=C1=C2: True
+cand alphabetVillage      @7eee1a8: files   7; exits [0, 1, 0]; pass [0, 0, 6]; fails [0, 6, 0]; non-door results identical C0=C1=C2: True
+RESULT: pass (14/14 fixtures as expected; non-door spec/candidate results unchanged; patches apply; checker tests pass under C0/C1/C2)
