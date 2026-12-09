@@ -1,0 +1,374 @@
+{
+ "scope": "offline image/static QA; review-only repair, nothing adopted; no build or device",
+ "inventory_other_branches": [],
+ "checks": {
+  "inventory: no other longneck eat contact-repair work on any remote branch": {
+   "pass": true,
+   "detail": "50 branches scanned"
+  },
+  "originals untouched: candidate frames, manifests, generator, original QA and the still are byte-identical to 065f901": {
+   "pass": true,
+   "detail": "21 files"
+  },
+  "spec: exactly frames 00..07; manifest sha256 match the files and original_sha256 match the original frames; repair tool hash pinned": {
+   "pass": true
+  },
+  "spec: frame 00 byte copy of the original frame 00": {
+   "pass": true,
+   "detail": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88"
+  },
+  "spec: exact contact: every frame's (row, first x, last x, pixels) equals frame 00": {
+   "pass": true,
+   "detail": "frame 00 [873, 228, 269, 42]; before (moving) [[873, 227, 269, 43], [873, 227, 269, 43], [873, 227, 269, 43], [873, 227, 269, 43], [873, 227, 269, 43], [873, 227, 269, 43], [873, 228, 269, 42]]; after (moving) [[873, 228, 269, 42], [873, 228, 269, 42], [873, 228, 269, 42], [873, 228, 269, 42], [873, 228, 269, 42], [873, 228, 269, 42], [873, 228, 269, 42]]"
+  },
+  "spec: above the correction boundary (rows < 850) every frame is byte-identical to the original; changes only in rows 850..899": {
+   "pass": true,
+   "detail": "changed rows 851..874; contact band rows >= 864"
+  },
+  "spec: canvas and margin band kept (760x900; 24 px band max alpha 0); visible silhouette changes only inside the foot band (122 px across 7 frames)": {
+   "pass": true
+  },
+  "spec: deterministic rebuild byte for byte": {
+   "pass": true
+  },
+  "spec: loop continuity: each step within 0.5 of the original; loop 07 -> 00 no larger than the original + 0.5": {
+   "pass": true,
+   "detail": "steps [11.75, 11.28, 7.88, 7.5, 6.64, 10.54, 11.39] vs [11.76, 11.28, 7.89, 7.5, 6.64, 10.54, 11.39]; loop 9.05 vs 9.05"
+  },
+  "fit: exactly frames 00..07; manifest sha256 match the files and original_sha256 match the original frames; repair tool hash pinned": {
+   "pass": true
+  },
+  "fit: frame 00 byte copy of the original frame 00 (= the accepted still)": {
+   "pass": true,
+   "detail": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9"
+  },
+  "fit: exact contact: every frame's (row, first x, last x, pixels) equals frame 00": {
+   "pass": true,
+   "detail": "frame 00 [895, 225, 253, 20]; before (moving) [[895, 224, 253, 24], [895, 224, 253, 24], [895, 224, 253, 24], [895, 224, 253, 24], [895, 224, 253, 24], [895, 224, 253, 24], [895, 224, 253, 24]]; after (moving) [[895, 225, 253, 20], [895, 225, 253, 20], [895, 225, 253, 20], [895, 225, 253, 20], [895, 225, 253, 20], [895, 225, 253, 20], [895, 225, 253, 20]]"
+  },
+  "fit: above the correction boundary (rows < 872) every frame is byte-identical to the original; changes only in rows 872..899": {
+   "pass": true,
+   "detail": "changed rows 873..897; contact band rows >= 886"
+  },
+  "fit: canvas and margin band kept (764x900; 4 px band faint alpha max [2, 6, 6, 6, 6, 6, 6, 6] (original [2, 7, 6, 6, 6, 6, 7, 7]; still 2), nothing visible (<= 8)); visible silhouette changes only inside the foot band (362 px across 7 frames)": {
+   "pass": true
+  },
+  "fit: deterministic rebuild byte for byte": {
+   "pass": true
+  },
+  "fit: loop continuity: each step within 0.5 of the original; loop 07 -> 00 no larger than the original + 0.5": {
+   "pass": true,
+   "detail": "steps [12.13, 11.33, 7.97, 7.59, 6.73, 10.61, 11.43] vs [12.14, 11.33, 7.97, 7.59, 6.73, 10.62, 11.43]; loop 9.47 vs 9.47"
+  },
+  "unchanged checker 8a38a65 on the repaired spec folder: 8 pass, 0 fail": {
+   "pass": true,
+   "detail": "ok 8, fails 0"
+  },
+  "unchanged checker 8a38a65 on the repaired fit folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)": {
+   "pass": true,
+   "detail": "baby_longneck_eat_00.png: is 764x900, expected 760x900"
+  }
+ },
+ "sets": {
+  "spec": {
+   "frames": {
+    "baby_longneck_eat_00.png": "949c3ddbd7fb4e2aff91faf4a4886889d8ad699b7ee44b78e596d5e6d99bfc88",
+    "baby_longneck_eat_01.png": "d25905759a6411cc9f8264a090eaea75577597c511748e4076a1518050ec5ace",
+    "baby_longneck_eat_02.png": "d25ab43650994069e7a65117c4adf01ffbb8b4874e83b916d1089182f7421808",
+    "baby_longneck_eat_03.png": "2ee608b58c423a125bccf90e1ab959d208a166396617dcbcca9dfc15cc7fe675",
+    "baby_longneck_eat_04.png": "33bca3662a7c478363b4c07639ee3a62cfe449788e982ecf41ec6a09d6583f3d",
+    "baby_longneck_eat_05.png": "12e16b0b2ea347023282fbb12bbb4125031e313b7d7d78688d8fb87166701a99",
+    "baby_longneck_eat_06.png": "65b5bde600d33b4ebf151b2e281545f787d48672bd75be1db4673856f58e7600",
+    "baby_longneck_eat_07.png": "1445ffa08a9c6e09e4eba8795df1798af5ef912bace690db5fa4b4cf0a4cb4eb"
+   },
+   "contact_before": [
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     227,
+     269,
+     43
+    ],
+    [
+     873,
+     227,
+     269,
+     43
+    ],
+    [
+     873,
+     227,
+     269,
+     43
+    ],
+    [
+     873,
+     227,
+     269,
+     43
+    ],
+    [
+     873,
+     227,
+     269,
+     43
+    ],
+    [
+     873,
+     227,
+     269,
+     43
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ]
+   ],
+   "contact_after": [
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ],
+    [
+     873,
+     228,
+     269,
+     42
+    ]
+   ],
+   "boundary_row": 850,
+   "silhouette_px_changed": 122,
+   "steps": [
+    11.75266091498336,
+    11.277328446987394,
+    7.884538214090349,
+    7.495920651389897,
+    6.638276453152229,
+    10.541418677383684,
+    11.387523782173242
+   ],
+   "steps_original": [
+    11.757040997692055,
+    11.281537523472078,
+    7.886400257979454,
+    7.497811796102242,
+    6.639745300465857,
+    10.544916030347304,
+    11.392057091462405
+   ],
+   "loop": 9.050043595514731,
+   "loop_original": 9.052068397162381
+  },
+  "fit": {
+   "frames": {
+    "baby_longneck_eat_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_eat_01.png": "14d5ffcfb2150c18f88f6215f560e3ef2a2cf5c7acbdafdcc7bcaba2bf351b87",
+    "baby_longneck_eat_02.png": "b75be11169f73e59e30c6d7270b72313be78547ecbc5cd9efb96949e750ddb9a",
+    "baby_longneck_eat_03.png": "47cedb9a5abc452ca0f3834a2037720e2cdbef43f5841c7768afe575e7995ecc",
+    "baby_longneck_eat_04.png": "bdfe8a23cf8bf16071cb3dc778972e944eab03f31ee1419738d4e4e791fcdac8",
+    "baby_longneck_eat_05.png": "e5f754cf262db14329cf81fa26c01c25a03624aa84d43417a56f4f584936c098",
+    "baby_longneck_eat_06.png": "93090271f3e6ac51808ce502de113f7a1a7214e80fb4f24a09ce97674c837c5d",
+    "baby_longneck_eat_07.png": "27d9d34cd2cb7ae7628d961d77b8ebdba1bf5f1b2d5b4f23356be2613a03ac78"
+   },
+   "contact_before": [
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ],
+    [
+     895,
+     224,
+     253,
+     24
+    ]
+   ],
+   "contact_after": [
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ],
+    [
+     895,
+     225,
+     253,
+     20
+    ]
+   ],
+   "boundary_row": 872,
+   "silhouette_px_changed": 362,
+   "steps": [
+    12.13432060409479,
+    11.32742433491697,
+    7.968506671165586,
+    7.5905933481469585,
+    6.725963892643024,
+    10.611914840415082,
+    11.426859649444289
+   ],
+   "steps_original": [
+    12.139595353846047,
+    11.331566556696544,
+    7.970184491436845,
+    7.592288898169267,
+    6.727306233641365,
+    10.6154033686162,
+    11.430889435138138
+   ],
+   "loop": 9.470406083212803,
+   "loop_original": 9.474343163674934
+  }
+ },
+ "checker_8a38a65": {
+  "spec": {
+   "ok": [
+    "baby_longneck_eat_00.png",
+    "baby_longneck_eat_01.png",
+    "baby_longneck_eat_02.png",
+    "baby_longneck_eat_03.png",
+    "baby_longneck_eat_04.png",
+    "baby_longneck_eat_05.png",
+    "baby_longneck_eat_06.png",
+    "baby_longneck_eat_07.png"
+   ],
+   "fails": [],
+   "stdout": ""
+  },
+  "fit": {
+   "ok": [],
+   "fails": [
+    "baby_longneck_eat_00.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_01.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_02.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_03.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_04.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_05.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_06.png: is 764x900, expected 760x900",
+    "baby_longneck_eat_07.png: is 764x900, expected 760x900"
+   ],
+   "stdout": ""
+  }
+ },
+ "result": "pass",
+ "failed_checks": []
+}

@@ -1,0 +1,65 @@
+{
+ "status": "review-only repair candidate; not adopted, not bundled, no canvas chosen",
+ "set": "fit",
+ "canvas": "764x900 (still canvas; fails the 760x900 CSV rule by design)",
+ "original_ref": "claude/dino-nursery-candidate-02@065f90145f56dae0bac7ff77bf98de208e555a05",
+ "original_dir": "art/review/proposals/baby_longneck_eat_fit",
+ "still": "PoopMachine/Art/Objects/obj_baby_longneck.png sha256 e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+ "repair": {
+  "path": "art/review/qa/dinoLongneckEatExactContact/repair_contact.py",
+  "sha256": "e4fda3ae8372ce77028d52942eecab2f619e25fc96fbb4b2c5e52eea1e70632e",
+  "contact_rows": 10,
+  "blend_rows": 14,
+  "method_from": "claude/dino-trike-eat-exact-contact@fb156cec641b3ce7953db70111c14427e3d3efce"
+ },
+ "files": [
+  {
+   "file": "baby_longneck_eat_00.png",
+   "sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "original_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "source": "byte copy of the original frame 00"
+  },
+  {
+   "file": "baby_longneck_eat_01.png",
+   "sha256": "14d5ffcfb2150c18f88f6215f560e3ef2a2cf5c7acbdafdcc7bcaba2bf351b87",
+   "original_sha256": "16f53ebbed8846a0ebbadeea2eef1d8ca5c18bf33314879babb8f62975d9691e",
+   "source": "original frame 01 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_longneck_eat_02.png",
+   "sha256": "b75be11169f73e59e30c6d7270b72313be78547ecbc5cd9efb96949e750ddb9a",
+   "original_sha256": "bac33da7194358b9b8c1e0d455b8e1c3ea121a7ff742798ba334c7224de7ac4e",
+   "source": "original frame 02 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_longneck_eat_03.png",
+   "sha256": "47cedb9a5abc452ca0f3834a2037720e2cdbef43f5841c7768afe575e7995ecc",
+   "original_sha256": "e53ef3fc1813afea1727cfcf76a70051b508beb098fbd490bf2cbaf2f039630f",
+   "source": "original frame 03 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_longneck_eat_04.png",
+   "sha256": "bdfe8a23cf8bf16071cb3dc778972e944eab03f31ee1419738d4e4e791fcdac8",
+   "original_sha256": "0f016dc398496f637c9210c0e938ae14757cb313057d75283b07d72b58459328",
+   "source": "original frame 04 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_longneck_eat_05.png",
+   "sha256": "e5f754cf262db14329cf81fa26c01c25a03624aa84d43417a56f4f584936c098",
+   "original_sha256": "cbb474ab278b5e9a324225fc71a299f3493f37ac939966d914b186d8c9918816",
+   "source": "original frame 05 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_longneck_eat_06.png",
+   "sha256": "93090271f3e6ac51808ce502de113f7a1a7214e80fb4f24a09ce97674c837c5d",
+   "original_sha256": "522dcacc1abd059bff420c29ac73906e712844c133f1f64ca458c93d4fd56f71",
+   "source": "original frame 06 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_longneck_eat_07.png",
+   "sha256": "27d9d34cd2cb7ae7628d961d77b8ebdba1bf5f1b2d5b4f23356be2613a03ac78",
+   "original_sha256": "e79ce6bc22494313c49080f77eb13aab9ab04b93760976548e89d6c57bccce4c",
+   "source": "original frame 07 (art/review/proposals/baby_longneck_eat_fit @ 065f901) with exact planted-foot contact (repair_contact.py)"
+  }
+ ]
+}
