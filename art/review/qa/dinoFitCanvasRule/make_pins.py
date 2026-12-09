@@ -1,16 +1,44 @@
 #!/usr/bin/env python3
-"""Pin the fit clips reviewed under the draft still-matched FIT canvas rule (reads refs with `git show`; offline).
+"""Pin the fit clips reviewed under the draft still-matched FIT canvas rule. Genuinely offline after checkout.
 
 Six primary clips (latest repaired / expressive fit sets) plus three repaired-without-expression happy alternates.
 Each pin: full ref, folder, frame SHA-256 values, the still's path/SHA-256/canvas. Writes fit_clip_pins.json.
+It reads ONLY exact commit objects already present in the local object store (the full hashes listed below and the
+production ref): no ls-remote, no fetch, no branch-name lookup, and lazy (promisor) fetching is disabled. The
+branch names are recorded as provenance only. The output file is written only when every object is present.
+Exit codes: 0 = pins written; 2 = usage error or a required object missing locally (message names the ref, branch
+and path; fetch it, then rerun); 3 = internal error (e.g. git not runnable).
 Usage: python3 make_pins.py <repo> <out_json>"""
 import hashlib
 import json
+import os
 import subprocess
 import sys
 
-repo, out = sys.argv[1], sys.argv[2]
-git = lambda *a: subprocess.check_output(['git', '-C', repo, *a], stderr=subprocess.DEVNULL)
+ENV = dict(os.environ, GIT_NO_LAZY_FETCH='1', GIT_TERMINAL_PROMPT='0')
+
+
+class Missing(Exception):
+    pass
+
+
+def git(*a: str) -> bytes:
+    return subprocess.check_output(['git', '-C', repo, *a], stderr=subprocess.DEVNULL, env=ENV)
+
+
+def has(obj: str) -> bool:
+    return subprocess.run(['git', '-C', repo, 'cat-file', '-e', obj], stdout=subprocess.DEVNULL,
+                          stderr=subprocess.DEVNULL, env=ENV).returncode == 0
+
+
+def blob(ref: str, path: str, why: str) -> bytes:
+    if not has(f'{ref}^{{commit}}'):
+        raise Missing(f'commit {ref} ({why}) is not in the local object store')
+    if not has(f'{ref}:{path}'):
+        raise Missing(f'{path} is absent at {ref} ({why})')
+    return git('show', f'{ref}:{path}')
+
+
 CLIPS = [  # id, branch, ref, folder, clip, role
     ('longneck_happy', 'claude/dino-longneck-happy-expression', 'df24787bd7e42398fac9dba378d273c6314e0007', 'art/review/proposals/baby_longneck_happy_expression/fit', 'baby_longneck_happy', 'primary (repaired + expression)'),
     ('longneck_eat', 'claude/dino-longneck-eat-exact-contact', '54491054333b4b1044ed12b180e7f8a0951feb62', 'art/review/proposals/baby_longneck_eat_exact_contact/fit', 'baby_longneck_eat', 'primary (repaired)'),
@@ -24,13 +52,38 @@ CLIPS = [  # id, branch, ref, folder, clip, role
 ]
 PROD = '49326ac4a5487c8433b36b064008bad874e7e2ce'
 CANVAS = {'longneck': '764x900', 'trex': '610x884', 'triceratops': '689x848'}
-remote = dict(reversed(l.split('\t')) for l in git('ls-remote', 'origin').decode().splitlines() if l)
-pins = {'production_ref': PROD, 'clips': {}}
-for cid, br, ref, folder, clip, role in CLIPS:
-    assert remote.get(f'refs/heads/{br}') == ref, f'{br} remote head moved'
-    char = clip.split('_')[1]; still = f'PoopMachine/Art/Objects/obj_baby_{char}.png'
-    pins['clips'][cid] = {'branch': br, 'ref': ref, 'folder': folder, 'clip': clip, 'role': role, 'canvas': CANVAS[char],
-                          'still': still, 'still_sha256': hashlib.sha256(git('show', f'{PROD}:{still}')).hexdigest(),
-                          'frames': {f'{clip}_{i:02d}.png': hashlib.sha256(git('show', f'{ref}:{folder}/{clip}_{i:02d}.png')).hexdigest() for i in range(8)}}
-json.dump(pins, open(out, 'w'), indent=1)
-print(f'pinned {len(pins["clips"])} fit clips (all remote heads verified) -> {out}')
+
+
+def build() -> dict:
+    pins = {'production_ref': PROD, 'clips': {}}
+    for cid, br, ref, folder, clip, role in CLIPS:
+        char = clip.split('_')[1]; still = f'PoopMachine/Art/Objects/obj_baby_{char}.png'
+        pins['clips'][cid] = {'branch': br, 'ref': ref, 'folder': folder, 'clip': clip, 'role': role, 'canvas': CANVAS[char],
+                              'still': still, 'still_sha256': hashlib.sha256(blob(PROD, still, 'production ref')).hexdigest(),
+                              'frames': {f'{clip}_{i:02d}.png': hashlib.sha256(blob(ref, f'{folder}/{clip}_{i:02d}.png', f'pin {cid}, branch {br}')).hexdigest()
+                                         for i in range(8)}}
+    return pins
+
+
+def main() -> int:
+    global repo
+    if len(sys.argv) != 3:
+        print('ERROR usage: python3 make_pins.py <repo> <out_json>', file=sys.stderr); return 2
+    repo, out = sys.argv[1], sys.argv[2]
+    if subprocess.run(['git', '-C', repo, 'rev-parse', '--git-dir'], capture_output=True, env=ENV).returncode != 0:
+        print(f'ERROR usage: {repo} is not a git repository', file=sys.stderr); return 2
+    try:
+        pins = build()
+    except Missing as e:
+        print(f'ERROR missing ref: {e}; fetch it, then rerun (nothing written)', file=sys.stderr); return 2
+    except (OSError, subprocess.CalledProcessError) as e:
+        print(f'ERROR internal: {type(e).__name__}: {e} (nothing written)', file=sys.stderr); return 3
+    with open(out, 'w') as f:
+        json.dump(pins, f, indent=1)
+    print(f'pinned {len(pins["clips"])} fit clips from exact local objects (offline) -> {out}')
+    return 0
+
+
+repo = ''
+if __name__ == '__main__':
+    sys.exit(main())

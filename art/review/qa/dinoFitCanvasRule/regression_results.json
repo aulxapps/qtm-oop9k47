@@ -1,0 +1,386 @@
+{
+ "checker_sha256": "a9c1a0ece9f6b91cac269659925282cd58e149beaa079cbf6b05cd094b346c8f",
+ "make_pins_sha256": "d796df61015cbe1bf21cb15c7633ec84a2250a30587748fe0b81d83a5852e65d",
+ "tests": [
+  {
+   "id": "S1",
+   "audit": "B7",
+   "case": "corrupted IDAT CRC (pixels decode)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'IDAT' chunk"
+  },
+  {
+   "id": "S2",
+   "audit": "B7",
+   "case": "corrupted IHDR CRC",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'IHDR' chunk"
+  },
+  {
+   "id": "S3",
+   "audit": "B7",
+   "case": "corrupted IEND CRC",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'IEND' chunk"
+  },
+  {
+   "id": "S4",
+   "audit": "B7",
+   "case": "corrupted CRC on an ancillary tEXt chunk",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'tEXt' chunk"
+  },
+  {
+   "id": "S5",
+   "audit": "B7",
+   "case": "file cut mid IEND (truncated file)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: truncated PNG (no IEND)"
+  },
+  {
+   "id": "S6",
+   "audit": "B7",
+   "case": "IEND chunk missing",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: truncated PNG (no IEND)"
+  },
+  {
+   "id": "S7",
+   "audit": "B7",
+   "case": "chunk length beyond end of file",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: truncated b'IDAT' chunk"
+  },
+  {
+   "id": "S8",
+   "audit": "B11",
+   "case": "incomplete zlib stream (CRCs valid)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: incomplete or trailing image data stream"
+  },
+  {
+   "id": "S9",
+   "audit": "B7",
+   "case": "trailing bytes inside the zlib stream",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: incomplete or trailing image data stream"
+  },
+  {
+   "id": "S10",
+   "audit": "B7",
+   "case": "IHDR not the first chunk",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: no IHDR"
+  },
+  {
+   "id": "S11",
+   "audit": "B7",
+   "case": "unknown critical chunk",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: unknown critical chunk b'XyZw'"
+  },
+  {
+   "id": "S12",
+   "audit": "B7",
+   "case": "IDAT chunks not consecutive",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: IDAT chunks are not consecutive"
+  },
+  {
+   "id": "S13",
+   "audit": "B7",
+   "case": "duplicate IHDR",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: duplicate IHDR"
+  },
+  {
+   "id": "K1",
+   "audit": "B4",
+   "case": "gAMA 1.0 (100000)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA 100000 is not sRGB (45455)"
+  },
+  {
+   "id": "K2",
+   "audit": "B4",
+   "case": "gAMA 45454 (off by one)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA 45454 is not sRGB (45455)"
+  },
+  {
+   "id": "K3",
+   "audit": "B5",
+   "case": "iCCP profile",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: iCCP colour profile present (not provably sRGB)"
+  },
+  {
+   "id": "K4",
+   "audit": "B5",
+   "case": "iCCP together with sRGB",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: iCCP colour profile present (not provably sRGB)"
+  },
+  {
+   "id": "K5",
+   "audit": "B4",
+   "case": "cHRM with non-sRGB primaries (Display P3-like)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: cHRM (31270, 32900, 68000, 32000, 26500, 69000, 15000, 600"
+  },
+  {
+   "id": "K6",
+   "audit": "B4",
+   "case": "sRGB chunk with invalid intent 7",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: invalid sRGB chunk"
+  },
+  {
+   "id": "K7",
+   "audit": "B4",
+   "case": "sRGB chunk plus conflicting gAMA 1.0",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA 100000 is not sRGB (45455)"
+  },
+  {
+   "id": "K8",
+   "audit": "B4",
+   "case": "cICP non-sRGB (BT.2020 PQ)",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: cICP (9, 16, 0, 1) is not sRGB"
+  },
+  {
+   "id": "K9",
+   "audit": "B4",
+   "case": "duplicate gAMA chunks",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: duplicate gAMA chunk"
+  },
+  {
+   "id": "K10",
+   "audit": "B4",
+   "case": "gAMA with wrong length",
+   "ok": true,
+   "got": "rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA None is not sRGB (45455)"
+  },
+  {
+   "id": "P1",
+   "audit": "B1",
+   "case": "untagged frame re-encoded with other zlib level",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "P2",
+   "audit": "-",
+   "case": "sRGB chunk (intent 0)",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "P3",
+   "audit": "-",
+   "case": "gAMA 45455",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "P4",
+   "audit": "-",
+   "case": "sRGB + gAMA 45455 + sRGB cHRM (PNG-spec sRGB set)",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "P5",
+   "audit": "-",
+   "case": "cICP 1,13,0,1 (sRGB)",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "U1",
+   "audit": "B3",
+   "case": "tEXt chunk",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "U2",
+   "audit": "B8",
+   "case": "bytes after IEND",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "U3",
+   "audit": "B9",
+   "case": "acTL chunk",
+   "ok": true,
+   "got": "no pins rc 0; with pins rc 1"
+  },
+  {
+   "id": "E1",
+   "audit": "C8",
+   "case": "--pin without --pins",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: --pin and --pins must be given together (the pin check R8 needs both)"
+  },
+  {
+   "id": "E2",
+   "audit": "C3",
+   "case": "--pins without --pin",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: --pin and --pins must be given together (the pin check R8 needs both)"
+  },
+  {
+   "id": "E3",
+   "audit": "C2",
+   "case": "unknown pin id",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: pin id 'no_such_clip' not in /home/claude/poop-machine/art/review/qa/dinoFitC"
+  },
+  {
+   "id": "E4",
+   "audit": "C1",
+   "case": "pins file is invalid JSON",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: cannot read pins file <tmp>/bad.json: Unterminated string sta"
+  },
+  {
+   "id": "E5",
+   "audit": "C1",
+   "case": "pins file missing",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: cannot read pins file <tmp>/none.json: [Errno 2] No such file"
+  },
+  {
+   "id": "E6",
+   "audit": "-",
+   "case": "pin entry without frames",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: pin 'trex_happy' has no frames/ref"
+  },
+  {
+   "id": "E7",
+   "audit": "-",
+   "case": "unknown option",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: unknown option --pinz"
+  },
+  {
+   "id": "E8",
+   "audit": "-",
+   "case": "too few positional arguments",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: expected <clip_dir> <still_png> <clip_name>"
+  },
+  {
+   "id": "E9",
+   "audit": "-",
+   "case": "--pin given twice",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: --pin given twice"
+  },
+  {
+   "id": "E10",
+   "audit": "-",
+   "case": "--pin with no value",
+   "ok": true,
+   "got": "rc 2 | ERROR usage: --pin needs a value"
+  },
+  {
+   "id": "E11",
+   "audit": "-",
+   "case": "untouched pinned copy with pins (backward compatible PASS)",
+   "ok": true,
+   "got": "rc 0 | PASS: baby_trex_happy in <tmp>/args (0 failu"
+  },
+  {
+   "id": "E12",
+   "audit": "-",
+   "case": "candidate failure stays exit 1 with FAIL lines and no ERROR",
+   "ok": true,
+   "got": "rc 1 | FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', '"
+  },
+  {
+   "id": "E13",
+   "audit": "C4",
+   "case": "swapped pin id still FAIL R8 (unchanged)",
+   "ok": true,
+   "got": "rc 1"
+  },
+  {
+   "id": "E14",
+   "audit": "-",
+   "case": "internal fault -> exit 3, ERROR internal, no PASS/FAIL",
+   "ok": true,
+   "got": "rc 3 | ERROR internal: RuntimeError: simulated fault"
+  },
+  {
+   "id": "M1",
+   "audit": "H6",
+   "case": "no network git verbs in make_pins.py",
+   "ok": true,
+   "got": "ls-remote/fetch/pull/remote absent"
+  },
+  {
+   "id": "M2",
+   "audit": "H6",
+   "case": "no remote configured at all -> registry byte-identical",
+   "ok": true,
+   "got": "rc 0"
+  },
+  {
+   "id": "M3",
+   "audit": "H6",
+   "case": "origin points at an unreachable host -> still byte-identical (no network use)",
+   "ok": true,
+   "got": "rc 0"
+  },
+  {
+   "id": "M4",
+   "audit": "I2",
+   "case": "repeat run byte-identical",
+   "ok": true,
+   "got": "rc 0"
+  },
+  {
+   "id": "M5",
+   "audit": "H4",
+   "case": "pinned refs absent (empty repo, branches absent everywhere)",
+   "ok": true,
+   "got": "rc 2 | ERROR missing ref: commit 49326ac4a5487c8433b36b064008bad874e7e2ce (production ref) is not in the lo"
+  },
+  {
+   "id": "M6",
+   "audit": "H5",
+   "case": "branch heads on origin but commit objects absent",
+   "ok": true,
+   "got": "rc 2 | ERROR missing ref: commit 49326ac4a5487c8433b36b064008bad874e7e2ce (production ref) is not in the lo"
+  },
+  {
+   "id": "M7",
+   "audit": "H5",
+   "case": "path absent at a present commit -> Missing names path and ref",
+   "ok": true,
+   "got": "art/review/no/such/file.png is absent at 713b25c658ff5088888b3e2c344fece966fdc993 (pin trex_happy)"
+  },
+  {
+   "id": "M8",
+   "audit": "-",
+   "case": "not a git repository -> usage error 2",
+   "ok": true,
+   "got": "rc 2"
+  },
+  {
+   "id": "M9",
+   "audit": "-",
+   "case": "wrong argument count -> usage error 2",
+   "ok": true,
+   "got": "rc 2"
+  }
+ ],
+ "passed": 54,
+ "total": 54
+}

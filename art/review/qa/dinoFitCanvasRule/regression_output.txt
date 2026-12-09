@@ -1,0 +1,62 @@
+regression tests for check_fit_canvas.py (a9c1a0ece9f6…) on disposable copies of trex_happy @ 713b25c
+1. corrupt / truncated PNGs (no pins, manifest rehashed) -> FAIL R2, exit 1:
+   ok   S1   [B7     ] corrupted IDAT CRC (pixels decode): rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'IDAT' chunk
+   ok   S2   [B7     ] corrupted IHDR CRC: rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'IHDR' chunk
+   ok   S3   [B7     ] corrupted IEND CRC: rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'IEND' chunk
+   ok   S4   [B7     ] corrupted CRC on an ancillary tEXt chunk: rc 1 | FAIL R2 baby_trex_happy_02.png: bad CRC in b'tEXt' chunk
+   ok   S5   [B7     ] file cut mid IEND (truncated file): rc 1 | FAIL R2 baby_trex_happy_02.png: truncated PNG (no IEND)
+   ok   S6   [B7     ] IEND chunk missing: rc 1 | FAIL R2 baby_trex_happy_02.png: truncated PNG (no IEND)
+   ok   S7   [B7     ] chunk length beyond end of file: rc 1 | FAIL R2 baby_trex_happy_02.png: truncated b'IDAT' chunk
+   ok   S8   [B11    ] incomplete zlib stream (CRCs valid): rc 1 | FAIL R2 baby_trex_happy_02.png: incomplete or trailing image data stream
+   ok   S9   [B7     ] trailing bytes inside the zlib stream: rc 1 | FAIL R2 baby_trex_happy_02.png: incomplete or trailing image data stream
+   ok   S10  [B7     ] IHDR not the first chunk: rc 1 | FAIL R2 baby_trex_happy_02.png: no IHDR
+   ok   S11  [B7     ] unknown critical chunk: rc 1 | FAIL R2 baby_trex_happy_02.png: unknown critical chunk b'XyZw'
+   ok   S12  [B7     ] IDAT chunks not consecutive: rc 1 | FAIL R2 baby_trex_happy_02.png: IDAT chunks are not consecutive
+   ok   S13  [B7     ] duplicate IHDR: rc 1 | FAIL R2 baby_trex_happy_02.png: duplicate IHDR
+2a. explicit non-sRGB / conflicting colour tags -> FAIL R2, exit 1:
+   ok   K1   [B4     ] gAMA 1.0 (100000): rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA 100000 is not sRGB (45455)
+   ok   K2   [B4     ] gAMA 45454 (off by one): rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA 45454 is not sRGB (45455)
+   ok   K3   [B5     ] iCCP profile: rc 1 | FAIL R2 baby_trex_happy_02.png: iCCP colour profile present (not provably sRGB)
+   ok   K4   [B5     ] iCCP together with sRGB: rc 1 | FAIL R2 baby_trex_happy_02.png: iCCP colour profile present (not provably sRGB)
+   ok   K5   [B4     ] cHRM with non-sRGB primaries (Display P3-like): rc 1 | FAIL R2 baby_trex_happy_02.png: cHRM (31270, 32900, 68000, 32000, 26500, 69000, 15000, 600
+   ok   K6   [B4     ] sRGB chunk with invalid intent 7: rc 1 | FAIL R2 baby_trex_happy_02.png: invalid sRGB chunk
+   ok   K7   [B4     ] sRGB chunk plus conflicting gAMA 1.0: rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA 100000 is not sRGB (45455)
+   ok   K8   [B4     ] cICP non-sRGB (BT.2020 PQ): rc 1 | FAIL R2 baby_trex_happy_02.png: cICP (9, 16, 0, 1) is not sRGB
+   ok   K9   [B4     ] duplicate gAMA chunks: rc 1 | FAIL R2 baby_trex_happy_02.png: duplicate gAMA chunk
+   ok   K10  [B4     ] gAMA with wrong length: rc 1 | FAIL R2 baby_trex_happy_02.png: gAMA None is not sRGB (45455)
+2b. sRGB-consistent tags and untagged re-encodes -> PASS without pins (exit 0), FAIL R8 with pins:
+   ok   P1   [B1     ] untagged frame re-encoded with other zlib level: no pins rc 0; with pins rc 1
+   ok   P2   [-      ] sRGB chunk (intent 0): no pins rc 0; with pins rc 1
+   ok   P3   [-      ] gAMA 45455: no pins rc 0; with pins rc 1
+   ok   P4   [-      ] sRGB + gAMA 45455 + sRGB cHRM (PNG-spec sRGB set): no pins rc 0; with pins rc 1
+   ok   P5   [-      ] cICP 1,13,0,1 (sRGB): no pins rc 0; with pins rc 1
+3. unchanged documented gaps (not in scope of the fixes) -> still PASS without pins, FAIL R8 with pins:
+   ok   U1   [B3     ] tEXt chunk: no pins rc 0; with pins rc 1
+   ok   U2   [B8     ] bytes after IEND: no pins rc 0; with pins rc 1
+   ok   U3   [B9     ] acTL chunk: no pins rc 0; with pins rc 1
+4. arguments and error classes (2 = usage, 3 = internal, never a PASS/FAIL line):
+   ok   E1   [C8     ] --pin without --pins: rc 2 | ERROR usage: --pin and --pins must be given together (the pin check R8 needs both)
+   ok   E2   [C3     ] --pins without --pin: rc 2 | ERROR usage: --pin and --pins must be given together (the pin check R8 needs both)
+   ok   E3   [C2     ] unknown pin id: rc 2 | ERROR usage: pin id 'no_such_clip' not in /home/claude/poop-machine/art/review/qa/dinoFitC
+   ok   E4   [C1     ] pins file is invalid JSON: rc 2 | ERROR usage: cannot read pins file <tmp>/bad.json: Unterminated string sta
+   ok   E5   [C1     ] pins file missing: rc 2 | ERROR usage: cannot read pins file <tmp>/none.json: [Errno 2] No such file
+   ok   E6   [-      ] pin entry without frames: rc 2 | ERROR usage: pin 'trex_happy' has no frames/ref
+   ok   E7   [-      ] unknown option: rc 2 | ERROR usage: unknown option --pinz
+   ok   E8   [-      ] too few positional arguments: rc 2 | ERROR usage: expected <clip_dir> <still_png> <clip_name>
+   ok   E9   [-      ] --pin given twice: rc 2 | ERROR usage: --pin given twice
+   ok   E10  [-      ] --pin with no value: rc 2 | ERROR usage: --pin needs a value
+   ok   E11  [-      ] untouched pinned copy with pins (backward compatible PASS): rc 0 | PASS: baby_trex_happy in <tmp>/args (0 failu
+   ok   E12  [-      ] candidate failure stays exit 1 with FAIL lines and no ERROR: rc 1 | FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', '
+   ok   E13  [C4     ] swapped pin id still FAIL R8 (unchanged): rc 1
+   ok   E14  [-      ] internal fault -> exit 3, ERROR internal, no PASS/FAIL: rc 3 | ERROR internal: RuntimeError: simulated fault
+5. make_pins.py offline and missing refs:
+   ok   M1   [H6     ] no network git verbs in make_pins.py: ls-remote/fetch/pull/remote absent
+   ok   M2   [H6     ] no remote configured at all -> registry byte-identical: rc 0
+   ok   M3   [H6     ] origin points at an unreachable host -> still byte-identical (no network use): rc 0
+   ok   M4   [I2     ] repeat run byte-identical: rc 0
+   ok   M5   [H4     ] pinned refs absent (empty repo, branches absent everywhere): rc 2 | ERROR missing ref: commit 49326ac4a5487c8433b36b064008bad874e7e2ce (production ref) is not in the lo
+   ok   M6   [H5     ] branch heads on origin but commit objects absent: rc 2 | ERROR missing ref: commit 49326ac4a5487c8433b36b064008bad874e7e2ce (production ref) is not in the lo
+   ok   M7   [H5     ] path absent at a present commit -> Missing names path and ref: art/review/no/such/file.png is absent at 713b25c658ff5088888b3e2c344fece966fdc993 (pin trex_happy)
+   ok   M8   [-      ] not a git repository -> usage error 2: rc 2
+   ok   M9   [-      ] wrong argument count -> usage error 2: rc 2
+RESULT: pass (54/54 regression tests as expected)

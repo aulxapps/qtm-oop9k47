@@ -30,7 +30,7 @@ Enforced by the draft review checker `check_fit_canvas.py` (rules R1–R8, below
 | rule | requirement |
 |---|---|
 | R1 | exactly `_00.._07` + `manifest.json`, nothing missing or extra |
-| R2 | 8-bit RGBA non-interlaced PNG (anything else fails closed) |
+| R2 | well-formed 8-bit RGBA non-interlaced PNG: IHDR first, every chunk complete with a valid CRC, no unknown critical chunk, one complete zlib stream in consecutive IDATs, IEND present; sRGB: untagged, or only sRGB-consistent tags (`sRGB` intent 0–3, `gAMA` 45455, `cHRM` = sRGB primaries, `cICP` 1,13,0,1); `iCCP`, any other gAMA/cHRM/cICP value and duplicate colour chunks are rejected (anything else fails closed) |
 | R3 | canvas = the character's still canvas; the still is the pinned file |
 | R4 | frame 00 byte-identical to the still |
 | R5 | exact planted contact equal to the still's in every frame |
@@ -41,4 +41,7 @@ Enforced by the draft review checker `check_fit_canvas.py` (rules R1–R8, below
 ## Limits
 - The fit canvas keeps the stills' 4 px margin, not 24 px. The 14-window QA of every pinned clip still places it on screen, inside the safe area and overlap-free in 14/14 windows.
 - R1–R7 cannot detect a pixel edit when the manifest is rehashed consistently. That is what R8's pins are for; a re-pin needs a review.
+- The pins registry is trusted input; `--pin` and `--pins` must be given together (otherwise a usage error, exit 2).
+- Unchanged, not checked by R1–R7 (all caught by R8 pins): `base_ref`/`original_ref` strings, moving-frame `base_sha256`, extra or duplicate manifest entries, `tEXt`/`acTL` ancillary chunks and bytes after `IEND`.
+- "Untagged = sRGB" follows the PNG/W3C default; the checker cannot prove the pixel values were authored in sRGB, only that no tag claims otherwise.
 - Eggs, nest and tub are unaffected by this addendum.
