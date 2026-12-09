@@ -58,11 +58,12 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     private final class House {
         let index: Int
-        let node = SKNode()
+        /// The placed container on the street that holds this house's body, door (with its letter) and window peek.
+        let node: SKNode
         let body: SKSpriteNode
         let door: SKSpriteNode
         var wiggleAt: TimeInterval = -9
-        init(index: Int, body: SKSpriteNode, door: SKSpriteNode) { self.index = index; self.body = body; self.door = door }
+        init(index: Int, node: SKNode, body: SKSpriteNode, door: SKSpriteNode) { self.index = index; self.node = node; self.body = body; self.door = door }
     }
 
     private let cam = SKCameraNode()
@@ -274,7 +275,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         peek.position = CGPoint(x: -houseW * 0.25, y: houseW * 0.78); peek.zPosition = 3
         peek.run(.repeatForever(.sequence([.moveBy(x: 0, y: 6, duration: 0.9), .moveBy(x: 0, y: -6, duration: 0.9)])))
         n.addChild(peek)
-        return House(index: i, body: body, door: door)
+        return House(index: i, node: n, body: body, door: door)
     }
 
     // MARK: Interiors

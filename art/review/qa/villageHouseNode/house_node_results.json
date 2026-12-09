@@ -1,0 +1,97 @@
+{
+ "behaviour": {
+  "candidate": {
+   "binding": "container",
+   "camera_bounds": [
+    0.0,
+    10030.0
+   ],
+   "first_camera_x": 240.72,
+   "quest_letters_after_scrolling_to_K": "hijklmn",
+   "taps_on_each_visible_house_open": "abcdefghijklmnopqrstuvwxyz",
+   "voiceover_camera_x_after": 4012.0,
+   "voiceover_next_x5_from_A": "bcdef",
+   "window": "iPad 13\" landscape"
+  },
+  "production_49326ac": {
+   "binding": "detached",
+   "camera_bounds": [
+    0.0,
+    0.0
+   ],
+   "first_camera_x": 0.0,
+   "quest_letters_after_scrolling_to_K": "abcd",
+   "taps_on_each_visible_house_open": "a.........................",
+   "voiceover_camera_x_after": 0.0,
+   "voiceover_next_x5_from_A": "bbbbb",
+   "window": "iPad 13\" landscape"
+  }
+ },
+ "candidate": {
+  "fails": 0,
+  "first_fails": [],
+  "model": {
+   "binding": "container",
+   "builds": 1,
+   "index_expr": "i",
+   "missing": [],
+   "rebuild_on_resize": false,
+   "wiggle_triggers": 0
+  },
+  "stats": {
+   "boundary_taps": 11760,
+   "drags": 28,
+   "quests": 280,
+   "resizes": 84,
+   "taps": 13440,
+   "vo_steps": 784
+  }
+ },
+ "candidate_tampers": {
+  "T1 detached node restored (production 49326ac)": {
+   "applied": true,
+   "fails": 4530
+  },
+  "T2 one node reused for every house": {
+   "applied": true,
+   "fails": 4614
+  },
+  "T3 indices shifted by one": {
+   "applied": true,
+   "fails": 19013
+  },
+  "T4 camera math reversed": {
+   "applied": true,
+   "fails": 19702
+  },
+  "T5 houses rebuilt on resize": {
+   "applied": true,
+   "fails": 85
+  }
+ },
+ "production_49326ac": {
+  "examples": [
+   "Stage Manager short window: tracked house x not distinct (1 distinct)",
+   "Stage Manager short window: house 0 tracks detached0 at 0.0, not container n0 at 0.0",
+   "Stage Manager short window: house 0 door/letter/peek not children of its tracked node",
+   "Stage Manager short window: house 1 tracks detached1 at 0.0, not container n1 at 401.2",
+   "Stage Manager short window: house 1 door/letter/peek not children of its tracked node",
+   "Stage Manager short window: house 2 tracks detached2 at 0.0, not container n2 at 802.4",
+   "Stage Manager short window: house 2 door/letter/peek not children of its tracked node",
+   "Stage Manager short window: house 3 tracks detached3 at 0.0, not container n3 at 1203.6",
+   "Stage Manager short window: house 3 door/letter/peek not children of its tracked node",
+   "Stage Manager short window: house 4 tracks detached4 at 0.0, not container n4 at 1604.8",
+   "Stage Manager short window: house 4 door/letter/peek not children of its tracked node",
+   "Stage Manager short window: house 5 tracks detached5 at 0.0, not container n5 at 2006.0"
+  ],
+  "fails": 4530,
+  "model": {
+   "binding": "detached",
+   "builds": 1,
+   "index_expr": "i",
+   "missing": [],
+   "rebuild_on_resize": false,
+   "wiggle_triggers": 0
+  }
+ }
+}
