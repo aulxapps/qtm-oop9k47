@@ -1,0 +1,36 @@
+accepted still obj_baby_trex.png (610, 884): box (np.int64(4), np.int64(4), np.int64(606), np.int64(880)); fringe 0.00%; edge vs nearest opaque +12; dark (pupils) 8.03%
+names: 8 files, exactly baby_trex_eat_00..07 with no gap/extra: True
+baby_trex_eat_00: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.85%  ok
+baby_trex_eat_01: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.88%  ok
+baby_trex_eat_02: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.97%  ok
+baby_trex_eat_03: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.96%  ok
+baby_trex_eat_04: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.98%  ok
+baby_trex_eat_05: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +14; dark 7.97%  ok
+baby_trex_eat_06: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.92%  ok
+baby_trex_eat_07: (760, 900) RGBA; margin clear True; bottom-centre (bottom 874, centre x 380) True; clear px colour 0; fringe 0.00%; edge vs nearest opaque +13; dark 7.86%  ok
+one canvas for the clip: True
+frame 00 vs the still scaled to the same box: mean colour difference 3.61 levels on 384843 opaque px
+palette distance to the still per frame (0 = identical colour distribution): 0.009, 0.012, 0.016, 0.017, 0.017, 0.017, 0.015, 0.010
+head position (x, y) per frame: (366,196), (366,214), (366,233), (366,247), (366,237), (366,244), (366,225), (366,206)
+head travel per frame step (px): 18, 19, 13, 10, 7, 19, 20; largest 20 px; 07 vs 00 10 px (the scene then restores the still)
+loop: 07 -> 00 head step 10 px (other steps 7-20 px); mean colour change 07 -> 00 12.72 (other steps 9.51-17.60); 8 distinct frames True
+Car Wash layout: 14 window shapes; tools/pots/drive/Panda/back button/car overlap + safe-area checks; smallest tool hit radius 26.7 pt
+
+iPhone 17 Pro portrait                 402x874: sprite 54x68 pt; baby 53x68 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.7 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone 17 Pro landscape                874x402: sprite 54x68 pt; baby 53x68 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.7 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone SE portrait                     375x667: sprite 50x64 pt; baby 50x63 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.6 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone SE landscape                    667x375: sprite 50x64 pt; baby 50x63 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.6 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone Pro Max portrait                440x956: sprite 59x75 pt; baby 58x74 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.8 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPad 13" portrait                      1032x1376: sprite 138x175 pt; baby 137x174 pt; clip start: 22.3% narrower, 4.9% shorter, feet +4.3 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPad 13" landscape                     1376x1032: sprite 138x175 pt; baby 137x174 pt; clip start: 22.3% narrower, 4.9% shorter, feet +4.3 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPad Split View 1/3                    320x1032: sprite 43x54 pt; baby 42x54 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.3 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPad Split View 1/2 landscape          678x1032: sprite 91x115 pt; baby 90x114 pt; clip start: 22.3% narrower, 4.9% shorter, feet +2.8 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPad Slide Over                        320x960: sprite 43x54 pt; baby 42x54 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.3 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+Stage Manager short window             700x420: sprite 56x71 pt; baby 56x71 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.7 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone Duo outer (compact)             390x844: sprite 52x66 pt; baby 52x66 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.6 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone Duo inner (asymmetric insets)   900x860: sprite 115x146 pt; baby 114x145 pt; clip start: 22.3% narrower, 4.9% shorter, feet +3.6 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+iPhone Duo Split View half             448x860: sprite 60x76 pt; baby 59x75 pt; clip start: 22.3% narrower, 4.9% shorter, feet +1.9 pt; all frames on screen True, in safe area True; overlaps nothing; stands on the drawn nest
+placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)
+
+fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %
+RESULT: pass

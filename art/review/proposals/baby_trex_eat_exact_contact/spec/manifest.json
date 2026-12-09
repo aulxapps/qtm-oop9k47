@@ -1,0 +1,65 @@
+{
+ "status": "review-only repair candidate; not adopted, not bundled, no canvas chosen",
+ "set": "spec",
+ "canvas": "760x900",
+ "original_ref": "claude/dino-nursery-candidate-04@046ed101d116dea8ba3197258f519e120fa79d20",
+ "original_dir": "art/review/flagships/dinoNursery",
+ "still": "PoopMachine/Art/Objects/obj_baby_trex.png sha256 1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+ "repair": {
+  "path": "art/review/qa/dinoTrexEatExactContact/repair_contact.py",
+  "sha256": "19f10b18759849ff4d473c37bdb8aa593e6b7f542baf180fcfa1d68c60f0750c",
+  "contact_rows": 10,
+  "blend_rows": 14,
+  "method_from": "claude/dino-longneck-eat-exact-contact@54491054333b4b1044ed12b180e7f8a0951feb62"
+ },
+ "files": [
+  {
+   "file": "baby_trex_eat_00.png",
+   "sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "original_sha256": "0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38",
+   "source": "byte copy of the original frame 00"
+  },
+  {
+   "file": "baby_trex_eat_01.png",
+   "sha256": "08c83f0cb0fa6eb6a2cf30023189e0b7bfe5624a051bded23c1da4e18ed47123",
+   "original_sha256": "811bcb7272233eeb99421da441ca1926532fa5b7d323d82a55c94aab6a2d7693",
+   "source": "original frame 01 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_trex_eat_02.png",
+   "sha256": "4f868b85c8b52586d51cbd7493e8fae8ed1138557d2bac12231b14173346455a",
+   "original_sha256": "9204e54f53d2cd46b68cd6c1f4812401be9513aac48bf34ba842f8079241784c",
+   "source": "original frame 02 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_trex_eat_03.png",
+   "sha256": "bd2f1666ca60e36de41db43f9fb101d6bc7a8dda98aecfc132606eb3da4f4b8a",
+   "original_sha256": "f6f17487536600f2803726c79c01d237c0e22944f33f5918f308d45f424231d1",
+   "source": "original frame 03 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_trex_eat_04.png",
+   "sha256": "a4449f032977d596bfa490871a52917705e551b880b418c434a22f004139d0e8",
+   "original_sha256": "a298903e57ad865114984815de52ca03bf054213210fe09f79ecddac885ec67f",
+   "source": "original frame 04 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_trex_eat_05.png",
+   "sha256": "1bde62361928987a750528e95def71e088c8b69524b8f1a6a6749eef3a5ce725",
+   "original_sha256": "018ba8024eb384e0d877532bf2d4ba878801737f19d8b424dd7e68dc495317f0",
+   "source": "original frame 05 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_trex_eat_06.png",
+   "sha256": "f945339ca557420c83081b507b17ccaff5dded2ad78ee3a675db8c4cf7cc7526",
+   "original_sha256": "a271e9870d92872ba415bf1d9e7e9ba2ca18f24770a95d66c76283877bfeb911",
+   "source": "original frame 06 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  },
+  {
+   "file": "baby_trex_eat_07.png",
+   "sha256": "1c6c70f2c0b6cc2d62f5982b7c545431c3092be6f15acf4663da87020936c72f",
+   "original_sha256": "9e8a3ae4d33beba0fe738e9ac58ba753e8c5318d1d77a8179028ba301b67c33f",
+   "source": "original frame 07 (art/review/flagships/dinoNursery @ 046ed10) with exact planted-foot contact (repair_contact.py)"
+  }
+ ]
+}

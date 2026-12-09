@@ -1,0 +1,20 @@
+PASS  inventory: no other T-rex eat contact-repair work on any remote branch  50 branches scanned
+PASS  originals untouched: candidate frames, manifests, generator, original QA and the still are byte-identical to 046ed10  21 files
+-- spec set
+PASS  spec: exactly frames 00..07; manifest sha256 match the files and original_sha256 match the original frames; repair tool hash pinned
+PASS  spec: frame 00 byte copy of the original frame 00  0a079a5487cebc25de5672240b4495a408d67ab064e16244594c2b1dde5a6f38
+PASS  spec: exact contact: every frame's (row, first x, last x, pixels) equals frame 00  frame 00 [873, 310, 361, 22]; before (moving) [[873, 310, 361, 23], [873, 310, 361, 23], [873, 310, 361, 23], [873, 310, 361, 23], [873, 310, 361, 23], [873, 310, 361, 23], [873, 310, 361, 22]]; after (moving) [[873, 310, 361, 22], [873, 310, 361, 22], [873, 310, 361, 22], [873, 310, 361, 22], [873, 310, 361, 22], [873, 310, 361, 22], [873, 310, 361, 22]]
+PASS  spec: above the correction boundary (rows < 850) every frame is byte-identical to the original; changes only in rows 850..899  changed rows 851..874; contact band rows >= 864
+PASS  spec: canvas and margin band kept (760x900; 24 px band max alpha 0); visible silhouette changes only inside the foot band (326 px across 7 frames)
+PASS  spec: deterministic rebuild byte for byte
+PASS  spec: loop continuity: each step within 0.5 of the original; loop 07 -> 00 no larger than the original + 0.5  steps [17.22, 17.51, 12.67, 11.0, 9.53, 16.31, 17.6] vs [17.22, 17.52, 12.67, 11.0, 9.53, 16.32, 17.61]; loop 12.73 vs 12.73
+-- fit set
+PASS  fit: exactly frames 00..07; manifest sha256 match the files and original_sha256 match the original frames; repair tool hash pinned
+PASS  fit: frame 00 byte copy of the original frame 00 (= the accepted still)  1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55
+PASS  fit: exact contact: every frame's (row, first x, last x, pixels) equals frame 00  frame 00 [879, 232, 285, 21]; before (moving) [[879, 232, 285, 24], [879, 232, 285, 24], [879, 232, 285, 24], [879, 232, 285, 24], [879, 232, 285, 24], [879, 232, 285, 24], [879, 232, 285, 23]]; after (moving) [[879, 232, 285, 21], [879, 232, 285, 21], [879, 232, 285, 21], [879, 232, 285, 21], [879, 232, 285, 21], [879, 232, 285, 21], [879, 232, 285, 21]]
+PASS  fit: above the correction boundary (rows < 856) every frame is byte-identical to the original; changes only in rows 856..883  changed rows 857..880; contact band rows >= 870
+PASS  fit: canvas and margin band kept (610x884; 4 px band faint alpha max [5, 5, 5, 5, 5, 5, 5, 5] (original [5, 5, 5, 5, 5, 5, 5, 5]; still 5), nothing visible (<= 8)); visible silhouette changes only inside the foot band (637 px across 7 frames)
+PASS  fit: deterministic rebuild byte for byte
+PASS  fit: loop continuity: each step within 0.5 of the original; loop 07 -> 00 no larger than the original + 0.5  steps [17.51, 17.47, 12.65, 11.01, 9.55, 16.29, 17.55] vs [17.52, 17.47, 12.66, 11.02, 9.55, 16.29, 17.56]; loop 13.08 vs 13.08
+PASS  unchanged checker 8a38a65 on the repaired spec folder: 8 pass, 0 fail  ok 8, fails 0
+PASS  unchanged checker 8a38a65 on the repaired fit folder: all 8 frames rejected by the 760x900 CSV rule (recorded; proposal only)  baby_trex_eat_00.png: is 610x884, expected 760x900
