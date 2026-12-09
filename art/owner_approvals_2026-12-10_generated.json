@@ -1,0 +1,137 @@
+{
+ "decision": "Owner approved all 22 generated OOPSY pictures shown on New_generated_art_for_approval.png, 10 Dec 2026 09:57 Adelaide, in chat (\"yes i have sign off\").",
+ "files": {
+  "PoopMachine/Art/Sprites/feelings_grumpy.png": {
+   "name": "feelings_grumpy",
+   "source": "face_grumpy",
+   "source_sha256": "a16eed6925e155d154db8de71095a8a364a07e311cf16a1e16de810237a6d190",
+   "sha256": "b621eb652783789fa362855a3458ff1d313ea3ef607625f72513459b380d929f"
+  },
+  "PoopMachine/Art/Objects/obj_haircut.png": {
+   "name": "obj_haircut",
+   "source": "obj_haircut",
+   "source_sha256": "b381665b5c4d503ab7c45702028ed6b4ed73b6416a0846b5ea61ee71d765bcca",
+   "sha256": "3e38dda3ff1e0624c844d03bbd407aa9c8425b882c941313ccdf8c5f9d4677da"
+  },
+  "PoopMachine/Art/Objects/obj_ear.png": {
+   "name": "obj_ear",
+   "source": "obj_ear",
+   "source_sha256": "21b021a472a486153171efcc79a0a888b722ec6741faab184e5961a59f93076d",
+   "sha256": "45696a6a4ff283a921e14079cd8c2b5f1232e02392f125df6c3f1aed78de5f68"
+  },
+  "PoopMachine/Art/Objects/obj_alien.png": {
+   "name": "obj_alien",
+   "source": "obj_alien",
+   "source_sha256": "18a17d6d2cc8cffbd12bf08fe968af3fa5f8b2faaaf6d4c1bb65efefdb82a96d",
+   "sha256": "c5e51bc0613f2e956508d1a620bdf40daa2e8b04a382e2b076dd50aec445f807"
+  },
+  "PoopMachine/Art/Objects/obj_cottage.png": {
+   "name": "obj_cottage",
+   "source": "obj_cottage",
+   "source_sha256": "3e3538b93461cea392c9195babd7e6e5d06b63bce9a59dc8e9ff77c5aaad29f8",
+   "sha256": "784e274a2a84801e4b18a204888d60bafbfed5c6c91d6701d9f66eb48a685480"
+  },
+  "PoopMachine/Art/Objects/obj_earth.png": {
+   "name": "obj_earth",
+   "source": "obj_earth",
+   "source_sha256": "2c233587db2efdfaace93edddcfe706b78f65f9b9ba87006da3031b8024f54e7",
+   "sha256": "076597148726457d6cb056d1730d7f279bc14e44af6b693f343d21bbbd1e5778"
+  },
+  "PoopMachine/Art/Objects/obj_finger_one.png": {
+   "name": "obj_finger_one",
+   "source": "obj_finger_one",
+   "source_sha256": "467c3e41237097153d0ba1806c36f9ea3974755803017d7521d33a70261582b9",
+   "sha256": "aecd51bdbcec39c072269161215b8a3cd7a0117463868cfee21bb06708d3bc87"
+  },
+  "PoopMachine/Art/Objects/obj_finger_two.png": {
+   "name": "obj_finger_two",
+   "source": "obj_finger_two",
+   "source_sha256": "0a50d0a5d839d33282594b693719216c04079846dc2d21a54f77f67c3d575d16",
+   "sha256": "6f3bd19e06a52b89772566900c00aed626b59733a0c2cf695106f6ec9501dd01"
+  },
+  "PoopMachine/Art/Objects/obj_flying_saucer.png": {
+   "name": "obj_flying_saucer",
+   "source": "obj_flying_saucer",
+   "source_sha256": "9f1ecd6519ce324982ab49e05e77159cb25722e12c3ab13a2214979676fd9085",
+   "sha256": "f133b04eb9301a7b5a7a20396782b161cca05a9edf185a5fa8bab85472878ba8"
+  },
+  "PoopMachine/Art/Objects/obj_hamburger.png": {
+   "name": "obj_hamburger",
+   "source": "obj_hamburger",
+   "source_sha256": "cb861c47d85cf45c358c682d63da0ef8078f1a80ce5384ceab16c70840149911",
+   "sha256": "aa58f3c173cadf794ced14f39576b0be2305d21b2a9ac4c88d0b0bf1105b14cb"
+  },
+  "PoopMachine/Art/Objects/obj_mop.png": {
+   "name": "obj_mop",
+   "source": "obj_mop",
+   "source_sha256": "23448f21816c515a64955a904e410877126a442690b7b4859f1b219b16b5ab02",
+   "sha256": "8e3f0a2a021d5ca113a05f63cd79162cdbbc48afc74d72d352f9af3fc4c72b89"
+  },
+  "PoopMachine/Art/Objects/obj_musical_note.png": {
+   "name": "obj_musical_note",
+   "source": "obj_musical_note",
+   "source_sha256": "ca48648aede1ede4c6e6a09f58fe20132cdaad947b20e4383e487ef9e8853d1e",
+   "sha256": "da993ef10f71568d30ccc564307011281e29bcb1bfab01924e7d36cc2a5e3377"
+  },
+  "PoopMachine/Art/Objects/obj_musical_notes.png": {
+   "name": "obj_musical_notes",
+   "source": "obj_musical_notes",
+   "source_sha256": "3ce0869b6ff0b42940dea7d2032d9e682277eb035ef9a853e7eb5206a07e54b7",
+   "sha256": "7e03b012a312a267b14aec24821109c7d92030053cdfcb9db79fcf8a88d83e3d"
+  },
+  "PoopMachine/Art/Objects/obj_pointing_hand.png": {
+   "name": "obj_pointing_hand",
+   "source": "obj_pointing_hand",
+   "source_sha256": "4b0ceea0913b4231bf12dca885be503fe7568b4854de6a6c4ae539fdbc96d2a7",
+   "sha256": "84960a6d1c8a4c785d7949f7e382910e5287915f173b9304927fdf47dc29f878"
+  },
+  "PoopMachine/Art/Objects/obj_puff.png": {
+   "name": "obj_puff",
+   "source": "obj_puff",
+   "source_sha256": "eb804cf5356fd8b0c7a5866870936e8f48ad89c9367a7787fe7734dc4d3614bb",
+   "sha256": "8753cb9f50417cbf13ed55c2522bd5df481c40f4f37146c4bca4b9156dc42b71"
+  },
+  "PoopMachine/Art/Objects/obj_queen.png": {
+   "name": "obj_queen",
+   "source": "obj_queen",
+   "source_sha256": "39214d952abd4d395ae0bdb0a6ec64c7c86119fee6c42149ec8db966b874ceb6",
+   "sha256": "ffdea3a703ab6797127b6d274f4409f4204b21975d5a0e5dc75c6c05b76e5bc3"
+  },
+  "PoopMachine/Art/Objects/obj_seedling.png": {
+   "name": "obj_seedling",
+   "source": "obj_seedling",
+   "source_sha256": "0c7374b3956a90e3b8c18833278620d86582ade4db88d0c1a2533f101b39f494",
+   "sha256": "8296dba619bd3c94bc4b9f456694575d0cffa811027ea402ee6efaac3468c175"
+  },
+  "PoopMachine/Art/Objects/obj_shower.png": {
+   "name": "obj_shower",
+   "source": "obj_shower",
+   "source_sha256": "9444fb3b19500011aad7772cdbf184fe957217e707d1a98132f7548818c6ed61",
+   "sha256": "87edf9c5c9547f668b3d22e726b2862aea4d751c46cebdb17f6ae3d98342a9c3"
+  },
+  "PoopMachine/Art/Objects/obj_sleeping_symbol.png": {
+   "name": "obj_sleeping_symbol",
+   "source": "obj_sleeping_symbol",
+   "source_sha256": "036e8fff78b6f0ec168ca51f180c83e13901cce5abb7754eb3641f00f9f11a09",
+   "sha256": "80a7dc47c7ed786adc4570f3553c829f99feec400d616a7b69ef377b5bc84830"
+  },
+  "PoopMachine/Art/Objects/obj_tulip.png": {
+   "name": "obj_tulip",
+   "source": "obj_tulip",
+   "source_sha256": "4216984ffe5489695152ab6e008e956699f6a5851df73a495628f3f9c6d6deb5",
+   "sha256": "cf54f44006f8aff7d39d901768501c924cbac6e818521d7271cf42012bb4d040"
+  },
+  "PoopMachine/Art/Objects/obj_wheat.png": {
+   "name": "obj_wheat",
+   "source": "obj_wheat",
+   "source_sha256": "e26793afb08f7cd49700e3ce733b55d061d1b9eea57ce72ad56b1f874083e78c",
+   "sha256": "2bf6f7cb9e29703f3153a1d663d2806534851565594893148140e02d14346c17"
+  },
+  "PoopMachine/Art/Objects/obj_yo_yo.png": {
+   "name": "obj_yo_yo",
+   "source": "obj_yo_yo",
+   "source_sha256": "bc2c5baaac8e27a4ba4e8b972805edf6e41e29685b95e558fae115342830e34d",
+   "sha256": "f5de3caa398a172aa32a99bb28f11b259004e2da66117c08e8aeb918cd3b9b82"
+  }
+ }
+}

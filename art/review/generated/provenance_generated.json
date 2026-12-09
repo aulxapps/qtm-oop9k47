@@ -9,7 +9,7 @@
    "intake": "scripts/ingest_generated.py --inspect: would be accepted (backdrop [132,213,168], subject 48%, near-black 0.0%)",
    "for_game": "feelings (original game; replaces the 😠 grumpy mood emoji)",
    "style_reference": "PoopMachine/Art/Sprites/feelings_happy.png, feelings_sad.png",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring",
+   "status": "owner approved 10 Dec 2026; bundled",
    "bundled_as": "feelings_grumpy"
   },
   "obj_haircut": {
@@ -20,7 +20,7 @@
    "intake": "scripts/ingest_generated.py --inspect: would be accepted (backdrop [124,210,159], subject 26%, near-black 0.0%)",
    "for_game": "original games (replaces the 💇 haircut emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_ear": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 3)",
@@ -30,7 +30,7 @@
    "original_png_sha256": "98cebc922d8c024816f2bc34db46af44b7449e304b6565fbfe0815b442d18d9f",
    "for_game": "bodyParts (replaces the 👂 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_alien": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 4)",
@@ -40,7 +40,7 @@
    "original_png_sha256": "2672eefc88a4fa8c18d022928d4802e4f78acb17be157892cad3d5d942da7cc9",
    "for_game": "spaceZoom (replaces the 👽 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_cottage": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 5)",
@@ -50,7 +50,7 @@
    "original_png_sha256": "6bf96751f47b704438e3cfed72fb2dd11d1b00a4002d1becd2715f5f6ab91827",
    "for_game": "trainJourney (replaces the 🏡 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_earth": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 6)",
@@ -60,7 +60,7 @@
    "original_png_sha256": "353618e64ee33a5d198e0e889b971fe08d9a7d896b9717007ffd5f990c1ed74d",
    "for_game": "spaceZoom (replaces the 🌎 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_finger_one": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 7)",
@@ -70,7 +70,7 @@
    "original_png_sha256": "0340da89393e16fb61b1596f1e77c7e5a29f03a98b75db19cc52526375c4ff9b",
    "for_game": "traceLetters (replaces the ☝️ emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_finger_two": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 8)",
@@ -80,7 +80,7 @@
    "original_png_sha256": "aaa59d36cb84462076009586463f8d83facd197ec843339854b23dde9d00879d",
    "for_game": "traceLetters (replaces the ✌️ emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_flying_saucer": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 9)",
@@ -90,7 +90,7 @@
    "original_png_sha256": "c4d299aee8f7b7dc6805c1642ec70274072df3372a56717b35deaecc8f7f9992",
    "for_game": "spaceZoom (replaces the 🛸 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_hamburger": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 10)",
@@ -100,7 +100,7 @@
    "original_png_sha256": "6f8603a887c2c78b7343c473855719efcc4a522e9ab6daf19cc6c98075272e54",
    "for_game": "monster (replaces the 🍔 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_mop": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 11)",
@@ -110,7 +110,7 @@
    "original_png_sha256": "886b01977736155fd52f443d2af6a1502ab21c5698720cb2120e43656faad1cd",
    "for_game": "dinoStomp (replaces the 🧹 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_musical_note": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 12)",
@@ -120,7 +120,7 @@
    "original_png_sha256": "72388431cad6839dc0001bbb2f4729922bbd7f6646120105cc96cb5fe5eba0d5",
    "for_game": "piano (replaces the 🎵 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_musical_notes": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 13)",
@@ -130,7 +130,7 @@
    "original_png_sha256": "1cfa88d54aa89b40851a5ca1cc64baac7c27f54e8bd6fa7aa202c4dcb8c314ce",
    "for_game": "piano (replaces the 🎶 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_pointing_hand": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 14)",
@@ -140,7 +140,7 @@
    "original_png_sha256": "2c25a53bdcfe6fc42c5b5bc7a7a9b43f0cdfba4cb8b1ba01cdde959343995aaf",
    "for_game": "balloon (replaces the 👆 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_puff": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 15)",
@@ -150,7 +150,7 @@
    "original_png_sha256": "5979b23f60613b700a9896268155ef6c0a7b9bf1b47285b154ab6006aca68bbf",
    "for_game": "balloon (replaces the 💨 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_queen": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 16)",
@@ -160,7 +160,7 @@
    "original_png_sha256": "439e1d331b0d30b4f8e9b016ed18b4b21687202a75b2a0b10194cfb286439667",
    "for_game": "abc (replaces the 👸 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_seedling": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 17)",
@@ -170,7 +170,7 @@
    "original_png_sha256": "569fe4f20c81eb99514eae07aaf506292c2fe7c0ac5eb6282b3a0156717ccd5e",
    "for_game": "writingGarden (replaces the 🌱 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_shower": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 18)",
@@ -180,7 +180,7 @@
    "original_png_sha256": "39616773b22e8d33f500b28fbb4b35a600ff50a72a6ad20afc06d28e0c06de25",
    "for_game": "bath (replaces the 🚿 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_sleeping_symbol": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 19)",
@@ -190,7 +190,7 @@
    "original_png_sha256": "8442b5c3e257045d265b4dbc4b8624bc0ed9ffea311b0ddb90bdcedc67e8c750",
    "for_game": "feelings (replaces the 💤 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_tulip": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 20)",
@@ -200,7 +200,7 @@
    "original_png_sha256": "a3722688275173873582d240c5857cd49ae49ea6bf5a4caac0f7cbfe1c767da7",
    "for_game": "writingGarden (replaces the 🌷 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_wheat": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 21)",
@@ -210,7 +210,7 @@
    "original_png_sha256": "aff72de8d1236731da30b13378fdd184c5c53aa7a4b428840f012acd3dec0ff0",
    "for_game": "trainJourney (replaces the 🌾 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   },
   "obj_yo_yo": {
    "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 22)",
@@ -220,7 +220,7 @@
    "original_png_sha256": "52c35632a545ea023bebc19af03a9753e99ef746b64326c2c81d3c9d095fffbe",
    "for_game": "abc (replaces the 🪀 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
-   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+   "status": "owner approved 10 Dec 2026; bundled"
   }
  }
 }
