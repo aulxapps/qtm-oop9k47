@@ -1,0 +1,9 @@
+source facts: 45/45 asserted verbatim; stars take no touches; pre-existing detached House.node (camera clamp pinned at x 0, street tap lookup sees x 0) still present: True
+coverage: first14 14 cases, problems 0; pairs182 182 cases, problems 0; phones_rotations 44 cases, problems 0; stage_manager 544 cases, problems 0; duo_fold 25 cases, problems 0; short_band_resizes 19952 cases, problems 0; safe_area_changes 122 cases, problems 0; thresholds 2000 cases, problems 0
+resize walks: 500 seeded walks (2941 steps): back at the build window the line is exactly the build line, no drift: True; adeb017 resize regression class (short window -> shorter): 0 remaining
+touch priority: 588 layouts x 101 scroll positions x 21x21 touch grid; violations 0; first layouts in this sweep where 313f367 door art enters the 70 pt circle: 436 (a superset sweep; the historical adeb017 harness run on 313f367 gives its own 151) - door touches off the visible mode surface: 260109 sampled, mode before 260109, house now 260109
+gesture semantics: tap on a door in the circle opens that house; drag scrolls and opens nothing; cancel clears; outside the circle unchanged: True
+tamper (each must be rejected): T1 rejected (1277); T2 rejected (511); T3 rejected (17); T4 rejected (1); T5 rejected (2421); T6 rejected (4541); T7 rejected (1281); T8 rejected (356); genuine candidate 0
+896x390 -> 1344x385 (24/20): door bottom vs drawn mode top: production 27.91 pt, 313f367 2.64 pt, candidate 4.00 pt; door top 105.2 / 80.0 / 81.3
+vertical room impossible (first layout, full-size door cannot clear both top bar and drawn mode floor): 409 windows, tallest 389.5 pt
+RESULT: pass (22883 layout cases; 588 touch layouts; 0 fails)
