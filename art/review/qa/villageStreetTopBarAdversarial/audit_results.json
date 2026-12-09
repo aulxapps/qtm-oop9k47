@@ -1,0 +1,478 @@
+{
+ "pins": {
+  "313f367:PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift": "0426d525941f3a5cc2560bfe79cfe37f5aefa6715978c7ff90cf2843ee3084b7",
+  "313f367:PoopMachine/Wonderverse/Logic/VillageControlsLayout.swift": "375a6b8519c96c4b1d7ed9df7c172ae5824ef9c2aa9a47e7025e751603673e2d",
+  "313f367:PoopMachine/Wonderverse/Library/GamePlayerView.swift": "07d5350b533a8be360aa21ce5435603500aad5ab1dbec051af36966923e50b8d",
+  "313f367:PoopMachine/Wonderverse/Kit/WonderKit.swift": "2a431cafa861598203061d4f45547236528ec6a9d837f20dde08cf823a2ea07a",
+  "313f367:scripts/check_carwash_layout.py": "4e174b12c4adff33868ec3939118647aa5f74a02f9d623415edb45cfdfee2152",
+  "313f367:PoopMachine/Wonderverse/Library/LibraryView.swift": "76580961ea989194a91198b26bfff345c000c194969671066a666f6bff86f589",
+  "49326ac:PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift": "07cb0c56bea658baa46e9a03813dc2e7f304b3929c260deb3b9170a930b8d019",
+  "49326ac:PoopMachine/Wonderverse/Logic/VillageControlsLayout.swift": "b120155e5eca0351b70c0898f6dfda9e0bf9dc91c2b6a8f634b07e7e4a593956"
+ },
+ "source_facts": {
+  "asserted": 39,
+  "missing": [],
+  "camera_writes": [
+   "",
+   "x"
+  ]
+ },
+ "sign_proof": {
+  "window": "iPhone SE landscape 667x375 (0,0,0,0)",
+  "door_top_scene_y_up": [
+   109.3,
+   91.5
+  ],
+  "door_top_swiftui_y_down": [
+   78.2,
+   96.0
+  ],
+  "back_button_scene": [
+   -319.5,
+   105.5,
+   -247.5,
+   177.5
+  ],
+  "back_bottom_swiftui_y_down": 82.0,
+  "clearance_back": [
+   -3.8,
+   14.0
+  ],
+  "clearance_stars": [
+   -13.8,
+   4.0
+  ],
+  "swiftui_back_equals_layout_model": true,
+  "ok": true
+ },
+ "findings": {
+  "mode_touch_circle": {
+   "claim": "the candidate keeps doors 4 pt above the DRAWN mode button (150x70) but touchesBegan takes any touch within 70 pt of its centre first",
+   "first_layout_cases_where_candidate_newly_puts_door_art_inside_the_touch_circle": 151,
+   "examples": [
+    [
+     "14:iPhone SE landscape",
+     -78.5,
+     -70.5,
+     -60.7
+    ],
+    [
+     "landscape (667, 375, (0, 0, 0, 0))",
+     -78.5,
+     -70.5,
+     -60.7
+    ],
+    [
+     "stage (640, 375, (0, 0, 0, 0))",
+     -78.5,
+     -70.5,
+     -60.7
+    ],
+    [
+     "stage (704, 375, (0, 0, 0, 0))",
+     -78.5,
+     -70.5,
+     -60.7
+    ]
+   ],
+   "impact": "taps on the lowest few pt of a door scrolled to the bottom-right toggle the mode instead of opening the house; the house tap zone itself (groundY-20 ...) already overlapped that circle at the baseline, so this is a visual/touch mismatch on the door art, not a new unreachable control"
+  },
+  "house_tap_zone": {
+   "claim": "doors are not hit-tested: touchesEnded opens a house anywhere in |dx| < 0.55 houseW, groundY-20 < y < groundY+1.3 houseW",
+   "note": "so the candidate is a VISUAL separation of door art from the top bar; the house tap zone (and the house roof / window peek art) still reaches under the top bar on iPhone SE landscape at baseline and candidate alike (tap zone top 356.7 pt vs screen top 187.5); the SwiftUI back button sits above the SpriteView and still wins its own taps"
+  },
+  "runtime_dependencies_not_modelled": [
+   "SafeArea.* is read from the key window when build() runs (didMove, size.width > 10); with no key window it falls back to top 44 / bottom 20, and a build during a transient size or before the window has its final insets fixes groundY from those values (camera refit later only rescales)",
+   "build-time size: designSize is whatever size the scene had at its first didMove; the SpriteView may present at an intermediate size during a transition",
+   "Stage Manager / Split View inset values and minimum window heights are assumed from the 14 reviewed windows, not measured",
+   "hud is invisible at first (alpha 0) and fades in later; the stars clearance applies whenever it shows",
+   "SpriteKit camera transform (screen = (world - camera) / scale, camera children counter-scaled by setScale(k)) is standard SpriteKit behaviour, not executed here"
+  ]
+ },
+ "tamper": {
+  "genuine_candidate_problems": 0,
+  "T1 sign of the usual line reversed": 319,
+  "T2 offset direction reversed (door top added)": 53,
+  "T3 back-button clearance removed": 26,
+  "T4 stars clearance removed": 27,
+  "T5 mode clearance removed": 13,
+  "T6 normal layout changed (0.18 -> 0.17)": 319,
+  "T7 mode floor dropped (no max)": 13,
+  "T8 lowers every window by 1 pt": 319,
+  "T9 oscillating resize (groundY flips on every didChangeSize)": 1
+ },
+ "candidate_verdict": {
+  "first_layout_contract_breaches": 0,
+  "regressions_vs_baseline": 71,
+  "regression_examples": [
+   [
+    "stress resize (795.687, 361.016, (20, 0, 0, 0))->(816.886, 345.395, (20, 0, 0, 0))",
+    [
+     "REG: door now within 4 pt of the drawn mode button (0.28, baseline 35.03)"
+    ]
+   ],
+   [
+    "band resize (896, 390, (24, 20, 0, 0))->(1344, 385, (24, 20, 0, 0))",
+    [
+     "REG: door now within 4 pt of the drawn mode button (2.64, baseline 27.91)"
+    ]
+   ],
+   [
+    "band resize (704, 390, (24, 20, 0, 0))->(704, 375, (24, 20, 0, 0))",
+    [
+     "REG: door now within 4 pt of the drawn mode button (-0.08, baseline 24.54)"
+    ]
+   ],
+   [
+    "band resize (1088, 390, (24, 20, 0, 0))->(1088, 380, (24, 20, 0, 0))",
+    [
+     "REG: door now within 4 pt of the drawn mode button (1.28, baseline 26.23)"
+    ]
+   ],
+   [
+    "band resize (768, 390, (24, 20, 0, 0))->(704, 375, (24, 20, 0, 0))",
+    [
+     "REG: door now within 4 pt of the drawn mode button (3.92, baseline 27.38)"
+    ]
+   ],
+   [
+    "band resize (704, 390, (24, 20, 0, 0))->(768, 375, (24, 20, 0, 0))",
+    [
+     "REG: door now within 4 pt of the drawn mode button (-0.08, baseline 24.54)"
+    ]
+   ]
+  ],
+  "resize_shortfalls": 1830,
+  "resize_shortfalls_identical_to_baseline": 887,
+  "resize_shortfalls_improved_but_not_cleared": 943,
+  "resize_examples": [
+   [
+    "real resize (608.324, 385.727, (0, 0, 0, 0))->(435.175, 400.177, (0, 0, 0, 0))",
+    [
+     "RESIZE: door top within 4 pt of the stars (-7.20)"
+    ]
+   ],
+   [
+    "real resize (628.374, 545.67, (24, 20, 0, 0))->(343.233, 380.762, (24, 20, 0, 0))",
+    [
+     "RESIZE: door top within 4 pt of the stars (-14.54)"
+    ]
+   ],
+   [
+    "stress resize (1138.261, 411.327, (0, 21, 47, 47))->(902.803, 347.825, (0, 21, 47, 47))",
+    [
+     "RESIZE: door top within 4 pt of the stars (0.41)"
+    ]
+   ],
+   [
+    "stress resize (1342.144, 382.634, (24, 20, 0, 0))->(1075.047, 361.063, (24, 20, 0, 0))",
+    [
+     "RESIZE: door top within 8 pt of the back button (6.70)"
+    ]
+   ]
+  ],
+  "regression_class": {
+   "what": "door bottom closer than 4 pt to the DRAWN mode button after a live resize (baseline kept >= 4 pt)",
+   "count": 71,
+   "all_after_resize": true,
+   "all_to_a_shorter_window": true,
+   "all_built_with_lowered_line": true,
+   "built_heights": [
+    361.0,
+    395
+   ],
+   "shown_heights": [
+    345.4,
+    385
+   ],
+   "worst_clearance_pt": -0.077,
+   "actual_overlaps": 12,
+   "cause": "streetGroundY runs once at build; didChangeSize only rescales the camera, so a street lowered for a short window keeps its line when the window gets shorter still, and the new (higher) mode button meets the lowered doors"
+  }
+ },
+ "cases": 26683,
+ "matrix_14": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "line": [
+    -157.32,
+    -157.32
+   ],
+   "door_top": [
+    -40.258,
+    -40.258
+   ],
+   "back_bottom": 293.0,
+   "stars_bottom": 237.0,
+   "mode_top": -321.0,
+   "mode_touch_top": -286.0,
+   "door_bottom": [
+    -152.818,
+    -152.818
+   ],
+   "door_w": 94.55
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "line": [
+    -72.36,
+    -72.36
+   ],
+   "door_top": [
+    104.44,
+    104.44
+   ],
+   "back_bottom": 119.0,
+   "stars_bottom": 109.0,
+   "mode_top": -98.0,
+   "mode_touch_top": -63.0,
+   "door_bottom": [
+    -65.56,
+    -65.56
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone SE portrait",
+   "line": [
+    -120.06,
+    -120.06
+   ],
+   "door_top": [
+    -10.86,
+    -10.86
+   ],
+   "back_bottom": 231.5,
+   "stars_bottom": 175.5,
+   "mode_top": -251.5,
+   "mode_touch_top": -216.5,
+   "door_bottom": [
+    -115.86,
+    -115.86
+   ],
+   "door_w": 88.2
+  },
+  {
+   "window": "iPhone SE landscape",
+   "line": [
+    -67.5,
+    -85.3
+   ],
+   "door_top": [
+    109.3,
+    91.5
+   ],
+   "back_bottom": 105.5,
+   "stars_bottom": 95.5,
+   "mode_top": -105.5,
+   "mode_touch_top": -70.5,
+   "door_bottom": [
+    -60.7,
+    -78.5
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "line": [
+    -172.08,
+    -172.08
+   ],
+   "door_top": [
+    -43.952,
+    -43.952
+   ],
+   "back_bottom": 334.0,
+   "stars_bottom": 354.0,
+   "mode_top": -362.0,
+   "mode_touch_top": -327.0,
+   "door_bottom": [
+    -167.152,
+    -167.152
+   ],
+   "door_w": 103.488
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "line": [
+    -247.68,
+    -247.68
+   ],
+   "door_top": [
+    -70.88,
+    -70.88
+   ],
+   "back_bottom": 582.0,
+   "stars_bottom": 596.0,
+   "mode_top": -586.0,
+   "mode_touch_top": -551.0,
+   "door_bottom": [
+    -240.88,
+    -240.88
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "line": [
+    -185.76,
+    -185.76
+   ],
+   "door_top": [
+    -8.96,
+    -8.96
+   ],
+   "back_bottom": 410.0,
+   "stars_bottom": 424.0,
+   "mode_top": -414.0,
+   "mode_touch_top": -379.0,
+   "door_bottom": [
+    -178.96,
+    -178.96
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "line": [
+    -185.76,
+    -185.76
+   ],
+   "door_top": [
+    -92.576,
+    -92.576
+   ],
+   "back_bottom": 410.0,
+   "stars_bottom": 354.0,
+   "mode_top": -414.0,
+   "mode_touch_top": -379.0,
+   "door_bottom": [
+    -182.176,
+    -182.176
+   ],
+   "door_w": 75.264
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "line": [
+    -185.76,
+    -185.76
+   ],
+   "door_top": [
+    -8.96,
+    -8.96
+   ],
+   "back_bottom": 410.0,
+   "stars_bottom": 424.0,
+   "mode_top": -414.0,
+   "mode_touch_top": -379.0,
+   "door_bottom": [
+    -178.96,
+    -178.96
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPad Slide Over",
+   "line": [
+    -172.8,
+    -172.8
+   ],
+   "door_top": [
+    -79.616,
+    -79.616
+   ],
+   "back_bottom": 374.0,
+   "stars_bottom": 318.0,
+   "mode_top": -378.0,
+   "mode_touch_top": -343.0,
+   "door_bottom": [
+    -169.216,
+    -169.216
+   ],
+   "door_w": 75.264
+  },
+  {
+   "window": "Stage Manager short window",
+   "line": [
+    -75.6,
+    -75.6
+   ],
+   "door_top": [
+    101.2,
+    101.2
+   ],
+   "back_bottom": 128.0,
+   "stars_bottom": 118.0,
+   "mode_top": -128.0,
+   "mode_touch_top": -93.0,
+   "door_bottom": [
+    -68.8,
+    -68.8
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "line": [
+    -151.92,
+    -151.92
+   ],
+   "door_top": [
+    -38.352,
+    -38.352
+   ],
+   "back_bottom": 281.0,
+   "stars_bottom": 225.0,
+   "mode_top": -306.0,
+   "mode_touch_top": -271.0,
+   "door_bottom": [
+    -147.552,
+    -147.552
+   ],
+   "door_w": 91.728
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "line": [
+    -154.8,
+    -154.8
+   ],
+   "door_top": [
+    22.0,
+    22.0
+   ],
+   "back_bottom": 324.0,
+   "stars_bottom": 338.0,
+   "mode_top": -328.0,
+   "mode_touch_top": -293.0,
+   "door_bottom": [
+    -148.0,
+    -148.0
+   ],
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "line": [
+    -154.8,
+    -154.8
+   ],
+   "door_top": [
+    -24.342,
+    -24.342
+   ],
+   "back_bottom": 324.0,
+   "stars_bottom": 268.0,
+   "mode_top": -328.0,
+   "mode_touch_top": -293.0,
+   "door_bottom": [
+    -149.782,
+    -149.782
+   ],
+   "door_w": 105.37
+  }
+ ],
+ "fails": [],
+ "result": "pass"
+}

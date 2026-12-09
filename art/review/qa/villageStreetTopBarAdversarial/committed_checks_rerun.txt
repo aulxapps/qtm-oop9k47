@@ -1,0 +1,8 @@
+Re-run on an exact read-only checkout of 313f36755ef608a87cd2da2c4cc5828af22cacb9 (git worktree --detach):
+$ python3 scripts/check_village_street_layout.py
+Village street doors: 14 window shapes + 182 live-resize pairs + 1686 realistic size/inset sweeps + 1179 realistic resizes (iPad/Stage Manager, Duo fold, phone rotation); old formula fails only iPhone SE landscape (door top 109.3 pt vs back button bottom 105.5, stars bottom 95.5); candidate changes only iPhone SE landscape house line -67.5->-85.3 pt (door top 109.3->91.5), house size unchanged; pr
+portable exit 0
+$ python3 scripts/check_logic.py
+Village street doors: 14 window shapes + 182 live-resize pairs + 1686 realistic size/inset sweeps + 1179 realistic resizes (iPad/Stage Manager, Duo fold, phone rotation); old formula fails only iPhone SE landscape (door top 109.3 pt vs back button bottom 105.5, stars bottom 95.5); candidate changes 
+OK: all logic checks passed
+logic exit 0 (2m59s); docs/INVENTORY.md regenerated inside the disposable checkout only
