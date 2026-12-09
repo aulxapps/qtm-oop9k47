@@ -1,0 +1,19 @@
+Village street drag: 584 seeded gestures (7649 moves, 1280 reversals, 1106 clamped end frames, 191 mid-gesture resizes, 99 cancels, 124 second fingers) at 4 frame times and several zooms, Reduce Motion on/off; street follows the finger 1:1 on screen; tampers caught 6/6; 0 fails
+candidate: 0 fails; stats {"cancels": 99, "end_clamps": 1106, "frames": 25072, "gestures": 584, "moves": 7649, "resizes_mid_gesture": 191, "reversals": 1280, "second_touches": 124}
+tamper T1 missing scale: 10700 mismatches
+tamper T2 inverse scale: 10896 mismatches
+tamper T3 scaled threshold: 137 mismatches
+tamper T4 stale gesture anchor (no rebase on resize): 4160 mismatches
+tamper T5 inertia in view units: 2777 mismatches
+tamper T6 momentum kept on cancel: 1271 mismatches
+b7533b0 (before this fix): 12444 mismatches
+  e.g. (402, 874) shown (402, 874) resize step 9 dt 0.0167: camera: got 6510.3088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize step 10 dt 0.0500: camera: got 6519.3088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize step 11 dt 0.0083: camera: got 6564.3088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize step 12 dt 0.0083: camera: got 6564.8088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize step 13 dt 0.0167: camera: got 6584.8088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize step 14 dt 0.0167: camera: got 6587.8088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize step 15 dt 0.0167: camera: got 6588.3088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize inertia frame 0 dt 0.0167 calm False: got 6588.8088, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize inertia frame 1 dt 0.0167 calm False: got 6589.2688, want 6641.0400
+  e.g. (402, 874) shown (402, 874) resize inertia frame 2 dt 0.0167 calm False: got 6589.6920, want 6641.0400

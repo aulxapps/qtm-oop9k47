@@ -98,6 +98,9 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private var camStart = CGFloat(0)
     private var velocity: CGFloat = 0
     private var moved = false
+    /// Finger position (view points) at the previous move: velocity comes from it, not from UITouch.previousLocation,
+    /// so a gesture rebased by a live resize never measures a speed across two different window layouts.
+    private var panLast = CGPoint.zero
 
     override var ambience: AmbientLoop? { .birdsong }     // outdoor village, very quiet
 
@@ -142,6 +145,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     override func didChangeSize(_ oldSize: CGSize) {
         // Keep the open room, quest and camera position; the village camera re-fits the laid-out area.
         if built { refitForWindowChange(); relayoutStreetLine(); layoutControls() }
+        if built { rebasePanForResize() }
     }
 
     /// Window size the open room was built for (rooms are built in screen points when opened).
@@ -190,6 +194,15 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
             guard let parent = h.door.parent, !h.door.isHidden, h.door.alpha > 0.01, parent.alpha > 0.01 else { return false }
             return h.door.contains(touch.location(in: parent))
         }
+    }
+
+    /// A live resize (rotation, Stage Manager, Duo fold) changes the camera scale and the view coordinates under a finger.
+    /// Momentum from before the resize is dropped; a finger still down is re-anchored where it is now, at the camera's
+    /// current position, so the street neither jumps nor drifts, and that gesture can no longer end as a tap.
+    private func rebasePanForResize() {
+        velocity = 0
+        guard let p = panTouch else { return }
+        panStart = p.location(in: view); panLast = panStart; camStart = cam.position.x; moved = true
     }
 
     // MARK: Build
@@ -527,6 +540,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
             if VillageControlsLayout.modeTakesTouch(p, modeCentre: m, onVisibleDoor: door != nil) { toggleMode(); continue }
             guard panTouch == nil else { continue }
             panTouch = touch; panStart = touch.location(in: view); camStart = cam.position.x; velocity = 0; moved = false
+            panLast = panStart
             haloDoorHouse = door
         }
     }
@@ -537,9 +551,11 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
             return
         }
         guard let p = panTouch, touches.contains(p) else { return }
-        let now = p.location(in: view), prev = p.previousLocation(in: view)
+        let now = p.location(in: view), k = cam.xScale
         if abs(now.x - panStart.x) > 14 { moved = true }
-        if moved { cam.position.x = camStart - (now.x - panStart.x); velocity = (now.x - prev.x) / max(CGFloat(dt), 1.0 / 120) }
+        // view points are scene screen points (.resizeFill); the camera shows k world points per screen point
+        if moved { cam.position.x = camStart - (now.x - panStart.x) * k; velocity = (now.x - panLast.x) * k / max(CGFloat(dt), 1.0 / 120) }
+        panLast = now
     }
 
     override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
@@ -562,7 +578,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     }
 
     override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
-        panTouch = nil; haloDoorHouse = nil
+        panTouch = nil; haloDoorHouse = nil; velocity = 0        // a system cancel leaves no momentum
         for touch in touches { roomPlay?.touchCancelled(touch); roomTouches[touch] = nil }
     }
 

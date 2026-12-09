@@ -42,7 +42,6 @@ RULES = [
     'cam.position.x = max(houses.first!.node.position.x, min(houses.last!.node.position.x, cam.position.x))',
     "h.node.zRotation = k < 0.6 ? CGFloat(sin(k * 40) * exp(-k * 5)) * (CalmMotion.enabled ? 0.015 : 0.05) : 0",
     'if abs(now.x - panStart.x) > 14 { moved = true }',
-    'if moved { cam.position.x = camStart - (now.x - panStart.x); velocity = (now.x - prev.x) / max(CGFloat(dt), 1.0 / 120) }',
     'guard !moved else { return }', 'let local = p.location(in: street)',
     'if let h = houses.first(where: { abs($0.node.position.x - local.x) < houseW * 0.55 && local.y > groundY - 20 && local.y < groundY + houseW * 1.3 }) {',
     'return houses.indices.min { abs(houses[$0].node.position.x - cam.position.x) < abs(houses[$1].node.position.x - cam.position.x) }!',
@@ -62,6 +61,11 @@ def parse(src):
     # house line: production -0.18 H, or the street-layout candidate's streetGroundY (only the tap band's height uses it)
     line = 'street' if 'groundY = VillageControlsLayout.streetGroundY(width: W, height: H,' in src else 'production' if 'groundY = -H * 0.18' in src else None
     if line is None: missing.append('groundY = -H * 0.18 | VillageControlsLayout.streetGroundY')
+    # street pan: production form, or the drag-scale fix (camera displacement in world units = screen displacement * k;
+    # this check drags at k 1, where both forms move the camera by the finger distance)
+    if not any(f in src for f in ('if moved { cam.position.x = camStart - (now.x - panStart.x); velocity = (now.x - prev.x) / max(CGFloat(dt), 1.0 / 120) }',
+                                  'if moved { cam.position.x = camStart - (now.x - panStart.x) * k; velocity = (now.x - panLast.x) * k / max(CGFloat(dt), 1.0 / 120) }')):
+        missing.append('street pan line (production or drag-scale form)')
     cls = src[src.index('private final class House {'):]; cls = cls[:cls.index('\n    }\n')]
     ret = re.search(r'return House\(index: ([^,]+), (?:node: ([^,]+), )?body: body, door: door\)', src)
     if 'let node = SKNode()' in cls: binding = 'detached'
