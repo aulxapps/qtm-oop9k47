@@ -1,0 +1,18 @@
+Village street doors: 14 window shapes + 182 live-resize pairs + 1686 realistic size/inset sweeps + 1179 realistic resizes (iPad/Stage Manager, Duo fold, phone rotation); old formula fails only iPhone SE landscape (door top 109.3 pt vs back button bottom 105.5, stars bottom 95.5); candidate changes only iPhone SE landscape house line -67.5->-85.3 pt (door top 109.3->91.5), house size unchanged; pre-existing, unchanged (old layout identical): 218 cases; windows too short for a full-size door between top bar and mode button (improved, never worse, not claimed fixed): 152; 0 fails
+iPhone 17 Pro portrait                 house  225.1  line  -157.3 ->  -157.3  door top  -40.3 ->  -40.3  door bottom  -152.8  back bottom  293.0  stars bottom  237.0
+iPhone 17 Pro landscape                house  340.0  line   -72.4 ->   -72.4  door top  104.4 ->  104.4  door bottom   -65.6  back bottom  119.0  stars bottom  109.0
+iPhone SE portrait                     house  210.0  line  -120.1 ->  -120.1  door top  -10.9 ->  -10.9  door bottom  -115.9  back bottom  231.5  stars bottom  175.5
+iPhone SE landscape                    house  340.0  line   -67.5 ->   -85.3  door top  109.3 ->   91.5  door bottom   -78.5  back bottom  105.5  stars bottom   95.5
+iPhone Pro Max portrait                house  246.4  line  -172.1 ->  -172.1  door top  -44.0 ->  -44.0  door bottom  -167.2  back bottom  334.0  stars bottom  354.0
+iPad 13" portrait                      house  340.0  line  -247.7 ->  -247.7  door top  -70.9 ->  -70.9  door bottom  -240.9  back bottom  582.0  stars bottom  596.0
+iPad 13" landscape                     house  340.0  line  -185.8 ->  -185.8  door top   -9.0 ->   -9.0  door bottom  -179.0  back bottom  410.0  stars bottom  424.0
+iPad Split View 1/3                    house  179.2  line  -185.8 ->  -185.8  door top  -92.6 ->  -92.6  door bottom  -182.2  back bottom  410.0  stars bottom  354.0
+iPad Split View 1/2 landscape          house  340.0  line  -185.8 ->  -185.8  door top   -9.0 ->   -9.0  door bottom  -179.0  back bottom  410.0  stars bottom  424.0
+iPad Slide Over                        house  179.2  line  -172.8 ->  -172.8  door top  -79.6 ->  -79.6  door bottom  -169.2  back bottom  374.0  stars bottom  318.0
+Stage Manager short window             house  340.0  line   -75.6 ->   -75.6  door top  101.2 ->  101.2  door bottom   -68.8  back bottom  128.0  stars bottom  118.0
+iPhone Duo outer (compact)             house  218.4  line  -151.9 ->  -151.9  door top  -38.4 ->  -38.4  door bottom  -147.6  back bottom  281.0  stars bottom  225.0
+iPhone Duo inner (asymmetric insets)   house  340.0  line  -154.8 ->  -154.8  door top   22.0 ->   22.0  door bottom  -148.0  back bottom  324.0  stars bottom  338.0
+iPhone Duo Split View half             house  250.9  line  -154.8 ->  -154.8  door top  -24.3 ->  -24.3  door bottom  -149.8  back bottom  324.0  stars bottom  268.0
+pre-existing (36): door bottom reaches the mode button; e.g. rotation (320, 568, (47, 34, 0, 0)) -> (568, 320, (0, 21, 47, 47))
+pre-existing (218): door narrower than a 44 pt tap target; e.g. built iPhone 17 Pro portrait, shown iPhone 17 Pro landscape
+too short to clear both (152): tallest 375 pt; e.g. ['phone landscape (568, 320, (0, 0, 0, 0))', 'phone landscape (568, 320, (0, 21, 47, 47))', 'phone landscape (568, 320, (0, 21, 59, 59))']

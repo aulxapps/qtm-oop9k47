@@ -1,0 +1,9 @@
+Village street doors: 14 window shapes + 182 live-resize pairs + 1686 realistic size/inset sweeps + 1179 realistic resizes (iPad/Stage Manager, Duo fold, phone rotation); old formula fails only iPhone SE landscape (door top 109.3 pt vs back button bottom 105.5
+FAIL village street: VillageControlsLayout.swift no longer matches this mirror: 'static let groundFraction: CGFloat = 0.18, doorTopFraction: CGFloat = 0.52'
+FAIL village street: VillageControlsLayout.swift no longer matches this mirror: 'static let doorBottomFraction: CGFloat = 0.02'
+FAIL village street: VillageControlsLayout.swift no longer matches this mirror: 'static let doorBackClearance: CGFloat = 8, doorStarsClearance: CGFloat = 4, doorModeClearance: CGFloat = 4'
+FAIL village street: VillageControlsLayout.swift no longer matches this mirror: 'let topBar = min(L.backButton.minY - doorBackClearance, L.hud.y - hudSize.height / 2 - doorStarsClearance)'
+FAIL village street: VillageControlsLayout.swift no longer matches this mirror: 'let modeTop = L.mode.y + modeSize.height / 2 + doorModeClearance'
+FAIL village street: VillageControlsLayout.swift no longer matches this mirror: 'return max(min(usual, topBar - doorTopFraction * houseW), min(usual, modeTop - doorBottomFraction * houseW))'
+FAIL village street: AlphabetVillageScene.swift no longer matches this mirror: 'groundY = VillageControlsLayout.streetGroundY(width: W, height: H,'
+baseline-tree exit=1

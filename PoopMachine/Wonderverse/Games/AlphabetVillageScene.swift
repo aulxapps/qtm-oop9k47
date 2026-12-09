@@ -172,7 +172,10 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         let W = size.width, H = size.height
         houseW = min(W * 0.56, 340)
         spacing = houseW * 1.18
-        groundY = -H * 0.18
+        // door tops stay clear of the back button and stars (short landscape windows); every other window unchanged
+        groundY = VillageControlsLayout.streetGroundY(width: W, height: H,
+                                                      insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing),
+                                                      houseWidth: houseW)
         camera = cam
         addChild(cam)
         addChild(street)

@@ -64,6 +64,26 @@ struct VillageControlsLayout {
         return L
     }
 
+    /// Street geometry used by AlphabetVillageScene.makeHouse: the house line sits at `groundFraction` × H below the
+    /// window centre and each door's top edge at `doorTopFraction` × house width above it (door: 0.02…0.52 of the house).
+    static let groundFraction: CGFloat = 0.18, doorTopFraction: CGFloat = 0.52
+    static let doorBottomFraction: CGFloat = 0.02
+    /// Clear space kept between a door's top and the top bar (the back button incl. its 1.12× tap nudge, and the stars),
+    /// and between a door's bottom and the mode button.
+    static let doorBackClearance: CGFloat = 8, doorStarsClearance: CGFloat = 4, doorModeClearance: CGFloat = 4
+
+    /// Street house line (y up from the window centre): the usual -0.18 H, lowered only where a door would otherwise
+    /// reach the back button or the star counter (short landscape windows such as iPhone SE landscape), and never so far
+    /// that a door reaches the mode button. Houses, doors, hinges and letters keep their size and proportions; every
+    /// other window keeps exactly the previous line.
+    static func streetGroundY(width W: CGFloat, height H: CGFloat, insets ins: Insets, houseWidth houseW: CGFloat) -> CGFloat {
+        let L = compute(width: W, height: H, insets: ins)
+        let topBar = min(L.backButton.minY - doorBackClearance, L.hud.y - hudSize.height / 2 - doorStarsClearance)
+        let modeTop = L.mode.y + modeSize.height / 2 + doorModeClearance
+        let usual = -H * groundFraction
+        return max(min(usual, topBar - doorTopFraction * houseW), min(usual, modeTop - doorBottomFraction * houseW))
+    }
+
     /// Row of the street backdrop art (`village_bg`, 1024×1536) where the houses stand, measured from the top.
     static let backdropGroundRow: CGFloat = 1044, backdropHeight: CGFloat = 1536
 

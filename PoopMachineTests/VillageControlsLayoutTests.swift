@@ -30,4 +30,24 @@ final class VillageControlsLayoutTests: XCTestCase {
             XCTAssertGreaterThanOrEqual(L.objectSize, 88, name)
         }
     }
+
+    /// Twin of scripts/check_village_street_layout.py: street doors keep clear of the back button, the stars and the
+    /// mode button; only short landscape windows move the house line, house size never changes.
+    func testStreetDoorsClearTheTopBarAndModeButton() {
+        typealias V = VillageControlsLayout
+        for (name, W, H, ins) in windows {
+            let L = V.compute(width: W, height: H, insets: ins)
+            let houseW = min(W * 0.56, 340)
+            let g = V.streetGroundY(width: W, height: H, insets: ins, houseWidth: houseW)
+            let doorTop = g + V.doorTopFraction * houseW, doorBottom = g + V.doorBottomFraction * houseW
+            XCTAssertLessThanOrEqual(doorTop, L.backButton.minY - V.doorBackClearance + 0.001, "\(name): door under the back button")
+            XCTAssertLessThanOrEqual(doorTop, L.hud.y - V.hudSize.height / 2 - V.doorStarsClearance + 0.001, "\(name): door under the stars")
+            XCTAssertGreaterThanOrEqual(doorBottom, L.mode.y + V.modeSize.height / 2 + V.doorModeClearance - 0.001, "\(name): door on the mode button")
+            if name != "iPhone SE landscape" { XCTAssertEqual(g, -H * V.groundFraction, accuracy: 0.001, "\(name): house line moved") }
+        }
+        // the previous line (-0.18 H) put the iPhone SE landscape doors under the stars and the back button
+        let se = V.compute(width: 667, height: 375, insets: .init(top: 0, bottom: 0, left: 0, right: 0))
+        XCTAssertGreaterThan(-375 * V.groundFraction + V.doorTopFraction * 340, se.hud.y - V.hudSize.height / 2)
+        XCTAssertGreaterThan(-375 * V.groundFraction + V.doorTopFraction * 340, se.backButton.minY)
+    }
 }
