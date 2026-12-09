@@ -58,11 +58,12 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     private final class House {
         let index: Int
-        let node = SKNode()
+        /// The placed container on the street that holds this house's body, door (with its letter) and window peek.
+        let node: SKNode
         let body: SKSpriteNode
         let door: SKSpriteNode
         var wiggleAt: TimeInterval = -9
-        init(index: Int, body: SKSpriteNode, door: SKSpriteNode) { self.index = index; self.body = body; self.door = door }
+        init(index: Int, node: SKNode, body: SKSpriteNode, door: SKSpriteNode) { self.index = index; self.node = node; self.body = body; self.door = door }
     }
 
     private let cam = SKCameraNode()
@@ -77,6 +78,8 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private var spacing: CGFloat = 300
     private var houseW: CGFloat = 220
     private var groundY: CGFloat = 0
+    /// House whose visible door took a touch inside the mode button's touch circle (opened on a tap, dropped on drag/cancel).
+    private var haloDoorHouse: House?
     private var guided = false
     private var target: Int?
     private var stars = 0
@@ -95,6 +98,9 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private var camStart = CGFloat(0)
     private var velocity: CGFloat = 0
     private var moved = false
+    /// Finger position (view points) at the previous move: velocity comes from it, not from UITouch.previousLocation,
+    /// so a gesture rebased by a live resize never measures a speed across two different window layouts.
+    private var panLast = CGPoint.zero
 
     override var ambience: AmbientLoop? { .birdsong }     // outdoor village, very quiet
 
@@ -138,7 +144,8 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     override func didChangeSize(_ oldSize: CGSize) {
         // Keep the open room, quest and camera position; the village camera re-fits the laid-out area.
-        if built { refitForWindowChange(); layoutControls() }
+        if built { refitForWindowChange(); relayoutStreetLine(); layoutControls() }
+        if built { rebasePanForResize() }
     }
 
     /// Window size the open room was built for (rooms are built in screen points when opened).
@@ -166,13 +173,48 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         }
     }
 
+    /// Street line for the CURRENT window and safe area, recomputed from scratch after every live resize / rotation: the build
+    /// line seen through the refitted camera, lowered only where a door would reach the top bar, never onto the mode button.
+    /// It depends only on the build size, the camera scale and the current window (no drift, no oscillation). Houses keep
+    /// their size, door, hinge and letter; only their common line moves (each house's real parent node).
+    private func relayoutStreetLine() {
+        let k = cam.xScale
+        guard designSize.height > 1, k > 0 else { return }
+        let ins = VillageControlsLayout.Insets(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing)
+        let line = VillageControlsLayout.streetGroundY(width: size.width, height: size.height, insets: ins, houseWidth: houseW / k,
+                                                      usual: -designSize.height * VillageControlsLayout.groundFraction / k)
+        groundY = line * k
+        for h in houses { h.door.parent?.position.y = groundY }
+    }
+
+    /// The house whose door artwork is visible under the touch: the door's live frame in its own parent's space, so camera
+    /// scroll / scale and door animations are respected. nil when no door is visible there.
+    private func visibleDoorHouse(under touch: UITouch) -> House? {
+        houses.first { h in
+            guard let parent = h.door.parent, !h.door.isHidden, h.door.alpha > 0.01, parent.alpha > 0.01 else { return false }
+            return h.door.contains(touch.location(in: parent))
+        }
+    }
+
+    /// A live resize (rotation, Stage Manager, Duo fold) changes the camera scale and the view coordinates under a finger.
+    /// Momentum from before the resize is dropped; a finger still down is re-anchored where it is now, at the camera's
+    /// current position, so the street neither jumps nor drifts, and that gesture can no longer end as a tap.
+    private func rebasePanForResize() {
+        velocity = 0
+        guard let p = panTouch else { return }
+        panStart = p.location(in: view); panLast = panStart; camStart = cam.position.x; moved = true
+    }
+
     // MARK: Build
 
     private func build() {
         let W = size.width, H = size.height
         houseW = min(W * 0.56, 340)
         spacing = houseW * 1.18
-        groundY = -H * 0.18
+        // door tops stay clear of the back button and stars (short landscape windows); every other window unchanged
+        groundY = VillageControlsLayout.streetGroundY(width: W, height: H,
+                                                      insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing),
+                                                      houseWidth: houseW)
         camera = cam
         addChild(cam)
         addChild(street)
@@ -274,7 +316,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         peek.position = CGPoint(x: -houseW * 0.25, y: houseW * 0.78); peek.zPosition = 3
         peek.run(.repeatForever(.sequence([.moveBy(x: 0, y: 6, duration: 0.9), .moveBy(x: 0, y: -6, duration: 0.9)])))
         n.addChild(peek)
-        return House(index: i, body: body, door: door)
+        return House(index: i, node: n, body: body, door: door)
     }
 
     // MARK: Interiors
@@ -491,10 +533,15 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
                 roomTouches[touch] = pg.touchBegan(touch, at: touch.location(in: pg))
                 continue
             }
-            let cp = touch.location(in: cam)
-            if hypot(cp.x - modeButton.position.x, cp.y - modeButton.position.y) / cam.xScale < VillageControlsLayout.modeHitRadius { toggleMode(); continue }
+            let cp = touch.location(in: cam), k = cam.xScale
+            let p = CGPoint(x: cp.x / k, y: cp.y / k), m = CGPoint(x: modeButton.position.x / k, y: modeButton.position.y / k)
+            let inCircle = hypot(p.x - m.x, p.y - m.y) < VillageControlsLayout.modeHitRadius
+            let door = inCircle ? visibleDoorHouse(under: touch) : nil
+            if VillageControlsLayout.modeTakesTouch(p, modeCentre: m, onVisibleDoor: door != nil) { toggleMode(); continue }
             guard panTouch == nil else { continue }
             panTouch = touch; panStart = touch.location(in: view); camStart = cam.position.x; velocity = 0; moved = false
+            panLast = panStart
+            haloDoorHouse = door
         }
     }
 
@@ -504,9 +551,11 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
             return
         }
         guard let p = panTouch, touches.contains(p) else { return }
-        let now = p.location(in: view), prev = p.previousLocation(in: view)
+        let now = p.location(in: view), k = cam.xScale
         if abs(now.x - panStart.x) > 14 { moved = true }
-        if moved { cam.position.x = camStart - (now.x - panStart.x); velocity = (now.x - prev.x) / max(CGFloat(dt), 1.0 / 120) }
+        // view points are scene screen points (.resizeFill); the camera shows k world points per screen point
+        if moved { cam.position.x = camStart - (now.x - panStart.x) * k; velocity = (now.x - panLast.x) * k / max(CGFloat(dt), 1.0 / 120) }
+        panLast = now
     }
 
     override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
@@ -516,8 +565,10 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         }
         guard let p = panTouch, touches.contains(p) else { return }
         panTouch = nil
+        let haloDoor = haloDoorHouse; haloDoorHouse = nil
         guard !moved else { return }
         if let g = guide, g.contains(scenePoint: p.location(in: self), in: self) { g.poke(); return }
+        if let h = haloDoor { openRoom(h); return }          // a tap on a door inside the mode button's touch circle opens that house
         let local = p.location(in: street)
         if let h = houses.first(where: { abs($0.node.position.x - local.x) < houseW * 0.55 && local.y > groundY - 20 && local.y < groundY + houseW * 1.3 }) {
             openRoom(h)
@@ -527,7 +578,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     }
 
     override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
-        panTouch = nil
+        panTouch = nil; haloDoorHouse = nil; velocity = 0        // a system cancel leaves no momentum
         for touch in touches { roomPlay?.touchCancelled(touch); roomTouches[touch] = nil }
     }
 

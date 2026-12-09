@@ -1,0 +1,3 @@
+Village street doors: 14 window shapes + 182 live-resize pairs + 1686 realistic size/inset sweeps + 1179 realistic resizes (iPad/Stage Manager, Duo fold, phone rotation); old formula fails only iPhone SE landscape (door top 109.3 pt vs back button bottom 105.5, stars bottom 95.5); candidate changes only iPhone SE landscape house line -67.5->-85.3 pt (door top 109.3->91.5), house size unchanged; pre-existing, unchanged (old layout identical): 218 cases; windows too short for a full-size door between top bar and mode button (improved, never worse, not claimed fixed): 152; 0 fails
+OK: all logic checks passed
+Baseline 49326ac check_logic.py: OK: all logic checks passed (same session, before the change)

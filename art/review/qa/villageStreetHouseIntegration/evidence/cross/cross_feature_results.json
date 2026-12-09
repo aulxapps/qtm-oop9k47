@@ -1,0 +1,288 @@
+{
+ "house_only 53a0d57": {
+  "derived": {
+   "halo": false,
+   "halo_cancel": false,
+   "priority": false,
+   "rebuild": false,
+   "resize": "stale",
+   "street_line": false,
+   "tracked": "container"
+  },
+  "examples": [
+   "(874, 402, (0, 21, 62, 62)): line after resize to (874, 362, (0, 21, 62, 62)): got -72.36, want -82.407735",
+   "(874, 402, (0, 21, 62, 62)): containers on the line after resize: got [-72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36], want [-82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735]",
+   "(874, 402, (0, 21, 62, 62)): line after resize to (874, 362, (0, 21, 62, 62)): got -72.36, want -82.407735",
+   "(874, 402, (0, 21, 62, 62)): containers on the line after resize: got [-72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36], want [-82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735]"
+  ],
+  "mismatches": 3993,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "integration candidate": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "genuine",
+   "street_line": true,
+   "tracked": "container"
+  },
+  "examples": [],
+  "mismatches": 0,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "production 49326ac": {
+  "derived": {
+   "halo": false,
+   "halo_cancel": false,
+   "priority": false,
+   "rebuild": false,
+   "resize": "stale",
+   "street_line": false,
+   "tracked": "detached"
+  },
+  "examples": [
+   "(402, 874, (62, 34, 0, 0)): tracked node is the rendered container: got [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], want [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]",
+   "(402, 874, (62, 34, 0, 0)): first-frame camera: got 0.0, want 159.38496",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1000000.0: got 0.0, want 6641.04",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1939.1836800000003: got 0.0, want 1939.18368"
+  ],
+  "mismatches": 115663,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "result": "pass",
+ "street_only a432abf": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "genuine",
+   "street_line": true,
+   "tracked": "detached"
+  },
+  "examples": [
+   "(402, 874, (62, 34, 0, 0)): tracked node is the rendered container: got [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], want [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]",
+   "(402, 874, (62, 34, 0, 0)): first-frame camera: got 0.0, want 159.38496",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1000000.0: got 0.0, want 6641.04",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1939.1836800000003: got 0.0, want 1939.18368"
+  ],
+  "mismatches": 114172,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "tamper: detached node restored": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "genuine",
+   "street_line": true,
+   "tracked": "detached"
+  },
+  "examples": [
+   "(402, 874, (62, 34, 0, 0)): tracked node is the rendered container: got [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], want [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]",
+   "(402, 874, (62, 34, 0, 0)): first-frame camera: got 0.0, want 159.38496",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1000000.0: got 0.0, want 6641.04",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1939.1836800000003: got 0.0, want 1939.18368"
+  ],
+  "mismatches": 114172,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "tamper: door beats the visible capsule": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "genuine",
+   "street_line": true,
+   "tracked": "container"
+  },
+  "examples": [
+   "door over the whole circle at (-68.0, -16.0): got False, want True",
+   "door over the whole circle at (-68.0, -14.0): got False, want True",
+   "door over the whole circle at (-68.0, -12.0): got False, want True",
+   "door over the whole circle at (-68.0, -10.0): got False, want True"
+  ],
+  "mismatches": 2421,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "tamper: drifting resize (from the current line)": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "drift",
+   "street_line": true,
+   "tracked": "container"
+  },
+  "examples": [
+   "(874, 402, (0, 21, 62, 62)): line after resize to (874, 402, (0, 21, 62, 62)): got -82.407735, want -72.36",
+   "(874, 402, (0, 21, 62, 62)): containers on the line after resize: got [-82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735], want [-72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36]",
+   "(874, 402, (0, 21, 62, 62))->(874, 402, (0, 21, 62, 62)): tap (-188.9733660227021, -93.08500963709572): got 4, want None",
+   "(874, 402, (0, 21, 62, 62)): line after resize to (874, 402, (0, 21, 62, 62)): got -82.407735, want -72.36"
+  ],
+  "mismatches": 865,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "tamper: old circular priority": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "genuine",
+   "street_line": true,
+   "tracked": "container"
+  },
+  "examples": [
+   "(874, 402, (0, 21, 62, 62)) cam 7334.8: edge tap (306.12, -65.39): got mode, want 19",
+   "(874, 402, (0, 21, 62, 62)) cam 7334.8: edge tap (288.0, -63.01): got mode, want 19",
+   "(874, 402, (0, 21, 62, 62)) cam 7334.8: edge tap (269.88, -65.39): got mode, want 19",
+   "(874, 402, (0, 21, 62, 62)) cam 7334.8: edge tap (288.0, -65.06): got mode, want 19"
+  ],
+  "mismatches": 2986,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "tamper: one node for every house": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "genuine",
+   "street_line": true,
+   "tracked": "shared"
+  },
+  "examples": [
+   "(402, 874, (62, 34, 0, 0)): distinct tracked nodes: got 1, want 26",
+   "(402, 874, (62, 34, 0, 0)): tracked node is the rendered container: got [True, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], want [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]",
+   "(402, 874, (62, 34, 0, 0)): first-frame camera: got 0.0, want 159.38496",
+   "(402, 874, (62, 34, 0, 0)): camera clamp 1000000.0: got 0.0, want 6641.04"
+  ],
+  "mismatches": 114326,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ },
+ "tamper: stale resize geometry": {
+  "derived": {
+   "halo": true,
+   "halo_cancel": true,
+   "priority": true,
+   "rebuild": false,
+   "resize": "stale",
+   "street_line": true,
+   "tracked": "container"
+  },
+  "examples": [
+   "(874, 402, (0, 21, 62, 62)): line after resize to (874, 362, (0, 21, 62, 62)): got -72.36, want -82.407735",
+   "(874, 402, (0, 21, 62, 62)): containers on the line after resize: got [-72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36], want [-82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735]",
+   "(874, 402, (0, 21, 62, 62)): line after resize to (874, 362, (0, 21, 62, 62)): got -72.36, want -82.407735",
+   "(874, 402, (0, 21, 62, 62)): containers on the line after resize: got [-72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36, -72.36], want [-82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735, -82.407735]"
+  ],
+  "mismatches": 546,
+  "stats": {
+   "calm_pairs": 88,
+   "drag_cancel": 80784,
+   "edge_taps": 97416,
+   "precedence": 3841,
+   "quests": 110,
+   "resize_steps": 132,
+   "scroll": 66,
+   "taps": 792,
+   "vo": 880
+  }
+ }
+}

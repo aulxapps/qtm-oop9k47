@@ -1,0 +1,432 @@
+{
+ "pins": {
+  "candidate:PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift": "7a09bcebb79c808bc121ec35bb30cf9a4aac20c4ef6d1b161ff54fa6a3cb111a",
+  "candidate:PoopMachine/Wonderverse/Logic/VillageControlsLayout.swift": "7fc45b82e3b19ba933335329a66bc9d5d9f5bf8deb204cd7c82a58985ad3d2e3",
+  "candidate:PoopMachine/Wonderverse/Library/GamePlayerView.swift": "07d5350b533a8be360aa21ce5435603500aad5ab1dbec051af36966923e50b8d",
+  "candidate:PoopMachine/Wonderverse/Kit/WonderKit.swift": "2a431cafa861598203061d4f45547236528ec6a9d837f20dde08cf823a2ea07a",
+  "candidate:scripts/check_carwash_layout.py": "4e174b12c4adff33868ec3939118647aa5f74a02f9d623415edb45cfdfee2152",
+  "49326ac:PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift": "07cb0c56bea658baa46e9a03813dc2e7f304b3929c260deb3b9170a930b8d019"
+ },
+ "preexisting_house_node_defect": false,
+ "se_landscape": {
+  "production": {
+   "door_top": 109.3,
+   "door_bottom": -60.7
+  },
+  "candidate": {
+   "door_top": 91.5,
+   "door_bottom": -78.5
+  },
+  "back_bottom": 105.5,
+  "stars_bottom": 95.5,
+  "mode_drawn_top": -105.5,
+  "mode_circle_top": -70.5
+ },
+ "touch": {
+  "cases": 588,
+  "violations": [],
+  "adeb017_touch_circle_cases": {
+   "cases": 436,
+   "door_points_in_circle": 260109,
+   "to_house_now": 260109,
+   "to_mode_before": 260109
+  }
+ },
+ "tamper": {
+  "genuine_candidate_problems": 0,
+  "T1 stale line (no relayout on resize)": 1277,
+  "T2 70 pt circle used as the clearance floor": 511,
+  "T3 sign of the usual line reversed": 17,
+  "T4 resize oscillation (relayout from the current line)": 1,
+  "T5 door beats the visible mode surface": 2421,
+  "T6 door never yields (old rule)": 4541,
+  "T7 normal layout changed after resize (production line ignored)": 1281,
+  "T8 back-button clearance removed": 356
+ },
+ "vertical_room_impossible": {
+  "first_layout_windows": 409,
+  "tallest": 389.5,
+  "examples": [
+   [
+    568,
+    350.0,
+    [
+     24,
+     20,
+     0,
+     0
+    ]
+   ],
+   [
+    667,
+    350.0,
+    [
+     24,
+     20,
+     0,
+     0
+    ]
+   ],
+   [
+    667,
+    350.0,
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    700,
+    350.0,
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    700,
+    350.0,
+    [
+     24,
+     20,
+     0,
+     0
+    ]
+   ],
+   [
+    874,
+    350.0,
+    [
+     24,
+     20,
+     0,
+     0
+    ]
+   ]
+  ],
+  "policy": "production line kept or lowered only to the drawn-mode floor; top bar not claimed clear"
+ },
+ "reachability_44pt": {
+  "doors_below_44_all_preexisting": true,
+  "mode_visible_surface": "150 x 70 capsule always wins",
+  "back_button": "SwiftUI overlay above the SpriteView"
+ },
+ "matrix_14": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "line": [
+    -157.32,
+    -157.32
+   ],
+   "door_top": [
+    -40.258,
+    -40.258
+   ],
+   "door_bottom": [
+    -152.818,
+    -152.818
+   ],
+   "back": 293.0,
+   "stars": 237.0,
+   "mode_drawn_top": -321.0,
+   "mode_circle_top": -286.0,
+   "door_w": 94.55
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "line": [
+    -72.36,
+    -72.36
+   ],
+   "door_top": [
+    104.44,
+    104.44
+   ],
+   "door_bottom": [
+    -65.56,
+    -65.56
+   ],
+   "back": 119.0,
+   "stars": 109.0,
+   "mode_drawn_top": -98.0,
+   "mode_circle_top": -63.0,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone SE portrait",
+   "line": [
+    -120.06,
+    -120.06
+   ],
+   "door_top": [
+    -10.86,
+    -10.86
+   ],
+   "door_bottom": [
+    -115.86,
+    -115.86
+   ],
+   "back": 231.5,
+   "stars": 175.5,
+   "mode_drawn_top": -251.5,
+   "mode_circle_top": -216.5,
+   "door_w": 88.2
+  },
+  {
+   "window": "iPhone SE landscape",
+   "line": [
+    -67.5,
+    -85.3
+   ],
+   "door_top": [
+    109.3,
+    91.5
+   ],
+   "door_bottom": [
+    -60.7,
+    -78.5
+   ],
+   "back": 105.5,
+   "stars": 95.5,
+   "mode_drawn_top": -105.5,
+   "mode_circle_top": -70.5,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "line": [
+    -172.08,
+    -172.08
+   ],
+   "door_top": [
+    -43.952,
+    -43.952
+   ],
+   "door_bottom": [
+    -167.152,
+    -167.152
+   ],
+   "back": 334.0,
+   "stars": 354.0,
+   "mode_drawn_top": -362.0,
+   "mode_circle_top": -327.0,
+   "door_w": 103.488
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "line": [
+    -247.68,
+    -247.68
+   ],
+   "door_top": [
+    -70.88,
+    -70.88
+   ],
+   "door_bottom": [
+    -240.88,
+    -240.88
+   ],
+   "back": 582.0,
+   "stars": 596.0,
+   "mode_drawn_top": -586.0,
+   "mode_circle_top": -551.0,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "line": [
+    -185.76,
+    -185.76
+   ],
+   "door_top": [
+    -8.96,
+    -8.96
+   ],
+   "door_bottom": [
+    -178.96,
+    -178.96
+   ],
+   "back": 410.0,
+   "stars": 424.0,
+   "mode_drawn_top": -414.0,
+   "mode_circle_top": -379.0,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "line": [
+    -185.76,
+    -185.76
+   ],
+   "door_top": [
+    -92.576,
+    -92.576
+   ],
+   "door_bottom": [
+    -182.176,
+    -182.176
+   ],
+   "back": 410.0,
+   "stars": 354.0,
+   "mode_drawn_top": -414.0,
+   "mode_circle_top": -379.0,
+   "door_w": 75.264
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "line": [
+    -185.76,
+    -185.76
+   ],
+   "door_top": [
+    -8.96,
+    -8.96
+   ],
+   "door_bottom": [
+    -178.96,
+    -178.96
+   ],
+   "back": 410.0,
+   "stars": 424.0,
+   "mode_drawn_top": -414.0,
+   "mode_circle_top": -379.0,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPad Slide Over",
+   "line": [
+    -172.8,
+    -172.8
+   ],
+   "door_top": [
+    -79.616,
+    -79.616
+   ],
+   "door_bottom": [
+    -169.216,
+    -169.216
+   ],
+   "back": 374.0,
+   "stars": 318.0,
+   "mode_drawn_top": -378.0,
+   "mode_circle_top": -343.0,
+   "door_w": 75.264
+  },
+  {
+   "window": "Stage Manager short window",
+   "line": [
+    -75.6,
+    -75.6
+   ],
+   "door_top": [
+    101.2,
+    101.2
+   ],
+   "door_bottom": [
+    -68.8,
+    -68.8
+   ],
+   "back": 128.0,
+   "stars": 118.0,
+   "mode_drawn_top": -128.0,
+   "mode_circle_top": -93.0,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "line": [
+    -151.92,
+    -151.92
+   ],
+   "door_top": [
+    -38.352,
+    -38.352
+   ],
+   "door_bottom": [
+    -147.552,
+    -147.552
+   ],
+   "back": 281.0,
+   "stars": 225.0,
+   "mode_drawn_top": -306.0,
+   "mode_circle_top": -271.0,
+   "door_w": 91.728
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "line": [
+    -154.8,
+    -154.8
+   ],
+   "door_top": [
+    22.0,
+    22.0
+   ],
+   "door_bottom": [
+    -148.0,
+    -148.0
+   ],
+   "back": 324.0,
+   "stars": 338.0,
+   "mode_drawn_top": -328.0,
+   "mode_circle_top": -293.0,
+   "door_w": 142.8
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "line": [
+    -154.8,
+    -154.8
+   ],
+   "door_top": [
+    -24.342,
+    -24.342
+   ],
+   "door_bottom": [
+    -149.782,
+    -149.782
+   ],
+   "back": 324.0,
+   "stars": 268.0,
+   "mode_drawn_top": -328.0,
+   "mode_circle_top": -293.0,
+   "door_w": 105.37
+  }
+ ],
+ "example_896x390_to_1344x385": {
+  "production": {
+   "line": -69.3,
+   "door_top": 105.233,
+   "door_bottom": -62.587,
+   "mode_top": -90.5,
+   "clear_back": -18.733,
+   "clear_stars": -4.733,
+   "clear_mode": 27.913
+  },
+  "previous_313f367": {
+   "line": -94.572,
+   "door_top": 79.962,
+   "door_bottom": -87.859,
+   "mode_top": -90.5,
+   "clear_back": 6.538,
+   "clear_stars": 20.538,
+   "clear_mode": 2.641
+  },
+  "candidate": {
+   "line": -93.213,
+   "door_top": 81.321,
+   "door_bottom": -86.5,
+   "mode_top": -90.5,
+   "clear_back": 5.179,
+   "clear_stars": 19.179,
+   "clear_mode": 4.0
+  }
+ },
+ "cases": 22883,
+ "fails": [],
+ "result": "pass"
+}
