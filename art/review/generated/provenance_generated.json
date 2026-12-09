@@ -1,0 +1,15 @@
+{
+ "doc": "Original art generated in the owner's signed-in ChatGPT (no extra spend) from art/handoff/priority_asset_manifest.csv; kept as received; not bundled until wired and approved.",
+ "files": {
+  "face_grumpy": {
+   "source": "ChatGPT image generation, chat \"Poop Machine\", 10 Dec 2026 (request 1 of 24)",
+   "sha256": "a16eed6925e155d154db8de71095a8a364a07e311cf16a1e16de810237a6d190",
+   "bytes": 1422174,
+   "size": "1254x1254 RGB PNG",
+   "intake": "scripts/ingest_generated.py --inspect: would be accepted (backdrop [132,213,168], subject 48%, near-black 0.0%)",
+   "for_game": "feelings (original game; replaces the \ud83d\ude20 grumpy mood emoji)",
+   "style_reference": "PoopMachine/Art/Sprites/feelings_happy.png, feelings_sad.png",
+   "status": "received, not yet wired or approved"
+  }
+ }
+}
