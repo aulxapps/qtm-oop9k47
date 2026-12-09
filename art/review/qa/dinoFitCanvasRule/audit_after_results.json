@@ -1,0 +1,748 @@
+{
+ "proposal": "5eaf9a352163d691bb8cd0798bf165e7ae892ab1",
+ "checker_sha256": "a9c1a0ece9f6b91cac269659925282cd58e149beaa079cbf6b05cd094b346c8f",
+ "pins_sha256": "323957137ce39b706bf08581ef95dc5f0932388fd73e4370f851fb2baea55cd3",
+ "cases": [
+  {
+   "id": "A1",
+   "category": "names",
+   "case": "hidden extra file .DS_Store",
+   "expected": "FAIL R1",
+   "actual": "FAIL R1",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R1 inventory: folder holds ['.DS_Store', 'baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'manifest.json'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json"
+   ]
+  },
+  {
+   "id": "A2",
+   "category": "names",
+   "case": "extra subdirectory",
+   "expected": "FAIL R1",
+   "actual": "FAIL R1",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'manifest.json', 'sub'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json"
+   ]
+  },
+  {
+   "id": "A3",
+   "category": "names",
+   "case": "frame 03 renamed with upper-case .PNG",
+   "expected": "FAIL R1",
+   "actual": "FAIL R1",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.PNG', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'manifest.json'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json"
+   ]
+  },
+  {
+   "id": "A4",
+   "category": "names",
+   "case": "frame 03 renamed unpadded _3.png",
+   "expected": "FAIL R1",
+   "actual": "FAIL R1",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'baby_trex_happy_3.png', 'manifest.json'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json"
+   ]
+  },
+  {
+   "id": "A5",
+   "category": "names",
+   "case": "extra frame _08 (copy of 07)",
+   "expected": "FAIL R1",
+   "actual": "FAIL R1",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'baby_trex_happy_08.png', 'manifest.json'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json"
+   ]
+  },
+  {
+   "id": "A6",
+   "category": "names",
+   "case": "duplicate content: frame 04 := frame 03, manifest rehashed, no pins",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "limitation",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "A7",
+   "category": "names",
+   "case": "duplicate content: frame 04 := frame 03, manifest rehashed, with pins",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_04.png: sha256 ef959ae4fc29\u2026 != pinned 99d2a13409c8\u2026 (713b25c)"
+   ]
+  },
+  {
+   "id": "A8",
+   "category": "names",
+   "case": "reordered: frames 02 and 05 swapped, manifest rehashed, no pins",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "limitation",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "A9",
+   "category": "names",
+   "case": "reordered: frames 02 and 05 swapped, manifest rehashed, with pins",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_02.png: sha256 69046f6c179f\u2026 != pinned 01a1e69c4dcc\u2026 (713b25c)",
+    "FAIL R8 baby_trex_happy_05.png: sha256 01a1e69c4dcc\u2026 != pinned 69046f6c179f\u2026 (713b25c)"
+   ]
+  },
+  {
+   "id": "A10",
+   "category": "names",
+   "case": "manifest entries listed in reverse order (files unchanged)",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "ok",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "B1",
+   "category": "metadata",
+   "case": "frame 02 re-encoded (same pixels, different compression), rehashed, no pins",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "ok",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "B2",
+   "category": "metadata",
+   "case": "frame 02 re-encoded (same pixels), rehashed, with pins",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_02.png: sha256 5dcdf5e7fa03\u2026 != pinned 01a1e69c4dcc\u2026 (713b25c)"
+   ]
+  },
+  {
+   "id": "B3",
+   "category": "metadata",
+   "case": "frame 02 + tEXt chunk, rehashed, no pins",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "B4",
+   "category": "metadata",
+   "case": "frame 02 + gAMA 1.0 chunk (non-sRGB rendering), rehashed, no pins",
+   "expected": "FAIL R2 (spec: sRGB)",
+   "actual": "FAIL R2",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R2 baby_trex_happy_02.png: gAMA 100000 is not sRGB (45455)"
+   ]
+  },
+  {
+   "id": "B5",
+   "category": "metadata",
+   "case": "frame 02 + non-sRGB iCCP chunk, rehashed, no pins",
+   "expected": "FAIL R2 (spec: sRGB)",
+   "actual": "FAIL R2",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R2 baby_trex_happy_02.png: iCCP colour profile present (not provably sRGB)"
+   ]
+  },
+  {
+   "id": "B6",
+   "category": "metadata",
+   "case": "frame 02 + gAMA chunk, rehashed, with pins",
+   "expected": "FAIL R8",
+   "actual": "FAIL R2,R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R2 baby_trex_happy_02.png: gAMA 100000 is not sRGB (45455)",
+    "FAIL R8 baby_trex_happy_02.png: sha256 4450bb473c16\u2026 != pinned 01a1e69c4dcc\u2026 (713b25c)"
+   ]
+  },
+  {
+   "id": "B7",
+   "category": "metadata",
+   "case": "frame 02 with a corrupted IDAT CRC (pixels decode), rehashed, no pins",
+   "expected": "FAIL R2 (invalid PNG)",
+   "actual": "FAIL R2",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R2 baby_trex_happy_02.png: bad CRC in b'IDAT' chunk"
+   ]
+  },
+  {
+   "id": "B8",
+   "category": "metadata",
+   "case": "frame 02 with bytes after IEND, rehashed, no pins",
+   "expected": "PASS or FAIL (unspecified)",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "B9",
+   "category": "metadata",
+   "case": "frame 02 + acTL chunk (APNG marker), rehashed, no pins",
+   "expected": "PASS or FAIL (unspecified)",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "B10",
+   "category": "metadata",
+   "case": "frame 02 as 16-bit RGBA, rehashed",
+   "expected": "FAIL R2",
+   "actual": "FAIL R2",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R2 baby_trex_happy_02.png: unsupported PNG (depth 16, colour type 6, interlace 0)"
+   ]
+  },
+  {
+   "id": "B11",
+   "category": "metadata",
+   "case": "frame 02 with truncated IDAT stream, rehashed",
+   "expected": "FAIL R2",
+   "actual": "FAIL R2",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R2 baby_trex_happy_02.png: Error -3 while decompressing data: invalid block type"
+   ]
+  },
+  {
+   "id": "C1",
+   "category": "pins",
+   "case": "pins file is invalid JSON",
+   "expected": "non-zero exit",
+   "actual": "ERROR rc=2 (python3 check_fit_canvas.py <clip_dir> <still_png> <clip_name, e.g. ba)",
+   "cls": "ok",
+   "note": "exits 1 with a Python traceback (same exit code as FAIL), no FAIL line",
+   "detail": []
+  },
+  {
+   "id": "C2",
+   "category": "pins",
+   "case": "unknown pin id",
+   "expected": "non-zero exit",
+   "actual": "ERROR rc=2 (python3 check_fit_canvas.py <clip_dir> <still_png> <clip_name, e.g. ba)",
+   "cls": "ok",
+   "note": "exits 1 with a Python traceback (same exit code as FAIL), no FAIL line",
+   "detail": []
+  },
+  {
+   "id": "C3",
+   "category": "pins",
+   "case": "--pins given without --pin",
+   "expected": "non-zero exit",
+   "actual": "ERROR rc=2 (python3 check_fit_canvas.py <clip_dir> <still_png> <clip_name, e.g. ba)",
+   "cls": "ok",
+   "note": "exits 1 with a Python traceback (same exit code as FAIL), no FAIL line",
+   "detail": []
+  },
+  {
+   "id": "C8",
+   "category": "pins",
+   "case": "--pin given without --pins (pin check silently skipped?)",
+   "expected": "non-zero exit",
+   "actual": "ERROR rc=2 (python3 check_fit_canvas.py <clip_dir> <still_png> <clip_name, e.g. ba)",
+   "cls": "ok",
+   "note": "exits 1 with a Python traceback (same exit code as FAIL), no FAIL line",
+   "detail": []
+  },
+  {
+   "id": "C4",
+   "category": "pins",
+   "case": "swapped pin: trex_eat pins used for the trex_happy folder",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_00.png: sha256 1708db0b8b6b\u2026 != pinned None\u2026 (ea6ee5f)",
+    "FAIL R8 baby_trex_happy_01.png: sha256 471aa69cf4b4\u2026 != pinned None\u2026 (ea6ee5f)",
+    "FAIL R8 baby_trex_happy_02.png: sha256 01a1e69c4dcc\u2026 != pinned None\u2026 (ea6ee5f)"
+   ]
+  },
+  {
+   "id": "C5",
+   "category": "pins",
+   "case": "alternate pin (trex_happy_repaired) used for the expression folder",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_01.png: sha256 471aa69cf4b4\u2026 != pinned 69e55387ad0d\u2026 (88e2513)",
+    "FAIL R8 baby_trex_happy_02.png: sha256 01a1e69c4dcc\u2026 != pinned a7cb6384ee99\u2026 (88e2513)",
+    "FAIL R8 baby_trex_happy_03.png: sha256 ef959ae4fc29\u2026 != pinned 3a74f9be89b8\u2026 (88e2513)"
+   ]
+  },
+  {
+   "id": "C6",
+   "category": "pins",
+   "case": "one pinned frame hash corrupted",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_05.png: sha256 69046f6c179f\u2026 != pinned 000000000000\u2026 (713b25c)"
+   ]
+  },
+  {
+   "id": "C7",
+   "category": "pins",
+   "case": "pixel edit + manifest rehash + registry re-pinned to match (attacker controls registry)",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "limitation",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "D1",
+   "category": "cross-character",
+   "case": "T-rex frames checked with the longneck still",
+   "expected": "FAIL R3",
+   "actual": "FAIL R3,R4,R5,R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R3 still: <tmp>/obj_baby_longneck.png sha256 e329aa02d351\u2026 is not the pinned obj_baby_trex.png",
+    "FAIL R3 still canvas 764x900 != 610x884",
+    "FAIL R5 baby_trex_happy_00.png: contact [879, 232, 285, 21] != still [895, 225, 253, 20]"
+   ]
+  },
+  {
+   "id": "D2",
+   "category": "cross-character",
+   "case": "T-rex frames renamed as baby_longneck_happy with the longneck still",
+   "expected": "FAIL R3",
+   "actual": "FAIL R3,R4,R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R3 baby_longneck_happy_00.png: canvas 610x884 != still canvas 764x900",
+    "FAIL R3 baby_longneck_happy_01.png: canvas 610x884 != still canvas 764x900",
+    "FAIL R3 baby_longneck_happy_02.png: canvas 610x884 != still canvas 764x900"
+   ]
+  },
+  {
+   "id": "D3",
+   "category": "cross-character",
+   "case": "longneck frames renamed as baby_trex_happy with the T-rex still",
+   "expected": "FAIL R3",
+   "actual": "FAIL R3,R4,R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R3 baby_trex_happy_00.png: canvas 764x900 != still canvas 610x884",
+    "FAIL R3 baby_trex_happy_01.png: canvas 764x900 != still canvas 610x884",
+    "FAIL R3 baby_trex_happy_02.png: canvas 764x900 != still canvas 610x884"
+   ]
+  },
+  {
+   "id": "D4",
+   "category": "cross-character",
+   "case": "triceratops still given for the T-rex clip",
+   "expected": "FAIL R3",
+   "actual": "FAIL R3,R4,R5,R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R3 still: <tmp>/obj_baby_triceratops.png sha256 2f6283d2c4e1\u2026 is not the pinned obj_baby_trex.png",
+    "FAIL R3 still canvas 689x848 != 610x884",
+    "FAIL R5 baby_trex_happy_00.png: contact [879, 232, 285, 21] != still [843, 334, 348, 7]"
+   ]
+  },
+  {
+   "id": "D5",
+   "category": "cross-character",
+   "case": "unknown character clip name baby_raptor_happy",
+   "expected": "non-zero exit",
+   "actual": "FAIL (unknown clip name 'baby_raptor_happy')",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL unknown clip name 'baby_raptor_happy'"
+   ]
+  },
+  {
+   "id": "E1",
+   "category": "contact",
+   "case": "one contact pixel alpha changed but still > 8 (tuple unchanged), rehashed, no pins",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "limitation",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "E2",
+   "category": "contact",
+   "case": "same edit with pins",
+   "expected": "FAIL R8",
+   "actual": "FAIL R8",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R8 baby_trex_happy_04.png: sha256 956e2ad27d46\u2026 != pinned 99d2a13409c8\u2026 (713b25c)"
+   ]
+  },
+  {
+   "id": "E3",
+   "category": "contact",
+   "case": "one interior contact pixel cleared, rehashed, no pins",
+   "expected": "FAIL R5",
+   "actual": "FAIL R5",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R5 baby_trex_happy_04.png: contact [879, 232, 285, 20] != still [879, 232, 285, 21]"
+   ]
+  },
+  {
+   "id": "E4",
+   "category": "contact",
+   "case": "one foot pixel added one row lower, rehashed, no pins",
+   "expected": "FAIL R5",
+   "actual": "FAIL R5,R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R5 baby_trex_happy_04.png: contact [880, 264, 264, 1] != still [879, 232, 285, 21]",
+    "FAIL R6 baby_trex_happy_04.png: visible pixel (alpha 23) inside the 4 px band"
+   ]
+  },
+  {
+   "id": "E5",
+   "category": "contact",
+   "case": "contact row shifted right by 1 px, rehashed, no pins",
+   "expected": "FAIL R5",
+   "actual": "FAIL R5",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R5 baby_trex_happy_04.png: contact [879, 233, 286, 21] != still [879, 232, 285, 21]"
+   ]
+  },
+  {
+   "id": "E6",
+   "category": "contact",
+   "case": "pixel one row above the contact row recoloured, rehashed, no pins",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "limitation",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "E7",
+   "category": "contact",
+   "case": "contact row edited in frame 00, rehashed (frame 00 must equal the still)",
+   "expected": "FAIL R4",
+   "actual": "FAIL R4,R5,R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R5 baby_trex_happy_00.png: contact [879, 232, 285, 20] != still [879, 232, 285, 21]",
+    "FAIL R4 frame 00 is not byte-identical to the still",
+    "FAIL R7 manifest base_sha256 of frame 00 is inconsistent with frame 00"
+   ]
+  },
+  {
+   "id": "F1",
+   "category": "border",
+   "case": "alpha 8 inside the top band (row 1) of frame 06",
+   "expected": "PASS (visible means alpha > 8)",
+   "actual": "PASS",
+   "cls": "ok",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "F2",
+   "category": "border",
+   "case": "alpha 9 inside the top band (row 1)",
+   "expected": "FAIL R6",
+   "actual": "FAIL R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R6 baby_trex_happy_06.png: visible pixel (alpha 9) inside the 4 px band"
+   ]
+  },
+  {
+   "id": "F3",
+   "category": "border",
+   "case": "alpha 9 in the last band column (x = W-1)",
+   "expected": "FAIL R6",
+   "actual": "FAIL R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R6 baby_trex_happy_06.png: visible pixel (alpha 9) inside the 4 px band"
+   ]
+  },
+  {
+   "id": "F4",
+   "category": "border",
+   "case": "alpha 9 at x = 3 (inner edge of the band)",
+   "expected": "FAIL R6",
+   "actual": "FAIL R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R6 baby_trex_happy_06.png: visible pixel (alpha 9) inside the 4 px band"
+   ]
+  },
+  {
+   "id": "F5",
+   "category": "border",
+   "case": "alpha 255 at x = 4 (first column outside the band)",
+   "expected": "PASS",
+   "actual": "PASS",
+   "cls": "ok",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "F6",
+   "category": "border",
+   "case": "alpha 9 in the bottom band (y = H-2)",
+   "expected": "FAIL R6 (also R5 if lowest)",
+   "actual": "FAIL R5,R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R5 baby_trex_happy_06.png: contact [882, 300, 300, 1] != still [879, 232, 285, 21]",
+    "FAIL R6 baby_trex_happy_06.png: visible pixel (alpha 9) inside the 4 px band"
+   ]
+  },
+  {
+   "id": "F7",
+   "category": "border",
+   "case": "corner pixel alpha 1 (top-left)",
+   "expected": "FAIL R6",
+   "actual": "FAIL R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R6 baby_trex_happy_06.png: corner pixels not transparent [1, 0, 0, 0]"
+   ]
+  },
+  {
+   "id": "F8",
+   "category": "border",
+   "case": "corner pixel alpha 1 (bottom-right)",
+   "expected": "FAIL R6",
+   "actual": "FAIL R6",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R6 baby_trex_happy_06.png: corner pixels not transparent [0, 0, 0, 1]"
+   ]
+  },
+  {
+   "id": "G1",
+   "category": "source/base",
+   "case": "manifest base_ref names a non-existent commit",
+   "expected": "PASS (not claimed)",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "G2",
+   "category": "source/base",
+   "case": "moving frame 03 base_sha256 replaced by a random hash",
+   "expected": "PASS (R7 claims frame 00 only)",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "G3",
+   "category": "source/base",
+   "case": "manifest lists an extra entry _08 that does not exist",
+   "expected": "PASS (not claimed)",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "G4",
+   "category": "source/base",
+   "case": "duplicate manifest entries for frame 03 (first wrong, last right)",
+   "expected": "PASS (not claimed)",
+   "actual": "PASS",
+   "cls": "gap",
+   "note": "",
+   "detail": []
+  },
+  {
+   "id": "G5",
+   "category": "source/base",
+   "case": "manifest \"still\" names the longneck still hash",
+   "expected": "FAIL R7",
+   "actual": "FAIL R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R7 manifest \"still\" hash does not match the still"
+   ]
+  },
+  {
+   "id": "G6",
+   "category": "source/base",
+   "case": "frame 00 base_sha256 inconsistent",
+   "expected": "FAIL R7",
+   "actual": "FAIL R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R7 manifest base_sha256 of frame 00 is inconsistent with frame 00"
+   ]
+  },
+  {
+   "id": "G7",
+   "category": "source/base",
+   "case": "manifest.json missing",
+   "expected": "FAIL R1,R7",
+   "actual": "FAIL R1,R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json",
+    "FAIL R7 manifest unreadable: [Errno 2] No such file or directory: '<tmp>/G7/manifest.json'"
+   ]
+  },
+  {
+   "id": "G8",
+   "category": "source/base",
+   "case": "frame 00 original_sha256 inconsistent (eat-repair manifest format)",
+   "expected": "FAIL R7",
+   "actual": "FAIL R7",
+   "cls": "ok",
+   "note": "",
+   "detail": [
+    "FAIL R7 manifest original_sha256 of frame 00 is inconsistent with frame 00"
+   ]
+  },
+  {
+   "id": "H1",
+   "category": "registry",
+   "case": "registry still hashes and canvases equal the checker constants",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok",
+   "note": ""
+  },
+  {
+   "id": "H2",
+   "category": "registry",
+   "case": "every pinned frame hash equals the file at its pinned ref (72 frames)",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok",
+   "note": ""
+  },
+  {
+   "id": "H3",
+   "category": "registry",
+   "case": "checker still constants equal production 49326ac stills",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok",
+   "note": ""
+  },
+  {
+   "id": "H4",
+   "category": "refs",
+   "case": "make_pins.py: pinned branches missing on origin",
+   "expected": "non-zero exit, no pins written",
+   "actual": "ERROR rc=2 (ERROR missing ref: commit 49326ac4a5487c8433b36b064008bad874e7e2ce (production ref) is not)",
+   "cls": "ok",
+   "note": "fails closed, but via a Python traceback; the message says \"remote head moved\" although the branch is absent"
+  },
+  {
+   "id": "H5",
+   "category": "refs",
+   "case": "make_pins.py: branch heads present but commit objects inaccessible",
+   "expected": "non-zero exit, no pins written",
+   "actual": "ERROR rc=2 (ERROR missing ref: commit 49326ac4a5487c8433b36b064008bad874e7e2ce (production ref) is not)",
+   "cls": "ok",
+   "note": "fails closed via a Python traceback (CalledProcessError)"
+  },
+  {
+   "id": "H6",
+   "category": "refs",
+   "case": "make_pins.py docstring says \"offline\" but it runs `git ls-remote origin` (network for a real origin)",
+   "expected": "docstring matches behaviour",
+   "actual": "docstring offline=True, ls-remote=False",
+   "cls": "ok",
+   "note": "documentation defect only; the remote check itself is a useful guard"
+  },
+  {
+   "id": "I1",
+   "category": "determinism",
+   "case": "checker: 3 repeat runs on the same copy give identical output and exit code",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok",
+   "note": ""
+  },
+  {
+   "id": "I2",
+   "category": "determinism",
+   "case": "make_pins.py (offline local origin): 2 repeat runs give byte-identical JSON equal to the committed registry",
+   "expected": "true",
+   "actual": "true",
+   "cls": "ok",
+   "note": ""
+  }
+ ],
+ "counts": {
+  "ok": 53,
+  "limitation": 5,
+  "gap": 7,
+  "defect": 0
+ }
+}

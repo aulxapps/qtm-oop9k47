@@ -5,9 +5,11 @@ Branch `claude/dino-fit-canvas-rule-proposal`, based on `premium/wonderverse` @ 
 | file | what |
 |---|---|
 | `SPEC_ADDENDUM_DRAFT.md` | draft rule text, zero-jump rationale and limits |
-| `check_fit_canvas.py` | standalone **stdlib-only** draft checker (R1–R8), sha256 `8f266f79fea5f9cf51cb571668b287f84abc70f0a1bff9e1bdc376ac53029cf8` |
-| `make_pins.py` → `fit_clip_pins.json` | exact refs and frame hashes of the pinned fit clips (remote heads verified) |
+| `check_fit_canvas.py` | standalone **stdlib-only** draft checker (R1–R8), sha256 `a9c1a0ece9f6b91cac269659925282cd58e149beaa079cbf6b05cd094b346c8f` (was `8f266f79…` at 5eaf9a3) |
+| `make_pins.py` → `fit_clip_pins.json` | exact refs and frame hashes of the pinned fit clips, read offline from exact local commit objects (registry unchanged, sha256 `32395713…`) |
 | `test_fit_canvas.py` → `test_output.txt`, `test_results.json` | tests on disposable copies (Pillow only re-encodes the tampered copies) |
+| `test_fit_canvas_regressions.py` → `regression_output.txt`, `regression_results.json` | **stdlib-only** regression tests for the five audited defects (54 cases) |
+| `audit_after_output.txt`, `audit_after_results.json` | the independent 65-case audit (4868b03, unchanged, read-only) re-run against these fixes |
 
 ## Pinned clips
 | id | role | branch | ref | folder | canvas |
@@ -23,7 +25,8 @@ Branch `claude/dino-fit-canvas-rule-proposal`, based on `premium/wonderverse` @ 
 | `triceratops_happy_repaired` | alternate (repaired, no expression) | `claude/dino-trike-happy-exact-contact` | `ac487e364f36b851735d484862e77c0d386ea8f3` | `art/review/proposals/baby_triceratops_happy_exact_contact/fit` | 689x848 |
 
 ## Commands and results (offline after `git fetch`)
-    python3 art/review/qa/dinoFitCanvasRule/make_pins.py . art/review/qa/dinoFitCanvasRule/fit_clip_pins.json
+    python3 art/review/qa/dinoFitCanvasRule/make_pins.py . art/review/qa/dinoFitCanvasRule/fit_clip_pins.json   # offline; exits 2 if a pinned object is missing
+    python3 -I art/review/qa/dinoFitCanvasRule/test_fit_canvas_regressions.py . art/review/qa/dinoFitCanvasRule
     python3 art/review/qa/dinoFitCanvasRule/test_fit_canvas.py . art/review/qa/dinoFitCanvasRule
     # single clip, e.g.:
     python3 -I art/review/qa/dinoFitCanvasRule/check_fit_canvas.py <clip_dir> PoopMachine/Art/Objects/obj_baby_trex.png baby_trex_eat --pins art/review/qa/dinoFitCanvasRule/fit_clip_pins.json --pin trex_eat
@@ -50,6 +53,32 @@ Branch `claude/dino-fit-canvas-rule-proposal`, based on `premium/wonderverse` @ 
 | strict 760x900 set of the same clip | FAIL R3 x8 | as expected |
 
 **Test note.** The first contact-drift test copied a fully transparent pixel. The T-rex contact row is sparse (21 px across 232..285), so it changed nothing visible and was caught only by R8. The test now copies the row's most opaque pixel, and R5 rejects it: contact becomes 879, 218..285, 33 px against the still's 879, 232..285, 21 px.
+
+## Defect fixes after the adversarial audit (`claude/dino-fit-canvas-audit` @ `4868b03`)
+Branch `claude/dino-fit-canvas-rule-fixes`, based on exact proposal commit `5eaf9a3`, changes only this folder. It fixes the checker and pin tooling; it does **not** adopt or approve the rule, any canvas or any art, and the pinned registry is byte-identical.
+
+| audit defect | fix | regression tests |
+|---|---|---|
+| B7 corrupt PNG accepted (CRCs never checked) | R2 validates every chunk up to IEND: length in bounds, CRC, IHDR first and unique, no unknown critical chunk, consecutive IDATs, one complete zlib stream with nothing after it, IEND present | S1–S13 (also B11) |
+| B4/B5 sRGB not enforced | documented deterministic rule: untagged = sRGB (PNG/W3C default; all 75 pinned frames and stills are untagged IHDR/IDAT/IEND); accepted tags only `sRGB` intent 0–3, `gAMA` 45455, `cHRM` = sRGB primaries, `cICP` 1,13,0,1; rejected: `iCCP`, any other gAMA/cHRM/cICP value, duplicate colour chunks | K1–K10 reject, P1–P5 accept |
+| C8 `--pin` without `--pins` silently skipped R8 | `--pin` and `--pins` must be given together, else `ERROR usage`, exit 2 | E1–E2 |
+| H6 `make_pins.py` claimed offline but ran `ls-remote origin` | reads only the exact full commit hashes already in the local object store (`cat-file -e`, `git show`), lazy fetch disabled; no remote, fetch or branch lookup; writes nothing unless every object is present | M1–M4 |
+| C1–C3, H4/H5 tracebacks with exit 1; "remote head moved" for a missing branch | exit codes: 0 PASS, 1 candidate FAIL (`FAIL R<n>` lines), 2 usage / missing ref (`ERROR usage:` / `ERROR missing ref: commit <hash> (<pin, branch>) is not in the local object store`), 3 internal (`ERROR internal:`) | E3–E14, M5–M9 |
+
+Backward compatible: same arguments, same `FAIL R<n>` / `PASS:` lines, exit 0/1 unchanged; only malformed invocations changed from tracebacks to exit 2.
+
+**Before → after (independent audit harness from `4868b03`, unchanged and read-only, sha256 `b010cd2c…`):**
+
+| | ok | documented limitations | gaps (not claimed) | defects |
+|---|---|---|---|---|
+| 5eaf9a3 (before) | 48 | 5 | 7 | 5 (B4, B5, B7, C8, H6) |
+| this branch (after) | 53 | 5 | 7 | **0** |
+
+Changed cases: B4, B5, B7 → FAIL R2; C8 → exit 2; H6 → no `ls-remote`; C1–C3 → exit 2 instead of a traceback; H4/H5 → exit 2 with a truthful missing-commit message; B6 now FAIL R2 + R8 (gAMA 1.0 also violates the sRGB rule). Every other case is unchanged. Two audit-harness wording notes are stale, not checker behaviour: its header and JSON hard-code "proposal 5eaf9a3", and its note on C1–C3/C8 says "exits 1 with a Python traceback" for any non-FAIL result, while the actual column shows rc=2 and a usage line.
+
+**Determinism:** original suite run twice (identical after temp-path normalisation); regression suite run twice (byte-identical); audit run twice (byte-identical output and JSON); `make_pins.py` twice from a remote-less clone and from a clone whose origin is an unreachable host (byte-identical to the committed registry).
+
+**Remaining limits (unchanged on purpose):** R1–R7 cannot see a consistently rehashed pixel edit (A6, A8, E1, E6; R8 catches); the pins registry is trusted input (C7); not checked without pins: `base_ref`/`original_ref` strings (G1), moving-frame `base_sha256` (G2), extra or duplicate manifest entries (G3/G4), `tEXt` (B3), bytes after IEND (B8) and `acTL` (B9). "Untagged = sRGB" is a convention: the checker proves no tag claims another colour space, not how the pixels were authored.
 
 ## Unresolved (owner)
 - Accept or reject the draft rule. If accepted, a separate change would edit the sheet row and give the flagship checker a still-canvas rule.
