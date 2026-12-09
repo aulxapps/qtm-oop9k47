@@ -1,0 +1,68 @@
+audit of /tmp/fitaudit_ro/art/review/qa/dinoFitCanvasRule/check_fit_canvas.py (proposal 5eaf9a3, read-only) on disposable copies under <tmp>
+A1   ok         expected FAIL R1                      actual FAIL R1
+A2   ok         expected FAIL R1                      actual FAIL R1
+A3   ok         expected FAIL R1                      actual FAIL R1
+A4   ok         expected FAIL R1                      actual FAIL R1
+A5   ok         expected FAIL R1                      actual FAIL R1
+A6   limitation expected PASS                         actual PASS
+A7   ok         expected FAIL R8                      actual FAIL R8
+A8   limitation expected PASS                         actual PASS
+A9   ok         expected FAIL R8                      actual FAIL R8
+A10  ok         expected PASS                         actual PASS
+B1   ok         expected PASS                         actual PASS
+B2   ok         expected FAIL R8                      actual FAIL R8
+B3   gap        expected PASS                         actual PASS
+B4   defect     expected FAIL R2 (spec: sRGB)         actual PASS
+B5   defect     expected FAIL R2 (spec: sRGB)         actual PASS
+B6   ok         expected FAIL R8                      actual FAIL R8
+B7   defect     expected FAIL R2 (invalid PNG)        actual PASS
+B8   gap        expected PASS or FAIL (unspecified)   actual PASS
+B9   gap        expected PASS or FAIL (unspecified)   actual PASS
+B10  ok         expected FAIL R2                      actual FAIL R2
+B11  ok         expected FAIL R2                      actual FAIL R2
+C1   ok         expected non-zero exit                actual ERROR rc=1 (json.decoder.JSONDecodeError: Unterminated string starting  [exits 1 with a Python traceback (same exit code as FAIL), no FAIL line]
+C2   ok         expected non-zero exit                actual ERROR rc=1 (KeyError: 'no_such_clip')  [exits 1 with a Python traceback (same exit code as FAIL), no FAIL line]
+C3   ok         expected non-zero exit                actual ERROR rc=1 (ValueError: '--pin' is not in list)  [exits 1 with a Python traceback (same exit code as FAIL), no FAIL line]
+C8   defect     expected non-zero exit                actual PASS
+C4   ok         expected FAIL R8                      actual FAIL R8
+C5   ok         expected FAIL R8                      actual FAIL R8
+C6   ok         expected FAIL R8                      actual FAIL R8
+C7   limitation expected PASS                         actual PASS
+D1   ok         expected FAIL R3                      actual FAIL R3,R4,R5,R7
+D2   ok         expected FAIL R3                      actual FAIL R3,R4,R7
+D3   ok         expected FAIL R3                      actual FAIL R3,R4,R7
+D4   ok         expected FAIL R3                      actual FAIL R3,R4,R5,R7
+D5   ok         expected non-zero exit                actual FAIL (unknown clip name 'baby_raptor_happy')
+E1   limitation expected PASS                         actual PASS
+E2   ok         expected FAIL R8                      actual FAIL R8
+E3   ok         expected FAIL R5                      actual FAIL R5
+E4   ok         expected FAIL R5                      actual FAIL R5,R6
+E5   ok         expected FAIL R5                      actual FAIL R5
+E6   limitation expected PASS                         actual PASS
+E7   ok         expected FAIL R4                      actual FAIL R4,R5,R7
+F1   ok         expected PASS (visible means alpha > 8) actual PASS
+F2   ok         expected FAIL R6                      actual FAIL R6
+F3   ok         expected FAIL R6                      actual FAIL R6
+F4   ok         expected FAIL R6                      actual FAIL R6
+F5   ok         expected PASS                         actual PASS
+F6   ok         expected FAIL R6 (also R5 if lowest)  actual FAIL R5,R6
+F7   ok         expected FAIL R6                      actual FAIL R6
+F8   ok         expected FAIL R6                      actual FAIL R6
+G1   gap        expected PASS (not claimed)           actual PASS
+G2   gap        expected PASS (R7 claims frame 00 only) actual PASS
+G3   gap        expected PASS (not claimed)           actual PASS
+G4   gap        expected PASS (not claimed)           actual PASS
+G5   ok         expected FAIL R7                      actual FAIL R7
+G6   ok         expected FAIL R7                      actual FAIL R7
+G7   ok         expected FAIL R1,R7                   actual FAIL R1,R7
+G8   ok         expected FAIL R7                      actual FAIL R7
+-- registry and refs
+H1   ok         registry still hashes and canvases equal the checker constants: True
+H2   ok         every pinned frame hash equals the file at its pinned ref (72 frames): True
+H3   ok         checker still constants equal production 49326ac stills: True
+H4   ok         make_pins.py: pinned branches missing on origin: ERROR rc=1 (AssertionError: claude/dino-longneck-happy-expression remote head moved)
+H5   ok         make_pins.py: branch heads present but commit objects inaccessible: ERROR rc=1 (subprocess.CalledProcessError: Command '['git', '-C', '<tmp>/H5_clone', ')
+H6   defect     make_pins docstring 'offline' vs ls-remote origin
+I1   ok         checker: 3 repeat runs on the same copy give identical output and exit code: True
+I2   ok         make_pins.py (offline local origin): 2 repeat runs give byte-identical JSON equal to the committed registry: True
+SUMMARY: 65 cases: ok 48, documented limitations 5, gaps (not claimed) 7, defects 5: B4 frame 02 + gAMA 1.0 chunk (non-sRGB rendering), rehashed, no pins, B5 frame 02 + non-sRGB iCCP chunk, rehashed, no pins, B7 frame 02 with a corrupted IDAT CRC (pixels decode), rehashed, no pins, C8 --pin given without --pins (pin check silently skipped?), H6 make_pins.py docstring says "offline" but it runs `git ls-remote origin` (network for a real origin)
