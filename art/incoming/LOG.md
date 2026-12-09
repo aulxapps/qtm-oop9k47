@@ -3166,3 +3166,33 @@
 
 **obj_musical_note.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 134,950 bytes, sha256 `ca48648aede1ede4c6e6a09f58fe20132cdaad947b20e4383e487ef9e8853d1e`
 - ✅ `obj_musical_note` → Art/Objects/obj_musical_note.png 763×900 RGBA (subject fills 45% of its box)
+
+**obj_musical_notes.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 178,506 bytes, sha256 `3ce0869b6ff0b42940dea7d2032d9e682277eb035ef9a853e7eb5206a07e54b7`
+- ✅ `obj_musical_notes` → Art/Objects/obj_musical_notes.png 833×842 RGBA (subject fills 65% of its box)
+
+**obj_pointing_hand.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 133,060 bytes, sha256 `4b0ceea0913b4231bf12dca885be503fe7568b4854de6a6c4ae539fdbc96d2a7`
+- ✅ `obj_pointing_hand` → Art/Objects/obj_pointing_hand.png 577×900 RGBA (subject fills 63% of its box)
+
+**obj_puff.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 107,639 bytes, sha256 `eb804cf5356fd8b0c7a5866870936e8f48ad89c9367a7787fe7734dc4d3614bb`
+- ✅ `obj_puff` → Art/Objects/obj_puff.png 900×686 RGBA (subject fills 61% of its box)
+
+**obj_queen.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 171,710 bytes, sha256 `39214d952abd4d395ae0bdb0a6ec64c7c86119fee6c42149ec8db966b874ceb6`
+- ✅ `obj_queen` → Art/Objects/obj_queen.png 593×900 RGBA (subject fills 62% of its box)
+
+**obj_seedling.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 153,367 bytes, sha256 `0c7374b3956a90e3b8c18833278620d86582ade4db88d0c1a2533f101b39f494`
+- ✅ `obj_seedling` → Art/Objects/obj_seedling.png 770×833 RGBA (subject fills 56% of its box)
+
+**obj_shower.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 128,849 bytes, sha256 `9444fb3b19500011aad7772cdbf184fe957217e707d1a98132f7548818c6ed61`
+- ✅ `obj_shower` → Art/Objects/obj_shower.png 679×900 RGBA (subject fills 47% of its box)
+
+**obj_sleeping_symbol.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 122,912 bytes, sha256 `036e8fff78b6f0ec168ca51f180c83e13901cce5abb7754eb3641f00f9f11a09`
+- ✅ `obj_sleeping_symbol` → Art/Objects/obj_sleeping_symbol.png 897×615 RGBA (subject fills 51% of its box)
+
+**obj_tulip.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 149,236 bytes, sha256 `4216984ffe5489695152ab6e008e956699f6a5851df73a495628f3f9c6d6deb5`
+- ✅ `obj_tulip` → Art/Objects/obj_tulip.png 585×900 RGBA (subject fills 64% of its box)
+
+**obj_wheat.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 161,793 bytes, sha256 `e26793afb08f7cd49700e3ce733b55d061d1b9eea57ce72ad56b1f874083e78c`
+- ✅ `obj_wheat` → Art/Objects/obj_wheat.png 645×900 RGBA (subject fills 53% of its box)
+
+**obj_yo_yo.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 155,818 bytes, sha256 `bc2c5baaac8e27a4ba4e8b972805edf6e41e29685b95e558fae115342830e34d`
+- ✅ `obj_yo_yo` → Art/Objects/obj_yo_yo.png 813×783 RGBA (subject fills 62% of its box)
