@@ -1,0 +1,71 @@
+1. refs: 33 pinned; remote heads matching: 33/33
+2. production 49326ac: 10 Dino Nursery runtime assets bundled; approved: 0; pending approval: 10; game inDevelopment (developer-only): True
+3. sets measured: 32; manifests matching files: 32/32
+   longneck         happy  original          spec   dc28765 760x900  manifest ok f00=still False contact [873, 228, 269, 42] exact 2/7
+   longneck         happy  original          fit    dc28765 764x900  manifest ok f00=still True  contact [895, 225, 253, 20] exact 0/7
+   longneck         happy  contact-repaired  spec   1ef6615 760x900  manifest ok f00=still False contact [873, 228, 269, 42] exact 7/7
+   longneck         happy  contact-repaired  fit    1ef6615 764x900  manifest ok f00=still True  contact [895, 225, 253, 20] exact 7/7
+   longneck         happy  expression        spec   df24787 760x900  manifest ok f00=still False contact [873, 228, 269, 42] exact 7/7
+   longneck         happy  expression        fit    df24787 764x900  manifest ok f00=still True  contact [895, 225, 253, 20] exact 7/7
+   longneck         eat    original          spec   065f901 760x900  manifest ok f00=still False contact [873, 228, 269, 42] exact 1/7
+   longneck         eat    original          fit    065f901 764x900  manifest ok f00=still True  contact [895, 225, 253, 20] exact 0/7
+   trex             happy  original          spec   c4c7d58 760x900  manifest ok f00=still False contact [873, 310, 361, 22] exact 1/7
+   trex             happy  original          fit    c4c7d58 610x884  manifest ok f00=still True  contact [879, 232, 285, 21] exact 0/7
+   trex             happy  contact-repaired  spec   88e2513 760x900  manifest ok f00=still False contact [873, 310, 361, 22] exact 7/7
+   trex             happy  contact-repaired  fit    88e2513 610x884  manifest ok f00=still True  contact [879, 232, 285, 21] exact 7/7
+   trex             happy  expression        spec   713b25c 760x900  manifest ok f00=still False contact [873, 310, 361, 22] exact 7/7
+   trex             happy  expression        fit    713b25c 610x884  manifest ok f00=still True  contact [879, 232, 285, 21] exact 7/7
+   trex             eat    original          spec   046ed10 760x900  manifest ok f00=still False contact [873, 310, 361, 22] exact 1/7
+   trex             eat    original          fit    046ed10 610x884  manifest ok f00=still True  contact [879, 232, 285, 21] exact 0/7
+   triceratops      happy  original          spec   9eca9a9 760x900  manifest ok f00=still False contact [873, 369, 384, 8] exact 3/7
+   triceratops      happy  original          fit    9eca9a9 689x848  manifest ok f00=still True  contact [843, 334, 348, 7] exact 0/7
+   triceratops      happy  contact-repaired  spec   ac487e3 760x900  manifest ok f00=still False contact [873, 369, 384, 8] exact 7/7
+   triceratops      happy  contact-repaired  fit    ac487e3 689x848  manifest ok f00=still True  contact [843, 334, 348, 7] exact 7/7
+   triceratops      happy  expression        spec   84144ce 760x900  manifest ok f00=still False contact [873, 369, 384, 8] exact 7/7
+   triceratops      happy  expression        fit    84144ce 689x848  manifest ok f00=still True  contact [843, 334, 348, 7] exact 7/7
+   triceratops      eat    original          spec   e0efe07 760x900  manifest ok f00=still False contact [873, 369, 384, 8] exact 1/7
+   triceratops      eat    original          fit    e0efe07 689x848  manifest ok f00=still True  contact [843, 334, 348, 7] exact 0/7
+   triceratops      eat    contact-repaired  spec   fb156ce 760x900  manifest ok f00=still False contact [873, 369, 384, 8] exact 7/7
+   triceratops      eat    contact-repaired  fit    fb156ce 689x848  manifest ok f00=still True  contact [843, 334, 348, 7] exact 7/7
+   egg_spotty       wobble original          spotty edb03a1 640x820  manifest ok f00=still True  contact [795, 287, 337, 51] exact 0/5
+   egg_spotty       wobble exact-anchor      spotty 9d20d0e 640x820  manifest ok f00=still True  contact [795, 287, 337, 51] exact 5/5
+   egg_stripy       wobble original          stripy edb03a1 640x820  manifest ok f00=still True  contact [795, 312, 326, 12] exact 0/5
+   egg_stripy       wobble exact-anchor      stripy 9d20d0e 640x820  manifest ok f00=still True  contact [795, 312, 326, 12] exact 5/5
+   egg_dotty        wobble original          dotty  edb03a1 640x820  manifest ok f00=still True  contact [795, 292, 345, 54] exact 0/5
+   egg_dotty        wobble exact-anchor      dotty  9d20d0e 640x820  manifest ok f00=still True  contact [795, 292, 345, 54] exact 5/5
+   single assets: 10; manifest ok 8, bundled-path copies 2; nest bundled copy == f576884 art: True; tub bundled copy == 3a0bd825 art: True
+4. recorded QA results: 14; result pass: 14
+   1ef6615 dinoLongneckHappyExactContact/results.json                     result pass checks 15/15
+   df24787 dinoLongneckHappyExpression/results.json                       result pass checks 22/22
+   88e2513 dinoTrexHappyExactContact/results.json                         result pass checks 15/15
+   713b25c dinoTrexHappyExpression/results.json                           result pass checks 22/22
+   ac487e3 dinoTrikeHappyExactContact/results.json                        result pass checks 18/18
+   84144ce dinoTrikeHappyExpression/results.json                          result pass checks 22/22
+   fb156ce dinoTrikeEatExactContact/results.json                          result pass checks 18/18
+   a1c23b2 dinoEggCracked/results.json                                    result pass checks 16/16
+   0ea3ec3 dinoEggCrackedVariants/results.json                            result pass checks 25/25
+   9d20d0e dinoEggWobble/results.json                                     result pass checks 11/11
+   9d20d0e dinoEggWobbleExactAnchor/exact_anchor_result.json              result pass checks -
+   f6ebc91 dinoNestArtIntegration/results.json                            result pass checks 11/11
+   928b86c dinoTubArtIntegration/results.json                             result pass checks 15/15
+   686dbdc dinoNurseryConsolidated/results.json                           result pass checks 11/11
+   14-window placement lines: 8; all 'on screen 14/14, inside safe area 14/14, overlap-free 14/14': True; longneck eat / original sets: see 686dbdc
+5. unchanged checker 8a38a65 on 12 latest sets (extracted copies, frames only):
+   longneck happy     expression        spec ok 8 fail 0
+   longneck happy     expression        fit  ok 0 fail 8  e.g. baby_longneck_happy_00.png: is 764x900, expected 760x900
+   longneck eat       original          spec ok 8 fail 0
+   longneck eat       original          fit  ok 0 fail 8  e.g. baby_longneck_eat_00.png: is 764x900, expected 760x900
+   trex happy         expression        spec ok 8 fail 0
+   trex happy         expression        fit  ok 0 fail 8  e.g. baby_trex_happy_00.png: is 610x884, expected 760x900
+   trex eat           original          spec ok 8 fail 0
+   trex eat           original          fit  ok 0 fail 8  e.g. baby_trex_eat_00.png: is 610x884, expected 760x900
+   triceratops happy  expression        spec ok 8 fail 0
+   triceratops happy  expression        fit  ok 0 fail 8  e.g. baby_triceratops_happy_00.png: is 689x848, expected 760x900
+   triceratops eat    contact-repaired  spec ok 8 fail 0
+   triceratops eat    contact-repaired  fit  ok 0 fail 8  e.g. baby_triceratops_eat_00.png: is 689x848, expected 760x900
+6. canvas jump at clip start (spec frame 00 in the still's node; recomputed from pixels) vs handoff D1:
+   longneck     still 764x900  -> spec 760x900: 5.86% narrower, 6.28% shorter; fit 0 %
+   trex         still 610x884  -> spec 760x900: 22.27% narrower, 4.92% shorter; fit 0 %
+   triceratops  still 689x848  -> spec 760x900: 8.41% narrower, 4.88% shorter; fit 0 %
+   D1 recorded: {'baby_longneck': {'strict_width_pct': 5.86, 'strict_height_pct': 6.28, 'strict_width_pt_max': 8.02, 'fit_pct': 0.0}, 'baby_trex': {'strict_width_pct': 22.27, 'strict_height_pct': 4.92, 'strict_width_pt_max': 30.42, 'fit_pct': 0.0}, 'baby_triceratops': {'strict_width_pct': 8.41, 'strict_height_pct': 4.88, 'strict_width_pt_max': 11.5, 'fit_pct': 0.0}}
+7. sheet (2bc34b2) dinoNursery rows: 4; names expanded by 8a38a65 load_spec: 59; conflict noted: baby row: pixels 760x900 but format says "same canvas as the stills" (stills are 764x900, 610x884, 689x848)
