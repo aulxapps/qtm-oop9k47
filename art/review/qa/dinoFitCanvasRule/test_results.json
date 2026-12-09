@@ -1,0 +1,217 @@
+{
+ "pinned": {
+  "longneck_happy": {
+   "ref": "df24787bd7e42398fac9dba378d273c6314e0007",
+   "role": "primary (repaired + expression)",
+   "rc": 0,
+   "result": "PASS: baby_longneck_happy in /tmp/fitcanvas_i9t5zk1c/longneck_happy (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "longneck_eat": {
+   "ref": "54491054333b4b1044ed12b180e7f8a0951feb62",
+   "role": "primary (repaired)",
+   "rc": 0,
+   "result": "PASS: baby_longneck_eat in /tmp/fitcanvas_i9t5zk1c/longneck_eat (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "trex_happy": {
+   "ref": "713b25c658ff5088888b3e2c344fece966fdc993",
+   "role": "primary (repaired + expression)",
+   "rc": 0,
+   "result": "PASS: baby_trex_happy in /tmp/fitcanvas_i9t5zk1c/trex_happy (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "trex_eat": {
+   "ref": "ea6ee5f5a9ee6bfb24ccee33042fcc8becae330b",
+   "role": "primary (repaired)",
+   "rc": 0,
+   "result": "PASS: baby_trex_eat in /tmp/fitcanvas_i9t5zk1c/trex_eat (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "triceratops_happy": {
+   "ref": "84144ce6360739eee27ca7e556d1424b6e2279dd",
+   "role": "primary (repaired + expression)",
+   "rc": 0,
+   "result": "PASS: baby_triceratops_happy in /tmp/fitcanvas_i9t5zk1c/triceratops_happy (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "triceratops_eat": {
+   "ref": "fb156cec641b3ce7953db70111c14427e3d3efce",
+   "role": "primary (repaired)",
+   "rc": 0,
+   "result": "PASS: baby_triceratops_eat in /tmp/fitcanvas_i9t5zk1c/triceratops_eat (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "longneck_happy_repaired": {
+   "ref": "1ef66150ec9c2cda6918880078b224b06d392bf7",
+   "role": "alternate (repaired, no expression)",
+   "rc": 0,
+   "result": "PASS: baby_longneck_happy in /tmp/fitcanvas_i9t5zk1c/longneck_happy_repaired (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "trex_happy_repaired": {
+   "ref": "88e2513ee7a84e99a3b3e4e5a18b4081ea8f0d76",
+   "role": "alternate (repaired, no expression)",
+   "rc": 0,
+   "result": "PASS: baby_trex_happy in /tmp/fitcanvas_i9t5zk1c/trex_happy_repaired (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  },
+  "triceratops_happy_repaired": {
+   "ref": "ac487e364f36b851735d484862e77c0d386ea8f3",
+   "role": "alternate (repaired, no expression)",
+   "rc": 0,
+   "result": "PASS: baby_triceratops_happy in /tmp/fitcanvas_i9t5zk1c/triceratops_happy_repaired (0 failure(s); rules R1-R7 + R8 pins)",
+   "pillow_contact_agrees": true
+  }
+ },
+ "rejects": [
+  {
+   "test": "wrong dimensions (frame 03 re-canvassed to 760x900, rehashed)",
+   "expected": "FAIL R3",
+   "rc": 1,
+   "first": "FAIL R3 baby_trex_happy_03.png: canvas 760x900 != still canvas 610x884",
+   "ok": true
+  },
+  {
+   "test": "missing frame 05",
+   "expected": "FAIL R1",
+   "rc": 1,
+   "first": "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'manifest.json'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json",
+   "ok": true
+  },
+  {
+   "test": "extra frame 08",
+   "expected": "FAIL R1",
+   "rc": 1,
+   "first": "FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png', 'baby_trex_happy_08.png', 'manifest.json'], expected exactly ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex_happy_02.png', 'baby_trex_happy_03.png', 'baby_trex_happy_04.png', 'baby_trex_happy_05.png', 'baby_trex_happy_06.png', 'baby_trex_happy_07.png'] + manifest.json",
+   "ok": true
+  },
+  {
+   "test": "frame 00 swapped for frame 01, manifest + base rehashed",
+   "expected": "FAIL R4",
+   "rc": 1,
+   "first": "FAIL R4 frame 00 is not byte-identical to the still",
+   "ok": true
+  },
+  {
+   "test": "inconsistent base_sha256 on frame 00",
+   "expected": "FAIL R7",
+   "rc": 1,
+   "first": "FAIL R7 manifest base_sha256 of frame 00 is inconsistent with frame 00",
+   "ok": true
+  },
+  {
+   "test": "one body pixel changed in frame 02, manifest rehashed (no pins)",
+   "expected": "PASS (R1-R7 cannot see a consistently rehashed pixel edit)",
+   "rc": 0,
+   "first": "PASS: baby_trex_happy in /tmp/fitcanvas_i9t5zk1c/rej_05 (0 failure(s); rules R1-R7)",
+   "ok": true
+  },
+  {
+   "test": "one body pixel changed in frame 02, manifest rehashed (with pins)",
+   "expected": "FAIL R8",
+   "rc": 1,
+   "first": "FAIL R8 baby_trex_happy_02.png: sha256 5de3dfb49d95\u2026 != pinned 01a1e69c4dcc\u2026 (713b25c)",
+   "ok": true
+  },
+  {
+   "test": "contact drift: foot widened in frame 04, rehashed",
+   "expected": "FAIL R5",
+   "rc": 1,
+   "first": "FAIL R5 baby_trex_happy_04.png: contact [879, 218, 285, 33] != still [879, 232, 285, 21]",
+   "ok": true
+  },
+  {
+   "test": "visible pixel in the 4 px band of frame 06, rehashed",
+   "expected": "FAIL R6",
+   "rc": 1,
+   "first": "FAIL R6 baby_trex_happy_06.png: visible pixel (alpha 255) inside the 4 px band",
+   "ok": true
+  },
+  {
+   "test": "frame 02 re-saved as RGB (unsupported), rehashed",
+   "expected": "FAIL R2",
+   "rc": 1,
+   "first": "FAIL R2 baby_trex_happy_02.png: unsupported PNG (depth 8, colour type 2, interlace 0)",
+   "ok": true
+  },
+  {
+   "test": "manifest \"still\" hash wrong",
+   "expected": "FAIL R7",
+   "rc": 1,
+   "first": "FAIL R7 manifest \"still\" hash does not match the still",
+   "ok": true
+  },
+  {
+   "test": "longneck still given for the T-rex clip",
+   "expected": "FAIL R3",
+   "rc": 1,
+   "first": "FAIL R3 still: /tmp/fitcanvas_i9t5zk1c/obj_baby_longneck.png sha256 e329aa02d351\u2026 is not the pinned obj_baby_trex.png",
+   "ok": true
+  },
+  {
+   "test": "strict 760x900 set of the same clip",
+   "expected": "FAIL R3 x8",
+   "rc": 1,
+   "first": "FAIL R3 baby_trex_happy_00.png: canvas 760x900 != still canvas 610x884",
+   "ok": true
+  }
+ ],
+ "placement": {
+  "longneck_happy": {
+   "file": "art/review/qa/dinoLongneckHappyExpression/layouts/qa_happy_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump at clip start 6.3-6.3%, 3.4-10.9 pt",
+   "fit_line": "fit proposal (764x900, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 2 (frame 00 = the still's own 2); edge vs nearest opaque min -5; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "longneck_eat": {
+   "file": "art/review/qa/dinoLongneckEatExactContact/layouts/qa_eat_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump at clip start 6.3-6.3%, 3.4-10.9 pt",
+   "fit_line": "fit proposal (764x900, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 2 (frame 00 = the still's own 2); edge vs nearest opaque min -5; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "trex_happy": {
+   "file": "art/review/qa/dinoTrexHappyExpression/layouts/qa_trex_happy_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)",
+   "fit_line": "fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "trex_eat": {
+   "file": "art/review/qa/dinoTrexEatExactContact/layouts/qa_trex_eat_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)",
+   "fit_line": "fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "triceratops_happy": {
+   "file": "art/review/qa/dinoTrikeHappyExpression/layouts/qa_trike_happy_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 8.4% narrower (3.6-11.5 pt) and 4.9% shorter (2.6-8.5 pt)",
+   "fit_line": "fit proposal (689x848, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min -8; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "triceratops_eat": {
+   "file": "art/review/qa/dinoTrikeEatExactContact/layouts/qa_trike_eat_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 8.4% narrower (3.6-11.5 pt) and 4.9% shorter (2.6-8.5 pt)",
+   "fit_line": "fit proposal (689x848, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min -8; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "longneck_happy_repaired": {
+   "file": "art/review/qa/dinoLongneckHappy/qa_happy_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump at clip start 6.3-6.3%, 3.4-10.9 pt",
+   "fit_line": "fit proposal (764x900, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 2 (frame 00 = the still's own 2); edge vs nearest opaque min -5; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "trex_happy_repaired": {
+   "file": "art/review/qa/dinoTrexHappy/qa_trex_happy_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)",
+   "fit_line": "fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %",
+   "result_pass": true
+  },
+  "triceratops_happy_repaired": {
+   "file": "art/review/qa/dinoTrikeHappyExactContact/layouts/qa_trike_happy_output.txt",
+   "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 8.4% narrower (3.6-11.5 pt) and 4.9% shorter (2.6-8.5 pt)",
+   "fit_line": "fit proposal (689x848, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min -8; inside canvas True; size jump 0 %",
+   "result_pass": true
+  }
+ },
+ "result": "pass"
+}

@@ -1,0 +1,185 @@
+{
+ "production_ref": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "clips": {
+  "longneck_happy": {
+   "branch": "claude/dino-longneck-happy-expression",
+   "ref": "df24787bd7e42398fac9dba378d273c6314e0007",
+   "folder": "art/review/proposals/baby_longneck_happy_expression/fit",
+   "clip": "baby_longneck_happy",
+   "role": "primary (repaired + expression)",
+   "canvas": "764x900",
+   "still": "PoopMachine/Art/Objects/obj_baby_longneck.png",
+   "still_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "frames": {
+    "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_happy_01.png": "eb1416967be2b1f9b81db727c408fed9610b21b49b02f11247836af4f2dfe747",
+    "baby_longneck_happy_02.png": "7db32d96d1935cd9b3010cd5214fbaedf5d3036bb4e904f32d0ff04547d93b4d",
+    "baby_longneck_happy_03.png": "0c839182f615c880f627a622191398aff87de151df71ad9bbf7671546612f91c",
+    "baby_longneck_happy_04.png": "0b5d367fe1a95e06b9e0f0a6f63d13304bc22c2f93121d874f7f4fd06e0667f0",
+    "baby_longneck_happy_05.png": "ca68f12c3a531d3cb7ed0507b0ac5dde4778d518c0129abffd23c40e7432964c",
+    "baby_longneck_happy_06.png": "271a12f2faab6fd6f435c068f30f3ae3c2cf2b9ef84303e98009705c9d5535a2",
+    "baby_longneck_happy_07.png": "a14d5be8595ec362910f780a3e8e484db01c41d23b8b763109cbff0cb24be8e2"
+   }
+  },
+  "longneck_eat": {
+   "branch": "claude/dino-longneck-eat-exact-contact",
+   "ref": "54491054333b4b1044ed12b180e7f8a0951feb62",
+   "folder": "art/review/proposals/baby_longneck_eat_exact_contact/fit",
+   "clip": "baby_longneck_eat",
+   "role": "primary (repaired)",
+   "canvas": "764x900",
+   "still": "PoopMachine/Art/Objects/obj_baby_longneck.png",
+   "still_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "frames": {
+    "baby_longneck_eat_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_eat_01.png": "14d5ffcfb2150c18f88f6215f560e3ef2a2cf5c7acbdafdcc7bcaba2bf351b87",
+    "baby_longneck_eat_02.png": "b75be11169f73e59e30c6d7270b72313be78547ecbc5cd9efb96949e750ddb9a",
+    "baby_longneck_eat_03.png": "47cedb9a5abc452ca0f3834a2037720e2cdbef43f5841c7768afe575e7995ecc",
+    "baby_longneck_eat_04.png": "bdfe8a23cf8bf16071cb3dc778972e944eab03f31ee1419738d4e4e791fcdac8",
+    "baby_longneck_eat_05.png": "e5f754cf262db14329cf81fa26c01c25a03624aa84d43417a56f4f584936c098",
+    "baby_longneck_eat_06.png": "93090271f3e6ac51808ce502de113f7a1a7214e80fb4f24a09ce97674c837c5d",
+    "baby_longneck_eat_07.png": "27d9d34cd2cb7ae7628d961d77b8ebdba1bf5f1b2d5b4f23356be2613a03ac78"
+   }
+  },
+  "trex_happy": {
+   "branch": "claude/dino-trex-happy-expression",
+   "ref": "713b25c658ff5088888b3e2c344fece966fdc993",
+   "folder": "art/review/proposals/baby_trex_happy_expression/fit",
+   "clip": "baby_trex_happy",
+   "role": "primary (repaired + expression)",
+   "canvas": "610x884",
+   "still": "PoopMachine/Art/Objects/obj_baby_trex.png",
+   "still_sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "frames": {
+    "baby_trex_happy_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "baby_trex_happy_01.png": "471aa69cf4b47254e9ecf74c9af2f23675c1ea6647ac3356ceda7f629dba3a04",
+    "baby_trex_happy_02.png": "01a1e69c4dcc3a55c9c1efe6c9a7a236ff7d36e4773779b2bf12b49d2b913e1c",
+    "baby_trex_happy_03.png": "ef959ae4fc298c46d32f60ef31393b38162011fe94897a4642e46e8baef32601",
+    "baby_trex_happy_04.png": "99d2a13409c8d006ab793ca92cf8d55720139ed0186f7e57c6ab5f0daacaa0b1",
+    "baby_trex_happy_05.png": "69046f6c179f6039946415f183d11f6bdad3f39129074571699036eddff8acf7",
+    "baby_trex_happy_06.png": "988e20326c82661572ab31a0e424e730f0c4787d91bb851d9e1c0a15d436afdd",
+    "baby_trex_happy_07.png": "85b20654eb7db7a4e4440b4308e8806385456c203717cc77d4cd8adf445261b2"
+   }
+  },
+  "trex_eat": {
+   "branch": "claude/dino-trex-eat-exact-contact",
+   "ref": "ea6ee5f5a9ee6bfb24ccee33042fcc8becae330b",
+   "folder": "art/review/proposals/baby_trex_eat_exact_contact/fit",
+   "clip": "baby_trex_eat",
+   "role": "primary (repaired)",
+   "canvas": "610x884",
+   "still": "PoopMachine/Art/Objects/obj_baby_trex.png",
+   "still_sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "frames": {
+    "baby_trex_eat_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "baby_trex_eat_01.png": "9b11f3c0ab9be48234d0b466577d337ad6770610c846dc4de01536aa35a1dfee",
+    "baby_trex_eat_02.png": "0ded8c9ff2bd56ae67bb01b421a6c46c616afe3119cbff14497f7569e82283c1",
+    "baby_trex_eat_03.png": "fa886ab3c9c3e6e7f6e65e2aa9f685ff7282bbbcda8f28d1a03545aa57eff34a",
+    "baby_trex_eat_04.png": "30866fccd4b932d7cf3247238e1a77ca125016e0fade5e8c79df9e5366c9254c",
+    "baby_trex_eat_05.png": "49675576490c35de0c8ceabd29ce72e54fa22736429b3aa0bf8f56ab6a5626d5",
+    "baby_trex_eat_06.png": "55718497424d2636f99dfbb074b3b9ab991766140a2cf456044cb572e7408303",
+    "baby_trex_eat_07.png": "20f1d8f26e29bea64571563ee3847af6e40820cea7d9c79d8d25648eff78c79a"
+   }
+  },
+  "triceratops_happy": {
+   "branch": "claude/dino-trike-happy-expression",
+   "ref": "84144ce6360739eee27ca7e556d1424b6e2279dd",
+   "folder": "art/review/proposals/baby_triceratops_happy_expression/fit",
+   "clip": "baby_triceratops_happy",
+   "role": "primary (repaired + expression)",
+   "canvas": "689x848",
+   "still": "PoopMachine/Art/Objects/obj_baby_triceratops.png",
+   "still_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "frames": {
+    "baby_triceratops_happy_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_happy_01.png": "fff7ea8d4fb5e3192e7ce4276910b53142616c4aeb18334757b46524a43b4031",
+    "baby_triceratops_happy_02.png": "dacf2e76c235ebf540e947e98f811893fbd81052a28c0e04fb3e07a93cf0e358",
+    "baby_triceratops_happy_03.png": "96d43afe5a108e18409e4cb43078ce5e1257e059ce6bd782047538f1af2c337d",
+    "baby_triceratops_happy_04.png": "b0f6719283c12a30380d59dcc462afe427e6aa790269bc7b9de38b23b1b98995",
+    "baby_triceratops_happy_05.png": "a9630f915f6b285fd6bb728fe79190ec7adc5c8803d94094e190ca24efcc00f6",
+    "baby_triceratops_happy_06.png": "6c1bf3d2d04b3ca51a137e1fa818f8e55a55ae48187f38ef69baec7dedec45f7",
+    "baby_triceratops_happy_07.png": "5c47b15239a11afcc6422dae3b5c220408d590b3904c393fb1372c1f9cfe5367"
+   }
+  },
+  "triceratops_eat": {
+   "branch": "claude/dino-trike-eat-exact-contact",
+   "ref": "fb156cec641b3ce7953db70111c14427e3d3efce",
+   "folder": "art/review/proposals/baby_triceratops_eat_exact_contact/fit",
+   "clip": "baby_triceratops_eat",
+   "role": "primary (repaired)",
+   "canvas": "689x848",
+   "still": "PoopMachine/Art/Objects/obj_baby_triceratops.png",
+   "still_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "frames": {
+    "baby_triceratops_eat_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_eat_01.png": "cc28c610e00c71f5e2f03726b852bf734782202d590f15660859df4c26512b46",
+    "baby_triceratops_eat_02.png": "fab5ac0a9f36479461c826cf1c5b9ceaefae7edeeaa45cc120bb5c6bb5c0838a",
+    "baby_triceratops_eat_03.png": "72d104838a1b8e4bfd15fd59ecb2123715199f82b763bb7224078216c71fd977",
+    "baby_triceratops_eat_04.png": "a719d38ce320a2f634cedd7fb15069279042cabbc75876350397a96c4c3659dc",
+    "baby_triceratops_eat_05.png": "5d6c09f40fb899abebfc2f1c2be5ee922525622f3345fb953c6c6e05528a2823",
+    "baby_triceratops_eat_06.png": "50359432d449fdc99446f13541d7d0a03a1441c0b0f591eb235b57b228b25677",
+    "baby_triceratops_eat_07.png": "82a6084a6cc7a6642de17038807561f9c63beca59e6e5804cbc1bb225e51bc9a"
+   }
+  },
+  "longneck_happy_repaired": {
+   "branch": "claude/dino-longneck-happy-exact-contact",
+   "ref": "1ef66150ec9c2cda6918880078b224b06d392bf7",
+   "folder": "art/review/proposals/baby_longneck_happy_fit",
+   "clip": "baby_longneck_happy",
+   "role": "alternate (repaired, no expression)",
+   "canvas": "764x900",
+   "still": "PoopMachine/Art/Objects/obj_baby_longneck.png",
+   "still_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+   "frames": {
+    "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "baby_longneck_happy_01.png": "febe17526a03b3f148d18d5abff5210f4582902f56468b2771cb84c5ec51b463",
+    "baby_longneck_happy_02.png": "776a326531d0fc71ba1c020015a0a92ff6ef69f20a248f9fd7332833cc2a3963",
+    "baby_longneck_happy_03.png": "794d23347e7ed394f76eba882a3ac73c48235b1693153fe1dbce153dd2760e17",
+    "baby_longneck_happy_04.png": "80c26b53ca7e83ce8f4037664fe13eb845fdb2ff90c22542a2684eac9ca44546",
+    "baby_longneck_happy_05.png": "3202eaa03c01792dad3f91d11e645c98d0c90ae58ca692155c5bd483c420508b",
+    "baby_longneck_happy_06.png": "9468de7e4cb5ab6bcb1ee4a42b873844e9e0adece270a921f7fada4be3be9482",
+    "baby_longneck_happy_07.png": "c316ddf968c0ec3762d8b9865ae55f05504bd8f4151586f4c5089fee509ae3d6"
+   }
+  },
+  "trex_happy_repaired": {
+   "branch": "claude/dino-trex-happy-exact-contact",
+   "ref": "88e2513ee7a84e99a3b3e4e5a18b4081ea8f0d76",
+   "folder": "art/review/proposals/baby_trex_happy_fit",
+   "clip": "baby_trex_happy",
+   "role": "alternate (repaired, no expression)",
+   "canvas": "610x884",
+   "still": "PoopMachine/Art/Objects/obj_baby_trex.png",
+   "still_sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+   "frames": {
+    "baby_trex_happy_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "baby_trex_happy_01.png": "69e55387ad0dd5d1599746c94d07027a69def2e2d579a0716ff6ba27aec38e11",
+    "baby_trex_happy_02.png": "a7cb6384ee991616c8b7ee5b91e631cb92d3b9a14ca06856b0a88ff8968bf4b0",
+    "baby_trex_happy_03.png": "3a74f9be89b8e0674d3ce5fcb51a84922ceea09e34feed1fc026f644aa9c84e1",
+    "baby_trex_happy_04.png": "382767b06188bfba2177445e3b0cb5d8b8b22d5b424614e55a89158265039902",
+    "baby_trex_happy_05.png": "7ad0435cc2bb7655b391a4586bf475ec57401d330dc18429580fd14fce6e67e8",
+    "baby_trex_happy_06.png": "b646cc6b947fbcf6e8ea5f7781aca8be3fe5f13c239c19b0e7788e703edff01e",
+    "baby_trex_happy_07.png": "2b6877ea0f8e99dd398687870717261346bae0cf59fb904d6f03b5aad5bb7842"
+   }
+  },
+  "triceratops_happy_repaired": {
+   "branch": "claude/dino-trike-happy-exact-contact",
+   "ref": "ac487e364f36b851735d484862e77c0d386ea8f3",
+   "folder": "art/review/proposals/baby_triceratops_happy_exact_contact/fit",
+   "clip": "baby_triceratops_happy",
+   "role": "alternate (repaired, no expression)",
+   "canvas": "689x848",
+   "still": "PoopMachine/Art/Objects/obj_baby_triceratops.png",
+   "still_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+   "frames": {
+    "baby_triceratops_happy_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "baby_triceratops_happy_01.png": "1e3cb5787cf3162213180ebf5fc3650261443c504b64bb87ec34b63b6ce64507",
+    "baby_triceratops_happy_02.png": "f3d8c28572c23648ef9e129703ba032849b9d14b5964ccfd4eb9b0b9897b8f29",
+    "baby_triceratops_happy_03.png": "cf9aeed1e1146882bace5788dd399d328e5c984c3e1cb463fbf12041c65f2dc9",
+    "baby_triceratops_happy_04.png": "5e498f2ec106d241c9737e57a3cfd81b4b96fe9f15672d7b47be39cb0948897c",
+    "baby_triceratops_happy_05.png": "731920c3f84471027c42293b350d4a66cf7c794eeb0e040accd9d1f781c909ef",
+    "baby_triceratops_happy_06.png": "831a89726e4d525dacb6960d6da3c9d46301443cfb1b33411fcb0b0813f28e3f",
+    "baby_triceratops_happy_07.png": "5d804118763dd147ab285b1d0727c712de3143dab2f00ef6067338ee95ad4193"
+   }
+  }
+ }
+}

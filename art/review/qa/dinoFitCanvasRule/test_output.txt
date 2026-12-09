@@ -1,0 +1,35 @@
+1. pinned fit clips (disposable copies, rules R1-R8):
+   longneck_happy               df24787 764x900  rc 0 | PASS: baby_longneck_happy in /tmp/fitcanvas_i9t5zk1c/longnec | Pillow contact agrees: True
+   longneck_eat                 5449105 764x900  rc 0 | PASS: baby_longneck_eat in /tmp/fitcanvas_i9t5zk1c/longneck_ | Pillow contact agrees: True
+   trex_happy                   713b25c 610x884  rc 0 | PASS: baby_trex_happy in /tmp/fitcanvas_i9t5zk1c/trex_happy  | Pillow contact agrees: True
+   trex_eat                     ea6ee5f 610x884  rc 0 | PASS: baby_trex_eat in /tmp/fitcanvas_i9t5zk1c/trex_eat (0 f | Pillow contact agrees: True
+   triceratops_happy            84144ce 689x848  rc 0 | PASS: baby_triceratops_happy in /tmp/fitcanvas_i9t5zk1c/tric | Pillow contact agrees: True
+   triceratops_eat              fb156ce 689x848  rc 0 | PASS: baby_triceratops_eat in /tmp/fitcanvas_i9t5zk1c/tricer | Pillow contact agrees: True
+   longneck_happy_repaired      1ef6615 764x900  rc 0 | PASS: baby_longneck_happy in /tmp/fitcanvas_i9t5zk1c/longnec | Pillow contact agrees: True
+   trex_happy_repaired          88e2513 610x884  rc 0 | PASS: baby_trex_happy in /tmp/fitcanvas_i9t5zk1c/trex_happy_ | Pillow contact agrees: True
+   triceratops_happy_repaired   ac487e3 689x848  rc 0 | PASS: baby_triceratops_happy in /tmp/fitcanvas_i9t5zk1c/tric | Pillow contact agrees: True
+2. reject tests on copies of trex_happy (each must FAIL on the named rule):
+   ok   wrong dimensions (frame 03 re-canvassed to 760x900, rehashed): expected FAIL R3 -> rc 1 | FAIL R3 baby_trex_happy_03.png: canvas 760x900 != still canvas 610x884
+   ok   missing frame 05: expected FAIL R1 -> rc 1 | FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex
+   ok   extra frame 08: expected FAIL R1 -> rc 1 | FAIL R1 inventory: folder holds ['baby_trex_happy_00.png', 'baby_trex_happy_01.png', 'baby_trex
+   ok   frame 00 swapped for frame 01, manifest + base rehashed: expected FAIL R4 -> rc 1 | FAIL R4 frame 00 is not byte-identical to the still
+   ok   inconsistent base_sha256 on frame 00: expected FAIL R7 -> rc 1 | FAIL R7 manifest base_sha256 of frame 00 is inconsistent with frame 00
+   ok   one body pixel changed in frame 02, manifest rehashed (no pins): expected PASS -> rc 0 | PASS: baby_trex_happy in /tmp/fitcanvas_i9t5zk1c/rej_05 (0 failure(s); rules R1-R7)
+   ok   one body pixel changed in frame 02, manifest rehashed (with pins): expected FAIL R8 -> rc 1 | FAIL R8 baby_trex_happy_02.png: sha256 5de3dfb49d95… != pinned 01a1e69c4dcc… (713b25c)
+   ok   contact drift: foot widened in frame 04, rehashed: expected FAIL R5 -> rc 1 | FAIL R5 baby_trex_happy_04.png: contact [879, 218, 285, 33] != still [879, 232, 285, 21]
+   ok   visible pixel in the 4 px band of frame 06, rehashed: expected FAIL R6 -> rc 1 | FAIL R6 baby_trex_happy_06.png: visible pixel (alpha 255) inside the 4 px band
+   ok   frame 02 re-saved as RGB (unsupported), rehashed: expected FAIL R2 -> rc 1 | FAIL R2 baby_trex_happy_02.png: unsupported PNG (depth 8, colour type 2, interlace 0)
+   ok   manifest "still" hash wrong: expected FAIL R7 -> rc 1 | FAIL R7 manifest "still" hash does not match the still
+   ok   longneck still given for the T-rex clip: expected FAIL R3 -> rc 1 | FAIL R3 still: /tmp/fitcanvas_i9t5zk1c/obj_baby_longneck.png sha256 e329aa02d351… is not the pi
+   ok   strict 760x900 set of the same clip (713b25c spec): expected FAIL R3 x8 -> rc 1 | 8 x R3
+3. recorded 14-window placement (original QA of each pinned ref):
+   longneck_happy               on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump a | fit size jump 0 %: True | RESULT pass: True
+   longneck_eat                 on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump a | fit size jump 0 %: True | RESULT pass: True
+   trex_happy                   on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at cli | fit size jump 0 %: True | RESULT pass: True
+   trex_eat                     on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at cli | fit size jump 0 %: True | RESULT pass: True
+   triceratops_happy            on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at cli | fit size jump 0 %: True | RESULT pass: True
+   triceratops_eat              on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at cli | fit size jump 0 %: True | RESULT pass: True
+   longneck_happy_repaired      on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump a | fit size jump 0 %: True | RESULT pass: True
+   trex_happy_repaired          on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at cli | fit size jump 0 %: True | RESULT pass: True
+   triceratops_happy_repaired   on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at cli | fit size jump 0 %: True | RESULT pass: True
+RESULT: pass (9 pinned clips PASS, 13/13 reject tests as expected, 9 placement records 14/14 with fit jump 0 %)
