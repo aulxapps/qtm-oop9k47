@@ -3130,3 +3130,15 @@
 
 **train_bg.png** (2026-12-05): PNG 1024×1536 RGB no alpha, 44,283 bytes, sha256 `057dfc3bc782991a9b522f4df77a3c1ea6d2a8d3906a7ea2db65a16ee9dc27a0`
 - ✅ `train_bg` → Art/Scenes/train_bg.jpg 1024×1536
+
+**obj_haircut.png** (2026-12-10): PNG 1024×1024 RGB no alpha, 1,052,458 bytes, sha256 `c6dddbcf1417a072cb1086cbe4ba858f3a980d60c51aeaecb3bff6562aed1553`
+- ✅ `obj_haircut` → Art/Objects/obj_haircut.png 676×679 RGBA (subject fills 60% of its box)
+
+**obj_ear.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 174,579 bytes, sha256 `21b021a472a486153171efcc79a0a888b722ec6741faab184e5961a59f93076d`
+- ✅ `obj_ear` → Art/Objects/obj_ear.png 591×869 RGBA (subject fills 74% of its box)
+
+**obj_feelingsgrumpy.png** (2026-12-10): PNG 1024×1024 RGB no alpha, 926,988 bytes, sha256 `16a6f19cf253d13d31c0bdec2e315eb9e048164f6aef2c121816a17b92315562`
+- ✅ `obj_feelingsgrumpy` → Art/Objects/obj_feelingsgrumpy.png 814×819 RGBA (subject fills 76% of its box)
+
+**obj_alien.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 136,201 bytes, sha256 `18a17d6d2cc8cffbd12bf08fe968af3fa5f8b2faaaf6d4c1bb65efefdb82a96d`
+- ✅ `obj_alien` → Art/Objects/obj_alien.png 585×900 RGBA (subject fills 60% of its box)
