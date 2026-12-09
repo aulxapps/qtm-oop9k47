@@ -20,7 +20,7 @@ def table(src):
     return {''.join(chr(int(h, 16)) for h in re.findall(r'\\u\{([0-9A-F]+)\}', k)): v for k, v in re.findall(r'^\s*"((?:\\u\{[0-9A-F]+\})+)": "(\w+)",', src, re.M)}
 
 
-def suite(art, draw, kit, library, welcome):
+def suite(art, draw, kit, library, welcome, balloon=None):
     bad = []
     def need(c, m):
         if not c: bad.append(m)
@@ -28,6 +28,7 @@ def suite(art, draw, kit, library, welcome):
     base = json.load(open(R('art/approved_baseline.json')))
     by_name = {os.path.splitext(os.path.basename(p))[0]: p for p in base}
     need(len(t) >= 80, f'only {len(t)} emoji mapped')
+    need(not [k for k in t if '\ufe0f' in k], 'a key keeps U+FE0F, which name(for:) strips before lookup, so it can never match')
     for e, n in t.items():
         p = by_name.get(n)
         need(p is not None, f'{e} -> {n}: not an owner-approved file')
@@ -40,23 +41,28 @@ def suite(art, draw, kit, library, welcome):
     used = set(re.findall(r'\.emoji\("([^"]+)"\)', welcome))
     need(not ({e.replace('\ufe0f', '') for e in used} & set(t)), f'welcome screen draws mapped emoji {used & set(t)}')
     rows = [r for r in csv.DictReader(open(R('art/handoff/priority_asset_manifest.csv'))) if r['action'].startswith('REUSE approved ') or r['action'].startswith('WIRED')]
-    unwired = [r['replaces_emoji'] for r in rows if r['replaces_emoji'].replace('\ufe0f', '') not in t and r['replaces_emoji'] not in ('💩',)]
+    balloon_puff = '💨\u200d' in t and 'static let balloonPuff = "\\u{1F4A8}\\u{200D}"' in art and balloon is not None and '.emoji(EmojiArt.balloonPuff)' in balloon and '.emoji("💨")' not in balloon
+    unwired = [r['replaces_emoji'] for r in rows if r['replaces_emoji'].replace('\ufe0f', '') not in t and r['replaces_emoji'] not in ('💩',)
+               and not (r['replaces_emoji'] == '💨' and balloon_puff)]
     need(not unwired, f'reusable emoji not wired: {unwired}')
     return bad, t
 
 
 SRC = [open(R(p), encoding='utf-8').read() for p in ('PoopMachine/Engine/EmojiArt.swift', 'PoopMachine/Engine/DrawingKit.swift',
                                                     'PoopMachine/Wonderverse/Kit/WonderKit.swift', 'PoopMachine/Wonderverse/Library/LibraryView.swift',
-                                                    'PoopMachine/Feed/WelcomeView.swift')]
+                                                    'PoopMachine/Feed/WelcomeView.swift', 'PoopMachine/Games/BalloonGame.swift')]
 bad, T = suite(*SRC)
 FAILS += ['emoji art: ' + b for b in bad]
-art, draw, kit, lib, wel = SRC
+art, draw, kit, lib, wel, bal = SRC
 TAMP = {
-    'poo mapped': (art.replace('    ]\n\n    /// Approved file name', '        "\\u{1F4A9}": "obj_apple",\n    ]\n\n    /// Approved file name'), draw, kit, lib, wel),
-    'unapproved file': (art.replace('"obj_apple",', '"oopsy_home_plate",', 1), draw, kit, lib, wel),
-    'context hook removed': (art, draw.replace('        if EmojiArt.draw(s, in: c, size: size) { return }', ''), kit, lib, wel),
-    'texture hook removed': (art, draw, kit.replace('if let n = EmojiArt.name(for: key), let t = ArtLoader.texture(n) { return t }', ''), lib, wel),
-    'covers routed through the hook': (art, draw, kit, lib.replace('if !Cartoon.draw(e.hero', 'if !EmojiArt.draw(e.hero, in: c, size: sz.width * 0.9), !Cartoon.draw(e.hero'), wel),
+    'poo mapped': (art.replace('    ]\n\n    /// Approved file name', '        "\\u{1F4A9}": "obj_apple",\n    ]\n\n    /// Approved file name'), draw, kit, lib, wel, bal),
+    'dash mapped everywhere': (art.replace('"\\u{1F4A8}\\u{200D}": "obj_puff",', '"\\u{1F4A8}": "obj_puff",'), draw, kit, lib, wel, bal),
+    'key keeps FE0F': (art.replace('"\\u{261D}":', '"\\u{261D}\\u{FE0F}":'), draw, kit, lib, wel, bal),
+    'balloon draws plain dash': (art, draw, kit, lib, wel, bal.replace('.emoji(EmojiArt.balloonPuff)', '.emoji("💨")')),
+    'unapproved file': (art.replace('"obj_apple",', '"oopsy_home_plate",', 1), draw, kit, lib, wel, bal),
+    'context hook removed': (art, draw.replace('        if EmojiArt.draw(s, in: c, size: size) { return }', ''), kit, lib, wel, bal),
+    'texture hook removed': (art, draw, kit.replace('if let n = EmojiArt.name(for: key), let t = ArtLoader.texture(n) { return t }', ''), lib, wel, bal),
+    'covers routed through the hook': (art, draw, kit, lib.replace('if !Cartoon.draw(e.hero', 'if !EmojiArt.draw(e.hero, in: c, size: sz.width * 0.9), !Cartoon.draw(e.hero'), wel, bal),
 }
 caught = {k: bool(suite(*v)[0]) for k, v in TAMP.items()}
 for k, v in caught.items():

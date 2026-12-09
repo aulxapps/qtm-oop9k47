@@ -97,8 +97,8 @@ enum EmojiArt {
         "\u{1F47D}": "obj_alien",   // 👽
         "\u{1F3E1}": "obj_cottage",   // 🏡
         "\u{1F30E}": "obj_earth",   // 🌎
-        "\u{261D}\u{FE0F}": "obj_finger_one",   // ☝️
-        "\u{270C}\u{FE0F}": "obj_finger_two",   // ✌️
+        "\u{261D}": "obj_finger_one",   // ☝️
+        "\u{270C}": "obj_finger_two",   // ✌️
         "\u{1F6F8}": "obj_flying_saucer",   // 🛸
         "\u{1F354}": "obj_hamburger",   // 🍔
         "\u{1F9F9}": "obj_mop",   // 🧹
@@ -107,7 +107,9 @@ enum EmojiArt {
         "\u{1F446}": "obj_pointing_hand",   // 👆
         "\u{1F478}": "obj_queen",   // 👸
         "\u{1F331}": "obj_seedling",   // 🌱
-        "\u{1F6BF}": "obj_shower",   // 🚿
+        "\u{1F6BF}": "obj_shower",
+        // the balloon's puff trail only (balloonPuff below); a plain 💨 stays unmapped for the approved welcome screen
+        "\u{1F4A8}\u{200D}": "obj_puff",   // 🚿
         "\u{1F4A4}": "obj_sleeping_symbol",   // 💤
         "\u{1F337}": "obj_tulip",   // 🌷
         "\u{1F33E}": "obj_wheat",   // 🌾
@@ -115,6 +117,10 @@ enum EmojiArt {
     ]
 
     /// Approved file name for an emoji (variation selector ignored), or nil.
+    /// 💨 as drawn by the balloon game: shows the approved puff art (falls back to the 💨 glyph) without touching the
+    /// welcome screen, which draws a plain 💨.
+    static let balloonPuff = "\u{1F4A8}\u{200D}"
+
     static func name(for emoji: String) -> String? { table[emoji.replacingOccurrences(of: "\u{FE0F}", with: "")] }
 
     private static var images: [String: UIImage] = [:]

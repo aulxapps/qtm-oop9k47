@@ -79,7 +79,7 @@ final class BalloonGame: MiniGame {
             if time - lastPuff > 0.07 {
                 lastPuff = time
                 let back = CGPoint(x: pos.x - CGFloat(cos(heading)) * radius * 1.2, y: pos.y - CGFloat(sin(heading)) * radius * 1.2)
-                particles.add(Particle(kind: .emoji("💨"), p: back,
+                particles.add(Particle(kind: .emoji(EmojiArt.balloonPuff), p: back,
                                        v: CGVector(dx: -CGFloat(cos(heading)) * 120, dy: -CGFloat(sin(heading)) * 120),
                                        life: 0.7, size: 30, color: .white, rotation: heading + .pi, spin: 0, gravity: 0))
             }
