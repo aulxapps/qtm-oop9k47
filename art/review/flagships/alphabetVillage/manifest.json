@@ -1,0 +1,183 @@
+{
+ "status": "review-only candidate; not adopted, not bundled, not approved",
+ "game": "alphabetVillage",
+ "spec": "art/handoff/flagship_assets.csv rows abc_block_a..z.png + abc_block_bounce_00..05",
+ "baseline_ref": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "generator": {
+  "path": "art/review/qa/abcBlocks/make_abc_blocks.py",
+  "sha256": "6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1"
+ },
+ "colour_families": {
+  "vowels A E I O U": "soft green family",
+  "consonants": "soft blue family"
+ },
+ "bounce_letter": "A (spec: any one letter; reused)",
+ "files": [
+  {
+   "file": "abc_block_a.png",
+   "sha256": "4277839a69f06871b09c012537c311a4aff21e4c6aaa7444725f52cfa0b96608",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_b.png",
+   "sha256": "a7c88e94d294b634e3d71100822a20dbdaffc7be306c3062a9caf9a8451d878a",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_c.png",
+   "sha256": "e6d966112ece97f333077470d39482d3a5c51d01a866423aaa640dd4ebe36ab7",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_d.png",
+   "sha256": "586e0fc025a0595e28cc581fd1bbaa7c606356c67aa498c603ad5ea8281f651e",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_e.png",
+   "sha256": "473cb48836f074a45ff0a5304b79fe081602e35be3c009783832f8515ba8fbaa",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_f.png",
+   "sha256": "688ba0c570bb15e9db014cbf58ec141bfda96bdd92a34054c40c5935b6446b87",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_g.png",
+   "sha256": "5f5b33470abb8a8ed2df1002d02afc877662f295d2c031d9c0d68a355fd00e21",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_h.png",
+   "sha256": "3cbbc87efa42d8ccef655c53e078ec72718d2b36cc3e472a4a02b7065d0aba46",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_i.png",
+   "sha256": "7d1f94208dd5d32f72322e1af9779335dc8f905f2380121c4e4141ae3bc0bae8",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_j.png",
+   "sha256": "b827ac37b9e454e0c517f6bce8c5d90e1da764d91444f65ccff3b20a3f7d9231",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_k.png",
+   "sha256": "75b85e1b8d479d80cda2f4942a172f2e99e0f496e658e845f13d961567c12255",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_l.png",
+   "sha256": "6d08017376a2d0f059ec51354882cc1896751cd81a0565afe7db89acadfae9ce",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_m.png",
+   "sha256": "e76bd7d72a073005a3979bf7baf64a5cf533c6bad282a81a9b3692ee4a388ec5",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_n.png",
+   "sha256": "7a8696a823cbb29bfce2b1b0e4475e135ff7686d966dd0cdca1599e2f33fc93c",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_o.png",
+   "sha256": "4203f27c47564d47ac2387b6f5eb7d75265e18bd4b4cd9bf23c1b0b3abf5231d",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_p.png",
+   "sha256": "8660743956056a3ba3824aa78c4137ee5efcd9f736a46e7e8fa84a5a68f3207b",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_q.png",
+   "sha256": "0756c17ff52ce9a234146b39afd472a4e184393b7dba3a5baa0452c4765499c1",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_r.png",
+   "sha256": "c479767e82cea76ea6453b8f3724878bba08bf78fd63eafeff6fdc7101f41587",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_s.png",
+   "sha256": "5e7e5e633964549dca4935dc2e1dc6bbfadabd476734857f00720ea5621bcd30",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_t.png",
+   "sha256": "9814b76bd1bfe1c5468262aa13dc7dc499eb890a2caf0870c8fe2fcf9eb3c64e",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_u.png",
+   "sha256": "f609adcce998cb0957e0c27d3fe81c5c47c106dfda461b2abbe4e6532ab4bae3",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_v.png",
+   "sha256": "0babfb06bebe2115fbdbb90c4b7f8a6b53515b91d8d6548bffc282556859206d",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_w.png",
+   "sha256": "f16978192f456c0e994cc37970afab1f0e95d5a4fe4204215e02dcf06e640d14",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_x.png",
+   "sha256": "3b9d839e2e8b1dc0870ab2bd50dbad8eac1b6f4fab87574bcfdfc18bfa644192",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_y.png",
+   "sha256": "5b49cb5473c5b442d6dc829e154c8f693f514753e10d669808bfa0ffda5ec8c6",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_z.png",
+   "sha256": "24c30d3a766f024d00d2abd1171f3ef33fc019dffdd4702b078351e78debbf80",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork"
+  },
+  {
+   "file": "abc_block_bounce_00.png",
+   "sha256": "4277839a69f06871b09c012537c311a4aff21e4c6aaa7444725f52cfa0b96608",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "note": "byte copy of abc_block_a.png (clip starts on the still)"
+  },
+  {
+   "file": "abc_block_bounce_01.png",
+   "sha256": "c77c0c5a18af2244bb41d302c3d93a394ac97b98a70f3e3089dab3995110790a",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "note": "\"A\" block, lift 0 px, squash/stretch y 0.86, x 1.08"
+  },
+  {
+   "file": "abc_block_bounce_02.png",
+   "sha256": "a5ec253f844679062f1ea3c424cf59d72bc115a23bbc01a7fb05f85f6b997f9b",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "note": "\"A\" block, lift 34 px, squash/stretch y 1.09, x 0.955"
+  },
+  {
+   "file": "abc_block_bounce_03.png",
+   "sha256": "fe8ae3779be631c6be29faab012f4979166dbdb68d1391f8fc1e07338b91c3ef",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "note": "\"A\" block, lift 62 px, squash/stretch y 1.0, x 1.0"
+  },
+  {
+   "file": "abc_block_bounce_04.png",
+   "sha256": "25cfe9d74bd630bd19946248dcc9a6e74822afba68d4d043c85231876323b1e2",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "note": "\"A\" block, lift 30 px, squash/stretch y 1.06, x 0.97"
+  },
+  {
+   "file": "abc_block_bounce_05.png",
+   "sha256": "6f68d74aae95d5b96b5926ed1e9305817f99d49cdd09691bcff499870ce380b8",
+   "source": "original procedural render by art/review/qa/abcBlocks/make_abc_blocks.py (sha256 6ab1fdddcaaff61a9da6f6d3cc6650213ad3e9612c0a0ef64548af8176cdecd1); letter outline from Montserrat Black (SIL OFL 1.1, locally installed); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "note": "\"A\" block, lift 0 px, squash/stretch y 0.93, x 1.04"
+  }
+ ]
+}
