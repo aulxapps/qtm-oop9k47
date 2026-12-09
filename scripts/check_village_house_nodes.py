@@ -36,7 +36,7 @@ EPS = 1e-9
 RULES = [
     'n.position = CGPoint(x: CGFloat(i) * spacing, y: groundY)', 'street.addChild(n)', 'n.addChild(body)', 'n.addChild(door)',
     'door.addChild(l)', 'n.addChild(peek)', 'for i in 0..<Self.letters.count { houses.append(makeHouse(i)) }',
-    'houseW = min(W * 0.56, 340)', 'spacing = houseW * 1.18', 'groundY = -H * 0.18',
+    'houseW = min(W * 0.56, 340)', 'spacing = houseW * 1.18',
     'cam.position = CGPoint(x: houses[0].node.position.x + spacing * 0.6, y: 0)',
     'if CalmMotion.enabled { velocity = 0 }', 'if room == nil, panTouch == nil, abs(velocity) > 1 { cam.position.x -= velocity * CGFloat(dt); velocity *= 0.92 }',
     'cam.position.x = max(houses.first!.node.position.x, min(houses.last!.node.position.x, cam.position.x))',
@@ -59,6 +59,9 @@ RULES = [
 def parse(src):
     """-> dict describing what the scene builds and which node each House tracks."""
     missing = [r for r in RULES if r not in src]
+    # house line: production -0.18 H, or the street-layout candidate's streetGroundY (only the tap band's height uses it)
+    line = 'street' if 'groundY = VillageControlsLayout.streetGroundY(width: W, height: H,' in src else 'production' if 'groundY = -H * 0.18' in src else None
+    if line is None: missing.append('groundY = -H * 0.18 | VillageControlsLayout.streetGroundY')
     cls = src[src.index('private final class House {'):]; cls = cls[:cls.index('\n    }\n')]
     ret = re.search(r'return House\(index: ([^,]+), (?:node: ([^,]+), )?body: body, door: door\)', src)
     if 'let node = SKNode()' in cls: binding = 'detached'
@@ -66,16 +69,26 @@ def parse(src):
     else: binding = 'unknown'
     builds = src.count('houses.append(makeHouse(i))')
     dcs = re.search(r'override func didChangeSize\(_ oldSize: CGSize\) \{(.*?)\n    \}', src, re.S).group(1)
-    return dict(missing=missing, binding=binding, index_expr=ret.group(1).strip() if ret else 'i',
+    return dict(missing=missing, line=line, binding=binding, index_expr=ret.group(1).strip() if ret else 'i',
                 rebuild_on_resize='build()' in dcs or 'makeHouse' in dcs, builds=builds,
                 wiggle_triggers=len(re.findall(r'wiggleAt\s*=(?!=)', src)))        # assignments after the declaration
+
+
+_STREET = {}
+def street_line(W, H):
+    """first-layout line of the street-layout candidate, from its own portable mirror (scripts/check_village_street_layout.py)."""
+    if not _STREET:
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()): _STREET.update(runpy.run_path(os.path.join(ROOT, 'scripts/check_village_street_layout.py')))
+    ins = next(v[2] for v in WINDOWS.values() if v[0] == W and v[1] == H)
+    return _STREET['ground'](W, H, ins)
 
 
 class Street:
     """The rendered street (truth) and the scene's tracked houses (what the code reads), for one window."""
     def __init__(self, model, W, H, cam_sign=1):
         self.W, self.H = W, H
-        self.hw = min(W * 0.56, 340); self.sp = self.hw * 1.18; self.g = -H * 0.18
+        self.hw = min(W * 0.56, 340); self.sp = self.hw * 1.18; self.g = street_line(W, H) if model['line'] == 'street' else -H * 0.18
         self.containers = [dict(id=f'n{i}', x=i * self.sp, letter=i, children=('body', 'door', 'peek'), door_children=('letter',)) for i in range(N)]
         self.cam_sign = cam_sign
         self.houses = []
@@ -231,7 +244,7 @@ def tampers(src):
         'T2 one node reused for every house': (src.replace('return House(index: i, node: n, body: body, door: door)', 'return House(index: i, node: street, body: body, door: door)'), 1),
         'T3 indices shifted by one': (src.replace('return House(index: i, node: n, body: body, door: door)', 'return House(index: (i + 1) % 26, node: n, body: body, door: door)'), 1),
         'T4 camera math reversed': (src, -1),
-        'T5 houses rebuilt on resize': (src.replace('if built { refitForWindowChange(); layoutControls() }', 'if built { refitForWindowChange(); build(); layoutControls() }'), 1),
+        'T5 houses rebuilt on resize': (src.replace('if built { refitForWindowChange();', 'if built { refitForWindowChange(); build();'), 1),
     }
     out = {}
     for name, (s, sign) in T.items():
