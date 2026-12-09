@@ -1,0 +1,2 @@
+Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails
+exit 0

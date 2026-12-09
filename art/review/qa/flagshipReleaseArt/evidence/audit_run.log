@@ -1,0 +1,176 @@
+production 49326ac4a5487c8433b36b064008bad874e7e2ce; 82 refs pinned; existing checker imported from production scripts/check_flagship_candidates.py
+
+== ultimatePoopMachine: kind premium, inDevelopment True, release scope True, AssetManifest missing 0/15
+   art/manifest.json: 15 files, kind problems 0, pendingApproval 14
+   source groups pinned 12/12; requested names 58, not bundled 52
+   - scene background: NOT BUNDLED 1 -> fallback poopmachine_bg
+   - machine body (3D) / 2D skins: NOT BUNDLED 1 -> fallback machine_classic, machine_turbo, machine_rainbow
+   - gears: NOT BUNDLED 2 -> fallback (drawn gear symbol)
+   - crank: NOT BUNDLED 1 -> fallback machine_crank
+   - toilet: NOT BUNDLED 1 -> fallback machine_flush
+   - hopper lid: NOT BUNDLED 1 -> fallback (none: optional)
+   - flush handle: NOT BUNDLED 1 -> fallback (none: optional)
+   - poops: NOT BUNDLED 4 -> fallback machine_plop
+   - clip upm_hopper_chomp (whole clip only): NOT BUNDLED 8 -> fallback (lid still)
+   - clips wobble/plop/swirl (whole clip only): NOT BUNDLED 32 -> fallback (procedural motion)
+   - foods: APPROVED 1; BUNDLED CANDIDATE 4
+   - library cover: BUNDLED CANDIDATE 1
+   contract upm_bg.jpg 2048x3072: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 9eaac09f9220 on premium/wonderverse)
+   contract upm_machine_body.png 1024x1200: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 50d9f17593b3 on premium/wonderverse)
+   contract upm_hopper_lid.png 512x320: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 1bc324b14e3e on premium/wonderverse)
+   contract upm_gear_big.png 384x384: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. c304590d161d on premium/wonderverse)
+   contract upm_gear_small.png 256x256: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 1446844f51f2 on premium/wonderverse)
+   contract upm_crank.png 384x384: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. b066380ce8f1 on premium/wonderverse)
+   contract upm_poop_0.png 384x384: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 36cdf382848b on premium/wonderverse)
+   contract upm_poop_1.png 384x384: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 05d6444a7b27 on premium/wonderverse)
+   contract upm_poop_2.png 384x384: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. f29c18780f44 on premium/wonderverse)
+   contract upm_poop_3.png 384x384: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. ea3dcf161212 on premium/wonderverse)
+   contract upm_toilet.png 768x900: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. c2cbbf2f2a35 on premium/wonderverse)
+   contract upm_flush_handle.png 256x256: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 499caaf3dc4a on premium/wonderverse)
+   clip upm_hopper_chomp: frames 8, bundled False, distinct whole versions 1 (e.g. 8 frames on premium/wonderverse), partial versions 0
+   clip upm_machine_wobble: frames 12, bundled False, distinct whole versions 1 (e.g. 12 frames on premium/wonderverse), partial versions 0
+   clip upm_poop_plop: frames 8, bundled False, distinct whole versions 1 (e.g. 8 frames on premium/wonderverse), partial versions 0
+   clip upm_toilet_swirl: frames 12, bundled False, distinct whole versions 1 (e.g. 12 frames on premium/wonderverse), partial versions 0
+   existing checker on art/review/flagships/ultimatePoopMachine tree 3e8f31d8e0 (chatgpt/upm-art-26…): 40 supplied, 40 pass, 0 fail, 1 to deliver
+   existing checker on art/review/flagships/ultimatePoopMachine tree 4074e6ead5 (chatgpt/upm-remaining-candidates…): 14 supplied, 14 pass, 0 fail, 9 to deliver
+   existing checker on art/review/flagships/ultimatePoopMachine tree 4abe345ed2 (chatgpt/upm-mechanics-art…): 3 supplied, 3 pass, 0 fail, 13 to deliver
+   existing checker on art/review/flagships/ultimatePoopMachine tree 89c3a52b4a (chatgpt/upm-body-art…): 1 supplied, 1 pass, 0 fail, 15 to deliver
+   existing checker on art/review/flagships/ultimatePoopMachine tree b486242806 (chatgpt/upm-lid-handle-art…): 10 supplied, 10 pass, 0 fail, 13 to deliver
+   existing checker on art/review/flagships/ultimatePoopMachine tree bd81fbfac2 (premium/wonderverse…): 52 supplied, 52 pass, 0 fail, 0 to deliver
+
+== carWash: kind premium, inDevelopment True, release scope True, AssetManifest missing 0/20
+   art/manifest.json: 20 files, kind problems 0, pendingApproval 8
+   source groups pinned 6/6; requested names 37, not bundled 17
+   - workshop backplate: APPROVED 1
+   - tools: BUNDLED CANDIDATE 6
+   - layered vehicles (code scans 0..7): APPROVED 6; BUNDLED 4; BUNDLED CANDIDATE 2; NOT BUNDLED 12 -> fallback vehicle_0..3 (2D), (drawn car)
+   - 2D vehicle fallback: NOT BUNDLED 4 -> fallback (drawn car)
+   - water drop: NOT BUNDLED 1 -> fallback (drawn drop)
+   - library cover: APPROVED 1
+   contract carwash_mud_0.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. f7dbc5a31d08 on claude/carwash-full-candidate-qa)
+   contract carwash_mud_1.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. dff8dbce3323 on claude/carwash-full-candidate-qa)
+   contract carwash_mud_2.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. ec729495a978 on claude/carwash-full-candidate-qa)
+   contract carwash_brush_roller.png 512x768: wired False, bundled NOT BUNDLED, candidate variants 2, passing the existing checker 2 (e.g. c20fbf792e1b on claude/carwash-full-candidate-qa)
+   contract carwash_foam.png 128x128: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 976eee305eb9 on claude/carwash-full-candidate-qa)
+   contract carwash_drop.png 64x128: wired True, bundled NOT BUNDLED, candidate variants 2, passing the existing checker 1 (e.g. 9659ccad0b99 on claude/carwash-drop-candidate)
+   contract carwash_sparkle.png 128x128: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. fc2b4ce349c4 on claude/carwash-full-candidate-qa)
+   contract carwash_arch.png 1536x1024: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 4b80c1449c6f on claude/carwash-arch-candidate)
+   clip carwash_brush_spin: frames 8, bundled False, distinct whole versions 2 (e.g. 8 frames on claude/carwash-full-candidate-qa), partial versions 0
+   existing checker on art/review/flagships/carWash tree 44468ae094 (claude/carwash-particles-candidate…): 2 supplied, 2 pass, 0 fail, 7 to deliver
+   existing checker on art/review/flagships/carWash tree 475bd80cf3 (claude/carwash-mud-candidate…): 3 supplied, 3 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/carWash tree 569cd44320 (claude/carwash-roller-candidate…): 9 supplied, 9 pass, 0 fail, 7 to deliver
+   existing checker on art/review/flagships/carWash tree 6edcce8c59 (claude/carwash-roller-alpha-fix…): 9 supplied, 9 pass, 0 fail, 7 to deliver
+   existing checker on art/review/flagships/carWash tree b121d40a7e (claude/carwash-full-fixed-qa…): 16 supplied, 16 pass, 0 fail, 0 to deliver
+   existing checker on art/review/flagships/carWash tree c3bd979dab (claude/carwash-full-candidate-qa…): 16 supplied, 16 pass, 0 fail, 0 to deliver
+   existing checker on art/review/flagships/carWash tree cdeca613cb (claude/carwash-drop-candidate…): 1 supplied, 1 pass, 0 fail, 8 to deliver
+   existing checker on art/review/flagships/carWash tree e1f69f3398 (claude/carwash-arch-candidate…): 1 supplied, 1 pass, 0 fail, 8 to deliver
+
+== dinoNursery: kind premium, inDevelopment True, release scope True, AssetManifest missing 0/10
+   art/manifest.json: 10 files, kind problems 0, pendingApproval 10
+   source groups pinned 9/9; requested names 19, not bundled 9
+   - scene background: BUNDLED CANDIDATE 1
+   - eggs: NOT BUNDLED 3 -> fallback obj_egg tinted
+   - shared egg + cracked stage: BUNDLED CANDIDATE 2
+   - babies: BUNDLED CANDIDATE 3
+   - baby happy clips (ArtLoader.frames: _00.. until a gap): NOT BUNDLED 3 -> fallback (none)
+   - baby eat clips: NOT BUNDLED 3 -> fallback (squash motion)
+   - food and ball: BUNDLED CANDIDATE 3
+   - nest and tub: 
+   - library cover: BUNDLED CANDIDATE 1
+   contract dino_egg_spotty.png 640x820: wired True, bundled NOT BUNDLED, candidate variants 2, passing the existing checker 2 (e.g. a540fb28d66e on chatgpt/dino-eggs-tier1)
+   contract dino_egg_stripy.png 640x820: wired True, bundled NOT BUNDLED, candidate variants 2, passing the existing checker 2 (e.g. 49f1b824dc0b on chatgpt/dino-eggs-tier1)
+   contract dino_egg_dotty.png 640x820: wired True, bundled NOT BUNDLED, candidate variants 2, passing the existing checker 2 (e.g. 1e7e99cb041b on chatgpt/dino-eggs-tier1)
+   contract dino_nest.png 1536x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. d42a234f1f59 on chatgpt/dino-nest-tier1)
+   contract dino_tub.png 1024x768: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 65255e76b554 on chatgpt/dino-tub-tier1)
+   clip baby_longneck_eat: frames any, bundled False, distinct whole versions 4 (e.g. 8 frames on claude/dino-longneck-eat-exact-contact), partial versions 0
+   clip baby_longneck_happy: frames any, bundled False, distinct whole versions 6 (e.g. 8 frames on claude/dino-longneck-happy-exact-contact), partial versions 0
+   clip baby_trex_eat: frames any, bundled False, distinct whole versions 4 (e.g. 8 frames on claude/dino-nursery-candidate-04), partial versions 0
+   clip baby_trex_happy: frames any, bundled False, distinct whole versions 6 (e.g. 8 frames on chatgpt/trex-expression-manifest-audit), partial versions 0
+   clip baby_triceratops_eat: frames any, bundled False, distinct whole versions 4 (e.g. 8 frames on claude/dino-nursery-candidate-06), partial versions 0
+   clip baby_triceratops_happy: frames any, bundled False, distinct whole versions 6 (e.g. 8 frames on claude/dino-nursery-candidate-05), partial versions 0
+   clip dino_egg_wobble: frames 6, bundled False, distinct whole versions 9 (e.g. 6 frames on chatgpt/dino-egg-wobble-exact-anchor-qa), partial versions 0
+   existing checker on art/review/flagships/dinoNursery tree 008c6dd10f (chatgpt/dino-eggs-tier1…): 3 supplied, 3 pass, 0 fail, 3 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 0d6bd38d48 (claude/dino-longneck-eat-exact-contact…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 0f3c79b574 (claude/dino-egg-cracked-candidate…): 4 supplied, 3 pass, 0 fail, 3 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 1607f8880a (claude/dino-nursery-candidate-03…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 292d0d78f0 (claude/dino-longneck-happy-exact-contact…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 3c75c805dd (chatgpt/trex-expression-manifest-audit…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 65cd17901b (claude/dino-egg-cracked-variants…): 6 supplied, 3 pass, 2 fail, 3 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 91e6455b45 (claude/dino-nursery-candidate-01…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 99e3e1cbe4 (chatgpt/dino-nest-tier1…): 1 supplied, 1 pass, 0 fail, 5 to deliver
+   existing checker on art/review/flagships/dinoNursery tree 9cd19f6219 (claude/dino-nursery-candidate-05…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree a38f3312b7 (chatgpt/dino-tub-tier1…): 1 supplied, 1 pass, 0 fail, 5 to deliver
+   existing checker on art/review/flagships/dinoNursery tree a3aeea5b1f (claude/dino-nursery-candidate-06…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+   existing checker on art/review/flagships/dinoNursery tree e9093046e9 (claude/dino-nursery-candidate-04…): 8 supplied, 0 pass, 0 fail, 6 to deliver
+
+== alphabetVillage: kind premium, inDevelopment True, release scope True, AssetManifest missing 0/102
+   art/manifest.json: 102 files, kind problems 0, pendingApproval 96
+   source groups pinned 6/6; requested names 108, not bundled 6
+   - street backdrop: BUNDLED CANDIDATE 1
+   - houses: BUNDLED CANDIDATE 6
+   - door: BUNDLED CANDIDATE 1
+   - room interiors: APPROVED 1; NOT BUNDLED 6 -> fallback village_interior
+   - room objects (26 letters): APPROVED 4; BUNDLED CANDIDATE 88
+   - library cover: APPROVED 1
+   contract abc_block_a.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 4277839a69f0 on claude/abc-block-candidate)
+   contract abc_block_b.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. a7c88e94d294 on claude/abc-block-candidate)
+   contract abc_block_c.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. e6d966112ece on claude/abc-block-candidate)
+   contract abc_block_d.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 586e0fc025a0 on claude/abc-block-candidate)
+   contract abc_block_e.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 473cb48836f0 on claude/abc-block-candidate)
+   contract abc_block_f.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 688ba0c570bb on claude/abc-block-candidate)
+   contract abc_block_g.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 5f5b33470abb on claude/abc-block-candidate)
+   contract abc_block_h.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 3cbbc87efa42 on claude/abc-block-candidate)
+   contract abc_block_i.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 7d1f94208dd5 on claude/abc-block-candidate)
+   contract abc_block_j.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. b827ac37b9e4 on claude/abc-block-candidate)
+   contract abc_block_k.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 75b85e1b8d47 on claude/abc-block-candidate)
+   contract abc_block_l.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 6d08017376a2 on claude/abc-block-candidate)
+   contract abc_block_m.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. e76bd7d72a07 on claude/abc-block-candidate)
+   contract abc_block_n.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 7a8696a823cb on claude/abc-block-candidate)
+   contract abc_block_o.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 4203f27c4756 on claude/abc-block-candidate)
+   contract abc_block_p.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 866074395605 on claude/abc-block-candidate)
+   contract abc_block_q.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 0756c17ff52c on claude/abc-block-candidate)
+   contract abc_block_r.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. c479767e82ce on claude/abc-block-candidate)
+   contract abc_block_s.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 5e7e5e633964 on claude/abc-block-candidate)
+   contract abc_block_t.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 9814b76bd1bf on claude/abc-block-candidate)
+   contract abc_block_u.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. f609adcce998 on claude/abc-block-candidate)
+   contract abc_block_v.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 0babfb06bebe on claude/abc-block-candidate)
+   contract abc_block_w.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. f16978192f45 on claude/abc-block-candidate)
+   contract abc_block_x.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 3b9d839e2e8b on claude/abc-block-candidate)
+   contract abc_block_y.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 5b49cb5473c5 on claude/abc-block-candidate)
+   contract abc_block_z.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 24c30d3a766f on claude/abc-block-candidate)
+   contract village_door_open_0.png 718x855: wired False, bundled NOT BUNDLED, candidate variants 0, passing the existing checker 0; NAMING: no candidate named village_door_open_0, but 1 variant(s) named village_door_open_00 exist
+   contract village_door_open_1.png 718x855: wired False, bundled NOT BUNDLED, candidate variants 0, passing the existing checker 0; NAMING: no candidate named village_door_open_1, but 1 variant(s) named village_door_open_01 exist
+   contract village_door_open_2.png 718x855: wired False, bundled NOT BUNDLED, candidate variants 0, passing the existing checker 0; NAMING: no candidate named village_door_open_2, but 1 variant(s) named village_door_open_02 exist
+   contract village_door_open_3.png 718x855: wired False, bundled NOT BUNDLED, candidate variants 0, passing the existing checker 0; NAMING: no candidate named village_door_open_3, but 1 variant(s) named village_door_open_03 exist
+   contract village_door_open_4.png 718x855: wired False, bundled NOT BUNDLED, candidate variants 0, passing the existing checker 0; NAMING: no candidate named village_door_open_4, but 1 variant(s) named village_door_open_04 exist
+   contract village_door_open_5.png 718x855: wired False, bundled NOT BUNDLED, candidate variants 0, passing the existing checker 0; NAMING: no candidate named village_door_open_5, but 1 variant(s) named village_door_open_05 exist
+   clip abc_block_bounce: frames 6, bundled False, distinct whole versions 1 (e.g. 6 frames on claude/abc-block-candidate), partial versions 0
+   clip village_door_open: frames any, bundled False, distinct whole versions 1 (e.g. 6 frames on claude/village-door-open-candidate), partial versions 0
+   existing checker on art/review/flagships/alphabetVillage tree 1826f4886b (claude/village-door-open-candidate…): 6 supplied, 0 pass, 0 fail, 33 to deliver
+   existing checker on art/review/flagships/alphabetVillage tree f4dac8228b (claude/abc-block-candidate…): 32 supplied, 32 pass, 0 fail, 6 to deliver
+
+== counting: kind classic, inDevelopment False, release scope True, AssetManifest no entry
+   art/manifest.json: no entry
+   source groups pinned 5/5; requested names 13, not bundled 13
+   - scene background (candidate art only when GameCatalog.showsCandidateArt): NOT BUNDLED 1 -> fallback (drawn)
+   - basket (candidate only): NOT BUNDLED 1 -> fallback (drawn)
+   - number tiles 1..10 (candidate only; n > 0): NOT BUNDLED 10 -> fallback (drawn numeral)
+   - countable things: 
+   - library cover: NOT BUNDLED 1 -> fallback (drawn tile)
+   contract count_number_0.png 512x512: wired False, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. cd12ba4817b1 on claude/count-number-tiles)
+   contract count_number_1.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. af1367a624a4 on claude/count-number-tiles)
+   contract count_number_2.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. d9712efaa419 on claude/count-number-tiles)
+   contract count_number_3.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. b57032f77881 on claude/count-number-tiles)
+   contract count_number_4.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. d76b2fe9177b on claude/count-number-tiles)
+   contract count_number_5.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 1639dd5d8d91 on claude/count-number-tiles)
+   contract count_number_6.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. fbca9ee9da7e on claude/count-number-tiles)
+   contract count_number_7.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 98f42534ce15 on claude/count-number-tiles)
+   contract count_number_8.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. d190276ac244 on claude/count-number-tiles)
+   contract count_number_9.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. eba5712002f9 on claude/count-number-tiles)
+   contract count_number_10.png 512x512: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 231f1cf04310 on claude/count-number-tiles)
+   contract count_basket.png 1024x768: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 4a17643d6ced on chatgpt/counting-basket-tier1)
+   contract count_bg.jpg 2048x3072: wired True, bundled NOT BUNDLED, candidate variants 1, passing the existing checker 1 (e.g. 3dc77c900343 on claude/count-bg-candidate)
+   clip count_number_pop: frames 6, bundled False, distinct whole versions 1 (e.g. 6 frames on claude/count-number-tiles), partial versions 0
+   existing checker on art/review/flagships/counting tree 70dcfc7eaa (chatgpt/counting-basket-tier1…): 1 supplied, 1 pass, 0 fail, 13 to deliver
+   existing checker on art/review/flagships/counting tree 8dbe151228 (claude/count-bg-candidate…): 1 supplied, 1 pass, 0 fail, 13 to deliver
+   existing checker on art/review/flagships/counting tree ee20d45f34 (claude/count-number-tiles…): 17 supplied, 17 pass, 0 fail, 2 to deliver

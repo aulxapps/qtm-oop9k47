@@ -1,0 +1,11 @@
+NOTE    identical bytes: upm_hopper_chomp_00.png, upm_hopper_chomp_07.png, upm_hopper_lid.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_hopper_chomp_01.png, upm_hopper_chomp_06.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_hopper_chomp_02.png, upm_hopper_chomp_05.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_hopper_chomp_03.png, upm_hopper_chomp_04.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_machine_wobble_01.png, upm_machine_wobble_05.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_machine_wobble_02.png, upm_machine_wobble_04.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_machine_wobble_07.png, upm_machine_wobble_11.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_machine_wobble_08.png, upm_machine_wobble_10.png (fine for a held frame; check it is intended)
+NOTE    identical bytes: upm_poop_plop_00.png, upm_poop_plop_07.png (fine for a held frame; check it is intended)
+ultimatePoopMachine candidate art: 52 supplied, 52 pass, 0 fail, 0 still to deliver (52 expected files). Checks only; approval stays with the owner.
+exit 0
