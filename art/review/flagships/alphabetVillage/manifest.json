@@ -1,0 +1,68 @@
+{
+ "status": "review-only candidate; not adopted, not bundled, not approved, not wired",
+ "game": "alphabetVillage",
+ "clip": "village_door_open",
+ "frames": 6,
+ "play": "once, 00 (closed) -> 05 (open); not a loop",
+ "naming": "village_door_open_%02d: sheet literal 00..05, next_3d_batch.csv _00.._05, loader WonderKit.frames() \"<clip>_%02d\"",
+ "spec": "art/handoff/flagship_assets.csv: village_door_open_00..05.png, 718x855 (same as village_door), same canvas/anchor as village_door.png, 6 f",
+ "baseline_ref": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "base_still": {
+  "path": "PoopMachine/Art/Sprites/village_door.png",
+  "sha256": "9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a",
+  "owner_approved": false
+ },
+ "room_art": {
+  "path": "PoopMachine/Art/Scenes/village_interior.jpg",
+  "sha256": "3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018",
+  "owner_approved": true
+ },
+ "generator": {
+  "path": "art/review/qa/villageDoorOpen/make_village_door_open.py",
+  "sha256": "7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4"
+ },
+ "files": [
+  {
+   "file": "village_door_open_00.png",
+   "sha256": "9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a",
+   "source": "art/review/qa/villageDoorOpen/make_village_door_open.py (sha256 7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4) from PoopMachine/Art/Sprites/village_door.png@49326ac (sha256 9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a) and PoopMachine/Art/Scenes/village_interior.jpg@49326ac (sha256 3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018, owner-approved baseline); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "angle_deg": 0,
+   "note": "byte copy of village_door.png (closed)"
+  },
+  {
+   "file": "village_door_open_01.png",
+   "sha256": "bba016b846fc060ea72281a88c7ff5f4e90b84abb4629774df4fc8bf657d2512",
+   "source": "art/review/qa/villageDoorOpen/make_village_door_open.py (sha256 7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4) from PoopMachine/Art/Sprites/village_door.png@49326ac (sha256 9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a) and PoopMachine/Art/Scenes/village_interior.jpg@49326ac (sha256 3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018, owner-approved baseline); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "angle_deg": 12,
+   "note": "leaf swung 12 deg inward on its left hinge; doorway shows the approved room"
+  },
+  {
+   "file": "village_door_open_02.png",
+   "sha256": "56668eeb5c1cc227a8d701f14eb65400b1e40e8ae798cbe3bcfb5107eb40a7a5",
+   "source": "art/review/qa/villageDoorOpen/make_village_door_open.py (sha256 7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4) from PoopMachine/Art/Sprites/village_door.png@49326ac (sha256 9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a) and PoopMachine/Art/Scenes/village_interior.jpg@49326ac (sha256 3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018, owner-approved baseline); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "angle_deg": 30,
+   "note": "leaf swung 30 deg inward on its left hinge; doorway shows the approved room"
+  },
+  {
+   "file": "village_door_open_03.png",
+   "sha256": "345a4a652669dfd6956be19492225dab7e9629661c9247351f578b7d0b5145e5",
+   "source": "art/review/qa/villageDoorOpen/make_village_door_open.py (sha256 7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4) from PoopMachine/Art/Sprites/village_door.png@49326ac (sha256 9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a) and PoopMachine/Art/Scenes/village_interior.jpg@49326ac (sha256 3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018, owner-approved baseline); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "angle_deg": 50,
+   "note": "leaf swung 50 deg inward on its left hinge; doorway shows the approved room"
+  },
+  {
+   "file": "village_door_open_04.png",
+   "sha256": "3f5b17399a3355716739c8479f39079834cc350797cc3432f0845c04517ca31a",
+   "source": "art/review/qa/villageDoorOpen/make_village_door_open.py (sha256 7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4) from PoopMachine/Art/Sprites/village_door.png@49326ac (sha256 9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a) and PoopMachine/Art/Scenes/village_interior.jpg@49326ac (sha256 3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018, owner-approved baseline); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "angle_deg": 66,
+   "note": "leaf swung 66 deg inward on its left hinge; doorway shows the approved room"
+  },
+  {
+   "file": "village_door_open_05.png",
+   "sha256": "fa4dce3dcca15753aa6f094cdfd11f4c39e79148a9bf70ae60eaa5a3882e3ea2",
+   "source": "art/review/qa/villageDoorOpen/make_village_door_open.py (sha256 7d916a4bde374f84207deb783495b71e4345da404cea088d350031bb0efd21b4) from PoopMachine/Art/Sprites/village_door.png@49326ac (sha256 9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a) and PoopMachine/Art/Scenes/village_interior.jpg@49326ac (sha256 3819f850a5ff29eed35b283f66595e0305b7e6ceb8da0f40cfe90286ac285018, owner-approved baseline); numpy/scipy/Pillow; no image service, photo or third-party artwork",
+   "angle_deg": 78,
+   "note": "leaf swung 78 deg inward on its left hinge; doorway shows the approved room"
+  }
+ ]
+}

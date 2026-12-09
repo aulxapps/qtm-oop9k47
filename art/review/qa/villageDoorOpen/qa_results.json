@@ -1,0 +1,640 @@
+{
+ "checker_delivery": {
+  "sha256": "f85f4fc9005ae027c788362a08c4400dcb52775cefbb116d4d13d774fd7de724",
+  "exit": 0,
+  "ok": [],
+  "fails": [],
+  "notes": [
+   "village_door_open_00.png: not in flagship_assets.csv for alphabetVillage",
+   "village_door_open_01.png: not in flagship_assets.csv for alphabetVillage",
+   "village_door_open_02.png: not in flagship_assets.csv for alphabetVillage",
+   "village_door_open_03.png: not in flagship_assets.csv for alphabetVillage",
+   "village_door_open_04.png: not in flagship_assets.csv for alphabetVillage",
+   "village_door_open_05.png: not in flagship_assets.csv for alphabetVillage"
+  ],
+  "missing": [
+   "abc_block_bounce_00..05 (6 frames)",
+   "abc_block_a.png",
+   "abc_block_b.png",
+   "abc_block_c.png",
+   "abc_block_d.png",
+   "abc_block_e.png",
+   "abc_block_f.png",
+   "abc_block_g.png",
+   "abc_block_h.png",
+   "abc_block_i.png",
+   "abc_block_j.png",
+   "abc_block_k.png",
+   "abc_block_l.png",
+   "abc_block_m.png",
+   "abc_block_n.png",
+   "abc_block_o.png",
+   "abc_block_p.png",
+   "abc_block_q.png",
+   "abc_block_r.png",
+   "abc_block_s.png",
+   "abc_block_t.png",
+   "abc_block_u.png",
+   "abc_block_v.png",
+   "abc_block_w.png",
+   "abc_block_x.png",
+   "abc_block_y.png",
+   "abc_block_z.png",
+   "village_door_open_0.png",
+   "village_door_open_1.png",
+   "village_door_open_2.png",
+   "village_door_open_3.png",
+   "village_door_open_4.png",
+   "village_door_open_5.png"
+  ]
+ },
+ "checker_diagnostic": {
+  "renamed_frames": {
+   "exit": 1,
+   "ok": [],
+   "fails": [
+    "village_door_open_0.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+    "village_door_open_1.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+    "village_door_open_2.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+    "village_door_open_3.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+    "village_door_open_4.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)",
+    "village_door_open_5.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+   ]
+  },
+  "production_still_as_frame_0": {
+   "exit": 1,
+   "ok": [],
+   "fails": [
+    "village_door_open_0.png: picture enters the 24 px clear margin (content box 4,4\u2013714,851)"
+   ]
+  }
+ },
+ "images": {
+  "format_718x855_rgba": true,
+  "frame00_is_still": true,
+  "alpha_identical_to_still_all_frames": true,
+  "content_boxes": [
+   [
+    4,
+    4,
+    714,
+    851
+   ]
+  ],
+  "outside_mask_and_ring_byte_identical": true,
+  "mask_px": 346419,
+  "ring_px": 7115,
+  "ring_px_changed_per_frame": [
+   0,
+   3246,
+   3258,
+   3201,
+   3196,
+   3209
+  ],
+  "ring_pure_teal_unchanged": true,
+  "leaf_purple_px_per_frame": [
+   309720,
+   274917,
+   213426,
+   139558,
+   79529,
+   35531
+  ],
+  "order_strictly_opening": true,
+  "near_black_px_per_frame": [
+   1252,
+   691,
+   699,
+   615,
+   555,
+   535
+  ],
+  "still_near_black_px": 1252,
+  "outer_4px_band_max_alpha": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "rebuild_byte_identical": "6/6",
+ "placement_proposed": [
+  {
+   "window": "iPhone 17 Pro portrait",
+   "W": 402,
+   "H": 874,
+   "houseW": 225.1,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -206.7,
+      -152.8,
+      -112.1,
+      -40.3
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      59.0,
+      -152.8,
+      153.5,
+      -40.3
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPhone 17 Pro landscape",
+   "W": 874,
+   "H": 402,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -65.6,
+      -169.3,
+      104.4
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -65.6,
+      231.9,
+      104.4
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPhone SE portrait",
+   "W": 375,
+   "H": 667,
+   "houseW": 210.0,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -192.8,
+      -115.9,
+      -104.6,
+      -10.9
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      55.0,
+      -115.9,
+      143.2,
+      -10.9
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPhone SE landscape",
+   "W": 667,
+   "H": 375,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -60.7,
+      -169.3,
+      109.3
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": false,
+     "v_in_safe": true,
+     "overlaps": [
+      "back"
+     ]
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -60.7,
+      231.9,
+      109.3
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": false,
+     "v_in_safe": true,
+     "overlaps": [
+      "hud"
+     ]
+    }
+   ]
+  },
+  {
+   "window": "iPhone Pro Max portrait",
+   "W": 440,
+   "H": 956,
+   "houseW": 246.4,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -226.2,
+      -167.2,
+      -122.7,
+      -44.0
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      64.6,
+      -167.2,
+      168.0,
+      -44.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPad 13\" portrait",
+   "W": 1032,
+   "H": 1376,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -240.9,
+      -169.3,
+      -70.9
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -240.9,
+      231.9,
+      -70.9
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 2,
+     "rect": [
+      490.3,
+      -240.9,
+      633.1,
+      -70.9
+     ],
+     "on_screen_share": 0.18,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPad 13\" landscape",
+   "W": 1376,
+   "H": 1032,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -179.0,
+      -169.3,
+      -9.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -179.0,
+      231.9,
+      -9.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 2,
+     "rect": [
+      490.3,
+      -179.0,
+      633.1,
+      -9.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPad Split View 1/3",
+   "W": 320,
+   "H": 1032,
+   "houseW": 179.2,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -164.5,
+      -182.2,
+      -89.2,
+      -92.6
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      47.0,
+      -182.2,
+      122.2,
+      -92.6
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPad Split View 1/2 landscape",
+   "W": 678,
+   "H": 1032,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -179.0,
+      -169.3,
+      -9.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -179.0,
+      231.9,
+      -9.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPad Slide Over",
+   "W": 320,
+   "H": 960,
+   "houseW": 179.2,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -164.5,
+      -169.2,
+      -89.2,
+      -79.6
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      47.0,
+      -169.2,
+      122.2,
+      -79.6
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "Stage Manager short window",
+   "W": 700,
+   "H": 420,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -68.8,
+      -169.3,
+      101.2
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -68.8,
+      231.9,
+      101.2
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPhone Duo outer (compact)",
+   "W": 390,
+   "H": 844,
+   "houseW": 218.4,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -200.5,
+      -147.6,
+      -108.8,
+      -38.4
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      57.2,
+      -147.6,
+      148.9,
+      -38.4
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPhone Duo inner (asymmetric insets)",
+   "W": 900,
+   "H": 860,
+   "houseW": 340,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -312.1,
+      -148.0,
+      -169.3,
+      22.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      89.1,
+      -148.0,
+      231.9,
+      22.0
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  },
+  {
+   "window": "iPhone Duo Split View half",
+   "W": 448,
+   "H": 860,
+   "houseW": 250.9,
+   "doors": [
+    {
+     "house": 0,
+     "rect": [
+      -230.3,
+      -149.8,
+      -124.9,
+      -24.3
+     ],
+     "on_screen_share": 0.94,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    },
+    {
+     "house": 1,
+     "rect": [
+      65.7,
+      -149.8,
+      171.1,
+      -24.3
+     ],
+     "on_screen_share": 1.0,
+     "below_top_bar": true,
+     "v_in_safe": true,
+     "overlaps": []
+    }
+   ]
+  }
+ ],
+ "placement_finding": {
+  "windows_where_the_existing_door_footprint_meets_top_bar_or_controls": [
+   "iPhone SE landscape"
+  ],
+  "caused_by_clip": false,
+  "reason": "every clip frame has the alpha channel of the bundled village_door.png and the scene draws it at the same fixed sprite size, so the footprint is identical to production today"
+ },
+ "result": "pass"
+}

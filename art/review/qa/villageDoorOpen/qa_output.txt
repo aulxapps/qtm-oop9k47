@@ -1,0 +1,24 @@
+1. manifest: 6 frames with SHA-256 + source; base still owner-approved: False; room art owner-approved: True
+2a. unchanged checker (sha f85f4fc9005a…) on the delivery (_00.._05): exit 0; pass 0; fails 0; notes 6 (village_door_open_00.png: not in flagship_assets.csv for alphabetVillage…); door frames it expects: ['village_door_open_0.png', 'village_door_open_1.png', 'village_door_open_2.png', 'village_door_open_3.png', 'village_door_open_4.png', 'village_door_open_5.png']
+2b. DIAGNOSTIC (disposable copies renamed _0.._5, not a delivery): exit 1; pass 0; fails 6: ['picture enters the 24 px clear margin']
+2c. DIAGNOSTIC: the production village_door.png itself under that name: exit 1; fails ['village_door_open_0.png: picture enters the 24 px clear margin (content box 4,4–714,851)']
+3. images: 718x855 RGBA True; frame 00 == village_door.png True; alpha identical to the still in all 6 True (content box [(4, 4, 714, 851)], 0 % jump); outside leaf+ring byte-identical True; ring px changed [0, 3246, 3258, 3201, 3196, 3209] of 7115 (pure-teal ring px unchanged True); leaf purple px [309720, 274917, 213426, 139558, 79529, 35531] strictly opening True; near-black px [1252, 691, 699, 615, 555, 535]; outer 4 px band max alpha [0, 0, 0, 0, 0, 0]
+4. deterministic rebuild: 6/6 byte-identical
+5. PROPOSED street check (clip not wired; footprint = the still's, alpha identical): doors below the top bar 13/14, vertically inside safe area 14/14, clear of back/HUD/mode 13/14
+   iPhone 17 Pro portrait                 402x874 door 95x113 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+   iPhone 17 Pro landscape                874x402 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00; overlaps none
+   iPhone SE portrait                     375x667 door 88x105 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+   iPhone SE landscape                    667x375 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00; overlaps ['back', 'hud']
+   iPhone Pro Max portrait                440x956 door 103x123 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+   iPad 13" portrait                      1032x1376 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00, 2:0.18; overlaps none
+   iPad 13" landscape                     1376x1032 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00, 2:1.00; overlaps none
+   iPad Split View 1/3                    320x1032 door 75x90 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+   iPad Split View 1/2 landscape          678x1032 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00; overlaps none
+   iPad Slide Over                        320x960 door 75x90 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+   Stage Manager short window             700x420 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00; overlaps none
+   iPhone Duo outer (compact)             390x844 door 92x109 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+   iPhone Duo inner (asymmetric insets)   900x860 door 143x170 pt; on-screen share by house 0:1.00, 1:1.00; overlaps none
+   iPhone Duo Split View half             448x860 door 105x125 pt; on-screen share by house 0:0.94, 1:1.00; overlaps none
+6. review sheet: art/review/qa/villageDoorOpen/village_door_open_review_sheet.png (2254x1406)
+5b. PRE-EXISTING finding (same footprint as the bundled still, not introduced by the clip): ['iPhone SE landscape']
+RESULT: pass (delivery checks; checker naming/margin conflict and the pre-existing street finding are reported above)
