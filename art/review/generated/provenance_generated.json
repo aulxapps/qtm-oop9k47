@@ -41,6 +41,86 @@
    "for_game": "spaceZoom (replaces the 👽 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_cottage": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 5)",
+   "sha256": "3e3538b93461cea392c9195babd7e6e5d06b63bce9a59dc8e9ff77c5aaad29f8",
+   "bytes": 155437,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "6bf96751f47b704438e3cfed72fb2dd11d1b00a4002d1becd2715f5f6ab91827",
+   "for_game": "trainJourney (replaces the 🏡 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_earth": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 6)",
+   "sha256": "2c233587db2efdfaace93edddcfe706b78f65f9b9ba87006da3031b8024f54e7",
+   "bytes": 163917,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "353618e64ee33a5d198e0e889b971fe08d9a7d896b9717007ffd5f990c1ed74d",
+   "for_game": "spaceZoom (replaces the 🌎 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_finger_one": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 7)",
+   "sha256": "467c3e41237097153d0ba1806c36f9ea3974755803017d7521d33a70261582b9",
+   "bytes": 114314,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "0340da89393e16fb61b1596f1e77c7e5a29f03a98b75db19cc52526375c4ff9b",
+   "for_game": "traceLetters (replaces the ☝️ emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_finger_two": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 8)",
+   "sha256": "0a50d0a5d839d33282594b693719216c04079846dc2d21a54f77f67c3d575d16",
+   "bytes": 126872,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "aaa59d36cb84462076009586463f8d83facd197ec843339854b23dde9d00879d",
+   "for_game": "traceLetters (replaces the ✌️ emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_flying_saucer": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 9)",
+   "sha256": "9f1ecd6519ce324982ab49e05e77159cb25722e12c3ab13a2214979676fd9085",
+   "bytes": 145952,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "c4d299aee8f7b7dc6805c1642ec70274072df3372a56717b35deaecc8f7f9992",
+   "for_game": "spaceZoom (replaces the 🛸 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_hamburger": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 10)",
+   "sha256": "cb861c47d85cf45c358c682d63da0ef8078f1a80ce5384ceab16c70840149911",
+   "bytes": 154871,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "6f8603a887c2c78b7343c473855719efcc4a522e9ab6daf19cc6c98075272e54",
+   "for_game": "monster (replaces the 🍔 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_mop": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 11)",
+   "sha256": "23448f21816c515a64955a904e410877126a442690b7b4859f1b219b16b5ab02",
+   "bytes": 98737,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "886b01977736155fd52f443d2af6a1502ab21c5698720cb2120e43656faad1cd",
+   "for_game": "dinoStomp (replaces the 🧹 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
+  },
+  "obj_musical_note": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 12)",
+   "sha256": "ca48648aede1ede4c6e6a09f58fe20132cdaad947b20e4383e487ef9e8853d1e",
+   "bytes": 134950,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "72388431cad6839dc0001bbb2f4729922bbd7f6646120105cc96cb5fe5eba0d5",
+   "for_game": "piano (replaces the 🎵 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "received and cut out (art/tools/process_incoming.py); awaiting owner approval before wiring"
   }
  }
 }

@@ -3142,3 +3142,27 @@
 
 **obj_alien.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 136,201 bytes, sha256 `18a17d6d2cc8cffbd12bf08fe968af3fa5f8b2faaaf6d4c1bb65efefdb82a96d`
 - ✅ `obj_alien` → Art/Objects/obj_alien.png 585×900 RGBA (subject fills 60% of its box)
+
+**obj_cottage.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 155,437 bytes, sha256 `3e3538b93461cea392c9195babd7e6e5d06b63bce9a59dc8e9ff77c5aaad29f8`
+- ✅ `obj_cottage` → Art/Objects/obj_cottage.png 900×891 RGBA (subject fills 75% of its box)
+
+**obj_earth.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 163,917 bytes, sha256 `2c233587db2efdfaace93edddcfe706b78f65f9b9ba87006da3031b8024f54e7`
+- ✅ `obj_earth` → Art/Objects/obj_earth.png 829×848 RGBA (subject fills 76% of its box)
+
+**obj_finger_one.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 114,314 bytes, sha256 `467c3e41237097153d0ba1806c36f9ea3974755803017d7521d33a70261582b9`
+- ✅ `obj_finger_one` → Art/Objects/obj_finger_one.png 533×900 RGBA (subject fills 65% of its box)
+
+**obj_finger_two.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 126,872 bytes, sha256 `0a50d0a5d839d33282594b693719216c04079846dc2d21a54f77f67c3d575d16`
+- ✅ `obj_finger_two` → Art/Objects/obj_finger_two.png 508×900 RGBA (subject fills 73% of its box)
+
+**obj_flying_saucer.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 145,952 bytes, sha256 `9f1ecd6519ce324982ab49e05e77159cb25722e12c3ab13a2214979676fd9085`
+- ✅ `obj_flying_saucer` → Art/Objects/obj_flying_saucer.png 900×813 RGBA (subject fills 51% of its box)
+
+**obj_hamburger.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 154,871 bytes, sha256 `cb861c47d85cf45c358c682d63da0ef8078f1a80ce5384ceab16c70840149911`
+- ✅ `obj_hamburger` → Art/Objects/obj_hamburger.png 835×860 RGBA (subject fills 80% of its box)
+
+**obj_mop.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 98,737 bytes, sha256 `23448f21816c515a64955a904e410877126a442690b7b4859f1b219b16b5ab02`
+- ✅ `obj_mop` → Art/Objects/obj_mop.png 559×900 RGBA (subject fills 38% of its box)
+
+**obj_musical_note.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 134,950 bytes, sha256 `ca48648aede1ede4c6e6a09f58fe20132cdaad947b20e4383e487ef9e8853d1e`
+- ✅ `obj_musical_note` → Art/Objects/obj_musical_note.png 763×900 RGBA (subject fills 45% of its box)
