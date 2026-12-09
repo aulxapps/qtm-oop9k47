@@ -1,0 +1,5943 @@
+{
+ "seed": 20261209,
+ "pins": {
+  "49326ac:scripts/check_flagship_candidates.py": {
+   "sha256": "f85f4fc9005ae027c788362a08c4400dcb52775cefbb116d4d13d774fd7de724",
+   "ok": true
+  },
+  "49326ac:art/handoff/flagship_assets.csv": {
+   "sha256": "7b59601078833205b6b3ba5661e3870d7acb9395ab12a33ad1943cff15b85d42",
+   "ok": true
+  },
+  "49326ac:scripts/test_flagship_candidates.py": {
+   "sha256": "8a8f51cef27120c51bc09cbbaea2f1f9ac997166b6aa38cb037ac52328be37cd",
+   "ok": true
+  },
+  "49326ac:PoopMachine/Wonderverse/Kit/WonderKit.swift": {
+   "sha256": "2a431cafa861598203061d4f45547236528ec6a9d837f20dde08cf823a2ea07a",
+   "ok": true
+  },
+  "49326ac:art/approved_baseline.json": {
+   "sha256": "aa426a3e3a9303092d5b4c7406569efd69a2702ffc5a007596bb65b7d3cfc677",
+   "ok": true
+  },
+  "49326ac:PoopMachine/Art/Sprites/village_door.png": {
+   "sha256": "9ee8cb9a15cce2427a7b91983ead23d4cefef64c78e6c559ba48bd3a7839143a",
+   "ok": true
+  },
+  "14d888f:art/review/qa/villageDoorContractAudit/proposed_checker.patch": {
+   "sha256": "5466654ba9ee3f0e1d0a91c752519fe6081bf43fdca0bdea939a4ce2cbaadb53",
+   "ok": true
+  }
+ },
+ "proposal": {
+  "patched_checker_sha256": "98261c22c40aabf4794c4243675f9320c5ca68f25068bfbea7cf57a4859c925a",
+  "tamper": {
+   "T1 one-token edit inside a + line": {
+    "patch_sha_matches_pin": false,
+    "applies": true,
+    "result_sha_equals_reviewed": false
+   },
+   "T2 truncated patch": {
+    "patch_sha_matches_pin": false,
+    "applies": false,
+    "result_sha_equals_reviewed": false
+   },
+   "T3 drifted base checker (MARGIN edited) + genuine patch": {
+    "base_sha_matches_pin": false,
+    "applies": true,
+    "note": "patch still applies; only the base-checker pin catches the drift"
+   }
+  },
+  "tamper_detected_by_pins": true
+ },
+ "upper_case_extension_accepted_by_current_checker": true,
+ "matrix": [
+  {
+   "id": "unrelated:L2",
+   "source": "real-unrelated",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Scenes/upm_bg.jpg,2048x3072,\"JPG q90, opaque, plain light centre 70%\",,new bespoke factory room",
+   "model": [
+    "upm_bg"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_bg"
+   ],
+   "PRO_names": [
+    "upm_bg"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L3",
+   "source": "real",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Sprites/upm_machine_body.png,1024x1200,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, bottom-centre anchor\",\"upm_machine_wobble_00..11 (12 f, 12 fps, same canvas)\",the machine without moving parts; wobbles while digesting",
+   "model": [
+    "upm_machine_body",
+    "upm_machine_wobble_00",
+    "\u2026 n=13"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "upm_machine_wobble": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_machine_body",
+    "upm_machine_wobble_00",
+    "\u2026 n=13"
+   ],
+   "PRO_names": [
+    "upm_machine_body",
+    "upm_machine_wobble_00",
+    "\u2026 n=13"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L4",
+   "source": "real",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Sprites/upm_hopper_lid.png,512x320,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, hinge at bottom-left\",upm_hopper_chomp_00..07 (8 f),mouth/lid that chomps food",
+   "model": [
+    "upm_hopper_chomp_00",
+    "upm_hopper_chomp_01",
+    "\u2026 n=9"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "upm_hopper_chomp": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_hopper_chomp_00",
+    "upm_hopper_chomp_01",
+    "\u2026 n=9"
+   ],
+   "PRO_names": [
+    "upm_hopper_chomp_00",
+    "upm_hopper_chomp_01",
+    "\u2026 n=9"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L5",
+   "source": "real-unrelated",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Sprites/upm_gear_big.png / upm_gear_small.png,384x384 / 256x256,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, centre pivot, exactly circular\",(rotated in code),visible spinning gears",
+   "model": [
+    "upm_gear_big",
+    "upm_gear_small"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_gear_big",
+    "upm_gear_small"
+   ],
+   "PRO_names": [
+    "upm_gear_big",
+    "upm_gear_small"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L7",
+   "source": "real",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Sprites/upm_poop_0..3.png,384x384,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, cute swirl poops with happy faces, 4 colour/sprinkle variants\",upm_poop_plop_00..07 (8 f),\"what comes out (friendly, never gross)\"",
+   "model": [
+    "upm_poop_0",
+    "upm_poop_1",
+    "\u2026 n=12"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "upm_poop_plop": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_poop_0",
+    "upm_poop_1",
+    "\u2026 n=12"
+   ],
+   "PRO_names": [
+    "upm_poop_0",
+    "upm_poop_1",
+    "\u2026 n=12"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L8",
+   "source": "real",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Sprites/upm_toilet.png,768x900,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, bottom-centre anchor\",\"upm_toilet_swirl_00..11 (12 f, water swirl only, same canvas)\",flush target",
+   "model": [
+    "upm_toilet",
+    "upm_toilet_swirl_00",
+    "\u2026 n=13"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "upm_toilet_swirl": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_toilet",
+    "upm_toilet_swirl_00",
+    "\u2026 n=13"
+   ],
+   "PRO_names": [
+    "upm_toilet",
+    "upm_toilet_swirl_00",
+    "\u2026 n=13"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L9",
+   "source": "real-unrelated",
+   "line": "ultimatePoopMachine,art,PoopMachine/Art/Sprites/upm_flush_handle.png,256x256,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,big flush handle",
+   "model": [
+    "upm_flush_handle"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "upm_flush_handle"
+   ],
+   "PRO_names": [
+    "upm_flush_handle"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L10",
+   "source": "real",
+   "line": "carWash,art,PoopMachine/Art/Sprites/carwash_mud_0..2.png,512x512,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, soft brown splats\",,dirt the child scrubs off",
+   "model": [
+    "carwash_mud_0",
+    "carwash_mud_1",
+    "\u2026 n=3"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "carwash_mud_0",
+    "carwash_mud_1",
+    "\u2026 n=3"
+   ],
+   "PRO_names": [
+    "carwash_mud_0",
+    "carwash_mud_1",
+    "\u2026 n=3"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L11",
+   "source": "real",
+   "line": "carWash,art,PoopMachine/Art/Sprites/carwash_brush_roller.png,512x768,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, centre pivot\",\"carwash_brush_spin_00..07 (8 f, loop)\",spinning brush",
+   "model": [
+    "carwash_brush_roller",
+    "carwash_brush_spin_00",
+    "\u2026 n=9"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "carwash_brush_spin": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "carwash_brush_roller",
+    "carwash_brush_spin_00",
+    "\u2026 n=9"
+   ],
+   "PRO_names": [
+    "carwash_brush_roller",
+    "carwash_brush_spin_00",
+    "\u2026 n=9"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L12",
+   "source": "real-unrelated",
+   "line": "carWash,art,PoopMachine/Art/Sprites/carwash_foam.png / carwash_drop.png / carwash_sparkle.png,128x128 / 64x128 / 128x128,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,\"particle textures (foam, water drop, shine)\"",
+   "model": [
+    "carwash_drop",
+    "carwash_foam",
+    "\u2026 n=3"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "carwash_drop",
+    "carwash_foam",
+    "\u2026 n=3"
+   ],
+   "PRO_names": [
+    "carwash_drop",
+    "carwash_foam",
+    "\u2026 n=3"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L13",
+   "source": "real-unrelated",
+   "line": "carWash,art,PoopMachine/Art/Sprites/carwash_arch.png,1536x1024,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,wash tunnel arch in front of the car",
+   "model": [
+    "carwash_arch"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "carwash_arch"
+   ],
+   "PRO_names": [
+    "carwash_arch"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L14",
+   "source": "real",
+   "line": "alphabetVillage,art,PoopMachine/Art/Sprites/abc_block_a..z.png (26 files),512x512,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, chunky 3D letter blocks, upper-case, one colour family per vowel/consonant\",\"abc_block_bounce_00..05 (6 f, any one letter; reused)\",tappable letter blocks",
+   "model": [
+    "abc_block_a",
+    "abc_block_b",
+    "\u2026 n=32"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "abc_block_bounce": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "abc_block_a",
+    "abc_block_b",
+    "\u2026 n=32"
+   ],
+   "PRO_names": [
+    "abc_block_a",
+    "abc_block_b",
+    "\u2026 n=32"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L15",
+   "source": "real",
+   "line": "alphabetVillage,art,PoopMachine/Art/Sprites/village_door_open_00..05.png,718x855 (same as village_door),\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, same canvas/anchor as village_door.png\",6 f,doors swing open",
+   "model": [
+    "village_door_open_00",
+    "village_door_open_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "village_door_open": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "village_door_open_0",
+    "village_door_open_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "village_door_open_00",
+    "village_door_open_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "real:L16",
+   "source": "real",
+   "line": "dinoNursery,art,PoopMachine/Art/Objects/obj_egg_cracked.png (exists) + dino_egg_spotty/stripy/dotty.png,640x820,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, bottom-centre anchor\",dino_egg_wobble_00..05 (6 f per egg),three distinct eggs; cracked stage reused",
+   "model": [
+    "dino_egg_dotty",
+    "dino_egg_spotty",
+    "\u2026 n=9"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "dino_egg_wobble": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "dino_egg_dotty",
+    "dino_egg_spotty",
+    "\u2026 n=9"
+   ],
+   "PRO_names": [
+    "dino_egg_dotty",
+    "dino_egg_spotty",
+    "\u2026 n=9"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L17",
+   "source": "real",
+   "line": "dinoNursery,art,PoopMachine/Art/Objects/obj_baby_longneck/trex/triceratops (exist) + clips,760x900,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, bottom-centre anchor, same canvas as the stills\",\"baby_longneck|baby_trex|baby_triceratops + _happy_00..07 and _eat_00..07 (8 f each)\",babies react and eat",
+   "model": [],
+   "ambiguity": [
+    "grouped clip notation (not parsed at 49326ac; handled by unmerged 8a38a65)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [],
+   "PRO_names": [],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L18",
+   "source": "real-unrelated",
+   "line": "dinoNursery,art,PoopMachine/Art/Sprites/dino_nest.png / dino_tub.png,1536x512 / 1024x768,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,nest and bath tub (replace drawn shapes)",
+   "model": [
+    "dino_nest",
+    "dino_tub"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "dino_nest",
+    "dino_tub"
+   ],
+   "PRO_names": [
+    "dino_nest",
+    "dino_tub"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "real:L19",
+   "source": "real",
+   "line": "counting,art,PoopMachine/Art/Sprites/count_number_0..10.png (11 files),512x512,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin, chunky 3D numerals\",\"count_number_pop_00..05 (6 f, reused)\",number tiles for Counting Adventure",
+   "model": [
+    "count_number_0",
+    "count_number_1",
+    "\u2026 n=17"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "count_number_pop": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "count_number_0",
+    "count_number_1",
+    "\u2026 n=17"
+   ],
+   "PRO_names": [
+    "count_number_0",
+    "count_number_1",
+    "\u2026 n=17"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L20",
+   "source": "real-unrelated",
+   "line": "counting,art,PoopMachine/Art/Sprites/count_basket.png,1024x768,\"Pre-rendered 3D (glossy soft-toy / enamel look matching the approved Dimensional style and Oopsy), sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,basket the child counts things into",
+   "model": [
+    "count_basket"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "count_basket"
+   ],
+   "PRO_names": [
+    "count_basket"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:L21",
+   "source": "real-unrelated",
+   "line": "counting,art,PoopMachine/Art/Scenes/count_bg.jpg,2048x3072,\"JPG q90, opaque, plain light centre 70%\",,counting meadow",
+   "model": [
+    "count_bg"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "count_bg"
+   ],
+   "PRO_names": [
+    "count_bg"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n1:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..0.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_0"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0"
+   ],
+   "PRO_names": [
+    "syn_seq_0"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n1:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..0.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_seq_0"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_0"
+   ],
+   "PRO_names": [
+    "syn_seq_0"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n1:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_1"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n1:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_seq_1"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n2:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n2:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n2:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..2.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n2:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..2.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n6:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..5.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n6:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..5.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n6:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..6.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n6:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..6.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n10:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..9.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n10:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..9.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n10:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n10:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n11:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n11:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_0..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n11:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w1:n11:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_1..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n1:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..00.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_00"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0"
+   ],
+   "PRO_names": [
+    "syn_seq_00"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n1:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..00.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_seq_00"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0"
+   ],
+   "PRO_names": [
+    "syn_seq_00"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n1:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n1:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_seq_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n2:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n2:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n2:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..02.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n2:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..02.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n6:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n6:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n6:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..06.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n6:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..06.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n10:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..09.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n10:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..09.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n10:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n10:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n11:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n11:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_00..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_00",
+    "syn_seq_01",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w2:n11:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w2:n11:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_01..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_01",
+    "syn_seq_02",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n1:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..000.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_000"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0"
+   ],
+   "PRO_names": [
+    "syn_seq_000"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n1:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..000.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_seq_000"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0"
+   ],
+   "PRO_names": [
+    "syn_seq_000"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n1:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..001.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_001"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_001"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n1:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..001.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_seq_001"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_001"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n2:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..001.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n2:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..001.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n2:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..002.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n2:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..002.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n6:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..005.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n6:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..005.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n6:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..006.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n6:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..006.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n10:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..009.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n10:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..009.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n10:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n10:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n11:s0:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n11:s0:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_000..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_0",
+    "syn_seq_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_000",
+    "syn_seq_001",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "gen:w3:n11:s1:still",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..011.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "gen:w3:n11:s1:clip",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_seq_001..011.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_seq": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_seq_1",
+    "syn_seq_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_seq_001",
+    "syn_seq_002",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:num-token gear2",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_gear2_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_gear2_00",
+    "syn_gear2_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_gear2": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_gear2_0",
+    "syn_gear2_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_gear2_00",
+    "syn_gear2_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:num-token x10",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_x10_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_x10_00",
+    "syn_x10_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_x10": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_x10_0",
+    "syn_x10_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_x10_00",
+    "syn_x10_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:num-token a1b2c3",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_a1b2c3_0..3.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_a1b2c3_0",
+    "syn_a1b2c3_1",
+    "\u2026 n=4"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_a1b2c3_0",
+    "syn_a1b2c3_1",
+    "\u2026 n=4"
+   ],
+   "PRO_names": [
+    "syn_a1b2c3_0",
+    "syn_a1b2c3_1",
+    "\u2026 n=4"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:num-token run-in",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/synx10..12.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "synx10",
+    "synx11",
+    "\u2026 n=3"
+   ],
+   "ambiguity": [
+    "digits run into the prefix without a separator"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "synx10",
+    "synx11",
+    "\u2026 n=3"
+   ],
+   "PRO_names": [
+    "synx10",
+    "synx11",
+    "\u2026 n=3"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:num-token 2024 year",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_2024_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_2024_00",
+    "syn_2024_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_2024": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_2024_0",
+    "syn_2024_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_2024_00",
+    "syn_2024_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:multi-dot prefix",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn.v2_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn.v2_00",
+    "syn.v2_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn.v2": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn.v2_0",
+    "syn.v2_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn.v2_00",
+    "syn.v2_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:multi-dot suffix",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_00..05.final.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [],
+   "ambiguity": [
+    "non-numeric range token '_00'..'05.final'"
+   ],
+   "CUR": "differs",
+   "PRO": "differs",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_00..05.final"
+   ],
+   "PRO_names": [
+    "syn_00..05.final"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:double ext",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_00..05.png.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [],
+   "ambiguity": [
+    "non-numeric range token '_00'..'05.png'"
+   ],
+   "CUR": "differs",
+   "PRO": "differs",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_00..05.png"
+   ],
+   "PRO_names": [
+    "syn_00..05.png"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:ext upper",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_up_00..05.PNG,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_up_00",
+    "syn_up_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_up": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_up_0",
+    "syn_up_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_up_00",
+    "syn_up_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:ext jpg",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Scenes/syn_scene_00..02.jpg,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_scene_00",
+    "syn_scene_01",
+    "\u2026 n=3"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_scene_0",
+    "syn_scene_1",
+    "\u2026 n=3"
+   ],
+   "PRO_names": [
+    "syn_scene_00",
+    "syn_scene_01",
+    "\u2026 n=3"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:malformed 00..5",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m1_00..5.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_m1_00",
+    "syn_m1_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "mismatched widths 00..5"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_m1": true
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_m1_0",
+    "syn_m1_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_m1_00",
+    "syn_m1_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:malformed 0..05",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m2_0..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_m2_0",
+    "syn_m2_1",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "unpadded start with padded end 0..05; \"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_m2_0",
+    "syn_m2_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_m2_0",
+    "syn_m2_1",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:malformed 00..100",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m3_00..100.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_m3_00",
+    "syn_m3_01",
+    "\u2026 n=101"
+   ],
+   "ambiguity": [
+    "mismatched widths 00..100"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_m3_0",
+    "syn_m3_1",
+    "\u2026 n=101"
+   ],
+   "PRO_names": [
+    "syn_m3_00",
+    "syn_m3_01",
+    "\u2026 n=101"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:malformed triple dot",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m4_00...05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [],
+   "ambiguity": [
+    "malformed dots in the range"
+   ],
+   "CUR": "differs",
+   "PRO": "differs",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_m4_00...05"
+   ],
+   "PRO_names": [
+    "syn_m4_00...05"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:reversed 05..00",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m5_05..00.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [],
+   "ambiguity": [
+    "reversed range (current and proposed both name nothing, silently)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [],
+   "PRO_names": [],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:letter-digit a..05",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m6_a..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [],
+   "ambiguity": [
+    "non-numeric range token '6_a'..'05'"
+   ],
+   "CUR": "differs",
+   "PRO": "differs",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_m6_a..05"
+   ],
+   "PRO_names": [
+    "syn_m6_a..05"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:empty start ..05",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m7_..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [],
+   "ambiguity": [
+    "non-numeric range token 'm7_'..'05'"
+   ],
+   "CUR": "differs",
+   "PRO": "differs",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_m7_..05"
+   ],
+   "PRO_names": [
+    "syn_m7_..05"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:reversed letters z..a",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_m8_z..a.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [],
+   "ambiguity": [
+    "reversed letter range (current and proposed both name nothing, silently)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [],
+   "PRO_names": [],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:notes \"6 frames\"",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_n1_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 frames,synthetic",
+   "model": [
+    "syn_n1_00",
+    "syn_n1_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_n1_0",
+    "syn_n1_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_n1_00",
+    "syn_n1_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:notes \"approx 6 f\"",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_n2_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 6 f,synthetic",
+   "model": [
+    "syn_n2_00",
+    "syn_n2_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_n2_0",
+    "syn_n2_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_n2_00",
+    "syn_n2_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:notes \"(6 f)\"",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_n3_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",(6 f),synthetic",
+   "model": [
+    "syn_n3_00",
+    "syn_n3_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_n3_0",
+    "syn_n3_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_n3_00",
+    "syn_n3_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:notes \"6f\"",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_n4_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6f,synthetic",
+   "model": [
+    "syn_n4_00",
+    "syn_n4_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_n4": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_n4_0",
+    "syn_n4_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_n4_00",
+    "syn_n4_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:notes \"6 f per egg\"",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_n5_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f per egg,synthetic",
+   "model": [
+    "syn_n5_00",
+    "syn_n5_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_n5": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_n5_0",
+    "syn_n5_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_n5_00",
+    "syn_n5_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:count mismatch 8 f",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_n6_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",8 f,synthetic",
+   "model": [
+    "syn_n6_00",
+    "syn_n6_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "clip column says 8 f, range has 6"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_n6": true
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_n6_0",
+    "syn_n6_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_n6_00",
+    "syn_n6_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "special:clip col is its own range",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_base.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",syn_other_00..05 (6 f),synthetic",
+   "model": [
+    "syn_base",
+    "syn_other_00",
+    "\u2026 n=7"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {
+    "syn_other": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_base",
+    "syn_other_00",
+    "\u2026 n=7"
+   ],
+   "PRO_names": [
+    "syn_base",
+    "syn_other_00",
+    "\u2026 n=7"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:path note mentions range",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_still_n7.png (not syn_x_00..05),128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_still_n7"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_still_n7"
+   ],
+   "PRO_names": [
+    "syn_still_n7"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:unpadded range + N f",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_u_0..5.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_u_0",
+    "syn_u_1",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_u_0",
+    "syn_u_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_u_0",
+    "syn_u_1",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:silhouette text on unpadded row",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_s_0..2.png,128x128,\"same canvas, anchor and silhouette as other.png\",3 f,synthetic",
+   "model": [
+    "syn_s_0",
+    "syn_s_1",
+    "\u2026 n=3"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_s_0",
+    "syn_s_1",
+    "\u2026 n=3"
+   ],
+   "PRO_names": [
+    "syn_s_0",
+    "syn_s_1",
+    "\u2026 n=3"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "special:purpose mentions 00..05",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_p.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,frames syn_p_00..05 later",
+   "model": [
+    "syn_p"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_p"
+   ],
+   "PRO_names": [
+    "syn_p"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:alternatives",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_a.png / syn_b.png,128x128 / 64x64,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_a",
+    "syn_b"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_a",
+    "syn_b"
+   ],
+   "PRO_names": [
+    "syn_a",
+    "syn_b"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:slash group",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_egg_x/y/z.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_egg_x",
+    "syn_egg_y",
+    "\u2026 n=3"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_egg_x",
+    "syn_egg_y",
+    "\u2026 n=3"
+   ],
+   "PRO_names": [
+    "syn_egg_x",
+    "syn_egg_y",
+    "\u2026 n=3"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:exists + new",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Objects/syn_old.png (exists) + syn_new.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_new"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_new"
+   ],
+   "PRO_names": [
+    "syn_new"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "unrelated:background",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Scenes/syn_bg.jpg,2048x3072,\"JPG q90, opaque\",,synthetic",
+   "model": [
+    "syn_bg"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_bg"
+   ],
+   "PRO_names": [
+    "syn_bg"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:00",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_01..06.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",8 f,synthetic",
+   "model": [
+    "syn_r_9_01",
+    "syn_r_9_02",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "clip column says 8 f, range has 6"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r_9": false
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_1",
+    "syn_r_9_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r_9_01",
+    "syn_r_9_02",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:01",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_01..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_r_01",
+    "syn_r_02",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_1",
+    "syn_r_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_01",
+    "syn_r_02",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:02",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_002..003.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_r2_002",
+    "syn_r2_003"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r2": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_2",
+    "syn_r2_3"
+   ],
+   "PRO_names": [
+    "syn_r2_002",
+    "syn_r2_003"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:03",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_1..2.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",4 f,synthetic",
+   "model": [
+    "syn_r2_1",
+    "syn_r2_2"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r2_1",
+    "syn_r2_2"
+   ],
+   "PRO_names": [
+    "syn_r2_1",
+    "syn_r2_2"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:04",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_01..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 frames,synthetic",
+   "model": [
+    "syn_r_9_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_9_1"
+   ],
+   "PRO_names": [
+    "syn_r_9_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:05",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_rx10_01..06.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 f,synthetic",
+   "model": [
+    "syn_rx10_01",
+    "syn_rx10_02",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_rx10": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_rx10_1",
+    "syn_rx10_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_rx10_01",
+    "syn_rx10_02",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:06",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_01..02.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 2 f,synthetic",
+   "model": [
+    "syn_r_9_01",
+    "syn_r_9_02"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_9_1",
+    "syn_r_9_2"
+   ],
+   "PRO_names": [
+    "syn_r_9_01",
+    "syn_r_9_02"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:07",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_000..000.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 frames,synthetic",
+   "model": [
+    "syn_r2_000"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_0"
+   ],
+   "PRO_names": [
+    "syn_r2_000"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:08",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_00..00.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",1 f,synthetic",
+   "model": [
+    "syn_r_9_00"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r_9": true
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_9_0"
+   ],
+   "PRO_names": [
+    "syn_r_9_00"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:09",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_0..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",13 f,synthetic",
+   "model": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:10",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_1..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:11",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_rx10_00..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 11 f,synthetic",
+   "model": [
+    "syn_rx10_00",
+    "syn_rx10_01",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_rx10_0",
+    "syn_rx10_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_rx10_00",
+    "syn_rx10_01",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:12",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_02..03.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 2 f,synthetic",
+   "model": [
+    "syn_r2_02",
+    "syn_r2_03"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_2",
+    "syn_r2_3"
+   ],
+   "PRO_names": [
+    "syn_r2_02",
+    "syn_r2_03"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:13",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_02..07.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",8 f,synthetic",
+   "model": [
+    "syn_r_02",
+    "syn_r_03",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "clip column says 8 f, range has 6"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r": false
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_2",
+    "syn_r_3",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r_02",
+    "syn_r_03",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:14",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_1..6.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",8 f,synthetic",
+   "model": [
+    "syn_r2_1",
+    "syn_r2_2",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r2_1",
+    "syn_r2_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r2_1",
+    "syn_r2_2",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:15",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_1..2.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"2 f, loop\",synthetic",
+   "model": [
+    "syn_r_9_1",
+    "syn_r_9_2"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_1",
+    "syn_r_9_2"
+   ],
+   "PRO_names": [
+    "syn_r_9_1",
+    "syn_r_9_2"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:16",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_rx10_000..009.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",12 f,synthetic",
+   "model": [
+    "syn_rx10_000",
+    "syn_rx10_001",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [
+    "clip column says 12 f, range has 10"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_rx10": false
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_rx10_0",
+    "syn_rx10_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_rx10_000",
+    "syn_rx10_001",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:17",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_002..012.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"11 f, loop\",synthetic",
+   "model": [
+    "syn_r2_002",
+    "syn_r2_003",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r2": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_10",
+    "syn_r2_11",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r2_002",
+    "syn_r2_003",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:18",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_002..011.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"10 f, loop\",synthetic",
+   "model": [
+    "syn_r_9_002",
+    "syn_r_9_003",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r_9": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_r_9_002",
+    "syn_r_9_003",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:19",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_01..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"1 f, loop\",synthetic",
+   "model": [
+    "syn_r_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_1"
+   ],
+   "PRO_names": [
+    "syn_r_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:20",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_0..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_r2_0",
+    "syn_r2_1"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r2_0",
+    "syn_r2_1"
+   ],
+   "PRO_names": [
+    "syn_r2_0",
+    "syn_r2_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:21",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_00..00.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r.v_00"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r.v_0"
+   ],
+   "PRO_names": [
+    "syn_r.v_00"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:22",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_001..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r2_001",
+    "syn_r2_002",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_1",
+    "syn_r2_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_r2_001",
+    "syn_r2_002",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:23",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_01..02.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r.v_01",
+    "syn_r.v_02"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r.v_1",
+    "syn_r.v_2"
+   ],
+   "PRO_names": [
+    "syn_r.v_01",
+    "syn_r.v_02"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:24",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_001..006.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 frames,synthetic",
+   "model": [
+    "syn_r.v_001",
+    "syn_r.v_002",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r.v_1",
+    "syn_r.v_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r.v_001",
+    "syn_r.v_002",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:25",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_00..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 11 f,synthetic",
+   "model": [
+    "syn_r_00",
+    "syn_r_01",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_0",
+    "syn_r_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_00",
+    "syn_r_01",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:26",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_rx10_000..009.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_rx10_000",
+    "syn_rx10_001",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_rx10_0",
+    "syn_rx10_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_rx10_000",
+    "syn_rx10_001",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:27",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_001..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 10 f,synthetic",
+   "model": [
+    "syn_r_9_001",
+    "syn_r_9_002",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_r_9_001",
+    "syn_r_9_002",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:28",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_001..010.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 10 f,synthetic",
+   "model": [
+    "syn_r_001",
+    "syn_r_002",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_1",
+    "syn_r_10",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_r_001",
+    "syn_r_002",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:29",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_0..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 f,synthetic",
+   "model": [
+    "syn_r_0",
+    "syn_r_1"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_0",
+    "syn_r_1"
+   ],
+   "PRO_names": [
+    "syn_r_0",
+    "syn_r_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:30",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_rx10_2..12.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"11 f, loop\",synthetic",
+   "model": [
+    "syn_rx10_10",
+    "syn_rx10_11",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_rx10_10",
+    "syn_rx10_11",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_rx10_10",
+    "syn_rx10_11",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:31",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_2..12.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",11 f,synthetic",
+   "model": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:32",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_002..002.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 1 f,synthetic",
+   "model": [
+    "syn_r.v_002"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r.v_2"
+   ],
+   "PRO_names": [
+    "syn_r.v_002"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:33",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_0..9.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:34",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_1..1.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"1 f, loop\",synthetic",
+   "model": [
+    "syn_r.v_1"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r.v_1"
+   ],
+   "PRO_names": [
+    "syn_r.v_1"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:35",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_01..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",13 f,synthetic",
+   "model": [
+    "syn_r2_01",
+    "syn_r2_02",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "clip column says 13 f, range has 11"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r2": false
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r2_1",
+    "syn_r2_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r2_01",
+    "syn_r2_02",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "differs",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:36",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_001..006.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",approx 6 f,synthetic",
+   "model": [
+    "syn_r_001",
+    "syn_r_002",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_1",
+    "syn_r_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r_001",
+    "syn_r_002",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:37",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_00..01.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r2_00",
+    "syn_r2_01"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_0",
+    "syn_r2_1"
+   ],
+   "PRO_names": [
+    "syn_r2_00",
+    "syn_r2_01"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:38",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_01..02.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",2 frames,synthetic",
+   "model": [
+    "syn_r_01",
+    "syn_r_02"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_1",
+    "syn_r_2"
+   ],
+   "PRO_names": [
+    "syn_r_01",
+    "syn_r_02"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:39",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_002..007.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",8 f,synthetic",
+   "model": [
+    "syn_r_9_002",
+    "syn_r_9_003",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "clip column says 8 f, range has 6"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r_9": false
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_2",
+    "syn_r_9_3",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r_9_002",
+    "syn_r_9_003",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:40",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_02..12.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r.v_02",
+    "syn_r.v_03",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r.v_10",
+    "syn_r.v_11",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r.v_02",
+    "syn_r.v_03",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:41",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_0..10.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",13 f,synthetic",
+   "model": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_9_0",
+    "syn_r_9_1",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:42",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_001..001.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",\"1 f, loop\",synthetic",
+   "model": [
+    "syn_r.v_001"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r.v": false
+   },
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r.v_1"
+   ],
+   "PRO_names": [
+    "syn_r.v_001"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:43",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_2..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",10 f,synthetic",
+   "model": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=10"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=10"
+   ],
+   "PRO_names": [
+    "syn_r_9_10",
+    "syn_r_9_11",
+    "\u2026 n=10"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:44",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_01..02.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",,synthetic",
+   "model": [
+    "syn_r_01",
+    "syn_r_02"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r_1",
+    "syn_r_2"
+   ],
+   "PRO_names": [
+    "syn_r_01",
+    "syn_r_02"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:45",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r.v_01..06.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",8 f,synthetic",
+   "model": [
+    "syn_r.v_01",
+    "syn_r.v_02",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [
+    "clip column says 8 f, range has 6"
+   ],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {
+    "syn_r.v": false
+   },
+   "status": "PRO differs from CUR",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r.v_1",
+    "syn_r.v_2",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r.v_01",
+    "syn_r.v_02",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "differs"
+   }
+  },
+  {
+   "id": "seeded:46",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r2_00..05.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",6 frames,synthetic",
+   "model": [
+    "syn_r2_00",
+    "syn_r2_01",
+    "\u2026 n=6"
+   ],
+   "ambiguity": [],
+   "CUR": "differs",
+   "PRO": "match",
+   "cur_note": "documented current defect D1/D1b (padded path range)",
+   "loader_loads_whole_clip": {},
+   "status": "ok",
+   "verdict": "scored",
+   "CUR_names": [
+    "syn_r2_0",
+    "syn_r2_1",
+    "\u2026 n=6"
+   ],
+   "PRO_names": [
+    "syn_r2_00",
+    "syn_r2_01",
+    "\u2026 n=6"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "differs",
+    "M2 padding to len(B)": "match",
+    "M3 any padded range is a clip": "differs",
+    "M4 clip count without word boundary": "differs",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  },
+  {
+   "id": "seeded:47",
+   "source": "generated",
+   "line": "synthGame,art,PoopMachine/Art/Sprites/syn_r_9_1..11.png,128x128,\"Pre-rendered 3D, sRGB, transparent PNG (RGBA), trimmed with 24 px clear margin\",13 f,synthetic",
+   "model": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=11"
+   ],
+   "ambiguity": [
+    "\"N f\" clip declared on an unpadded range (loader needs %02d)"
+   ],
+   "CUR": "match",
+   "PRO": "match",
+   "cur_note": "",
+   "loader_loads_whole_clip": {},
+   "status": "CUR = PRO",
+   "verdict": "ambiguous",
+   "CUR_names": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=11"
+   ],
+   "PRO_names": [
+    "syn_r_9_1",
+    "syn_r_9_10",
+    "\u2026 n=11"
+   ],
+   "mutants": {
+    "M1 padding never kept (= current)": "match",
+    "M2 padding to len(B)": "differs",
+    "M3 any padded range is a clip": "match",
+    "M4 clip count without word boundary": "match",
+    "M5 frame index from the last digit only": "match",
+    "M6 clip name keeps the trailing underscore": "match"
+   }
+  }
+ ],
+ "mismatches": [],
+ "mutants_killed": {
+  "M1 padding never kept (= current)": [
+   "real:L15",
+   "gen:w2:n1:s0:still",
+   "gen:w2:n1:s0:clip",
+   "gen:w2:n1:s1:still",
+   "+76 more"
+  ],
+  "M2 padding to len(B)": [
+   "real:L19",
+   "gen:w1:n10:s1:still",
+   "gen:w1:n11:s0:still",
+   "gen:w1:n11:s1:still"
+  ],
+  "M3 any padded range is a clip": [
+   "gen:w2:n1:s0:still",
+   "gen:w2:n1:s1:still",
+   "gen:w2:n2:s0:still",
+   "gen:w2:n2:s1:still",
+   "+40 more"
+  ],
+  "M4 clip count without word boundary": [
+   "special:notes \"6 frames\"",
+   "seeded:04",
+   "seeded:07",
+   "seeded:24",
+   "+2 more"
+  ],
+  "M5 frame index from the last digit only": [
+   "gen:w2:n10:s1:clip",
+   "gen:w2:n11:s0:clip",
+   "gen:w2:n11:s1:clip",
+   "gen:w3:n10:s1:clip",
+   "+5 more"
+  ],
+  "M6 clip name keeps the trailing underscore": [
+   "real:L15",
+   "gen:w2:n1:s0:clip",
+   "gen:w2:n1:s1:clip",
+   "gen:w2:n2:s0:clip",
+   "+32 more"
+  ]
+ },
+ "file_discovery": [
+  {
+   "id": "F0 exact _00.._05",
+   "files": 6,
+   "model": "conforms",
+   "CUR": "FAIL",
+   "PRO": "PASS",
+   "loader_frames": 6,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F1 unpadded _0.._5",
+   "files": 6,
+   "model": "violates",
+   "CUR": "PASS",
+   "PRO": "FAIL",
+   "loader_frames": 0,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "syn_clip_0.png: beyond the 6-frame clip syn_clip_00..05",
+    "syn_clip_1.png: beyond the 6-frame clip syn_clip_00..05"
+   ],
+   "CUR_fails": []
+  },
+  {
+   "id": "F2 mixed (_2)",
+   "files": 6,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 2,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "clip syn_clip: 5/6 frames supplied, missing syn_clip_02 (a clip is delivered whole)",
+    "syn_clip_2.png: beyond the 6-frame clip syn_clip_00..05"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F3 gap (no _03)",
+   "files": 5,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 3,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "clip syn_clip: 5/6 frames supplied, missing syn_clip_03 (a clip is delivered whole)"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F4 duplicate _02 + _2",
+   "files": 7,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 6,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "syn_clip_2.png: beyond the 6-frame clip syn_clip_00..05"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F5 extra after (_06)",
+   "files": 7,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 7,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "syn_clip_06.png: beyond the 6-frame clip syn_clip_00..05"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F6 upper-case extension _03.PNG",
+   "files": 6,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "PASS",
+   "loader_frames": 3,
+   "PRO_matches_model": false,
+   "note": "checker lower-cases extensions; the bundle lookup is case-sensitive on device (pre-existing, CUR and PRO alike)",
+   "PRO_fails": [],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F7 wrong ext _03.jpg",
+   "files": 6,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 3,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "clip syn_clip: 5/6 frames supplied, missing syn_clip_03 (a clip is delivered whole)",
+    "syn_clip_03.jpg: expected syn_clip_03.png"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F8 upper-case name SYN_CLIP_03",
+   "files": 6,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 3,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "SYN_CLIP_03.png: not in flagship_assets.csv for synthGame",
+    "clip syn_clip: 5/6 frames supplied, missing syn_clip_03 (a clip is delivered whole)"
+   ],
+   "CUR_fails": [
+    "SYN_CLIP_03.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F9 multi-dot _03.final.png",
+   "files": 6,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 3,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "clip syn_clip: 5/6 frames supplied, missing syn_clip_03 (a clip is delivered whole)",
+    "syn_clip_03.final.png: beyond the 6-frame clip syn_clip_00..05"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F10 width 3 (_000.._005)",
+   "files": 6,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 0,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "syn_clip_000.png: beyond the 6-frame clip syn_clip_00..05",
+    "syn_clip_001.png: beyond the 6-frame clip syn_clip_00..05"
+   ],
+   "CUR_fails": [
+    "syn_clip_000.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_001.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F11 only _00",
+   "files": 1,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 1,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "clip syn_clip: 1/6 frames supplied, missing syn_clip_01, syn_clip_02, syn_clip_03, syn_clip_04, syn_clip_05 (a clip is delivered whole)"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F12 range 01..06 with extra before (_00)",
+   "files": 6,
+   "model": "conforms",
+   "CUR": "FAIL",
+   "PRO": "PASS",
+   "loader_frames": 0,
+   "PRO_matches_model": true,
+   "note": "range starts at 01: the loader (from _00) finds 0 frames; sheet notation allows it, loader does not",
+   "PRO_fails": [],
+   "CUR_fails": [
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_02.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F13 range 01..06 with extra before _00 and in-range _01.._06",
+   "files": 7,
+   "model": "violates",
+   "CUR": "FAIL",
+   "PRO": "FAIL",
+   "loader_frames": 7,
+   "PRO_matches_model": true,
+   "note": "",
+   "PRO_fails": [
+    "syn_clip_00.png: beyond the 6-frame clip syn_clip_01..06"
+   ],
+   "CUR_fails": [
+    "syn_clip_00.png: not in flagship_assets.csv for synthGame",
+    "syn_clip_01.png: not in flagship_assets.csv for synthGame"
+   ]
+  },
+  {
+   "id": "F14 unpadded still row with syn_u_5.PNG (pre-existing case check)",
+   "files": 6,
+   "model": "violates",
+   "CUR": "PASS",
+   "PRO": "PASS",
+   "loader_frames": null,
+   "PRO_matches_model": false,
+   "note": "checker lower-cases extensions; the bundle lookup is case-sensitive on device (pre-existing, CUR and PRO alike)",
+   "PRO_fails": [],
+   "CUR_fails": []
+  }
+ ],
+ "production_tests": {
+  "CUR": "Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails",
+  "PRO": "Flagship candidate preflight (synthetic fixtures, 13 rule groups): 0 fails"
+ },
+ "candidates": [
+  {
+   "game": "ultimatePoopMachine",
+   "ref": "49326ac",
+   "non_door_identical": true,
+   "CUR_ok": 52,
+   "PRO_ok": 52,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 0,
+    "missing": 0,
+    "notes": 0
+   }
+  },
+  {
+   "game": "carWash",
+   "ref": "f34b7df",
+   "non_door_identical": true,
+   "CUR_ok": 16,
+   "PRO_ok": 16,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 0,
+    "missing": 0,
+    "notes": 0
+   }
+  },
+  {
+   "game": "counting",
+   "ref": "d259919",
+   "non_door_identical": true,
+   "CUR_ok": 17,
+   "PRO_ok": 17,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 0,
+    "missing": 0,
+    "notes": 0
+   }
+  },
+  {
+   "game": "dinoNursery",
+   "ref": "fb156ce",
+   "non_door_identical": true,
+   "CUR_ok": 0,
+   "PRO_ok": 0,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 0,
+    "missing": 0,
+    "notes": 0
+   }
+  },
+  {
+   "game": "dinoNursery",
+   "ref": "e0efe07",
+   "non_door_identical": true,
+   "CUR_ok": 0,
+   "PRO_ok": 0,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 0,
+    "missing": 0,
+    "notes": 0
+   }
+  },
+  {
+   "game": "alphabetVillage",
+   "ref": "adbbc33",
+   "non_door_identical": true,
+   "CUR_ok": 32,
+   "PRO_ok": 32,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 0,
+    "missing": 1,
+    "notes": 0
+   }
+  },
+  {
+   "game": "alphabetVillage",
+   "ref": "7eee1a8",
+   "non_door_identical": true,
+   "CUR_ok": 0,
+   "PRO_ok": 0,
+   "door_PRO": {
+    "ok": 0,
+    "fails": 6,
+    "missing": 0,
+    "notes": 0
+   }
+  }
+ ],
+ "future_test": {
+  "CUR": {
+   "applies": true,
+   "exit": 1,
+   "summary": "FAIL unpadded spelling beside the padded clip fails (['syn_clip_00.png: not in flagship_assets.csv for synthGame', 'syn_clip_01.png: not in flagship_assets.csv for synthGame', 'syn_clip_02.png: not in flagship_assets.csv for synthGame', 'syn_clip_03.png: not in flagship_assets.csv for synthGame', 'syn_clip_04.png: not in flagship_assets.csv for synthGame', 'syn_clip_05.png: not in flagship_assets.csv for synthGame'])"
+  },
+  "PRO": {
+   "applies": true,
+   "exit": 0,
+   "summary": "Flagship candidate preflight (synthetic fixtures, 14 rule groups): 0 fails"
+  }
+ },
+ "findings": {
+  "confirmed_regressions_introduced_by_the_patch": [],
+  "parser_ambiguities_pre_existing_CUR_and_PRO_alike": [
+   "reversed ranges (05..00, z..a) silently name nothing (no failure, no note)",
+   "malformed literals (00...05, a..05, ..05, 00..05.final.png, 00..05.png.png) silently become one literal file name or nothing",
+   "digits running into the range (synx10..12) are read greedily as 10..12",
+   "the checker lower-cases extensions (.PNG accepted; shown for the CURRENT checker by fixture F14) while the iOS bundle lookup on device is case-sensitive"
+  ],
+  "ambiguities_specific_to_the_patch": [
+   "mismatched widths (00..5, 00..100) are padded to len(A); 0..05 stays unpadded",
+   "the \"N f\" count is not compared with the range length (00..05 with \"8 f\" is still a 6-frame clip)",
+   "padding widths other than 2 (000..005) and ranges not starting at 00 are accepted although the loader (%02d from 00) can never load them",
+   "an \"N f\" clip column on an unpadded range (0..5) is not a clip, so continuity is not enforced there"
+  ],
+  "not_ambiguous_verified": [
+   "\"6 frames\", \"approx 6 f\", \"(6 f)\" are not clips; \"6f\" and \"6 f per egg\" are; format/purpose/note text never creates names"
+  ]
+ },
+ "result": "pass"
+}

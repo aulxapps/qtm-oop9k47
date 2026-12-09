@@ -1,0 +1,28 @@
+--- a/scripts/test_flagship_candidates.py
++++ b/scripts/test_flagship_candidates.py
+@@ -144,7 +144,24 @@
+ abc = [n for n in C.load_spec('alphabetVillage', CSV) if n['name'].startswith('abc_block_') and n['kind'] == 'sprite']
+ check(len(abc) == 26, f'abc_block_a..z = 26 files ({len(abc)})')
+ 
+-print(f'Flagship candidate preflight (synthetic fixtures, 13 rule groups): {len(FAILS)} fails')
++# 14. zero-padded path ranges keep their padding; a padded range with an 'N f' clip column is one whole clip
++door = [e for e in C.load_spec('alphabetVillage', CSV) if e['name'].startswith('village_door_open_')]
++check([e['name'] for e in door] == [f'village_door_open_{k:02d}' for k in range(6)], f"door frames are _00.._05 ({[e['name'] for e in door]})")
++check(all(e['kind'] == 'frame' and e['clip'] == 'village_door_open' and e['frame'] == k for k, e in enumerate(door)), 'door range is one clip')
++check([e['name'] for e in C.load_spec('counting', CSV) if e['kind'] == 'sprite' and e['name'].startswith('count_number_')] ==
++      [f'count_number_{k}' for k in range(11)], 'unpadded ranges stay unpadded')
++with tempfile.TemporaryDirectory() as b:
++    sheet = P(b, 'sheet.csv'); d = P(b, 'cand'); os.makedirs(d)
++    open(sheet, 'w').write('game,kind,path or key,pixels,format,animation clip (frames),purpose / prompt\n'
++                           'synthGame,art,PoopMachine/Art/Sprites/syn_clip_00..05.png,128x128,"transparent PNG (RGBA), trimmed with 24 px clear margin",6 f,t\n')
++    for k in (0, 1, 2, 4, 5): sprite(P(d, f'syn_clip_{k:02d}.png'), (128, 128), (30, 30, 98, 98))
++    manifest(d); r = C.run(d, 'synthGame', csv_path=sheet)
++    check(any('a clip is delivered whole' in f for f in r['fails']), f"partial padded clip fails whole ({r['fails']})")
++    sprite(P(d, 'syn_clip_03.png'), (128, 128), (30, 30, 98, 98)); sprite(P(d, 'syn_clip_3.png'), (128, 128), (30, 30, 98, 98)); manifest(d)
++    r = C.run(d, 'synthGame', csv_path=sheet)
++    check(any('syn_clip_3.png' in f and 'beyond' in f for f in r['fails']), f"unpadded spelling beside the padded clip fails ({r['fails']})")
++
++print(f'Flagship candidate preflight (synthetic fixtures, 14 rule groups): {len(FAILS)} fails')
+ if __name__ == '__main__':                      # check_logic loads this with runpy and reads FAILS: never exit there
+     for f in FAILS: print('FAIL', f)
+     sys.exit(1 if FAILS else 0)
