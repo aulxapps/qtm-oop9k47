@@ -1,0 +1,970 @@
+{
+ "status": "review-only decision packet; no recommendation, nothing selected, approved, adopted or integrated",
+ "validator_ref": "f3477f24f32a3cde366dfe9ac35b9c21542c657b",
+ "production_ref": "49326ac4a5487c8433b36b064008bad874e7e2ce",
+ "generator": "art/review/qa/dinoFitCanvasDecisionPacket/make_packet.py",
+ "pillow": "13.0.0",
+ "freetype": "2.14.3",
+ "display_scale": "1:1 for every frame in every sheet (no resampling, no recolouring, transparent background); labels only in separate cream strips",
+ "evidence_labels": {
+  "A/B rows, eat rows, contact bands": "source pixels, unaltered",
+  "row C": "derived evidence mask, not art"
+ },
+ "files": {
+  "longneck_contact_bands.png": {
+   "sha256": "f477b6946986d31bb934a63013cab08f6d0a859b922a590143fc981fb988fee3",
+   "bytes": 360157,
+   "size": [
+    1204,
+    850
+   ]
+  },
+  "longneck_eat.png": {
+   "sha256": "e80eb66c742d4ba4d247beda8c5e461a1f9eaf3a7b643360199820786e321229",
+   "bytes": 6048262,
+   "size": [
+    6224,
+    976
+   ]
+  },
+  "longneck_happy_variants.png": {
+   "sha256": "2c612f33e465be93cb3943ab2c29f8b6fc057f776c1e48d7366213a5096a9198",
+   "bytes": 13450842,
+   "size": [
+    6224,
+    2928
+   ]
+  },
+  "trex_contact_bands.png": {
+   "sha256": "4d6593c5319f0446e4987c44a39d3792a4da6cccd804b70eea0c670f4d05859c",
+   "bytes": 416485,
+   "size": [
+    1050,
+    850
+   ]
+  },
+  "trex_eat.png": {
+   "sha256": "4337144ef8e34e86547337136be9e7e6eb7656d56d872351d8f534da75723815",
+   "bytes": 6311616,
+   "size": [
+    4992,
+    960
+   ]
+  },
+  "trex_happy_variants.png": {
+   "sha256": "dbdb3557bb7641a57025991bd651d3b57efed125fbc401f95765e146e0fbc2f8",
+   "bytes": 12728136,
+   "size": [
+    4992,
+    2880
+   ]
+  },
+  "triceratops_contact_bands.png": {
+   "sha256": "617f713035a4f3d2b2fa6fb74639d00e9710e1abf6dc20d4314b1386cfa83b12",
+   "bytes": 377841,
+   "size": [
+    1129,
+    850
+   ]
+  },
+  "triceratops_eat.png": {
+   "sha256": "29a16aac7fe21be174ce15c18de9cf9a93628e2b3ad074a480c3314ac87932da",
+   "bytes": 6051406,
+   "size": [
+    5624,
+    924
+   ]
+  },
+  "triceratops_happy_variants.png": {
+   "sha256": "d4d3d3766de8d32c1f51115e1ed3af6204d2d97f554e56fa5ba89f7092ff4362",
+   "bytes": 11989573,
+   "size": [
+    5624,
+    2772
+   ]
+  }
+ },
+ "checks": {
+  "clips": {
+   "longneck_happy": {
+    "ref": "df24787bd7e42398fac9dba378d273c6314e0007",
+    "branch": "claude/dino-longneck-happy-expression",
+    "folder": "art/review/proposals/baby_longneck_happy_expression/fit",
+    "role": "primary (repaired + expression)",
+    "frames_sha256": {
+     "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+     "baby_longneck_happy_01.png": "eb1416967be2b1f9b81db727c408fed9610b21b49b02f11247836af4f2dfe747",
+     "baby_longneck_happy_02.png": "7db32d96d1935cd9b3010cd5214fbaedf5d3036bb4e904f32d0ff04547d93b4d",
+     "baby_longneck_happy_03.png": "0c839182f615c880f627a622191398aff87de151df71ad9bbf7671546612f91c",
+     "baby_longneck_happy_04.png": "0b5d367fe1a95e06b9e0f0a6f63d13304bc22c2f93121d874f7f4fd06e0667f0",
+     "baby_longneck_happy_05.png": "ca68f12c3a531d3cb7ed0507b0ac5dde4778d518c0129abffd23c40e7432964c",
+     "baby_longneck_happy_06.png": "271a12f2faab6fd6f435c068f30f3ae3c2cf2b9ef84303e98009705c9d5535a2",
+     "baby_longneck_happy_07.png": "a14d5be8595ec362910f780a3e8e484db01c41d23b8b763109cbff0cb24be8e2"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "canvas": "764x900",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     895,
+     225,
+     253,
+     20
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoLongneckHappyExpression/layouts/qa_happy_output.txt",
+     "file_sha256": "31ed9df3bdb7329885edcf26b11ebf71f8c71ac4369cbd7728b3670ea4216a61",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump at clip start 6.3-6.3%, 3.4-10.9 pt",
+     "fit_line": "fit proposal (764x900, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 2 (frame 00 = the still's own 2); edge vs nearest opaque min -5; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "longneck_eat": {
+    "ref": "54491054333b4b1044ed12b180e7f8a0951feb62",
+    "branch": "claude/dino-longneck-eat-exact-contact",
+    "folder": "art/review/proposals/baby_longneck_eat_exact_contact/fit",
+    "role": "primary (repaired)",
+    "frames_sha256": {
+     "baby_longneck_eat_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+     "baby_longneck_eat_01.png": "14d5ffcfb2150c18f88f6215f560e3ef2a2cf5c7acbdafdcc7bcaba2bf351b87",
+     "baby_longneck_eat_02.png": "b75be11169f73e59e30c6d7270b72313be78547ecbc5cd9efb96949e750ddb9a",
+     "baby_longneck_eat_03.png": "47cedb9a5abc452ca0f3834a2037720e2cdbef43f5841c7768afe575e7995ecc",
+     "baby_longneck_eat_04.png": "bdfe8a23cf8bf16071cb3dc778972e944eab03f31ee1419738d4e4e791fcdac8",
+     "baby_longneck_eat_05.png": "e5f754cf262db14329cf81fa26c01c25a03624aa84d43417a56f4f584936c098",
+     "baby_longneck_eat_06.png": "93090271f3e6ac51808ce502de113f7a1a7214e80fb4f24a09ce97674c837c5d",
+     "baby_longneck_eat_07.png": "27d9d34cd2cb7ae7628d961d77b8ebdba1bf5f1b2d5b4f23356be2613a03ac78"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "canvas": "764x900",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     895,
+     225,
+     253,
+     20
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoLongneckEatExactContact/layouts/qa_eat_output.txt",
+     "file_sha256": "3835d1ac975571ca034691b99ca20d2d5cc6af451fabbe4dd7e329e819406e45",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump at clip start 6.3-6.3%, 3.4-10.9 pt",
+     "fit_line": "fit proposal (764x900, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 2 (frame 00 = the still's own 2); edge vs nearest opaque min -5; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "trex_happy": {
+    "ref": "713b25c658ff5088888b3e2c344fece966fdc993",
+    "branch": "claude/dino-trex-happy-expression",
+    "folder": "art/review/proposals/baby_trex_happy_expression/fit",
+    "role": "primary (repaired + expression)",
+    "frames_sha256": {
+     "baby_trex_happy_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+     "baby_trex_happy_01.png": "471aa69cf4b47254e9ecf74c9af2f23675c1ea6647ac3356ceda7f629dba3a04",
+     "baby_trex_happy_02.png": "01a1e69c4dcc3a55c9c1efe6c9a7a236ff7d36e4773779b2bf12b49d2b913e1c",
+     "baby_trex_happy_03.png": "ef959ae4fc298c46d32f60ef31393b38162011fe94897a4642e46e8baef32601",
+     "baby_trex_happy_04.png": "99d2a13409c8d006ab793ca92cf8d55720139ed0186f7e57c6ab5f0daacaa0b1",
+     "baby_trex_happy_05.png": "69046f6c179f6039946415f183d11f6bdad3f39129074571699036eddff8acf7",
+     "baby_trex_happy_06.png": "988e20326c82661572ab31a0e424e730f0c4787d91bb851d9e1c0a15d436afdd",
+     "baby_trex_happy_07.png": "85b20654eb7db7a4e4440b4308e8806385456c203717cc77d4cd8adf445261b2"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "canvas": "610x884",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     879,
+     232,
+     285,
+     21
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoTrexHappyExpression/layouts/qa_trex_happy_output.txt",
+     "file_sha256": "dd6cbf5a09f6edc69938f7d64973fb78eb2b49bc274047c6cbce3b660c758a56",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)",
+     "fit_line": "fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "trex_eat": {
+    "ref": "ea6ee5f5a9ee6bfb24ccee33042fcc8becae330b",
+    "branch": "claude/dino-trex-eat-exact-contact",
+    "folder": "art/review/proposals/baby_trex_eat_exact_contact/fit",
+    "role": "primary (repaired)",
+    "frames_sha256": {
+     "baby_trex_eat_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+     "baby_trex_eat_01.png": "9b11f3c0ab9be48234d0b466577d337ad6770610c846dc4de01536aa35a1dfee",
+     "baby_trex_eat_02.png": "0ded8c9ff2bd56ae67bb01b421a6c46c616afe3119cbff14497f7569e82283c1",
+     "baby_trex_eat_03.png": "fa886ab3c9c3e6e7f6e65e2aa9f685ff7282bbbcda8f28d1a03545aa57eff34a",
+     "baby_trex_eat_04.png": "30866fccd4b932d7cf3247238e1a77ca125016e0fade5e8c79df9e5366c9254c",
+     "baby_trex_eat_05.png": "49675576490c35de0c8ceabd29ce72e54fa22736429b3aa0bf8f56ab6a5626d5",
+     "baby_trex_eat_06.png": "55718497424d2636f99dfbb074b3b9ab991766140a2cf456044cb572e7408303",
+     "baby_trex_eat_07.png": "20f1d8f26e29bea64571563ee3847af6e40820cea7d9c79d8d25648eff78c79a"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "canvas": "610x884",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     879,
+     232,
+     285,
+     21
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoTrexEatExactContact/layouts/qa_trex_eat_output.txt",
+     "file_sha256": "8c7bdc7a895c963e7786590560c2d4a695bdcef1b793aaaf9291c6eca7af9215",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)",
+     "fit_line": "fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "triceratops_happy": {
+    "ref": "84144ce6360739eee27ca7e556d1424b6e2279dd",
+    "branch": "claude/dino-trike-happy-expression",
+    "folder": "art/review/proposals/baby_triceratops_happy_expression/fit",
+    "role": "primary (repaired + expression)",
+    "frames_sha256": {
+     "baby_triceratops_happy_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+     "baby_triceratops_happy_01.png": "fff7ea8d4fb5e3192e7ce4276910b53142616c4aeb18334757b46524a43b4031",
+     "baby_triceratops_happy_02.png": "dacf2e76c235ebf540e947e98f811893fbd81052a28c0e04fb3e07a93cf0e358",
+     "baby_triceratops_happy_03.png": "96d43afe5a108e18409e4cb43078ce5e1257e059ce6bd782047538f1af2c337d",
+     "baby_triceratops_happy_04.png": "b0f6719283c12a30380d59dcc462afe427e6aa790269bc7b9de38b23b1b98995",
+     "baby_triceratops_happy_05.png": "a9630f915f6b285fd6bb728fe79190ec7adc5c8803d94094e190ca24efcc00f6",
+     "baby_triceratops_happy_06.png": "6c1bf3d2d04b3ca51a137e1fa818f8e55a55ae48187f38ef69baec7dedec45f7",
+     "baby_triceratops_happy_07.png": "5c47b15239a11afcc6422dae3b5c220408d590b3904c393fb1372c1f9cfe5367"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "canvas": "689x848",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     843,
+     334,
+     348,
+     7
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoTrikeHappyExpression/layouts/qa_trike_happy_output.txt",
+     "file_sha256": "e834102ba1614a5864734755959393f88be57bd44d526bdb4a3c8d05c5963f72",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 8.4% narrower (3.6-11.5 pt) and 4.9% shorter (2.6-8.5 pt)",
+     "fit_line": "fit proposal (689x848, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min -8; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "triceratops_eat": {
+    "ref": "fb156cec641b3ce7953db70111c14427e3d3efce",
+    "branch": "claude/dino-trike-eat-exact-contact",
+    "folder": "art/review/proposals/baby_triceratops_eat_exact_contact/fit",
+    "role": "primary (repaired)",
+    "frames_sha256": {
+     "baby_triceratops_eat_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+     "baby_triceratops_eat_01.png": "cc28c610e00c71f5e2f03726b852bf734782202d590f15660859df4c26512b46",
+     "baby_triceratops_eat_02.png": "fab5ac0a9f36479461c826cf1c5b9ceaefae7edeeaa45cc120bb5c6bb5c0838a",
+     "baby_triceratops_eat_03.png": "72d104838a1b8e4bfd15fd59ecb2123715199f82b763bb7224078216c71fd977",
+     "baby_triceratops_eat_04.png": "a719d38ce320a2f634cedd7fb15069279042cabbc75876350397a96c4c3659dc",
+     "baby_triceratops_eat_05.png": "5d6c09f40fb899abebfc2f1c2be5ee922525622f3345fb953c6c6e05528a2823",
+     "baby_triceratops_eat_06.png": "50359432d449fdc99446f13541d7d0a03a1441c0b0f591eb235b57b228b25677",
+     "baby_triceratops_eat_07.png": "82a6084a6cc7a6642de17038807561f9c63beca59e6e5804cbc1bb225e51bc9a"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "canvas": "689x848",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     843,
+     334,
+     348,
+     7
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoTrikeEatExactContact/layouts/qa_trike_eat_output.txt",
+     "file_sha256": "70605c90d73c28c7c99a65fdcb2e1996fc14bbe8fa631affdb4e8cd2cde91038",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 8.4% narrower (3.6-11.5 pt) and 4.9% shorter (2.6-8.5 pt)",
+     "fit_line": "fit proposal (689x848, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min -8; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "longneck_happy_repaired": {
+    "ref": "1ef66150ec9c2cda6918880078b224b06d392bf7",
+    "branch": "claude/dino-longneck-happy-exact-contact",
+    "folder": "art/review/proposals/baby_longneck_happy_fit",
+    "role": "alternate (repaired, no expression)",
+    "frames_sha256": {
+     "baby_longneck_happy_00.png": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+     "baby_longneck_happy_01.png": "febe17526a03b3f148d18d5abff5210f4582902f56468b2771cb84c5ec51b463",
+     "baby_longneck_happy_02.png": "776a326531d0fc71ba1c020015a0a92ff6ef69f20a248f9fd7332833cc2a3963",
+     "baby_longneck_happy_03.png": "794d23347e7ed394f76eba882a3ac73c48235b1693153fe1dbce153dd2760e17",
+     "baby_longneck_happy_04.png": "80c26b53ca7e83ce8f4037664fe13eb845fdb2ff90c22542a2684eac9ca44546",
+     "baby_longneck_happy_05.png": "3202eaa03c01792dad3f91d11e645c98d0c90ae58ca692155c5bd483c420508b",
+     "baby_longneck_happy_06.png": "9468de7e4cb5ab6bcb1ee4a42b873844e9e0adece270a921f7fada4be3be9482",
+     "baby_longneck_happy_07.png": "c316ddf968c0ec3762d8b9865ae55f05504bd8f4151586f4c5089fee509ae3d6"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "e329aa02d3518b7636d5da168005152ffd0d6e75caf943951a98cf4cd47ab5d9",
+    "canvas": "764x900",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     895,
+     225,
+     253,
+     20
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoLongneckHappy/qa_happy_output.txt",
+     "file_sha256": "e523b4913cf2bf03b1380b952ba9f2301ecb5409cab8eb3f9eda2d5516a65a5e",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; size jump at clip start 6.3-6.3%, 3.4-10.9 pt",
+     "fit_line": "fit proposal (764x900, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 2 (frame 00 = the still's own 2); edge vs nearest opaque min -5; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "trex_happy_repaired": {
+    "ref": "88e2513ee7a84e99a3b3e4e5a18b4081ea8f0d76",
+    "branch": "claude/dino-trex-happy-exact-contact",
+    "folder": "art/review/proposals/baby_trex_happy_fit",
+    "role": "alternate (repaired, no expression)",
+    "frames_sha256": {
+     "baby_trex_happy_00.png": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+     "baby_trex_happy_01.png": "69e55387ad0dd5d1599746c94d07027a69def2e2d579a0716ff6ba27aec38e11",
+     "baby_trex_happy_02.png": "a7cb6384ee991616c8b7ee5b91e631cb92d3b9a14ca06856b0a88ff8968bf4b0",
+     "baby_trex_happy_03.png": "3a74f9be89b8e0674d3ce5fcb51a84922ceea09e34feed1fc026f644aa9c84e1",
+     "baby_trex_happy_04.png": "382767b06188bfba2177445e3b0cb5d8b8b22d5b424614e55a89158265039902",
+     "baby_trex_happy_05.png": "7ad0435cc2bb7655b391a4586bf475ec57401d330dc18429580fd14fce6e67e8",
+     "baby_trex_happy_06.png": "b646cc6b947fbcf6e8ea5f7781aca8be3fe5f13c239c19b0e7788e703edff01e",
+     "baby_trex_happy_07.png": "2b6877ea0f8e99dd398687870717261346bae0cf59fb904d6f03b5aad5bb7842"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "1708db0b8b6b0701e9429b058cd0193a750f91ce7a8bc16320a0634305830c55",
+    "canvas": "610x884",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     879,
+     232,
+     285,
+     21
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoTrexHappy/qa_trex_happy_output.txt",
+     "file_sha256": "8a5018bc2c2ad79159bd24d2851feefced81cbe253c597e5d317e7549a82b7c3",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 22.3% narrower (9.4-30.4 pt) and 4.9% shorter (2.7-8.5 pt)",
+     "fit_line": "fit proposal (610x884, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min +12; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   },
+   "triceratops_happy_repaired": {
+    "ref": "ac487e364f36b851735d484862e77c0d386ea8f3",
+    "branch": "claude/dino-trike-happy-exact-contact",
+    "folder": "art/review/proposals/baby_triceratops_happy_exact_contact/fit",
+    "role": "alternate (repaired, no expression)",
+    "frames_sha256": {
+     "baby_triceratops_happy_00.png": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+     "baby_triceratops_happy_01.png": "1e3cb5787cf3162213180ebf5fc3650261443c504b64bb87ec34b63b6ce64507",
+     "baby_triceratops_happy_02.png": "f3d8c28572c23648ef9e129703ba032849b9d14b5964ccfd4eb9b0b9897b8f29",
+     "baby_triceratops_happy_03.png": "cf9aeed1e1146882bace5788dd399d328e5c984c3e1cb463fbf12041c65f2dc9",
+     "baby_triceratops_happy_04.png": "5e498f2ec106d241c9737e57a3cfd81b4b96fe9f15672d7b47be39cb0948897c",
+     "baby_triceratops_happy_05.png": "731920c3f84471027c42293b350d4a66cf7c794eeb0e040accd9d1f781c909ef",
+     "baby_triceratops_happy_06.png": "831a89726e4d525dacb6960d6da3c9d46301443cfb1b33411fcb0b0813f28e3f",
+     "baby_triceratops_happy_07.png": "5d804118763dd147ab285b1d0727c712de3143dab2f00ef6067338ee95ad4193"
+    },
+    "pinned_sha256_match": true,
+    "complete_ordered_8_frames": true,
+    "frame00_byte_identical_to_still": true,
+    "still_sha256": "2f6283d2c4e1260eda7d19b354b23acfa9d13b5b0093d85f685fab3544ec4934",
+    "canvas": "689x848",
+    "size_jump_percent": 0.0,
+    "contact_still": [
+     843,
+     334,
+     348,
+     7
+    ],
+    "contact_all_frames_equal_still": true,
+    "layouts_14": {
+     "file": "art/review/qa/dinoTrikeHappyExactContact/layouts/qa_trike_happy_output.txt",
+     "file_sha256": "a8c1ed55c0ad772c4292e96b3890859889f506b02b5c74c1dcbaeed233bc2d05",
+     "placement": "placement: on screen 14/14, inside safe area 14/14, overlap-free 14/14; jump at clip start (strict canvas): 8.4% narrower (3.6-11.5 pt) and 4.9% shorter (2.6-8.5 pt)",
+     "fit_line": "fit proposal (689x848, 4 px margin): frame 00 byte-identical to the still True; fringe max 0.00%; clear px colour max 0 (frame 00 = the still's own 0); edge vs nearest opaque min -8; inside canvas True; size jump 0 %",
+     "ok": true
+    }
+   }
+  },
+  "happy_pairs": {
+   "longneck": {
+    "expression_pin": "longneck_happy",
+    "repaired_pin": "longneck_happy_repaired",
+    "expression_base_ref": "claude/dino-longneck-happy-exact-contact@1ef66150ec9c2cda6918880078b224b06d392bf7",
+    "frames": [
+     {
+      "frame": "baby_longneck_happy_00.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 0,
+      "frame00_both_byte_identical_to_still": true
+     },
+     {
+      "frame": "baby_longneck_happy_01.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 94,
+      "changed_bbox": [
+       552,
+       308,
+       665,
+       321
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_01.png",
+      "layer_sha256": "8041bdf846fed5d7057313e23f1b0ac7fe29991786a38b9ec0667a6c02727e7f",
+      "layer_alpha_bbox": [
+       552,
+       308,
+       665,
+       321
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_longneck_happy_02.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 129,
+      "changed_bbox": [
+       543,
+       276,
+       661,
+       292
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_02.png",
+      "layer_sha256": "194555077e94e1617e73e7450f1fdad473f247229de11a58588484ec9b2e915a",
+      "layer_alpha_bbox": [
+       543,
+       276,
+       662,
+       292
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_longneck_happy_03.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 7726,
+      "changed_bbox": [
+       415,
+       105,
+       683,
+       271
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_03.png",
+      "layer_sha256": "23f9c09fc2b085332ee8e3110124666311d2434fdb0033029791e46778003c83",
+      "layer_alpha_bbox": [
+       413,
+       104,
+       683,
+       271
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_longneck_happy_04.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 11417,
+      "changed_bbox": [
+       413,
+       123,
+       681,
+       284
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_04.png",
+      "layer_sha256": "fa634fac0a76a2b97062b52d96761495e127029a023f3ad5d1f4869c36485974",
+      "layer_alpha_bbox": [
+       411,
+       122,
+       681,
+       284
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_longneck_happy_05.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 6690,
+      "changed_bbox": [
+       423,
+       110,
+       692,
+       277
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_05.png",
+      "layer_sha256": "2ca577a997567f601c008e55b1633c4d20d171052db27d6e5dfd15b776da6c29",
+      "layer_alpha_bbox": [
+       422,
+       109,
+       692,
+       277
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_longneck_happy_06.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 114,
+      "changed_bbox": [
+       548,
+       277,
+       665,
+       291
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_06.png",
+      "layer_sha256": "5a68558ae6cf442557d9f221fce31c42a8b30f705ebe02efd627c3541f728177",
+      "layer_alpha_bbox": [
+       548,
+       277,
+       666,
+       291
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_longneck_happy_07.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 77,
+      "changed_bbox": [
+       552,
+       261,
+       663,
+       274
+      ],
+      "layer": "art/review/proposals/baby_longneck_happy_expression/fit_layers/expr_07.png",
+      "layer_sha256": "1a434228f5aafca1e0ee25ec7c5d8f578ddb302dcf9e95799787d00c2259f8c9",
+      "layer_alpha_bbox": [
+       552,
+       261,
+       664,
+       274
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     }
+    ]
+   },
+   "trex": {
+    "expression_pin": "trex_happy",
+    "repaired_pin": "trex_happy_repaired",
+    "expression_base_ref": "claude/dino-trex-happy-exact-contact@88e2513ee7a84e99a3b3e4e5a18b4081ea8f0d76",
+    "frames": [
+     {
+      "frame": "baby_trex_happy_00.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 0,
+      "frame00_both_byte_identical_to_still": true
+     },
+     {
+      "frame": "baby_trex_happy_01.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 61,
+      "changed_bbox": [
+       138,
+       313,
+       471,
+       331
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_01.png",
+      "layer_sha256": "eef195cc066a5b95bede1361efc9624dc90deda323c597ede92251a77598b600",
+      "layer_alpha_bbox": [
+       137,
+       312,
+       473,
+       332
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_trex_happy_02.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 94,
+      "changed_bbox": [
+       135,
+       291,
+       475,
+       311
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_02.png",
+      "layer_sha256": "3431a589dff08f0f8aebde5c96ab907b234cffbeb2e00b53ae2cb98ce38fbb80",
+      "layer_alpha_bbox": [
+       133,
+       289,
+       477,
+       312
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_trex_happy_03.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 12703,
+      "changed_bbox": [
+       88,
+       114,
+       494,
+       311
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_03.png",
+      "layer_sha256": "fc5ac753d7e25d6161f2bb635fe9f8de48c1d3d215217c2854bd1b9687147fa1",
+      "layer_alpha_bbox": [
+       88,
+       113,
+       494,
+       313
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_trex_happy_04.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 19187,
+      "changed_bbox": [
+       88,
+       137,
+       494,
+       327
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_04.png",
+      "layer_sha256": "4d09ebc990ea5077c39d8155f3679d03d99dabf40bee481b364019d6c24fd730",
+      "layer_alpha_bbox": [
+       88,
+       136,
+       494,
+       329
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_trex_happy_05.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 10712,
+      "changed_bbox": [
+       88,
+       108,
+       494,
+       304
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_05.png",
+      "layer_sha256": "de3babb06eb64f4b35589f51e9c4c2b5147cd05fb83f18e88a7917b83880e002",
+      "layer_alpha_bbox": [
+       88,
+       107,
+       494,
+       306
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_trex_happy_06.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 84,
+      "changed_bbox": [
+       136,
+       300,
+       474,
+       320
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_06.png",
+      "layer_sha256": "15b2e5860cc42c32a3691fb133935859451453cd080a5b5cbe4ed07866d32dbb",
+      "layer_alpha_bbox": [
+       134,
+       300,
+       476,
+       321
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_trex_happy_07.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 53,
+      "changed_bbox": [
+       139,
+       287,
+       470,
+       305
+      ],
+      "layer": "art/review/proposals/baby_trex_happy_expression/fit_layers/expr_07.png",
+      "layer_sha256": "3c229a5a8bce1034141d72a9e0dbd477fe70ef8f69d242efb1da74cc5aac8d22",
+      "layer_alpha_bbox": [
+       137,
+       286,
+       473,
+       306
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     }
+    ]
+   },
+   "triceratops": {
+    "expression_pin": "triceratops_happy",
+    "repaired_pin": "triceratops_happy_repaired",
+    "expression_base_ref": "claude/dino-trike-happy-exact-contact@ac487e364f36b851735d484862e77c0d386ea8f3",
+    "frames": [
+     {
+      "frame": "baby_triceratops_happy_00.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 0,
+      "frame00_both_byte_identical_to_still": true
+     },
+     {
+      "frame": "baby_triceratops_happy_01.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 73,
+      "changed_bbox": [
+       406,
+       464,
+       525,
+       478
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_01.png",
+      "layer_sha256": "5d0941e0090fe765b4a5e94b5156c385fb8f510ab59b24daba61f3b3c68b6360",
+      "layer_alpha_bbox": [
+       405,
+       463,
+       526,
+       478
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_triceratops_happy_02.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 105,
+      "changed_bbox": [
+       403,
+       445,
+       528,
+       462
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_02.png",
+      "layer_sha256": "10671e5bf0c883899fb0c21a648b17ebd2f85c98a466beefb031eadce21d44ae",
+      "layer_alpha_bbox": [
+       401,
+       445,
+       529,
+       462
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_triceratops_happy_03.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 10982,
+      "changed_bbox": [
+       258,
+       291,
+       591,
+       459
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_03.png",
+      "layer_sha256": "a14edde19ecd5b9a59052e60b48e20cbf34632e9308b90ac5e11c321bb2dcb2b",
+      "layer_alpha_bbox": [
+       258,
+       289,
+       591,
+       459
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_triceratops_happy_04.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 16679,
+      "changed_bbox": [
+       258,
+       306,
+       591,
+       471
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_04.png",
+      "layer_sha256": "8582236bbd6a7ee9c6360e9b87581935801464bdc1cda659bee88a15f24a60e2",
+      "layer_alpha_bbox": [
+       258,
+       305,
+       591,
+       472
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_triceratops_happy_05.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 9581,
+      "changed_bbox": [
+       258,
+       283,
+       590,
+       460
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_05.png",
+      "layer_sha256": "9578760e6a63a7941649ed35c072ceefc26fca23eb742c5480ec74bcb727f307",
+      "layer_alpha_bbox": [
+       258,
+       282,
+       591,
+       460
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_triceratops_happy_06.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 97,
+      "changed_bbox": [
+       404,
+       453,
+       528,
+       467
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_06.png",
+      "layer_sha256": "5b8d8b64c0e1bcf3d8752226d27e0924eafe4c0a499636330b1dbae033d62e66",
+      "layer_alpha_bbox": [
+       402,
+       453,
+       529,
+       468
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     },
+     {
+      "frame": "baby_triceratops_happy_07.png",
+      "manifest_base_sha256_equals_repaired_pin": true,
+      "changed_pixels": 72,
+      "changed_bbox": [
+       407,
+       446,
+       524,
+       461
+      ],
+      "layer": "art/review/proposals/baby_triceratops_happy_expression/fit_layers/expr_07.png",
+      "layer_sha256": "6de3b7ed22f82be53efad43d26ddc7a9e74a6df90f014806e29cb4a104edab6a",
+      "layer_alpha_bbox": [
+       406,
+       445,
+       525,
+       461
+      ],
+      "expression_equals_repaired_over_layer": true,
+      "changes_only_under_layer": true
+     }
+    ]
+   }
+  },
+  "validator": {
+   "checker_sha256": "a9c1a0ece9f6b91cac269659925282cd58e149beaa079cbf6b05cd094b346c8f",
+   "checker_is_repaired_validator": true,
+   "pins_sha256": "323957137ce39b706bf08581ef95dc5f0932388fd73e4370f851fb2baea55cd3",
+   "runs": {
+    "longneck_happy": {
+     "exit": 0,
+     "last_line": "PASS: baby_longneck_happy in <tmp>/longneck_happy (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "longneck_eat": {
+     "exit": 0,
+     "last_line": "PASS: baby_longneck_eat in <tmp>/longneck_eat (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "trex_happy": {
+     "exit": 0,
+     "last_line": "PASS: baby_trex_happy in <tmp>/trex_happy (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "trex_eat": {
+     "exit": 0,
+     "last_line": "PASS: baby_trex_eat in <tmp>/trex_eat (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "triceratops_happy": {
+     "exit": 0,
+     "last_line": "PASS: baby_triceratops_happy in <tmp>/triceratops_happy (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "triceratops_eat": {
+     "exit": 0,
+     "last_line": "PASS: baby_triceratops_eat in <tmp>/triceratops_eat (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "longneck_happy_repaired": {
+     "exit": 0,
+     "last_line": "PASS: baby_longneck_happy in <tmp>/longneck_happy_repaired (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "trex_happy_repaired": {
+     "exit": 0,
+     "last_line": "PASS: baby_trex_happy in <tmp>/trex_happy_repaired (0 failure(s); rules R1-R7 + R8 pins)"
+    },
+    "triceratops_happy_repaired": {
+     "exit": 0,
+     "last_line": "PASS: baby_triceratops_happy in <tmp>/triceratops_happy_repaired (0 failure(s); rules R1-R7 + R8 pins)"
+    }
+   },
+   "committed_results": {
+    "audit_after_results.json": {
+     "sha256": "2f29232ba028edb3f237565472a0b9da29c983edfe881717508190b80ebffa76",
+     "counts": {
+      "ok": 53,
+      "limitation": 5,
+      "gap": 7,
+      "defect": 0
+     }
+    },
+    "regression_results.json": {
+     "sha256": "b3b30b7ae5ddbdf83115156ee7ef46d3a67027fa48ee57fe829d969d306ae4a7",
+     "passed": 54,
+     "total": 54
+    },
+    "test_results.json": {
+     "sha256": "887663314bab9b8b6e975043b824c0db2ae74c448a5be64ac46e2632076ed954",
+     "result": "pass",
+     "rejects_ok": 13,
+     "rejects": 13
+    }
+   }
+  }
+ },
+ "all_checks_pass": true,
+ "failed_checks": [],
+ "owner_decisions_open": [
+  "adopt or reject the draft still-matched FIT canvas rule (sheet row + flagship checker change would be separate)",
+  "per character: expression happy or repaired-only happy (this packet makes no recommendation)",
+  "approve or reject the six baby clips as art (none approved; all Dino Nursery assets remain pendingApproval)",
+  "integration and native/hosted gates (none run; A$0)"
+ ]
+}

@@ -1,0 +1,16 @@
+decision packet from validator f3477f2 (pins), production stills 49326ac; Pillow 13.0.0
+longneck_happy              df24787 764x900 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+longneck_eat                5449105 764x900 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+trex_happy                  713b25c 610x884 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+trex_eat                    ea6ee5f 610x884 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+triceratops_happy           84144ce 689x848 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+triceratops_eat             fb156ce 689x848 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+longneck_happy_repaired     1ef6615 764x900 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+trex_happy_repaired         88e2513 610x884 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+triceratops_happy_repaired  ac487e3 689x848 pins True 8/ordered True f00==still True contact True jump 0.0 % layouts14 True
+longneck     happy expression vs repaired-only: pairs True, expression = repaired + layer True, changed px per frame [0, 94, 129, 7726, 11417, 6690, 114, 77]
+trex         happy expression vs repaired-only: pairs True, expression = repaired + layer True, changed px per frame [0, 61, 94, 12703, 19187, 10712, 84, 53]
+triceratops  happy expression vs repaired-only: pairs True, expression = repaired + layer True, changed px per frame [0, 73, 105, 10982, 16679, 9581, 97, 72]
+validator f3477f2 checker sha a9c1a0ece9f6: 9/9 clips PASS with pins; audit {'ok': 53, 'limitation': 5, 'gap': 7, 'defect': 0}; regressions 54/54; suite pass (13/13 rejects)
+sheets: 9; 171 pasted regions re-read byte-identical to their sources: True
+RESULT: pass
