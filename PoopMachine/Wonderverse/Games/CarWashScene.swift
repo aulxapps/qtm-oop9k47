@@ -662,8 +662,30 @@ final class CarWashScene: WonderScene {
             guide?.react(.laugh, hold: 2)
             Burst.emit(.sparkles, at: CGPoint(x: car.position.x, y: car.position.y + body.size.height * 0.5), in: self, count: 30)
             driveButton.run(.sequence([.scale(to: 1.15, duration: 0.2), .scale(to: 1, duration: 0.1)]))
-            selectTool(.paint, speak: false)
+            cleanWow()
         }
+    }
+
+    /// Wow (ChatGPT review): one soft reflection sweeps across the whole clean car and the suspension bounces; the
+    /// clean car is held for a moment before the paint tool comes up. Reduce Motion: no sweep (the bounce is already
+    /// softened by the calm jelly), the hold is the same.
+    private func cleanWow() {
+        let P = CarWashPolish.self
+        bounceAt = t
+        if !CalmMotion.enabled {
+            let path = P.sweepPath(carWidth: carW)
+            let glint = SKSpriteNode(texture: FXTexture.beam)
+            glint.size = CGSize(width: carW * 0.3, height: carW * 0.95)
+            glint.color = .white; glint.colorBlendFactor = 1; glint.blendMode = .add; glint.zRotation = -0.6
+            glint.alpha = 0.8; glint.zPosition = 9
+            glint.position = CGPoint(x: path.from, y: shine.position.y)
+            car.addChild(glint)
+            glint.run(.sequence([.moveTo(x: path.to, duration: P.sweep), .fadeOut(withDuration: 0.2), .removeFromParent()]))
+        }
+        run(.sequence([.fadeAlpha(to: alpha, duration: P.hold), .run { [weak self] in
+            guard let self, self.state == .washing else { return }
+            self.selectTool(.paint, speak: false)
+        }]))
     }
 
     // MARK: Touch
