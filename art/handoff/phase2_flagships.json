@@ -1,5 +1,29 @@
 {
  "_doc": "Phase 2 of the ChatGPT per-game review (art/review/chatgpt_game_review/phase2_flagships.txt): the 15 flagship games get a stronger feel and one clear wow beat, code-only with existing approved art and sounds. Owner 10 Dec 2026 16:29: keep building, test once at the end. Each finished flagship records its commit and tests; scripts/check_flagship_polish.py enforces it, scripts/game_tracker.py shows it. Games with unmerged art-candidate branches (Dinosaur Nursery, Car Wash) come last so nothing overlaps.",
- "pending": ["wonderMachine", "myLittleDragon", "littleBakery", "iceCreamFactory", "animalSpa", "kineticSand", "squishyMonsterLand", "surpriseEggKingdom", "alphabetVillage", "themePark", "trainJourney", "livingStorybooks", "ultimatePoopMachine", "dinoNursery", "carWash"],
- "games": {}
+ "pending": [
+  "myLittleDragon",
+  "littleBakery",
+  "iceCreamFactory",
+  "animalSpa",
+  "kineticSand",
+  "squishyMonsterLand",
+  "surpriseEggKingdom",
+  "alphabetVillage",
+  "themePark",
+  "trainJourney",
+  "livingStorybooks",
+  "ultimatePoopMachine",
+  "dinoNursery",
+  "carWash"
+ ],
+ "games": {
+  "wonderMachine": {
+   "commit": "bd48c5b",
+   "what": "one rim light per marble, bucket bounce, bell sparkle; at ten the bucket tips and a present rises with drifting stars for 2 s",
+   "tests": [
+    "FlagshipPolishTests.testTheWonderMachineLightsOneLightPerMarbleAndPartiesAtTen",
+    "check_flagship_polish.py"
+   ]
+  }
+ }
 }
