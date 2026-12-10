@@ -107,6 +107,7 @@ final class MonsterGame: MiniGame {
             return
         }
         chompAt = time
+        Sfx.fx(.gulp, volume: 0.7, minInterval: 0.4)          // ChatGPT's original gulp (synth fallback)
         eaten += 1
         grow = min(1.3, grow + 0.05)
         play(.chomp)
@@ -185,6 +186,12 @@ final class MonsterGame: MiniGame {
         m.rotate(by: .radians(Double(tickle) * 0.08))
         m.translateBy(x: 0, y: -R)
 
+        // ChatGPT's plush Monster Munch: open-mouthed and hungry, then puffed cheeks while it chews (the drawn monster
+        // stays as the fallback).
+        let chewing = time - chompAt < 0.6
+        let drewArt = m.art(chewing ? "monster_chewing" : "monster_hungry", at: CGPoint(x: 0, y: R * 0.05), size: R * 2.5,
+                            scaleY: belly, shadow: ClassicArt.contact)
+        if !drewArt {
         // Feet
         for side in [-1.0, 1.0] {
             m.fill(Path(ellipseIn: CGRect(x: CGFloat(side) * R * 0.45 - R * 0.28, y: R * 0.82, width: R * 0.56, height: R * 0.3)), with: .color(sw.darker(0.15)))
@@ -245,6 +252,8 @@ final class MonsterGame: MiniGame {
             tooth.addLine(to: CGPoint(x: tx, y: mouthRect.minY + min(16, mh * 0.5)))
             tooth.closeSubpath()
             m.fill(tooth, with: .color(.white))
+        }
+
         }
 
         // Food

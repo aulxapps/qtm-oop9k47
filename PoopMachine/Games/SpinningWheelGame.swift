@@ -195,13 +195,16 @@ final class SpinningWheelGame: MiniGame {
         var pc = ctx
         pc.translateBy(x: c.x, y: c.y - R - 24)
         pc.rotate(by: .radians(pointerKick * SensoryPolish.wheelPointerBend * (omega >= 0 ? -1 : 1)))   // bends 12° at each click
-        var tri = Path()
-        tri.move(to: CGPoint(x: -22, y: -4))
-        tri.addLine(to: CGPoint(x: 22, y: -4))
-        tri.addLine(to: CGPoint(x: 0, y: 44))
-        tri.closeSubpath()
-        pc.fill(tri, with: .color(Color(hue: 0.0, saturation: 0.85, brightness: 0.95)))
-        pc.stroke(tri, with: .color(.white), lineWidth: 3)
+        // ChatGPT's soft golden plush pointer (pivoting at its top); the drawn triangle stays as the fallback
+        if !pc.art("sensory_wheel_pointer", at: CGPoint(x: 0, y: 22), size: 58, shadow: ClassicArt.soft) {
+            var tri = Path()
+            tri.move(to: CGPoint(x: -22, y: -4))
+            tri.addLine(to: CGPoint(x: 22, y: -4))
+            tri.addLine(to: CGPoint(x: 0, y: 44))
+            tri.closeSubpath()
+            pc.fill(tri, with: .color(Color(hue: 0.0, saturation: 0.85, brightness: 0.95)))
+            pc.stroke(tri, with: .color(.white), lineWidth: 3)
+        }
 
         if let w = winner {
             let t = time - w.at

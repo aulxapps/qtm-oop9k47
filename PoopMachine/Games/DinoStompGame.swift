@@ -127,7 +127,7 @@ final class DinoStompGame: MiniGame {
     private func stomp() {
         shake(0.5)
         landedAt = time                                              // 75 % × 120 % on landing, back by 300 ms
-        if effects.allow(time) { play(.boom(7), volume: 0.9, minInterval: 0) }
+        if effects.allow(time) { Sfx.fx(.dinoStomp, volume: 0.9, minInterval: 0) }   // ChatGPT's soft padded double thump
         Haptics.thump()                                              // one thump per stomp
         for _ in 0..<(calm ? 0 : 26) {
             particles.add(Particle(kind: .dot, p: CGPoint(x: dinoX + CGFloat.random(in: -70...70), y: ground),
@@ -273,6 +273,10 @@ final class DinoStompGame: MiniGame {
             c.translateBy(x: b.p.x, y: b.p.y)
             c.rotate(by: .radians(b.rot))
             let rect = CGRect(x: -s / 2 + 2, y: -s / 2 + 2, width: s - 4, height: s - 4)
+            if c.art("obj_letter_block", at: .zero, size: s * 1.05, tint: sw.lighter(0.25)) {   // ChatGPT: the approved plush block, tinted
+                c.bubbleText(b.letter, at: CGPoint(x: -s * 0.04, y: s * 0.04), size: s * 0.5, color: .white)
+                continue
+            }
             c.fill(Path(roundedRect: rect.offsetBy(dx: 0, dy: 4), cornerRadius: 12), with: .color(.black.opacity(0.2)))
             c.fill(Path(roundedRect: rect, cornerRadius: 12), with: .linearGradient(Gradient(colors: [sw.lighter(0.2), sw.color]),
                                                                                     startPoint: CGPoint(x: 0, y: rect.minY), endPoint: CGPoint(x: 0, y: rect.maxY)))
@@ -297,8 +301,12 @@ final class DinoStompGame: MiniGame {
         let land = calm ? CGSize(width: 1, height: 1) : SensoryPolish.dinoLand.scale(at: time - landedAt)
         let squash: CGFloat = airborne ? 1.05 : 1
         ctx.fill(Path(ellipseIn: CGRect(x: dinoX - 70, y: ground - 10, width: 140, height: 20)), with: .color(.black.opacity(0.2)))
-        ctx.emoji("🦖", at: CGPoint(x: dinoX, y: dinoY - 80 - bob), size: 170,
-                  rotation: walking ? sin(time * 10) * 0.06 : 0,
-                  scaleX: (facingRight ? -1 : 1) * squash * land.width, scaleY: 1 / squash * CGFloat(crouch) * land.height)
+        // ChatGPT's plush mint T-rex (faces right; the 🦖 emoji, which faces left, stays as the fallback)
+        if !ctx.art("sensory_dino", at: CGPoint(x: dinoX, y: dinoY - 80 - bob), size: 170, rotation: walking ? sin(time * 10) * 0.06 : 0,
+                    scaleX: (facingRight ? 1 : -1) * squash * land.width, scaleY: 1 / squash * CGFloat(crouch) * land.height) {
+            ctx.emoji("🦖", at: CGPoint(x: dinoX, y: dinoY - 80 - bob), size: 170,
+                      rotation: walking ? sin(time * 10) * 0.06 : 0,
+                      scaleX: (facingRight ? -1 : 1) * squash * land.width, scaleY: 1 / squash * CGFloat(crouch) * land.height)
+        }
     }
 }

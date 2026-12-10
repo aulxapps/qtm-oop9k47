@@ -95,7 +95,7 @@ final class PeekabooGame: MiniGame {
         let center = CGPoint(x: cells[i].rect.midX, y: cells[i].rect.midY)
         if cells[i].openedAt == nil {
             cells[i].openedAt = time
-            play(.whoosh)
+            Sfx.fx(.peekabooReveal, volume: 0.6, minInterval: 0.2)   // ChatGPT's soft three-note surprise
             play(voice(for: cells[i].hider, salt: i))
             if cells[i].hider == EmojiArt.poo || rng.chance(config.silliness * 0.4) { giggle(i) }
             if !calm { confetti(at: center, count: 20) }

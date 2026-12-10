@@ -61,7 +61,7 @@ final class SpaceZoomGame: MiniGame {
             nextThing = time + Double(0.55 / max(0.6, speed))
             let roll = rng.double()
             let kind = roll < 0.62 ? 0 : (roll < 0.85 ? 1 : 2)
-            let emoji = kind == 0 ? "⭐️" : (kind == 1 ? EmojiArt.poo : rng.pick(["🪐", "🌎", "🌙", "👽", "🛸"]))
+            let emoji = kind == 0 ? "⭐️" : (kind == 1 ? EmojiArt.poo : rng.pick(["🪐", "🌎", "🌙", "👽", "🛸", "☄️"]))
             things.append(Thing(x: rng.cg(-1.3, 1.3), y: rng.cg(-0.6, 1.6), z: 8, kind: kind, emoji: emoji,
                                 spin: rng.range(-2, 2), hit: false, vx: 0, vy: 0))
         }
@@ -160,6 +160,8 @@ final class SpaceZoomGame: MiniGame {
             if t.kind == 0 {
                 ctx.fill(Paths.circle(p, size * 0.55), with: .color(Color.yellow.opacity(0.25)))
             }
+            // ChatGPT's soft plush asteroid: a bouncy obstacle (the emoji stays as the fallback)
+            if t.emoji == "☄️", ctx.art("sensory_asteroid", at: p, size: size, rotation: calm ? 0 : t.spin, shadow: nil) { continue }
             ctx.emoji(t.emoji, at: p, size: size, rotation: t.spin)
         }
         // Rocket (the 🚀 emoji points up-right, so turn it to point up, tilted by sideways speed)

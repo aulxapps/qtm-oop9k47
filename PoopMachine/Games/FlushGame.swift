@@ -261,8 +261,11 @@ final class FlushGame: MiniGame {
         var lc = c
         lc.translateBy(x: h.x, y: h.y + dip)
         lc.rotate(by: .radians(leverAngle))
-        lc.fill(Path(roundedRect: CGRect(x: -34, y: -6, width: 40, height: 12), cornerRadius: 6), with: .color(Color(white: 0.7)))
-        lc.fill(Paths.circle(.zero, 9), with: .color(Color(white: 0.6)))
+        // ChatGPT's chunky plush handle (its round base on the pivot, the knob out to the left); drawn lever as fallback
+        if !lc.art("sensory_flush_handle", at: CGPoint(x: -14, y: 0), size: 64, scaleX: -1, shadow: nil) {
+            lc.fill(Path(roundedRect: CGRect(x: -34, y: -6, width: 40, height: 12), cornerRadius: 6), with: .color(Color(white: 0.7)))
+            lc.fill(Paths.circle(.zero, 9), with: .color(Color(white: 0.6)))
+        }
         if !flushing, time.truncatingRemainder(dividingBy: 3) < 0.5 {
             c.stroke(Paths.circle(h, 22 + CGFloat(time.truncatingRemainder(dividingBy: 0.5)) * 40), with: .color(.white.opacity(0.7)), lineWidth: 3)
         }

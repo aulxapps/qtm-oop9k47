@@ -1,0 +1,24 @@
+{
+ "_doc": "ChatGPT's final asset list: where each new asset plays, and the ones bundled but not yet wired (with the reason).",
+ "wired": {
+  "monster_hungry": "Monster Munch: the monster waiting for food",
+  "monster_chewing": "Monster Munch: chewing after a bite (600 ms)",
+  "sensory_dino": "Dino Stomp: the walking, jumping, stomping T-rex",
+  "sensory_asteroid": "Space Zoom: a bouncy obstacle among the planets",
+  "sensory_wheel_pointer": "Spinning Wheel: the pointer that bends at each click",
+  "sensory_flush_handle": "Flush!: the lever that flushes",
+  "oopsy_fx_monster_gulp.wav": "Monster Munch swallow",
+  "oopsy_fx_dino_stomp.wav": "Dino Stomp landing",
+  "oopsy_fx_peekaboo_reveal.wav": "Peekaboo reveal",
+  "obj_letter_block (reused)": "Dino Stomp letter blocks, tinted"
+ },
+ "not_yet_wired": {
+  "sensory_jelly_mint": "Jelly: blobs are soft bodies that deform under the finger with finger-tracking eyes; a static picture would fight the deformation. Needs a design pass with ChatGPT (e.g. picture clipped to the blob outline).",
+  "sensory_jelly_peach": "as sensory_jelly_mint",
+  "sensory_jelly_lavender": "as sensory_jelly_mint",
+  "sensory_sound_shaker": "Soundboard pads are random animal characters with their own voices, not instruments; adding instrument pads changes the game.",
+  "sensory_piano_bar": "Piano keys are full-width bars (aspect 5-8:1); the bar picture (2.4:1) would stretch badly. Needs a layout decision.",
+  "sensory_piano_toot": "Piano has no toot key today; adding one changes the keyboard.",
+  "sensory_peek_gift": "Peekaboo already draws its gift cover with the approved obj_present."
+ }
+}
