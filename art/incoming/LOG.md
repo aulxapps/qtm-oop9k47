@@ -3568,3 +3568,57 @@
 
 **obj_stitched_flower_paint_stamp.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 150,638 bytes, sha256 `d658d0d3794abd890f55e113fba8d9ab4d60a5bd398bcfb013acdb0cc67ff964`
 - ✅ `obj_stitched_flower_paint_stamp` → Art/Objects/obj_stitched_flower_paint_stamp.png 553×900 RGBA (subject fills 66% of its box)
+
+**obj_plush_balloon_air_pump.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 164,764 bytes, sha256 `6612716663853f349263967028a07e1d3d92cfdd2df6f78ea43802d2543e7188`
+- ✅ `obj_plush_balloon_air_pump` → Art/Objects/obj_plush_balloon_air_pump.png 642×900 RGBA (subject fills 59% of its box)
+
+**obj_pearlescent_pastel_balloon.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 137,562 bytes, sha256 `055f5b0cbf04ed9888fdcb4190738258f4c6dab330a063a0d4f448582a7aca27`
+- ✅ `obj_pearlescent_pastel_balloon` → Art/Objects/obj_pearlescent_pastel_balloon.png 544×900 RGBA (subject fills 63% of its box)
+
+**obj_plush_firework_star.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 138,665 bytes, sha256 `3dc9a4efcd57a37b6627f82007503ad590eed29ab11ef3b686a62872069f264e`
+- ✅ `obj_plush_firework_star` → Art/Objects/obj_plush_firework_star.png 655×900 RGBA (subject fills 43% of its box)
+
+**obj_pearlescent_sparkle_flower.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 190,357 bytes, sha256 `b3520735755e0bd1b3b24a20aea3842bacc507d6b27e0d217f0505320cbc9609`
+- ✅ `obj_pearlescent_sparkle_flower` → Art/Objects/obj_pearlescent_sparkle_flower.png 823×900 RGBA (subject fills 44% of its box)
+
+**obj_plush_monster_snack_bowl.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 224,485 bytes, sha256 `1cde31f3d2ad099c0389c3d5a5450eb4b61976f19c0f273b6046e2beb6f1e7eb`
+- ✅ `obj_plush_monster_snack_bowl` → Art/Objects/obj_plush_monster_snack_bowl.png 900×785 RGBA (subject fills 73% of its box)
+
+**obj_stitched_pastel_sandwich.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 223,197 bytes, sha256 `ab1771de97c8e066f1251421c12b16ac6592270b1363ac65c3df0730378deb55`
+- ✅ `obj_stitched_pastel_sandwich` → Art/Objects/obj_stitched_pastel_sandwich.png 900×816 RGBA (subject fills 83% of its box)
+
+**obj_pearlescent_pastel_jelly.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 205,127 bytes, sha256 `e4c21c96ddd4b0dd88dfd654431c8e0648afbb426f390f0d384e35723220608f`
+- ✅ `obj_pearlescent_pastel_jelly` → Art/Objects/obj_pearlescent_pastel_jelly.png 900×883 RGBA (subject fills 67% of its box)
+
+**obj_x_jelly_plush_dessert_plate.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 196,031 bytes, sha256 `d842e9cca30d406ec7fb095f5bcbac5f462fd96bcb92a12a492a806a5f4e33c8`
+- ✅ `obj_x_jelly_plush_dessert_plate` → Art/Objects/obj_x_jelly_plush_dessert_plate.png 900×866 RGBA (subject fills 72% of its box)
+
+**obj_x_peekaboo_plush_hiding_curtain.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 203,513 bytes, sha256 `75c5d9ac7a4a2f3e380e979b376ac8af549e9a56113e7a4f7292ac67a9c36e82`
+- ✅ `obj_x_peekaboo_plush_hiding_curtain` → Art/Objects/obj_x_peekaboo_plush_hiding_curtain.png 900×849 RGBA (subject fills 65% of its box)
+
+**obj_stitched_peekaboo_blanket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 216,357 bytes, sha256 `942388f89c98d4867047f1d8d70941143a9f121df17d5fe74d1de327f2066786`
+- ✅ `obj_stitched_peekaboo_blanket` → Art/Objects/obj_stitched_peekaboo_blanket.png 900×788 RGBA (subject fills 75% of its box)
+
+**obj_pearlescent_chain_bubble.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 208,275 bytes, sha256 `5a1634128cd31fe6c04b6da4e9ee682b779a0786ba9ff29482015bbdc77e53cf`
+- ✅ `obj_pearlescent_chain_bubble` → Art/Objects/obj_pearlescent_chain_bubble.png 900×890 RGBA (subject fills 67% of its box)
+
+**obj_pastel_ripple_ring.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 199,645 bytes, sha256 `4848ab6fb6554bb11fef870c356f6e6b6297d731b52c17e2a3ff19c1b6166209`
+- ✅ `obj_pastel_ripple_ring` → Art/Objects/obj_pastel_ripple_ring.png 900×855 RGBA (subject fills 60% of its box)
+
+**obj_plush_pastel_space_comet.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 183,908 bytes, sha256 `04d1a5daa5b3990fc6296cbc48efaf23ecea544b910b3d7aebb942248b1a2a2c`
+- ✅ `obj_plush_pastel_space_comet` → Art/Objects/obj_plush_pastel_space_comet.png 900×775 RGBA (subject fills 59% of its box)
+
+**obj_x_spaceZoom_pearlescent_ringed_planet.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 175,085 bytes, sha256 `f6d8e2342ad08b909e70e176e5e74b0263180eb41582b94c4069431254000fe9`
+- ✅ `obj_x_spaceZoom_pearlescent_ringed_planet` → Art/Objects/obj_x_spaceZoom_pearlescent_ringed_planet.png 900×690 RGBA (subject fills 63% of its box)
+
+**obj_x_spinningWheel_plush_flower_pointer.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 163,731 bytes, sha256 `243abdf4fb56b65d7d6b9e53283a3c406129b3a3599339d9d99af6d5fe96d0ee`
+- ✅ `obj_x_spinningWheel_plush_flower_pointer` → Art/Objects/obj_x_spinningWheel_plush_flower_pointer.png 650×900 RGBA (subject fills 57% of its box)
+
+**obj_x_spinningWheel_stitched_wheel_centre.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 211,153 bytes, sha256 `497ebd3b5d9bf7ee737e15ff8afd97b8812094e7ea7d1f7103d555484a9f2fa0`
+- ✅ `obj_x_spinningWheel_stitched_wheel_centre` → Art/Objects/obj_x_spinningWheel_stitched_wheel_centre.png 885×900 RGBA (subject fills 72% of its box)
+
+**obj_pearlescent_kaleidoscope_gem.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 198,113 bytes, sha256 `46de37f1468729ee9541624f23ff307f9d9407cd941e2c2b0748c3db0e8d6c89`
+- ✅ `obj_pearlescent_kaleidoscope_gem` → Art/Objects/obj_pearlescent_kaleidoscope_gem.png 833×900 RGBA (subject fills 69% of its box)
+
+**obj_plush_symmetry_flower.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 227,435 bytes, sha256 `bcf8c08bc9d42ec19491299d608c5fec403f628039f07b7425cb03748323b916`
+- ✅ `obj_plush_symmetry_flower` → Art/Objects/obj_plush_symmetry_flower.png 879×900 RGBA (subject fills 66% of its box)

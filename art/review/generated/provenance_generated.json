@@ -1462,6 +1462,186 @@
    "for_game": "Finger Paint",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_balloon_air_pump": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Balloon Blast)",
+   "sha256": "6612716663853f349263967028a07e1d3d92cfdd2df6f78ea43802d2543e7188",
+   "bytes": 164764,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "4fd4d1969494bb957d5826e0a830ade55e55145ec470c3054aa425b7a39780de",
+   "for_game": "Balloon Blast",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_pastel_balloon": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Balloon Blast)",
+   "sha256": "055f5b0cbf04ed9888fdcb4190738258f4c6dab330a063a0d4f448582a7aca27",
+   "bytes": 137562,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "9d4b3c9fd835dedd794af73d05af730d0a32aa8bc31b480ba1a643d7e4b6313d",
+   "for_game": "Balloon Blast",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_firework_star": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Fireworks)",
+   "sha256": "3dc9a4efcd57a37b6627f82007503ad590eed29ab11ef3b686a62872069f264e",
+   "bytes": 138665,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "a1d354302daaa1a309d877495f07429fb377b4033e4f3185fc860550328b65d0",
+   "for_game": "Fireworks",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_sparkle_flower": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Fireworks)",
+   "sha256": "b3520735755e0bd1b3b24a20aea3842bacc507d6b27e0d217f0505320cbc9609",
+   "bytes": 190357,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "9125b327563c14f43b3b40c1231a42b681114785a2e910cac6a9afc7773daf30",
+   "for_game": "Fireworks",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_monster_snack_bowl": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Monster Munch)",
+   "sha256": "1cde31f3d2ad099c0389c3d5a5450eb4b61976f19c0f273b6046e2beb6f1e7eb",
+   "bytes": 224485,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "4791143aa450a7e0f99883dc0124222b9fd45dab6354fb27b362daaf8e8c658f",
+   "for_game": "Monster Munch",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_pastel_sandwich": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Monster Munch)",
+   "sha256": "ab1771de97c8e066f1251421c12b16ac6592270b1363ac65c3df0730378deb55",
+   "bytes": 223197,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "6783fea687f1b83399ad47dd3ccc968db11e79199429b52ae6174f1b2d3626da",
+   "for_game": "Monster Munch",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_pastel_jelly": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Wobbly Jelly)",
+   "sha256": "e4c21c96ddd4b0dd88dfd654431c8e0648afbb426f390f0d384e35723220608f",
+   "bytes": 205127,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "6904776b6a43bb60ce5fd938731987a25416d6310e24cd4a015bd9e55e28b8fa",
+   "for_game": "Wobbly Jelly",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "jelly_plush_dessert_plate": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Wobbly Jelly)",
+   "sha256": "d842e9cca30d406ec7fb095f5bcbac5f462fd96bcb92a12a492a806a5f4e33c8",
+   "bytes": 196031,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "1b82647e5c9226b8f512b2b5ae747c44b60a06807db896f98e58035f68fbb7a1",
+   "for_game": "Wobbly Jelly",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "peekaboo_plush_hiding_curtain": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Peekaboo)",
+   "sha256": "75c5d9ac7a4a2f3e380e979b376ac8af549e9a56113e7a4f7292ac67a9c36e82",
+   "bytes": 203513,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "20ed3fe79595099364f6c7dd900b6074a2326406e5b184b9abd19a394b222d80",
+   "for_game": "Peekaboo",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_peekaboo_blanket": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Peekaboo)",
+   "sha256": "942388f89c98d4867047f1d8d70941143a9f121df17d5fe74d1de327f2066786",
+   "bytes": 216357,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "e07fe9ae2513a8f0e7baf9b00668c19466f60cdb47f2017b319019eca3792018",
+   "for_game": "Peekaboo",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_chain_bubble": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Chain Pop)",
+   "sha256": "5a1634128cd31fe6c04b6da4e9ee682b779a0786ba9ff29482015bbdc77e53cf",
+   "bytes": 208275,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "3bdbb7cc7894435d3c2d8c304e461ec56886c70e4edfdae4c406def153daeb1b",
+   "for_game": "Chain Pop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_ripple_ring": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Chain Pop)",
+   "sha256": "4848ab6fb6554bb11fef870c356f6e6b6297d731b52c17e2a3ff19c1b6166209",
+   "bytes": 199645,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "801fbe889fc42f4e7ce4856d24fbd7aa07b3d572fa5c338e377c939189620b62",
+   "for_game": "Chain Pop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_pastel_space_comet": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Space Zoom)",
+   "sha256": "04d1a5daa5b3990fc6296cbc48efaf23ecea544b910b3d7aebb942248b1a2a2c",
+   "bytes": 183908,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "b068a53226c8bfcff463a6b94a86f47b514ac72de359c31dc5a34cdef867930e",
+   "for_game": "Space Zoom",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "spaceZoom_pearlescent_ringed_planet": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Space Zoom)",
+   "sha256": "f6d8e2342ad08b909e70e176e5e74b0263180eb41582b94c4069431254000fe9",
+   "bytes": 175085,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "0419ac1a217efd823de12c41873883ef0871a43dce770cdf568fdb30fd5ec2c8",
+   "for_game": "Space Zoom",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "spinningWheel_plush_flower_pointer": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Spin the Wheel)",
+   "sha256": "243abdf4fb56b65d7d6b9e53283a3c406129b3a3599339d9d99af6d5fe96d0ee",
+   "bytes": 163731,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "a56dc1f651048bc73da37ad34f70a336f8ea82a2c0d2b8c2f3e4ab936789e7f4",
+   "for_game": "Spin the Wheel",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "spinningWheel_stitched_wheel_centre": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Spin the Wheel)",
+   "sha256": "497ebd3b5d9bf7ee737e15ff8afd97b8812094e7ea7d1f7103d555484a9f2fa0",
+   "bytes": 211153,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "bf7ee4a762c786d944ae69ed186a532f784654aaf0b73eeee2a2fcd2c0d30220",
+   "for_game": "Spin the Wheel",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_kaleidoscope_gem": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Kaleidoscope)",
+   "sha256": "46de37f1468729ee9541624f23ff307f9d9407cd941e2c2b0748c3db0e8d6c89",
+   "bytes": 198113,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "19ecab27d36c29fefc42c81040153703ff6d5a08d36ca89b8fe337cd3c054397",
+   "for_game": "Kaleidoscope",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_symmetry_flower": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Kaleidoscope)",
+   "sha256": "bcf8c08bc9d42ec19491299d608c5fec403f628039f07b7425cb03748323b916",
+   "bytes": 227435,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "bff5397321bfb9f7f3f57926ba5a9170b19ab26491f75f8d2e93fb7cb4f86558",
+   "for_game": "Kaleidoscope",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }
