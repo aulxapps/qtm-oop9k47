@@ -2,7 +2,6 @@
  "_doc": "Phase 2 of the ChatGPT per-game review (art/review/chatgpt_game_review/phase2_flagships.txt): the 15 flagship games get a stronger feel and one clear wow beat, code-only with existing approved art and sounds. Owner 10 Dec 2026 16:29: keep building, test once at the end. Each finished flagship records its commit and tests; scripts/check_flagship_polish.py enforces it, scripts/game_tracker.py shows it. Games with unmerged art-candidate branches (Dinosaur Nursery, Car Wash) come last so nothing overlaps.",
  "pending": [
   "alphabetVillage",
-  "themePark",
   "trainJourney",
   "livingStorybooks",
   "ultimatePoopMachine",
@@ -80,6 +79,15 @@
     "FlagshipPolishTests.testAFinishedMakeIsShownOffInsideTheFinishPause",
     "check_flagship_polish.py",
     "check_surpriseEggKingdom.py"
+   ]
+  },
+  "themePark": {
+   "commit": "e2b9023",
+   "what": "riders settle in with a 4% squash; the ride ends in a sparkle of stars (kit showcase)",
+   "tests": [
+    "FlagshipPolishTests.testAFinishedMakeIsShownOffInsideTheFinishPause",
+    "check_flagship_polish.py",
+    "check_themepark.py"
    ]
   }
  }
