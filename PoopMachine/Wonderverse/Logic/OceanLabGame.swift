@@ -48,3 +48,10 @@ enum OceanLabGame {
         .init("anchor", ["sink", "float"], 0),
     ]
 }
+
+extension OceanLabGame {
+    /// Where a thing ends up in the phase 1 water tank: floaters on the surface, sinkers on the bottom.
+    static func floats(_ round: QuizRound) -> Bool { round.choices[round.answer] == "float" }
+    /// The tank's surface, as a share of the tank's height from the bottom.
+    static let surface: CGFloat = 0.62
+}

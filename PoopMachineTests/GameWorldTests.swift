@@ -71,3 +71,22 @@ extension GameWorldTests {
         XCTAssertEqual(Set(UniverseGame.rounds.map { $0.choices[$0.answer] }).subtracting(UniverseGame.arts.keys), [], "every find has its own art")
     }
 }
+
+extension GameWorldTests {
+    func testEveryAnimalGoesHomeInItsOwnWay() {
+        for r in WildlifeGame.rounds {
+            XCTAssertNotNil(WildlifeGame.move[r.prompt], "\(r.prompt) has no way of going home")
+            XCTAssertNotNil(WildlifeGame.arts[r.choices[r.answer]], "\(r.prompt)'s home has no art")
+        }
+        XCTAssertEqual(WildlifeGame.move["kangaroo"], .hop)
+        XCTAssertEqual(WildlifeGame.move["wombat"], .dig)
+        XCTAssertEqual(WildlifeGame.move["kookaburra"], .fly)
+    }
+
+    func testTheTankShowsFloatingAndSinking() {
+        let both = Set(OceanLabGame.rounds.map(OceanLabGame.floats))
+        XCTAssertEqual(both, [true, false], "a trip shows things floating and sinking")
+        for r in OceanLabGame.rounds { XCTAssertEqual(OceanLabGame.floats(r), r.choices[r.answer] == "float", r.prompt) }
+        XCTAssertTrue(OceanLabGame.surface > 0.3 && OceanLabGame.surface < 0.9)
+    }
+}

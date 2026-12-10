@@ -53,3 +53,10 @@ enum WildlifeGame {
         .init("cockatoo", ["burrow", "hollow", "creek"], 1),
     ]
 }
+
+extension WildlifeGame {
+    /// How each animal goes home in the phase 1 world: hoppers bounce, birds fly, climbers go up, diggers go down into it.
+    enum Move: String { case hop, fly, climb, dig, waddle }
+    static let move: [String: Move] = ["kangaroo": .hop, "frog": .hop, "kookaburra": .fly, "cockatoo": .fly, "koala": .climb, "possum": .climb,
+                                       "wombat": .dig, "echidna": .dig, "platypus": .dig, "emu": .waddle]
+}
