@@ -270,6 +270,116 @@
    "events": "Dino Stomp (landing)",
    "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
    "ingested": "2026-12-11"
+  },
+  "oopsy_fx_moo.wav": {
+   "source_file": "oopsy_fx_moo.wav",
+   "source_sha256": "370f6e63b097259c6398d00f770f24977e5880c249e1730de81bd2e1392bebe1",
+   "sha256": "370f6e63b097259c6398d00f770f24977e5880c249e1730de81bd2e1392bebe1",
+   "seconds": 1.2,
+   "prompt": "A friendly cartoon cow mooing once, warm and gentle, soft, no background noise",
+   "events": "cows only (Animal Safari, Silly Sounds, farm animals)",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_animals_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_oink.wav": {
+   "source_file": "oopsy_fx_oink.wav",
+   "source_sha256": "b00e2b9078df69fb8f7bf1131b717606ab2808cf6834d64ce6e0a5b0494f01a5",
+   "sha256": "b00e2b9078df69fb8f7bf1131b717606ab2808cf6834d64ce6e0a5b0494f01a5",
+   "seconds": 0.8,
+   "prompt": "A cheerful cartoon pig oinking twice, playful and soft, no background noise",
+   "events": "pigs only",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_animals_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_baa.wav": {
+   "source_file": "oopsy_fx_baa.wav",
+   "source_sha256": "3f7897674ce7d0b41929d313e89ef93ef03b7a16a9aa51934d7838506a3fec2f",
+   "sha256": "3f7897674ce7d0b41929d313e89ef93ef03b7a16a9aa51934d7838506a3fec2f",
+   "seconds": 1.0,
+   "prompt": "A gentle lamb bleating baa once, soft and sweet, no background noise",
+   "events": "sheep only",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_animals_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_ribbit.wav": {
+   "source_file": "oopsy_fx_ribbit.wav",
+   "source_sha256": "d456c64c4fd45d0f236aff8e274cff7dfb1d5386d27d0fe98771214ce7dc550d",
+   "sha256": "d456c64c4fd45d0f236aff8e274cff7dfb1d5386d27d0fe98771214ce7dc550d",
+   "seconds": 0.8,
+   "prompt": "A cheerful little frog croaking ribbit twice, soft, no background noise",
+   "events": "frogs only",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_animals_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_cluck.wav": {
+   "source_file": "oopsy_fx_cluck.wav",
+   "source_sha256": "358ef8b7ed711a7548baf0ca62b597eb3832218eb1efa7b20b9d741c6f23dfe9",
+   "sha256": "358ef8b7ed711a7548baf0ca62b597eb3832218eb1efa7b20b9d741c6f23dfe9",
+   "seconds": 1.0,
+   "prompt": "A happy hen clucking softly three times, no background noise",
+   "events": "chickens only",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_animals_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_neigh.wav": {
+   "source_file": "oopsy_fx_neigh.wav",
+   "source_sha256": "d186841b7ea05cdfdfb0478048ea32f964499d2012d455884029a6dd20d259fd",
+   "sha256": "d186841b7ea05cdfdfb0478048ea32f964499d2012d455884029a6dd20d259fd",
+   "seconds": 1.2,
+   "prompt": "A friendly pony neighing briefly, gentle and soft, not loud, no background noise",
+   "events": "horses only",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_animals_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_egg_tap.wav": {
+   "source_file": "oopsy_fx_egg_tap.wav",
+   "source_sha256": "de6243f11f99aef5c2cbc6eaa05366d133ac3b77ca779ae8e3eb8afc84f74793",
+   "sha256": "de6243f11f99aef5c2cbc6eaa05366d133ac3b77ca779ae8e3eb8afc84f74793",
+   "seconds": 0.3,
+   "prompt": "A tiny eggshell tap-crack, very soft and short, single crack",
+   "events": "each egg tap before hatching",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_actions_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_treasure_chest.wav": {
+   "source_file": "oopsy_fx_treasure_chest.wav",
+   "source_sha256": "07b58f95e99241f0ff96e852c58c4110ef69a963ae5e030fb9cb99dbdc7d8335",
+   "sha256": "07b58f95e99241f0ff96e852c58c4110ef69a963ae5e030fb9cb99dbdc7d8335",
+   "seconds": 1.2,
+   "prompt": "A wooden treasure chest creaking open with a little magical twinkle, gentle",
+   "events": "Pirate Discovery Island",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_actions_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_heartbeat.wav": {
+   "source_file": "oopsy_fx_heartbeat.wav",
+   "source_sha256": "a6c3388367672d0e57dd5ec2ad208c90d73a8c51c07ca4b9a5c33aedaebf4363",
+   "sha256": "a6c3388367672d0e57dd5ec2ad208c90d73a8c51c07ca4b9a5c33aedaebf4363",
+   "seconds": 1.0,
+   "prompt": "A soft steady heartbeat through a toy stethoscope, two gentle beats, calm",
+   "events": "Little Animal Doctor",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_actions_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_munch.wav": {
+   "source_file": "oopsy_fx_munch.wav",
+   "source_sha256": "debaeda5bfc0ae08f2683743eb646fb3dfe6b44fa903caaf7e2f31524012d449",
+   "sha256": "debaeda5bfc0ae08f2683743eb646fb3dfe6b44fa903caaf7e2f31524012d449",
+   "seconds": 0.8,
+   "prompt": "A baby dinosaur happily munching leaves, 1 s, cute",
+   "events": "Dinosaur Nursery: a baby eats",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_actions_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_polish_squeak.wav": {
+   "source_file": "oopsy_fx_polish_squeak.wav",
+   "source_sha256": "28ccd997cb102672f2425ae055c1afc5976f6848b2fc4d47035d3144c68fc786",
+   "sha256": "28ccd997cb102672f2425ae055c1afc5976f6848b2fc4d47035d3144c68fc786",
+   "seconds": 0.6,
+   "prompt": "Shiny polish squeak-squeak on a toy car, cute, short",
+   "events": "Car Wash: polishing",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_fx_actions_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
   }
  }
 }

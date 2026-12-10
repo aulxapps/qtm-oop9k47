@@ -1,0 +1,1178 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-7/teacher",
+ "installed": 130,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_route_shadowTheatre_invite.mp3",
+   "key": "route.shadowTheatre.invite",
+   "text": "Whose shadow is that?",
+   "duration": 1.57,
+   "mean_db": -30.9,
+   "peak_db": -13.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_cone.mp3",
+   "key": "teach.shape.cone",
+   "text": "Cone",
+   "duration": 0.99,
+   "mean_db": -29.7,
+   "peak_db": -12.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_crescent.mp3",
+   "key": "teach.shape.crescent",
+   "text": "Crescent",
+   "duration": 1.07,
+   "mean_db": -31.1,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_cube.mp3",
+   "key": "teach.shape.cube",
+   "text": "Cube",
+   "duration": 0.91,
+   "mean_db": -30.1,
+   "peak_db": -16.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_cylinder.mp3",
+   "key": "teach.shape.cylinder",
+   "text": "Cylinder",
+   "duration": 1.07,
+   "mean_db": -28.4,
+   "peak_db": -12.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_hexagon.mp3",
+   "key": "teach.shape.hexagon",
+   "text": "Hexagon",
+   "duration": 0.99,
+   "mean_db": -30.6,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_pentagon.mp3",
+   "key": "teach.shape.pentagon",
+   "text": "Pentagon",
+   "duration": 1.15,
+   "mean_db": -28.1,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_pyramid.mp3",
+   "key": "teach.shape.pyramid",
+   "text": "Pyramid",
+   "duration": 0.91,
+   "mean_db": -28.8,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_shape_sphere.mp3",
+   "key": "teach.shape.sphere",
+   "text": "Sphere",
+   "duration": 1.07,
+   "mean_db": -29.3,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_apricot.mp3",
+   "key": "teach.word.apricot",
+   "text": "Apricot",
+   "duration": 1.07,
+   "mean_db": -30.2,
+   "peak_db": -8.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_arm.mp3",
+   "key": "teach.word.arm",
+   "text": "Arm",
+   "duration": 0.91,
+   "mean_db": -27.2,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_avocado.mp3",
+   "key": "teach.word.avocado",
+   "text": "Avocado",
+   "duration": 1.07,
+   "mean_db": -28.2,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_backpack.mp3",
+   "key": "teach.word.backpack",
+   "text": "Backpack",
+   "duration": 1.07,
+   "mean_db": -29.9,
+   "peak_db": -8.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_balloon.mp3",
+   "key": "teach.word.balloon",
+   "text": "Balloon",
+   "duration": 1.07,
+   "mean_db": -25.7,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bath.mp3",
+   "key": "teach.word.bath",
+   "text": "Bath",
+   "duration": 0.84,
+   "mean_db": -29.9,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bear.mp3",
+   "key": "teach.word.bear",
+   "text": "Bear",
+   "duration": 0.99,
+   "mean_db": -29.7,
+   "peak_db": -13.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bed.mp3",
+   "key": "teach.word.bed",
+   "text": "Bed",
+   "duration": 0.91,
+   "mean_db": -30.5,
+   "peak_db": -13.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bee.mp3",
+   "key": "teach.word.bee",
+   "text": "Bee",
+   "duration": 0.91,
+   "mean_db": -26.9,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bell.mp3",
+   "key": "teach.word.bell",
+   "text": "Bell",
+   "duration": 0.91,
+   "mean_db": -29.4,
+   "peak_db": -12.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bike.mp3",
+   "key": "teach.word.bike",
+   "text": "Bike",
+   "duration": 0.99,
+   "mean_db": -30.2,
+   "peak_db": -10.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_blanket.mp3",
+   "key": "teach.word.blanket",
+   "text": "Blanket",
+   "duration": 1.07,
+   "mean_db": -27.2,
+   "peak_db": -12.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_boat.mp3",
+   "key": "teach.word.boat",
+   "text": "Boat",
+   "duration": 0.99,
+   "mean_db": -30.9,
+   "peak_db": -14.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bottle.mp3",
+   "key": "teach.word.bottle",
+   "text": "Bottle",
+   "duration": 0.99,
+   "mean_db": -30.9,
+   "peak_db": -14.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_brick.mp3",
+   "key": "teach.word.brick",
+   "text": "Brick",
+   "duration": 0.76,
+   "mean_db": -31.2,
+   "peak_db": -14.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_bucket.mp3",
+   "key": "teach.word.bucket",
+   "text": "Bucket",
+   "duration": 0.99,
+   "mean_db": -29.3,
+   "peak_db": -8.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_butter.mp3",
+   "key": "teach.word.butter",
+   "text": "Butter",
+   "duration": 0.84,
+   "mean_db": -29.6,
+   "peak_db": -11.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_butterfly.mp3",
+   "key": "teach.word.butterfly",
+   "text": "Butterfly",
+   "duration": 1.07,
+   "mean_db": -29.9,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cake.mp3",
+   "key": "teach.word.cake",
+   "text": "Cake",
+   "duration": 0.84,
+   "mean_db": -33.0,
+   "peak_db": -13.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_camel.mp3",
+   "key": "teach.word.camel",
+   "text": "Camel",
+   "duration": 0.91,
+   "mean_db": -28.1,
+   "peak_db": -11.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_candle.mp3",
+   "key": "teach.word.candle",
+   "text": "Candle",
+   "duration": 1.07,
+   "mean_db": -26.5,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_caterpillar.mp3",
+   "key": "teach.word.caterpillar",
+   "text": "Caterpillar",
+   "duration": 1.15,
+   "mean_db": -29.5,
+   "peak_db": -8.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cheese.mp3",
+   "key": "teach.word.cheese",
+   "text": "Cheese",
+   "duration": 1.07,
+   "mean_db": -31.0,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_chick.mp3",
+   "key": "teach.word.chick",
+   "text": "Chick",
+   "duration": 0.91,
+   "mean_db": -31.9,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cloud.mp3",
+   "key": "teach.word.cloud",
+   "text": "Cloud",
+   "duration": 0.99,
+   "mean_db": -29.8,
+   "peak_db": -13.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cockatoo.mp3",
+   "key": "teach.word.cockatoo",
+   "text": "Cockatoo",
+   "duration": 1.15,
+   "mean_db": -30.1,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_coconut.mp3",
+   "key": "teach.word.coconut",
+   "text": "Coconut",
+   "duration": 1.07,
+   "mean_db": -31.9,
+   "peak_db": -16.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_corn.mp3",
+   "key": "teach.word.corn",
+   "text": "Corn",
+   "duration": 0.84,
+   "mean_db": -27.0,
+   "peak_db": -10.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_crab.mp3",
+   "key": "teach.word.crab",
+   "text": "Crab",
+   "duration": 0.91,
+   "mean_db": -28.4,
+   "peak_db": -10.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_crown.mp3",
+   "key": "teach.word.crown",
+   "text": "Crown",
+   "duration": 0.99,
+   "mean_db": -28.4,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_cup.mp3",
+   "key": "teach.word.cup",
+   "text": "Cup",
+   "duration": 0.84,
+   "mean_db": -31.3,
+   "peak_db": -11.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_dolphin.mp3",
+   "key": "teach.word.dolphin",
+   "text": "Dolphin",
+   "duration": 0.99,
+   "mean_db": -28.3,
+   "peak_db": -12.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_door.mp3",
+   "key": "teach.word.door",
+   "text": "Door",
+   "duration": 0.99,
+   "mean_db": -29.2,
+   "peak_db": -13.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_dress.mp3",
+   "key": "teach.word.dress",
+   "text": "Dress",
+   "duration": 0.99,
+   "mean_db": -30.7,
+   "peak_db": -12.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_drum.mp3",
+   "key": "teach.word.drum",
+   "text": "Drum",
+   "duration": 0.99,
+   "mean_db": -27.6,
+   "peak_db": -13.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_eagle.mp3",
+   "key": "teach.word.eagle",
+   "text": "Eagle",
+   "duration": 0.84,
+   "mean_db": -27.8,
+   "peak_db": -14.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_ears.mp3",
+   "key": "teach.word.ears",
+   "text": "Ears",
+   "duration": 0.99,
+   "mean_db": -28.6,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_echidna.mp3",
+   "key": "teach.word.echidna",
+   "text": "Echidna",
+   "duration": 1.07,
+   "mean_db": -28.9,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_emu.mp3",
+   "key": "teach.word.emu",
+   "text": "Emu",
+   "duration": 0.84,
+   "mean_db": -22.3,
+   "peak_db": -10.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_farm.mp3",
+   "key": "teach.word.farm",
+   "text": "Farm",
+   "duration": 1.07,
+   "mean_db": -28.5,
+   "peak_db": -11.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_flute.mp3",
+   "key": "teach.word.flute",
+   "text": "Flute",
+   "duration": 0.99,
+   "mean_db": -31.5,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_fox.mp3",
+   "key": "teach.word.fox",
+   "text": "Fox",
+   "duration": 0.91,
+   "mean_db": -31.0,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_frog.mp3",
+   "key": "teach.word.frog",
+   "text": "Frog",
+   "duration": 0.99,
+   "mean_db": -29.5,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_gate.mp3",
+   "key": "teach.word.gate",
+   "text": "Gate",
+   "duration": 0.91,
+   "mean_db": -31.8,
+   "peak_db": -12.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_goat.mp3",
+   "key": "teach.word.goat",
+   "text": "Goat",
+   "duration": 0.91,
+   "mean_db": -30.5,
+   "peak_db": -13.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_guitar.mp3",
+   "key": "teach.word.guitar",
+   "text": "Guitar",
+   "duration": 1.07,
+   "mean_db": -28.7,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_hammer.mp3",
+   "key": "teach.word.hammer",
+   "text": "Hammer",
+   "duration": 0.84,
+   "mean_db": -27.6,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_hand.mp3",
+   "key": "teach.word.hand",
+   "text": "Hand",
+   "duration": 0.99,
+   "mean_db": -30.0,
+   "peak_db": -12.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_hat.mp3",
+   "key": "teach.word.hat",
+   "text": "Hat",
+   "duration": 0.91,
+   "mean_db": -31.3,
+   "peak_db": -9.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_helicopter.mp3",
+   "key": "teach.word.helicopter",
+   "text": "Helicopter",
+   "duration": 1.07,
+   "mean_db": -29.9,
+   "peak_db": -11.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_hippo.mp3",
+   "key": "teach.word.hippo",
+   "text": "Hippo",
+   "duration": 0.91,
+   "mean_db": -31.4,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_honey.mp3",
+   "key": "teach.word.honey",
+   "text": "Honey",
+   "duration": 0.76,
+   "mean_db": -26.1,
+   "peak_db": -12.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_house.mp3",
+   "key": "teach.word.house",
+   "text": "House",
+   "duration": 0.99,
+   "mean_db": -29.6,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_ice_cream.mp3",
+   "key": "teach.word.ice_cream",
+   "text": "Ice cream",
+   "duration": 0.99,
+   "mean_db": -27.8,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_jellyfish.mp3",
+   "key": "teach.word.jellyfish",
+   "text": "Jellyfish",
+   "duration": 1.15,
+   "mean_db": -28.6,
+   "peak_db": -10.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_juice.mp3",
+   "key": "teach.word.juice",
+   "text": "Juice",
+   "duration": 0.91,
+   "mean_db": -30.1,
+   "peak_db": -15.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_key.mp3",
+   "key": "teach.word.key",
+   "text": "Key",
+   "duration": 0.91,
+   "mean_db": -30.9,
+   "peak_db": -13.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_kite.mp3",
+   "key": "teach.word.kite",
+   "text": "Kite",
+   "duration": 0.91,
+   "mean_db": -30.4,
+   "peak_db": -11.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_kiwi_fruit.mp3",
+   "key": "teach.word.kiwi_fruit",
+   "text": "Kiwi fruit",
+   "duration": 1.23,
+   "mean_db": -29.4,
+   "peak_db": -14.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_kookaburra.mp3",
+   "key": "teach.word.kookaburra",
+   "text": "Kookaburra",
+   "duration": 0.99,
+   "mean_db": -29.1,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_lamp.mp3",
+   "key": "teach.word.lamp",
+   "text": "Lamp",
+   "duration": 0.91,
+   "mean_db": -28.5,
+   "peak_db": -10.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_lantern.mp3",
+   "key": "teach.word.lantern",
+   "text": "Lantern",
+   "duration": 0.99,
+   "mean_db": -25.6,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_leaf.mp3",
+   "key": "teach.word.leaf",
+   "text": "Leaf",
+   "duration": 0.91,
+   "mean_db": -28.9,
+   "peak_db": -14.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_leg.mp3",
+   "key": "teach.word.leg",
+   "text": "Leg",
+   "duration": 0.99,
+   "mean_db": -28.4,
+   "peak_db": -12.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_lime.mp3",
+   "key": "teach.word.lime",
+   "text": "Lime",
+   "duration": 0.84,
+   "mean_db": -26.3,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_log.mp3",
+   "key": "teach.word.log",
+   "text": "Log",
+   "duration": 0.76,
+   "mean_db": -28.0,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_mirror.mp3",
+   "key": "teach.word.mirror",
+   "text": "Mirror",
+   "duration": 0.84,
+   "mean_db": -24.9,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_moon.mp3",
+   "key": "teach.word.moon",
+   "text": "Moon",
+   "duration": 0.99,
+   "mean_db": -23.8,
+   "peak_db": -9.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_mouse.mp3",
+   "key": "teach.word.mouse",
+   "text": "Mouse",
+   "duration": 1.07,
+   "mean_db": -28.7,
+   "peak_db": -12.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_nest.mp3",
+   "key": "teach.word.nest",
+   "text": "Nest",
+   "duration": 0.91,
+   "mean_db": -27.5,
+   "peak_db": -13.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_octopus.mp3",
+   "key": "teach.word.octopus",
+   "text": "Octopus",
+   "duration": 1.07,
+   "mean_db": -29.9,
+   "peak_db": -9.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_paint.mp3",
+   "key": "teach.word.paint",
+   "text": "Paint",
+   "duration": 0.91,
+   "mean_db": -31.5,
+   "peak_db": -12.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_parrot.mp3",
+   "key": "teach.word.parrot",
+   "text": "Parrot",
+   "duration": 0.99,
+   "mean_db": -29.4,
+   "peak_db": -9.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_passionfruit.mp3",
+   "key": "teach.word.passionfruit",
+   "text": "Passionfruit",
+   "duration": 1.31,
+   "mean_db": -29.1,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_piano.mp3",
+   "key": "teach.word.piano",
+   "text": "Piano",
+   "duration": 0.99,
+   "mean_db": -26.5,
+   "peak_db": -12.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_plate.mp3",
+   "key": "teach.word.plate",
+   "text": "Plate",
+   "duration": 0.91,
+   "mean_db": -30.8,
+   "peak_db": -9.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_platypus.mp3",
+   "key": "teach.word.platypus",
+   "text": "Platypus",
+   "duration": 1.07,
+   "mean_db": -29.7,
+   "peak_db": -11.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_plum.mp3",
+   "key": "teach.word.plum",
+   "text": "Plum",
+   "duration": 0.91,
+   "mean_db": -29.3,
+   "peak_db": -12.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_possum.mp3",
+   "key": "teach.word.possum",
+   "text": "Possum",
+   "duration": 0.99,
+   "mean_db": -31.3,
+   "peak_db": -14.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_pot.mp3",
+   "key": "teach.word.pot",
+   "text": "Pot",
+   "duration": 0.91,
+   "mean_db": -31.1,
+   "peak_db": -10.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_puddle.mp3",
+   "key": "teach.word.puddle",
+   "text": "Puddle",
+   "duration": 0.91,
+   "mean_db": -29.4,
+   "peak_db": -11.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_puppy.mp3",
+   "key": "teach.word.puppy",
+   "text": "Puppy",
+   "duration": 0.76,
+   "mean_db": -31.5,
+   "peak_db": -15.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_rainbow.mp3",
+   "key": "teach.word.rainbow",
+   "text": "Rainbow",
+   "duration": 1.07,
+   "mean_db": -24.0,
+   "peak_db": -10.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_river.mp3",
+   "key": "teach.word.river",
+   "text": "River",
+   "duration": 0.91,
+   "mean_db": -28.3,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_rock.mp3",
+   "key": "teach.word.rock",
+   "text": "Rock",
+   "duration": 0.84,
+   "mean_db": -31.5,
+   "peak_db": -13.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_rocket.mp3",
+   "key": "teach.word.rocket",
+   "text": "Rocket",
+   "duration": 0.99,
+   "mean_db": -30.6,
+   "peak_db": -11.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_rockmelon.mp3",
+   "key": "teach.word.rockmelon",
+   "text": "Rockmelon",
+   "duration": 1.15,
+   "mean_db": -29.2,
+   "peak_db": -13.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sand.mp3",
+   "key": "teach.word.sand",
+   "text": "Sand",
+   "duration": 1.07,
+   "mean_db": -29.4,
+   "peak_db": -12.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_scarf.mp3",
+   "key": "teach.word.scarf",
+   "text": "Scarf",
+   "duration": 0.99,
+   "mean_db": -30.7,
+   "peak_db": -14.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_scooter.mp3",
+   "key": "teach.word.scooter",
+   "text": "Scooter",
+   "duration": 0.84,
+   "mean_db": -28.2,
+   "peak_db": -13.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_seed.mp3",
+   "key": "teach.word.seed",
+   "text": "Seed",
+   "duration": 0.99,
+   "mean_db": -29.7,
+   "peak_db": -15.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_shadow.mp3",
+   "key": "teach.word.shadow",
+   "text": "Shadow",
+   "duration": 0.99,
+   "mean_db": -29.3,
+   "peak_db": -12.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_shell.mp3",
+   "key": "teach.word.shell",
+   "text": "Shell",
+   "duration": 0.91,
+   "mean_db": -30.4,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sink.mp3",
+   "key": "teach.word.sink",
+   "text": "Sink",
+   "duration": 0.99,
+   "mean_db": -31.6,
+   "peak_db": -11.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_snail.mp3",
+   "key": "teach.word.snail",
+   "text": "Snail",
+   "duration": 1.07,
+   "mean_db": -27.7,
+   "peak_db": -14.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_snake.mp3",
+   "key": "teach.word.snake",
+   "text": "Snake",
+   "duration": 0.99,
+   "mean_db": -28.3,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_snow.mp3",
+   "key": "teach.word.snow",
+   "text": "Snow",
+   "duration": 0.99,
+   "mean_db": -28.0,
+   "peak_db": -13.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_snowman.mp3",
+   "key": "teach.word.snowman",
+   "text": "Snowman",
+   "duration": 1.23,
+   "mean_db": -24.9,
+   "peak_db": -11.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_soap.mp3",
+   "key": "teach.word.soap",
+   "text": "Soap",
+   "duration": 0.91,
+   "mean_db": -31.3,
+   "peak_db": -12.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_spade.mp3",
+   "key": "teach.word.spade",
+   "text": "Spade",
+   "duration": 1.07,
+   "mean_db": -30.7,
+   "peak_db": -13.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sponge.mp3",
+   "key": "teach.word.sponge",
+   "text": "Sponge",
+   "duration": 1.15,
+   "mean_db": -29.7,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_spoon.mp3",
+   "key": "teach.word.spoon",
+   "text": "Spoon",
+   "duration": 1.15,
+   "mean_db": -28.1,
+   "peak_db": -11.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sprinkles.mp3",
+   "key": "teach.word.sprinkles",
+   "text": "Sprinkles",
+   "duration": 1.15,
+   "mean_db": -27.8,
+   "peak_db": -10.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sunset.mp3",
+   "key": "teach.word.sunset",
+   "text": "Sunset",
+   "duration": 1.15,
+   "mean_db": -27.1,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_table.mp3",
+   "key": "teach.word.table",
+   "text": "Table",
+   "duration": 0.84,
+   "mean_db": -28.5,
+   "peak_db": -12.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_tomato.mp3",
+   "key": "teach.word.tomato",
+   "text": "Tomato",
+   "duration": 0.99,
+   "mean_db": -25.5,
+   "peak_db": -12.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_toothbrush.mp3",
+   "key": "teach.word.toothbrush",
+   "text": "Toothbrush",
+   "duration": 1.15,
+   "mean_db": -32.6,
+   "peak_db": -15.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_towel.mp3",
+   "key": "teach.word.towel",
+   "text": "Towel",
+   "duration": 0.99,
+   "mean_db": -29.3,
+   "peak_db": -12.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_trumpet.mp3",
+   "key": "teach.word.trumpet",
+   "text": "Trumpet",
+   "duration": 1.07,
+   "mean_db": -27.9,
+   "peak_db": -12.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_umbrella.mp3",
+   "key": "teach.word.umbrella",
+   "text": "Umbrella",
+   "duration": 0.91,
+   "mean_db": -24.5,
+   "peak_db": -10.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_unicorn.mp3",
+   "key": "teach.word.unicorn",
+   "text": "Unicorn",
+   "duration": 1.07,
+   "mean_db": -25.3,
+   "peak_db": -11.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_van.mp3",
+   "key": "teach.word.van",
+   "text": "Van",
+   "duration": 0.99,
+   "mean_db": -29.7,
+   "peak_db": -11.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_violin.mp3",
+   "key": "teach.word.violin",
+   "text": "Violin",
+   "duration": 1.07,
+   "mean_db": -27.0,
+   "peak_db": -13.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_whale.mp3",
+   "key": "teach.word.whale",
+   "text": "Whale",
+   "duration": 0.91,
+   "mean_db": -28.2,
+   "peak_db": -13.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_wheel.mp3",
+   "key": "teach.word.wheel",
+   "text": "Wheel",
+   "duration": 0.99,
+   "mean_db": -27.6,
+   "peak_db": -12.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_wind.mp3",
+   "key": "teach.word.wind",
+   "text": "Wind",
+   "duration": 0.99,
+   "mean_db": -26.7,
+   "peak_db": -11.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_window.mp3",
+   "key": "teach.word.window",
+   "text": "Window",
+   "duration": 0.99,
+   "mean_db": -24.0,
+   "peak_db": -10.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_wombat.mp3",
+   "key": "teach.word.wombat",
+   "text": "Wombat",
+   "duration": 0.99,
+   "mean_db": -25.6,
+   "peak_db": -11.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_worm.mp3",
+   "key": "teach.word.worm",
+   "text": "Worm",
+   "duration": 0.99,
+   "mean_db": -27.9,
+   "peak_db": -13.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_yoyo.mp3",
+   "key": "teach.word.yoyo",
+   "text": "Yo-yo",
+   "duration": 0.99,
+   "mean_db": -26.2,
+   "peak_db": -11.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_zebra.mp3",
+   "key": "teach.word.zebra",
+   "text": "Zebra",
+   "duration": 0.91,
+   "mean_db": -27.3,
+   "peak_db": -11.3,
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,2903 @@
+{
+ "method": "Offline only. (1) pocketsphinx 5 bundled en-us model, closed-set JSGF grammar of every phrase in the role, with hand-written ARPAbet entries for kookaburra, passionfruit, rockmelon, woohoo, oopsy, wibble, boing, kaboom, peekaboo, sparkly; (2) voice identity: 40-band log-spectrum centroid vs 43 accepted Emily (batch 3) and 48 accepted Oopsy (batch 5) clips, 97.8% calibration accuracy, plus median pitch. Unconfirmed lines were regenerated up to twice.",
+ "results": {
+  "planned": 165,
+  "recorded": 162,
+  "content": {
+   "confirmed": 160,
+   "partial": 2
+  },
+  "held": 3,
+  "voice_borderline": [
+   "route.fingerPaint.reaction.0",
+   "route.kaleidoscope.reaction.2",
+   "route.piano.reaction.0"
+  ],
+  "voice_borderline_note": "spectrum nearer Emily by a small margin; pitch 308-381 Hz is Oopsy-like and all three were generated with the Oopsy voice selected"
+ },
+ "held": {
+  "teach.word.comb": "three takes; offline recogniser heard \"cone\" every time (near-miss); needs a human listen",
+  "teach.word.owl": "three takes; recogniser heard \"towel\" every time; needs a human listen",
+  "teach.word.sun": "three takes; recogniser heard \"sunset\" every time; needs a human listen"
+ },
+ "accepted": {
+  "feedback.correct.2": "confirmed",
+  "feedback.retry.0": "confirmed",
+  "route.balloon.reaction.0": "confirmed",
+  "route.balloon.reaction.1": "partial: \"kaboom\" recognised; the laugh \"ha ha\" is non-lexical and cannot be matched",
+  "route.balloon.reaction.2": "confirmed",
+  "route.bubblePop.reaction.0": "confirmed",
+  "route.bubblePop.reaction.1": "confirmed",
+  "route.bubblePop.reaction.2": "confirmed",
+  "route.fingerPaint.reaction.0": "confirmed",
+  "route.fingerPaint.reaction.1": "confirmed",
+  "route.fingerPaint.reaction.2": "confirmed",
+  "route.jelly.reaction.0": "confirmed",
+  "route.jelly.reaction.1": "confirmed",
+  "route.jelly.reaction.2": "partial: \"boing\" recognised; the laugh \"ha ha\" is non-lexical and cannot be matched",
+  "route.kaleidoscope.reaction.0": "confirmed",
+  "route.kaleidoscope.reaction.1": "confirmed",
+  "route.kaleidoscope.reaction.2": "confirmed",
+  "route.peekaboo.reaction.0": "confirmed",
+  "route.peekaboo.reaction.1": "confirmed",
+  "route.peekaboo.reaction.2": "confirmed",
+  "route.piano.reaction.0": "confirmed",
+  "route.piano.reaction.1": "confirmed",
+  "route.piano.reaction.2": "confirmed",
+  "route.shadowTheatre.invite": "confirmed",
+  "route.shapeCatcher.reaction.0": "confirmed",
+  "route.shapeCatcher.reaction.1": "confirmed",
+  "route.shapeCatcher.reaction.2": "confirmed",
+  "route.soundboard.reaction.0": "confirmed",
+  "route.soundboard.reaction.1": "confirmed",
+  "route.soundboard.reaction.2": "confirmed",
+  "route.spinningWheel.reaction.0": "confirmed",
+  "route.spinningWheel.reaction.1": "confirmed",
+  "route.spinningWheel.reaction.2": "confirmed",
+  "teach.shape.cone": "confirmed",
+  "teach.shape.crescent": "confirmed",
+  "teach.shape.cube": "confirmed",
+  "teach.shape.cylinder": "confirmed",
+  "teach.shape.hexagon": "confirmed",
+  "teach.shape.pentagon": "confirmed",
+  "teach.shape.pyramid": "confirmed",
+  "teach.shape.sphere": "confirmed",
+  "teach.word.apricot": "confirmed",
+  "teach.word.arm": "confirmed",
+  "teach.word.avocado": "confirmed",
+  "teach.word.backpack": "confirmed",
+  "teach.word.balloon": "confirmed",
+  "teach.word.bath": "confirmed",
+  "teach.word.bear": "confirmed",
+  "teach.word.bed": "confirmed",
+  "teach.word.bee": "confirmed",
+  "teach.word.bell": "confirmed",
+  "teach.word.bike": "confirmed",
+  "teach.word.blanket": "confirmed",
+  "teach.word.boat": "confirmed",
+  "teach.word.bottle": "confirmed",
+  "teach.word.brick": "confirmed",
+  "teach.word.bucket": "confirmed",
+  "teach.word.butter": "confirmed",
+  "teach.word.butterfly": "confirmed",
+  "teach.word.cake": "confirmed",
+  "teach.word.camel": "confirmed",
+  "teach.word.candle": "confirmed",
+  "teach.word.caterpillar": "confirmed",
+  "teach.word.cheese": "confirmed",
+  "teach.word.chick": "confirmed",
+  "teach.word.cloud": "confirmed",
+  "teach.word.cockatoo": "confirmed",
+  "teach.word.coconut": "confirmed",
+  "teach.word.corn": "confirmed",
+  "teach.word.crab": "confirmed",
+  "teach.word.crown": "confirmed",
+  "teach.word.cup": "confirmed",
+  "teach.word.dolphin": "confirmed",
+  "teach.word.door": "confirmed",
+  "teach.word.dress": "confirmed",
+  "teach.word.drum": "confirmed",
+  "teach.word.eagle": "confirmed",
+  "teach.word.ears": "confirmed",
+  "teach.word.echidna": "confirmed",
+  "teach.word.emu": "confirmed",
+  "teach.word.farm": "confirmed",
+  "teach.word.flute": "confirmed",
+  "teach.word.fox": "confirmed",
+  "teach.word.frog": "confirmed",
+  "teach.word.gate": "confirmed",
+  "teach.word.goat": "confirmed",
+  "teach.word.guitar": "confirmed",
+  "teach.word.hammer": "confirmed",
+  "teach.word.hand": "confirmed",
+  "teach.word.hat": "confirmed",
+  "teach.word.helicopter": "confirmed",
+  "teach.word.hippo": "confirmed",
+  "teach.word.honey": "confirmed",
+  "teach.word.house": "confirmed",
+  "teach.word.ice_cream": "confirmed",
+  "teach.word.jellyfish": "confirmed",
+  "teach.word.juice": "confirmed",
+  "teach.word.key": "confirmed",
+  "teach.word.kite": "confirmed",
+  "teach.word.kiwi_fruit": "confirmed",
+  "teach.word.kookaburra": "confirmed",
+  "teach.word.lamp": "confirmed",
+  "teach.word.lantern": "confirmed",
+  "teach.word.leaf": "confirmed",
+  "teach.word.leg": "confirmed",
+  "teach.word.lime": "confirmed",
+  "teach.word.log": "confirmed",
+  "teach.word.mirror": "confirmed",
+  "teach.word.moon": "confirmed",
+  "teach.word.mouse": "confirmed",
+  "teach.word.nest": "confirmed",
+  "teach.word.octopus": "confirmed",
+  "teach.word.paint": "confirmed",
+  "teach.word.parrot": "confirmed",
+  "teach.word.passionfruit": "confirmed",
+  "teach.word.piano": "confirmed",
+  "teach.word.plate": "confirmed",
+  "teach.word.platypus": "confirmed",
+  "teach.word.plum": "confirmed",
+  "teach.word.possum": "confirmed",
+  "teach.word.pot": "confirmed",
+  "teach.word.puddle": "confirmed",
+  "teach.word.puppy": "confirmed",
+  "teach.word.rainbow": "confirmed",
+  "teach.word.river": "confirmed",
+  "teach.word.rock": "confirmed",
+  "teach.word.rocket": "confirmed",
+  "teach.word.rockmelon": "confirmed",
+  "teach.word.sand": "confirmed",
+  "teach.word.scarf": "confirmed",
+  "teach.word.scooter": "confirmed",
+  "teach.word.seed": "confirmed",
+  "teach.word.shadow": "confirmed",
+  "teach.word.shell": "confirmed",
+  "teach.word.sink": "confirmed",
+  "teach.word.snail": "confirmed",
+  "teach.word.snake": "confirmed",
+  "teach.word.snow": "confirmed",
+  "teach.word.snowman": "confirmed",
+  "teach.word.soap": "confirmed",
+  "teach.word.spade": "confirmed",
+  "teach.word.sponge": "confirmed",
+  "teach.word.spoon": "confirmed",
+  "teach.word.sprinkles": "confirmed",
+  "teach.word.sunset": "confirmed",
+  "teach.word.table": "confirmed",
+  "teach.word.tomato": "confirmed",
+  "teach.word.toothbrush": "confirmed",
+  "teach.word.towel": "confirmed",
+  "teach.word.trumpet": "confirmed",
+  "teach.word.umbrella": "confirmed",
+  "teach.word.unicorn": "confirmed",
+  "teach.word.van": "confirmed",
+  "teach.word.violin": "confirmed",
+  "teach.word.whale": "confirmed",
+  "teach.word.wheel": "confirmed",
+  "teach.word.wind": "confirmed",
+  "teach.word.window": "confirmed",
+  "teach.word.wombat": "confirmed",
+  "teach.word.worm": "confirmed",
+  "teach.word.yoyo": "confirmed",
+  "teach.word.zebra": "confirmed"
+ },
+ "raw": {
+  "first_pass": {
+   "oopsy_vo_route_shadowTheatre_invite": {
+    "role": "teacher",
+    "want": "whose shadow is that",
+    "heard": "whose shadow is that",
+    "content": "confirmed",
+    "pitch_hz": 320,
+    "seconds": 1.57
+   },
+   "oopsy_vo_teach_shape_cone": {
+    "role": "teacher",
+    "want": "cone",
+    "heard": "cone",
+    "content": "confirmed",
+    "pitch_hz": 231,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_shape_crescent": {
+    "role": "teacher",
+    "want": "crescent",
+    "heard": "crescent",
+    "content": "confirmed",
+    "pitch_hz": 258,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_shape_cube": {
+    "role": "teacher",
+    "want": "cube",
+    "heard": "cube",
+    "content": "confirmed",
+    "pitch_hz": 225,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_shape_cylinder": {
+    "role": "teacher",
+    "want": "cylinder",
+    "heard": "cylinder",
+    "content": "confirmed",
+    "pitch_hz": 195,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_shape_hexagon": {
+    "role": "teacher",
+    "want": "hexagon",
+    "heard": "hexagon",
+    "content": "confirmed",
+    "pitch_hz": 211,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_shape_pentagon": {
+    "role": "teacher",
+    "want": "pentagon",
+    "heard": "pentagon",
+    "content": "confirmed",
+    "pitch_hz": 242,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_shape_pyramid": {
+    "role": "teacher",
+    "want": "pyramid",
+    "heard": "pyramid",
+    "content": "confirmed",
+    "pitch_hz": 208,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_shape_sphere": {
+    "role": "teacher",
+    "want": "sphere",
+    "heard": "sphere",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_apricot": {
+    "role": "teacher",
+    "want": "apricot",
+    "heard": "apricot",
+    "content": "confirmed",
+    "pitch_hz": 246,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_arm": {
+    "role": "teacher",
+    "want": "arm",
+    "heard": "arm",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_avocado": {
+    "role": "teacher",
+    "want": "avocado",
+    "heard": "avocado",
+    "content": "confirmed",
+    "pitch_hz": 242,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_backpack": {
+    "role": "teacher",
+    "want": "backpack",
+    "heard": "backpack",
+    "content": "confirmed",
+    "pitch_hz": 230,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_balloon": {
+    "role": "teacher",
+    "want": "balloon",
+    "heard": "balloon",
+    "content": "confirmed",
+    "pitch_hz": 235,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_bath": {
+    "role": "teacher",
+    "want": "bath",
+    "heard": "bath",
+    "content": "confirmed",
+    "pitch_hz": 216,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_bear": {
+    "role": "teacher",
+    "want": "bear",
+    "heard": "bear",
+    "content": "confirmed",
+    "pitch_hz": 206,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_bed": {
+    "role": "teacher",
+    "want": "bed",
+    "heard": "bed",
+    "content": "confirmed",
+    "pitch_hz": 213,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_bee": {
+    "role": "teacher",
+    "want": "bee",
+    "heard": "bee",
+    "content": "confirmed",
+    "pitch_hz": 216,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_bell": {
+    "role": "teacher",
+    "want": "bell",
+    "heard": "bell",
+    "content": "confirmed",
+    "pitch_hz": 211,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_bike": {
+    "role": "teacher",
+    "want": "bike",
+    "heard": "bike",
+    "content": "confirmed",
+    "pitch_hz": 230,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_blanket": {
+    "role": "teacher",
+    "want": "blanket",
+    "heard": "blanket",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_boat": {
+    "role": "teacher",
+    "want": "boat",
+    "heard": "boat",
+    "content": "confirmed",
+    "pitch_hz": 230,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_bottle": {
+    "role": "teacher",
+    "want": "bottle",
+    "heard": "bottle",
+    "content": "confirmed",
+    "pitch_hz": 234,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_brick": {
+    "role": "teacher",
+    "want": "brick",
+    "heard": "brick",
+    "content": "confirmed",
+    "pitch_hz": 250,
+    "seconds": 0.76
+   },
+   "oopsy_vo_teach_word_bucket": {
+    "role": "teacher",
+    "want": "bucket",
+    "heard": "bucket",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_butter": {
+    "role": "teacher",
+    "want": "butter",
+    "heard": "butter",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_butterfly": {
+    "role": "teacher",
+    "want": "butterfly",
+    "heard": "butterfly",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_cake": {
+    "role": "teacher",
+    "want": "cake",
+    "heard": "cake",
+    "content": "confirmed",
+    "pitch_hz": 267,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_camel": {
+    "role": "teacher",
+    "want": "camel",
+    "heard": "camel",
+    "content": "confirmed",
+    "pitch_hz": 225,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_candle": {
+    "role": "teacher",
+    "want": "candle",
+    "heard": "candle",
+    "content": "confirmed",
+    "pitch_hz": 230,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_caterpillar": {
+    "role": "teacher",
+    "want": "caterpillar",
+    "heard": "caterpillar",
+    "content": "confirmed",
+    "pitch_hz": 225,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_cheese": {
+    "role": "teacher",
+    "want": "cheese",
+    "heard": "cheese",
+    "content": "confirmed",
+    "pitch_hz": 254,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_chick": {
+    "role": "teacher",
+    "want": "chick",
+    "heard": "chick",
+    "content": "confirmed",
+    "pitch_hz": 262,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_cloud": {
+    "role": "teacher",
+    "want": "cloud",
+    "heard": "cloud",
+    "content": "confirmed",
+    "pitch_hz": 226,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_cockatoo": {
+    "role": "teacher",
+    "want": "cockatoo",
+    "heard": "cockatoo",
+    "content": "confirmed",
+    "pitch_hz": 254,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_coconut": {
+    "role": "teacher",
+    "want": "coconut",
+    "heard": "coconut",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_comb": {
+    "role": "teacher",
+    "want": "comb",
+    "heard": "cone",
+    "content": "unconfirmed",
+    "pitch_hz": 222,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_corn": {
+    "role": "teacher",
+    "want": "corn",
+    "heard": "corn",
+    "content": "confirmed",
+    "pitch_hz": 226,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_crab": {
+    "role": "teacher",
+    "want": "crab",
+    "heard": "crab",
+    "content": "confirmed",
+    "pitch_hz": 262,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_crown": {
+    "role": "teacher",
+    "want": "crown",
+    "heard": "crown",
+    "content": "confirmed",
+    "pitch_hz": 225,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_cup": {
+    "role": "teacher",
+    "want": "cup",
+    "heard": "cup",
+    "content": "confirmed",
+    "pitch_hz": 276,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_dolphin": {
+    "role": "teacher",
+    "want": "dolphin",
+    "heard": "dolphin",
+    "content": "confirmed",
+    "pitch_hz": 252,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_door": {
+    "role": "teacher",
+    "want": "door",
+    "heard": "puddle",
+    "content": "unconfirmed",
+    "pitch_hz": 205,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_dress": {
+    "role": "teacher",
+    "want": "dress",
+    "heard": "dress",
+    "content": "confirmed",
+    "pitch_hz": 241,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_drum": {
+    "role": "teacher",
+    "want": "drum",
+    "heard": "drum",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_eagle": {
+    "role": "teacher",
+    "want": "eagle",
+    "heard": "eagle",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_ears": {
+    "role": "teacher",
+    "want": "ears",
+    "heard": "ears",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_echidna": {
+    "role": "teacher",
+    "want": "echidna",
+    "heard": "echidna",
+    "content": "confirmed",
+    "pitch_hz": 226,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_emu": {
+    "role": "teacher",
+    "want": "emu",
+    "heard": "emu",
+    "content": "confirmed",
+    "pitch_hz": 238,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_farm": {
+    "role": "teacher",
+    "want": "farm",
+    "heard": "farm",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_flute": {
+    "role": "teacher",
+    "want": "flute",
+    "heard": "flute",
+    "content": "confirmed",
+    "pitch_hz": 302,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_fox": {
+    "role": "teacher",
+    "want": "fox",
+    "heard": "fox",
+    "content": "confirmed",
+    "pitch_hz": 254,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_frog": {
+    "role": "teacher",
+    "want": "frog",
+    "heard": "frog",
+    "content": "confirmed",
+    "pitch_hz": 276,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_gate": {
+    "role": "teacher",
+    "want": "gate",
+    "heard": "gate",
+    "content": "confirmed",
+    "pitch_hz": 219,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_goat": {
+    "role": "teacher",
+    "want": "goat",
+    "heard": "goat",
+    "content": "confirmed",
+    "pitch_hz": 216,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_guitar": {
+    "role": "teacher",
+    "want": "guitar",
+    "heard": "guitar",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_hammer": {
+    "role": "teacher",
+    "want": "hammer",
+    "heard": "hammer",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_hand": {
+    "role": "teacher",
+    "want": "hand",
+    "heard": "hand",
+    "content": "confirmed",
+    "pitch_hz": 234,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_hat": {
+    "role": "teacher",
+    "want": "hat",
+    "heard": "hat",
+    "content": "confirmed",
+    "pitch_hz": 552,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_helicopter": {
+    "role": "teacher",
+    "want": "helicopter",
+    "heard": "helicopter",
+    "content": "confirmed",
+    "pitch_hz": 253,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_hippo": {
+    "role": "teacher",
+    "want": "hippo",
+    "heard": "hippo",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_honey": {
+    "role": "teacher",
+    "want": "honey",
+    "heard": "honey",
+    "content": "confirmed",
+    "pitch_hz": 237,
+    "seconds": 0.76
+   },
+   "oopsy_vo_teach_word_house": {
+    "role": "teacher",
+    "want": "house",
+    "heard": "house",
+    "content": "confirmed",
+    "pitch_hz": 246,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_ice_cream": {
+    "role": "teacher",
+    "want": "ice cream",
+    "heard": "ice cream",
+    "content": "confirmed",
+    "pitch_hz": 262,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_jellyfish": {
+    "role": "teacher",
+    "want": "jellyfish",
+    "heard": "jellyfish",
+    "content": "confirmed",
+    "pitch_hz": 244,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_juice": {
+    "role": "teacher",
+    "want": "juice",
+    "heard": "juice",
+    "content": "confirmed",
+    "pitch_hz": 229,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_key": {
+    "role": "teacher",
+    "want": "key",
+    "heard": "puddle",
+    "content": "unconfirmed",
+    "pitch_hz": 216,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_kite": {
+    "role": "teacher",
+    "want": "kite",
+    "heard": "kite",
+    "content": "confirmed",
+    "pitch_hz": 271,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_kiwi_fruit": {
+    "role": "teacher",
+    "want": "kiwi fruit",
+    "heard": "kiwi fruit",
+    "content": "confirmed",
+    "pitch_hz": 243,
+    "seconds": 1.23
+   },
+   "oopsy_vo_teach_word_kookaburra": {
+    "role": "teacher",
+    "want": "kookaburra",
+    "heard": "coconut",
+    "content": "not in dictionary",
+    "pitch_hz": 202,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_lamp": {
+    "role": "teacher",
+    "want": "lamp",
+    "heard": "lamp",
+    "content": "confirmed",
+    "pitch_hz": 227,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_lantern": {
+    "role": "teacher",
+    "want": "lantern",
+    "heard": "lantern",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_leaf": {
+    "role": "teacher",
+    "want": "leaf",
+    "heard": "leaf",
+    "content": "confirmed",
+    "pitch_hz": 241,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_leg": {
+    "role": "teacher",
+    "want": "leg",
+    "heard": "leg",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_lime": {
+    "role": "teacher",
+    "want": "lime",
+    "heard": "lime",
+    "content": "confirmed",
+    "pitch_hz": 229,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_log": {
+    "role": "teacher",
+    "want": "log",
+    "heard": "log",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.76
+   },
+   "oopsy_vo_teach_word_mirror": {
+    "role": "teacher",
+    "want": "mirror",
+    "heard": "mirror",
+    "content": "confirmed",
+    "pitch_hz": 225,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_moon": {
+    "role": "teacher",
+    "want": "moon",
+    "heard": "moon",
+    "content": "confirmed",
+    "pitch_hz": 229,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_mouse": {
+    "role": "teacher",
+    "want": "mouse",
+    "heard": "mouse",
+    "content": "confirmed",
+    "pitch_hz": 219,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_nest": {
+    "role": "teacher",
+    "want": "nest",
+    "heard": "nest",
+    "content": "confirmed",
+    "pitch_hz": 225,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_octopus": {
+    "role": "teacher",
+    "want": "octopus",
+    "heard": "octopus",
+    "content": "confirmed",
+    "pitch_hz": 248,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_owl": {
+    "role": "teacher",
+    "want": "owl",
+    "heard": "towel",
+    "content": "unconfirmed",
+    "pitch_hz": 229,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_paint": {
+    "role": "teacher",
+    "want": "paint",
+    "heard": "paint",
+    "content": "confirmed",
+    "pitch_hz": 256,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_parrot": {
+    "role": "teacher",
+    "want": "parrot",
+    "heard": "parrot",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_passionfruit": {
+    "role": "teacher",
+    "want": "passionfruit",
+    "heard": "possum",
+    "content": "not in dictionary",
+    "pitch_hz": 203,
+    "seconds": 1.31
+   },
+   "oopsy_vo_teach_word_piano": {
+    "role": "teacher",
+    "want": "piano",
+    "heard": "piano",
+    "content": "confirmed",
+    "pitch_hz": 244,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_plate": {
+    "role": "teacher",
+    "want": "plate",
+    "heard": "plate",
+    "content": "confirmed",
+    "pitch_hz": 246,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_platypus": {
+    "role": "teacher",
+    "want": "platypus",
+    "heard": "platypus",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_plum": {
+    "role": "teacher",
+    "want": "plum",
+    "heard": "plum",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_possum": {
+    "role": "teacher",
+    "want": "possum",
+    "heard": "possum",
+    "content": "confirmed",
+    "pitch_hz": 235,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_pot": {
+    "role": "teacher",
+    "want": "pot",
+    "heard": "pot",
+    "content": "confirmed",
+    "pitch_hz": 262,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_puddle": {
+    "role": "teacher",
+    "want": "puddle",
+    "heard": "puddle",
+    "content": "confirmed",
+    "pitch_hz": 213,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_puppy": {
+    "role": "teacher",
+    "want": "puppy",
+    "heard": "puppy",
+    "content": "confirmed",
+    "pitch_hz": 219,
+    "seconds": 0.76
+   },
+   "oopsy_vo_teach_word_rainbow": {
+    "role": "teacher",
+    "want": "rainbow",
+    "heard": "rainbow",
+    "content": "confirmed",
+    "pitch_hz": 230,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_river": {
+    "role": "teacher",
+    "want": "river",
+    "heard": "window",
+    "content": "unconfirmed",
+    "pitch_hz": 221,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_rock": {
+    "role": "teacher",
+    "want": "rock",
+    "heard": "rock",
+    "content": "confirmed",
+    "pitch_hz": 216,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_rocket": {
+    "role": "teacher",
+    "want": "rocket",
+    "heard": "rocket",
+    "content": "confirmed",
+    "pitch_hz": 248,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_rockmelon": {
+    "role": "teacher",
+    "want": "rockmelon",
+    "heard": "rocket",
+    "content": "not in dictionary",
+    "pitch_hz": 221,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_sand": {
+    "role": "teacher",
+    "want": "sand",
+    "heard": "sand",
+    "content": "confirmed",
+    "pitch_hz": 229,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_scarf": {
+    "role": "teacher",
+    "want": "scarf",
+    "heard": "scarf",
+    "content": "confirmed",
+    "pitch_hz": 241,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_scooter": {
+    "role": "teacher",
+    "want": "scooter",
+    "heard": "scooter",
+    "content": "confirmed",
+    "pitch_hz": 254,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_seed": {
+    "role": "teacher",
+    "want": "seed",
+    "heard": "seed",
+    "content": "confirmed",
+    "pitch_hz": 242,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_shadow": {
+    "role": "teacher",
+    "want": "shadow",
+    "heard": "shadow",
+    "content": "confirmed",
+    "pitch_hz": 235,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_shell": {
+    "role": "teacher",
+    "want": "shell",
+    "heard": "shell",
+    "content": "confirmed",
+    "pitch_hz": 224,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_sink": {
+    "role": "teacher",
+    "want": "sink",
+    "heard": "sink",
+    "content": "confirmed",
+    "pitch_hz": 236,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_snail": {
+    "role": "teacher",
+    "want": "snail",
+    "heard": "snail",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_snake": {
+    "role": "teacher",
+    "want": "snake",
+    "heard": "snake",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_snow": {
+    "role": "teacher",
+    "want": "snow",
+    "heard": "snow",
+    "content": "confirmed",
+    "pitch_hz": 229,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_snowman": {
+    "role": "teacher",
+    "want": "snowman",
+    "heard": "snowman",
+    "content": "confirmed",
+    "pitch_hz": 254,
+    "seconds": 1.23
+   },
+   "oopsy_vo_teach_word_soap": {
+    "role": "teacher",
+    "want": "soap",
+    "heard": "sand",
+    "content": "unconfirmed",
+    "pitch_hz": 234,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_spade": {
+    "role": "teacher",
+    "want": "spade",
+    "heard": "spade",
+    "content": "confirmed",
+    "pitch_hz": 223,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_sponge": {
+    "role": "teacher",
+    "want": "sponge",
+    "heard": "sponge",
+    "content": "confirmed",
+    "pitch_hz": 219,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_spoon": {
+    "role": "teacher",
+    "want": "spoon",
+    "heard": "spoon",
+    "content": "confirmed",
+    "pitch_hz": 221,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_sprinkles": {
+    "role": "teacher",
+    "want": "sprinkles",
+    "heard": "sprinkles",
+    "content": "confirmed",
+    "pitch_hz": 302,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_sun": {
+    "role": "teacher",
+    "want": "sun",
+    "heard": "sunset",
+    "content": "unconfirmed",
+    "pitch_hz": 229,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_sunset": {
+    "role": "teacher",
+    "want": "sunset",
+    "heard": "sunset",
+    "content": "confirmed",
+    "pitch_hz": 242,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_table": {
+    "role": "teacher",
+    "want": "table",
+    "heard": "table",
+    "content": "confirmed",
+    "pitch_hz": 242,
+    "seconds": 0.84
+   },
+   "oopsy_vo_teach_word_tomato": {
+    "role": "teacher",
+    "want": "tomato",
+    "heard": "tomato",
+    "content": "confirmed",
+    "pitch_hz": 250,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_toothbrush": {
+    "role": "teacher",
+    "want": "toothbrush",
+    "heard": "toothbrush",
+    "content": "confirmed",
+    "pitch_hz": 263,
+    "seconds": 1.15
+   },
+   "oopsy_vo_teach_word_towel": {
+    "role": "teacher",
+    "want": "towel",
+    "heard": "towel",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_trumpet": {
+    "role": "teacher",
+    "want": "trumpet",
+    "heard": "trumpet",
+    "content": "confirmed",
+    "pitch_hz": 254,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_umbrella": {
+    "role": "teacher",
+    "want": "umbrella",
+    "heard": "umbrella",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_unicorn": {
+    "role": "teacher",
+    "want": "unicorn",
+    "heard": "unicorn",
+    "content": "confirmed",
+    "pitch_hz": 239,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_van": {
+    "role": "teacher",
+    "want": "van",
+    "heard": "van",
+    "content": "confirmed",
+    "pitch_hz": 208,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_violin": {
+    "role": "teacher",
+    "want": "violin",
+    "heard": "violin",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 1.07
+   },
+   "oopsy_vo_teach_word_whale": {
+    "role": "teacher",
+    "want": "whale",
+    "heard": "whale",
+    "content": "confirmed",
+    "pitch_hz": 213,
+    "seconds": 0.91
+   },
+   "oopsy_vo_teach_word_wheel": {
+    "role": "teacher",
+    "want": "wheel",
+    "heard": "wheel",
+    "content": "confirmed",
+    "pitch_hz": 219,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_wind": {
+    "role": "teacher",
+    "want": "wind",
+    "heard": "wind",
+    "content": "confirmed",
+    "pitch_hz": 216,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_window": {
+    "role": "teacher",
+    "want": "window",
+    "heard": "window",
+    "content": "confirmed",
+    "pitch_hz": 229,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_wombat": {
+    "role": "teacher",
+    "want": "wombat",
+    "heard": "wombat",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_worm": {
+    "role": "teacher",
+    "want": "worm",
+    "heard": "worm",
+    "content": "confirmed",
+    "pitch_hz": 219,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_yoyo": {
+    "role": "teacher",
+    "want": "yo yo",
+    "heard": "yo yo",
+    "content": "confirmed",
+    "pitch_hz": 241,
+    "seconds": 0.99
+   },
+   "oopsy_vo_teach_word_zebra": {
+    "role": "teacher",
+    "want": "zebra",
+    "heard": "zebra",
+    "content": "confirmed",
+    "pitch_hz": 208,
+    "seconds": 0.91
+   },
+   "oopsy_vo_feedback_correct_2": {
+    "role": "mascot",
+    "want": "woohoo you got it right",
+    "heard": "look what you",
+    "content": "not in dictionary",
+    "pitch_hz": 432,
+    "seconds": 2.69
+   },
+   "oopsy_vo_feedback_retry_0": {
+    "role": "mascot",
+    "want": "oopsy daisy let's try another one",
+    "heard": "what a pretty pattern",
+    "content": "not in dictionary",
+    "pitch_hz": 372,
+    "seconds": 2.93
+   },
+   "oopsy_vo_route_balloon_reaction_0": {
+    "role": "mascot",
+    "want": "pop what a big balloon",
+    "heard": "pop what a big balloon",
+    "content": "confirmed",
+    "pitch_hz": 396,
+    "seconds": 2.93
+   },
+   "oopsy_vo_route_balloon_reaction_1": {
+    "role": "mascot",
+    "want": "kaboom ha ha",
+    "heard": "",
+    "content": "unconfirmed",
+    "pitch_hz": 314,
+    "seconds": 2.43
+   },
+   "oopsy_vo_route_balloon_reaction_2": {
+    "role": "mascot",
+    "want": "again again",
+    "heard": "again again",
+    "content": "confirmed",
+    "pitch_hz": 432,
+    "seconds": 2.04
+   },
+   "oopsy_vo_route_bubblePop_reaction_0": {
+    "role": "mascot",
+    "want": "so many bubbles popped",
+    "heard": "so many bubbles popped",
+    "content": "confirmed",
+    "pitch_hz": 364,
+    "seconds": 2.27
+   },
+   "oopsy_vo_route_bubblePop_reaction_1": {
+    "role": "mascot",
+    "want": "pop pop hooray",
+    "heard": "pop pop hooray",
+    "content": "confirmed",
+    "pitch_hz": 390,
+    "seconds": 1.8
+   },
+   "oopsy_vo_route_bubblePop_reaction_2": {
+    "role": "mascot",
+    "want": "you're a bubble popper",
+    "heard": "you're a bubble popper",
+    "content": "confirmed",
+    "pitch_hz": 421,
+    "seconds": 2.04
+   },
+   "oopsy_vo_route_fingerPaint_reaction_0": {
+    "role": "mascot",
+    "want": "what a beautiful picture",
+    "heard": "what a beautiful picture",
+    "content": "confirmed",
+    "pitch_hz": 381,
+    "seconds": 2.51
+   },
+   "oopsy_vo_route_fingerPaint_reaction_1": {
+    "role": "mascot",
+    "want": "swish lovely colours",
+    "heard": "swish lovely colours",
+    "content": "confirmed",
+    "pitch_hz": 386,
+    "seconds": 2.93
+   },
+   "oopsy_vo_route_fingerPaint_reaction_2": {
+    "role": "mascot",
+    "want": "you're a real artist",
+    "heard": "you're a real artist",
+    "content": "confirmed",
+    "pitch_hz": 364,
+    "seconds": 2.43
+   },
+   "oopsy_vo_route_jelly_reaction_0": {
+    "role": "mascot",
+    "want": "wibble wobble",
+    "heard": "",
+    "content": "not in dictionary",
+    "pitch_hz": 229,
+    "seconds": 1.57
+   },
+   "oopsy_vo_route_jelly_reaction_1": {
+    "role": "mascot",
+    "want": "such a wobbly jelly",
+    "heard": "such a wobbly jelly",
+    "content": "confirmed",
+    "pitch_hz": 232,
+    "seconds": 2.77
+   },
+   "oopsy_vo_route_jelly_reaction_2": {
+    "role": "mascot",
+    "want": "boing ha ha",
+    "heard": "what a",
+    "content": "not in dictionary",
+    "pitch_hz": 451,
+    "seconds": 2.12
+   },
+   "oopsy_vo_route_kaleidoscope_reaction_0": {
+    "role": "mascot",
+    "want": "ooh so sparkly",
+    "heard": "what a silly song",
+    "content": "unconfirmed",
+    "pitch_hz": 327,
+    "seconds": 2.69
+   },
+   "oopsy_vo_route_kaleidoscope_reaction_1": {
+    "role": "mascot",
+    "want": "what a pretty pattern",
+    "heard": "what a pretty pattern",
+    "content": "confirmed",
+    "pitch_hz": 317,
+    "seconds": 2.12
+   },
+   "oopsy_vo_route_kaleidoscope_reaction_2": {
+    "role": "mascot",
+    "want": "twinkle twinkle lovely",
+    "heard": "twinkle twinkle lovely",
+    "content": "confirmed",
+    "pitch_hz": 308,
+    "seconds": 2.51
+   },
+   "oopsy_vo_route_peekaboo_reaction_0": {
+    "role": "mascot",
+    "want": "peekaboo you found everyone",
+    "heard": "look what you spun",
+    "content": "not in dictionary",
+    "pitch_hz": 377,
+    "seconds": 3.0
+   },
+   "oopsy_vo_route_peekaboo_reaction_1": {
+    "role": "mascot",
+    "want": "found them all hooray",
+    "heard": "found them all hooray",
+    "content": "confirmed",
+    "pitch_hz": 438,
+    "seconds": 2.35
+   },
+   "oopsy_vo_route_peekaboo_reaction_2": {
+    "role": "mascot",
+    "want": "everyone came out to play",
+    "heard": "everyone came out to play",
+    "content": "confirmed",
+    "pitch_hz": 360,
+    "seconds": 2.12
+   },
+   "oopsy_vo_route_piano_reaction_0": {
+    "role": "mascot",
+    "want": "what a lovely tune",
+    "heard": "what a lovely tune",
+    "content": "confirmed",
+    "pitch_hz": 311,
+    "seconds": 2.27
+   },
+   "oopsy_vo_route_piano_reaction_1": {
+    "role": "mascot",
+    "want": "you made music",
+    "heard": "you made music",
+    "content": "confirmed",
+    "pitch_hz": 364,
+    "seconds": 1.8
+   },
+   "oopsy_vo_route_piano_reaction_2": {
+    "role": "mascot",
+    "want": "bravo little musician",
+    "heard": "bravo little musician",
+    "content": "confirmed",
+    "pitch_hz": 222,
+    "seconds": 2.35
+   },
+   "oopsy_vo_route_shapeCatcher_reaction_0": {
+    "role": "mascot",
+    "want": "you caught them all",
+    "heard": "you caught them all",
+    "content": "confirmed",
+    "pitch_hz": 348,
+    "seconds": 1.72
+   },
+   "oopsy_vo_route_shapeCatcher_reaction_1": {
+    "role": "mascot",
+    "want": "what a great catcher",
+    "heard": "what a great catcher",
+    "content": "confirmed",
+    "pitch_hz": 400,
+    "seconds": 2.19
+   },
+   "oopsy_vo_route_shapeCatcher_reaction_2": {
+    "role": "mascot",
+    "want": "all the shapes are home",
+    "heard": "all the shapes are home",
+    "content": "confirmed",
+    "pitch_hz": 317,
+    "seconds": 1.96
+   },
+   "oopsy_vo_route_soundboard_reaction_0": {
+    "role": "mascot",
+    "want": "what a silly song",
+    "heard": "what a silly song",
+    "content": "confirmed",
+    "pitch_hz": 276,
+    "seconds": 2.12
+   },
+   "oopsy_vo_route_soundboard_reaction_1": {
+    "role": "mascot",
+    "want": "so many funny sounds",
+    "heard": "so many funny sounds",
+    "content": "confirmed",
+    "pitch_hz": 400,
+    "seconds": 2.43
+   },
+   "oopsy_vo_route_soundboard_reaction_2": {
+    "role": "mascot",
+    "want": "ha again",
+    "heard": "",
+    "content": "unconfirmed",
+    "pitch_hz": 471,
+    "seconds": 1.57
+   },
+   "oopsy_vo_route_spinningWheel_reaction_0": {
+    "role": "mascot",
+    "want": "look what you spun",
+    "heard": "look what you spun",
+    "content": "confirmed",
+    "pitch_hz": 308,
+    "seconds": 1.88
+   },
+   "oopsy_vo_route_spinningWheel_reaction_1": {
+    "role": "mascot",
+    "want": "round and round and stop",
+    "heard": "round and round and stop",
+    "content": "confirmed",
+    "pitch_hz": 381,
+    "seconds": 3.16
+   },
+   "oopsy_vo_route_spinningWheel_reaction_2": {
+    "role": "mascot",
+    "want": "what a lucky spin",
+    "heard": "what a lucky spin",
+    "content": "confirmed",
+    "pitch_hz": 296,
+    "seconds": 2.12
+   }
+  },
+  "second_pass": {
+   "oopsy_vo_teach_word_comb": {
+    "1": {
+     "heard": "cone",
+     "ok": false,
+     "pitch": 222
+    },
+    "2": {
+     "heard": "cone",
+     "ok": false,
+     "pitch": 239
+    }
+   },
+   "oopsy_vo_teach_word_door": {
+    "1": {
+     "heard": "puddle",
+     "ok": false,
+     "pitch": 205
+    },
+    "2": {
+     "heard": "door",
+     "ok": true,
+     "pitch": 209
+    }
+   },
+   "oopsy_vo_teach_word_key": {
+    "1": {
+     "heard": "key",
+     "ok": true,
+     "pitch": 216
+    },
+    "2": {
+     "heard": "honey",
+     "ok": false,
+     "pitch": 239
+    }
+   },
+   "oopsy_vo_teach_word_kookaburra": {
+    "1": {
+     "heard": "kookaburra",
+     "ok": true,
+     "pitch": 202
+    },
+    "2": {
+     "heard": "kookaburra",
+     "ok": true,
+     "pitch": 219
+    }
+   },
+   "oopsy_vo_teach_word_owl": {
+    "1": {
+     "heard": "towel",
+     "ok": false,
+     "pitch": 229
+    },
+    "2": {
+     "heard": "towel",
+     "ok": false,
+     "pitch": 222
+    }
+   },
+   "oopsy_vo_teach_word_passionfruit": {
+    "1": {
+     "heard": "passionfruit",
+     "ok": true,
+     "pitch": 203
+    },
+    "2": {
+     "heard": "passionfruit",
+     "ok": true,
+     "pitch": 221
+    }
+   },
+   "oopsy_vo_teach_word_river": {
+    "1": {
+     "heard": "river",
+     "ok": true,
+     "pitch": 221
+    },
+    "2": {
+     "heard": "river",
+     "ok": true,
+     "pitch": 229
+    }
+   },
+   "oopsy_vo_teach_word_rockmelon": {
+    "1": {
+     "heard": "rockmelon",
+     "ok": true,
+     "pitch": 221
+    },
+    "2": {
+     "heard": "rockmelon",
+     "ok": true,
+     "pitch": 219
+    }
+   },
+   "oopsy_vo_teach_word_soap": {
+    "1": {
+     "heard": "sand",
+     "ok": false,
+     "pitch": 234
+    },
+    "2": {
+     "heard": "soap",
+     "ok": true,
+     "pitch": 227
+    }
+   },
+   "oopsy_vo_teach_word_sun": {
+    "1": {
+     "heard": "sunset",
+     "ok": false,
+     "pitch": 229
+    },
+    "2": {
+     "heard": "sunset",
+     "ok": false,
+     "pitch": 232
+    }
+   },
+   "oopsy_vo_feedback_correct_2": {
+    "1": {
+     "heard": "woohoo you got it right",
+     "ok": true,
+     "pitch": 432
+    },
+    "2": {
+     "heard": "look what you",
+     "ok": false,
+     "pitch": 432
+    }
+   },
+   "oopsy_vo_feedback_retry_0": {
+    "1": {
+     "heard": "what a pretty pattern",
+     "ok": false,
+     "pitch": 372
+    },
+    "2": {
+     "heard": "oopsy daisy let's try another one",
+     "ok": true,
+     "pitch": 302
+    }
+   },
+   "oopsy_vo_route_balloon_reaction_1": {
+    "1": {
+     "heard": "",
+     "ok": false,
+     "pitch": 314
+    },
+    "2": {
+     "heard": "kaboom",
+     "ok": false,
+     "pitch": 390
+    }
+   },
+   "oopsy_vo_route_jelly_reaction_0": {
+    "1": {
+     "heard": "",
+     "ok": false,
+     "pitch": 229
+    },
+    "2": {
+     "heard": "",
+     "ok": false,
+     "pitch": 356
+    }
+   },
+   "oopsy_vo_route_jelly_reaction_2": {
+    "1": {
+     "heard": "boing",
+     "ok": false,
+     "pitch": 451
+    },
+    "2": {
+     "heard": "boing",
+     "ok": false,
+     "pitch": 457
+    }
+   },
+   "oopsy_vo_route_kaleidoscope_reaction_0": {
+    "1": {
+     "heard": "what a silly song",
+     "ok": false,
+     "pitch": 327
+    },
+    "2": {
+     "heard": "ooh so sparkly",
+     "ok": true,
+     "pitch": 271
+    }
+   },
+   "oopsy_vo_route_peekaboo_reaction_0": {
+    "1": {
+     "heard": "peekaboo you found everyone",
+     "ok": true,
+     "pitch": 377
+    },
+    "2": {
+     "heard": "peekaboo you found everyone",
+     "ok": true,
+     "pitch": 372
+    }
+   },
+   "oopsy_vo_route_soundboard_reaction_2": {
+    "1": {
+     "heard": "",
+     "ok": false,
+     "pitch": 471
+    },
+    "2": {
+     "heard": "ha again",
+     "ok": true,
+     "pitch": 485
+    }
+   }
+  },
+  "third_pass": {
+   "oopsy_vo_teach_word_comb": {
+    "heard": "cone",
+    "ok": false,
+    "pitch": 224
+   },
+   "oopsy_vo_teach_word_owl": {
+    "heard": "towel",
+    "ok": false,
+    "pitch": 225
+   },
+   "oopsy_vo_teach_word_sun": {
+    "heard": "sunset",
+    "ok": false,
+    "pitch": 225
+   },
+   "oopsy_vo_route_balloon_reaction_1": {
+    "heard": "",
+    "ok": false,
+    "pitch": 381
+   },
+   "oopsy_vo_route_jelly_reaction_0": {
+    "heard": "wibble wobble",
+    "ok": true,
+    "pitch": 327
+   },
+   "oopsy_vo_route_jelly_reaction_2": {
+    "heard": "boing",
+    "ok": false,
+    "pitch": 471
+   }
+  },
+  "identity": {
+   "teacher/oopsy_vo_route_shadowTheatre_invite": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.21,
+    "d_mascot": 10.74
+   },
+   "teacher/oopsy_vo_teach_shape_cone": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.4,
+    "d_mascot": 13.85
+   },
+   "teacher/oopsy_vo_teach_shape_crescent": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.4,
+    "d_mascot": 11.53
+   },
+   "teacher/oopsy_vo_teach_shape_cube": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 13.19,
+    "d_mascot": 17.38
+   },
+   "teacher/oopsy_vo_teach_shape_cylinder": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.14,
+    "d_mascot": 12.29
+   },
+   "teacher/oopsy_vo_teach_shape_hexagon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.41,
+    "d_mascot": 10.27
+   },
+   "teacher/oopsy_vo_teach_shape_pentagon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.1,
+    "d_mascot": 10.99
+   },
+   "teacher/oopsy_vo_teach_shape_pyramid": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.63,
+    "d_mascot": 12.21
+   },
+   "teacher/oopsy_vo_teach_shape_sphere": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 10.17,
+    "d_mascot": 14.5
+   },
+   "teacher/oopsy_vo_teach_word_apricot": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.02,
+    "d_mascot": 10.03
+   },
+   "teacher/oopsy_vo_teach_word_arm": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.98,
+    "d_mascot": 11.94
+   },
+   "teacher/oopsy_vo_teach_word_avocado": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.54,
+    "d_mascot": 10.33
+   },
+   "teacher/oopsy_vo_teach_word_backpack": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.66,
+    "d_mascot": 10.91
+   },
+   "teacher/oopsy_vo_teach_word_balloon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.09,
+    "d_mascot": 15.46
+   },
+   "teacher/oopsy_vo_teach_word_bath": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.54,
+    "d_mascot": 13.0
+   },
+   "teacher/oopsy_vo_teach_word_bear": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.04,
+    "d_mascot": 10.86
+   },
+   "teacher/oopsy_vo_teach_word_bed": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.03,
+    "d_mascot": 11.29
+   },
+   "teacher/oopsy_vo_teach_word_bee": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 14.7,
+    "d_mascot": 19.17
+   },
+   "teacher/oopsy_vo_teach_word_bell": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.07,
+    "d_mascot": 10.36
+   },
+   "teacher/oopsy_vo_teach_word_bike": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.25,
+    "d_mascot": 10.42
+   },
+   "teacher/oopsy_vo_teach_word_blanket": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.04,
+    "d_mascot": 12.26
+   },
+   "teacher/oopsy_vo_teach_word_boat": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.07,
+    "d_mascot": 13.44
+   },
+   "teacher/oopsy_vo_teach_word_bottle": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 10.95,
+    "d_mascot": 16.06
+   },
+   "teacher/oopsy_vo_teach_word_brick": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.46,
+    "d_mascot": 12.88
+   },
+   "teacher/oopsy_vo_teach_word_bucket": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.83,
+    "d_mascot": 11.22
+   },
+   "teacher/oopsy_vo_teach_word_butter": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.2,
+    "d_mascot": 12.53
+   },
+   "teacher/oopsy_vo_teach_word_butterfly": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.63,
+    "d_mascot": 11.57
+   },
+   "teacher/oopsy_vo_teach_word_cake": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.22,
+    "d_mascot": 11.16
+   },
+   "teacher/oopsy_vo_teach_word_camel": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.23,
+    "d_mascot": 10.86
+   },
+   "teacher/oopsy_vo_teach_word_candle": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.52,
+    "d_mascot": 11.51
+   },
+   "teacher/oopsy_vo_teach_word_caterpillar": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.33,
+    "d_mascot": 9.74
+   },
+   "teacher/oopsy_vo_teach_word_cheese": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 15.49,
+    "d_mascot": 19.58
+   },
+   "teacher/oopsy_vo_teach_word_chick": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 10.97,
+    "d_mascot": 13.12
+   },
+   "teacher/oopsy_vo_teach_word_cloud": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.07,
+    "d_mascot": 10.45
+   },
+   "teacher/oopsy_vo_teach_word_cockatoo": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.99,
+    "d_mascot": 9.77
+   },
+   "teacher/oopsy_vo_teach_word_coconut": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.85,
+    "d_mascot": 12.44
+   },
+   "teacher/oopsy_vo_teach_word_comb": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.15,
+    "d_mascot": 14.07
+   },
+   "teacher/oopsy_vo_teach_word_corn": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.43,
+    "d_mascot": 14.98
+   },
+   "teacher/oopsy_vo_teach_word_crab": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.91,
+    "d_mascot": 10.61
+   },
+   "teacher/oopsy_vo_teach_word_crown": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.8,
+    "d_mascot": 10.72
+   },
+   "teacher/oopsy_vo_teach_word_cup": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.41,
+    "d_mascot": 10.78
+   },
+   "teacher/oopsy_vo_teach_word_dolphin": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.08,
+    "d_mascot": 12.0
+   },
+   "teacher/oopsy_vo_teach_word_door": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.77,
+    "d_mascot": 13.26
+   },
+   "teacher/oopsy_vo_teach_word_dress": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.31,
+    "d_mascot": 9.5
+   },
+   "teacher/oopsy_vo_teach_word_drum": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.55,
+    "d_mascot": 11.38
+   },
+   "teacher/oopsy_vo_teach_word_eagle": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.51,
+    "d_mascot": 13.51
+   },
+   "teacher/oopsy_vo_teach_word_ears": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 11.68,
+    "d_mascot": 15.8
+   },
+   "teacher/oopsy_vo_teach_word_echidna": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.6,
+    "d_mascot": 12.42
+   },
+   "teacher/oopsy_vo_teach_word_emu": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 14.62,
+    "d_mascot": 19.79
+   },
+   "teacher/oopsy_vo_teach_word_farm": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.36,
+    "d_mascot": 14.3
+   },
+   "teacher/oopsy_vo_teach_word_flute": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.2,
+    "d_mascot": 13.61
+   },
+   "teacher/oopsy_vo_teach_word_fox": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.86,
+    "d_mascot": 13.32
+   },
+   "teacher/oopsy_vo_teach_word_frog": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.35,
+    "d_mascot": 11.48
+   },
+   "teacher/oopsy_vo_teach_word_gate": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.8,
+    "d_mascot": 13.75
+   },
+   "teacher/oopsy_vo_teach_word_goat": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.39,
+    "d_mascot": 13.46
+   },
+   "teacher/oopsy_vo_teach_word_guitar": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.97,
+    "d_mascot": 10.66
+   },
+   "teacher/oopsy_vo_teach_word_hammer": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.9,
+    "d_mascot": 10.92
+   },
+   "teacher/oopsy_vo_teach_word_hand": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.47,
+    "d_mascot": 10.5
+   },
+   "teacher/oopsy_vo_teach_word_hat": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.13,
+    "d_mascot": 10.56
+   },
+   "teacher/oopsy_vo_teach_word_helicopter": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.26,
+    "d_mascot": 9.78
+   },
+   "teacher/oopsy_vo_teach_word_hippo": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.15,
+    "d_mascot": 9.83
+   },
+   "teacher/oopsy_vo_teach_word_honey": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.92,
+    "d_mascot": 12.9
+   },
+   "teacher/oopsy_vo_teach_word_house": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.06,
+    "d_mascot": 10.78
+   },
+   "teacher/oopsy_vo_teach_word_ice_cream": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.37,
+    "d_mascot": 9.39
+   },
+   "teacher/oopsy_vo_teach_word_jellyfish": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.94,
+    "d_mascot": 12.82
+   },
+   "teacher/oopsy_vo_teach_word_juice": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 14.06,
+    "d_mascot": 17.71
+   },
+   "teacher/oopsy_vo_teach_word_key": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 13.36,
+    "d_mascot": 17.95
+   },
+   "teacher/oopsy_vo_teach_word_kite": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.07,
+    "d_mascot": 8.31
+   },
+   "teacher/oopsy_vo_teach_word_kiwi_fruit": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.11,
+    "d_mascot": 13.84
+   },
+   "teacher/oopsy_vo_teach_word_kookaburra": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.74,
+    "d_mascot": 11.05
+   },
+   "teacher/oopsy_vo_teach_word_lamp": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.39,
+    "d_mascot": 10.47
+   },
+   "teacher/oopsy_vo_teach_word_lantern": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.95,
+    "d_mascot": 13.61
+   },
+   "teacher/oopsy_vo_teach_word_leaf": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 11.77,
+    "d_mascot": 16.57
+   },
+   "teacher/oopsy_vo_teach_word_leg": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.79,
+    "d_mascot": 10.53
+   },
+   "teacher/oopsy_vo_teach_word_lime": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.65,
+    "d_mascot": 12.15
+   },
+   "teacher/oopsy_vo_teach_word_log": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 11.41,
+    "d_mascot": 15.92
+   },
+   "teacher/oopsy_vo_teach_word_mirror": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.67,
+    "d_mascot": 13.4
+   },
+   "teacher/oopsy_vo_teach_word_moon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 12.59,
+    "d_mascot": 18.59
+   },
+   "teacher/oopsy_vo_teach_word_mouse": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.81,
+    "d_mascot": 11.47
+   },
+   "teacher/oopsy_vo_teach_word_nest": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.19,
+    "d_mascot": 12.64
+   },
+   "teacher/oopsy_vo_teach_word_octopus": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.37,
+    "d_mascot": 12.35
+   },
+   "teacher/oopsy_vo_teach_word_owl": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.6,
+    "d_mascot": 10.27
+   },
+   "teacher/oopsy_vo_teach_word_paint": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.35,
+    "d_mascot": 11.6
+   },
+   "teacher/oopsy_vo_teach_word_parrot": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.98,
+    "d_mascot": 9.34
+   },
+   "teacher/oopsy_vo_teach_word_passionfruit": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.21,
+    "d_mascot": 11.66
+   },
+   "teacher/oopsy_vo_teach_word_piano": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.93,
+    "d_mascot": 11.16
+   },
+   "teacher/oopsy_vo_teach_word_plate": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 4.39,
+    "d_mascot": 8.13
+   },
+   "teacher/oopsy_vo_teach_word_platypus": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.37,
+    "d_mascot": 10.64
+   },
+   "teacher/oopsy_vo_teach_word_plum": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.78,
+    "d_mascot": 13.97
+   },
+   "teacher/oopsy_vo_teach_word_possum": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.81,
+    "d_mascot": 13.7
+   },
+   "teacher/oopsy_vo_teach_word_pot": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 10.3,
+    "d_mascot": 13.83
+   },
+   "teacher/oopsy_vo_teach_word_puddle": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.47,
+    "d_mascot": 9.93
+   },
+   "teacher/oopsy_vo_teach_word_puppy": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.0,
+    "d_mascot": 12.0
+   },
+   "teacher/oopsy_vo_teach_word_rainbow": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.12,
+    "d_mascot": 13.05
+   },
+   "teacher/oopsy_vo_teach_word_river": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.17,
+    "d_mascot": 12.83
+   },
+   "teacher/oopsy_vo_teach_word_rock": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.8,
+    "d_mascot": 13.18
+   },
+   "teacher/oopsy_vo_teach_word_rocket": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.4,
+    "d_mascot": 13.03
+   },
+   "teacher/oopsy_vo_teach_word_rockmelon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.7,
+    "d_mascot": 12.55
+   },
+   "teacher/oopsy_vo_teach_word_sand": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.44,
+    "d_mascot": 10.74
+   },
+   "teacher/oopsy_vo_teach_word_scarf": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.74,
+    "d_mascot": 11.57
+   },
+   "teacher/oopsy_vo_teach_word_scooter": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.95,
+    "d_mascot": 12.25
+   },
+   "teacher/oopsy_vo_teach_word_seed": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 13.51,
+    "d_mascot": 18.16
+   },
+   "teacher/oopsy_vo_teach_word_shadow": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.98,
+    "d_mascot": 9.01
+   },
+   "teacher/oopsy_vo_teach_word_shell": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.47,
+    "d_mascot": 9.73
+   },
+   "teacher/oopsy_vo_teach_word_sink": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.58,
+    "d_mascot": 13.72
+   },
+   "teacher/oopsy_vo_teach_word_snail": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.5,
+    "d_mascot": 11.6
+   },
+   "teacher/oopsy_vo_teach_word_snake": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.4,
+    "d_mascot": 12.4
+   },
+   "teacher/oopsy_vo_teach_word_snow": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.67,
+    "d_mascot": 12.28
+   },
+   "teacher/oopsy_vo_teach_word_snowman": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.79,
+    "d_mascot": 12.93
+   },
+   "teacher/oopsy_vo_teach_word_soap": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.76,
+    "d_mascot": 10.28
+   },
+   "teacher/oopsy_vo_teach_word_spade": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.48,
+    "d_mascot": 11.87
+   },
+   "teacher/oopsy_vo_teach_word_sponge": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.93,
+    "d_mascot": 12.15
+   },
+   "teacher/oopsy_vo_teach_word_spoon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 10.67,
+    "d_mascot": 16.36
+   },
+   "teacher/oopsy_vo_teach_word_sprinkles": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.94,
+    "d_mascot": 11.89
+   },
+   "teacher/oopsy_vo_teach_word_sun": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.0,
+    "d_mascot": 11.14
+   },
+   "teacher/oopsy_vo_teach_word_sunset": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.86,
+    "d_mascot": 13.56
+   },
+   "teacher/oopsy_vo_teach_word_table": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.71,
+    "d_mascot": 12.23
+   },
+   "teacher/oopsy_vo_teach_word_tomato": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.3,
+    "d_mascot": 11.43
+   },
+   "teacher/oopsy_vo_teach_word_toothbrush": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.47,
+    "d_mascot": 11.05
+   },
+   "teacher/oopsy_vo_teach_word_towel": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.99,
+    "d_mascot": 9.28
+   },
+   "teacher/oopsy_vo_teach_word_trumpet": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.36,
+    "d_mascot": 12.52
+   },
+   "teacher/oopsy_vo_teach_word_umbrella": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.56,
+    "d_mascot": 11.44
+   },
+   "teacher/oopsy_vo_teach_word_unicorn": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.52,
+    "d_mascot": 12.81
+   },
+   "teacher/oopsy_vo_teach_word_van": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.36,
+    "d_mascot": 10.91
+   },
+   "teacher/oopsy_vo_teach_word_violin": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.29,
+    "d_mascot": 11.16
+   },
+   "teacher/oopsy_vo_teach_word_whale": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.64,
+    "d_mascot": 10.87
+   },
+   "teacher/oopsy_vo_teach_word_wheel": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.33,
+    "d_mascot": 12.47
+   },
+   "teacher/oopsy_vo_teach_word_wind": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.68,
+    "d_mascot": 14.16
+   },
+   "teacher/oopsy_vo_teach_word_window": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.28,
+    "d_mascot": 13.42
+   },
+   "teacher/oopsy_vo_teach_word_wombat": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.48,
+    "d_mascot": 13.46
+   },
+   "teacher/oopsy_vo_teach_word_worm": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 10.76,
+    "d_mascot": 15.44
+   },
+   "teacher/oopsy_vo_teach_word_yoyo": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.92,
+    "d_mascot": 10.53
+   },
+   "teacher/oopsy_vo_teach_word_zebra": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.71,
+    "d_mascot": 10.46
+   },
+   "retry/oopsy_vo_teach_word_comb": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.61,
+    "d_mascot": 13.69
+   },
+   "retry/oopsy_vo_teach_word_door": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.1,
+    "d_mascot": 13.54
+   },
+   "retry/oopsy_vo_teach_word_hat": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 9.33,
+    "d_mascot": 11.45
+   },
+   "retry/oopsy_vo_teach_word_key": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 12.69,
+    "d_mascot": 17.21
+   },
+   "retry/oopsy_vo_teach_word_kookaburra": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.72,
+    "d_mascot": 10.37
+   },
+   "retry/oopsy_vo_teach_word_owl": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.13,
+    "d_mascot": 9.91
+   },
+   "retry/oopsy_vo_teach_word_passionfruit": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.17,
+    "d_mascot": 11.51
+   },
+   "retry/oopsy_vo_teach_word_river": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.49,
+    "d_mascot": 12.9
+   },
+   "retry/oopsy_vo_teach_word_rockmelon": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.76,
+    "d_mascot": 12.32
+   },
+   "retry/oopsy_vo_teach_word_soap": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 6.81,
+    "d_mascot": 10.38
+   },
+   "retry/oopsy_vo_teach_word_sun": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 5.31,
+    "d_mascot": 11.35
+   },
+   "retry2/oopsy_vo_teach_word_comb": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 8.05,
+    "d_mascot": 14.0
+   },
+   "retry2/oopsy_vo_teach_word_owl": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 7.03,
+    "d_mascot": 9.71
+   },
+   "retry2/oopsy_vo_teach_word_sun": {
+    "expected": "teacher",
+    "nearest": "teacher",
+    "d_teacher": 4.96,
+    "d_mascot": 11.15
+   },
+   "mascot/oopsy_vo_feedback_correct_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.6,
+    "d_mascot": 5.6
+   },
+   "mascot/oopsy_vo_feedback_retry_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.91,
+    "d_mascot": 4.74
+   },
+   "mascot/oopsy_vo_route_balloon_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.75,
+    "d_mascot": 6.19
+   },
+   "mascot/oopsy_vo_route_balloon_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.92,
+    "d_mascot": 4.64
+   },
+   "mascot/oopsy_vo_route_balloon_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.5,
+    "d_mascot": 5.51
+   },
+   "mascot/oopsy_vo_route_bubblePop_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.22,
+    "d_mascot": 8.01
+   },
+   "mascot/oopsy_vo_route_bubblePop_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 10.47,
+    "d_mascot": 6.02
+   },
+   "mascot/oopsy_vo_route_bubblePop_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.06,
+    "d_mascot": 6.62
+   },
+   "mascot/oopsy_vo_route_fingerPaint_reaction_0": {
+    "expected": "mascot",
+    "nearest": "teacher",
+    "d_teacher": 6.99,
+    "d_mascot": 7.42
+   },
+   "mascot/oopsy_vo_route_fingerPaint_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.16,
+    "d_mascot": 5.58
+   },
+   "mascot/oopsy_vo_route_fingerPaint_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 7.67,
+    "d_mascot": 4.75
+   },
+   "mascot/oopsy_vo_route_jelly_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.67,
+    "d_mascot": 7.62
+   },
+   "mascot/oopsy_vo_route_jelly_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 7.86,
+    "d_mascot": 5.24
+   },
+   "mascot/oopsy_vo_route_jelly_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 10.26,
+    "d_mascot": 5.71
+   },
+   "mascot/oopsy_vo_route_kaleidoscope_reaction_0": {
+    "expected": "mascot",
+    "nearest": "teacher",
+    "d_teacher": 8.02,
+    "d_mascot": 8.05
+   },
+   "mascot/oopsy_vo_route_kaleidoscope_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.62,
+    "d_mascot": 8.03
+   },
+   "mascot/oopsy_vo_route_kaleidoscope_reaction_2": {
+    "expected": "mascot",
+    "nearest": "teacher",
+    "d_teacher": 8.69,
+    "d_mascot": 8.93
+   },
+   "mascot/oopsy_vo_route_peekaboo_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.36,
+    "d_mascot": 5.24
+   },
+   "mascot/oopsy_vo_route_peekaboo_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 11.23,
+    "d_mascot": 6.31
+   },
+   "mascot/oopsy_vo_route_peekaboo_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.95,
+    "d_mascot": 6.08
+   },
+   "mascot/oopsy_vo_route_piano_reaction_0": {
+    "expected": "mascot",
+    "nearest": "teacher",
+    "d_teacher": 8.08,
+    "d_mascot": 8.56
+   },
+   "mascot/oopsy_vo_route_piano_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.83,
+    "d_mascot": 9.79
+   },
+   "mascot/oopsy_vo_route_piano_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 7.75,
+    "d_mascot": 4.99
+   },
+   "mascot/oopsy_vo_route_shapeCatcher_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.75,
+    "d_mascot": 5.48
+   },
+   "mascot/oopsy_vo_route_shapeCatcher_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.75,
+    "d_mascot": 4.24
+   },
+   "mascot/oopsy_vo_route_shapeCatcher_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.5,
+    "d_mascot": 5.66
+   },
+   "mascot/oopsy_vo_route_soundboard_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 7.75,
+    "d_mascot": 6.0
+   },
+   "mascot/oopsy_vo_route_soundboard_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 7.84,
+    "d_mascot": 5.2
+   },
+   "mascot/oopsy_vo_route_soundboard_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 11.23,
+    "d_mascot": 7.41
+   },
+   "mascot/oopsy_vo_route_spinningWheel_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.25,
+    "d_mascot": 6.98
+   },
+   "mascot/oopsy_vo_route_spinningWheel_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 10.39,
+    "d_mascot": 5.33
+   },
+   "mascot/oopsy_vo_route_spinningWheel_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.13,
+    "d_mascot": 5.69
+   },
+   "retry/oopsy_vo_feedback_correct_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 10.64,
+    "d_mascot": 6.44
+   },
+   "retry/oopsy_vo_feedback_retry_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.1,
+    "d_mascot": 5.07
+   },
+   "retry/oopsy_vo_route_balloon_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 10.27,
+    "d_mascot": 5.18
+   },
+   "retry/oopsy_vo_route_jelly_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.96,
+    "d_mascot": 6.08
+   },
+   "retry/oopsy_vo_route_jelly_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 11.5,
+    "d_mascot": 6.92
+   },
+   "retry/oopsy_vo_route_kaleidoscope_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 7.91,
+    "d_mascot": 5.49
+   },
+   "retry/oopsy_vo_route_peekaboo_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 9.14,
+    "d_mascot": 5.09
+   },
+   "retry/oopsy_vo_route_soundboard_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 10.85,
+    "d_mascot": 6.59
+   },
+   "retry2/oopsy_vo_route_balloon_reaction_1": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 11.91,
+    "d_mascot": 6.82
+   },
+   "retry2/oopsy_vo_route_jelly_reaction_0": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 8.99,
+    "d_mascot": 6.2
+   },
+   "retry2/oopsy_vo_route_jelly_reaction_2": {
+    "expected": "mascot",
+    "nearest": "mascot",
+    "d_teacher": 11.17,
+    "d_mascot": 7.13
+   }
+  }
+ }
+}

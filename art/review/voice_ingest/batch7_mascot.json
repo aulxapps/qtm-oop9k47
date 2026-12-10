@@ -1,0 +1,296 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-7/mascot",
+ "installed": 32,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_feedback_correct_2.mp3",
+   "key": "feedback.correct.2",
+   "text": "Woohoo! You got it right!",
+   "duration": 2.69,
+   "mean_db": -17.6,
+   "peak_db": -1.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_feedback_retry_0.mp3",
+   "key": "feedback.retry.0",
+   "text": "Oopsy daisy! Let's try another one!",
+   "duration": 3.16,
+   "mean_db": -20.0,
+   "peak_db": -2.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_balloon_reaction_0.mp3",
+   "key": "route.balloon.reaction.0",
+   "text": "Pop! What a big balloon!",
+   "duration": 2.93,
+   "mean_db": -18.5,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_balloon_reaction_1.mp3",
+   "key": "route.balloon.reaction.1",
+   "text": "Kaboom! Ha ha!",
+   "duration": 2.35,
+   "mean_db": -17.6,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_balloon_reaction_2.mp3",
+   "key": "route.balloon.reaction.2",
+   "text": "Again, again!",
+   "duration": 2.04,
+   "mean_db": -18.4,
+   "peak_db": -1.8,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bubblePop_reaction_0.mp3",
+   "key": "route.bubblePop.reaction.0",
+   "text": "So many bubbles popped!",
+   "duration": 2.27,
+   "mean_db": -19.8,
+   "peak_db": -3.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bubblePop_reaction_1.mp3",
+   "key": "route.bubblePop.reaction.1",
+   "text": "Pop pop hooray!",
+   "duration": 1.8,
+   "mean_db": -16.8,
+   "peak_db": -1.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_bubblePop_reaction_2.mp3",
+   "key": "route.bubblePop.reaction.2",
+   "text": "You're a bubble popper!",
+   "duration": 2.04,
+   "mean_db": -17.5,
+   "peak_db": -2.1,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_fingerPaint_reaction_0.mp3",
+   "key": "route.fingerPaint.reaction.0",
+   "text": "What a beautiful picture!",
+   "duration": 2.51,
+   "mean_db": -22.7,
+   "peak_db": -6.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_fingerPaint_reaction_1.mp3",
+   "key": "route.fingerPaint.reaction.1",
+   "text": "Swish! Lovely colours!",
+   "duration": 2.93,
+   "mean_db": -21.2,
+   "peak_db": -1.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_fingerPaint_reaction_2.mp3",
+   "key": "route.fingerPaint.reaction.2",
+   "text": "You're a real artist!",
+   "duration": 2.43,
+   "mean_db": -20.5,
+   "peak_db": -3.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_jelly_reaction_0.mp3",
+   "key": "route.jelly.reaction.0",
+   "text": "Wibble wobble!",
+   "duration": 1.96,
+   "mean_db": -19.3,
+   "peak_db": -1.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_jelly_reaction_1.mp3",
+   "key": "route.jelly.reaction.1",
+   "text": "Such a wobbly jelly!",
+   "duration": 2.77,
+   "mean_db": -21.8,
+   "peak_db": -2.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_jelly_reaction_2.mp3",
+   "key": "route.jelly.reaction.2",
+   "text": "Boing! Ha ha!",
+   "duration": 2.12,
+   "mean_db": -19.4,
+   "peak_db": -0.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_kaleidoscope_reaction_0.mp3",
+   "key": "route.kaleidoscope.reaction.0",
+   "text": "Ooh, so sparkly!",
+   "duration": 2.59,
+   "mean_db": -20.6,
+   "peak_db": -3.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_kaleidoscope_reaction_1.mp3",
+   "key": "route.kaleidoscope.reaction.1",
+   "text": "What a pretty pattern!",
+   "duration": 2.12,
+   "mean_db": -22.6,
+   "peak_db": -6.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_kaleidoscope_reaction_2.mp3",
+   "key": "route.kaleidoscope.reaction.2",
+   "text": "Twinkle, twinkle, lovely!",
+   "duration": 2.51,
+   "mean_db": -20.4,
+   "peak_db": -1.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_peekaboo_reaction_0.mp3",
+   "key": "route.peekaboo.reaction.0",
+   "text": "Peekaboo! You found everyone!",
+   "duration": 3.0,
+   "mean_db": -19.0,
+   "peak_db": -1.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_peekaboo_reaction_1.mp3",
+   "key": "route.peekaboo.reaction.1",
+   "text": "Found them all! Hooray!",
+   "duration": 2.35,
+   "mean_db": -15.8,
+   "peak_db": -1.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_peekaboo_reaction_2.mp3",
+   "key": "route.peekaboo.reaction.2",
+   "text": "Everyone came out to play!",
+   "duration": 2.12,
+   "mean_db": -17.7,
+   "peak_db": -1.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_piano_reaction_0.mp3",
+   "key": "route.piano.reaction.0",
+   "text": "What a lovely tune!",
+   "duration": 2.27,
+   "mean_db": -21.4,
+   "peak_db": -4.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_piano_reaction_1.mp3",
+   "key": "route.piano.reaction.1",
+   "text": "You made music!",
+   "duration": 1.8,
+   "mean_db": -19.3,
+   "peak_db": -4.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_piano_reaction_2.mp3",
+   "key": "route.piano.reaction.2",
+   "text": "Bravo, little musician!",
+   "duration": 2.35,
+   "mean_db": -18.9,
+   "peak_db": -2.2,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_shapeCatcher_reaction_0.mp3",
+   "key": "route.shapeCatcher.reaction.0",
+   "text": "You caught them all!",
+   "duration": 1.72,
+   "mean_db": -16.9,
+   "peak_db": -2.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_shapeCatcher_reaction_1.mp3",
+   "key": "route.shapeCatcher.reaction.1",
+   "text": "What a great catcher!",
+   "duration": 2.19,
+   "mean_db": -19.6,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_shapeCatcher_reaction_2.mp3",
+   "key": "route.shapeCatcher.reaction.2",
+   "text": "All the shapes are home!",
+   "duration": 1.96,
+   "mean_db": -18.8,
+   "peak_db": -1.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_soundboard_reaction_0.mp3",
+   "key": "route.soundboard.reaction.0",
+   "text": "What a silly song!",
+   "duration": 2.12,
+   "mean_db": -20.7,
+   "peak_db": -1.3,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_soundboard_reaction_1.mp3",
+   "key": "route.soundboard.reaction.1",
+   "text": "So many funny sounds!",
+   "duration": 2.43,
+   "mean_db": -20.3,
+   "peak_db": -2.4,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_soundboard_reaction_2.mp3",
+   "key": "route.soundboard.reaction.2",
+   "text": "Ha! Again?",
+   "duration": 1.49,
+   "mean_db": -20.5,
+   "peak_db": -0.7,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_spinningWheel_reaction_0.mp3",
+   "key": "route.spinningWheel.reaction.0",
+   "text": "Look what you spun!",
+   "duration": 1.88,
+   "mean_db": -18.5,
+   "peak_db": -1.5,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_spinningWheel_reaction_1.mp3",
+   "key": "route.spinningWheel.reaction.1",
+   "text": "Round and round and stop!",
+   "duration": 3.16,
+   "mean_db": -18.6,
+   "peak_db": -0.9,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_route_spinningWheel_reaction_2.mp3",
+   "key": "route.spinningWheel.reaction.2",
+   "text": "What a lucky spin!",
+   "duration": 2.12,
+   "mean_db": -19.0,
+   "peak_db": -1.3,
+   "problems": []
+  }
+ ]
+}
