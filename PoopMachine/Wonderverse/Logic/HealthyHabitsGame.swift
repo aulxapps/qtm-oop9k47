@@ -9,12 +9,12 @@ enum HealthyHabitsGame {
         [.carry("snack", ["apple", "carrot", "water"]), .tap("munch", 3)],
     ]
     static let lines: [String: String] = [
-        "ready": "Time to brush teeth! Bring the toothbrush and the toothpaste.",
-        "brush": "Press to brush. Round and round!",
-        "rinse": "Bring the cup to rinse.",
+        "ready": "Time to brush teeth! Bring the toothbrush and a tiny bit of toothpaste.",
+        "brush": "Press to brush. Little circles on every tooth!",
+        "rinse": "Spit out the extra toothpaste. No need to rinse! Put the cup away.",
         "soapup": "Time to wash hands! Bring the soap.",
-        "scrub": "Press to scrub. Rub, rub, rub!",
-        "dryhands": "Dry with the towel.",
+        "scrub": "Press to scrub. Fronts, backs and in between the fingers!",
+        "dryhands": "Rinse off the bubbles with water, then dry with the towel.",
         "snack": "Snack time! Bring the apple, the carrot and the water.",
         "munch": "Press to munch. Crunch, crunch!",
     ]

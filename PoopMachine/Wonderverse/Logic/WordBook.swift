@@ -20,6 +20,12 @@ enum WordBook {
     }
     static var totalWords: Int { categories.reduce(0) { $0 + $1.words.count } }
 
+    /// Phase 3 accuracy: words the device voice may say wrongly, spoken from Australian-English IPA until a recording
+    /// exists ("lead" is a dog's lead, not the metal; native animal names with their Australian stress).
+    static let pronunciation: [String: String] = [
+        "lead": "liːd", "galah": "ɡəˈlɑː", "echidna": "əˈkɪdnə", "quokka": "ˈkwɔkə", "goanna": "ɡəʉˈænə",
+    ]
+
     /// Bundle art name for a word: the same rule as every other room object ("obj_ice_cream").
     static func slug(_ word: String) -> String {
         "obj_" + word.lowercased().replacingOccurrences(of: " ", with: "_").replacingOccurrences(of: "'", with: "").replacingOccurrences(of: "-", with: "")

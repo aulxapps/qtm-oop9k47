@@ -9,8 +9,8 @@ enum PottyGame {
     ]
     static let lines: [String: String] = [
         "sit": "Press to sit down.",
-        "go": "Now we wait and try. Press, press, press.",
-        "wipe": "All done! Bring the paper to wipe.",
+        "go": "Now we sit and try, nice and relaxed. Take your time, and press when you're ready.",
+        "wipe": "All done! Bring the paper to wipe, front to back.",
         "flush": "Press to flush. Bye bye!",
         "wash": "Wash hands with soap, then dry with the towel.",
         "step": "The big toilet! Bring the step stool.",

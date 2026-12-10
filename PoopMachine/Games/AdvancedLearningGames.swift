@@ -30,11 +30,12 @@ final class TraceGame: MiniGame {
 
     private static let glyphs: [Glyph] = [
         Glyph(label: "A", say: "A! A is for Apple!", emoji: "🍎",
-              strokes: [pts([(0.1, 0.95), (0.5, 0.05), (0.9, 0.95)]), pts([(0.28, 0.62), (0.72, 0.62)])]),
+              // taught from the top: down to the left, down to the right, then across (phase 3 accuracy)
+              strokes: [pts([(0.5, 0.05), (0.1, 0.95)]), pts([(0.5, 0.05), (0.9, 0.95)]), pts([(0.28, 0.62), (0.72, 0.62)])]),
         Glyph(label: "1", say: "One! You wrote number one!", emoji: "☝️",
               strokes: [pts([(0.3, 0.25), (0.55, 0.05), (0.55, 0.95)])]),
         Glyph(label: "O", say: "O! O is for Octopus!", emoji: "🐙",
-              strokes: [arc(0.5, 0.5, 0.4, 0.45, -Double.pi / 2, 1.5 * Double.pi)]),
+              strokes: [arc(0.5, 0.5, 0.4, 0.45, -Double.pi / 2, -2.5 * Double.pi)]),     // from the top, round to the left (anticlockwise)
         Glyph(label: "L", say: "L! L is for Lion!", emoji: "🦁",
               strokes: [pts([(0.25, 0.05), (0.25, 0.95), (0.8, 0.95)])]),
         Glyph(label: "C", say: "C! C is for Cow!", emoji: "🐮",
@@ -163,7 +164,7 @@ final class TraceGame: MiniGame {
 
     private func visit(_ p: CGPoint) {
         guard doneAt == nil else { return }
-        let r = box.width * 0.1
+        let r = max(box.width * 0.1, 36)                      // forgiving: at least a toddler's fingertip (phase 3)
         var newly = 0
         for i in checkpoints.indices where !checkpoints[i].hit && distance(checkpoints[i].p, p) < r {
             checkpoints[i].hit = true

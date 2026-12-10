@@ -584,7 +584,28 @@ final class WritingGardenScene: PlaygroundScene {
         let box = glyph.boundingBoxOfPath
         var y = box.minY
         while y < box.maxY { var x = box.minX; while x < box.maxX { if glyph.contains(CGPoint(x: x, y: y)) { samples.append(CGPoint(x: x, y: y)) }; x += 22 }; y += 22 }
+        showStart(for: ch, in: box)
         Phonics.shared.letterWord(ch, word: "Trace the letter \(ch)!"); lastReplayAt = t
+    }
+
+    /// Phase 3 accuracy: a green start dot and an arrow for the first stroke (WritingFormation), the same way the letter
+    /// is formed in Trace Letters. It pulses gently (still under Reduce Motion) and dims once tracing begins.
+    private func showStart(for ch: Character, in box: CGRect) {
+        guard let st = WritingFormation.start(for: ch) else { return }
+        let want = WritingFormation.point(st, in: box)
+        let p = samples.min { hypot($0.x - want.x, $0.y - want.y) < hypot($1.x - want.x, $1.y - want.y) } ?? want   // always on the letter
+        let marker = SKNode(); marker.position = p; marker.zPosition = 30; marker.name = "formationStart"
+        let dot = SKShapeNode(circleOfRadius: 20)
+        dot.fillColor = UIColor(red: 0.62, green: 0.88, blue: 0.66, alpha: 1); dot.strokeColor = .white; dot.lineWidth = 5
+        marker.addChild(dot)
+        let a = WritingFormation.angle(st)
+        let tri = CGMutablePath(); tri.move(to: CGPoint(x: 14, y: 0)); tri.addLine(to: CGPoint(x: -8, y: 10)); tri.addLine(to: CGPoint(x: -8, y: -10)); tri.closeSubpath()
+        let arrow = SKShapeNode(path: tri)
+        arrow.fillColor = UIColor(red: 0.62, green: 0.88, blue: 0.66, alpha: 1); arrow.strokeColor = .white; arrow.lineWidth = 3
+        arrow.position = CGPoint(x: cos(a) * 40, y: sin(a) * 40); arrow.zRotation = a
+        marker.addChild(arrow)
+        if !CalmMotion.enabled { dot.run(.repeatForever(.sequence([.scale(to: 1.15, duration: 0.6), .scale(to: 1, duration: 0.6)]))) }
+        garden.addChild(marker)
     }
 
     private func replayPrompt() {
@@ -608,6 +629,7 @@ final class WritingGardenScene: PlaygroundScene {
         guard traceTouch == nil, let t0 = touches.first else { return }
         let p = t0.location(in: self)
         if replayBadge.contains(p) { replayPrompt(); return }
+        garden.childNode(withName: "formationStart")?.run(.fadeAlpha(to: 0.35, duration: 0.3))   // started: the dot steps back
         traceTouch = t0; grow(at: p)
     }
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {

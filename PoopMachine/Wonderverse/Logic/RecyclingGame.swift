@@ -1,6 +1,8 @@
 import Foundation
 
 /// Little Recycling Centre (`recyclingCentre`): the table of rounds for the shared QuizGame. Each thing goes in the right bin: paper, bottles and cans, or food.
+/// Phase 3 accuracy: bins are named by what goes in them, never by a lid colour, because Australian councils differ
+/// (yellow mixed recycling, blue paper, purple glass, green food and garden); the trip ends by asking a grown-up.
 enum RecyclingGame {
     /// Pictures of things (`obj_<word>`) and of this game's own art (`recycling_<key>`), with development stand-ins.
     static let standIns: [String: String] = ["newspaper": "📰", "bottle": "🍾", "peel": "🍌", "box": "📦", "jar": "🫙", "core": "🍏", "envelope": "✉️", "can": "🥫", "leaves": "🍂", "eggshell": "🥚"]
@@ -20,9 +22,9 @@ enum RecyclingGame {
         "eggshell": "Where does the egg shell go?",
     ]
     static let names: [String: String] = [
-        "paper": "the paper bin",
-        "bottles": "the bottles and cans bin",
-        "food": "the food and garden bin",
+        "paper": "the paper and cardboard bin",
+        "bottles": "the bottles, jars and cans bin",
+        "food": "the food and garden scraps bin",
     ]
     static let answers: [String: String] = [
         "newspaper": "paper",

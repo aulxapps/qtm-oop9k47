@@ -179,7 +179,7 @@ final class FirstWordsScene: PlaygroundScene {
         let id = ObjectIdentifier(o)
         if AlphabetLoop.shouldSpeak(now: t, lastSpoken: lastSpoken[id]) {
             if LearningNarration.enabled { LearningNarrator.shared.say(vocabularyLines(o.word, includeFact: includeFact)) }
-            else { Phonics.shared.say(o.word) }
+            else { Phonics.shared.say(o.word, ipa: WordBook.pronunciation[o.word]) }
             lastSpoken[id] = t
         }
         if progress.hear(o.word) { progress.save(); refreshProgress() }

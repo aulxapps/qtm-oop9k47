@@ -1,6 +1,8 @@
 import Foundation
 
 /// Little Road Safety Town (`roadSafetyTown`): the table of rounds for the shared QuizGame. Little moments near the road: choose the safe thing to do.
+/// Phase 3 accuracy: pedestrian lights are the red/green PERSON, crossing always means looking both ways and holding a
+/// grown-up's hand, and little children ride buckled into a car seat (Australian road-safety messages for under-5s).
 enum RoadSafetyGame {
     /// Pictures of things (`obj_<word>`) and of this game's own art (`road_<key>`), with development stand-ins.
     static let standIns: [String: String] = [:]
@@ -8,7 +10,7 @@ enum RoadSafetyGame {
     /// Choices the app draws itself (no art file).
     static let drawn: [String: String] = [:]
     static let questions: [String: String] = [
-        "redlight": "The light is red. What do we do?",
+        "redlight": "The red person is showing. What do we do?",
         "greenlight": "The green person is showing. What do we do?",
         "crossing": "Where is it safe to cross?",
         "bike": "We ride a bike. What do we wear?",
@@ -19,12 +21,12 @@ enum RoadSafetyGame {
     ]
     static let names: [String: String] = [
         "stop": "stop and wait",
-        "walk": "walk across holding hands",
+        "walk": "look both ways, then walk across holding hands",
         "run": "run",
-        "zebra": "at the crossing",
+        "zebra": "at the crossing, with a grown-up",
         "road": "between the cars",
         "helmet": "a helmet",
-        "seatbelt": "click the seatbelt",
+        "seatbelt": "buckle up in the car seat",
         "cap": "a cap",
         "ask": "ask a grown-up",
         "chase": "run after it",

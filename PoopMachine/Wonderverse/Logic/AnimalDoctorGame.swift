@@ -11,10 +11,10 @@ enum AnimalDoctorGame {
     static let lines: [String: String] = [
         "listen": "Bring the stethoscope to listen.",
         "heartbeat": "Press to hear the heart. Boom, boom, boom.",
-        "care": "Now the thermometer and a plaster.",
+        "care": "Now the thermometer, and a soft bandage.",
         "cuddle": "Press for a gentle cuddle.",
-        "clean": "Kitten has a sore paw. Bring the cotton and the water.",
-        "wrap": "Wrap it with a bandage.",
+        "clean": "Pretend time! Kitten has a sore paw. Bring the cotton and the water.",
+        "wrap": "Wrap it gently with a bandage. If a real pet is hurt, tell a grown-up.",
         "ears": "Bunny is here for a check-up. Press to look in the ears.",
         "treat": "A carrot for a brave bunny!",
     ]

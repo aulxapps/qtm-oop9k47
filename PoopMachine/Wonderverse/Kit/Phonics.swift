@@ -68,6 +68,17 @@ final class Phonics: NSObject {
         synth.speak(utterance(text))
     }
 
+    /// A word whose device-voice pronunciation needs help (WordBook.pronunciation): the approved recording when there is
+    /// one, otherwise the device voice reading the given IPA ("lead" as in a dog's lead, never the metal).
+    func say(_ text: String, ipa: String?) {
+        guard let ipa else { say(text); return }
+        guard !muted else { return }
+        LearningNarrator.shared.stop()
+        stop(); VoiceLibrary.shared.stop()
+        if VoiceLibrary.shared.playTeacherLineIfRecorded(text) { return }
+        synth.speak(utterance(text, ipa: ipa))
+    }
+
     /// Just the sound of a letter, e.g. sound("m") → "mmm".
     func sound(_ letter: Character, interrupt: Bool = true) {
         guard !muted, let ipa = Self.ipa[Character(letter.lowercased())] else { return }
