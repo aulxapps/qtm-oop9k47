@@ -290,6 +290,7 @@ final class AnimalKingdomScene: PlaygroundScene {
 final class DinoNurseryScene: PlaygroundScene {
     private var bath: PlayTarget!
     private var hatched = 0
+    private var eggsRestUntil: TimeInterval = 0                 // DinoNurseryPolish.hold: the hatch is enjoyed first
 
     // VoiceOver: every finger action has a named action (tap an egg, feed, bath, ball), and the summary says how far along.
     private var eggs: [PlayObject] { playground.objects.filter { if case .egg = $0.behaviour { return true }; return false } }
@@ -353,9 +354,18 @@ final class DinoNurseryScene: PlaygroundScene {
         Phonics.shared.say("Tap the eggs to help them hatch!")
     }
 
+    /// While a new baby says hello, the other eggs rest: a tap only twinkles (DinoNurseryPolish.hold).
+    override func handleTap(at p: CGPoint) -> Bool {
+        guard DinoNurseryPolish.eggsRest(now: t, until: eggsRestUntil),
+              let e = eggs.first(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < $0.size.width * 0.6 }) else { return false }
+        Burst.emit(.sparkles, at: e.position, in: self, count: CalmMotion.enabled ? 0 : 3)
+        return true
+    }
+
     override func playgroundHatched(_ o: PlayObject) {
         hatched += 1
         o.colorBlendFactor = 0                                                     // the baby keeps its own colours
+        hatchWow(o)
         ArtLoader.play("\(o.art)_happy", on: o)
         Sfx.fx(.dinoRoar, volume: 0.7)                                            // a tiny baby-dinosaur roar (dinosaurs only)
         run(.wait(forDuration: 1.1)) { Phonics.shared.say("Hello, baby dinosaur!") }   // after the roar, never over it
@@ -367,6 +377,20 @@ final class DinoNurseryScene: PlaygroundScene {
             }
             run(.wait(forDuration: 20)) { [weak self] in self?.layEggs() }
         }
+    }
+
+    /// Wow (ChatGPT review): the baby rises out of its shell and stretches as it says hello; the other eggs rest.
+    /// Reduce Motion: no rise or stretch, the baby glows in softly instead.
+    private func hatchWow(_ o: PlayObject) {
+        let P = DinoNurseryPolish.self
+        eggsRestUntil = t + P.hold
+        guard !CalmMotion.enabled else {
+            o.alpha = 0.6; o.run(.fadeAlpha(to: 1, duration: 0.4))
+            return
+        }
+        let up = o.size.height * P.rise
+        o.run(.sequence([.group([.moveBy(x: 0, y: up, duration: 0.3), .scaleX(to: 1 - P.stretch / 2, y: 1 + P.stretch, duration: 0.3)]),
+                         .scale(to: 1, duration: 0.25), .moveBy(x: 0, y: -up, duration: 0.3)]))
     }
     override func playgroundFed(_ food: PlayObject, to eater: PlayObject) {
         Sfx.fx(.munch)
