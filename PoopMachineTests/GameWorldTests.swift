@@ -36,3 +36,25 @@ final class GameWorldTests: XCTestCase {
         }
     }
 }
+
+extension GameWorldTests {
+    func testEveryWeatherHappensWhenTheRightThingIsChosen() {
+        for prompt in Set(WeatherGame.rounds.map(\.prompt)) {
+            let fx = WeatherGame.effect[prompt].flatMap(WorldFX.Kind.init(rawValue:))
+            XCTAssertNotNil(fx, "\(prompt) has no weather effect")
+        }
+        XCTAssertEqual(Set(WeatherGame.effect.values).count, 4, "sun, rain, snow and wind each look different")
+    }
+
+    func testTheShelfHoldsAWholeTripWithoutOverlap() {
+        for (w, h) in [(60.0, 120.0), (90.0, 300.0), (200.0, 420.0)] {
+            let r = CGRect(x: 0, y: 0, width: w, height: h)
+            for n in [3, 4, 5] {
+                let slots = WorldFX.shelfSlots(in: r, count: n), side = WorldFX.shelfSide(in: r, count: n)
+                XCTAssertEqual(slots.count, n)
+                for (a, b) in zip(slots, slots.dropFirst()) { XCTAssertGreaterThanOrEqual(b.y - a.y, side, "\(w)x\(h) n\(n): items overlap") }
+                for p in slots { XCTAssertTrue(r.insetBy(dx: -0.5, dy: -0.5).contains(p)) }
+            }
+        }
+    }
+}

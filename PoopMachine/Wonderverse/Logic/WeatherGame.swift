@@ -29,3 +29,8 @@ enum WeatherGame {
         .init("snowy", ["mittens", "umbrella", "sunhat"], 0),
     ]
 }
+
+extension WeatherGame {
+    /// The weather that happens in the world when the child picks the right thing for it (phase 1 world).
+    static let effect: [String: String] = ["sunny": "sun", "rainy": "rain", "snowy": "snow", "windy": "wind"]
+}
