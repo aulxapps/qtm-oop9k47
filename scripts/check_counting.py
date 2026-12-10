@@ -38,7 +38,9 @@ for a in ['"Count one more"', '"Count with me"', '"Start again"']: check(a in S,
 check(S.count('CalmMotion.enabled') >= 4, 'Reduce Motion: no floating, flying or bouncing')
 check('physicsWorld.gravity = .zero' in S, 'nothing falls into the basket by itself')
 # --- candidate art: count_* only through the gate; never original-game code; App Store builds draw shapes
-check(len(re.findall(r'ArtLoader\.(?:texture|image|exists)\(', S)) == 1 and re.search(r'private static func candidate\(_ name: String\) -> SKTexture\? \{\s*GameCatalog\.showsCandidateArt \? ArtLoader\.texture\(name\) : nil', S) and re.search(r'static var showsCandidateArt: Bool \{\s*#if OOPSY_INTERNAL\s*return true\s*#else\s*return showsInDevelopment', GC),
+# a second loader is allowed only for the owner-approved ClassicArt pictures (abacus, bead), never a count_* name
+_approved = re.search(r'private static func approved\(_ name: String\) -> SKTexture\? \{\s*ClassicArt\.isApproved\(name\) \? ArtLoader\.texture\(name\) : nil', S)
+check(len(re.findall(r'ArtLoader\.(?:texture|image|exists)\(', S)) == (2 if _approved else 1) and re.search(r'private static func candidate\(_ name: String\) -> SKTexture\? \{\s*GameCatalog\.showsCandidateArt \? ArtLoader\.texture\(name\) : nil', S) and re.search(r'static var showsCandidateArt: Bool \{\s*#if OOPSY_INTERNAL\s*return true\s*#else\s*return showsInDevelopment', GC),
       'count_* art must load only through candidate(_:) (internal / DEBUG)')
 for n in ['count_bg', 'count_basket', 'count_number_']: check(f'Self.candidate("{n}' in S, f'{n} wired through the gate')
 check('FXTexture.cartoon(thing.cartoon)' in S and 'obj_' not in S, 'objects are the original cartoons, never candidate obj_* art')

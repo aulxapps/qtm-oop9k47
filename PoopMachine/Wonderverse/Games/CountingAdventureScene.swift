@@ -24,6 +24,10 @@ final class CountingAdventureScene: PlaygroundScene {
     private static func candidate(_ name: String) -> SKTexture? {
         GameCatalog.showsCandidateArt ? ArtLoader.texture(name) : nil
     }
+    /// Owner-approved ClassicArt pictures only (abacus, counting bead): every build, never a candidate name.
+    private static func approved(_ name: String) -> SKTexture? {
+        ClassicArt.isApproved(name) ? ArtLoader.texture(name) : nil
+    }
 
     private var thing: (word: String, plural: String, cartoon: String) { CountingAdventure.thing(round: roundIndex) }
 
@@ -71,6 +75,12 @@ final class CountingAdventureScene: PlaygroundScene {
                 line.fillColor = UIColor(red: 0.90, green: 0.70, blue: 0.45, alpha: 1); line.strokeColor = .clear; b.addChild(line)
             }
             addChild(b)
+            // ClassicArt: the plush abacus sits in the counting tray, the counting tool the things are counted onto
+            if let ab = Self.approved(ClassicArt.countAbacus) {
+                let side = min(L.basket.height * 1.15, L.basket.width * 0.45)
+                let a = SKSpriteNode(texture: ab); a.size = CGSize(width: side * ab.size().width / max(1, ab.size().height), height: side)
+                a.position = CGPoint(x: L.basket.midX, y: L.basket.midY); a.zPosition = 4; a.alpha = 0.95; addChild(a)
+            }
         }
         basket = PlayTarget(rect: L.basket.insetBy(dx: -16, dy: -16), accepts: { $0.tags.contains("countable") })
         playground.addTarget(basket)
@@ -137,14 +147,35 @@ final class CountingAdventureScene: PlaygroundScene {
         if CalmMotion.enabled { o.position = slot; o.setScale(scale) }
         else { o.run(.group([.move(to: slot, duration: 0.3), .scale(to: scale, duration: 0.3)])) }
         addBadge(n, to: o)
+        dominoWiggle(newest: id)
         showNumber(n)
         Haptics.tap(); Sfx.chime(72 + n)
         if round.isComplete { finishRound(last: n) }
         else { Phonics.shared.say(CountingAdventure.words[n]) }              // the recorded number, once for this object
     }
 
+    /// ClassicArt: each new count nudges the ones already counted, a little domino wiggle of ±8° with a 45 ms stagger; the
+    /// newest hops 12 pt and is back by 300 ms. Reduce Motion: nothing moves (the bead badge fades in instead).
+    private func dominoWiggle(newest id: Int) {
+        guard !CalmMotion.enabled else { return }
+        let a = 8 * CGFloat.pi / 180
+        for (k, other) in round.counted.dropLast().reversed().enumerated() {
+            items[other]?.run(.sequence([.wait(forDuration: 0.045 * Double(k + 1)), .rotate(toAngle: a, duration: 0.05), .rotate(toAngle: -a, duration: 0.08), .rotate(toAngle: 0, duration: 0.05)]))
+        }
+        items[id]?.run(.sequence([.wait(forDuration: 0.3), .moveBy(x: 0, y: 12, duration: 0.15), .moveBy(x: 0, y: -12, duration: 0.15)]))
+    }
+
     private func addBadge(_ n: Int, to o: PlayObject) {
         let r = max(14, o.size.width * 0.22)
+        if let bead = Self.approved(ClassicArt.countBead) {          // one plush counting bead per number
+            let b = SKSpriteNode(texture: bead); b.size = CGSize(width: r * 2.3, height: r * 2.3)
+            b.position = CGPoint(x: o.size.width * 0.38, y: o.size.height * 0.38); b.zPosition = 1
+            let t = SKLabelNode(fontNamed: "AvenirNext-Heavy"); t.text = "\(n)"; t.fontSize = r * 1.1; t.fontColor = PlayArt.ink
+            t.verticalAlignmentMode = .center; t.position = CGPoint(x: 0, y: -r * 0.12); b.addChild(t)
+            if CalmMotion.enabled { b.alpha = 0; b.run(.fadeIn(withDuration: 0.12)) }
+            o.addChild(b)
+            return
+        }
         let badge = SKShapeNode(circleOfRadius: r)
         badge.fillColor = UIColor(red: 0.38, green: 0.28, blue: 0.76, alpha: 1); badge.strokeColor = .white; badge.lineWidth = 3
         badge.position = CGPoint(x: o.size.width * 0.38, y: o.size.height * 0.38); badge.zPosition = 1

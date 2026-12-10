@@ -284,7 +284,10 @@ final class DinoStompGame: MiniGame {
         let walking = abs(targetX - dinoX) > 8 && !airborne
         let bob = walking && !calm ? CGFloat(abs(sin(time * 10))) * 10 : 0
         if time - markAt < 1.2, abs(targetX - dinoX) > 8 {           // footprint at the destination
-            ctx.emoji("🐾", at: CGPoint(x: markX, y: ground + 14), size: 20, opacity: 0.8)
+            let mark = CGPoint(x: markX, y: ground + 14)
+            if !ctx.art("obj_paw", at: mark, size: 22, opacity: 0.8) {    // approved paw print; drawn dots if missing
+                ctx.fill(Path(ellipseIn: CGRect(x: mark.x - 6, y: mark.y - 3, width: 12, height: 9)), with: .color(.brown.opacity(0.6)))
+            }
         }
         if time - tappedAt < 0.3 {                                   // a 5 pt highlight around the tapped dino
             ctx.stroke(Path(ellipseIn: CGRect(x: dinoX - 95, y: dinoY - 175, width: 190, height: 190)), with: .color(.white.opacity(0.8)), lineWidth: 5)

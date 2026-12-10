@@ -28,6 +28,13 @@ WORLD.update({g: 'phase 1 world: next' for g in _W.get('pending', []) if g not i
 _P2 = json.load(open(os.path.join(ROOT, 'art/handoff/phase2_flagships.json'))) if os.path.exists(os.path.join(ROOT, 'art/handoff/phase2_flagships.json')) else {'games': {}, 'pending': []}
 WORLD.update({g: f"phase 2 flagship polish done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})" for g, v in _P2['games'].items()})
 WORLD.update({g: 'phase 2 flagship polish: next' for g in _P2.get('pending', []) if g not in WORLD})
+_ld = lambda p: json.load(open(os.path.join(ROOT, p))) if os.path.exists(os.path.join(ROOT, p)) else {}
+for _name, _p in (('phase 3 educational accuracy', 'art/handoff/phase3_accuracy.json'), ('phase 4 sensory polish', 'art/handoff/phase4_sensory.json')):
+    for g, v in _ld(_p).get('games', {}).items():
+        WORLD[g] = '; '.join(x for x in (WORLD.get(g), f"{_name} done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})") if x)
+# ClassicArt: approved plush pictures with a gameplay job in the original learning games (art/handoff/classic_art.json)
+CLASSIC_ART = {g['game']: g for g in _ld('art/handoff/classic_art.json').get('games', [])}
+CLASSIC_ART_COMMIT = _ld('art/handoff/classic_art.json').get('commit', '')
 ROUTE_AUDIO = {r['route_id']: r for r in json.load(open(os.path.join(ROOT, 'art/handoff/route_audio_manifest.json')))['items']}
 R = lambda p: os.path.join(ROOT, p)
 read = lambda p: open(R(p), encoding='utf-8').read()
@@ -151,8 +158,18 @@ for g in games:
     if gid not in in_scope: blockers.append('outside the current 25-game release list')
     blockers.append('native iPhone/iPad interaction test not run')
     ready = 'build-ready except native test' if blockers == ['native iPhone/iPad interaction test not run'] else 'blocked'
+    ca = CLASSIC_ART.get(gid)
+    anim = f'{clips} clip reference(s)' if clips else 'procedural motion only'
+    art_in_play = ''
+    if ca:
+        have = [n for n in ca['art'] if n in bundle and bundle[n] in approved]
+        art += f"; {len(have)}/{len(ca['art'])} approved plush picture(s) in play ({', '.join(ca['art'])})"
+        if len(have) != len(ca['art']): blockers.insert(0, f"{len(ca['art']) - len(have)} classic play picture(s) not bundled/approved")
+        anim += f"; ChatGPT plush motion with a calm path ({ca['calm']})"
+        art_in_play = f"{ca['gameplay_role']} @ {CLASSIC_ART_COMMIT} (tests: {', '.join(os.path.basename(t) for t in ca['tests'])})"
+        ready = 'build-ready except native test' if blockers == ['native iPhone/iPad interaction test not run'] else 'blocked'
     rows.append(dict(id=gid, title=g['title'], category=g['world'], kind=g['kind'], gameplay=gameplay, gameplay_checks=checks, production_art=art,
-                     placeholders=' '.join(em) or 'none', animation=f'{clips} clip reference(s)' if clips else 'procedural motion only',
+                     art_in_play=art_in_play, placeholders=' '.join(em) or 'none', animation=anim,
                      voice_sfx=voice, integration=('routed' if f else 'not routed') + (', in release list' if gid in in_scope else ', not in release list') + (', inDevelopment' if g['dev'] else ', visible'),
                      review=WORLD.get(gid, ''),
                      native_testing='not run (no Mac/Xcode in this workspace)', readiness=ready, blockers='; '.join(blockers)))
@@ -200,9 +217,9 @@ md = ['# OOPSY 89-game tracker', '',
       f"{sum(r['kind'] == 'premium' for r in rows)} premium, {sum(r['kind'] == 'classic' for r in rows)} original). "
       f"Build-ready except the native test: {n_ready}. Games with emoji placeholders: {sum(r['placeholders'] != 'none' for r in rows)}. "
       f"Placeholder subjects: {len(arows)} ({sum(r['action'].startswith('REUSE') for r in arows)} can reuse approved art, {sum(not r['action'].startswith('REUSE') for r in arows)} need new art).", '',
-      '| Game | Cat. | Gameplay | Production art | Placeholders | Animation | Voice/SFX | Integration | Native test | Readiness |', '|---|---|---|---|---|---|---|---|---|---|']
+      '| Game | Cat. | Gameplay | Production art | Art in play | Placeholders | Animation | Voice/SFX | Integration | Native test | Readiness / blockers |', '|---|---|---|---|---|---|---|---|---|---|---|']
 for r in rows:
-    md.append(f"| {r['title']} (`{r['id']}`) | {r['category']} | {r['gameplay']}; {r['gameplay_checks']} | {r['production_art']} | {r['placeholders']} | {r['animation']} | {r['voice_sfx']}{(' · ' + r['review']) if r['review'] else ''} | {r['integration']} | not run | {r['readiness']}: {r['blockers']} |")
+    md.append(f"| {r['title']} (`{r['id']}`) | {r['category']} | {r['gameplay']}; {r['gameplay_checks']} | {r['production_art']} | {r['art_in_play'] or '—'} | {r['placeholders']} | {r['animation']} | {r['voice_sfx']}{(' · ' + r['review']) if r['review'] else ''} | {r['integration']} | not run | {r['readiness']}: {r['blockers']} |")
 outs = {'docs/GAME_TRACKER.md': '\n'.join(md) + '\n', 'art/handoff/game_tracker.csv': to_csv(rows), 'art/handoff/priority_asset_manifest.csv': to_csv(arows, ASSET_FIELDS)}
 if '--check' in sys.argv:
     stale = [p for p, t in outs.items() if not os.path.exists(R(p)) or open(R(p), encoding='utf-8').read() != t]

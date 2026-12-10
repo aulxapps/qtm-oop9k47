@@ -6,7 +6,7 @@ final class ShapeCatcherGame: MiniGame {
     override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     private enum ShapeKind: CaseIterable { case circle, star, heart, triangle, square, diamond }
 
-    private struct Flight { var from: CGPoint; var start: Double; var duration: Double; var landX: CGFloat }
+    private struct Flight { var from: CGPoint; var start: Double; var duration: Double; var landDX: CGFloat }
     private struct Critter {
         var kind: ShapeKind
         var p: CGPoint
@@ -16,6 +16,7 @@ final class ShapeCatcherGame: MiniGame {
         var born: Double
         var spin: Double
         var flight: Flight?
+        var falling = false
     }
     private struct Caught { var kind: ShapeKind; var swatch: Int; var offset: CGPoint; var rot: Double }
 
@@ -23,6 +24,12 @@ final class ShapeCatcherGame: MiniGame {
     private var caught: [Caught] = []
     private var pendingSpawns: [Double] = []
     private var basketHitAt = -10.0
+    // ClassicArt: the smiling cloud (top 15 %) drops each new shape; the plush basket (bottom 20 %) slides left and
+    // right under a finger to catch them. Tapping a shape still hops it into the basket, as before.
+    private var basketX: CGFloat?
+    private var basketDrag: (id: Int, dx: CGFloat)?
+    private var basketTilt = 0.0
+    private var cloudPuffAt = -10.0
     private var celebratingSince: Double?
     private let goal: Int
     private let onScreen: Int
@@ -38,11 +45,18 @@ final class ShapeCatcherGame: MiniGame {
     private var basket: CGRect {
         let w = min(width * 0.58, 330)
         let h = min(120, height * 0.14)
-        return CGRect(x: width / 2 - w / 2, y: height - h - 46, width: w, height: h)
+        let x = min(max(basketX ?? width / 2, w / 2 + 6), width - w / 2 - 6)   // stays on screen at any width
+        return CGRect(x: x - w / 2, y: height - h - 46, width: w, height: h)
     }
 
+    private var cloudSize: CGFloat { min(width * 0.42, 230, height * 0.14) }
+    private var cloudPoint: CGPoint { CGPoint(x: width / 2, y: playRect.minY + cloudSize * 0.45) }
+    private var hasCloud: Bool { ArtImageCache.has(ClassicArt.catchCloud) }
+    private var fallSpeed: CGFloat { calm ? ClassicArt.calmFall : 150 * CGFloat(config.speed) }
+
     private var arena: CGRect {
-        CGRect(x: 12, y: playRect.minY, width: width - 24, height: max(100, basket.minY - 50 - playRect.minY))
+        let top = playRect.minY + (hasCloud ? cloudSize * 0.7 : 0)
+        return CGRect(x: 12, y: top, width: width - 24, height: max(100, basket.minY - 50 - top))
     }
 
     override func layout(first: Bool) {
@@ -51,19 +65,39 @@ final class ShapeCatcherGame: MiniGame {
         for _ in 0..<onScreen { spawn() }
     }
 
-    private func spawn() {
+    private func roam(_ s: CGFloat) -> CGVector {
+        let ang = rng.range(0, 2 * .pi)
+        return CGVector(dx: CGFloat(cos(ang)) * s, dy: CGFloat(sin(ang)) * s)
+    }
+
+    /// The first shapes start out roaming; every later one drops from the cloud's puff (when the cloud is there).
+    private func spawn(fromCloud: Bool = false) {
         let r = rng.cg(40, 54)
         let a = arena.insetBy(dx: r, dy: r)
-        let ang = rng.range(0, 2 * .pi)
         let s = rng.cg(35, 70) * CGFloat(config.speed)
+        if fromCloud, hasCloud {
+            cloudPuffAt = time
+            let x = cloudPoint.x + rng.cg(-cloudSize * 0.3, cloudSize * 0.3)
+            critters.append(Critter(kind: rng.pick(ShapeKind.allCases), p: CGPoint(x: x, y: cloudPoint.y + cloudSize * 0.15),
+                                    v: CGVector(dx: 0, dy: fallSpeed), r: r, swatch: rng.int(0..<8), born: time, spin: 0,
+                                    flight: nil, falling: true))
+            return
+        }
         critters.append(Critter(kind: rng.pick(ShapeKind.allCases),
                                 p: CGPoint(x: rng.cg(a.minX, a.maxX), y: rng.cg(a.minY, a.maxY)),
-                                v: CGVector(dx: CGFloat(cos(ang)) * s, dy: CGFloat(sin(ang)) * s),
-                                r: r, swatch: rng.int(0..<8), born: time, spin: 0, flight: nil))
+                                v: roam(s), r: r, swatch: rng.int(0..<8), born: time, spin: 0, flight: nil))
+    }
+
+    private func landInBasket(_ c: Critter, dx: CGFloat) {
+        caught.append(Caught(kind: c.kind, swatch: c.swatch, offset: CGPoint(x: dx, y: rng.cg(-6, 14)), rot: calm ? 0 : rng.range(-0.5, 0.5)))
+        basketHitAt = time
+        play(.note(config.scale.midi(caught.count + 2), .xylophone))
+        sparkles(at: CGPoint(x: basket.midX + dx, y: basket.minY), count: 10, color: palette.swatch(c.swatch).lighter(0.3))
+        pendingSpawns.append(time + 0.7)
     }
 
     private func flightPosition(_ f: Flight, _ u: Double) -> CGPoint {
-        let to = CGPoint(x: f.landX, y: basket.minY + 6)
+        let to = CGPoint(x: basket.midX + f.landDX, y: basket.minY + 6)
         let ctrl = CGPoint(x: (f.from.x + to.x) / 2, y: min(f.from.y, to.y) - 160)
         let uu = CGFloat(u), v = 1 - uu
         return CGPoint(x: v * v * f.from.x + 2 * v * uu * ctrl.x + uu * uu * to.x,
@@ -73,10 +107,27 @@ final class ShapeCatcherGame: MiniGame {
     override func update(_ dt: Double) {
         let fdt = CGFloat(dt)
         var landed: [Int] = []
+        var direct: [Int] = []
+        basketTilt *= max(0, 1 - dt * 8)
         for i in critters.indices {
             if let f = critters[i].flight {
-                critters[i].spin += dt * 9
+                critters[i].spin += calm ? 0 : dt * 9
                 if (time - f.start) / f.duration >= 1 { landed.append(i) }
+                continue
+            }
+            if critters[i].falling {
+                // Dropping straight down from the cloud (calm: a steady 80 pt/s, no spin). With the basket under it,
+                // it drops right in; otherwise it bounces off the floor and starts roaming.
+                critters[i].p.y += fallSpeed * fdt
+                let c = critters[i], b = basket
+                let over = abs(c.p.x - b.midX) < b.width * 0.42
+                if over, c.p.y >= b.minY + 4 { direct.append(i); continue }
+                if !over, c.p.y > arena.maxY - c.r {
+                    critters[i].p.y = arena.maxY - c.r
+                    critters[i].falling = false
+                    critters[i].v = roam(rng.cg(35, 70) * CGFloat(config.speed))
+                    critters[i].v.dy = -abs(critters[i].v.dy)
+                }
                 continue
             }
             var c = critters[i]
@@ -87,18 +138,14 @@ final class ShapeCatcherGame: MiniGame {
             if c.p.x > a.maxX - c.r { c.v.dx = -abs(c.v.dx) }
             if c.p.y < a.minY + c.r { c.v.dy = abs(c.v.dy) }
             if c.p.y > a.maxY - c.r { c.v.dy = -abs(c.v.dy) }
-            c.spin = sin(time * 1.5 + Double(i)) * 0.15
+            c.spin = calm ? 0 : sin(time * 1.5 + Double(i)) * 0.15
             critters[i] = c
         }
-        for i in landed.reversed() {
+        for i in (landed + direct).sorted().reversed() {
             let c = critters.remove(at: i)
-            let x = (c.flight?.landX ?? basket.midX) - basket.midX
-            caught.append(Caught(kind: c.kind, swatch: c.swatch,
-                                 offset: CGPoint(x: x, y: rng.cg(-6, 14)), rot: rng.range(-0.5, 0.5)))
-            basketHitAt = time
-            play(.note(config.scale.midi(caught.count + 2), .xylophone))
-            sparkles(at: CGPoint(x: basket.midX + x, y: basket.minY), count: 10, color: palette.swatch(c.swatch).lighter(0.3))
-            pendingSpawns.append(time + 0.7)
+            let dx = c.flight?.landDX ?? max(-basket.width * 0.35, min(basket.width * 0.35, c.p.x - basket.midX))
+            landInBasket(c, dx: dx)
+            if c.flight == nil { FunnyVoice.shared.say("Caught it!", minGap: 3) }
         }
         if caught.count >= goal, celebratingSince == nil {
             celebratingSince = time
@@ -116,21 +163,38 @@ final class ShapeCatcherGame: MiniGame {
         let due = pendingSpawns.filter { $0 <= time }
         if !due.isEmpty {
             pendingSpawns.removeAll { $0 <= time }
-            for _ in due where critters.count < onScreen { spawn() }
+            for _ in due where critters.count < onScreen { spawn(fromCloud: true) }
         }
     }
 
+    override func allowsNavigationSwipe(from p: CGPoint) -> Bool { !basket.insetBy(dx: -20, dy: -20).contains(p) }
+
     override func touchBegan(id: Int, at p: CGPoint) {
         guard let i = critters.lastIndex(where: { $0.flight == nil && distance($0.p, p) < $0.r * 1.35 }) else {
+            if basketDrag == nil, basket.insetBy(dx: -20, dy: -24).contains(p) {
+                basketDrag = (id, basket.midX - p.x)
+                return
+            }
             tapFeedback(at: p)
             return
         }
-        let landX = basket.midX + rng.cg(-basket.width * 0.3, basket.width * 0.3)
-        critters[i].flight = Flight(from: critters[i].p, start: time, duration: 0.65, landX: landX)
+        critters[i].falling = false
+        let landDX = rng.cg(-basket.width * 0.3, basket.width * 0.3)
+        critters[i].flight = Flight(from: critters[i].p, start: time, duration: 0.65, landDX: landDX)
         ring(at: critters[i].p, color: palette.color(critters[i].swatch))
         play(.boing, minInterval: 0.08)
         Haptics.tap()
     }
+
+    override func touchMoved(id: Int, to p: CGPoint) {
+        guard let d = basketDrag, d.id == id else { return }
+        let old = basket.midX
+        basketX = p.x + d.dx
+        if !calm { basketTilt = max(-1, min(1, basketTilt + Double(basket.midX - old) / 40)) }   // up to ±8° while dragging
+    }
+
+    override func touchEnded(id: Int, at p: CGPoint) { if basketDrag?.id == id { basketDrag = nil } }
+    override func touchCancelled(id: Int) { if basketDrag?.id == id { basketDrag = nil } }
 
     private func path(_ kind: ShapeKind, _ c: CGPoint, _ r: CGFloat) -> Path {
         switch kind {
@@ -159,7 +223,14 @@ final class ShapeCatcherGame: MiniGame {
 
     override func draw(_ ctx: GraphicsContext) {
         let b = basket
-        let squash = CGFloat(Anim.bounce(time - basketHitAt, freq: 16, damping: 6)) * 0.12
+        let squash = calm ? 0 : CGFloat(Anim.bounce(time - basketHitAt, freq: 16, damping: 6)) * 0.12
+
+        if hasCloud {
+            // The cloud puffs its cheeks (115 % wide) as it lets each shape go; calm: it stays still.
+            let puff = calm ? CGSize(width: 1, height: 1) : ClassicArt.squash(time - cloudPuffAt, sx: 1.15, sy: 0.95, duration: 0.4)
+            _ = ctx.art(ClassicArt.catchCloud, at: cloudPoint, size: cloudSize, scaleX: puff.width, scaleY: puff.height,
+                        shadow: ClassicArt.cloudShadow)
+        }
 
         // Caught shapes peek out of the basket (drawn behind its front).
         for item in caught {
@@ -167,6 +238,21 @@ final class ShapeCatcherGame: MiniGame {
             drawCritter(ctx, kind: item.kind, at: p, r: 26, swatch: item.swatch, rotation: item.rot, laughing: celebratingSince != nil)
         }
 
+        let th = time - basketHitAt
+        if !calm, ArtImageCache.has(ClassicArt.catchBasket) {
+            // Plush basket: on a catch it squashes to 112 % × 85 % (back in 220 ms) and does a 12 pt bottom wiggle
+            // over 350 ms; it leans up to ±8° while dragged. Caught shapes sit behind its front rim.
+            let sq = ClassicArt.squash(th, sx: 1.12, sy: 0.85, duration: 0.22)
+            let wig = th >= 0 && th < 0.35 ? CGFloat(sin(th / 0.35 * 4 * .pi)) * 12 * CGFloat(1 - th / 0.35) : 0
+            _ = ctx.art(ClassicArt.catchBasket, at: CGPoint(x: b.midX + wig, y: b.midY - b.height * 0.05 + b.height * (1 - sq.height) * 0.5),
+                        size: b.width * 0.95, rotation: basketTilt * 8 * .pi / 180, scaleX: sq.width, scaleY: sq.height,
+                        shadow: ClassicArt.contact)
+        } else if calm, ctx.art(ClassicArt.catchBasket, at: CGPoint(x: b.midX, y: b.midY - b.height * 0.05), size: b.width * 0.95,
+                                 shadow: ClassicArt.contact) {
+            if th >= 0, th < 0.15 {                                  // calm: a 150 ms success highlight, no wobble
+                ctx.stroke(Path(roundedRect: b.insetBy(dx: -6, dy: -6), cornerRadius: 24), with: .color(.white), lineWidth: 4)
+            }
+        } else {
         var bc = ctx
         bc.translateBy(x: b.midX, y: b.maxY)
         bc.scaleBy(x: 1 + squash, y: 1 - squash)
@@ -189,6 +275,7 @@ final class ShapeCatcherGame: MiniGame {
         }
         bc.fill(Path(roundedRect: CGRect(x: local.minX - 8, y: local.minY - 8, width: b.width + 16, height: 18), cornerRadius: 9),
                 with: .color(Color(hue: 0.09, saturation: 0.5, brightness: 0.85)))
+        }
 
         // Progress dots under the basket.
         for k in 0..<goal {

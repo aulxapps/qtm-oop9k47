@@ -859,6 +859,158 @@
    "sha256": "0e98a69768250eb8b5d11311f1a3aa189eeb5f29cefcd95b5dbedc6bf90f8ce2",
    "for_game": "paintStudio",
    "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_alphabet_balloon.png": {
+   "name": "obj_stitched_alphabet_balloon",
+   "source": "obj_stitched_alphabet_balloon",
+   "source_sha256": "9f055da1ed4f9c8af10733699ae3e93c86cdcc4da58196ca12d99bcfe20c77b6",
+   "sha256": "662f1a62e40f5923d3c8d77e2b1a3dfff2d427e1a2ce5ce17e1464fa9854f5ac",
+   "for_game": "abc",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/abc_pastel_party_bunting.png": {
+   "name": "abc_pastel_party_bunting",
+   "source": "abc_pastel_party_bunting",
+   "source_sha256": "412a7dced7bffaaf620b4780ac54078427369e7faaf601cef7a1ff2b16cb5515",
+   "sha256": "47bef46b63e9d03ea4a55e1ded6fd3efb446b57c49d8a9c8a8b82e1292ec2e00",
+   "for_game": "abc",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_magic_pencil.png": {
+   "name": "obj_plush_magic_pencil",
+   "source": "obj_plush_magic_pencil",
+   "source_sha256": "c6b2ad55f29e33cb3fcebcd1c264d312bad620c1e8f7901f23f52ad36c09f0cf",
+   "sha256": "3f8818493c1f77127775ff91bf571249cdd3ff4847737dc149b674386b3aa047",
+   "for_game": "traceLetters",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_gold_star.png": {
+   "name": "obj_stitched_gold_star",
+   "source": "obj_stitched_gold_star",
+   "source_sha256": "f61d8ab5b4f8b1ac17fe26daef1365736504878c3cda7b86f2d6930094b2eedb",
+   "sha256": "05e16339e690d4bb8fe74e276bbff30fb0b14ce1d522717cd4906dc865b31f5b",
+   "for_game": "traceLetters",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_counting_bead.png": {
+   "name": "obj_plush_counting_bead",
+   "source": "obj_plush_counting_bead",
+   "source_sha256": "2810b398de192d81a9ec1f5d749c363f4c1af9b702ee4221982e34c0b83ed537",
+   "sha256": "8ab09ac826c0a0001410a1b815d859a994a4edb8def90f92109f84954f6aaa16",
+   "for_game": "counting",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_abacus.png": {
+   "name": "obj_pastel_abacus",
+   "source": "obj_pastel_abacus",
+   "source_sha256": "aa94b3781bd3b489b72c5cecd0c38f9e5d2b799d7defbac4de374dc75f6e5705",
+   "sha256": "727983beca78d33b4e00ff8a6a8e190b59b8c2724165b526fdf50d4f0356e050",
+   "for_game": "counting",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_lavender_hexagon.png": {
+   "name": "obj_plush_lavender_hexagon",
+   "source": "obj_plush_lavender_hexagon",
+   "source_sha256": "e8e135aba4bfbee32526227316cd05ead3dbbca352672fc2b1274f398308211d",
+   "sha256": "a9e4067344fe54d62be94e6a98bb7d18880064f4c1434bdc5a41f627251badac",
+   "for_game": "colorsShapes",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_peach_oval.png": {
+   "name": "obj_stitched_peach_oval",
+   "source": "obj_stitched_peach_oval",
+   "source_sha256": "f7de8fd3ed11f9870b762d5840e48890480b39c75e3df188a03049cea3c6f985",
+   "sha256": "e7b572c0b1c4870c2284e49209d53349b63e821bfbd90d8239ce1db9d01b755c",
+   "for_game": "colorsShapes",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_sorting_bucket.png": {
+   "name": "obj_plush_sorting_bucket",
+   "source": "obj_plush_sorting_bucket",
+   "source_sha256": "e201f241b962537e325ac556063ed2f676f4c4cf26b80e000bae3e413bfbfa1c",
+   "sha256": "2b9fd128df4c160a58b9eafc4ccb206cbe463fe80440295b7659c9a66a781947",
+   "for_game": "colorSort",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_pastel_ball.png": {
+   "name": "obj_stitched_pastel_ball",
+   "source": "obj_stitched_pastel_ball",
+   "source_sha256": "1a5a55034814e90cf7db6c4b354b81f46f063def733705a2f4e4b231654c3625",
+   "sha256": "eb1c8bf6d503eca17b61e3bc65ea5c8228937af927b394a048e0e6327329bd5a",
+   "for_game": "colorSort",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/shadowMatch_plush_display_platform.png": {
+   "name": "shadowMatch_plush_display_platform",
+   "source": "shadowMatch_plush_display_platform",
+   "source_sha256": "5353b6c42bff6437224873238520147ec87cebe16caab371b95b703288f68092",
+   "sha256": "826a94554f61caa23b30238fec4d6c9ded9d18e26e90217b084cac61141ec622",
+   "for_game": "shadowMatch",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_hand.png": {
+   "name": "obj_plush_hand",
+   "source": "obj_plush_hand",
+   "source_sha256": "1e084f4d2bc50b1962edda10ffe978d541f5646612dbc12cc1646c5a5a5bf618",
+   "sha256": "6adb013c2584c6a904beaa5ee40f4c0c3dcb961c9dd0e164fb3da568fb1e939a",
+   "for_game": "bodyParts",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_foot.png": {
+   "name": "obj_plush_foot",
+   "source": "obj_plush_foot",
+   "source_sha256": "cf8e358985240981c4df707049429578a8a51c380ba81e8f3ed8e9ff26e515d3",
+   "sha256": "a0a931b13740b3a08bb12bc230736069cbb140a4118347a69f3203132ec590e8",
+   "for_game": "bodyParts",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_comfort_cloud.png": {
+   "name": "obj_plush_comfort_cloud",
+   "source": "obj_plush_comfort_cloud",
+   "source_sha256": "315178fdfcda3767765baea26b0f876605557b228d653c06eb41a89bc4cd67e8",
+   "sha256": "69d53b5afd88545d7fdffc12535c9506f93da1320af9ad8cce573eec34c6e942",
+   "for_game": "feelings",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_feelings_heart.png": {
+   "name": "obj_stitched_feelings_heart",
+   "source": "obj_stitched_feelings_heart",
+   "source_sha256": "299125e2c094bd9f35a46f70a7572ff79aa7399df93d07e6303de6a2ccc4bd6e",
+   "sha256": "1eb7c491c5affec259a25949a566c85347973e936d269b42e8028a35254a7286",
+   "for_game": "feelings",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/animalSafari_plush_acacia_tree.png": {
+   "name": "animalSafari_plush_acacia_tree",
+   "source": "animalSafari_plush_acacia_tree",
+   "source_sha256": "9d194d1e5a066a190227e46a33ebd0ccda0b52d8dd4e71f478af1c4305f925c3",
+   "sha256": "70ceecd7745b2466e26d526a6c6c7ab8d1aafece089ffc61f7bd6d1f9364a4a5",
+   "for_game": "animalSafari",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_safari_hat.png": {
+   "name": "obj_stitched_safari_hat",
+   "source": "obj_stitched_safari_hat",
+   "source_sha256": "935e9564c1e2921ec2a80179fd95a7e829e6c5b966a61527a638ce13886bb40f",
+   "sha256": "19e05558bae8975bd258688750bb87355665271d5274a99a1f13cbb78ee01a62",
+   "for_game": "animalSafari",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/obj_plush_shape_catching_basket.png": {
+   "name": "obj_plush_shape_catching_basket",
+   "source": "obj_plush_shape_catching_basket",
+   "source_sha256": "27667082ff99b2967e2dad7fde1bd0b38694cbc9ab1ad3139bf3c212185f475c",
+   "sha256": "f26e02da8dc26e476df725db3437092def6c2f6b0e0bec6549ef25f66261f69a",
+   "for_game": "shapeCatcher",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Objects/shapeCatcher_pastel_cloud.png": {
+   "name": "shapeCatcher_pastel_cloud",
+   "source": "shapeCatcher_pastel_cloud",
+   "source_sha256": "088a1c210720197e6e5bef725b30f5098b2f4cb0e96761dc9c4c3e14ee65fde3",
+   "sha256": "bd317000da76124e90b02c475142802b8ebe2c1bce8628acc228c56c45327344",
+   "for_game": "shapeCatcher",
+   "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
   }
  },
  "standing": "Owner, 10 Dec 2026 09:57-09:58 Adelaide, in chat: \"i approve every design chat gpt makes - i like them 100%\" and \"u dont have to ask me to sign off again for designing chat gpt is the boss\". Art generated in the owner's ChatGPT for OOPSY is owner-approved on delivery once it passes intake (scripts/ingest_generated.py --inspect + art/tools/process_incoming.py) and is recorded here with its hash. Plop is still never redrawn."

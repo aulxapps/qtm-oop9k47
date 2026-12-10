@@ -229,9 +229,31 @@ final class TraceGame: MiniGame {
                        style: StrokeStyle(lineWidth: 14, lineCap: .round, lineJoin: .round))
         }
 
+        // ClassicArt: the plush magic pencil leads the way (tip on the next spot, tilted 10° toward the stroke, squashed to
+        // 90 % while a finger traces); the gold star waits at the last spot as the reward. Finished: the pencil dances ±18°
+        // three times over 600 ms and the star grows to 125 % then lands on its head like a crown (calm: still, fades in).
+        let pencilSide = max(56, lw * 1.6)
+        if doneAt == nil, let i = checkpoints.firstIndex(where: { !$0.hit }), let last = checkpoints.last {
+            ctx.art(ClassicArt.traceStar, at: last.p, size: lw * 1.3, shadow: ClassicArt.soft)
+            let tip = checkpoints[i].p
+            let next = checkpoints[min(checkpoints.count - 1, i + 1)].p
+            let lean = calm ? 0 : max(-0.18, min(0.18, Double(next.x - tip.x) / 60)) * (10.0 / 10.3)   // ≤ 10° toward the stroke
+            let press: CGFloat = activeTouchCount > 0 && !calm ? 0.9 : 1
+            ctx.art(ClassicArt.tracePencil, at: CGPoint(x: tip.x + pencilSide * 0.18, y: tip.y - pencilSide * 0.42 * press), size: pencilSide,
+                    rotation: 0.35 + lean, scaleX: 1, scaleY: press, shadow: ClassicArt.soft)
+        }
+        if let d = doneAt, let last = checkpoints.last {
+            let t = time - d
+            let at = CGPoint(x: last.p.x + pencilSide * 0.18, y: last.p.y - pencilSide * 0.42)
+            ctx.art(ClassicArt.tracePencil, at: at, size: pencilSide, rotation: 0.35 + (calm ? 0 : ClassicArt.wiggle(t, degrees: 18, count: 3, duration: 0.6)), shadow: ClassicArt.soft)
+            let grow: CGFloat = calm ? 1 : t < 0.25 ? 1 + 0.25 * CGFloat(sin(t / 0.25 * .pi)) : 1
+            let crown = CGPoint(x: at.x + pencilSide * 0.12, y: at.y - pencilSide * 0.55)
+            ctx.art(ClassicArt.traceStar, at: crown, size: pencilSide * 0.55 * grow, opacity: calm ? min(1, t / 0.18) : 1)
+        }
+
         if doneAt == nil, let i = checkpoints.firstIndex(where: { !$0.hit }) {
             let p = checkpoints[i].p
-            let pulse = 1 + 0.15 * CGFloat(sin(time * 6))
+            let pulse = calm ? 1 : 1 + 0.15 * CGFloat(sin(time * 6))
             ctx.fill(Paths.circle(p, lw * 0.45 * pulse), with: .color(Color(hue: 0.33, saturation: 0.75, brightness: 0.9)))
             ctx.stroke(Paths.circle(p, lw * 0.45 * pulse), with: .color(.white), lineWidth: 4)
             let hop = Int((time * 6).truncatingRemainder(dividingBy: 5))
@@ -403,7 +425,14 @@ final class ShadowMatchGame: MiniGame {
         for (i, pc) in pieces.enumerated() {
             let s = pc.slot
             let r = pieceSize * 0.64
-            ctx.fill(Paths.circle(s, r), with: .color(.white.opacity(0.6)))
+            // ClassicArt: every silhouette stands on the plush display platform (the drop target). A match = a tiny
+            // trampoline: the platform squashes 12 % and widens to 108 % while the piece bounces (calm: still).
+            let tp = pc.placed && !calm ? time - pc.placedAt : -1
+            let tramp = ClassicArt.squash(tp, sx: 1.08, sy: 0.88, duration: 0.45)
+            let base = CGPoint(x: s.x, y: s.y + pieceSize * 0.58)
+            if !ctx.art(ClassicArt.shadowPlatform, at: base, size: pieceSize * 1.25, scaleX: tramp.width, scaleY: tramp.height, shadow: ClassicArt.contact) {
+                ctx.fill(Paths.circle(s, r), with: .color(.white.opacity(0.6)))
+            }
             ctx.stroke(Paths.circle(s, r), with: .color(palette.foreground.opacity(0.3)),
                        style: StrokeStyle(lineWidth: 4, dash: [10, 8]))
             if !pc.placed {
@@ -424,15 +453,26 @@ final class ShadowMatchGame: MiniGame {
         let order = pieces.indices.sorted { layer(pieces[$0]) < layer(pieces[$1]) }
         for i in order {
             let pc = pieces[i]
-            let b = CGFloat(Anim.bounce(time - max(pc.placedAt, pc.pokedAt)))
+            let b = calm ? 0 : CGFloat(Anim.bounce(time - max(pc.placedAt, pc.pokedAt)))
             var scale: CGFloat = 1 + b * 0.35
+            var at = pc.p
+            if pc.placed {
+                let t = time - pc.placedAt
+                if calm {                                             // calm: it crossfades into its silhouette over 180 ms
+                    ctx.emoji(pc.emoji, at: at, size: pieceSize, opacity: min(1, t / 0.18)); continue
+                }
+                at.y -= ClassicArt.hop(t, height: 18, duration: 0.45)     // bounced 18 pt off the platform and caught
+                let shade = 0.10 + 0.12 * min(1, t / 0.45)               // its shadow darkens 10 % → 22 % as it lands
+                ctx.fill(Path(ellipseIn: CGRect(x: pc.slot.x - pieceSize * 0.3, y: pc.slot.y + pieceSize * 0.38, width: pieceSize * 0.6, height: 12)),
+                         with: .color(.black.opacity(shade)))
+            }
             if pc.held {
                 scale = 1.15
                 ctx.fill(Path(ellipseIn: CGRect(x: pc.p.x - 40, y: pc.p.y + pieceSize * 0.45, width: 80, height: 18)),
                          with: .color(.black.opacity(0.15)))
             }
-            let wobble = pc.placed || pc.held ? 0 : sin(time * 2.5 + Double(i)) * 0.08
-            ctx.emoji(pc.emoji, at: pc.p, size: pieceSize, rotation: wobble, scaleX: scale, scaleY: scale)
+            let wobble = pc.placed || pc.held || calm ? 0 : sin(time * 2.5 + Double(i)) * 0.08
+            ctx.emoji(pc.emoji, at: at, size: pieceSize, rotation: wobble, scaleX: scale, scaleY: scale)
         }
     }
 }
@@ -454,7 +494,7 @@ final class ColorSortGame: MiniGame {
         let colour: Int; let shape: FunShape; let home: CGPoint; let phase: Double
         var p: CGPoint; var held = false; var sorted = false; var sortedAt = -10.0
     }
-    private struct Bucket { let colour: Int; let p: CGPoint; var count = 0; var wiggleAt = -10.0 }
+    private struct Bucket { let colour: Int; let p: CGPoint; var count = 0; var wiggleAt = -10.0; var caughtAt = -10.0 }
 
     private var balls: [Ball] = []
     private var buckets: [Bucket] = []
@@ -569,6 +609,7 @@ final class ColorSortGame: MiniGame {
         balls[i].sortedAt = time
         buckets[b].count += 1
         buckets[b].wiggleAt = time
+        buckets[b].caughtAt = time
         guard !silent else { return }
         let col = Self.colours[balls[i].colour]
         play(.plop(i))
@@ -586,7 +627,7 @@ final class ColorSortGame: MiniGame {
         }
         let k = CGFloat(min(1, dt * 7))
         for i in balls.indices where !balls[i].held && !balls[i].sorted {
-            let bob = CGFloat(sin(time * 2 + balls[i].phase)) * 8
+            let bob = calm ? 0 : CGFloat(sin(time * 2 + balls[i].phase)) * 8
             balls[i].p.x += (balls[i].home.x - balls[i].p.x) * k
             balls[i].p.y += (balls[i].home.y + bob - balls[i].p.y) * k
         }
@@ -603,13 +644,32 @@ final class ColorSortGame: MiniGame {
 
     override func draw(_ ctx: GraphicsContext) {
         ctx.bubbleText("Sort!", at: CGPoint(x: width / 2, y: playRect.minY + 34), size: 40, color: palette.color(1))
+        // Balls on their way in are drawn first, so they slip in behind the bucket's front rim.
+        for i in balls.indices where balls[i].sorted { drawBall(ctx, i) }
         for b in buckets {
             let col = Self.colours[b.colour]
-            let wig = Anim.bounce(time - b.wiggleAt, freq: 18, damping: 6) * 0.25
+            let wig = calm ? 0 : Anim.bounce(time - b.wiggleAt, freq: 18, damping: 6) * 0.25
             var c = ctx
-            c.translateBy(x: b.p.x, y: b.p.y)
+            let tc = time - b.caughtAt
+            // ClassicArt: the tinted plush bucket is the drop target. A catch = a round belly (118 % wide) and two
+            // tiny 8 pt hiccup hops over 500 ms; calm keeps it still with a coloured success outline.
+            let hic = calm ? 0 : ClassicArt.hop(tc, height: 8, duration: 0.5, count: 2)
+            let belly = calm ? 1 : ClassicArt.squash(tc, sx: 1.18, sy: 0.96, duration: 0.5).width
+            c.translateBy(x: b.p.x, y: b.p.y - hic)
             c.rotate(by: .radians(wig))
             let w = bucketW
+            let shade = ClassicArt.Shadow(blur: 6 + 4 * CGFloat(min(1, max(0, 0.5 - tc) / 0.5)), opacity: 0.15, offset: 3)
+            if c.art(ClassicArt.sortBucket, at: CGPoint(x: 0, y: 4), size: w * 1.15, scaleX: belly, tint: col.color.opacity(0.9) , shadow: shade) {
+                if calm, tc >= 0, tc < 0.6 {
+                    c.stroke(Path(ellipseIn: CGRect(x: -w * 0.6, y: -w * 0.55, width: w * 1.2, height: w * 1.15)), with: .color(col.color), lineWidth: 5)
+                }
+                for k in 0..<b.count {
+                    c.fill(Paths.circle(CGPoint(x: CGFloat(k - 1) * 22, y: -w * 0.42), 8), with: .color(.white))
+                }
+                c.draw(Text(col.name).font(.system(size: 22, weight: .heavy, design: .rounded)).foregroundColor(Color(white: 0.15)),
+                       at: CGPoint(x: 0, y: w * 0.62))
+                continue
+            }
             var body = Path()
             body.move(to: CGPoint(x: -w / 2, y: -40))
             body.addLine(to: CGPoint(x: w / 2, y: -40))
@@ -626,26 +686,45 @@ final class ColorSortGame: MiniGame {
             c.draw(Text(col.name).font(.system(size: 22, weight: .heavy, design: .rounded)).foregroundColor(.white),
                    at: CGPoint(x: 0, y: 34))
         }
-        let order = balls.indices.sorted { (balls[$0].held ? 1 : 0) < (balls[$1].held ? 1 : 0) }
-        for i in order {
-            let ball = balls[i]
-            var p = ball.p
-            var r = ballR * (ball.held ? 1.15 : 1)
-            if ball.sorted {
-                let t = time - ball.sortedAt
-                guard t < 0.5 else { continue }
-                if let b = buckets.first(where: { $0.colour == ball.colour }) {
+        let order = balls.indices.filter { !balls[$0].sorted }.sorted { (balls[$0].held ? 1 : 0) < (balls[$1].held ? 1 : 0) }
+        for i in order { drawBall(ctx, i) }
+    }
+
+    /// One sorting thing. Round ones are the tinted stitched ball (the draggable object); the other shapes stay drawn
+    /// so the shape names still teach. Into the bucket: squashed to 80 % tall on landing (calm: a 150 ms fade).
+    private func drawBall(_ ctx: GraphicsContext, _ i: Int) {
+        let ball = balls[i]
+        var p = ball.p
+        var r = ballR * (ball.held ? 1.15 : 1)
+        var fade = 1.0, sy: CGFloat = 1
+        if ball.sorted {
+            let t = time - ball.sortedAt
+            let span = calm ? 0.15 : 0.5
+            guard t < span else { return }
+            if let b = buckets.first(where: { $0.colour == ball.colour }) {
+                if calm {
+                    fade = 1 - t / span
+                } else {
                     let u = CGFloat(Anim.easeOut(t / 0.5))
                     p = CGPoint(x: ball.p.x + (b.p.x - ball.p.x) * u, y: ball.p.y + (b.p.y - 20 - ball.p.y) * u)
                     r *= 1 - u * 0.6
+                    if u > 0.8 { sy = 0.8 }
                 }
             }
-            let col = Self.colours[ball.colour].color
-            ctx.fill(ball.shape.path(p, r), with: .color(col))
-            ctx.stroke(ball.shape.path(p, r), with: .color(Color(white: 0.15)), lineWidth: 3)
-            ctx.fill(Paths.circle(CGPoint(x: p.x - r * 0.35, y: p.y - r * 0.4), r * 0.16), with: .color(.white.opacity(0.6)))
-            ctx.cuteFace(at: CGPoint(x: p.x, y: p.y + r * 0.05), radius: r * 0.7, laughing: ball.held)
         }
+        let col = Self.colours[ball.colour].color
+        if ball.shape == .circle,
+           ctx.art(ClassicArt.sortBall, at: p, size: r * 2.1, scaleY: sy, opacity: fade, tint: col,
+                   shadow: ball.held ? ClassicArt.Shadow(blur: 6, opacity: 0.18, offset: 9) : ClassicArt.soft) {
+            ctx.cuteFace(at: CGPoint(x: p.x, y: p.y + r * 0.05), radius: r * 0.6, laughing: ball.held)
+            return
+        }
+        var c = ctx
+        c.opacity *= fade
+        c.fill(ball.shape.path(p, r), with: .color(col))
+        c.stroke(ball.shape.path(p, r), with: .color(Color(white: 0.15)), lineWidth: 3)
+        c.fill(Paths.circle(CGPoint(x: p.x - r * 0.35, y: p.y - r * 0.4), r * 0.16), with: .color(.white.opacity(0.6)))
+        c.cuteFace(at: CGPoint(x: p.x, y: p.y + r * 0.05), radius: r * 0.7, laughing: ball.held)
     }
 }
 
@@ -664,10 +743,13 @@ final class BodyPartsGame: MiniGame {
     #endif
 
     private enum Part: Int, CaseIterable {
-        case eyes, ears, nose, mouth, hair
-        var name: String { ["eyes", "ears", "nose", "mouth", "hair"][rawValue] }
-        var plural: Bool { self == .eyes || self == .ears }
-        var icon: String { ["👀", "👂", "👃", "👄", "💇"][rawValue] }
+        case eyes, ears, nose, mouth, hair, hands, feet
+        var name: String { ["eyes", "ears", "nose", "mouth", "hair", "hands", "feet"][rawValue] }
+        var plural: Bool { self == .eyes || self == .ears || self == .hands || self == .feet }
+        var icon: String { ["👀", "👂", "👃", "👄", "💇", "", ""][rawValue] }     // hands/feet show their plush picture
+        /// ClassicArt: the plush hand and foot are real answers on the buddy (only when their pictures are bundled).
+        var art: String? { self == .hands ? ClassicArt.bodyHand : self == .feet ? ClassicArt.bodyFoot : nil }
+        static var playable: [Part] { allCases.filter { p in p.art.map { ArtImageCache.has($0) } ?? true } }
     }
 
     private var poked: [Part: Double] = [:]
@@ -682,7 +764,7 @@ final class BodyPartsGame: MiniGame {
 
     override init(config: GameConfig) {
         var r = SeededRandom(seed: config.seed ^ 0xF00D)
-        order = Part.allCases.shuffled(using: &r)
+        order = Part.playable.shuffled(using: &r)
         super.init(config: config)
     }
 
@@ -703,7 +785,15 @@ final class BodyPartsGame: MiniGame {
         case .nose: return CGPoint(x: c.x, y: c.y + r * 0.15)
         case .mouth: return CGPoint(x: c.x, y: c.y + r * 0.52)
         case .hair: return CGPoint(x: c.x, y: c.y - r * 1.0)
+        case .hands: return limb(.hands, side: -1)
+        case .feet: return limb(.feet, side: -1)
         }
+    }
+
+    /// Where a plush hand or foot sits: hands out to the sides below the ears, feet under the chin.
+    private func limb(_ part: Part, side: CGFloat) -> CGPoint {
+        let c = center, r = R
+        return part == .hands ? CGPoint(x: c.x + side * r * 1.2, y: c.y + r * 0.78) : CGPoint(x: c.x + side * r * 0.42, y: c.y + r * 1.28)
     }
 
     private func part(at p: CGPoint) -> Part? {
@@ -712,6 +802,9 @@ final class BodyPartsGame: MiniGame {
         if distance(p, point(of: .nose)) < r * 0.22 { return .nose }
         if abs(p.x - c.x) < r * 0.42, abs(p.y - (c.y + r * 0.52)) < r * 0.2 { return .mouth }
         for side in [-1.0, 1.0] where distance(p, CGPoint(x: c.x + CGFloat(side) * r * 1.02, y: c.y)) < r * 0.34 { return .ears }
+        for limbPart in [Part.hands, .feet] where order.contains(limbPart) {
+            for side in [-1.0, 1.0] where distance(p, limb(limbPart, side: CGFloat(side))) < r * 0.3 { return limbPart }
+        }
         if p.y < c.y - r * 0.62, abs(p.x - c.x) < r * 0.95, distance(p, c) < r * 1.35 { return .hair }
         return nil
     }
@@ -741,6 +834,8 @@ final class BodyPartsGame: MiniGame {
         case .nose: play(.voice(.honk), volume: 0.7)
         case .mouth: play(.giggle(stars))
         case .hair: play(.wobble(stars))
+        case .hands: play(.sparkle, volume: 0.5)
+        case .feet: play(.boing)
         }
         if hit == target {
             stars += 1
@@ -849,6 +944,38 @@ final class BodyPartsGame: MiniGame {
             ctx.stroke(mouth, with: .color(ink), style: StrokeStyle(lineWidth: 6, lineCap: .round))
         }
 
+        // ClassicArt hands and feet: real answers. Hands wave three times (±15° around the wrist, 500 ms); feet
+        // stomp twice (10 pt, 400 ms), landing at 80 % tall and 115 % wide. Calm: no waving or stomping, just a
+        // 300 ms highlight on the part.
+        for limbPart in [Part.hands, .feet] where order.contains(limbPart) {
+            let t = since(limbPart)
+            for side in [-1.0, 1.0] {
+                let lp = limb(limbPart, side: CGFloat(side))
+                if calm, t < 0.3 { ctx.fill(Paths.circle(lp, r * 0.32), with: .color(sw.color.opacity(0.35))) }
+                if limbPart == .hands {
+                    let wave = calm ? 0 : ClassicArt.wiggle(t, degrees: 15, count: 3, duration: 0.5) * side
+                    var h = ctx
+                    h.translateBy(x: lp.x, y: lp.y + r * 0.22)               // the wrist
+                    h.rotate(by: .radians(wave))
+                    h.scaleBy(x: CGFloat(-side), y: 1)                        // mirror so both thumbs point up and in
+                    if !h.art(ClassicArt.bodyHand, at: CGPoint(x: 0, y: -r * 0.22), size: r * 0.5, shadow: ClassicArt.soft) {
+                        h.fill(Paths.circle(CGPoint(x: 0, y: -r * 0.22), r * 0.18), with: .color(skin))
+                        h.stroke(Paths.circle(CGPoint(x: 0, y: -r * 0.22), r * 0.18), with: .color(ink), lineWidth: 4)
+                    }
+                } else {
+                    let up = calm ? 0 : ClassicArt.hop(t, height: 10, duration: 0.4, count: 2)
+                    let land = calm ? CGSize(width: 1, height: 1) : ClassicArt.squash(t - 0.15, sx: 1.15, sy: 0.8, duration: 0.1)
+                    var f = ctx
+                    f.translateBy(x: lp.x, y: lp.y - up)
+                    f.scaleBy(x: CGFloat(side), y: 1)
+                    if !f.art(ClassicArt.bodyFoot, at: .zero, size: r * 0.5, scaleX: land.width, scaleY: land.height, shadow: ClassicArt.soft) {
+                        f.fill(Path(ellipseIn: CGRect(x: -r * 0.22, y: -r * 0.12, width: r * 0.44, height: r * 0.24)), with: .color(skin))
+                        f.stroke(Path(ellipseIn: CGRect(x: -r * 0.22, y: -r * 0.12, width: r * 0.44, height: r * 0.24)), with: .color(ink), lineWidth: 4)
+                    }
+                }
+            }
+        }
+
         // Question bubble + stars
         if let t = target {
             let bp = CGPoint(x: width / 2, y: playRect.minY + 46)
@@ -856,7 +983,7 @@ final class BodyPartsGame: MiniGame {
             let rect = CGRect(x: bp.x - 120 * pulse, y: bp.y - 40 * pulse, width: 240 * pulse, height: 80 * pulse)
             ctx.fill(Path(roundedRect: rect, cornerRadius: 30), with: .color(.white.opacity(0.92)))
             ctx.stroke(Path(roundedRect: rect, cornerRadius: 30), with: .color(sw.color), lineWidth: 5)
-            ctx.emoji(t.icon, at: CGPoint(x: bp.x - 70, y: bp.y), size: 44)
+            if let a = t.art { ctx.art(a, at: CGPoint(x: bp.x - 70, y: bp.y), size: 48) } else { ctx.emoji(t.icon, at: CGPoint(x: bp.x - 70, y: bp.y), size: 44) }
             ctx.draw(Text(t.name + "?").font(.system(size: 34, weight: .heavy, design: .rounded)).foregroundColor(sw.darker(0.2)),
                      at: CGPoint(x: bp.x + 24, y: bp.y))
         }
@@ -907,12 +1034,24 @@ final class FeelingsGame: MiniGame {
     private var fxTimer = 0.0
     private var stars = 0
     private var introduced = false
+    private var cloudAt = -10.0, cloudSaidAt = -10.0, heartAt = -10.0
 
     override var wantsTapNotes: Bool { false }
     override var wantsMusic: Bool { false }
     override var wantsBuddies: Bool { false }
     override var funnyWords: [String] { [] }
     override var idleHintPoint: CGPoint { button(askTarget ?? 1) }
+
+    /// ClassicArt: the comfort cloud beside the buddy (a cuddle helper, always there) and the feelings heart on the
+    /// other side, which lights up whenever a feeling is named right. Kept on screen on narrow windows.
+    private var helperSize: CGFloat { min(R * 0.7, width * 0.2) }
+    private var cloudPoint: CGPoint {
+        CGPoint(x: min(center.x + R * 1.25, width - helperSize * 0.55 - 6), y: center.y - R * 0.72)
+    }
+    private var heartPoint: CGPoint {
+        CGPoint(x: max(center.x - R * 1.25, helperSize * 0.5 + 6), y: center.y - R * 0.72)
+    }
+    private var hasCloud: Bool { ArtImageCache.has(ClassicArt.feelCloud) }
 
     private var center: CGPoint { CGPoint(x: width / 2, y: height * 0.44) }
     private var R: CGFloat { min(width * 0.36, height * 0.23) }
@@ -940,6 +1079,7 @@ final class FeelingsGame: MiniGame {
             askTarget = nil
             stars += 1
             FeedbackVoice.legacyWin("Yes! \(m.line)")
+            heartAt = time
             confetti(at: center, count: 40, power: 1.2)
             Haptics.success()
         } else {
@@ -953,6 +1093,20 @@ final class FeelingsGame: MiniGame {
     override func touchBegan(id: Int, at p: CGPoint) {
         for i in Self.moods.indices where distance(p, button(i)) < 38 {
             setMood(i)
+            return
+        }
+        // The comfort cloud: a soft cuddle that always helps the buddy feel better (right answer or not).
+        if hasCloud, distance(p, cloudPoint) < helperSize * 0.6 {
+            cloudAt = time
+            play(.sparkle, volume: 0.4)
+            if mood != 0 {
+                mood = 0
+                changedAt = time
+            }
+            if time - cloudSaidAt > 4 {                       // voice rate limit
+                cloudSaidAt = time
+                FunnyVoice.shared.say("A cloud cuddle! I feel better.")
+            }
             return
         }
         if distance(p, center) < R * 1.05 {
@@ -1012,7 +1166,7 @@ final class FeelingsGame: MiniGame {
 
     override func draw(_ ctx: GraphicsContext) {
         let r = R
-        let jump = CGFloat(Anim.bounce(time - changedAt, freq: 12, damping: 5)) * (mood == 3 ? 60 : 18)
+        let jump = calm ? 0 : CGFloat(Anim.bounce(time - changedAt, freq: 12, damping: 5)) * (mood == 3 ? 60 : 18)
         let breathe = 1 + 0.02 * CGFloat(sin(time * (mood == 4 ? 1.2 : 2.4)))
         let c = CGPoint(x: center.x, y: center.y - jump)
         let ink = Color(white: 0.14)
@@ -1071,6 +1225,26 @@ final class FeelingsGame: MiniGame {
         } else {
             ctx.stroke(mouth, with: .color(ink), style: StrokeStyle(lineWidth: 7, lineCap: .round))
         }
+
+        // Comfort cloud: puffs to 118 % wide and tilts ±8° over 500 ms when tapped (3 pt parallax with the buddy).
+        // Feelings heart: dim until a feeling is named right, then two 6 % heartbeats (92 % → 106 %).
+        // Calm: both stay still and warm up with a 200 ms fade.
+        let hs = helperSize
+        let tc = time - cloudAt
+        let puff = calm ? CGSize(width: 1, height: 1) : ClassicArt.squash(tc, sx: 1.18, sy: 0.96, duration: 0.5)
+        let par = calm ? 0 : -jump * 0.05 + 3 * CGFloat(sin(time * 0.9))
+        let cp = cloudPoint
+        _ = ctx.art(ClassicArt.feelCloud, at: CGPoint(x: cp.x + par, y: cp.y), size: hs,
+                    rotation: calm ? 0 : ClassicArt.wiggle(tc, degrees: 8, count: 1, duration: 0.5),
+                    scaleX: puff.width, scaleY: puff.height, opacity: calm && tc >= 0 && tc < 0.2 ? 0.75 + tc / 0.8 : 1,
+                    shadow: ClassicArt.cloudShadow)
+        let th = time - heartAt
+        let lit = th >= 0 && th < 3.5
+        var beat: CGFloat = 1
+        if !calm, th >= 0, th < 0.6 { beat = th < 0.1 ? 0.92 : ClassicArt.pulse(th - 0.1, amount: 0.06, count: 2, duration: 0.5) }
+        let glow = calm && lit ? min(1, th / 0.2) : (lit ? 1 : 0)
+        _ = ctx.art(ClassicArt.feelHeart, at: heartPoint, size: hs * 0.85 * beat, opacity: 0.45 + 0.55 * glow,
+                    tint: lit ? nil : Color(white: 0.85), shadow: ClassicArt.soft)
 
         // Question
         if let t = askTarget {

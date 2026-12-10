@@ -1,0 +1,158 @@
+{
+ "plan": "art/review/chatgpt_game_review/classic_art_plan.txt",
+ "branch": "art/classic-learning",
+ "commit": "pending",
+ "status": "source-verified (offline checks); native test pending",
+ "games": [
+  {
+   "game": "abc",
+   "art": [
+    "obj_stitched_alphabet_balloon",
+    "abc_pastel_party_bunting"
+   ],
+   "gameplay_role": "The letter rides the balloon (tap it to hear it again); the bunting is the progress line, one flag lit per letter learned, full line = party.",
+   "calm": "No hop/squash/wiggle; a 150 ms colour highlight; flags stay still.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "traceLetters",
+   "art": [
+    "obj_plush_magic_pencil",
+    "obj_stitched_gold_star"
+   ],
+   "gameplay_role": "The pencil waits at the next dot to trace and leans toward the one after; the gold star marks the finish dot and crowns the letter.",
+   "calm": "Pencil still; star fades in over 180 ms; no hint pulse.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "counting",
+   "art": [
+    "obj_plush_counting_bead",
+    "obj_pastel_abacus"
+   ],
+   "gameplay_role": "The abacus is the counting tray's tool; every counted thing gets a plush bead with its number.",
+   "calm": "No domino wiggle or hop; bead badge fades in over 120 ms.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift",
+    "scripts/check_counting.py"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "colorsShapes",
+   "art": [
+    "obj_plush_lavender_hexagon",
+    "obj_stitched_peach_oval"
+   ],
+   "gameplay_role": "The purple hexagon and orange oval are answers the voice asks for by name; no other shape shares their colour so each ask has one answer.",
+   "calm": "Shapes stay still and true to shape; a 3 pt success outline for 250 ms.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "colorSort",
+   "art": [
+    "obj_plush_sorting_bucket",
+    "obj_stitched_pastel_ball"
+   ],
+   "gameplay_role": "Tinted buckets are the drop targets; round things are tinted stitched balls you drag into the matching bucket (behind the rim).",
+   "calm": "Ball fades into its bucket over 150 ms; bucket still with a coloured success outline.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "shadowMatch",
+   "art": [
+    "shadowMatch_plush_display_platform"
+   ],
+   "gameplay_role": "Every silhouette stands on the plush platform; a matched piece lands on it as a finished exhibit.",
+   "calm": "No trampoline; the piece crossfades onto the still platform over 180 ms.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "bodyParts",
+   "art": [
+    "obj_plush_hand",
+    "obj_plush_foot"
+   ],
+   "gameplay_role": "Hands and feet are new answers on the buddy (\"Where are the hands?\"), tappable like eyes/ears/nose/mouth/hair.",
+   "calm": "No waving or stomping; a 300 ms highlight on the part.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "feelings",
+   "art": [
+    "obj_plush_comfort_cloud",
+    "obj_stitched_feelings_heart"
+   ],
+   "gameplay_role": "The comfort cloud is a tappable helper that cuddles the buddy back to happy (voice limited to once per 4 s); the heart lights whenever a feeling is named right.",
+   "calm": "Cloud and heart stay still; 200 ms warm fades; cloud always available.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "animalSafari",
+   "art": [
+    "animalSafari_plush_acacia_tree",
+    "obj_stitched_safari_hat"
+   ],
+   "gameplay_role": "Each animal steps out from behind the acacia tree; tap the tree to hide and peek again (with its sound). The safari hat replays the animal's sound (limited to once per 0.8 s).",
+   "calm": "Animal crossfades in over 200 ms; tree and hat still; hat still replays.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  },
+  {
+   "game": "shapeCatcher",
+   "art": [
+    "obj_plush_shape_catching_basket",
+    "shapeCatcher_pastel_cloud"
+   ],
+   "gameplay_role": "The cloud drops each new shape; drag the basket under it to catch it directly (tap-a-shape-to-hop-in still works).",
+   "calm": "Shapes fall at a steady 80 pt/s without spin; cloud still; 150 ms basket highlight instead of wobble.",
+   "fallback": "drawn original when the picture is missing",
+   "tests": [
+    "scripts/check_classic_art.py",
+    "PoopMachineTests/ClassicArtTests.swift"
+   ],
+   "native_gate": "Swift build + XCTest + on-device look on iPhone/iPad/iPhone Duo (Codemagic, owner approval needed)"
+  }
+ ]
+}

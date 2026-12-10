@@ -21,6 +21,10 @@ final class ABCGame: MiniGame {
     private var picturePokedAt = -10.0
     private var introduced = false
     private var soup: [(ch: String, p: CGPoint, v: CGVector, rot: Double, spin: Double, hue: Double)] = []
+    // ClassicArt: the letter rides on the alphabet balloon; the bunting fills one flag per new letter (progress)
+    private static let flags = 8
+    private var learned = 0
+    private var flagAt = -10.0
 
     override init(config: GameConfig) {
         index = (config.variant * 5) % Self.alphabet.count
@@ -50,6 +54,11 @@ final class ABCGame: MiniGame {
         FunnyVoice.shared.teach(sentence())
         if index == 0, step > 0 {
             confetti(at: CGPoint(x: width / 2, y: height * 0.3), count: 50, power: 1.3)
+        }
+        if step > 0 {                                               // a new flag on the bunting for every new letter
+            learned += 1; flagAt = time
+            if learned > Self.flags { learned = 1 }
+            if learned == Self.flags { play(.tada); confetti(at: CGPoint(x: width / 2, y: playRect.minY + height * 0.06), count: 30) }
         }
     }
 
@@ -106,18 +115,48 @@ final class ABCGame: MiniGame {
         let appear = CGFloat(max(0, Anim.spring(time - shownAt, freq: 11, damping: 5)))
         let poke = CGFloat(Anim.bounce(time - letterPokedAt, freq: 16, damping: 5))
         let letterSize = min(width * 0.42, 190)
-        let lc = letterCenter
-        ctx.fill(Paths.circle(lc, letterSize * 0.78 * appear), with: .color(.white.opacity(0.85)))
-        ctx.stroke(Paths.circle(lc, letterSize * 0.78 * appear), with: .color(sw.color), lineWidth: 8)
-        ctx.bubbleText(entry.letter, at: CGPoint(x: lc.x - letterSize * 0.18, y: lc.y), size: letterSize, color: sw.color,
-                       rotation: sin(time * 2) * 0.05 + Double(poke) * 0.2, scale: appear * (1 + poke * 0.25))
+        // The letter rides on the plush alphabet balloon. A tap = ChatGPT's funny moment: bottom wiggle ±12°, squash to
+        // 82 % × 115 %, hop 24 pt, settled by 450 ms (calm: a 150 ms colour highlight instead).
+        let tp = time - letterPokedAt
+        let hop = calm ? 0 : ClassicArt.hop(tp, height: 24, duration: 0.45)
+        let lc = CGPoint(x: letterCenter.x, y: letterCenter.y - hop)
+        let sq = calm ? CGSize(width: 1, height: 1) : ClassicArt.squash(tp, sx: 1.15, sy: 0.82, duration: 0.45)
+        let tilt = calm ? 0 : ClassicArt.wiggle(tp, degrees: 12, count: 2, duration: 0.45)
+        let drewBalloon = ctx.art(ClassicArt.abcBalloon, at: CGPoint(x: lc.x, y: lc.y + letterSize * 0.12), size: min(letterSize * 1.6, max(120, (letterCenter.y - playRect.minY - height * 0.1) * 2.1)) * appear,   // never under the bunting
+                                  rotation: tilt, scaleX: sq.width, scaleY: sq.height,
+                                  tint: calm && tp < 0.15 ? sw.lighter(0.4) : nil, shadow: ClassicArt.contact)
+        if !drewBalloon {
+            ctx.fill(Paths.circle(lc, letterSize * 0.78 * appear), with: .color(.white.opacity(0.85)))
+            ctx.stroke(Paths.circle(lc, letterSize * 0.78 * appear), with: .color(sw.color), lineWidth: 8)
+        }
+        ctx.bubbleText(entry.letter, at: CGPoint(x: lc.x - letterSize * 0.18, y: lc.y), size: letterSize * (drewBalloon ? 0.8 : 1), color: sw.color,
+                       rotation: (calm ? 0 : sin(time * 2) * 0.05 + Double(poke) * 0.2) + tilt, scale: appear * (1 + (calm ? 0 : poke * 0.25)))
         ctx.bubbleText(entry.letter.lowercased(), at: CGPoint(x: lc.x + letterSize * 0.36, y: lc.y + letterSize * 0.12),
-                       size: letterSize * 0.55, color: palette.swatch(index + 3).color, rotation: -0.08, scale: appear)
+                       size: letterSize * (drewBalloon ? 0.45 : 0.55), color: palette.swatch(index + 3).color, rotation: -0.08 + tilt, scale: appear)
+
+        // Bunting across the top 12 %: one more flag hangs for every new letter (a progress line); the newest flips in.
+        let bandY = playRect.minY + height * 0.06
+        if ctx.art(ClassicArt.abcBunting, at: CGPoint(x: width / 2, y: bandY), size: min(width * 0.92, 620), shadow: nil) {
+            let span = min(width * 0.8, 540)
+            for k in 0..<ClassicArt.flagsLit(correct: learned, flags: Self.flags) {
+                let x = width / 2 - span / 2 + span * (CGFloat(k) + 0.5) / CGFloat(Self.flags)
+                let newest = k == learned - 1
+                let flip = newest && !calm ? CGFloat(cos(min(1, (time - flagAt) / 0.35) * .pi * 2)) : 1   // a little flip
+                let swing = calm ? 0 : sin(time * 2 + Double(k)) * 8 * .pi / 180                          // flags tilt ±8°
+                var fc = ctx
+                fc.translateBy(x: x, y: bandY + height * 0.035)
+                fc.rotate(by: .radians(swing))
+                fc.scaleBy(x: flip, y: 1)
+                var tri = Path(); tri.move(to: CGPoint(x: -12, y: 0)); tri.addLine(to: CGPoint(x: 12, y: 0)); tri.addLine(to: CGPoint(x: 0, y: 22)); tri.closeSubpath()
+                fc.fill(tri, with: .color(palette.swatch(k).lighter(0.2)))
+                fc.stroke(tri, with: .color(.white), style: StrokeStyle(lineWidth: 2, dash: [3, 2]))
+            }
+        }
 
         let pp = pictureCenter
         let ppoke = CGFloat(Anim.bounce(time - picturePokedAt, freq: 14, damping: 5))
-        let bob = CGFloat(sin(time * 2.4)) * 8
-        ctx.emoji(entry.emoji, at: CGPoint(x: pp.x, y: pp.y + bob - ppoke * 30), size: 140 * appear,
+        let bob = calm ? 0 : CGFloat(sin(time * 2.4)) * 8
+        ctx.emoji(entry.emoji, at: CGPoint(x: pp.x, y: pp.y + bob - (calm ? 0 : ppoke * 30)), size: 140 * appear,
                   rotation: Double(ppoke) * 0.3, scaleX: 1 + ppoke * 0.2, scaleY: 1 + ppoke * 0.2)
 
         // The word, with its first letter highlighted
@@ -131,7 +170,7 @@ final class ABCGame: MiniGame {
         wc.draw(word.font(font), at: CGPoint(x: width / 2, y: wordY))
 
         for (p, arrow) in [(prevButton, "◀︎"), (nextButton, "▶︎")] {
-            let pulse = 1 + 0.06 * CGFloat(sin(time * 4))
+            let pulse = calm ? 1 : 1 + 0.06 * CGFloat(sin(time * 4))
             ctx.fill(Paths.circle(p, 42 * pulse), with: .color(Color(hue: 0.33, saturation: 0.7, brightness: 0.85)))
             ctx.stroke(Paths.circle(p, 42 * pulse), with: .color(.white), lineWidth: 4)
             ctx.draw(Text(arrow).font(.system(size: 34, weight: .black)).foregroundColor(.white), at: p)
@@ -310,7 +349,13 @@ final class ColorsShapesGame: MiniGame {
         ("blue", 0.6, 0.8, 0.95), ("purple", 0.78, 0.6, 0.85), ("pink", 0.92, 0.5, 1),
     ]
 
-    private struct Item { var shape: FunShape; var color: Int; var p: CGPoint; var r: CGFloat; var pokedAt: Double; var phase: Double; var v: CGVector = .zero; var spin: Double = 0 }
+    private struct Item { var shape: FunShape; var color: Int; var p: CGPoint; var r: CGFloat; var pokedAt: Double; var phase: Double; var v: CGVector = .zero; var spin: Double = 0; var plush: Int? = nil }
+
+    /// ClassicArt answer objects: the plush lavender hexagon and the stitched peach oval are real things to find
+    /// ("Can you find the purple hexagon?"). Their names match the pictures' colours (purple, orange).
+    static let plushShapes: [(art: String, shape: String, color: Int)] = [
+        (ClassicArt.shapeHexagon, "hexagon", 5), (ClassicArt.shapeOval, "oval", 1),
+    ]
 
     private var items: [Item] = []
     private var askIndex: Int?
@@ -324,7 +369,10 @@ final class ColorsShapesGame: MiniGame {
 
     override func layout(first: Bool) { reshuffle() }
 
-    private func name(_ it: Item) -> String { "\(Self.colors[it.color].name) \(it.shape.name)" }
+    private func name(_ it: Item) -> String {
+        if let k = it.plush { return "\(Self.colors[Self.plushShapes[k].color].name) \(Self.plushShapes[k].shape)" }
+        return "\(Self.colors[it.color].name) \(it.shape.name)"
+    }
 
     private func reshuffle() {
         let count = 4 + config.variant % 3
@@ -342,6 +390,17 @@ final class ColorsShapesGame: MiniGame {
                         r: min(cw, ch) * 0.34, pokedAt: -10, phase: rng.range(0, 6),
                         v: CGVector(dx: CGFloat(cos(a)) * 55, dy: CGFloat(sin(a)) * 55))
         }
+        // Both plush shapes join every round (when their pictures are bundled), each with its own colour, and no
+        // drawn shape keeps that same colour so every ask has exactly one answer.
+        for (k, ps) in Self.plushShapes.enumerated() where ArtImageCache.has(ps.art) && items.count > k + 2 {
+            let slot = items.count - 1 - k
+            items[slot].plush = k
+            items[slot].color = ps.color
+            for j in items.indices where j != slot && items[j].plush == nil && items[j].color == ps.color {
+                let used = Set(items.map(\.color))
+                if let free = (0..<Self.colors.count).first(where: { !used.contains($0) }) { items[j].color = free }
+            }
+        }
         askIndex = nil
         nextAsk = time + 2.5
     }
@@ -352,11 +411,11 @@ final class ColorsShapesGame: MiniGame {
             askIndex = i
             FunnyVoice.shared.teach("Can you find the \(name(items[i]))?")
         }
-        let fdt = CGFloat(dt)
+        let fdt = calm ? 0 : CGFloat(dt)           // calm: shapes stay put and true to shape
         for i in items.indices {
             items[i].p.x += items[i].v.dx * fdt
             items[i].p.y += items[i].v.dy * fdt
-            items[i].spin = sin(time * 0.8 + items[i].phase) * 0.25
+            items[i].spin = calm ? 0 : sin(time * 0.8 + items[i].phase) * 0.25
             let r = items[i].r
             if items[i].p.x < r { items[i].v.dx = abs(items[i].v.dx) }
             if items[i].p.x > width - r { items[i].v.dx = -abs(items[i].v.dx) }
@@ -405,11 +464,27 @@ final class ColorsShapesGame: MiniGame {
         for (k, it) in items.enumerated() {
             let c = Self.colors[it.color]
             let col = Color(hue: c.hue, saturation: c.sat, brightness: c.bri)
-            let poke = CGFloat(Anim.bounce(time - it.pokedAt, freq: 16, damping: 5))
+            let poke = calm ? 0 : CGFloat(Anim.bounce(time - it.pokedAt, freq: 16, damping: 5))
             let hinted = askIndex == k && time - nextAsk > 6
-            let pulse = hinted ? 1 + 0.08 * CGFloat(sin(time * 8)) : 1
-            let bob = CGFloat(sin(time * 2 + it.phase)) * 5
+            let pulse = hinted && !calm ? 1 + 0.08 * CGFloat(sin(time * 8)) : 1
+            let bob = calm ? 0 : CGFloat(sin(time * 2 + it.phase)) * 5
             let center = CGPoint(x: it.p.x, y: it.p.y + bob - poke * 20)
+            let won = foundAt > 0 && it.pokedAt >= foundAt - 0.001
+            if calm, won, time - foundAt < 0.25 {        // calm success: a soft 3 pt outline for 250 ms
+                ctx.stroke(Paths.circle(it.p, it.r * 1.15), with: .color(.white), lineWidth: 3)
+            }
+            if let pk = it.plush {
+                // The right plush shape turns to jelly: ±8 pt sideways, three times over 450 ms; 10 % squash, ±10° tilt.
+                let jelly = won && !calm ? CGFloat(ClassicArt.wiggle(time - foundAt, degrees: 8, count: 3, duration: 0.45) * 180 / .pi) : 0
+                let sq = ClassicArt.squash(calm ? -1 : time - it.pokedAt, sx: 1.1, sy: 0.9, duration: 0.3)
+                let tilt = calm ? 0 : ClassicArt.wiggle(time - it.pokedAt, degrees: 10, count: 1, duration: 0.4)
+                if ctx.art(Self.plushShapes[pk].art, at: CGPoint(x: center.x + jelly, y: center.y), size: it.r * 2.3 * pulse,
+                           rotation: tilt, scaleX: sq.width, scaleY: sq.height, shadow: ClassicArt.Shadow(blur: 6, opacity: 0.18, offset: 3)) {
+                    ctx.cuteFace(at: CGPoint(x: center.x + jelly, y: center.y), radius: it.r * 0.45,
+                                 laughing: !calm && (time - it.pokedAt < 0.8 || (foundAt > 0 && time - foundAt < 2.5)))
+                    continue
+                }
+            }
             var g = ctx
             g.translateBy(x: center.x, y: center.y)
             g.rotate(by: .radians(it.spin))

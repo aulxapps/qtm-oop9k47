@@ -46,6 +46,7 @@ final class AnimalSafariGame: MiniGame {
     private var wrongAt: [Int: Double] = [:]
     private var rightAt = -10.0
     private var introduced = false
+    private var peekAt = -10.0, hatAt = -10.0
 
     override init(config: GameConfig) {
         index = config.variant % Self.animals.count
@@ -58,6 +59,24 @@ final class AnimalSafariGame: MiniGame {
     override var idleHintPoint: CGPoint { quiz != nil ? CGPoint(x: width / 2, y: height * 0.55) : nextButton }
 
     private var animal: Animal { Self.animals[index] }
+
+    // ClassicArt: the plush acacia tree is the hiding spot in the learn scene (each new animal steps out from behind
+    // its trunk; tap the tree and it hides and peeks out again), and the stitched safari hat sits above the card as
+    // the "hear it again" button for the animal's own sound.
+    private var hasTree: Bool { ArtImageCache.has(ClassicArt.safariTree) && Self.photo(animal.key) == nil }
+    private var hatPoint: CGPoint { CGPoint(x: cardRect.minX + 44, y: cardRect.minY - 6) }
+    private var hasHat: Bool { ArtImageCache.has(ClassicArt.safariHat) }
+    private func treePoint(_ rect: CGRect) -> CGPoint { CGPoint(x: rect.minX + rect.width * 0.22, y: rect.maxY - rect.height * 0.36) }
+    /// How far the animal has stepped out from behind the tree (0 hidden … 1 out).
+    private func emerged() -> CGFloat {
+        let t1 = time - shownAt, t2 = time - peekAt
+        if peekAt > shownAt {
+            if t2 < 0.25 { return calm ? 1 : CGFloat(1 - t2 / 0.25) }
+            if t2 < 0.65 { return calm ? 1 : CGFloat(Anim.easeOut((t2 - 0.25) / 0.4)) }
+            return 1
+        }
+        return calm ? 1 : CGFloat(Anim.easeOut(min(1, max(0, t1) / 0.5)))
+    }
     private var nextButton: CGPoint { CGPoint(x: width - 64, y: height - 100) }
     private var cardRect: CGRect {
         let w = min(width - 48, 380)
@@ -135,6 +154,19 @@ final class AnimalSafariGame: MiniGame {
             nextAnimal()
             return
         }
+        if hasHat, distance(p, hatPoint) < 44 {                    // safari hat: hear the animal again
+            guard time - hatAt > 0.8 else { return }                 // sound rate limit
+            hatAt = time
+            play(animal.sound)
+            return
+        }
+        if hasTree, distance(p, treePoint(cardRect)) < cardRect.width * 0.2 {   // tree: hide, then peekaboo
+            guard time - peekAt > 0.9 else { return }
+            peekAt = time
+            play(.whoosh, volume: 0.5)
+            pendingSound = (animal.sound, time + 0.5)
+            return
+        }
         if cardRect.contains(p) {
             pokedAt = time
             play(animal.sound)
@@ -143,7 +175,7 @@ final class AnimalSafariGame: MiniGame {
         }
     }
 
-    private func drawPicture(_ ctx: GraphicsContext, _ a: Animal, in rect: CGRect, poke: CGFloat, highlight: Color?) {
+    private func drawPicture(_ ctx: GraphicsContext, _ a: Animal, in rect: CGRect, poke: CGFloat, highlight: Color?, learn: Bool = false) {
         let card = Path(roundedRect: rect, cornerRadius: 28)
         ctx.fill(Path(roundedRect: rect.offsetBy(dx: 0, dy: 8), cornerRadius: 28), with: .color(.black.opacity(0.2)))
         var c = ctx
@@ -162,9 +194,24 @@ final class AnimalSafariGame: MiniGame {
                    with: .color(Color(hue: 0.3, saturation: 0.5, brightness: 0.8)))
             c.fill(Path(ellipseIn: CGRect(x: rect.midX - rect.width * 0.1, y: rect.maxY - rect.height * 0.27, width: rect.width * 0.9, height: rect.height * 0.5)),
                    with: .color(Color(hue: 0.32, saturation: 0.55, brightness: 0.7)))
-            let bob = CGFloat(sin(time * 2.2)) * 6
-            c.emoji(a.emoji, at: CGPoint(x: rect.midX, y: rect.midY + rect.height * 0.05 + bob - poke * 30), size: rect.width * 0.58,
-                    rotation: Double(poke) * 0.25, scaleX: 1 + poke * 0.15, scaleY: 1 + poke * 0.15)
+            let bob = calm ? 0 : CGFloat(sin(time * 2.2)) * 6
+            if learn, hasTree {
+                // The animal lives behind the tree (drawn first, 4 pt deeper) and steps out to the right.
+                let tp = treePoint(rect)
+                let u = emerged()
+                let rest = CGPoint(x: rect.midX + rect.width * 0.12, y: rect.midY + rect.height * 0.08 + bob - poke * 30)
+                let at = CGPoint(x: tp.x + (rest.x - tp.x) * u, y: rest.y + 4 * (1 - u))
+                var a2 = c
+                if calm { a2.opacity *= min(1, max(0, time - shownAt) / 0.2) }       // calm: a 200 ms crossfade
+                a2.emoji(a.emoji, at: at, size: rect.width * 0.5, rotation: Double(poke) * 0.25, scaleX: 1 + poke * 0.15, scaleY: 1 + poke * 0.15)
+                let wig = calm ? 0 : CGFloat(ClassicArt.wiggle(time - max(shownAt, peekAt), degrees: 6, count: 2, duration: 0.5) * 180 / .pi)
+                let canopy = calm ? 1 : ClassicArt.squash(time - max(shownAt, peekAt), sx: 1.03, sy: 0.97, duration: 0.4).height
+                _ = c.art(ClassicArt.safariTree, at: CGPoint(x: tp.x + wig, y: tp.y), size: rect.width * 0.55,
+                          scaleY: canopy, shadow: ClassicArt.Shadow(blur: 8, opacity: 0.15, offset: 3))
+            } else {
+                c.emoji(a.emoji, at: CGPoint(x: rect.midX, y: rect.midY + rect.height * 0.05 + bob - poke * 30), size: rect.width * 0.58,
+                        rotation: Double(poke) * 0.25, scaleX: 1 + poke * 0.15, scaleY: 1 + poke * 0.15)
+            }
         }
         ctx.stroke(card, with: .color(highlight ?? .white), lineWidth: highlight == nil ? 6 : 10)
     }
@@ -198,7 +245,16 @@ final class AnimalSafariGame: MiniGame {
         c.scaleBy(x: appear, y: appear)
         c.rotate(by: .radians(Double(1 - min(1, appear)) * 0.3))
         c.translateBy(x: -rect.midX, y: -rect.midY)
-        drawPicture(c, animal, in: rect, poke: poke, highlight: nil)
+        drawPicture(c, animal, in: rect, poke: poke, highlight: nil, learn: true)
+        if hasHat {
+            // On discovery the hat hops 20 pt, tilts 15° and grows to 110 % within 500 ms; tapping it does it again.
+            let th = time - max(shownAt + 0.3, hatAt)
+            let up = calm ? 0 : ClassicArt.hop(th, height: 20, duration: 0.5)
+            let tilt = calm ? 0 : ClassicArt.wiggle(th, degrees: 15, count: 1, duration: 0.5)
+            let grow: CGFloat = up > 0 ? 1.1 : 1
+            _ = ctx.art(ClassicArt.safariHat, at: CGPoint(x: hatPoint.x, y: hatPoint.y - up), size: 72 * grow * max(0.01, appear),
+                        rotation: tilt, shadow: ClassicArt.soft)
+        }
 
         ctx.bubbleText(animal.name.capitalized, at: CGPoint(x: width / 2, y: rect.maxY + 54), size: 54, color: palette.swatch(index).color,
                        scale: appear)

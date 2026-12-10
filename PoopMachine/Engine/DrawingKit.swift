@@ -171,6 +171,33 @@ extension GraphicsContext {
         c.draw(Text(s).font(.system(size: size)), at: .zero, anchor: .center)
     }
 
+    /// An owner-approved picture by bundle name (Art/Objects), fitted into `size`, with optional tint and a soft contact
+    /// shadow below it (ClassicArt: the 3D feel). Returns false when the picture is not bundled, so callers keep their
+    /// drawn fallback.
+    @discardableResult
+    @discardableResult
+    func art(_ name: String, at p: CGPoint, size: CGFloat, rotation: Double = 0, scaleX: CGFloat = 1, scaleY: CGFloat = 1,
+             opacity: Double = 1, tint: Color? = nil, shadow: ClassicArt.Shadow? = nil) -> Bool {
+        guard size > 1, let img = ArtImageCache.image(name), img.size.width > 0, img.size.height > 0 else { return false }
+        let k = size / max(img.size.width, img.size.height)
+        let w = img.size.width * k, h = img.size.height * k
+        if let sh = shadow {
+            var s = self
+            s.opacity *= opacity * sh.opacity
+            s.addFilter(.blur(radius: sh.blur))
+            s.fill(Path(ellipseIn: CGRect(x: p.x - w * 0.38 * scaleX, y: p.y + h * 0.5 * scaleY - sh.blur * 0.5 + sh.offset,
+                                          width: w * 0.76 * scaleX, height: max(6, h * 0.12))), with: .color(.black))
+        }
+        var c = self
+        c.opacity *= opacity
+        c.translateBy(x: p.x, y: p.y)
+        if rotation != 0 { c.rotate(by: .radians(rotation)) }
+        if scaleX != 1 || scaleY != 1 { c.scaleBy(x: scaleX, y: scaleY) }
+        if let t = tint { c.addFilter(.colorMultiply(t)) }
+        c.draw(Image(uiImage: img), in: CGRect(x: -w / 2, y: -h / 2, width: w, height: h))
+        return true
+    }
+
     /// Simple smiling face (eyes, rosy cheeks, smile or open laugh).
     func cuteFace(at c: CGPoint, radius r: CGFloat, laughing: Bool = false, blink: Bool = false) {
         let ink = Color(white: 0.12)
@@ -242,4 +269,18 @@ extension GraphicsContext {
         c.draw(Text(s).font(font).foregroundColor(.white), at: CGPoint(x: 0, y: -o * 0.6))
         c.draw(Text(s).font(font).foregroundColor(color), at: .zero)
     }
+}
+
+/// Decoded pictures for `GraphicsContext.art` — decoded once, not every frame. Missing names are remembered too.
+enum ArtImageCache {
+    private static var images: [String: UIImage] = [:]
+    private static var missing: Set<String> = []
+    static func image(_ name: String) -> UIImage? {
+        if let i = images[name] { return i }
+        if missing.contains(name) { return nil }
+        guard let i = ArtLoader.image(name) else { missing.insert(name); return nil }
+        images[name] = i
+        return i
+    }
+    static func has(_ name: String) -> Bool { image(name) != nil }
 }
