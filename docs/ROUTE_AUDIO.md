@@ -16,7 +16,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 
 | Route | Group | Spoken trigger | Effect trigger | Reactions | Native |
 |---|---|---|---|---|---|
-| `alphabetVillage` | premium | 13 own speech call sites; invitation: "Tap a house to meet a letter!" | 7 own sound call sites | 3 | pending |
+| `alphabetVillage` | premium | 13 own speech call sites; invitation: "Tap a house to meet a letter!" | 8 own sound call sites | 3 | pending |
 | `phonicsExpress` | premium | 7 own speech call sites; invitation: "All aboard! Let's hear the letter sounds." | 4 own sound call sites | 3 | pending |
 | `first500Words` | premium | 10 own speech call sites; invitation: "Tap a picture to hear its word." | 6 own sound call sites | 3 | pending |
 | `writingGarden` | premium | 4 own speech call sites; invitation: "Follow the dots to draw a letter." | 2 own sound call sites | 3 | pending |

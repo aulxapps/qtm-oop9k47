@@ -14,7 +14,7 @@
    "source": "PoopMachine/Wonderverse/Games/AlphabetVillageScene.swift",
    "spoken_trigger": "13 own speech call sites; invitation: \"Tap a house to meet a letter!\"",
    "game_own_speech": true,
-   "effect_trigger": "7 own sound call sites",
+   "effect_trigger": "8 own sound call sites",
    "reactions": [
     "Who's hiding inside?",
     "Look what you found!",
