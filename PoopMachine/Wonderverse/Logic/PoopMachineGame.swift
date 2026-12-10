@@ -148,3 +148,25 @@ enum PoopMachineGame {
         return d
     }
 }
+
+extension PoopMachineGame {
+    /// Phase 2 polish (art/review/chatgpt_game_review/phase2_flagships.txt): lights chase while the full machine churns,
+    /// the poop squashes as it lands, the machine gives one final bounce and the reveal is held before the next churn.
+    enum Polish {
+        /// Which tummy light glows brightest while a full machine is churning (it runs round three times per poop);
+        /// nil when the machine is not churning.
+        static func chase(progress: Double) -> Int? {
+            guard progress > 0, progress < 1 else { return nil }
+            return min(capacity - 1, Int(progress * Double(capacity * 3)) % capacity)
+        }
+        static let chaseScale: CGFloat = 1.3
+        /// The poop lands this long after it leaves the chute, and squashes by this much.
+        static let landAfter: TimeInterval = 0.45
+        static let landSquash: CGFloat = 0.12
+        /// The machine's final hop, as a share of its size.
+        static let finalBounce: CGFloat = 0.03
+        /// The reveal is held: cranking does not churn again until this long after a plop.
+        static let revealHold: TimeInterval = 1.8
+        static func churns(now: TimeInterval, revealUntil: TimeInterval) -> Bool { now >= revealUntil }
+    }
+}

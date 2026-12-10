@@ -38,6 +38,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
     private var churnSound: Double = 0
     private var lastSaid: TimeInterval = -10
     private var foodCount = 0
+    private var revealUntil: TimeInterval = 0          // Polish.revealHold: the plop is enjoyed before the next churn
     // optional flagship art: present only when bundled under its exact name (art/handoff/flagship_assets.csv)
     private var X: PoopMachineGame.Extras!
     private var lid: SKSpriteNode?                 // upm_hopper_lid (or the chomp clip's first frame)
@@ -229,6 +230,12 @@ final class UltimatePoopMachineScene: PlaygroundScene {
             d.fillColor = lit ? (game.phase == .full ? UIColor(red: 1, green: 0.55 + 0.4 * CGFloat(game.churnProgress), blue: 0.3, alpha: 1) : PlayArt.gold)
                               : UIColor(white: 1, alpha: 0.5)
         }
+        // processing: one light at a time glows brighter as the crank turns (Reduce Motion: brighter outline only, no growing)
+        let chase = game.phase == .full ? PoopMachineGame.Polish.chase(progress: game.churnProgress) : nil
+        for (k, d) in tummy.enumerated() {
+            d.strokeColor = k == chase ? PlayArt.gold : .white
+            if !CalmMotion.enabled { d.setScale(k == chase ? PoopMachineGame.Polish.chaseScale : 1) }
+        }
     }
 
     // MARK: Crank (turn with a finger, or tap for a quarter turn)
@@ -286,6 +293,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
             if t - lastSaid > 3 { say("rattle") }
             return
         }
+        guard PoopMachineGame.Polish.churns(now: t, revealUntil: revealUntil) else { return }   // the plop is still being enjoyed
         for (k, g) in gears.enumerated() { g.zRotation += CGFloat(angle) * (k == 0 ? -1.2 : 1.8) }
         churnSound += abs(angle)
         if churnSound > .pi / 2 { churnSound = 0; Sfx.fx(.gearChurn, volume: 0.7, minInterval: 0.6); wobble(strength: 0.35) }
@@ -310,6 +318,22 @@ final class UltimatePoopMachineScene: PlaygroundScene {
         MascotEvent.funMoment.post()
         refreshLights()
         say("plop")
+        landingWow(o)
+    }
+
+    /// Wow (ChatGPT review): the poop squashes as it lands, the machine gives one final bounce, and the reveal is held.
+    /// Reduce Motion: no squash or hop, the machine glows softly instead.
+    private func landingWow(_ o: PlayObject) {
+        let P = PoopMachineGame.Polish.self
+        revealUntil = t + P.revealHold
+        guard !CalmMotion.enabled else {
+            body.run(.sequence([.fadeAlpha(to: 0.8, duration: 0.25), .fadeAlpha(to: 1, duration: 0.35)]))
+            return
+        }
+        let sq = P.landSquash
+        o.run(.sequence([.wait(forDuration: P.landAfter), .scaleX(to: 1 + sq, y: 1 - sq, duration: 0.09), .scale(to: 1, duration: 0.2)]))
+        let hop = L.machineSide * P.finalBounce
+        machine.run(.sequence([.wait(forDuration: P.landAfter), .moveBy(x: 0, y: hop, duration: 0.12), .moveBy(x: 0, y: -hop, duration: 0.16)]))
     }
 
     private func flushAway(_ o: PlayObject) {
