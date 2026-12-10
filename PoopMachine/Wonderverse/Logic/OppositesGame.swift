@@ -45,3 +45,14 @@ enum OppositesGame {
         .init("awake", ["empty", "asleep", "short"], 1),
     ]
 }
+
+extension OppositesGame {
+    /// How each word acts itself out in the phase 1 world (the pair strip): a movement, a size change or a gentle effect.
+    enum Act: String { case rise, sink, zip, creep, grow, shrink, glow, twinkle, snow, rain, pop }
+    static let act: [String: Act] = ["up": .rise, "down": .sink, "fast": .zip, "slow": .creep, "big": .grow, "small": .shrink,
+                                     "day": .glow, "night": .twinkle, "hot": .glow, "cold": .snow, "wet": .rain, "dry": .glow,
+                                     "awake": .pop, "asleep": .creep, "open": .grow, "closed": .shrink, "full": .grow, "empty": .shrink,
+                                     "long": .grow, "short": .shrink]
+    /// Opposite words act opposite ways where it can be shown with movement or size.
+    static func acts(_ a: String, _ b: String) -> (Act, Act) { (act[a] ?? .pop, act[b] ?? .pop) }
+}
