@@ -22,6 +22,7 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROUTE_AUDIO = {r['route_id']: r for r in json.load(open(os.path.join(ROOT, 'art/handoff/route_audio_manifest.json')))['items']}
 R = lambda p: os.path.join(ROOT, p)
 read = lambda p: open(R(p), encoding='utf-8').read()
 
@@ -128,7 +129,11 @@ for g in games:
     check_script = f'scripts/check_{gid}.py'
     gameplay = ('scene ' + os.path.basename(f) if g['kind'] == 'premium' else 'original ' + os.path.basename(f)) if f else 'NO CODE'
     checks = 'portable check in check_logic' if f"'{check_script}'" in logic else ('covered by shared checks' if f else 'none')
-    voice = 'invitation + reactions' if re.search(rf'"{gid}": Lines\(invite: "[^"]+", reactions: \[[^\]]+\]', audio) else ('invitation' if f'"{gid}": Lines(' in audio else 'none')
+    ra = ROUTE_AUDIO.get(gid, {})
+    voice_r = ' + reactions' if re.search(rf'"{gid}": Lines\(invite: "[^"]+", reactions: \[[^\]]+\]', audio) else ''
+    voice = ('invitation' if f'"{gid}": Lines(' in audio else 'no invitation') + \
+            voice_r + \
+            (' + own spoken lines' if ra.get('game_own_speech') else ('' if ' + reactions' in voice_r else ' + NO own spoken lines')) + (' + own effects' if ra.get('effect_trigger') else ' + NO own effects')
     art = ('none required (original drawn game)' if not m else
            f'{len(need)} files: ' + ('all bundled' if not missing else f'{len(missing)} missing') + ('' if not need else (', all owner-approved' if not unapproved else f', {len(unapproved)} not approved')))
     blockers = []
