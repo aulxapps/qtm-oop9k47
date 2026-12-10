@@ -13,6 +13,7 @@ final class MyLittleDragonScene: PlaygroundScene {
     private var L = DragonLayout()
     private var dragon: CharacterNode?
     private var standIn: SKSpriteNode?
+    private var shownWish: DragonCare.Care?                      // phase 2: a new wish pops into the bubble once
     private let bubble = SKNode(), hearts = SKNode(), boxNode = SKNode()
     private let dusk = SKShapeNode()
     private var buttonNodes: [SKNode] = []
@@ -114,7 +115,11 @@ final class MyLittleDragonScene: PlaygroundScene {
             let s = L.bubbleSize
             let cloud = SKShapeNode(circleOfRadius: s / 2); cloud.fillColor = .white; cloud.strokeColor = ink.withAlphaComponent(0.3); cloud.lineWidth = 3
             bubble.addChild(cloud); bubble.addChild(icon(care.wish, side: s * 0.62))
-        }
+            if shownWish != care.wish {                               // phase 2: the new wish pops in once (0.6 s)
+                shownWish = care.wish
+                if !CalmMotion.enabled { bubble.setScale(0.5); bubble.run(.sequence([.scale(to: 1.12, duration: 0.35), .scale(to: 1, duration: 0.25)])) }
+            }
+        } else { shownWish = nil }
         hearts.removeAllChildren()
         for k in 0..<3 {
             let h = SKSpriteNode(texture: FXTexture.symbol("heart.fill")); h.size = CGSize(width: 24, height: 24)
@@ -157,11 +162,53 @@ final class MyLittleDragonScene: PlaygroundScene {
         let h = L.dragonHeight * 0.07
         s.run(.sequence([.moveBy(x: 0, y: h, duration: 0.12), .moveBy(x: 0, y: -h, duration: 0.14)]), withKey: "hop")
     }
+    /// Phase 2 (ChatGPT flagship review): the body moves the way the care feels, about 0.8 s: munching for food, a
+    /// happy jump for play, a nod for tidying. Reduce Motion keeps the pose change only.
+    private var body: SKNode? { dragon ?? standIn }
+    private func careMotion(_ c: DragonCare.Care) {
+        guard let b = body, !CalmMotion.enabled else { return }
+        let h = L.dragonHeight
+        let move: SKAction
+        switch DragonCare.motion(c) {
+        case .munch: move = .sequence([.scaleY(to: 0.93, duration: 0.12), .scaleY(to: 1, duration: 0.14), .scaleY(to: 0.95, duration: 0.12), .scaleY(to: 1, duration: 0.14)])
+        case .jump: move = .sequence([.group([.moveBy(x: 0, y: h * 0.14, duration: 0.25), .rotate(byAngle: 0.12, duration: 0.25)]),
+                                      .group([.moveBy(x: 0, y: -h * 0.14, duration: 0.25), .rotate(toAngle: 0, duration: 0.25)])])
+        case .nod: move = .sequence([.rotate(toAngle: 0.08, duration: 0.2), .rotate(toAngle: -0.08, duration: 0.25), .rotate(toAngle: 0, duration: 0.2)])
+        case .none: return
+        }
+        b.run(move, withKey: "care")
+    }
+    /// Slow breathing for the whole nap (2% bigger and back), stopped when the dragon wakes.
+    private func breathe(_ on: Bool) {
+        guard let b = body else { return }
+        b.removeAction(forKey: "breathe"); b.setScale(1)
+        if on && !CalmMotion.enabled {
+            b.run(.repeatForever(.sequence([.scale(to: DragonCare.breath, duration: 1.1), .scale(to: 1, duration: 1.1)])), withKey: "breathe")
+        }
+    }
+    /// The wow beat: the day's last care before the nap - an affectionate double bounce and three hearts that float up
+    /// from the dragon and fade over two seconds.
+    private func dayWow() {
+        let base = mouthPoint
+        for k in 0..<3 {
+            let h = PlayArt.sprite("obj_heart", standIn: "💛", side: L.dragonHeight * 0.16); h.zPosition = 30
+            h.position = CGPoint(x: base.x + CGFloat(k - 1) * L.dragonHeight * 0.18, y: base.y); addChild(h)
+            if CalmMotion.enabled { h.run(.sequence([.wait(forDuration: DragonCare.wowHold), .fadeOut(withDuration: 0.3), .removeFromParent()])); continue }
+            h.alpha = 0; h.setScale(0.4)
+            h.run(.sequence([.wait(forDuration: Double(k) * 0.2), .group([.fadeIn(withDuration: 0.2), .scale(to: 1, duration: 0.3),
+                             .moveBy(x: 0, y: L.dragonHeight * 0.45, duration: DragonCare.wowHold)]), .fadeOut(withDuration: 0.3), .removeFromParent()]))
+        }
+        guard let b = body, !CalmMotion.enabled else { return }
+        let hop = SKAction.sequence([.moveBy(x: 0, y: L.dragonHeight * 0.08, duration: 0.15), .moveBy(x: 0, y: -L.dragonHeight * 0.08, duration: 0.15)])
+        b.run(.sequence([hop, hop]), withKey: "care")
+    }
+
     private func dragonSleep(_ asleep: Bool) {
         if asleep { dragon?.removeAction(forKey: "settle"); dragon?.set(.sleepy) } else { dragon?.react(.wave) }
         standIn?.removeAction(forKey: "hop"); standIn?.position = L.dragonFeet
         standIn?.yScale = asleep ? 0.82 : 1
         dusk.removeAllActions(); dusk.run(.fadeAlpha(to: asleep ? 1 : 0, duration: CalmMotion.enabled ? 0 : 0.6))
+        breathe(asleep)
     }
 
     // MARK: Play
@@ -186,7 +233,10 @@ final class MyLittleDragonScene: PlaygroundScene {
 
     /// A care is complete: a heart, a happy dragon, and the next wish.
     private func finished(_ praise: String) {
+        let done = DragonCare.order(day: care.day)[max(0, care.step - 1)]   // the care that was just completed
         clearItems(); refresh()
+        careMotion(done)
+        if DragonCare.isDayWow(step: care.step) { dayWow() }
         Sfx.chime(84 + care.step * 2); Burst.emit(.hearts, at: mouthPoint, in: self, count: 10)
         dragonReact(.laugh)
         say(praise + " " + wishLine)

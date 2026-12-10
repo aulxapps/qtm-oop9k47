@@ -14,3 +14,20 @@ final class FlagshipPolishTests: XCTestCase {
         XCTAssertTrue(WonderMachineLogic.prizeShare > 0.15 && WonderMachineLogic.prizeShare < 0.3)
     }
 }
+
+extension FlagshipPolishTests {
+    func testTheDragonMovesTheWayEachCareFeelsAndCelebratesTheDay() {
+        XCTAssertEqual(DragonCare.motion(.feed), .munch)
+        XCTAssertEqual(DragonCare.motion(.play), .jump)
+        XCTAssertEqual(DragonCare.motion(.tidy), .nod)
+        XCTAssertEqual(DragonCare.motion(.rest), .none, "the nap has its own breathing, not a care move")
+        let cares = Set(DragonCare.Care.allCases.filter { $0 != .rest }.map(DragonCare.motion))
+        XCTAssertEqual(cares.count, 3, "feeding, playing and tidying each look different")
+        for day in 0..<4 {
+            XCTAssertEqual(DragonCare.order(day: day)[2], .tidy)
+            XCTAssertEqual(DragonCare.order(day: day)[3], .rest)
+        }
+        XCTAssertFalse(DragonCare.isDayWow(step: 2)); XCTAssertTrue(DragonCare.isDayWow(step: 3), "the wow comes with the third heart, before the nap")
+        XCTAssertEqual(DragonCare.breath, 1.02, accuracy: 0.001)
+    }
+}

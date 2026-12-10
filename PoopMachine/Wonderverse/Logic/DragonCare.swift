@@ -153,3 +153,16 @@ struct DragonLayout {
 
     func button(at p: CGPoint) -> Int? { buttons.firstIndex { hypot($0.x - p.x, $0.y - p.y) <= buttonRadius + 4 } }
 }
+
+extension DragonCare {
+    /// Phase 2 (ChatGPT flagship review): how the dragon's body moves when a care is completed.
+    enum Motion: Equatable { case munch, jump, nod, none }
+    static func motion(_ c: Care) -> Motion {
+        switch c { case .feed: return .munch; case .play: return .jump; case .tidy: return .nod; case .rest: return .none }
+    }
+    /// The day's wow beat comes when the last care before the nap is completed (all three hearts filled).
+    static func isDayWow(step: Int) -> Bool { step == 3 }
+    /// Breathing size during the nap (2% bigger), and how long the wow is held.
+    static let breath: CGFloat = 1.02
+    static let wowHold: TimeInterval = 2.0
+}
