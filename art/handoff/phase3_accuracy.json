@@ -1,0 +1,85 @@
+{
+ "_doc": "Phase 3 of the ChatGPT per-game review (art/review/chatgpt_game_review/priorities.txt, Educational accuracy): the ten teaching games teach correctly. scripts/check_phase3_accuracy.py enforces the rules; recorded voice lines were not changed.",
+ "games": {
+  "phonicsExpress": {
+   "commit": "467be98",
+   "what": "verified: letter sounds spoken from Australian-English IPA (no letter names, no added 'uh'); all 12 words are decodable consonant-vowel-consonant words",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "traceLetters": {
+   "commit": "467be98",
+   "what": "A now starts at its peak and goes down; O goes round anticlockwise from the top; catch radius at least 36 pt for small fingers",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "writingGarden": {
+   "commit": "467be98",
+   "what": "green start dot and first-stroke arrow for all 26 capitals (WritingFormation), the same formation as Trace Letters; dims once tracing starts",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "counting": {
+   "commit": "467be98",
+   "what": "verified: one-to-one, an object in the basket can never be counted again; Counting Fun is the live route",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "first500Words": {
+   "commit": "467be98",
+   "what": "lead, galah, echidna, quokka and goanna are spoken from IPA until their recordings exist (a dog's lead, never the metal)",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "roadSafetyTown": {
+   "commit": "467be98",
+   "what": "red/green PERSON for pedestrian lights, look both ways before walking, crossing with a grown-up, buckled into a car seat",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "pottyAdventure": {
+   "commit": "467be98",
+   "what": "no pressure in the words (sit and try, take your time), wipe front to back",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "healthyHabits": {
+   "commit": "467be98",
+   "what": "a tiny bit of toothpaste, little circles, spit and no need to rinse; scrub fronts, backs and between fingers, rinse before drying",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "recyclingCentre": {
+   "commit": "467be98",
+   "what": "bins named by what goes in them (paper and cardboard; bottles, jars and cans; food and garden scraps), never by lid colour, since councils differ",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  },
+  "animalDoctor": {
+   "commit": "467be98",
+   "what": "clearly pretend care, a soft bandage instead of a plaster on fur, and if a real pet is hurt, tell a grown-up",
+   "tests": [
+    "EducationalAccuracyTests",
+    "check_phase3_accuracy.py"
+   ]
+  }
+ }
+}
