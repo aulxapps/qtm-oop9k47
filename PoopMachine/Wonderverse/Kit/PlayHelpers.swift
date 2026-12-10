@@ -182,7 +182,7 @@ class ChoiceGameScene: PlaygroundScene {
         if roundIndex == 0 && worldSteps > 0 {                      // a new trip: the finished world gently makes way for a fresh one
             worldSteps = 0
             if CalmMotion.enabled { layoutWorld() }
-            else { worldNode.run(.sequence([.wait(forDuration: 0.6), .fadeOut(withDuration: 0.3)])) { [weak self] in self?.layoutWorld(); self?.worldNode.alpha = 0; self?.worldNode.run(.fadeIn(withDuration: 0.3)) } }
+            else { worldNode.run(.fadeOut(withDuration: 0.3)) { [weak self] in self?.layoutWorld(); self?.worldNode.alpha = 0; self?.worldNode.run(.fadeIn(withDuration: 0.3)) } }
         } else if worldSize != size { layoutWorld() }
         promptNode.removeAllActions(); promptNode.removeAllChildren(); buildPrompt(promptNode, in: CL.prompt)
         cards.removeAllActions(); cards.removeAllChildren()
