@@ -22,6 +22,9 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_W = json.load(open(os.path.join(ROOT, 'art/handoff/phase1_worlds.json'))) if os.path.exists(os.path.join(ROOT, 'art/handoff/phase1_worlds.json')) else {'games': {}, 'pending': []}
+WORLD = {g: f"phase 1 world done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})" for g, v in _W['games'].items()}
+WORLD.update({g: 'phase 1 world: next' for g in _W.get('pending', []) if g not in WORLD})
 ROUTE_AUDIO = {r['route_id']: r for r in json.load(open(os.path.join(ROOT, 'art/handoff/route_audio_manifest.json')))['items']}
 R = lambda p: os.path.join(ROOT, p)
 read = lambda p: open(R(p), encoding='utf-8').read()
@@ -148,6 +151,7 @@ for g in games:
     rows.append(dict(id=gid, title=g['title'], category=g['world'], kind=g['kind'], gameplay=gameplay, gameplay_checks=checks, production_art=art,
                      placeholders=' '.join(em) or 'none', animation=f'{clips} clip reference(s)' if clips else 'procedural motion only',
                      voice_sfx=voice, integration=('routed' if f else 'not routed') + (', in release list' if gid in in_scope else ', not in release list') + (', inDevelopment' if g['dev'] else ', visible'),
+                     review=WORLD.get(gid, ''),
                      native_testing='not run (no Mac/Xcode in this workspace)', readiness=ready, blockers='; '.join(blockers)))
 
 # ---- priority asset manifest: one row per subject; reuse an approved file when one exists ----
@@ -195,7 +199,7 @@ md = ['# OOPSY 89-game tracker', '',
       f"Placeholder subjects: {len(arows)} ({sum(r['action'].startswith('REUSE') for r in arows)} can reuse approved art, {sum(not r['action'].startswith('REUSE') for r in arows)} need new art).", '',
       '| Game | Cat. | Gameplay | Production art | Placeholders | Animation | Voice/SFX | Integration | Native test | Readiness |', '|---|---|---|---|---|---|---|---|---|---|']
 for r in rows:
-    md.append(f"| {r['title']} (`{r['id']}`) | {r['category']} | {r['gameplay']}; {r['gameplay_checks']} | {r['production_art']} | {r['placeholders']} | {r['animation']} | {r['voice_sfx']} | {r['integration']} | not run | {r['readiness']}: {r['blockers']} |")
+    md.append(f"| {r['title']} (`{r['id']}`) | {r['category']} | {r['gameplay']}; {r['gameplay_checks']} | {r['production_art']} | {r['placeholders']} | {r['animation']} | {r['voice_sfx']}{(' · ' + r['review']) if r['review'] else ''} | {r['integration']} | not run | {r['readiness']}: {r['blockers']} |")
 outs = {'docs/GAME_TRACKER.md': '\n'.join(md) + '\n', 'art/handoff/game_tracker.csv': to_csv(rows), 'art/handoff/priority_asset_manifest.csv': to_csv(arows, ASSET_FIELDS)}
 if '--check' in sys.argv:
     stale = [p for p, t in outs.items() if not os.path.exists(R(p)) or open(R(p), encoding='utf-8').read() != t]

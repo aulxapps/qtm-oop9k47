@@ -37,3 +37,18 @@ enum SeedGame {
         .init("flower", ["pot", "water", "bee"], 2),
     ]
 }
+
+extension SeedGame {
+    /// The pot's plant after `steps` right answers of `total` (phase 1 world): a seed, then a sprout that grows taller,
+    /// a bud, and a flower on the last answer. Every right answer changes the picture or its size.
+    static func growth(_ steps: Int, of total: Int) -> (art: String, scale: CGFloat) {
+        let n = max(1, total), s = min(max(0, steps), n)
+        if s == 0 { return ("seed", 0.55) }
+        if s == n { return ("flower", 1.0) }
+        let f = CGFloat(s) / CGFloat(n)                              // 0 < f < 1
+        if f < 0.5 { return ("sprout", 0.6 + f * 0.6) }              // sprout, taller with each answer
+        return ("bud", 0.75 + (f - 0.5) * 0.5)                       // bud, opening
+    }
+    /// The bee only visits a finished flower.
+    static func beeVisits(_ steps: Int, of total: Int) -> Bool { steps >= max(1, total) }
+}

@@ -96,3 +96,25 @@ extension SplitMix {
         return a
     }
 }
+
+/// Where a choice game's world lives (ChatGPT review, phase 1: every right answer visibly changes the game world): the
+/// two columns beside the centred prompt picture, plus the whole prompt band for effects that drift behind it (rain,
+/// stars). The columns never overlap the picture or the choices, on any window size.
+struct WorldSides: Equatable {
+    var left = CGRect.zero, right = CGRect.zero, band = CGRect.zero
+
+    /// `picture` is the width of the centred prompt picture. Each column keeps a small gap from it and from the edges.
+    static func compute(prompt: CGRect, picture: CGFloat) -> WorldSides {
+        let gap: CGFloat = 8
+        let w = max(0, (prompt.width - picture) / 2 - gap * 2)
+        return WorldSides(left: CGRect(x: prompt.minX + gap, y: prompt.minY, width: w, height: prompt.height),
+                          right: CGRect(x: prompt.maxX - gap - w, y: prompt.minY, width: w, height: prompt.height),
+                          band: prompt)
+    }
+
+    /// The prompt picture size most quiz games use (min of 86% of the band's height, 60% of its width, 340 pt).
+    static func standardPicture(_ prompt: CGRect) -> CGFloat { min(prompt.height * 0.86, prompt.width * 0.6, 340) }
+
+    /// The largest square that fits a column (for a column item), never below a readable 44 pt unless the column is narrower.
+    static func item(in r: CGRect, share: CGFloat = 0.9, maxSide: CGFloat = 150) -> CGFloat { max(0, min(r.width * share, r.height * 0.42, maxSide)) }
+}

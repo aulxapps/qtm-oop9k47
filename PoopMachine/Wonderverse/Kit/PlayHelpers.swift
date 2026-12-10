@@ -103,6 +103,23 @@ class ChoiceGameScene: PlaygroundScene {
     /// Seconds before the choices appear (for games where the prompt is shown first, then hidden).
     var choicesDelay: TimeInterval { 0 }
 
+    // MARK: The game's world (ChatGPT review, phase 1): every right answer visibly changes it
+    /// Draws the world as it stands after `steps` right answers in this trip (also after a rotation or a new trip).
+    /// Games without a world leave this empty and nothing is drawn.
+    func buildWorld(_ node: SKNode, in w: WorldSides, steps: Int, of total: Int) {}
+    /// Animates what the newest right answer changed (`steps` now done in this trip). Gentle; Reduce Motion swaps only.
+    func advanceWorld(_ node: SKNode, in w: WorldSides, to steps: Int, of total: Int) {}
+    /// Width of the centred prompt picture, so the world's columns sit beside it.
+    var worldPicture: CGFloat { WorldSides.standardPicture(CL.prompt) }
+    let worldNode = SKNode()
+    private(set) var worldSteps = 0
+    private(set) var worldSides = WorldSides()
+    private var worldSize = CGSize.zero
+    private func layoutWorld() {
+        worldNode.removeAllActions(); worldNode.removeAllChildren(); worldNode.alpha = 1
+        buildWorld(worldNode, in: worldSides, steps: worldSteps, of: roundsPerTrip); worldSize = size
+    }
+
     private(set) var CL = ChoiceLayout()
     private(set) var pacing = ChoicePacing()
     let promptNode = SKNode()
@@ -146,6 +163,7 @@ class ChoiceGameScene: PlaygroundScene {
     override func setUp() {
         backdrop(backdropArt, top: skyTop, bottom: skyBottom)
         playground.speaksWords = false; playground.respawnFood = false
+        worldNode.zPosition = 3; addChild(worldNode)            // behind the prompt, in front of the backdrop
         promptNode.zPosition = 5; addChild(promptNode)
         cards.zPosition = 20; addChild(cards)
         dots.zPosition = 60; addChild(dots)
@@ -160,6 +178,12 @@ class ChoiceGameScene: PlaygroundScene {
                                   insets: .init(top: SafeArea.top, bottom: SafeArea.bottom, left: SafeArea.leading, right: SafeArea.trailing),
                                   count: choiceCount, promptShare: promptShare)
         dots.position = CL.frame.progress; dots.setScale(CL.frame.progressScale)
+        worldSides = WorldSides.compute(prompt: CL.prompt, picture: worldPicture)
+        if roundIndex == 0 && worldSteps > 0 {                      // a new trip: the finished world gently makes way for a fresh one
+            worldSteps = 0
+            if CalmMotion.enabled { layoutWorld() }
+            else { worldNode.run(.sequence([.wait(forDuration: 0.6), .fadeOut(withDuration: 0.3)])) { [weak self] in self?.layoutWorld(); self?.worldNode.alpha = 0; self?.worldNode.run(.fadeIn(withDuration: 0.3)) } }
+        } else if worldSize != size { layoutWorld() }
         promptNode.removeAllActions(); promptNode.removeAllChildren(); buildPrompt(promptNode, in: CL.prompt)
         cards.removeAllActions(); cards.removeAllChildren()
         for k in 0..<choiceCount {
@@ -215,6 +239,8 @@ class ChoiceGameScene: PlaygroundScene {
                 } else { say(praise(k)) }
             }
             celebrate(k)
+            worldSteps = min(roundIndex + 1, roundsPerTrip)          // the world changes with every right answer
+            advanceWorld(worldNode, in: worldSides, to: worldSteps, of: roundsPerTrip)
         case .tryAgain(let hint):
             MascotEvent.retry.post()                                 // an encouraging wave, never a sad face
             Sfx.boing()                                              // calm: nothing is lost, just try another one
