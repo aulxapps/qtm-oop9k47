@@ -62,6 +62,12 @@ def suite(record, approved, bundled, src_override=None, commit_files=None):
         need('CalmMotion.enabled' in body or (kit and KIT_CALM), f'{gid}: ignores Reduce Motion')
         if kit: need(KIT_SHOWCASE and ('override var wowEffect' in body or 'override func showcase' in body or 'override var arrivalSquash' in body),
                      f'{gid}: a step-kit flagship must set its own wow (wowEffect / showcase / arrivalSquash)')
+        if gid == 'alphabetVillage':                              # flowers are named in the logic, not the scene
+            vb = open(R('PoopMachine/Wonderverse/Logic/VillageBloom.swift'), encoding='utf-8').read()
+            m = re.search(r'static let flowers = \[([^\]]*)\]', vb)
+            for art in re.findall(r'"(\w+)"', m.group(1) if m else ''):
+                need(art in bundled and art in approved, f'{gid}: bloom flower {art} is not bundled and owner-approved')
+            need(m is not None and 'VillageBloom.flower(for:' in body, f'{gid}: the street does not bloom with VillageBloom flowers')
         for art in set(re.findall(r'PlayArt\.sprite\("(\w+)"', body)):
             need(art in bundled and art in approved, f'{gid}: {art} is not bundled and owner-approved')
     return bad
@@ -83,6 +89,7 @@ if __name__ == '__main__':
         arts = re.findall(r'PlayArt\.sprite\("(\w+)"', class_body(src, SCENES[g]))
         if arts: T['unapproved art'] = (rec, approved - {arts[0]}, bundled)
         T['not a flagship'] = ({**rec, 'piano': r}, approved, bundled)
+        if 'alphabetVillage' in rec: T['unapproved bloom flower'] = (rec, approved - {'obj_tulip'}, bundled)
     caught = {k: bool(suite(*v)) for k, v in T.items()}
     for b in bad: print('FAIL', b)
     missed = [k for k, v in caught.items() if not v]

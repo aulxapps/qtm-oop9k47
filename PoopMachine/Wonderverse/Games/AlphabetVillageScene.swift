@@ -93,6 +93,12 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     private var roomPlay: Playground?
     private var roomExit: SKNode?
     private var roomTouches: [UITouch: Bool] = [:]
+    // phase 2 (ChatGPT review): every discovery fills a dot; a finished room makes its house bloom on the street
+    private var bloom = VillageBloom(bloomed: VillageBloom.load())
+    private var roomDots: [SKShapeNode] = []
+    private weak var roomTitle: SKLabelNode?
+    private var openHouse: Int?
+    private var pendingBloom: Int?
 
     // street touch: a finger that moves becomes a pan; otherwise it is a tap
     private var panTouch: UITouch?
@@ -318,6 +324,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         peek.position = CGPoint(x: -houseW * 0.25, y: houseW * 0.78); peek.zPosition = 3
         peek.run(.repeatForever(.sequence([.moveBy(x: 0, y: 6, duration: 0.9), .moveBy(x: 0, y: -6, duration: 0.9)])))
         n.addChild(peek)
+        if bloom.bloomed.contains(i) { addFlower(to: n, house: i, animated: false) }   // finished rooms keep their flower
         return House(index: i, node: n, body: body, door: door)
     }
 
@@ -360,7 +367,15 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         title.text = String(L.letter).uppercased() + " " + String(L.letter)
         title.fontSize = 76; title.fontColor = Self.ink; title.verticalAlignmentMode = .center
         title.position = VL.roomTitle; title.setScale(VL.roomTitleScale)
-        r.addChild(title)
+        r.addChild(title); roomTitle = title
+        // one dot per thing in the room, under the letter: each discovery fills one
+        bloom.open(words: L.things.map(\.word)); openHouse = h.index; roomDots = []
+        let dotR = 9 * VL.roomTitleScale, gap = 26 * VL.roomTitleScale
+        for k in L.things.indices {
+            let d = SKShapeNode(circleOfRadius: dotR); d.fillColor = UIColor.white.withAlphaComponent(0.8); d.strokeColor = Self.ink.withAlphaComponent(0.4); d.lineWidth = 2
+            d.position = CGPoint(x: VL.roomTitle.x + (CGFloat(k) - CGFloat(L.things.count - 1) / 2) * gap, y: VL.roomTitle.y - 52 * VL.roomTitleScale)
+            r.addChild(d); roomDots.append(d)
+        }
         // exit (back to the street)
         let ex = SKNode()
         let disc = SKShapeNode(circleOfRadius: 42); disc.fillColor = .white; disc.strokeColor = Self.ink; disc.lineWidth = 6
@@ -399,7 +414,10 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         guard let r = room else { return }
         Sfx.whoosh(); Phonics.shared.stop()
         roomPlay?.cancelAllTouches()
-        room = nil; roomPlay = nil; roomTouches = [:]; lastSpoken = [:]
+        room = nil; roomPlay = nil; roomTouches = [:]; lastSpoken = [:]; roomDots = []; openHouse = nil
+        if let i = pendingBloom, let h = houses.first(where: { $0.index == i }) {   // back on the street, the house blooms
+            pendingBloom = nil; run(.wait(forDuration: 0.3)) { [weak self] in self?.addFlower(to: h.node, house: i, animated: true) }
+        }
         r.run(.sequence([.fadeOut(withDuration: 0.2), .removeFromParent()]))
         if guided, target == nil { run(.sequence([.wait(forDuration: 0.8), .run { [weak self] in self?.newQuest() }])) }
     }
@@ -416,6 +434,56 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
         if AlphabetLoop.shouldSpeak(now: t, lastSpoken: lastSpoken[id]) { Phonics.shared.speak(parts); lastSpoken[id] = t }
         if let v = rx.voice { Self.play(voice: v) }
         roomPlay?.react(o, rx.motion)
+        discovered(o)
+    }
+
+    // MARK: Phase 2 (ChatGPT flagship review): discoveries change the village
+
+    /// A first tap on a thing discovers it: its dot fills gold; the last discovery completes the room.
+    private func discovered(_ o: PlayObject) {
+        guard let house = openHouse else { return }
+        switch bloom.discover(o.word, house: house) {
+        case .again: return
+        case .new(let found, _): fillDot(found - 1)
+        case .roomComplete:
+            fillDot(roomDots.count - 1); VillageBloom.save(bloom.bloomed); pendingBloom = house
+            roomWow()
+        }
+    }
+
+    private func fillDot(_ k: Int) {
+        guard roomDots.indices.contains(k) else { return }
+        let d = roomDots[k]; d.fillColor = PlayArt.gold
+        if !CalmMotion.enabled { d.run(.sequence([.scale(to: 1.5, duration: 0.12), .scale(to: 1, duration: 0.15)])) }
+    }
+
+    /// The room's wow: the letter grows to about a fifth of the screen, every thing in the room hops together, and a
+    /// celebration follows once the words have been said. On the street the house will bloom.
+    private func roomWow() {
+        guard let title = roomTitle else { return }
+        let k = size.width * VillageBloom.letterShare / max(1, title.frame.width) * title.xScale
+        if !CalmMotion.enabled {
+            title.run(.sequence([.scale(to: k, duration: 0.35), .scale(to: k * 0.92, duration: 0.15), .scale(to: k, duration: 0.15)]))
+            for (j, o) in (roomPlay?.objects ?? []).enumerated() { o.run(.wait(forDuration: Double(j) * 0.08)) { [weak self] in self?.roomPlay?.react(o, .hop) } }
+        } else { title.setScale(k) }
+        run(.wait(forDuration: 1.4)) { [weak self] in       // after the words, never over them
+            guard self?.room != nil else { return }
+            Sfx.tada(); if let self { Burst.emit(.stars, at: title.position, in: title.parent ?? self, count: 18) }
+        }
+    }
+
+    /// A flower beside a house (approved flower art, about a third of the house width).
+    private func addFlower(to n: SKNode, house i: Int, animated: Bool) {
+        guard n.childNode(withName: "bloom") == nil else { return }
+        let side = houseW * CGFloat(VillageBloom.flowerShare)
+        // approved flower art only (no emoji stand-in in this scene): if it were ever missing, no flower is drawn
+        guard let tex = ArtLoader.texture(VillageBloom.flower(for: i)) else { return }
+        let f = SKSpriteNode(texture: tex), ts = tex.size(); f.name = "bloom"
+        f.size = CGSize(width: side * ts.width / max(1, ts.height), height: side)
+        f.anchorPoint = CGPoint(x: 0.5, y: 0); f.position = CGPoint(x: houseW * 0.62, y: 0); f.zPosition = 4; n.addChild(f)
+        guard animated, !CalmMotion.enabled else { return }
+        f.yScale = 0.05; f.run(.sequence([.scaleY(to: 1.1, duration: 0.45), .scaleY(to: 1, duration: 0.15)]))
+        Burst.emit(.sparkles, at: CGPoint(x: n.position.x + houseW * 0.62, y: n.position.y + side * 0.6), in: street, count: 10)
     }
 
     private var currentLetter: Character? { roomPlay?.letter }
@@ -479,6 +547,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
 
     private func found(_ h: House) {
         target = nil
+        if !CalmMotion.enabled { h.node.run(.sequence([.scale(to: 1.05, duration: 0.15), .scale(to: 1, duration: 0.2)])) }   // the found house swells 5%
         bubble.run(.scale(to: 0, duration: 0.2))
         Sfx.tada(); guide?.react(.laugh, hold: 1.6)
         let star = SKSpriteNode(texture: FXTexture.symbol("star.fill"))

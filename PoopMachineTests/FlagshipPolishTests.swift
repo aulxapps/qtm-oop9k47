@@ -72,3 +72,30 @@ extension FlagshipPolishTests {
         XCTAssertEqual(StoryBook.heroReaction.first, .hop)
     }
 }
+
+extension FlagshipPolishTests {
+    func testEveryDiscoveryCountsOnceAndAFinishedRoomBlooms() {
+        var b = VillageBloom()
+        b.open(words: ["apple", "ant", "alligator"])
+        XCTAssertEqual(b.discover("apple", house: 0), .new(found: 1, of: 3))
+        XCTAssertEqual(b.discover("apple", house: 0), .again, "a thing is discovered once")
+        XCTAssertEqual(b.discover("bear", house: 0), .again, "only this room's things count")
+        XCTAssertEqual(b.discover("ant", house: 0), .new(found: 2, of: 3))
+        XCTAssertFalse(b.bloomed.contains(0))
+        XCTAssertEqual(b.discover("alligator", house: 0), .roomComplete)
+        XCTAssertTrue(b.bloomed.contains(0), "the A house blooms")
+        b.open(words: ["apple", "ant", "alligator"])
+        XCTAssertTrue(b.bloomed.contains(0), "a bloomed house keeps its flower when the room is explored again")
+        XCTAssertEqual(b.discover("apple", house: 0), .new(found: 1, of: 3), "discoveries start fresh in a reopened room")
+    }
+
+    func testBloomsAreKeptOnThisDeviceAndUseApprovedFlowers() {
+        let d = UserDefaults(suiteName: "VillageBloomTests")!; d.removePersistentDomain(forName: "VillageBloomTests")
+        XCTAssertEqual(VillageBloom.load(d), [])
+        VillageBloom.save([3, 0, 25], d)
+        XCTAssertEqual(VillageBloom.load(d), [0, 3, 25])
+        for i in 0..<26 { XCTAssertTrue(VillageBloom.flowers.contains(VillageBloom.flower(for: i))) }
+        XCTAssertGreaterThan(Set((0..<26).map(VillageBloom.flower(for:))).count, 3, "the street blooms in different flowers")
+        XCTAssertEqual(VillageBloom.letterShare, 0.22, accuracy: 0.001)
+    }
+}
