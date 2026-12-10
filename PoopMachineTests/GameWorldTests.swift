@@ -90,3 +90,26 @@ extension GameWorldTests {
         XCTAssertTrue(OceanLabGame.surface > 0.3 && OceanLabGame.surface < 0.9)
     }
 }
+
+extension GameWorldTests {
+    func testEveryFeelingGetsAKindResponse() {
+        for r in FeelingsVillageGame.rounds {
+            let face = r.choices[r.answer]
+            XCTAssertNotNil(FeelingsVillageGame.response[face].flatMap(WorldFX.Kind.init(rawValue:)), "\(face) gets no response")
+        }
+        XCTAssertTrue(FeelingsVillageGame.comforted.contains("sad"), "a sad friend always gets a hug")
+        XCTAssertFalse(FeelingsVillageGame.comforted.contains("happy"))
+    }
+
+    func testEveryPlaceAndEveryStoryHasArtForTheWorld() {
+        for r in WorldGame.rounds {
+            XCTAssertNotNil(WorldGame.arts[r.prompt], "\(r.prompt): no stamp art")
+            XCTAssertNotNil(WorldGame.standIns[r.choices[r.answer]], "\(r.prompt): its animal has no picture entry")
+        }
+        for r in NextGame.rounds {
+            XCTAssertNotNil(NextGame.arts[r.prompt], "\(r.prompt): no before picture")
+            XCTAssertNotNil(NextGame.arts[r.choices[r.answer]], "\(r.prompt): no after picture")
+        }
+        XCTAssertEqual(NextGame.stripRows(5), 5, "the whole trip's story stays in view")
+    }
+}
