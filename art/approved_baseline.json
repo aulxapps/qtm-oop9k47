@@ -1299,5 +1299,8 @@
  "PoopMachine/Art/Objects/sensory_asteroid.png": "6fd0b12f85e6186595ddb871df3441ccf176d0239a03af802b63d294efba89f0",
  "PoopMachine/Art/Objects/sensory_peek_gift.png": "e9aac24014fe75d6a75e215821dec1c09db1553ac1e0fac3811cedac37c3eb83",
  "PoopMachine/Art/Objects/monster_hungry.png": "b18459f3c6b68d00f6b5a78beb34fc5f81679693b9d015d6a8b34c351d55a586",
- "PoopMachine/Art/Objects/monster_chewing.png": "01dbe9af68f2cb55cac06c362ec66f4cca96e3d74d39b80ea315e36df6950116"
+ "PoopMachine/Art/Objects/monster_chewing.png": "01dbe9af68f2cb55cac06c362ec66f4cca96e3d74d39b80ea315e36df6950116",
+ "PoopMachine/Art/Objects/jelly_topping_mint.png": "cac72c50a32625abc354d9286a28e5f47685d8556e825cb845698e5eab4e124b",
+ "PoopMachine/Art/Objects/jelly_topping_peach.png": "895adeb3cad04d77af2d0f0ece5a07ba97d259a276422cd9ceaa43730bdc4fa7",
+ "PoopMachine/Art/Objects/jelly_topping_lavender.png": "c837aac49c05bb9a01b064e4e227f5dc79a0b0812f4f5cce0b7c4bf5435c2fd8"
 }

@@ -163,7 +163,7 @@ for g in games:
     anim = f'{clips} clip reference(s)' if clips else 'procedural motion only'
     if gid in P5: anim += '; Phase 5 success reaction (calm: soft highlight only)'
     if gid in P4: anim += '; Phase 4 squash and touch feedback (calm path)'
-    direct = sorted(set(re.findall(r'"(\w+)"', '\n'.join(l for l in code.splitlines() if '.art(' in l))) & set(bundle))
+    direct = sorted(set(re.findall(r'"(\w+)"', '\n'.join(l for l in code.splitlines() if '.art(' in l or 'topping: "' in l))) & set(bundle))
     if g['kind'] == 'premium':
         art_in_play = f'{len(need)} approved manifest pictures drawn by the scene' + (f' + {len(direct)} direct' if direct else '')
     else:

@@ -103,6 +103,27 @@
    "cutout_sha256": "01dbe9af68f2cb55cac06c362ec66f4cca96e3d74d39b80ea315e36df6950116",
    "size": "1024x1024 JPEG from the 1254x1254 PNG",
    "bundled": "PoopMachine/Art/Objects/monster_chewing.png"
+  },
+  "jelly_topping_mint": {
+   "source": "derived locally from approved PoopMachine/Art/Objects/sensory_jelly_mint.png (crop + alpha fade, no generation)",
+   "derived_from": "PoopMachine/Art/Objects/sensory_jelly_mint.png",
+   "derived_from_sha256": "4e09b37f953aa86ab192eb1887fe5dd2c78d5412b38ca7c22931cfbb798b95a7",
+   "cutout_sha256": "cac72c50a32625abc354d9286a28e5f47685d8556e825cb845698e5eab4e124b",
+   "bundled": "PoopMachine/Art/Objects/jelly_topping_mint.png"
+  },
+  "jelly_topping_peach": {
+   "source": "derived locally from approved PoopMachine/Art/Objects/sensory_jelly_peach.png (crop + alpha fade, no generation)",
+   "derived_from": "PoopMachine/Art/Objects/sensory_jelly_peach.png",
+   "derived_from_sha256": "97c52ca266b9e289c88ec5c080d9fb5c41d5a3d47c8592b42e3fcfdbc91afd61",
+   "cutout_sha256": "895adeb3cad04d77af2d0f0ece5a07ba97d259a276422cd9ceaa43730bdc4fa7",
+   "bundled": "PoopMachine/Art/Objects/jelly_topping_peach.png"
+  },
+  "jelly_topping_lavender": {
+   "source": "derived locally from approved PoopMachine/Art/Objects/sensory_jelly_lavender.png (crop + alpha fade, no generation)",
+   "derived_from": "PoopMachine/Art/Objects/sensory_jelly_lavender.png",
+   "derived_from_sha256": "bc526a9fcc62617f682ba38e72990fdff14509db6eadcee635c6f6c95ad6e84d",
+   "cutout_sha256": "c837aac49c05bb9a01b064e4e227f5dc79a0b0812f4f5cce0b7c4bf5435c2fd8",
+   "bundled": "PoopMachine/Art/Objects/jelly_topping_lavender.png"
   }
  }
 }

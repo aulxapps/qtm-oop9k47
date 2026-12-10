@@ -191,11 +191,37 @@ final class JellyGame: MiniGame {
 
     // MARK: Draw
 
-    private func outline(_ b: Blob) -> Path {
+    // MARK: ChatGPT jelly skins (final_assets.txt: "USE as a texture on the soft-body mesh, existing eyes on top")
+    // The live soft-body ring stays the jelly: shape, hit area (b.c / b.r), dents, eyes and mouth are unchanged. The
+    // skin only recolours it with the picture's own jelly colours, adds plush stitching that follows the same
+    // deforming ring, and rides the picture's own topping (cut from the approved picture, faded into the jelly) on the
+    // ring's top point, tilting and squashing with it. Missing toppings fall back to the original palette jelly.
+    struct Skin { let topping: String; let light: Color; let mid: Color; let dark: Color }
+    static let skins: [Skin] = [
+        Skin(topping: "jelly_topping_mint", light: Color(red: 223 / 255, green: 252 / 255, blue: 202 / 255),
+             mid: Color(red: 144 / 255, green: 242 / 255, blue: 165 / 255), dark: Color(red: 84 / 255, green: 190 / 255, blue: 120 / 255)),
+        Skin(topping: "jelly_topping_peach", light: Color(red: 255 / 255, green: 214 / 255, blue: 195 / 255),
+             mid: Color(red: 253 / 255, green: 179 / 255, blue: 141 / 255), dark: Color(red: 222 / 255, green: 128 / 255, blue: 92 / 255)),
+        Skin(topping: "jelly_topping_lavender", light: Color(red: 251 / 255, green: 205 / 255, blue: 254 / 255),
+             mid: Color(red: 229 / 255, green: 157 / 255, blue: 248 / 255), dark: Color(red: 176 / 255, green: 108 / 255, blue: 204 / 255)),
+    ]
+    static func skin(for swatch: Int) -> Skin { skins[((swatch % skins.count) + skins.count) % skins.count] }
+    /// The ring's top point (index 3n/4 is straight up on screen), its surface tilt and how stretched it is there.
+    static func topPose(c: CGPoint, r: CGFloat, offs: [CGFloat]) -> (p: CGPoint, tilt: Double, stretch: CGFloat) {
+        let n = offs.count, k = n * 3 / 4
+        func pt(_ i: Int) -> CGPoint {
+            let theta = Double(i) / Double(n) * 2 * .pi, rr = r + offs[(i + n) % n]
+            return CGPoint(x: c.x + CGFloat(cos(theta)) * rr, y: c.y + CGFloat(sin(theta)) * rr)
+        }
+        let a = pt(k - 1), b = pt(k + 1)
+        return (pt(k), atan2(Double(b.y - a.y), Double(b.x - a.x)), max(0.8, min(1.2, (r + offs[k]) / r)))
+    }
+
+    private func outline(_ b: Blob, scale: CGFloat = 1) -> Path {
         let n = Self.n
         let pts: [CGPoint] = (0..<n).map { k in
             let theta = Double(k) / Double(n) * 2 * .pi
-            let rr = b.r + b.offs[k]
+            let rr = (b.r + b.offs[k]) * scale
             return CGPoint(x: b.c.x + CGFloat(cos(theta)) * rr, y: b.c.y + CGFloat(sin(theta)) * rr)
         }
         var path = Path()
@@ -220,9 +246,22 @@ final class JellyGame: MiniGame {
             ctx.fill(Path(ellipseIn: CGRect(x: b.c.x - b.r * sh, y: floorY - 8, width: 2 * b.r * sh, height: 16)), with: .color(.black.opacity(0.18 * Double(sh))))
 
             let shape = outline(b)
-            ctx.fill(shape, with: .radialGradient(Gradient(colors: [sw.lighter(0.35), sw.color, sw.darker(0.15)]),
-                                                  center: CGPoint(x: b.c.x - b.r * 0.35, y: b.c.y - b.r * 0.4), startRadius: 0, endRadius: b.r * 1.6))
-            ctx.stroke(shape, with: .color(sw.darker(0.25)), lineWidth: 3)
+            let skin = Self.skin(for: b.swatch)
+            if ArtImageCache.has(skin.topping) {
+                ctx.fill(shape, with: .radialGradient(Gradient(colors: [skin.light, skin.mid, skin.dark]),
+                                                      center: CGPoint(x: b.c.x - b.r * 0.35, y: b.c.y - b.r * 0.4), startRadius: 0, endRadius: b.r * 1.6))
+                ctx.stroke(shape, with: .color(skin.dark), lineWidth: 3)
+                ctx.stroke(outline(b, scale: 0.86), with: .color(Color(red: 1, green: 0.86, blue: 0.45).opacity(0.85)),   // plush stitching
+                           style: StrokeStyle(lineWidth: max(2, b.r * 0.035), lineCap: .round, dash: [b.r * 0.1, b.r * 0.08]))
+                let top = Self.topPose(c: b.c, r: b.r, offs: b.offs)
+                let side = b.r * 1.2, h = side * 0.47
+                ctx.art(skin.topping, at: CGPoint(x: top.p.x + CGFloat(sin(top.tilt)) * h * 0.3, y: top.p.y - CGFloat(cos(top.tilt)) * h * 0.3),
+                        size: side, rotation: top.tilt, scaleY: top.stretch)
+            } else {
+                ctx.fill(shape, with: .radialGradient(Gradient(colors: [sw.lighter(0.35), sw.color, sw.darker(0.15)]),
+                                                      center: CGPoint(x: b.c.x - b.r * 0.35, y: b.c.y - b.r * 0.4), startRadius: 0, endRadius: b.r * 1.6))
+                ctx.stroke(shape, with: .color(sw.darker(0.25)), lineWidth: 3)
+            }
             ctx.fill(Path(ellipseIn: CGRect(x: b.c.x - b.r * 0.55, y: b.c.y - b.r * 0.7, width: b.r * 0.45, height: b.r * 0.25)), with: .color(.white.opacity(0.55)))
 
             // Eyes look at the finger
