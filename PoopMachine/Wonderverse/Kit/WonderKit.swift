@@ -306,6 +306,8 @@ enum SampleFX: String, CaseIterable {
          machineChomp = "machine_chomp", gearChurn = "gear_churn", plopSquish = "plop_squish",  // Ultimate Poop Machine (flagship set)
          munch,                                                                                    // Dinosaur Nursery (flagship set)
          polishSqueak = "polish_squeak"                                                            // Car Wash (flagship set)
+    // ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt): original synthesised clips
+    case peekabooReveal = "peekaboo_reveal", gulp = "monster_gulp", dinoStomp = "dino_stomp"
     // existing original clips reused (OopsyPreview), no new file
     case quack, bloop
 
@@ -357,6 +359,9 @@ enum SampleFX: String, CaseIterable {
         case .plopSquish: return .plop(3)
         case .munch: return .chomp
         case .polishSqueak: return .squeak(1)
+        case .peekabooReveal: return .chime(84)
+        case .gulp: return .plop(2)
+        case .dinoStomp: return .plop(0)
         }
     }
 

@@ -1,245 +1,275 @@
 {
-  "_doc": "Provenance of every bundled game effect in PoopMachine/Audio/OopsyEffects other than the CC0 Kenney clip (audio/review/oopsy-cc0-kenney/manifest.json).",
-  "files": {
-    "oopsy_fx_bird_chirp.wav": {
-      "source_file": "oopsy_sfx_bird_chirp.m4a",
-      "source_sha256": "249ce8c713518a22fbd06716aa624a74f8676dd35a0be5cf0f234466fb28c824",
-      "sha256": "d334fbac043bb75439d61f69f25043c952f2356458349dc35a213e53f952e623",
-      "seconds": 1.697,
-      "prompt": "One gentle cheerful natural little bird chirp with two clear soft notes, isolated close sound, no other animals, no speech, no music.",
-      "events": "birds only (bird, parrot, chick voices)",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_bubble_pop.wav": {
-      "source_file": "oopsy_sfx_bubble_pop.m4a",
-      "source_sha256": "d63596e2ce4e862da0e9813a0a6bc50fa44a72e13cbb73fcba1583630cdbc426",
-      "sha256": "17bf4806aa4385b4617ca4188e73fb45e95934b0491a6e1c663c1a0c936300f5",
-      "seconds": 0.207,
-      "prompt": "Single soft cartoon soap bubble popping, delicate wet pop with short airy tail, playful tactile effect for a toddler game, no voice, no music, no sharp click.",
-      "events": "floating bubbles in every playground game, Ocean Paradise taps, Ocean Lab",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_cartoon_toot.wav": {
-      "source_file": "oopsy_sfx_cartoon_toot.m4a",
-      "source_sha256": "1c4014b694e845ebdffd921a907c34bbf9e50fce0138e718b5cb6a6bf54e0883",
-      "sha256": "01027905d8e468729e001bb7b320098c09e7627484327f9fc6cf788408ccfdc0",
-      "seconds": 0.571,
-      "prompt": "One silly short rubber cushion toot with a rounded bouncy comic pitch, gentle friendly toddler game sound, no voice no music, not harsh.",
-      "events": "Ultimate Poop Machine plop, Flush! drops, car wash funny moment",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_cat_meow.wav": {
-      "source_file": "oopsy_sfx_cat_meow.m4a",
-      "source_sha256": "0f11413cf3099569ff414b4591b4ba442bd9e8d41a20b0af661b07e0f080c9d7",
-      "sha256": "7127a6ea7be52b10b22466bcc8d4fd70de7d4e2097fabaf149ae4542cccf2750",
-      "seconds": 0.734,
-      "prompt": "One real gentle friendly kitten meow, soft and short, isolated clean pet sound, no hiss, no speech, no music.",
-      "events": "cats only",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_cooking_stir.wav": {
-      "source_file": "oopsy_sfx_cooking_stir.m4a",
-      "source_sha256": "be48ea5adfa8f8cf04c7e8268cc7b1b5eab2d52db5c32ed36f15079327891cfe",
-      "sha256": "38f729426b22664bfe8db1cc5ff24dde1f2bdd166bbe4aaf38c265ba1fd949f0",
-      "seconds": 1.648,
-      "prompt": "Small spoon stirring a bowl of thick cake batter, gentle wet swirls and clay bowl taps, satisfying tactile kitchen toy effect, no voice or music.",
-      "events": "Little Bakery: starting to stir the bowl",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_dino_roar.wav": {
-      "source_file": "oopsy_sfx_dino_roar.m4a",
-      "source_sha256": "19c62ba82c79d814df656fb474681dc4f2cad64f39dfe82230e54269b609067f",
-      "sha256": "d92bb31cfd1a43a2eee25119d3cd3248b40f8c16ace5f251c2c373751144eded",
-      "seconds": 1.522,
-      "prompt": "A tiny friendly baby dinosaur chirping a comical soft little roar, warm squeaky cartoon creature, adorable not scary, no words, no music.",
-      "events": "Dino Stomp roars only (dinosaurs; never lions or tigers)",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_dog_bark.wav": {
-      "source_file": "oopsy_sfx_dog_bark.m4a",
-      "source_sha256": "1917e8d03c20c19cd6c34c622101f9d6c94cecb21aef288977a5a70981bf0fe2",
-      "sha256": "00bd6635960eca7806f18d26389584a8070351edbef20201cdc478a85e7a24ef",
-      "seconds": 1.573,
-      "prompt": "One friendly little puppy yip, gentle playful soft bark with quick tail, not aggressive or sharp, isolated pet sound, no music or human voice.",
-      "events": "dogs only",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_egg_hatch.wav": {
-      "source_file": "oopsy_sfx_egg_hatch.m4a",
-      "source_sha256": "ebeb73f6c270015dbfd0bfb47361e719dd895861c2d2ab49d57d1fd510310ca9",
-      "sha256": "9b5847bb9c96f98b1335c90dbb0c9d67c1894696bf6759b1752addb41d58b6ad",
-      "seconds": 1.321,
-      "prompt": "A fragile little eggshell cracks gently in two, soft tiny crunchy taps and shell pieces settling, cute tactile game sound, no voice or music.",
-      "events": "every egg hatching (Dinosaur Nursery, Surprise Egg Kingdom, Alphabet Village)",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_icecream_scoop.wav": {
-      "source_file": "oopsy_sfx_icecream_scoop.m4a",
-      "source_sha256": "4db1a47f58692c44186a6142ad9df486d43a2a64deea026d88606ae14003115d",
-      "sha256": "0e35365a1d7df3f5112b205bf18b562f97338c44056675ddac8924417ebebf3e",
-      "seconds": 1.44,
-      "prompt": "A scoop gliding through soft ice cream and dropping a rounded scoop into a cone, soft satisfying creamy plop, no speech, no music.",
-      "events": "Ice Cream Factory",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_magic_sparkle.wav": {
-      "source_file": "oopsy_sfx_magic_sparkle.m4a",
-      "source_sha256": "f62db6af163922732494e53635c684ffa52ebc7f0a77d855eca5635498426a09",
-      "sha256": "8ed914887d1081772244628cd42bd3e5dfb72a5784ddc52b767207acf9629d1e",
-      "seconds": 1.157,
-      "prompt": "A magical twinkling reveal made from a delicate airy shimmer and a few sparkling glassy particles, playful fairy-tale toy world, no melody, no speech and no sharp peaks.",
-      "events": "Fantasy Castle",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_paint_swish.wav": {
-      "source_file": "oopsy_sfx_paint_swish.m4a",
-      "source_sha256": "92a65506bed77ae43f3cec01529f0b7cbb2b66a96c7367d8381476e04e6407fb",
-      "sha256": "2708e771c53894916616c374267c2a5d5fecc83ff511287189c47aaa3b3b465e",
-      "seconds": 1.674,
-      "prompt": "A wet paintbrush swiping across paper once with a silky little swish, gentle and tactile, no voice, no music.",
-      "events": "Paint Studio",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_rain_drops.wav": {
-      "source_file": "oopsy_sfx_rain_drops.m4a",
-      "source_sha256": "15ff32e12e6974c7488a968a6d84c43e6c29670be31badb6ffab9ba4539fdea9",
-      "sha256": "f4c6a36688cadcf1f65adfda166410e8f7e9b16e077aef42d9ce7aff5db792a5",
-      "seconds": 1.966,
-      "prompt": "A brief light rain patter of gentle droplets landing on leaves, cozy soft weather effect, no thunder, no speech, no music.",
-      "events": "Little Weather Scientist",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_robot_beep.wav": {
-      "source_file": "oopsy_sfx_robot_beep.m4a",
-      "source_sha256": "6b02f6cfbcd7f8e598266f8415cd187fcd77db429be985bccc09f0697de4b9f1",
-      "sha256": "99955f33354a5e24a631daea5a82688e77bb2d9928e4d2bc3342138783b7d867",
-      "seconds": 1.187,
-      "prompt": "A cute toy robot makes a short expressive sequence of soft rounded electronic chirps, playful and friendly, no alarm, no speech, no music.",
-      "events": "Robot Workshop, Build a Robot",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_rocket_whoosh.wav": {
-      "source_file": "oopsy_sfx_rocket_whoosh.m4a",
-      "source_sha256": "d290345d42a6b2d5ae581606db8234393eb26ce15e3e94ab8511def7579739db",
-      "sha256": "425ba7447a1557af511e10356debd4a863faddee6dc286b69681301f51b4df59",
-      "seconds": 1.151,
-      "prompt": "Tiny playful toy rocket lifting off with a soft rising airy engine whoosh and gentle bubbly tail, no explosive boom, no voice, no music.",
-      "events": "Space Station launch, Discover the Universe",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_sand_squish.wav": {
-      "source_file": "oopsy_sfx_sand_squish.m4a",
-      "source_sha256": "8e64e26502e650745ea25f67e140163d92fbf7ad4a46b178f0286ec4f652f39b",
-      "sha256": "a994244d8535088c2410920e4dcb34fdeb78e2c691ce554cbe8fa0eb6da35997",
-      "seconds": 1.896,
-      "prompt": "Soft kinetic sand being squeezed and shaped in a small hand, gentle realistic grainy squish and crumbling texture, clean short effect, no voice or music.",
-      "events": "Kinetic Sand",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_soap_scrub.wav": {
-      "source_file": "oopsy_sfx_soap_scrub.m4a",
-      "source_sha256": "1d4013a18880e2b144e7b54bfe9368067a6412eed29f2b7d243b5c7bb6a7bb35",
-      "sha256": "c56326725a72bf36267f9a984de0b3171ddb7c98e4f17f29a15b889c3b8ee7be",
-      "seconds": 1.757,
-      "prompt": "Soft sponge scrubbing a toy car with wet soapy foam, bubbly swish and gentle squeaky clean finish, short tactile effect no music or voice.",
-      "events": "Car Wash soap/brush (at most every 2 s), Animal Spa",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_toilet_flush.wav": {
-      "source_file": "oopsy_sfx_toilet_flush.m4a",
-      "source_sha256": "876288e57131679122b169b73223c4290aecd1161f76424fc5105d288c7b4ee8",
-      "sha256": "09ce436fce874e47a130a550b089b44959e22ba315474a43477737313b8d4ee2",
-      "seconds": 1.368,
-      "prompt": "Small toy-like toilet flushing with a gentle swirling water gurgle that quickly fades, playful clean cartoon sound, no voice, no music, not loud.",
-      "events": "Flush! game flush, Potty Adventure, Ultimate Poop Machine flush",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_toy_engine.wav": {
-      "source_file": "oopsy_sfx_toy_engine.m4a",
-      "source_sha256": "ff0e2caed851bcd252ed5bd639c6b5cb6f9f290c6abc404c1fb221c8fa7cf8d8",
-      "sha256": "fe08d0e0003f9cee571c308edfff9580b8115a5f4cdc4e5915866f8c8bc37fa1",
-      "seconds": 1.699,
-      "prompt": "A cute small toy car engine starting with a friendly brrrm and gently revving once, cartoon but recognisable, soft rounded sound, no horn, no speech, no music.",
-      "events": "Road Safety Town; Phonics Express car \"Vroom!\"",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_train_whistle.wav": {
-      "source_file": "oopsy_sfx_train_whistle.m4a",
-      "source_sha256": "40186d05cf283f4b0bf08198489f286c4598beabd8d09c4b3e4bc9a34af0cf15",
-      "sha256": "824460f4aa41dc2211ee19498774221b0cae1477f52649c963da21b0ec252207",
-      "seconds": 1.188,
-      "prompt": "A cheerful soft toy steam train whistle, two short rounded toots and a gentle steam puff, playful and not loud, no speech or music.",
-      "events": "Pattern Railway, Phonics Express departure, Magical Train Journey start",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_water_splash.wav": {
-      "source_file": "oopsy_sfx_water_splash.m4a",
-      "source_sha256": "f61dd943db6519dec5994b148acd4c72a4c815480bc30306d3be03e626e90bca",
-      "sha256": "d7ff76fe82061cfd0e5fd1cbe7d80c70117301bd88e26c55349363cefd168b9b",
-      "seconds": 0.816,
-      "prompt": "One bright, playful small water splash as a rubber toy lands in a shallow bath, realistic water droplets and a tiny bubbly tail, soft and friendly for toddlers, no music, no speech, no sharp impact.",
-      "events": "Magical Beach (signature splash); water accents in the car wash",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_wood_hammer.wav": {
-      "source_file": "oopsy_sfx_wood_hammer.m4a",
-      "source_sha256": "583296a6a0070be1faa7bcc8976274283ebfc60c62120015761133f50a8669c7",
-      "sha256": "7b781d4497dcac67b09434de887847489fd7fa30e4a4f30f9c42ad02a36ded39",
-      "seconds": 1.598,
-      "prompt": "A little wooden toy hammer tapping a soft wooden block twice, warm rounded knocks with no hard impact, child friendly, no speech no music.",
-      "events": "Construction Paradise, Number Construction Site",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_gear_churn.wav": {
-      "source_file": "oopsy_fx_gear_churn.mp3",
-      "source_sha256": "6ea3e3ae2f5ca1f92956b4221240ea6cbdcf7bc9d657f6ddd312b12560aa3813",
-      "sha256": "2c195ca90b666f9f31043d4112f9b7fc510df8a891521b3095c4cb8b4773789f",
-      "seconds": 1.33,
-      "prompt": "Small toy gears churning and burbling for 1.5 s, cute, no clanks",
-      "events": "Ultimate Poop Machine: turning the crank",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_machine_chomp.wav": {
-      "source_file": "oopsy_fx_machine_chomp.mp3",
-      "source_sha256": "4b77492f89f17792d7fc459f7f203c8ff89975c39e28a54874463ded5094a6cc",
-      "sha256": "65513e6b6456a2ce14cd882e5c4c8d2cc2e0842ab9c97fc85b745f287fd78032",
-      "seconds": 1.148,
-      "prompt": "A soft cartoon machine mouth chomping once, rubbery and silly, no voice",
-      "events": "Ultimate Poop Machine: food goes into the hopper",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
-      "ingested": "2026-12-06"
-    },
-    "oopsy_fx_plop_squish.wav": {
-      "source_file": "oopsy_fx_plop_squish.mp3",
-      "source_sha256": "6867a318bf2d2a669e42279e457a5723b9b2394b176bd133cd15fab143969fe3",
-      "sha256": "2cee0b0140b8f4cd00ea589a69e48f99b6a955e4530834c52f1a13e30e9a1934",
-      "seconds": 0.302,
-      "prompt": "One soft squishy plop landing on a toy tray, silly not gross",
-      "events": "Ultimate Poop Machine: a poop comes out of the chute",
-      "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
-      "ingested": "2026-12-06"
-    }
+ "_doc": "Provenance of every bundled game effect in PoopMachine/Audio/OopsyEffects other than the CC0 Kenney clip (audio/review/oopsy-cc0-kenney/manifest.json).",
+ "files": {
+  "oopsy_fx_bird_chirp.wav": {
+   "source_file": "oopsy_sfx_bird_chirp.m4a",
+   "source_sha256": "249ce8c713518a22fbd06716aa624a74f8676dd35a0be5cf0f234466fb28c824",
+   "sha256": "d334fbac043bb75439d61f69f25043c952f2356458349dc35a213e53f952e623",
+   "seconds": 1.697,
+   "prompt": "One gentle cheerful natural little bird chirp with two clear soft notes, isolated close sound, no other animals, no speech, no music.",
+   "events": "birds only (bird, parrot, chick voices)",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_bubble_pop.wav": {
+   "source_file": "oopsy_sfx_bubble_pop.m4a",
+   "source_sha256": "d63596e2ce4e862da0e9813a0a6bc50fa44a72e13cbb73fcba1583630cdbc426",
+   "sha256": "17bf4806aa4385b4617ca4188e73fb45e95934b0491a6e1c663c1a0c936300f5",
+   "seconds": 0.207,
+   "prompt": "Single soft cartoon soap bubble popping, delicate wet pop with short airy tail, playful tactile effect for a toddler game, no voice, no music, no sharp click.",
+   "events": "floating bubbles in every playground game, Ocean Paradise taps, Ocean Lab",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_cartoon_toot.wav": {
+   "source_file": "oopsy_sfx_cartoon_toot.m4a",
+   "source_sha256": "1c4014b694e845ebdffd921a907c34bbf9e50fce0138e718b5cb6a6bf54e0883",
+   "sha256": "01027905d8e468729e001bb7b320098c09e7627484327f9fc6cf788408ccfdc0",
+   "seconds": 0.571,
+   "prompt": "One silly short rubber cushion toot with a rounded bouncy comic pitch, gentle friendly toddler game sound, no voice no music, not harsh.",
+   "events": "Ultimate Poop Machine plop, Flush! drops, car wash funny moment",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_cat_meow.wav": {
+   "source_file": "oopsy_sfx_cat_meow.m4a",
+   "source_sha256": "0f11413cf3099569ff414b4591b4ba442bd9e8d41a20b0af661b07e0f080c9d7",
+   "sha256": "7127a6ea7be52b10b22466bcc8d4fd70de7d4e2097fabaf149ae4542cccf2750",
+   "seconds": 0.734,
+   "prompt": "One real gentle friendly kitten meow, soft and short, isolated clean pet sound, no hiss, no speech, no music.",
+   "events": "cats only",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_cooking_stir.wav": {
+   "source_file": "oopsy_sfx_cooking_stir.m4a",
+   "source_sha256": "be48ea5adfa8f8cf04c7e8268cc7b1b5eab2d52db5c32ed36f15079327891cfe",
+   "sha256": "38f729426b22664bfe8db1cc5ff24dde1f2bdd166bbe4aaf38c265ba1fd949f0",
+   "seconds": 1.648,
+   "prompt": "Small spoon stirring a bowl of thick cake batter, gentle wet swirls and clay bowl taps, satisfying tactile kitchen toy effect, no voice or music.",
+   "events": "Little Bakery: starting to stir the bowl",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_dino_roar.wav": {
+   "source_file": "oopsy_sfx_dino_roar.m4a",
+   "source_sha256": "19c62ba82c79d814df656fb474681dc4f2cad64f39dfe82230e54269b609067f",
+   "sha256": "d92bb31cfd1a43a2eee25119d3cd3248b40f8c16ace5f251c2c373751144eded",
+   "seconds": 1.522,
+   "prompt": "A tiny friendly baby dinosaur chirping a comical soft little roar, warm squeaky cartoon creature, adorable not scary, no words, no music.",
+   "events": "Dino Stomp roars only (dinosaurs; never lions or tigers)",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_dog_bark.wav": {
+   "source_file": "oopsy_sfx_dog_bark.m4a",
+   "source_sha256": "1917e8d03c20c19cd6c34c622101f9d6c94cecb21aef288977a5a70981bf0fe2",
+   "sha256": "00bd6635960eca7806f18d26389584a8070351edbef20201cdc478a85e7a24ef",
+   "seconds": 1.573,
+   "prompt": "One friendly little puppy yip, gentle playful soft bark with quick tail, not aggressive or sharp, isolated pet sound, no music or human voice.",
+   "events": "dogs only",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_egg_hatch.wav": {
+   "source_file": "oopsy_sfx_egg_hatch.m4a",
+   "source_sha256": "ebeb73f6c270015dbfd0bfb47361e719dd895861c2d2ab49d57d1fd510310ca9",
+   "sha256": "9b5847bb9c96f98b1335c90dbb0c9d67c1894696bf6759b1752addb41d58b6ad",
+   "seconds": 1.321,
+   "prompt": "A fragile little eggshell cracks gently in two, soft tiny crunchy taps and shell pieces settling, cute tactile game sound, no voice or music.",
+   "events": "every egg hatching (Dinosaur Nursery, Surprise Egg Kingdom, Alphabet Village)",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_icecream_scoop.wav": {
+   "source_file": "oopsy_sfx_icecream_scoop.m4a",
+   "source_sha256": "4db1a47f58692c44186a6142ad9df486d43a2a64deea026d88606ae14003115d",
+   "sha256": "0e35365a1d7df3f5112b205bf18b562f97338c44056675ddac8924417ebebf3e",
+   "seconds": 1.44,
+   "prompt": "A scoop gliding through soft ice cream and dropping a rounded scoop into a cone, soft satisfying creamy plop, no speech, no music.",
+   "events": "Ice Cream Factory",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_magic_sparkle.wav": {
+   "source_file": "oopsy_sfx_magic_sparkle.m4a",
+   "source_sha256": "f62db6af163922732494e53635c684ffa52ebc7f0a77d855eca5635498426a09",
+   "sha256": "8ed914887d1081772244628cd42bd3e5dfb72a5784ddc52b767207acf9629d1e",
+   "seconds": 1.157,
+   "prompt": "A magical twinkling reveal made from a delicate airy shimmer and a few sparkling glassy particles, playful fairy-tale toy world, no melody, no speech and no sharp peaks.",
+   "events": "Fantasy Castle",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_paint_swish.wav": {
+   "source_file": "oopsy_sfx_paint_swish.m4a",
+   "source_sha256": "92a65506bed77ae43f3cec01529f0b7cbb2b66a96c7367d8381476e04e6407fb",
+   "sha256": "2708e771c53894916616c374267c2a5d5fecc83ff511287189c47aaa3b3b465e",
+   "seconds": 1.674,
+   "prompt": "A wet paintbrush swiping across paper once with a silky little swish, gentle and tactile, no voice, no music.",
+   "events": "Paint Studio",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_rain_drops.wav": {
+   "source_file": "oopsy_sfx_rain_drops.m4a",
+   "source_sha256": "15ff32e12e6974c7488a968a6d84c43e6c29670be31badb6ffab9ba4539fdea9",
+   "sha256": "f4c6a36688cadcf1f65adfda166410e8f7e9b16e077aef42d9ce7aff5db792a5",
+   "seconds": 1.966,
+   "prompt": "A brief light rain patter of gentle droplets landing on leaves, cozy soft weather effect, no thunder, no speech, no music.",
+   "events": "Little Weather Scientist",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_robot_beep.wav": {
+   "source_file": "oopsy_sfx_robot_beep.m4a",
+   "source_sha256": "6b02f6cfbcd7f8e598266f8415cd187fcd77db429be985bccc09f0697de4b9f1",
+   "sha256": "99955f33354a5e24a631daea5a82688e77bb2d9928e4d2bc3342138783b7d867",
+   "seconds": 1.187,
+   "prompt": "A cute toy robot makes a short expressive sequence of soft rounded electronic chirps, playful and friendly, no alarm, no speech, no music.",
+   "events": "Robot Workshop, Build a Robot",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_rocket_whoosh.wav": {
+   "source_file": "oopsy_sfx_rocket_whoosh.m4a",
+   "source_sha256": "d290345d42a6b2d5ae581606db8234393eb26ce15e3e94ab8511def7579739db",
+   "sha256": "425ba7447a1557af511e10356debd4a863faddee6dc286b69681301f51b4df59",
+   "seconds": 1.151,
+   "prompt": "Tiny playful toy rocket lifting off with a soft rising airy engine whoosh and gentle bubbly tail, no explosive boom, no voice, no music.",
+   "events": "Space Station launch, Discover the Universe",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_sand_squish.wav": {
+   "source_file": "oopsy_sfx_sand_squish.m4a",
+   "source_sha256": "8e64e26502e650745ea25f67e140163d92fbf7ad4a46b178f0286ec4f652f39b",
+   "sha256": "a994244d8535088c2410920e4dcb34fdeb78e2c691ce554cbe8fa0eb6da35997",
+   "seconds": 1.896,
+   "prompt": "Soft kinetic sand being squeezed and shaped in a small hand, gentle realistic grainy squish and crumbling texture, clean short effect, no voice or music.",
+   "events": "Kinetic Sand",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_soap_scrub.wav": {
+   "source_file": "oopsy_sfx_soap_scrub.m4a",
+   "source_sha256": "1d4013a18880e2b144e7b54bfe9368067a6412eed29f2b7d243b5c7bb6a7bb35",
+   "sha256": "c56326725a72bf36267f9a984de0b3171ddb7c98e4f17f29a15b889c3b8ee7be",
+   "seconds": 1.757,
+   "prompt": "Soft sponge scrubbing a toy car with wet soapy foam, bubbly swish and gentle squeaky clean finish, short tactile effect no music or voice.",
+   "events": "Car Wash soap/brush (at most every 2 s), Animal Spa",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_toilet_flush.wav": {
+   "source_file": "oopsy_sfx_toilet_flush.m4a",
+   "source_sha256": "876288e57131679122b169b73223c4290aecd1161f76424fc5105d288c7b4ee8",
+   "sha256": "09ce436fce874e47a130a550b089b44959e22ba315474a43477737313b8d4ee2",
+   "seconds": 1.368,
+   "prompt": "Small toy-like toilet flushing with a gentle swirling water gurgle that quickly fades, playful clean cartoon sound, no voice, no music, not loud.",
+   "events": "Flush! game flush, Potty Adventure, Ultimate Poop Machine flush",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_toy_engine.wav": {
+   "source_file": "oopsy_sfx_toy_engine.m4a",
+   "source_sha256": "ff0e2caed851bcd252ed5bd639c6b5cb6f9f290c6abc404c1fb221c8fa7cf8d8",
+   "sha256": "fe08d0e0003f9cee571c308edfff9580b8115a5f4cdc4e5915866f8c8bc37fa1",
+   "seconds": 1.699,
+   "prompt": "A cute small toy car engine starting with a friendly brrrm and gently revving once, cartoon but recognisable, soft rounded sound, no horn, no speech, no music.",
+   "events": "Road Safety Town; Phonics Express car \"Vroom!\"",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_train_whistle.wav": {
+   "source_file": "oopsy_sfx_train_whistle.m4a",
+   "source_sha256": "40186d05cf283f4b0bf08198489f286c4598beabd8d09c4b3e4bc9a34af0cf15",
+   "sha256": "824460f4aa41dc2211ee19498774221b0cae1477f52649c963da21b0ec252207",
+   "seconds": 1.188,
+   "prompt": "A cheerful soft toy steam train whistle, two short rounded toots and a gentle steam puff, playful and not loud, no speech or music.",
+   "events": "Pattern Railway, Phonics Express departure, Magical Train Journey start",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_water_splash.wav": {
+   "source_file": "oopsy_sfx_water_splash.m4a",
+   "source_sha256": "f61dd943db6519dec5994b148acd4c72a4c815480bc30306d3be03e626e90bca",
+   "sha256": "d7ff76fe82061cfd0e5fd1cbe7d80c70117301bd88e26c55349363cefd168b9b",
+   "seconds": 0.816,
+   "prompt": "One bright, playful small water splash as a rubber toy lands in a shallow bath, realistic water droplets and a tiny bubbly tail, soft and friendly for toddlers, no music, no speech, no sharp impact.",
+   "events": "Magical Beach (signature splash); water accents in the car wash",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_wood_hammer.wav": {
+   "source_file": "oopsy_sfx_wood_hammer.m4a",
+   "source_sha256": "583296a6a0070be1faa7bcc8976274283ebfc60c62120015761133f50a8669c7",
+   "sha256": "7b781d4497dcac67b09434de887847489fd7fa30e4a4f30f9c42ad02a36ded39",
+   "seconds": 1.598,
+   "prompt": "A little wooden toy hammer tapping a soft wooden block twice, warm rounded knocks with no hard impact, child friendly, no speech no music.",
+   "events": "Construction Paradise, Number Construction Site",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts, gallery sharing off; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/oopsy-elevenlabs-batch-4 (commit 5ee9c0e)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_gear_churn.wav": {
+   "source_file": "oopsy_fx_gear_churn.mp3",
+   "source_sha256": "6ea3e3ae2f5ca1f92956b4221240ea6cbdcf7bc9d657f6ddd312b12560aa3813",
+   "sha256": "2c195ca90b666f9f31043d4112f9b7fc510df8a891521b3095c4cb8b4773789f",
+   "seconds": 1.33,
+   "prompt": "Small toy gears churning and burbling for 1.5 s, cute, no clanks",
+   "events": "Ultimate Poop Machine: turning the crank",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_machine_chomp.wav": {
+   "source_file": "oopsy_fx_machine_chomp.mp3",
+   "source_sha256": "4b77492f89f17792d7fc459f7f203c8ff89975c39e28a54874463ded5094a6cc",
+   "sha256": "65513e6b6456a2ce14cd882e5c4c8d2cc2e0842ab9c97fc85b745f287fd78032",
+   "seconds": 1.148,
+   "prompt": "A soft cartoon machine mouth chomping once, rubbery and silly, no voice",
+   "events": "Ultimate Poop Machine: food goes into the hopper",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_plop_squish.wav": {
+   "source_file": "oopsy_fx_plop_squish.mp3",
+   "source_sha256": "6867a318bf2d2a669e42279e457a5723b9b2394b176bd133cd15fab143969fe3",
+   "sha256": "2cee0b0140b8f4cd00ea589a69e48f99b6a955e4530834c52f1a13e30e9a1934",
+   "seconds": 0.302,
+   "prompt": "One soft squishy plop landing on a toy tray, silly not gross",
+   "events": "Ultimate Poop Machine: a poop comes out of the chute",
+   "licence": "ElevenLabs Starter plan (paid), Sound Effects v3, commercial use per elevenlabs.io/sound-effects and elevenlabs.io/creative-terms Exhibit 4 (incorporated in the game, not redistributed standalone); original prompts from art/handoff/effects_batch_30.csv; generated 2026-12-06 by the producer (ChatGPT session for the owner); source audio/review/upm (commit 73facdb); checked offline by Claude (levels, onset, spectrogram)",
+   "ingested": "2026-12-06"
+  },
+  "oopsy_fx_peekaboo_reveal.wav": {
+   "source_file": "sfx_peekaboo_reveal.wav",
+   "source_sha256": "7c81773ae7621addc27c6dfd91d78327c2a8b8c1e94b49e8456d7bcea6c0cdbe",
+   "sha256": "7c81773ae7621addc27c6dfd91d78327c2a8b8c1e94b49e8456d7bcea6c0cdbe",
+   "seconds": 0.4,
+   "prompt": "Soft ascending three-note surprise, 400 ms",
+   "events": "Peekaboo (a hidden friend appears); discovery reveals",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_monster_gulp.wav": {
+   "source_file": "sfx_monster_gulp.wav",
+   "source_sha256": "e61ea6a5989cbefa5ba477418174a167e4c69883013f67aea2e861962e08a478",
+   "sha256": "e61ea6a5989cbefa5ba477418174a167e4c69883013f67aea2e861962e08a478",
+   "seconds": 0.22,
+   "prompt": "Rounded cartoon gulp, 220 ms",
+   "events": "Monster Munch (food swallowed)",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
+  },
+  "oopsy_fx_dino_stomp.wav": {
+   "source_file": "sfx_dino_stomp.wav",
+   "source_sha256": "8a3e0c9c664ce1086c971deb5aa5f51e5c3c4c5bb8f65bd612f07bf926846f17",
+   "sha256": "8a3e0c9c664ce1086c971deb5aa5f51e5c3c4c5bb8f65bd612f07bf926846f17",
+   "seconds": 0.25,
+   "prompt": "Soft padded double thump, 250 ms",
+   "events": "Dino Stomp (landing)",
+   "licence": "Original synthesis: numpy script written by ChatGPT for the owner (audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py), no samples, recordings, downloads or third-party material; owned by the owner",
+   "ingested": "2026-12-11"
   }
+ }
 }

@@ -184,7 +184,10 @@ def load():
                               capture_output=True, text=True).stdout.split()
     except Exception:
         new = []
-    new = [n for n in new if not re.search(r'oopsy|Oopsy', n)]      # the 8 Oopsy poses are the one approved new art
+    new = [n for n in new if not re.search(r'oopsy|Oopsy', n)]      # the 8 Oopsy poses are approved new art
+    fa = R('art/review/final_assets/provenance.json')               # and so is ChatGPT's final asset list (final_assets.txt)
+    listed = set(json.load(open(fa))['files']) if os.path.exists(fa) else set()
+    new = [n for n in new if os.path.splitext(os.path.basename(n))[0] not in listed]
     h = R('art/handoff/phase5_polish.json')
     return (read('PoopMachine/Wonderverse/Logic/Phase5Polish.swift'), read('PoopMachine/Wonderverse/Kit/PlayHelpers.swift'),
             read('PoopMachine/Wonderverse/Kit/Phase5Reactions.swift'), {p: read(p) for p in paths}, superclasses(), None,

@@ -5,56 +5,64 @@
    "original_png_sha256": "56459015e18701b99477b0ee6c8ec2bbd18132b18cb0f24393758c7b0359eb9f",
    "source_sha256": "e0a1b4e531e4f1c5eb06878dac7721c74236bd8bbd5360a56e9ebbd6c82c020f",
    "cutout_sha256": "d0eb1b8e1001e1330a06780a21e6e800d44d8fb4ffda756db9548c7f90ab88e3",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_happy_dance.png"
   },
   "oopsy_pose_claps": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "9d17448b11622305ebfbbdc883c09d4dbdb559bc0d782efbb3cf5fe5aacba734",
    "source_sha256": "084b0dcb16afb10df9e5f559b3d6d07fabfa27ab95c3e3372d65ad1b92509658",
    "cutout_sha256": "c3bef6f694fd498cf213ad484f63933a3094ae4aaaab86594fff707518e29e2a",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_claps.png"
   },
   "oopsy_pose_big_hug": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "3e04a91a0dad3ef79f48a086fd403091eeacd4a9d3b090d3c7589fcfa5ae0d51",
    "source_sha256": "dc2a6118cc63f7296a57c33c2ac04932c6c7935f06e9d98e5c80a8d7ba858750",
    "cutout_sha256": "1c8c93419735f5f13d2da55410ecffb43629aba62f2c12dfc2d5b59d0353c321",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_big_hug.png"
   },
   "oopsy_pose_peekaboo": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "a8908fa3835a537597512894d644da273904f0c865129f447e211fcb250e629f",
    "source_sha256": "1be9cd834d7eacf862dee7ba50a700fef8884965f0501c70a4638de3e2e4714f",
    "cutout_sha256": "1b8ee33241ff6deeace152246431f03170fbab2a78e1ded8f476b45333df7a65",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_peekaboo.png"
   },
   "oopsy_pose_curious": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "567a43a7a01316a27f1dbd95d5d041e267d7338412cf4ec2338e665e8e6f86de",
    "source_sha256": "08dcf17248eacaa0bd0d223756af2be271905452c6b8a87cc2ec0afcf2d4a776",
    "cutout_sha256": "98ba0bf02bb7ba228043e56ec14dfe21e36d0310cab9be53012648beb0dd6f81",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_curious.png"
   },
   "oopsy_pose_giggling": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "e5d0c8a826cef8e054ac6b842ddb093377e6f4080977f0cf0ce5840293ef6fa4",
    "source_sha256": "afc0c6b9da745fb222bc9880cea097319c35dd0da20e031ea37a896ae9e7c244",
    "cutout_sha256": "20dfbc4a3c23fc1b0742f0f842ba4fc5352e2d13e5dfb2a61edce2f19efdfc66",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_giggling.png"
   },
   "oopsy_pose_super_proud": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "f5a981fbedad8ad7cb6f90f6947290b9ee8fa8fd9a7c5b81da63d4c6f4829b45",
    "source_sha256": "d6673813f29fcd42f3cf7055f3566bb8305f4b25e7a5282d50a02ccccfa017f5",
    "cutout_sha256": "9b1c67ea91850813902a7738d8c9016502803c10d0c298041e2d73aa8121e26b",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_super_proud.png"
   },
   "oopsy_pose_sleepy": {
    "source": "ChatGPT image generation in the owner's account, chat \"Polish Sensory Games\", 10 Dec 2026, from the approved Oopsy reference (onb_oopsy_reference_front.png)",
    "original_png_sha256": "78dcbe64d0c67eb157526fe171b38afaf304740fcac3c9e4a39eb672cd28cc1b",
    "source_sha256": "b064c5867437071fc9a20ddc3490b25e06f865a6516fed8455300f00ffce67ba",
    "cutout_sha256": "d0571a9be9bb34ea1ddacc36b3395c092afbbd2015a6fd5f3fd069930ddcbc54",
-   "size": "1024x1024 JPEG from the 1254x1254 PNG"
+   "size": "1024x1024 JPEG from the 1254x1254 PNG",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_pose_sleepy.png"
   }
  }
 }

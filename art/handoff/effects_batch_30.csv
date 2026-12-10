@@ -34,3 +34,6 @@ oopsy_fx_gear_churn.wav,flagship request (art/handoff/flagship_assets.csv),,"Sma
 oopsy_fx_plop_squish.wav,flagship request (art/handoff/flagship_assets.csv),,"One soft squishy plop landing on a toy tray, silly not gross",<=1.5,Ultimate Poop Machine: a poop comes out of the chute,existing synthesised sound
 oopsy_fx_munch.wav,flagship request (art/handoff/flagship_assets.csv),,"A baby dinosaur happily munching leaves, 1 s, cute",<=1,Dinosaur Nursery: a baby eats,existing synthesised sound
 oopsy_fx_polish_squeak.wav,flagship request (art/handoff/flagship_assets.csv),,"Shiny polish squeak-squeak on a toy car, cute, short",<=1,Car Wash: polishing,existing synthesised sound
+oopsy_fx_peekaboo_reveal.wav,delivered (ChatGPT synthesis script),audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py,"Soft ascending three-note surprise, 400 ms",<=1,Peekaboo (a hidden friend appears); discovery reveals,existing synthesised sound
+oopsy_fx_monster_gulp.wav,delivered (ChatGPT synthesis script),audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py,"Rounded cartoon gulp, 220 ms",<=1,Monster Munch (food swallowed),existing synthesised sound
+oopsy_fx_dino_stomp.wav,delivered (ChatGPT synthesis script),audio/review/oopsy-chatgpt-synth/oopsy_audio_gen.py,"Soft padded double thump, 250 ms",<=1,Dino Stomp (landing),existing synthesised sound
