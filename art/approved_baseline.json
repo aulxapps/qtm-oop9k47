@@ -1286,5 +1286,18 @@
  "PoopMachine/Art/Oopsy/oopsy_pose_curious.png": "98ba0bf02bb7ba228043e56ec14dfe21e36d0310cab9be53012648beb0dd6f81",
  "PoopMachine/Art/Oopsy/oopsy_pose_giggling.png": "20dfbc4a3c23fc1b0742f0f842ba4fc5352e2d13e5dfb2a61edce2f19efdfc66",
  "PoopMachine/Art/Oopsy/oopsy_pose_super_proud.png": "9b1c67ea91850813902a7738d8c9016502803c10d0c298041e2d73aa8121e26b",
- "PoopMachine/Art/Oopsy/oopsy_pose_sleepy.png": "d0571a9be9bb34ea1ddacc36b3395c092afbbd2015a6fd5f3fd069930ddcbc54"
+ "PoopMachine/Art/Oopsy/oopsy_pose_sleepy.png": "d0571a9be9bb34ea1ddacc36b3395c092afbbd2015a6fd5f3fd069930ddcbc54",
+ "PoopMachine/Art/Objects/sensory_dino.png": "e4fb1a61ca05d36586b107baaf8318a934df36ee09a895b9ef7ce8064a4fbf3c",
+ "PoopMachine/Art/Objects/sensory_jelly_mint.png": "4e09b37f953aa86ab192eb1887fe5dd2c78d5412b38ca7c22931cfbb798b95a7",
+ "PoopMachine/Art/Objects/sensory_jelly_peach.png": "97c52ca266b9e289c88ec5c080d9fb5c41d5a3d47c8592b42e3fcfdbc91afd61",
+ "PoopMachine/Art/Objects/sensory_jelly_lavender.png": "bc526a9fcc62617f682ba38e72990fdff14509db6eadcee635c6f6c95ad6e84d",
+ "PoopMachine/Art/Objects/sensory_flush_handle.png": "a1726d544083d74ef9df7adce37f725db007bfb95c6b0446e9f25649977fa856",
+ "PoopMachine/Art/Objects/sensory_sound_shaker.png": "5979e0bec1282f61f44d46883923e1835635ef7204ff51585055d08843c72e87",
+ "PoopMachine/Art/Objects/sensory_piano_bar.png": "4652bfebfed69deb02e4bbc8b9bf285e2ca657948e26e1cc5c2ee73b0090e28b",
+ "PoopMachine/Art/Objects/sensory_piano_toot.png": "f1125235bba4a98e20b52449c62850288c1ac2d844917ae9979a5eba163f6e9b",
+ "PoopMachine/Art/Objects/sensory_wheel_pointer.png": "6e4e6efe491c06fc2bf85f0d745a3f75c4255e59571ca1b49980c810ccbd4276",
+ "PoopMachine/Art/Objects/sensory_asteroid.png": "6fd0b12f85e6186595ddb871df3441ccf176d0239a03af802b63d294efba89f0",
+ "PoopMachine/Art/Objects/sensory_peek_gift.png": "e9aac24014fe75d6a75e215821dec1c09db1553ac1e0fac3811cedac37c3eb83",
+ "PoopMachine/Art/Objects/monster_hungry.png": "b18459f3c6b68d00f6b5a78beb34fc5f81679693b9d015d6a8b34c351d55a586",
+ "PoopMachine/Art/Objects/monster_chewing.png": "01dbe9af68f2cb55cac06c362ec66f4cca96e3d74d39b80ea315e36df6950116"
 }

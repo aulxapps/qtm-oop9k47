@@ -1075,6 +1075,110 @@
    "sha256": "d0571a9be9bb34ea1ddacc36b3395c092afbbd2015a6fd5f3fd069930ddcbc54",
    "for_game": "Oopsy reactions (all games)",
    "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_dino.png": {
+   "name": "sensory_dino",
+   "source": "sensory_dino",
+   "source_sha256": "3da75552d55652222e6966320a16dc080537b359507ed112fd122330ddec65f1",
+   "sha256": "e4fb1a61ca05d36586b107baaf8318a934df36ee09a895b9ef7ce8064a4fbf3c",
+   "for_game": "dinoStomp",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_jelly_mint.png": {
+   "name": "sensory_jelly_mint",
+   "source": "sensory_jelly_mint",
+   "source_sha256": "c04bdcc8d9f0c7e701aaacd17aae5aea9708274f6aedacfe8e16fe20459319a4",
+   "sha256": "4e09b37f953aa86ab192eb1887fe5dd2c78d5412b38ca7c22931cfbb798b95a7",
+   "for_game": "jelly",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_jelly_peach.png": {
+   "name": "sensory_jelly_peach",
+   "source": "sensory_jelly_peach",
+   "source_sha256": "a7ba144aab32cca43eefef7ca1b1a93f04168d1fc673e75f00b6c5d2f6e4d229",
+   "sha256": "97c52ca266b9e289c88ec5c080d9fb5c41d5a3d47c8592b42e3fcfdbc91afd61",
+   "for_game": "jelly",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_jelly_lavender.png": {
+   "name": "sensory_jelly_lavender",
+   "source": "sensory_jelly_lavender",
+   "source_sha256": "3540d1f13555cff666257a7051a664f132b3e581414b2d5ddff2c57a001690ff",
+   "sha256": "bc526a9fcc62617f682ba38e72990fdff14509db6eadcee635c6f6c95ad6e84d",
+   "for_game": "jelly",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_flush_handle.png": {
+   "name": "sensory_flush_handle",
+   "source": "sensory_flush_handle",
+   "source_sha256": "ce8e2fc0c49100256bf6ca70f09000901cce91efcbc8f18417e776bd5f09fc6b",
+   "sha256": "a1726d544083d74ef9df7adce37f725db007bfb95c6b0446e9f25649977fa856",
+   "for_game": "flush",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_sound_shaker.png": {
+   "name": "sensory_sound_shaker",
+   "source": "sensory_sound_shaker",
+   "source_sha256": "c87ff392c6423c9d6eb422395835683300dddb9421d38e90458ee29d1e063cad",
+   "sha256": "5979e0bec1282f61f44d46883923e1835635ef7204ff51585055d08843c72e87",
+   "for_game": "soundboard",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_piano_bar.png": {
+   "name": "sensory_piano_bar",
+   "source": "sensory_piano_bar",
+   "source_sha256": "1248778977afe37483fa3b7c6a3658738572b6e6b6317ecb005d1373dcd787aa",
+   "sha256": "4652bfebfed69deb02e4bbc8b9bf285e2ca657948e26e1cc5c2ee73b0090e28b",
+   "for_game": "piano",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_piano_toot.png": {
+   "name": "sensory_piano_toot",
+   "source": "sensory_piano_toot",
+   "source_sha256": "87f16c20380e888bec7413c20e307928b095ab26f0908981822b63f83f57fa71",
+   "sha256": "f1125235bba4a98e20b52449c62850288c1ac2d844917ae9979a5eba163f6e9b",
+   "for_game": "piano",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_wheel_pointer.png": {
+   "name": "sensory_wheel_pointer",
+   "source": "sensory_wheel_pointer",
+   "source_sha256": "dc1d736ddb36730e88972b559080529048272204a22e8d1d6cefe7c005a2b9ef",
+   "sha256": "6e4e6efe491c06fc2bf85f0d745a3f75c4255e59571ca1b49980c810ccbd4276",
+   "for_game": "spinningWheel",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_asteroid.png": {
+   "name": "sensory_asteroid",
+   "source": "sensory_asteroid",
+   "source_sha256": "47fcf5e0efa1ef0748e6a6fcd42d8d62fa3e94c5214de0ea3cd693348fd7b06d",
+   "sha256": "6fd0b12f85e6186595ddb871df3441ccf176d0239a03af802b63d294efba89f0",
+   "for_game": "spaceZoom",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/sensory_peek_gift.png": {
+   "name": "sensory_peek_gift",
+   "source": "sensory_peek_gift",
+   "source_sha256": "1e3a462e81fbd8dc0e09d976cc08c7862b3d0d4e0b0c41de407839a116dc557f",
+   "sha256": "e9aac24014fe75d6a75e215821dec1c09db1553ac1e0fac3811cedac37c3eb83",
+   "for_game": "peekaboo",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/monster_hungry.png": {
+   "name": "monster_hungry",
+   "source": "monster_hungry",
+   "source_sha256": "e9432251a29a11f51f5c204e130efb5c3235f1bab3b178bf31e251dad46ee43b",
+   "sha256": "b18459f3c6b68d00f6b5a78beb34fc5f81679693b9d015d6a8b34c351d55a586",
+   "for_game": "monster",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Objects/monster_chewing.png": {
+   "name": "monster_chewing",
+   "source": "monster_chewing",
+   "source_sha256": "90712d0ddb10bfe95c24138a2eded40072675121eb4670c006e463333260eb11",
+   "sha256": "01dbe9af68f2cb55cac06c362ec66f4cca96e3d74d39b80ea315e36df6950116",
+   "for_game": "monster",
+   "use": "ChatGPT final asset list (art/review/chatgpt_game_review/final_assets.txt); ChatGPT design, owner standing approval 10 Dec 2026"
   }
  },
  "standing": "Owner, 10 Dec 2026 09:57-09:58 Adelaide, in chat: \"i approve every design chat gpt makes - i like them 100%\" and \"u dont have to ask me to sign off again for designing chat gpt is the boss\". Art generated in the owner's ChatGPT for OOPSY is owner-approved on delivery once it passes intake (scripts/ingest_generated.py --inspect + art/tools/process_incoming.py) and is recorded here with its hash. Plop is still never redrawn."
