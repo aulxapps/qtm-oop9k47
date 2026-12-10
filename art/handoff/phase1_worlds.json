@@ -1,9 +1,6 @@
 {
  "_doc": "Phase 1 of the ChatGPT per-game review (art/review/chatgpt_game_review/priorities.txt): in the ten learning games that felt like the same picture quiz, every right answer visibly changes the game world. Owner/CD instruction 10 Dec 2026 16:34. Each finished game records the commit that implemented it and its tests; scripts/check_game_worlds.py enforces it and scripts/game_tracker.py shows it.",
- "pending": [
-  "bigSmallWorld",
-  "oppositesAdventure"
- ],
+ "pending": [],
  "games": {
   "seedToFlower": {
    "commit": "657ded7",
@@ -68,6 +65,22 @@
    "what": "a hug and hearts for sad, stars for happy/surprised, Zzz for sleepy; a heart in the kindness jar",
    "tests": [
     "GameWorldTests.testEveryFeelingGetsAKindResponse",
+    "check_game_worlds.py"
+   ]
+  },
+  "bigSmallWorld": {
+   "commit": "7b03d5a",
+   "what": "the chosen thing grows big or shrinks small, then joins a size ladder",
+   "tests": [
+    "GameWorldTests.testBigThingsGrowAndSmallThingsShrink",
+    "check_game_worlds.py"
+   ]
+  },
+  "oppositesAdventure": {
+   "commit": "9c14f7c",
+   "what": "each pair lands side by side and acts itself out (rise/sink, zip/creep, grow/shrink, glow/twinkle, snow, rain)",
+   "tests": [
+    "GameWorldTests.testOppositesActOutOppositeWays",
     "check_game_worlds.py"
    ]
   }
