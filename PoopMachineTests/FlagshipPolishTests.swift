@@ -99,3 +99,38 @@ extension FlagshipPolishTests {
         XCTAssertEqual(VillageBloom.letterShare, 0.22, accuracy: 0.001)
     }
 }
+
+extension FlagshipPolishTests {
+    func testThePoopMachineLightsChaseWhileChurningAndTheRevealIsHeld() {
+        typealias P = PoopMachineGame.Polish
+        XCTAssertNil(P.chase(progress: 0), "no chase before churning")
+        XCTAssertNil(P.chase(progress: 1), "no chase once the poop is ready")
+        var seen = Set<Int>()
+        for k in 1..<100 { if let i = P.chase(progress: Double(k) / 100) { XCTAssertTrue((0..<PoopMachineGame.capacity).contains(i)); seen.insert(i) } }
+        XCTAssertEqual(seen.count, PoopMachineGame.capacity, "every light takes its turn")
+        XCTAssertEqual(P.landSquash, 0.12, accuracy: 0.001)
+        XCTAssertEqual(P.revealHold, 1.8, accuracy: 0.01)
+        XCTAssertFalse(P.churns(now: 1, revealUntil: 2.8))
+        XCTAssertTrue(P.churns(now: 2.8, revealUntil: 2.8))
+    }
+}
+
+extension FlagshipPolishTests {
+    func testTheBabyDinosaurRisesAndTheOtherEggsRestBriefly() {
+        XCTAssertEqual(DinoNurseryPolish.hold, 2, accuracy: 0.01, "the hatch is held for two seconds")
+        XCTAssertTrue(DinoNurseryPolish.eggsRest(now: 1, until: 2))
+        XCTAssertFalse(DinoNurseryPolish.eggsRest(now: 2, until: 2))
+        XCTAssertTrue(DinoNurseryPolish.rise > 0 && DinoNurseryPolish.rise < 0.3)
+        XCTAssertTrue(DinoNurseryPolish.stretch > 0 && DinoNurseryPolish.stretch <= 0.15)
+    }
+}
+
+extension FlagshipPolishTests {
+    func testTheCleanCarGetsOneFullSweepAndIsHeldBeforePainting() {
+        let p = CarWashPolish.sweepPath(carWidth: 400)
+        XCTAssertLessThan(p.from, -200, "the sweep starts beyond the left of the car")
+        XCTAssertGreaterThan(p.to, 200, "and ends beyond the right")
+        XCTAssertEqual(CarWashPolish.sweep, 0.8, accuracy: 0.01)
+        XCTAssertEqual(CarWashPolish.hold, 2, accuracy: 0.01)
+    }
+}
