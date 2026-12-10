@@ -1,7 +1,6 @@
 {
  "_doc": "Phase 2 of the ChatGPT per-game review (art/review/chatgpt_game_review/phase2_flagships.txt): the 15 flagship games get a stronger feel and one clear wow beat, code-only with existing approved art and sounds. Owner 10 Dec 2026 16:29: keep building, test once at the end. Each finished flagship records its commit and tests; scripts/check_flagship_polish.py enforces it, scripts/game_tracker.py shows it. Games with unmerged art-candidate branches (Dinosaur Nursery, Car Wash) come last so nothing overlaps.",
  "pending": [
-  "animalSpa",
   "kineticSand",
   "squishyMonsterLand",
   "surpriseEggKingdom",
@@ -48,6 +47,15 @@
     "check_steps_kit.py",
     "check_flagship_polish.py",
     "check_iceCreamFactory.py"
+   ]
+  },
+  "animalSpa": {
+   "commit": "daec8d6",
+   "what": "the clean, fluffy friend is shown off with soft bubbles (kit showcase)",
+   "tests": [
+    "FlagshipPolishTests.testAFinishedMakeIsShownOffInsideTheFinishPause",
+    "check_flagship_polish.py",
+    "check_animalSpa.py"
    ]
   }
  }
