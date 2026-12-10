@@ -1,0 +1,62 @@
+ChatGPT (owner's account, chat "Sensory Game Polish", 10 Dec 2026): how the 19 ChatGPT plush pictures join the 10 original
+learning games, funny, creative and 3D (owner approved adding them, 10 Dec 2026 22:34).
+
+[abc]
+Where: Place the alphabet balloon behind each selectable letter, with the letter centred on its belly; position the party bunting across the upper 12% of the play area as a progress indicator, illuminating one flag per correct answer.
+Funny: On a correct tap, the balloon wiggles its bottom ±12°, squashes, then hops 24 pt and settles over 450 ms; the corresponding bunting flag does a little celebratory flip.
+3D: Balloon compresses to 82% height and 115% width; add a soft contact shadow with 6 pt blur, 15% opacity and 3 pt downward offset; bunting flags tilt independently by ±8°.
+Calm: Replace hopping and swinging with a 150 ms colour highlight; completed bunting flags remain illuminated.
+
+[traceLetters]
+Where: Position the magic pencil's tip at the next tracing waypoint, moving it ahead of the child's finger; place the gold star at the final waypoint as the completion reward.
+Funny: When tracing finishes, the pencil performs a silly victory dance, tilting ±18° three times over 600 ms; the star briefly lands on its head like a crown.
+3D: Pencil tilts 10° in the tracing direction, compresses to 90% length on contact and casts a 5 pt blurred shadow; star grows to 125% before settling over 250 ms.
+Calm: Keep the pencil stationary at the next waypoint; reveal the gold star through a 180 ms crossfade.
+
+[counting]
+Where: Place the abacus in the lower 35% of the play area; use individual plush beads as draggable counting objects that snap onto its rods, with exactly one bead per counted number.
+Funny: Each newly counted bead gently bumps its neighbour, creating a tiny domino wiggle of ±8° with 45 ms stagger; the final bead hops 12 pt and returns over 300 ms.
+3D: Beads compress to 85% width on collision, recover over 180 ms and cast 3 pt contact shadows; render the abacus frame in front of the rod ends for believable depth.
+Calm: Beads snap directly into counting positions with a 120 ms fade; remove domino motion and hopping.
+
+[colorsShapes]
+Where: Use the lavender hexagon and peach oval as selectable learning objects in the central answer area whenever their corresponding shapes or colours are requested.
+Funny: The correct shape briefly pretends to be jelly, wobbling sideways by ±8 pt three times over 450 ms before returning to its original shape.
+3D: Apply 10% squash, ±10° tilt and a 6 pt soft shadow at 18% opacity; during dragging, lift the shadow offset from 3 pt to 9 pt and scale the shape to 108%.
+Calm: Keep shapes geometrically accurate and stationary; use a soft 3 pt success outline lasting 250 ms.
+
+[colorSort]
+Where: Arrange tinted copies of the plush bucket across the bottom 30% of the play area; use tinted stitched balls as draggable objects that must enter their matching bucket.
+Funny: On a correct drop, the bucket catches the ball, develops a little round belly at 118% width, then performs two tiny hiccup hops of 8 pt over 500 ms.
+3D: Render the ball behind the bucket's front rim during entry; compress the ball to 80% height on landing and animate the bucket's contact shadow from 6 pt to 10 pt blur.
+Calm: Ball fades into its matching bucket over 150 ms; bucket remains stationary and receives a coloured success outline.
+
+[shadowMatch]
+Where: Position the plush display platform beneath the central target silhouette; when the correct object is matched, place it visibly on the platform as a completed exhibit.
+Funny: The platform behaves like a tiny trampoline, compressing by 12%, bouncing the matched object 18 pt upward and catching it again within 450 ms.
+3D: Platform compresses vertically while expanding horizontally to 108%; object shadow grows from 10% to 22% opacity as it lands, with a 6 pt blur.
+Calm: Correct objects crossfade into their matched silhouette on the stationary platform over 180 ms.
+
+[bodyParts]
+Where: Display the plush hand and foot as tappable answer objects beside the existing body-part prompt; use the corresponding picture to highlight the correct location on the character after selection.
+Funny: The hand performs three little waves at ±15° over 500 ms; the foot performs two silly 10 pt stomps over 400 ms when correctly identified.
+3D: Hand rotates around its wrist; foot compresses to 80% height and 115% width on landing; both cast soft 5 pt shadows with 15% opacity.
+Calm: Remove waving and stomping; highlight the selected body part and corresponding character location for 300 ms.
+
+[feelings]
+Where: Place the comfort cloud beside the emotion character as a tappable reassurance helper; position the feelings heart beneath the answer area, illuminating it whenever the child identifies an emotion correctly.
+Funny: When tapped, the cloud gently puffs to 118% width, tilts ±8° and returns over 500 ms; the heart responds with two tiny 6% heartbeat pulses.
+3D: Cloud uses soft 8 pt shadows and 3 pt foreground parallax; heart compresses to 92% before expanding to 106%, preserving its stitched appearance.
+Calm: Keep both pictures stationary with a 200 ms warm colour fade; the comfort cloud remains available regardless of whether the answer is correct.
+
+[animalSafari]
+Where: Place the acacia tree beside the animal discovery area, using its canopy and trunk as hiding locations; position the safari hat above the discovered-animal area as a tappable replay cue for the animal's existing sound.
+Funny: On discovery, the safari hat hops 20 pt, tilts 15° and lands just above the animal's head within 500 ms; the tree gives a tiny 6 pt sideways wiggle.
+3D: Render hidden animals behind the tree using layered masks; apply 4 pt depth separation, 8 pt soft shadows and 3% canopy squash; hat scales to 110% during its hop.
+Calm: Reveal animals through a 200 ms crossfade; tree and hat remain stationary, with the hat retaining its sound-replay function.
+
+[shapeCatcher]
+Where: Position the smiling cloud in the upper 15% of the play area as the source of falling shapes; place the plush basket in the lower 20% as the horizontally draggable catching tool.
+Funny: After a correct catch, the basket performs a little 12 pt bottom wiggle over 350 ms; the cloud puffs its cheeks through a 115% horizontal stretch before releasing the next shape.
+3D: Render caught shapes behind the basket's front rim; compress the basket to 85% height and 112% width on impact, recover over 220 ms and tilt up to ±8° during dragging.
+Calm: Keep the cloud stationary, move falling shapes at a steady 80 pt/sec without rotation, and replace basket wobble with a 150 ms success highlight.
