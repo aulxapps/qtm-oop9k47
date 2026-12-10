@@ -18,6 +18,7 @@ final class LittleBakeryScene: PlaygroundScene {
     private var things: [PlayObject] = []
     private var stirTouch: UITouch?
     private var lastLine: TimeInterval = -9
+    private var lastSteam: TimeInterval = -9                  // phase 2: steam near the end of the bake
 
     override var ambience: AmbientLoop? { .garageTone }      // soft room tone (a kitchen hum)
 
@@ -162,7 +163,14 @@ final class LittleBakeryScene: PlaygroundScene {
     override func playgroundDropped(_ o: PlayObject, into target: PlayTarget) {
         guard target === bowlTarget else { return }
         if o.tags.contains("ingredient"), game.add(o.word) {
+            let from = convert(o.position, from: playground), word = o.word
             things.removeAll { $0 === o }; playground.remove(o)
+            if !CalmMotion.enabled {                                     // phase 2: it glides into the bowl and sinks
+                let g = SKSpriteNode(texture: texture(PlayObject.slug(word), standIn: BakeryGame.standIns[word] ?? "🥚"))
+                g.size = Self.fit(g.texture!.size(), in: size.width * 0.08); g.position = from; g.zPosition = 30; addChild(g)
+                g.run(.sequence([.group([.move(to: bowl.position, duration: BakeryGame.Polish.glide), .scale(to: 0.4, duration: BakeryGame.Polish.glide)]),
+                                 .fadeOut(withDuration: 0.1), .removeFromParent()]))
+            }
             Sfx.pop(); Burst.emit(.sparkles, at: bowl.position, in: self, count: 8)
             bowl.run(.sequence([.scale(to: 1.06, duration: 0.08), .scale(to: 1, duration: 0.14)]))
             if game.stage == .mix { enter(); say("All in! Now stir, stir, stir!") } else { say(o.word) }
@@ -210,7 +218,16 @@ final class LittleBakeryScene: PlaygroundScene {
             enter()
             Sfx.whoosh()
             let to = CGPoint(x: L.shelf.midX, y: L.shelf.midY - L.customerHeight * 0.35)
-            treat.run(.sequence([.group([.move(to: to, duration: CalmMotion.enabled ? 0.01 : 0.6), .scale(to: 0.45, duration: 0.6)]), .wait(forDuration: 0.5)])) { [weak self] in
+            // phase 2 wow: the finished treat first takes centre stage (~35% of the width), bounces and is admired for
+            // two seconds with sparkles, then goes to Panda as before
+            let stage = CGPoint.zero, k = size.width * BakeryGame.Polish.revealShare / max(1, treat.size.width)
+            let show: SKAction = CalmMotion.enabled ? .wait(forDuration: BakeryGame.Polish.hold)
+                : .sequence([.group([.move(to: stage, duration: 0.45), .scale(to: k, duration: 0.45)]),
+                             .scale(to: k * 1.1, duration: BakeryGame.Polish.bounce / 2), .scale(to: k, duration: BakeryGame.Polish.bounce / 2),
+                             .run { [weak self] in guard let self else { return }; Sfx.chime(86)
+                                 WorldFX.play(.stars, in: self, band: CGRect(x: -self.size.width * 0.3, y: -self.size.height * 0.2, width: self.size.width * 0.6, height: self.size.height * 0.4), seconds: BakeryGame.Polish.hold) },
+                             .wait(forDuration: BakeryGame.Polish.hold)])
+            treat.run(.sequence([show, .group([.move(to: to, duration: CalmMotion.enabled ? 0.01 : 0.6), .scale(to: 0.45, duration: 0.6)]), .wait(forDuration: 0.5)])) { [weak self] in
                 guard let self, self.game.stage == .serve else { return }
                 self.customer?.poke(); Sfx.chime(88); self.say("Yum! Thank you!")
                 Burst.emit(.hearts, at: to, in: self, count: 10)
@@ -220,6 +237,14 @@ final class LittleBakeryScene: PlaygroundScene {
                 }
             }
         }
+    }
+
+    /// One soft steam puff drifting up from the oven (white, never dark).
+    private func puffSteam() {
+        let r = L.itemSize * 0.16
+        let puff = SKShapeNode(circleOfRadius: r); puff.fillColor = UIColor(white: 1, alpha: 0.7); puff.strokeColor = .clear
+        puff.position = CGPoint(x: bowl.position.x + .random(in: -r...r), y: bowl.position.y + bowl.size.height * 0.35); puff.zPosition = 25; addChild(puff)
+        puff.run(.sequence([.group([.moveBy(x: .random(in: -10...10), y: r * 5, duration: 1.2), .scale(to: 1.8, duration: 1.2), .fadeOut(withDuration: 1.2)]), .removeFromParent()]))
     }
 
     // MARK: Stirring (a finger moving inside the bowl)
@@ -261,6 +286,9 @@ final class LittleBakeryScene: PlaygroundScene {
         case .mix: fill.xScale = max(0.001, game.stirred)
         case .bake:
             fill.xScale = max(0.001, CGFloat(game.bake))
+            if game.ovenOn, BakeryGame.Polish.steams(bake: game.bake), t - lastSteam > BakeryGame.Polish.steamEvery, !CalmMotion.enabled {
+                lastSteam = t; puffSteam()                               // phase 2: gentle steam as the bake finishes
+            }
             if game.tick(dt) {
                 bowl.removeAction(forKey: "bake"); bowl.setScale(1)
                 Sfx.chime(91); enter(); say("Ding! Time to decorate!")

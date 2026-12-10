@@ -31,3 +31,14 @@ extension FlagshipPolishTests {
         XCTAssertEqual(DragonCare.breath, 1.02, accuracy: 0.001)
     }
 }
+
+extension FlagshipPolishTests {
+    func testTheBakeryShowsOffTheTreatAndSteamsOnlyNearTheEnd() {
+        XCTAssertFalse(BakeryGame.Polish.steams(bake: 0.5), "no steam early in the bake")
+        XCTAssertTrue(BakeryGame.Polish.steams(bake: 0.8))
+        XCTAssertFalse(BakeryGame.Polish.steams(bake: 1.0), "the steam stops when the treat is done")
+        XCTAssertEqual(BakeryGame.Polish.hold, 2, accuracy: 0.01)
+        XCTAssertEqual(BakeryGame.Polish.revealShare, 0.35, accuracy: 0.001)
+        XCTAssertLessThanOrEqual(BakeryGame.Polish.glide, 0.5, "ingredients glide in quickly")
+    }
+}

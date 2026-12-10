@@ -143,3 +143,19 @@ struct BakeryLayout {
         return hypot(spots[i].x - p.x, spots[i].y - p.y) <= max(itemSize * 0.6, 44) ? i : nil
     }
 }
+
+extension BakeryGame {
+    /// Phase 2 (ChatGPT flagship review) timings and sizes for Little Bakery's polish.
+    enum Polish {
+        /// An ingredient glides into the bowl and sinks under the mixture.
+        static let glide: TimeInterval = 0.35
+        /// Steam rises from the oven over the last quarter of the bake, one puff at most this often.
+        static let steamFrom: Double = 0.75
+        static let steamEvery: TimeInterval = 0.45
+        /// The wow: the finished treat at centre stage (share of the screen width), a 0.4 s bounce, held 2 s, then to Panda.
+        static let revealShare: CGFloat = 0.35
+        static let bounce: TimeInterval = 0.4
+        static let hold: TimeInterval = 2.0
+        static func steams(bake: Double) -> Bool { bake >= steamFrom && bake < 1 }
+    }
+}
