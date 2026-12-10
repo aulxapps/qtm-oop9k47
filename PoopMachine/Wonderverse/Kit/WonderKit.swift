@@ -410,6 +410,8 @@ enum Sfx {
 /// Common scene behaviour: multi-touch, a running clock, an exit hook, and state-preserving resizing.
 class WonderScene: SKScene {
     var onExit: (() -> Void)?
+    /// The premium game this scene plays (PremiumGame raw value), set by PremiumGameHost; picks its props (GameProps).
+    var gameID: String?
 
     /// Window size the scene was laid out for. Live window changes (iPad Split View / Slide Over / Stage
     /// Manager, iPhone Duo fold/unfold and Split View, rotation) never rebuild the scene — that would lose

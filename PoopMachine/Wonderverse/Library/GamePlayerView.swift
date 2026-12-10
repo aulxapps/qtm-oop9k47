@@ -278,6 +278,7 @@ struct PremiumGameHost: View {
             case .toyWorkshop: s = ToyWorkshopScene(size: sz)
             case .paintStudio: s = PaintStudioScene(size: sz)
             }
+            s.gameID = game.rawValue
             s.isPaused = paused
             s.scaleMode = .resizeFill
             scene = s

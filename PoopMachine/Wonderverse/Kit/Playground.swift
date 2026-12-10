@@ -484,6 +484,7 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
         built = true
         markLaidOut()
         afterSetUp()
+        GamePropsWelcome.present(in: self)       // the game's two props say hello once, then leave
     }
 
     /// Subclasses add backgrounds, objects and targets here (playground is ready, not yet in the scene).

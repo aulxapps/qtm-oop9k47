@@ -139,6 +139,406 @@
    "source_sha256": "474e616b61420821fddacbd1e0ecf15297da5be3dfde9339fa4cb20b1d9085ff",
    "sha256": "4e2b8ee2a7780c0d58959fe19f5377b22926a61987f814b825a95f9c0afeb0ca",
    "approval": "standing"
+  },
+  "PoopMachine/Art/Objects/obj_seedling_pot.png": {
+   "name": "obj_seedling_pot",
+   "source": "obj_seedling_pot",
+   "source_sha256": "5fadcfbf3f59df02ea981088fa522b641faefa1872397d9893ace7d9ec104b25",
+   "sha256": "48bea5e57ac2cdcf88461c8e88ff9c34b3dda0629bef48794ace467d4dc077e6",
+   "for_game": "seedToFlower",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_flower_bud.png": {
+   "name": "obj_flower_bud",
+   "source": "obj_flower_bud",
+   "source_sha256": "4077ccedc71886f5bc6177ab1f9e2c25b77bde0cb948b46cf798bfd6ce1ba485",
+   "sha256": "bc1b48446dca8601873b51e18aabf6962ff11db521673dbc9e0fc2f6e8be2c9e",
+   "for_game": "seedToFlower",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/wildlifeDiscovery_eucalyptus_tree.png": {
+   "name": "wildlifeDiscovery_eucalyptus_tree",
+   "source": "wildlifeDiscovery_eucalyptus_tree",
+   "source_sha256": "df53fc8c502df75391aeabfef7b2cfc9189900eaf98ddc3621e613cc320ae664",
+   "sha256": "318f352f2a48ab0f1a35d3b7aade367ab889cfce3855fc4d584cb19b63904779",
+   "for_game": "wildlifeDiscovery",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/wildlifeDiscovery_pastel_outback.png": {
+   "name": "wildlifeDiscovery_pastel_outback",
+   "source": "wildlifeDiscovery_pastel_outback",
+   "source_sha256": "36ba94d4421f49ec5eb7a5d653ceeb5a5f036562369ab2c6f93f204bb792657b",
+   "sha256": "0df6f1b6cc90430e33bdcf2bea5501911c539eebaf3e6700b75e159feed23239",
+   "for_game": "wildlifeDiscovery",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/oceanLab_pastel_coral_reef.png": {
+   "name": "oceanLab_pastel_coral_reef",
+   "source": "oceanLab_pastel_coral_reef",
+   "source_sha256": "b435d0172fa2134aa4bb0d08ade9e9e8182e1681b0c44c1a118fc7d9b2344365",
+   "sha256": "d4ac171977f7b3c6d7aac2637c80499e1c824035286fb82f6d2ce86550e2a6f5",
+   "for_game": "oceanLab",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pearlescent_seashell.png": {
+   "name": "obj_pearlescent_seashell",
+   "source": "obj_pearlescent_seashell",
+   "source_sha256": "9af00bcbe8f2e7cc0f66158fe750efd84f3afb3cd8d5314c343761ab7c1bb28d",
+   "sha256": "51570ea332cbd90a3ebba0cf3f9902f8a93fe666989736d8f5028055c4b740ba",
+   "for_game": "oceanLab",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_comfort_heart.png": {
+   "name": "obj_stitched_comfort_heart",
+   "source": "obj_stitched_comfort_heart",
+   "source_sha256": "4cd0cbe9a121bf246cbbc847b6210065f46ebfce7907c790ff0ccfd2bae65954",
+   "sha256": "4b98a09e24b8239fe008820684ce319d15aaa3b8146153dab48c51f2cc7fcd83",
+   "for_game": "feelingsVillage",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/feelingsVillage_cosy_cushion.png": {
+   "name": "feelingsVillage_cosy_cushion",
+   "source": "feelingsVillage_cosy_cushion",
+   "source_sha256": "76995f478987490c8c7b5be058bfef7f67767366e7b4667976278138dc590f01",
+   "sha256": "c4ae68aac87189b903198b21d90136c319bdc99d293322bfadd9ec784d03543d",
+   "for_game": "feelingsVillage",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_recycling_bin.png": {
+   "name": "obj_pastel_recycling_bin",
+   "source": "obj_pastel_recycling_bin",
+   "source_sha256": "f04c1f631058c61c6c469c40969204974c22169f9718f45a30c357d0637fe86c",
+   "sha256": "baae7f8573d2c5b0bf6875fd6f76e56d8bda746d9194a58f8488539b08e83909",
+   "for_game": "recyclingCentre",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_recycled_paper_bundle.png": {
+   "name": "obj_recycled_paper_bundle",
+   "source": "obj_recycled_paper_bundle",
+   "source_sha256": "b6fd3d7f8a7ececf1589ad17671f77f3ca3d6e06ba1482a6cdd6793be450e7c6",
+   "sha256": "5849851901ca7d992ab2b871d9c095a26d88bf049a471bd2d0e5f3d7ed87a932",
+   "for_game": "recyclingCentre",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/shadowTheatre_pastel_stage_curtain.png": {
+   "name": "shadowTheatre_pastel_stage_curtain",
+   "source": "shadowTheatre_pastel_stage_curtain",
+   "source_sha256": "9f7db7c30ae934dbc816f75c507f3af4bdd29ced20b5f540530aece84bf0540b",
+   "sha256": "4e792cbf56f2e63b62d8bd9d9dff3d58d14de40d3fde970f553f93a3d4c171be",
+   "for_game": "shadowTheatre",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_theatre_lamp.png": {
+   "name": "obj_plush_theatre_lamp",
+   "source": "obj_plush_theatre_lamp",
+   "source_sha256": "d72b5c9628c3b21a61e06d5c14ee2f2a6aeee325d6813406edecd7f467e96ef7",
+   "sha256": "4f8eca887aa20590837094b3b5e655fcba19f580179c001b19d3b5759fd0b5c5",
+   "for_game": "shadowTheatre",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_domino_block.png": {
+   "name": "obj_pastel_domino_block",
+   "source": "obj_pastel_domino_block",
+   "source_sha256": "066748e5713927e707b45bfb5d8276707bf0d217cde00d5d98dfabdaa3c414a0",
+   "sha256": "c9185d72704e485859bc3d89ac9104d87bfaa19aa96b866244219ccc5779c327",
+   "for_game": "whatHappensNext",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_tipped_watering_can.png": {
+   "name": "obj_tipped_watering_can",
+   "source": "obj_tipped_watering_can",
+   "source_sha256": "7f6ff95adb596d16ef477121f4104ee0c1d950c5c85edf71a0729d87d6e28770",
+   "sha256": "68897f6da9ac795a80124e8855850813b0897f66c40cc0ce6949665e64ce6e0c",
+   "for_game": "whatHappensNext",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_open_plush_box.png": {
+   "name": "obj_open_plush_box",
+   "source": "obj_open_plush_box",
+   "source_sha256": "8a9436dba819f47c1d5d55f2c8e385c1ab4bffc649bee4f27accc80ddb7864f3",
+   "sha256": "56149a22ce7edd50f9a74804c53f71d3e9de6f232256a07ffb72832d4585015e",
+   "for_game": "oppositesAdventure",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_closed_plush_box.png": {
+   "name": "obj_closed_plush_box",
+   "source": "obj_closed_plush_box",
+   "source_sha256": "945f1bc263f1419cd0840017e4749a71fe9736f2a777448236d2092699b95321",
+   "sha256": "a3e5470f188ae0e487706ba504a9d439272c3faaa1961b08f0ce211c0022e7c2",
+   "for_game": "oppositesAdventure",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_travel_suitcase.png": {
+   "name": "obj_pastel_travel_suitcase",
+   "source": "obj_pastel_travel_suitcase",
+   "source_sha256": "b770add97b4a6f916c023545333de6022b357d00dce47c2d2d1f97b54250c54c",
+   "sha256": "49e7e9350d10cd96e06a7422bdee435f4d9f8033a3d20ccdd8149097e4dd5bf4",
+   "for_game": "aroundTheWorld",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_travel_passport.png": {
+   "name": "obj_stitched_travel_passport",
+   "source": "obj_stitched_travel_passport",
+   "source_sha256": "ec35f410b5faa02896b2252fce115c6593bec92bf2f4f75565e45b32f74c84fd",
+   "sha256": "414c72369d7bd62370e1625fd674df359e0bf8e92b96e226656da8fb4db8d6de",
+   "for_game": "aroundTheWorld",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/roadSafetyTown_zebra_crossing.png": {
+   "name": "roadSafetyTown_zebra_crossing",
+   "source": "roadSafetyTown_zebra_crossing",
+   "source_sha256": "1dec7170c50ccf125714df0cf0b80a9936fc86c3ad0e75e45e76ca4f9ec3ce01",
+   "sha256": "4c60b98cd6fb7357057332316968f919e705c21ffbe07580e35b103491a0fb35",
+   "for_game": "roadSafetyTown",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_traffic_signal.png": {
+   "name": "obj_pastel_traffic_signal",
+   "source": "obj_pastel_traffic_signal",
+   "source_sha256": "a312ff56b611ea72e113e78ca88003c9e8c8d15dec11ad9dd7e79150cccaa129",
+   "sha256": "d1e2964854e5f31f84bf67076c4f2c78d45023b25a597fe19c1a30462d638d1a",
+   "for_game": "roadSafetyTown",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/memoryMansion_plush_window_shutter.png": {
+   "name": "memoryMansion_plush_window_shutter",
+   "source": "memoryMansion_plush_window_shutter",
+   "source_sha256": "177bb5236616553adbf41f969b1cc66efc6298f0328d0faadf08a02497646b41",
+   "sha256": "280c0a2276a07b543420ff0e6dd02b7ccbb21b04eb50f0e9de393c3570fbb2ff",
+   "for_game": "memoryMansion",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_memory_key.png": {
+   "name": "obj_stitched_memory_key",
+   "source": "obj_stitched_memory_key",
+   "source_sha256": "46975e5de303cf1acdfe62a0375d9cff1ada1bae152b0a67d1c48338529139cd",
+   "sha256": "76f555fafdfad3b6e4f613f7d88cafe2a2b35ccc8f077f24dee4655cd402f257",
+   "for_game": "memoryMansion",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_rainbow_xylophone.png": {
+   "name": "obj_plush_rainbow_xylophone",
+   "source": "obj_plush_rainbow_xylophone",
+   "source_sha256": "9ebd5bd914b7d887abd4063330002424ae6fb50d42cf02c30405ad426a26b319",
+   "sha256": "bd3d5f2697f9cbf57baccc4b5822b7456ad76e229a0bcdb1fc15b2b381e17f17",
+   "for_game": "musicalRainbow",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_musical_bell.png": {
+   "name": "obj_pastel_musical_bell",
+   "source": "obj_pastel_musical_bell",
+   "source_sha256": "a9d6c4412d5e6af8b06e5b3cd7d1bd180de05d4d041657fecfce3943c3e98422",
+   "sha256": "b38bfd2c1a52d2193308e6cc1b7c266af6d3aea01fc647539c5a3ff1a94d8801",
+   "for_game": "musicalRainbow",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_stethoscope.png": {
+   "name": "obj_plush_stethoscope",
+   "source": "obj_plush_stethoscope",
+   "source_sha256": "e347909f2c4b144e471c7ba639b4eee02b016f38625912a6ed45c239ac529043",
+   "sha256": "532b87d16917ae8e0a7bbc406f72614abfd4039ceeef6f1abae7d55731bb4f48",
+   "for_game": "animalDoctor",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_medical_bandage.png": {
+   "name": "obj_pastel_medical_bandage",
+   "source": "obj_pastel_medical_bandage",
+   "source_sha256": "2aa340569a64ad1c80553ce6ced4ce595173015bc882d5e3ea755842cf863910",
+   "sha256": "2561263281f8a43441f65a3e090ace65682e9c70c7bb674963e3c2ebb00fa88b",
+   "for_game": "animalDoctor",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_potty_step_stool.png": {
+   "name": "obj_pastel_potty_step_stool",
+   "source": "obj_pastel_potty_step_stool",
+   "source_sha256": "064ff67f19f8fcdcc8b256c1fe87cec3765318490af9a6daa5afe52e34dd8f70",
+   "sha256": "8ac9837c329e227c535b7246af776344ad7aea06aa11116ca1802424e60b842d",
+   "for_game": "pottyAdventure",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_soap_dispenser.png": {
+   "name": "obj_plush_soap_dispenser",
+   "source": "obj_plush_soap_dispenser",
+   "source_sha256": "79fff4ddd61636f4ae053d101306e5503f837ddd4ed5e3d6ced672ce2c15579f",
+   "sha256": "d211b7fbbb295c090d863a746eda2a1387625e780d65614d7850075f89a58f53",
+   "for_game": "pottyAdventure",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_toothbrush.png": {
+   "name": "obj_plush_toothbrush",
+   "source": "obj_plush_toothbrush",
+   "source_sha256": "0db1a83c541b20eed9bbfbc1e53451c3b81dc64441f6ea8e1d84c068ab131f6b",
+   "sha256": "071fd48eb653bb1f163d1b7434d09c6eab3f58045500e2bdcea3968d28a8a6c2",
+   "for_game": "healthyHabits",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_healthy_snack_plate.png": {
+   "name": "obj_pastel_healthy_snack_plate",
+   "source": "obj_pastel_healthy_snack_plate",
+   "source_sha256": "6f2dc2425bd596071e2102751f184f15904ff8b4a65b6de1a6b94f432eec6ad1",
+   "sha256": "a5436db00a45274125e859163696f82cf13cd89dd9255ece7520e47eca0273e5",
+   "for_game": "healthyHabits",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_mini_trumpet.png": {
+   "name": "obj_plush_mini_trumpet",
+   "source": "obj_plush_mini_trumpet",
+   "source_sha256": "db5d1e480e9fc3fc088b0b9f4796613322d1fa4cfef9d6bd0c53169d8244b1f3",
+   "sha256": "8407b8c5732c608cc3c6e1b4b99e85ebaca4e6a78560157db3978a2df6aefd52",
+   "for_game": "animalOrchestra",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_bongo_drums.png": {
+   "name": "obj_stitched_bongo_drums",
+   "source": "obj_stitched_bongo_drums",
+   "source_sha256": "5393f6a26fd20d45be1678347cf95d46fd68431ca6e3707ac930248899c6eb72",
+   "sha256": "22da90f2760a91d3a483f540234ac3b51f169f8e40878dd3a7bc24c019f9b232",
+   "for_game": "animalOrchestra",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_robot_power_core.png": {
+   "name": "obj_plush_robot_power_core",
+   "source": "obj_plush_robot_power_core",
+   "source_sha256": "3a2e21f2a9eb7954bf1562c355ea9fa338f3181cf8b62caed3eea8d3e7a4581d",
+   "sha256": "5bb75069462b07abf66a897afc6764e2aa01bfd0ff6bc66e27a365acae7cc4c2",
+   "for_game": "buildARobot",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_robot_spanner.png": {
+   "name": "obj_pastel_robot_spanner",
+   "source": "obj_pastel_robot_spanner",
+   "source_sha256": "7c9f1c06087fb3df2bf5d5bef6756636736a95f305ce09964bc07d7e60619e81",
+   "sha256": "53266807df5b80644f6db658ed8eca96dbd2f25978e0f23bac37728dfdd1f7c6",
+   "for_game": "buildARobot",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/wonderMachine_plush_control_panel.png": {
+   "name": "wonderMachine_plush_control_panel",
+   "source": "wonderMachine_plush_control_panel",
+   "source_sha256": "16cb494b3da1381c3e62eccc519162b38f2312be6e91568364aff6d670bfaca2",
+   "sha256": "89f19000dffa4baf92ed53c987dbefa87d84eabfd0bcee76e49fb98315e5b373",
+   "for_game": "wonderMachine",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/wonderMachine_pastel_output_capsule.png": {
+   "name": "wonderMachine_pastel_output_capsule",
+   "source": "wonderMachine_pastel_output_capsule",
+   "source_sha256": "120f33d1defee2a7ea93034e5bf5bbc2a3b0917bb2f2778add3c013d544bf8d3",
+   "sha256": "cde6b9939adeb15e525a4af97f849df3cfccd87800219844ca9fe10b1ddaee47",
+   "for_game": "wonderMachine",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/animalKingdom_plush_flowering_bush.png": {
+   "name": "animalKingdom_plush_flowering_bush",
+   "source": "animalKingdom_plush_flowering_bush",
+   "source_sha256": "e697f13098c0942bd6914dcdbc0f15e74deba81b57a2b7c489882723bd535811",
+   "sha256": "896b36b9b0da38d38abde8f58f044a99ce4309f2ac6bc8259cdfa162c47cf10a",
+   "for_game": "animalKingdom",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/animalKingdom_pastel_magic_tree.png": {
+   "name": "animalKingdom_pastel_magic_tree",
+   "source": "animalKingdom_pastel_magic_tree",
+   "source_sha256": "75879b09d805ceeaee7e6cfd2b5e72de457ca4b5ffa7998969034b1e0d6245dd",
+   "sha256": "46787f8e64914bd9ca76803dc52d33c6fe901a363c04bfcd9871bf08f695eb7c",
+   "for_game": "animalKingdom",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/oceanParadise_plush_seaweed_cluster.png": {
+   "name": "oceanParadise_plush_seaweed_cluster",
+   "source": "oceanParadise_plush_seaweed_cluster",
+   "source_sha256": "6ec24ed989fa57d85c41b922aabcf3a7d57975d22c2356901b7bec3525ed9236",
+   "sha256": "b3e0e749bfd324d7f4b1614a6660eec381cba791dbab33cb6298ec15657f6ba1",
+   "for_game": "oceanParadise",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_underwater_treasure_chest.png": {
+   "name": "obj_pastel_underwater_treasure_chest",
+   "source": "obj_pastel_underwater_treasure_chest",
+   "source_sha256": "1627105c2e961f1988173ebab5d3ba9dadf42d3c54c3000c48b26ce006cd50a4",
+   "sha256": "03a882badccfc3b3e05f24e29914d74c9654e27c52b235fe0c9317b887dcc11c",
+   "for_game": "oceanParadise",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/trainJourney_plush_railway_bridge.png": {
+   "name": "trainJourney_plush_railway_bridge",
+   "source": "trainJourney_plush_railway_bridge",
+   "source_sha256": "18728d55be98b56033c64ff5e3af6aa2ad7d94eeb4521066795ff9fb828efb75",
+   "sha256": "87f3232b5678d9e6122655936ca4c19558c48cfd2628adcd35849d663b2e14bd",
+   "for_game": "trainJourney",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/trainJourney_pastel_tunnel.png": {
+   "name": "trainJourney_pastel_tunnel",
+   "source": "trainJourney_pastel_tunnel",
+   "source_sha256": "c47f55b4d272f8b92fae3d04a26892db7e883fbbe89651709a0d29570529f209",
+   "sha256": "2e7381583bc0c46ca0b5114fa179c37418665bd15ea20543a163a5142a457264",
+   "for_game": "trainJourney",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_bakery_mixing_bowl.png": {
+   "name": "obj_plush_bakery_mixing_bowl",
+   "source": "obj_plush_bakery_mixing_bowl",
+   "source_sha256": "0a524b62e1ab1b2a47a1aa2925b92e4e2cf5cf6d2a579df45deff400fc838b79",
+   "sha256": "81d784a26bba6cf0ae6dab1612f6a4ab1ed50e218c80ba5ce44c2c42da4c12a6",
+   "for_game": "littleBakery",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_oven_mitt.png": {
+   "name": "obj_pastel_oven_mitt",
+   "source": "obj_pastel_oven_mitt",
+   "source_sha256": "e10b74beee2633da3d95cd8f3e4142e143c69687d8c06e0abf26522c24358923",
+   "sha256": "6313c5e8c4a916ed0266865245966a9242af1202231ae79e359f2eeef4506a33",
+   "for_game": "littleBakery",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_dragon_food_bowl.png": {
+   "name": "obj_plush_dragon_food_bowl",
+   "source": "obj_plush_dragon_food_bowl",
+   "source_sha256": "ccea3aecccf6b7c42535d67b8f6ea5aebb2e0d21534c7f7dbf4c2a069c0bcee6",
+   "sha256": "db28b537fbc4fa42d5fc0249b38376f7821e613c036df841d277a5c4fdb730ec",
+   "for_game": "myLittleDragon",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/myLittleDragon_stitched_sleeping_blanket.png": {
+   "name": "myLittleDragon_stitched_sleeping_blanket",
+   "source": "myLittleDragon_stitched_sleeping_blanket",
+   "source_sha256": "c63da35874baea58f18e4aed93e24772603519204a50faf169557df1a2836a37",
+   "sha256": "43783771d399e8424f3d8b49c42ab5cbefb5ee1300e794d1bc93119e2146a2a5",
+   "for_game": "myLittleDragon",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_plush_construction_hard_hat.png": {
+   "name": "obj_plush_construction_hard_hat",
+   "source": "obj_plush_construction_hard_hat",
+   "source_sha256": "118219479fea8ae2e5a7a99c410a4075b05bdfa4f2c83514f4d942267f11efa0",
+   "sha256": "5954b9274620c53ea397de01aa80d1390bc5737b20b1525b6da68538b33d7f44",
+   "for_game": "constructionParadise",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_stitched_toy_hammer.png": {
+   "name": "obj_stitched_toy_hammer",
+   "source": "obj_stitched_toy_hammer",
+   "source_sha256": "842ca13d0d060ae9b527202d9194a139b378cd4e903f61940057eeaf05e4c178",
+   "sha256": "f71cdae61bb723e6e4133f3dbc27cc002602c8ab6af9cc1e8104e2c242c15af0",
+   "for_game": "constructionParadise",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/themePark_plush_ferris_wheel_gondola.png": {
+   "name": "themePark_plush_ferris_wheel_gondola",
+   "source": "themePark_plush_ferris_wheel_gondola",
+   "source_sha256": "82c8c7aab0a8cbdeabc2d1653db3d2dec11480d1abda4440e0f2525ed1f35384",
+   "sha256": "70cfb459ddee8c1098b0821f61cda7be1373d907d272525bb30f10012d3bf91c",
+   "for_game": "themePark",
+   "use": "GameProps hello (Logic/GameProps.swift)"
+  },
+  "PoopMachine/Art/Objects/obj_pastel_theme_park_ticket.png": {
+   "name": "obj_pastel_theme_park_ticket",
+   "source": "obj_pastel_theme_park_ticket",
+   "source_sha256": "c41e802110cf3147546f1c9c611261bbab3e7c82a01aaaff3fadc0d365a383d9",
+   "sha256": "dd9e7fc797f95a52e0a629ce95adf4858dccf26aebd51be75d96774eafa10c56",
+   "for_game": "themePark",
+   "use": "GameProps hello (Logic/GameProps.swift)"
   }
  },
  "standing": "Owner, 10 Dec 2026 09:57-09:58 Adelaide, in chat: \"i approve every design chat gpt makes - i like them 100%\" and \"u dont have to ask me to sign off again for designing chat gpt is the boss\". Art generated in the owner's ChatGPT for OOPSY is owner-approved on delivery once it passes intake (scripts/ingest_generated.py --inspect + art/tools/process_incoming.py) and is recorded here with its hash. Plop is still never redrawn."
