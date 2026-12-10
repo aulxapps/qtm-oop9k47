@@ -67,3 +67,12 @@ Final production decisions for Claude
 - Preserve the existing audio rate limits and prioritise educational speech.
 - All new music and effects can be produced as original synthesised audio without paid services, external APIs or copyrighted recordings. I can create these audio files when requested.
 - After this batch, freeze artwork production. No further artwork is necessary unless final iPhone and iPad testing reveals a genuine visual or gameplay problem.
+
+ChatGPT (11 Dec 2026), decisions on the 7 bundled-but-unwired pictures:
+sensory_jelly_mint | USE | Use as a deformable texture mapped onto the existing soft-body mesh; mask baked eyes and overlay existing finger-tracking eyes. Preserve physics, adaptive sizing and Reduce Motion.
+sensory_jelly_peach | USE | Same mesh-texture approach as mint, retaining its peach appearance and independent touch deformation.
+sensory_jelly_lavender | USE | Same mesh-texture approach, including its wobbly tuft within the deformation mesh; disable secondary wobble under Reduce Motion.
+sensory_sound_shaker | SKIP | Preserve the existing animal characters and their individual voices; introducing an instrument would disrupt the established gameplay.
+sensory_piano_bar | USE | Apply nine-slice rendering to preserve rounded corners, stitching and end details while extending the centre to fit existing 5–8:1 keys. Preserve multi-touch, tinting and adaptive layouts.
+sensory_piano_toot | SKIP | Do not introduce a new key or change the existing musical layout.
+sensory_peek_gift | SKIP | Retain the existing approved gift artwork; avoid unnecessary duplication.

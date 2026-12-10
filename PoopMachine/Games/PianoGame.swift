@@ -130,13 +130,17 @@ final class PianoGame: MiniGame {
             let corner = min(22, r.height * 0.35)
 
             ctx.fill(Path(roundedRect: r.offsetBy(dx: 0, dy: 6), cornerRadius: corner), with: .color(.black.opacity(0.22)))
-            ctx.fill(Path(roundedRect: r, cornerRadius: corner),
-                     with: .linearGradient(Gradient(colors: [sw.lighter(0.15 + 0.3 * press), sw.color]),
-                                           startPoint: CGPoint(x: r.midX, y: r.minY), endPoint: CGPoint(x: r.midX, y: r.maxY)))
+            // ChatGPT's plush xylophone bar, tinted with the key's colour; ends keep their shape, the middle stretches
+            let plush = ctx.artSlices("sensory_piano_bar", in: r, tint: press > 0.02 ? sw.lighter(0.15 + 0.3 * press) : sw.color)
+            if !plush {
+                ctx.fill(Path(roundedRect: r, cornerRadius: corner),
+                         with: .linearGradient(Gradient(colors: [sw.lighter(0.15 + 0.3 * press), sw.color]),
+                                               startPoint: CGPoint(x: r.midX, y: r.minY), endPoint: CGPoint(x: r.midX, y: r.maxY)))
+            }
             if press > 0.02 {
                 ctx.stroke(Path(roundedRect: r, cornerRadius: corner), with: .color(.white.opacity(0.85 * press)), lineWidth: 5)
             }
-            for x in [r.minX + 22, r.maxX - 22] {
+            for x in [r.minX + 22, r.maxX - 22] where !plush {          // the plush bar has its own pegs
                 ctx.fill(Paths.circle(CGPoint(x: x, y: r.midY), 6), with: .color(.white.opacity(0.6)))
             }
             let emojiSize = min(r.height * 0.7, 64)

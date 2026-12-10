@@ -10,15 +10,15 @@
   "oopsy_fx_monster_gulp.wav": "Monster Munch swallow",
   "oopsy_fx_dino_stomp.wav": "Dino Stomp landing",
   "oopsy_fx_peekaboo_reveal.wav": "Peekaboo reveal",
-  "obj_letter_block (reused)": "Dino Stomp letter blocks, tinted"
+  "obj_letter_block (reused)": "Dino Stomp letter blocks, tinted",
+  "sensory_piano_bar": "Piano: every key, three-sliced (ends keep their shape) and tinted with the key colour"
  },
  "not_yet_wired": {
-  "sensory_jelly_mint": "Jelly: blobs are soft bodies that deform under the finger with finger-tracking eyes; a static picture would fight the deformation. Needs a design pass with ChatGPT (e.g. picture clipped to the blob outline).",
-  "sensory_jelly_peach": "as sensory_jelly_mint",
-  "sensory_jelly_lavender": "as sensory_jelly_mint",
-  "sensory_sound_shaker": "Soundboard pads are random animal characters with their own voices, not instruments; adding instrument pads changes the game.",
-  "sensory_piano_bar": "Piano keys are full-width bars (aspect 5-8:1); the bar picture (2.4:1) would stretch badly. Needs a layout decision.",
-  "sensory_piano_toot": "Piano has no toot key today; adding one changes the keyboard.",
-  "sensory_peek_gift": "Peekaboo already draws its gift cover with the approved obj_present."
+  "sensory_jelly_mint": "ChatGPT decision 11 Dec 2026: USE as a texture on the soft-body mesh with the existing eyes on top (next). Jelly: blobs are soft bodies that deform under the finger with finger-tracking eyes; a static picture would fight the deformation. Needs a design pass with ChatGPT (e.g. picture clipped to the blob outline).",
+  "sensory_jelly_peach": "ChatGPT decision 11 Dec 2026: USE as a texture on the soft-body mesh with the existing eyes on top (next). as sensory_jelly_mint",
+  "sensory_jelly_lavender": "ChatGPT decision 11 Dec 2026: USE as a texture on the soft-body mesh with the existing eyes on top (next). as sensory_jelly_mint",
+  "sensory_sound_shaker": "ChatGPT decision 11 Dec 2026: SKIP (bundled, unused). Soundboard pads are random animal characters with their own voices, not instruments; adding instrument pads changes the game.",
+  "sensory_piano_toot": "ChatGPT decision 11 Dec 2026: SKIP (bundled, unused). Piano has no toot key today; adding one changes the keyboard.",
+  "sensory_peek_gift": "ChatGPT decision 11 Dec 2026: SKIP (bundled, unused). Peekaboo already draws its gift cover with the approved obj_present."
  }
 }

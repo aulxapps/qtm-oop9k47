@@ -12,6 +12,8 @@ WIRED = {
     'PoopMachine/Games/PeekabooGame.swift': ['Sfx.fx(.peekabooReveal, volume: 0.6, minInterval: 0.2)'],
     'PoopMachine/Games/SpaceZoomGame.swift': ['ctx.art("sensory_asteroid", at: p, size: size, rotation: calm ? 0 : t.spin', 'ctx.emoji(t.emoji == "asteroid" ? "🪐" : t.emoji, at: p, size: size, rotation: t.spin)'],
     'PoopMachine/Games/SpinningWheelGame.swift': ['if !pc.art("sensory_wheel_pointer"', 'pc.fill(tri,', 'SensoryPolish.wheelPointerBend'],
+    'PoopMachine/Games/PianoGame.swift': ['let plush = ctx.artSlices("sensory_piano_bar"', 'if !plush {', 'SensoryPolish.pianoPress'],
+    'PoopMachine/Engine/DrawingKit.swift': ['func artSlices(', 'guard rect.width > 2, rect.height > 2, let img = ArtImageCache.image(name)'],
     'PoopMachine/Games/FlushGame.swift': ['if !lc.art("sensory_flush_handle"', 'lc.fill(Paths.circle(.zero, 9)'],
 }
 FX = {'peekabooReveal': '.chime(84)', 'gulp': '.plop(2)', 'dinoStomp': '.plop(0)'}

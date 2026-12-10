@@ -198,6 +198,31 @@ extension GraphicsContext {
         return true
     }
 
+    /// Draws a horizontal picture into `rect` as a three-slice (ChatGPT: "nine-slice" for the piano bars): both rounded,
+    /// stitched ends keep their shape and only the middle stretches. `cap` = share of the picture's width per end.
+    /// Returns false when the picture is missing, so the caller keeps its drawn fallback.
+    @discardableResult
+    func artSlices(_ name: String, in rect: CGRect, cap: CGFloat = 0.2, tint: Color? = nil, opacity: Double = 1) -> Bool {
+        guard rect.width > 2, rect.height > 2, let img = ArtImageCache.image(name), img.size.width > 0, img.size.height > 0 else { return false }
+        let iw = img.size.width, ih = img.size.height, k = rect.height / ih
+        let c = iw * cap, capD = min(c * k, rect.width / 2)
+        var base = self
+        base.opacity *= opacity
+        if let t = tint { base.addFilter(.colorMultiply(t)) }
+        let pic = Image(uiImage: img)
+        var l = base; l.clip(to: Path(CGRect(x: rect.minX, y: rect.minY, width: capD, height: rect.height)))
+        l.draw(pic, in: CGRect(x: rect.minX, y: rect.minY, width: iw * k, height: rect.height))
+        var r = base; r.clip(to: Path(CGRect(x: rect.maxX - capD, y: rect.minY, width: capD, height: rect.height)))
+        r.draw(pic, in: CGRect(x: rect.maxX - iw * k, y: rect.minY, width: iw * k, height: rect.height))
+        let midD = rect.width - 2 * capD
+        if midD > 0 {
+            let sx = midD / max(1, iw - 2 * c)
+            var m = base; m.clip(to: Path(CGRect(x: rect.minX + capD, y: rect.minY, width: midD, height: rect.height)))
+            m.draw(pic, in: CGRect(x: rect.minX + capD - c * sx, y: rect.minY, width: iw * sx, height: rect.height))
+        }
+        return true
+    }
+
     /// Simple smiling face (eyes, rosy cheeks, smile or open laugh).
     func cuteFace(at c: CGPoint, radius r: CGFloat, laughing: Bool = false, blink: Bool = false) {
         let ink = Color(white: 0.12)
