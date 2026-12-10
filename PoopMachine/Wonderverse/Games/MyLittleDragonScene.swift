@@ -193,7 +193,7 @@ final class MyLittleDragonScene: PlaygroundScene {
         for k in 0..<3 {
             let h = PlayArt.sprite("obj_heart", standIn: "💛", side: L.dragonHeight * 0.16); h.zPosition = 30
             h.position = CGPoint(x: base.x + CGFloat(k - 1) * L.dragonHeight * 0.18, y: base.y); addChild(h)
-            if CalmMotion.enabled { h.run(.sequence([.wait(forDuration: DragonCare.wowHold), .fadeOut(withDuration: 0.3), .removeFromParent()])); continue }
+            if CalmMotion.enabled { h.run(.sequence([.fadeAlpha(to: 1, duration: DragonCare.wowHold), .fadeOut(withDuration: 0.3), .removeFromParent()])); continue }   // shown, then gone (no wait: the nap alone is timed by the rules)
             h.alpha = 0; h.setScale(0.4)
             h.run(.sequence([.wait(forDuration: Double(k) * 0.2), .group([.fadeIn(withDuration: 0.2), .scale(to: 1, duration: 0.3),
                              .moveBy(x: 0, y: L.dragonHeight * 0.45, duration: DragonCare.wowHold)]), .fadeOut(withDuration: 0.3), .removeFromParent()]))

@@ -53,7 +53,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `oceanParadise` | premium | 3 own speech call sites; invitation: "Splash! Say hello to the sea friends." | 2 own sound call sites | 3 | pending |
 | `dinoNursery` | premium | 5 own speech call sites; invitation: "Tap the eggs to help them hatch!" | 4 own sound call sites | 3 | pending |
 | `trainJourney` | premium | 5 own speech call sites; invitation: "Lay the track and toot the train!" | 5 own sound call sites | 3 | pending |
-| `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 11 own sound call sites | 3 | pending |
+| `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 12 own sound call sites | 3 | pending |
 | `myLittleDragon` | premium | 14 own speech call sites; invitation: "Your little dragon wants to play!" | 8 own sound call sites | 3 | pending |
 | `constructionParadise` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Hard hats on! Let's build." | routeSound .build (kit plays it at the main action) | 3 | pending |
 | `themePark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a ride. Whee!" | 2 own sound call sites | 3 | pending |
@@ -71,7 +71,7 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 | `animalFashionStudio` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Dress up a friend in something fun!" | routeSound .sparkle (kit plays it at the main action) | 3 | pending |
 | `robotWorkshop` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bolt it, spin it, beep it!" | routeSound .robot (kit plays it at the main action) | 3 | pending |
 | `pirateIsland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Ahoy! Let's find the treasure." | routeSound .treasure (kit plays it at the main action) | 3 | pending |
-| `kineticSand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish, roll and shape the sand!" | routeSound .sand (kit plays it at the main action) | 3 | pending |
+| `kineticSand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish, roll and shape the sand!" | routeSound .sand (kit plays it at the main action) + 1 own sound call sites | 3 | pending |
 | `spaceStation` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Three, two, one, blast off!" | 1 own sound call sites | 2 | pending |
 | `fantasyCastle` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Open the castle doors!" | routeSound .magic (kit plays it at the main action) | 3 | pending |
 | `happyFarm` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Good morning, farm! Who's hungry?" | routeSound .moo (kit plays it at the main action) | 3 | pending |

@@ -754,7 +754,7 @@
    "source": "PoopMachine/Wonderverse/Games/LittleBakeryScene.swift",
    "spoken_trigger": "15 own speech call sites; invitation: \"Let's mix and bake a treat!\"",
    "game_own_speech": true,
-   "effect_trigger": "11 own sound call sites",
+   "effect_trigger": "12 own sound call sites",
    "reactions": [
     "Mix it round and round!",
     "Something yummy is baking!",
@@ -1114,7 +1114,7 @@
    "source": "PoopMachine/Wonderverse/Games/KineticSandScene.swift",
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Squish, roll and shape the sand!\"",
    "game_own_speech": true,
-   "effect_trigger": "routeSound .sand (kit plays it at the main action)",
+   "effect_trigger": "routeSound .sand (kit plays it at the main action) + 1 own sound call sites",
    "reactions": [
     "Squish it however you like!",
     "Look at your lovely shape!",
