@@ -4,6 +4,9 @@ import UIKit
 /// FUN · `themePark` · Theme Park. Rides in Logic/ThemeParkGame.swift; steps, tray, big button, pacing, progress and
 /// VoiceOver come from StepsGameScene. Toys get on the carousel, the train and the slide.
 final class ThemeParkScene: StepsGameScene {
+    // Phase 2 (ChatGPT flagship review): riders settle into their seats with a 4% squash; the ride ends in a sparkle of stars.
+    override var arrivalSquash: CGFloat { 0.04 }
+    override var wowEffect: WorldFX.Kind { .stars }
     override var plans: [[MakeStep]] { ThemeParkGame.plans }
     override var standIns: [String: String] { ThemeParkGame.standIns }
     override var tripsKey: String { "themePark.rides" }
