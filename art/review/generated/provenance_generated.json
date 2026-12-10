@@ -922,6 +922,166 @@
    "for_game": "Magical Theme Park",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "owner approved 10 Dec 2026 (standing approval for ChatGPT designs); bundled as the game's hello prop"
+  },
+  "obj_plush_waffle_cone": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Ice Cream Factory)",
+   "sha256": "d1243819081dca35dd93e36b4c855c69058a1abae78361bfaecf944ff809e1a4",
+   "bytes": 105448,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "59d490921ea04f4e3a81def9936b990eb377def5919a38359a34be51fe910c5c",
+   "for_game": "Ice Cream Factory",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_ice_cream_scooper": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Ice Cream Factory)",
+   "sha256": "3832c57991a15068bd7391d1aaa02598461bb2299dfb7948f7e5495be7942683",
+   "bytes": 100345,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "2ceb223691407218bcad207d097e12045c9caf982098426da65a176827830e52",
+   "for_game": "Ice Cream Factory",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_spa_brush": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Spa)",
+   "sha256": "544e21459efbd859be3d8f00a104dbdbe6f3b141ccdd8f4bd58e95c3de95f37d",
+   "bytes": 114683,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "c7497e008ebbe3a6a4fa09044ae3922db8c554f939f8ea35b4a9458c56d81500",
+   "for_game": "Animal Spa",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_spa_towel": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Spa)",
+   "sha256": "4d7a837f1b47c1774b7290fe28fde18b17e7270706549bc21f53c575cde7b31a",
+   "bytes": 142969,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "67f753a3c1c361ac503db66a6818166fca2dc559ecc8134a474fae844ce77b9f",
+   "for_game": "Animal Spa",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_bubble_solution_bottle": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Bubble Universe)",
+   "sha256": "5009e08a4b488da6bfaaaf426595d55aefddea15406ce020029da19f4881ca0b",
+   "bytes": 141064,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "7cc7402312ae8531427ae42a4d472154d4075ac1e7abf492cc3e1be7ca651b31",
+   "for_game": "Bubble Universe",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_monster_bow_tie": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Squishy Monster Land)",
+   "sha256": "a6c1d8bcf0d0d3ad24f226a17be7d71cd1818e5931c0c05f2bd57370c093ad9f",
+   "bytes": 151841,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "598f0e20f61ee8b453bfbdcaac0c665de61fd552c0e6d1d0a1b9a388db96a860",
+   "for_game": "Squishy Monster Land",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_monster_gift_box": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Squishy Monster Land)",
+   "sha256": "67940209b3bdfbb53c4b32a47b2528498e12e8098f0fff9a90a69121780acdab",
+   "bytes": 205782,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "a049860db1933b04097f0c5f9562178e37d0b143c8e09053b7e0c9019855153f",
+   "for_game": "Squishy Monster Land",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_snowman_scarf": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Snow Wonderland)",
+   "sha256": "6bbfe352fdee447541157a9f36a346ebbf8e3ff63f547ca740b3c10c89160ada",
+   "bytes": 183453,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "9de1f4f27d1cac89f396849f96ec5a1ed92db053def090eca713ccd601e970c1",
+   "for_game": "Snow Wonderland",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_wooden_sled": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Snow Wonderland)",
+   "sha256": "7a8ea85509d51cab0e78203264a3e3b0739e60a1ab187c3e1ebb6f05b0131365",
+   "bytes": 186286,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "72bdf414d3affdd3408bdf272b4b5a4e2c96c84440f8ec59bdabb20ac5de4966",
+   "for_game": "Snow Wonderland",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_surprise_egg_shell_half": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Surprise Egg Kingdom)",
+   "sha256": "54d3941df6c67e8971e771c72f8d2a5539d744608c985a7486dabd6908d71345",
+   "bytes": 184536,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "56bb716cf90366e5623dad995372d34da1f4771b64133694a5e074905f7791f3",
+   "for_game": "Surprise Egg Kingdom",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_surprise_egg_crown": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Surprise Egg Kingdom)",
+   "sha256": "49b6344db7959a854a1fca1504f66350ab564cbd60c956ee1add78a43b50c0b2",
+   "bytes": 178816,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "8f38ad41070f56539d641591c922edbee86ce4b01715480980c37a54af7854d2",
+   "for_game": "Surprise Egg Kingdom",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "miniatureAirport_plush_control_tower": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Miniature Airport)",
+   "sha256": "ff391ecb7953015cdbc089ed7ee7a1369a4237dc7bfcdf5d0b53b525fe519fb1",
+   "bytes": 139240,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "9d7a9b58baaa17817606f670052c6a143b3bbbeaa43a82decf8178289a5d5552",
+   "for_game": "Miniature Airport",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_airport_luggage_cart": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Miniature Airport)",
+   "sha256": "0d945073cf8a74f1952c112cbbf054c1105a242b2c867bba7eea424f8e94408e",
+   "bytes": 187845,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "22d284625d03d26d986582f93b41e40f1f14c23b61b199a5d4c2c18dac940dd1",
+   "for_game": "Miniature Airport",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "interactiveDollhouse_plush_bedside_lamp": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Interactive Dollhouse)",
+   "sha256": "97739946edf5e703531245ced68eac2e985fa919d0675da438fd7859f4243742",
+   "bytes": 153889,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "3cce8047056dce43e63cceacd0eb5d21ff4ec067a7032ab492edc3f7aac36fa7",
+   "for_game": "Interactive Dollhouse",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_miniature_teapot": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Interactive Dollhouse)",
+   "sha256": "f5be7a4e1cf1302eb979d25affca03dc908f1f8bbab1feb291e468cdc27e408e",
+   "bytes": 176796,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "10bab8e95771318f551ac9a2c833bf5a7f7b7fc5c1891e9d8a28fdd35962aefd",
+   "for_game": "Interactive Dollhouse",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_sandcastle_bucket": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Magical Beach)",
+   "sha256": "66adedad0af7eb425a9a616cd02034c2f36eb01c7bef4ff6e58c69b318f21758",
+   "bytes": 182911,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "20ef4d803ccd2c6ee3cad0c787949a88a43e449be31195134918f4e49a98b1ef",
+   "for_game": "Magical Beach",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }

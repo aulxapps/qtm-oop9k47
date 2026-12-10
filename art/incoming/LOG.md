@@ -3406,3 +3406,51 @@
 
 **obj_pastel_theme_park_ticket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 175,479 bytes, sha256 `c41e802110cf3147546f1c9c611261bbab3e7c82a01aaaff3fadc0d365a383d9`
 - ✅ `obj_pastel_theme_park_ticket` → Art/Objects/obj_pastel_theme_park_ticket.png 900×540 RGBA (subject fills 88% of its box)
+
+**obj_plush_waffle_cone.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 105,448 bytes, sha256 `d1243819081dca35dd93e36b4c855c69058a1abae78361bfaecf944ff809e1a4`
+- ✅ `obj_plush_waffle_cone` → Art/Objects/obj_plush_waffle_cone.png 620×884 RGBA (subject fills 57% of its box)
+
+**obj_pastel_ice_cream_scooper.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 100,345 bytes, sha256 `3832c57991a15068bd7391d1aaa02598461bb2299dfb7948f7e5495be7942683`
+- ✅ `obj_pastel_ice_cream_scooper` → Art/Objects/obj_pastel_ice_cream_scooper.png 427×900 RGBA (subject fills 56% of its box)
+
+**obj_plush_spa_brush.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 114,683 bytes, sha256 `544e21459efbd859be3d8f00a104dbdbe6f3b141ccdd8f4bd58e95c3de95f37d`
+- ✅ `obj_plush_spa_brush` → Art/Objects/obj_plush_spa_brush.png 445×900 RGBA (subject fills 63% of its box)
+
+**obj_stitched_spa_towel.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 142,969 bytes, sha256 `4d7a837f1b47c1774b7290fe28fde18b17e7270706549bc21f53c575cde7b31a`
+- ✅ `obj_stitched_spa_towel` → Art/Objects/obj_stitched_spa_towel.png 545×858 RGBA (subject fills 89% of its box)
+
+**obj_pastel_bubble_solution_bottle.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 141,064 bytes, sha256 `5009e08a4b488da6bfaaaf426595d55aefddea15406ce020029da19f4881ca0b`
+- ✅ `obj_pastel_bubble_solution_bottle` → Art/Objects/obj_pastel_bubble_solution_bottle.png 450×900 RGBA (subject fills 82% of its box)
+
+**obj_plush_monster_bow_tie.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 151,841 bytes, sha256 `a6c1d8bcf0d0d3ad24f226a17be7d71cd1818e5931c0c05f2bd57370c093ad9f`
+- ✅ `obj_plush_monster_bow_tie` → Art/Objects/obj_plush_monster_bow_tie.png 900×523 RGBA (subject fills 76% of its box)
+
+**obj_stitched_monster_gift_box.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 205,782 bytes, sha256 `67940209b3bdfbb53c4b32a47b2528498e12e8098f0fff9a90a69121780acdab`
+- ✅ `obj_stitched_monster_gift_box` → Art/Objects/obj_stitched_monster_gift_box.png 771×900 RGBA (subject fills 81% of its box)
+
+**obj_plush_snowman_scarf.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 183,453 bytes, sha256 `6bbfe352fdee447541157a9f36a346ebbf8e3ff63f547ca740b3c10c89160ada`
+- ✅ `obj_plush_snowman_scarf` → Art/Objects/obj_plush_snowman_scarf.png 788×900 RGBA (subject fills 70% of its box)
+
+**obj_pastel_wooden_sled.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 186,286 bytes, sha256 `7a8ea85509d51cab0e78203264a3e3b0739e60a1ab187c3e1ebb6f05b0131365`
+- ✅ `obj_pastel_wooden_sled` → Art/Objects/obj_pastel_wooden_sled.png 900×891 RGBA (subject fills 66% of its box)
+
+**obj_plush_surprise_egg_shell_half.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 184,536 bytes, sha256 `54d3941df6c67e8971e771c72f8d2a5539d744608c985a7486dabd6908d71345`
+- ✅ `obj_plush_surprise_egg_shell_half` → Art/Objects/obj_plush_surprise_egg_shell_half.png 900×731 RGBA (subject fills 75% of its box)
+
+**obj_stitched_surprise_egg_crown.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 178,816 bytes, sha256 `49b6344db7959a854a1fca1504f66350ab564cbd60c956ee1add78a43b50c0b2`
+- ✅ `obj_stitched_surprise_egg_crown` → Art/Objects/obj_stitched_surprise_egg_crown.png 900×786 RGBA (subject fills 64% of its box)
+
+**obj_x_miniatureAirport_plush_control_tower.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 139,240 bytes, sha256 `ff391ecb7953015cdbc089ed7ee7a1369a4237dc7bfcdf5d0b53b525fe519fb1`
+- ✅ `obj_x_miniatureAirport_plush_control_tower` → Art/Objects/obj_x_miniatureAirport_plush_control_tower.png 527×900 RGBA (subject fills 61% of its box)
+
+**obj_stitched_airport_luggage_cart.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 187,845 bytes, sha256 `0d945073cf8a74f1952c112cbbf054c1105a242b2c867bba7eea424f8e94408e`
+- ✅ `obj_stitched_airport_luggage_cart` → Art/Objects/obj_stitched_airport_luggage_cart.png 729×900 RGBA (subject fills 62% of its box)
+
+**obj_x_interactiveDollhouse_plush_bedside_lamp.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 153,889 bytes, sha256 `97739946edf5e703531245ced68eac2e985fa919d0675da438fd7859f4243742`
+- ✅ `obj_x_interactiveDollhouse_plush_bedside_lamp` → Art/Objects/obj_x_interactiveDollhouse_plush_bedside_lamp.png 637×900 RGBA (subject fills 55% of its box)
+
+**obj_stitched_miniature_teapot.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 176,796 bytes, sha256 `f5be7a4e1cf1302eb979d25affca03dc908f1f8bbab1feb291e468cdc27e408e`
+- ✅ `obj_stitched_miniature_teapot` → Art/Objects/obj_stitched_miniature_teapot.png 900×790 RGBA (subject fills 57% of its box)
+
+**obj_plush_sandcastle_bucket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 182,911 bytes, sha256 `66adedad0af7eb425a9a616cd02034c2f36eb01c7bef4ff6e58c69b318f21758`
+- ✅ `obj_plush_sandcastle_bucket` → Art/Objects/obj_plush_sandcastle_bucket.png 707×900 RGBA (subject fills 61% of its box)
