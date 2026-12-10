@@ -1,7 +1,6 @@
 {
  "_doc": "Phase 1 of the ChatGPT per-game review (art/review/chatgpt_game_review/priorities.txt): in the ten learning games that felt like the same picture quiz, every right answer visibly changes the game world. Owner/CD instruction 10 Dec 2026 16:34. Each finished game records the commit that implemented it and its tests; scripts/check_game_worlds.py enforces it and scripts/game_tracker.py shows it.",
  "pending": [
-  "discoverUniverse",
   "wildlifeDiscovery",
   "oceanLab",
   "aroundTheWorld",
@@ -26,6 +25,14 @@
    "tests": [
     "GameWorldTests.testEveryWeatherHappensWhenTheRightThingIsChosen",
     "GameWorldTests.testTheShelfHoldsAWholeTripWithoutOverlap",
+    "check_game_worlds.py"
+   ]
+  },
+  "discoverUniverse": {
+   "commit": "cdbacde",
+   "what": "the rocket climbs one stop per find, finds join a shelf, a finished trip fills the sky with stars",
+   "tests": [
+    "GameWorldTests.testTheRocketPathHasAStopForEveryAnswer",
     "check_game_worlds.py"
    ]
   }
