@@ -612,6 +612,146 @@
    "for_game": "Letter Tracing",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_counting_bead": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Counting Fun)",
+   "sha256": "2810b398de192d81a9ec1f5d749c363f4c1af9b702ee4221982e34c0b83ed537",
+   "bytes": 166010,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "f96384671dd9cb553933cee6b55e8209545a2ca3a156fe9ecb0c2d8feadaa711",
+   "for_game": "Counting Fun",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_abacus": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Counting Fun)",
+   "sha256": "aa94b3781bd3b489b72c5cecd0c38f9e5d2b799d7defbac4de374dc75f6e5705",
+   "bytes": 142993,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "34d516ba7711064f3f7717578f4744a511b50b67bbaa7d5c03975d83ab3fca2e",
+   "for_game": "Counting Fun",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_lavender_hexagon": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Colours & Shapes)",
+   "sha256": "e8e135aba4bfbee32526227316cd05ead3dbbca352672fc2b1274f398308211d",
+   "bytes": 177355,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "1360c6e245bdfa4184e848edabbbee0c6e9322f650bd6e911d38f8556c5e9533",
+   "for_game": "Colours & Shapes",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_peach_oval": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Colours & Shapes)",
+   "sha256": "f7de8fd3ed11f9870b762d5840e48890480b39c75e3df188a03049cea3c6f985",
+   "bytes": 148229,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "3a822e9eb7b9c2ea809d6d6ce5961d428e686735623c04fe3b9b5a1f41cf3a08",
+   "for_game": "Colours & Shapes",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_sorting_bucket": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Colour Sort)",
+   "sha256": "e201f241b962537e325ac556063ed2f676f4c4cf26b80e000bae3e413bfbfa1c",
+   "bytes": 159253,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "4b6482755717609b5c0f9a69e1158cb6f2be522612b07aa1ca59bfd65da7a1ab",
+   "for_game": "Colour Sort",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_pastel_ball": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Colour Sort)",
+   "sha256": "1a5a55034814e90cf7db6c4b354b81f46f063def733705a2f4e4b231654c3625",
+   "bytes": 161208,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "85543787564d937103ae5cedadd7d6212d8d86d435687b1fcad185a75a89eb02",
+   "for_game": "Colour Sort",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "shadowMatch_plush_display_platform": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Shadow Match)",
+   "sha256": "5353b6c42bff6437224873238520147ec87cebe16caab371b95b703288f68092",
+   "bytes": 118171,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "9c0268f2cc6589d4eaa6be5105cfcabbb1d74e34d828c6442e2b7091e0816c65",
+   "for_game": "Shadow Match",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_hand": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for My Body)",
+   "sha256": "1e084f4d2bc50b1962edda10ffe978d541f5646612dbc12cc1646c5a5a5bf618",
+   "bytes": 141469,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "74c53cb9b92fe302ddb9500cbd1520ab1a19704d689d42ae5273ed7eb04797b6",
+   "for_game": "My Body",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_foot": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for My Body)",
+   "sha256": "cf8e358985240981c4df707049429578a8a51c380ba81e8f3ed8e9ff26e515d3",
+   "bytes": 134839,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "760c7c44d86f081100001690bbc73db66fffac1f809c7dd3760b6d5c97a3df69",
+   "for_game": "My Body",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_comfort_cloud": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Feelings Faces)",
+   "sha256": "315178fdfcda3767765baea26b0f876605557b228d653c06eb41a89bc4cd67e8",
+   "bytes": 123656,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "80c0ce1188fd8c477b4db06e8213c0e46df23ae8b07bdb224c1220c620660e67",
+   "for_game": "Feelings Faces",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_feelings_heart": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Feelings Faces)",
+   "sha256": "299125e2c094bd9f35a46f70a7572ff79aa7399df93d07e6303de6a2ccc4bd6e",
+   "bytes": 169795,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "1389c2e9a0f296431aa0d97537b302ebe483e8b2878a914bf8b1e130a94ff588",
+   "for_game": "Feelings Faces",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "animalSafari_plush_acacia_tree": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Safari)",
+   "sha256": "9d194d1e5a066a190227e46a33ebd0ccda0b52d8dd4e71f478af1c4305f925c3",
+   "bytes": 158607,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "8c4b796c765c9d886fec194e673f6a8c61b8073eb50dfb163f6aa40ae6205f50",
+   "for_game": "Animal Safari",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_safari_hat": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Safari)",
+   "sha256": "935e9564c1e2921ec2a80179fd95a7e829e6c5b966a61527a638ce13886bb40f",
+   "bytes": 129825,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "c5b7addf669894b8fee699ce3418caf84d48037543973fa5a64ad12c7539e475",
+   "for_game": "Animal Safari",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_shape_catching_basket": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Shape Catcher)",
+   "sha256": "27667082ff99b2967e2dad7fde1bd0b38694cbc9ab1ad3139bf3c212185f475c",
+   "bytes": 176687,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "cd8e0b6e46c95fbff2e3da616d049e79265300a476b7437fab4fc54629654eb0",
+   "for_game": "Shape Catcher",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }

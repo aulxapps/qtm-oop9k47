@@ -3313,3 +3313,45 @@
 
 **obj_stitched_gold_star.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 131,477 bytes, sha256 `f61d8ab5b4f8b1ac17fe26daef1365736504878c3cda7b86f2d6930094b2eedb`
 - ✅ `obj_stitched_gold_star` → Art/Objects/obj_stitched_gold_star.png 864×834 RGBA (subject fills 62% of its box)
+
+**obj_plush_counting_bead.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 166,010 bytes, sha256 `2810b398de192d81a9ec1f5d749c363f4c1af9b702ee4221982e34c0b83ed537`
+- ✅ `obj_plush_counting_bead` → Art/Objects/obj_plush_counting_bead.png 833×852 RGBA (subject fills 76% of its box)
+
+**obj_pastel_abacus.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 142,993 bytes, sha256 `aa94b3781bd3b489b72c5cecd0c38f9e5d2b799d7defbac4de374dc75f6e5705`
+- ✅ `obj_pastel_abacus` → Art/Objects/obj_pastel_abacus.png 900×868 RGBA (subject fills 68% of its box)
+
+**obj_plush_lavender_hexagon.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 177,355 bytes, sha256 `e8e135aba4bfbee32526227316cd05ead3dbbca352672fc2b1274f398308211d`
+- ✅ `obj_plush_lavender_hexagon` → Art/Objects/obj_plush_lavender_hexagon.png 896×803 RGBA (subject fills 75% of its box)
+
+**obj_stitched_peach_oval.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 148,229 bytes, sha256 `f7de8fd3ed11f9870b762d5840e48890480b39c75e3df188a03049cea3c6f985`
+- ✅ `obj_stitched_peach_oval` → Art/Objects/obj_stitched_peach_oval.png 893×683 RGBA (subject fills 76% of its box)
+
+**obj_plush_sorting_bucket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 159,253 bytes, sha256 `e201f241b962537e325ac556063ed2f676f4c4cf26b80e000bae3e413bfbfa1c`
+- ✅ `obj_plush_sorting_bucket` → Art/Objects/obj_plush_sorting_bucket.png 798×900 RGBA (subject fills 61% of its box)
+
+**obj_stitched_pastel_ball.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 161,208 bytes, sha256 `1a5a55034814e90cf7db6c4b354b81f46f063def733705a2f4e4b231654c3625`
+- ✅ `obj_stitched_pastel_ball` → Art/Objects/obj_stitched_pastel_ball.png 845×890 RGBA (subject fills 74% of its box)
+
+**obj_x_shadowMatch_plush_display_platform.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 118,171 bytes, sha256 `5353b6c42bff6437224873238520147ec87cebe16caab371b95b703288f68092`
+- ✅ `obj_x_shadowMatch_plush_display_platform` → Art/Objects/obj_x_shadowMatch_plush_display_platform.png 900×533 RGBA (subject fills 79% of its box)
+
+**obj_plush_hand.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 141,469 bytes, sha256 `1e084f4d2bc50b1962edda10ffe978d541f5646612dbc12cc1646c5a5a5bf618`
+- ✅ `obj_plush_hand` → Art/Objects/obj_plush_hand.png 777×900 RGBA (subject fills 58% of its box)
+
+**obj_plush_foot.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 134,839 bytes, sha256 `cf8e358985240981c4df707049429578a8a51c380ba81e8f3ed8e9ff26e515d3`
+- ✅ `obj_plush_foot` → Art/Objects/obj_plush_foot.png 592×900 RGBA (subject fills 70% of its box)
+
+**obj_plush_comfort_cloud.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 123,656 bytes, sha256 `315178fdfcda3767765baea26b0f876605557b228d653c06eb41a89bc4cd67e8`
+- ✅ `obj_plush_comfort_cloud` → Art/Objects/obj_plush_comfort_cloud.png 900×672 RGBA (subject fills 67% of its box)
+
+**obj_stitched_feelings_heart.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 169,795 bytes, sha256 `299125e2c094bd9f35a46f70a7572ff79aa7399df93d07e6303de6a2ccc4bd6e`
+- ✅ `obj_stitched_feelings_heart` → Art/Objects/obj_stitched_feelings_heart.png 900×834 RGBA (subject fills 68% of its box)
+
+**obj_x_animalSafari_plush_acacia_tree.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 158,607 bytes, sha256 `9d194d1e5a066a190227e46a33ebd0ccda0b52d8dd4e71f478af1c4305f925c3`
+- ✅ `obj_x_animalSafari_plush_acacia_tree` → Art/Objects/obj_x_animalSafari_plush_acacia_tree.png 900×802 RGBA (subject fills 53% of its box)
+
+**obj_stitched_safari_hat.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 129,825 bytes, sha256 `935e9564c1e2921ec2a80179fd95a7e829e6c5b966a61527a638ce13886bb40f`
+- ✅ `obj_stitched_safari_hat` → Art/Objects/obj_stitched_safari_hat.png 900×638 RGBA (subject fills 63% of its box)
+
+**obj_plush_shape_catching_basket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 176,687 bytes, sha256 `27667082ff99b2967e2dad7fde1bd0b38694cbc9ab1ad3139bf3c212185f475c`
+- ✅ `obj_plush_shape_catching_basket` → Art/Objects/obj_plush_shape_catching_basket.png 779×900 RGBA (subject fills 63% of its box)
