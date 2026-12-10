@@ -4,6 +4,8 @@ import UIKit
 /// FUN · `animalSpa` · Animal Spa. Plans in Logic/AnimalSpaGame.swift; steps, tray, big button, pacing, progress
 /// and VoiceOver come from StepsGameScene. Wash, dry and pamper a puppy, a kitten and a bunny.
 final class AnimalSpaScene: StepsGameScene {
+    // Phase 2 (ChatGPT flagship review): the clean, fluffy friend is shown off with soft bubbles round it.
+    override var wowEffect: WorldFX.Kind { .bubbles }
     override var routeSound: RouteSound { .scrub }   // animalSpa: its own sound for its main action
     override var plans: [[MakeStep]] { AnimalSpaGame.plans }
     override var standIns: [String: String] { AnimalSpaGame.standIns }
