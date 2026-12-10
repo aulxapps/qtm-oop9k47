@@ -3454,3 +3454,42 @@
 
 **obj_plush_sandcastle_bucket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 182,911 bytes, sha256 `66adedad0af7eb425a9a616cd02034c2f36eb01c7bef4ff6e58c69b318f21758`
 - ✅ `obj_plush_sandcastle_bucket` → Art/Objects/obj_plush_sandcastle_bucket.png 707×900 RGBA (subject fills 61% of its box)
+
+**obj_stitched_pastel_sailboat.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 188,031 bytes, sha256 `383e3afe9c2df258ab20a5dc031cfbc40ce2ea9bc7e8adbb21898591c9facd38`
+- ✅ `obj_stitched_pastel_sailboat` → Art/Objects/obj_stitched_pastel_sailboat.png 740×900 RGBA (subject fills 61% of its box)
+
+**obj_x_puppetTheatre_plush_stage_curtain.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 236,492 bytes, sha256 `9c6a9f86e35a84d0f481c76ec430a37fef26915a93bd4e275d8f74e05c5e1d9b`
+- ✅ `obj_x_puppetTheatre_plush_stage_curtain` → Art/Objects/obj_x_puppetTheatre_plush_stage_curtain.png 883×900 RGBA (subject fills 78% of its box)
+
+**obj_stitched_theatre_star.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 175,184 bytes, sha256 `8051144b437917af38aa99b76ce06845ad6785d2538e05f781a084eafc126c91`
+- ✅ `obj_stitched_theatre_star` → Art/Objects/obj_stitched_theatre_star.png 776×900 RGBA (subject fills 61% of its box)
+
+**obj_plush_fashion_beret.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 161,049 bytes, sha256 `55705efafeb47642a94fc58ed547501e61f7c1f66241ba1e26a04ee65d5ac094`
+- ✅ `obj_plush_fashion_beret` → Art/Objects/obj_plush_fashion_beret.png 900×690 RGBA (subject fills 65% of its box)
+
+**obj_x_animalFashionStudio_stitched_portrait_frame.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 210,564 bytes, sha256 `29d68cb0f000b813bdd3738a6f10f6af756d3a9c7ff07e9b2f7e6f19e46014f4`
+- ✅ `obj_x_animalFashionStudio_stitched_portrait_frame` → Art/Objects/obj_x_animalFashionStudio_stitched_portrait_frame.png 760×900 RGBA (subject fills 79% of its box)
+
+**obj_plush_robot_screwdriver.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 97,055 bytes, sha256 `e4fb08c725e0e002d23dfa8d82f3827f517f238993a854f27b0f07fc4c631af7`
+- ✅ `obj_plush_robot_screwdriver` → Art/Objects/obj_plush_robot_screwdriver.png 302×900 RGBA (subject fills 61% of its box)
+
+**obj_x_robotWorkshop_pastel_diagnostic_panel.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 217,162 bytes, sha256 `d4fcfff4b4f4e68a413335f5675063c2232ddb880f64e41ccb47c30673b2eb09`
+- ✅ `obj_x_robotWorkshop_pastel_diagnostic_panel` → Art/Objects/obj_x_robotWorkshop_pastel_diagnostic_panel.png 870×900 RGBA (subject fills 75% of its box)
+
+**obj_plush_pirate_treasure_map.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 239,541 bytes, sha256 `bd24cc5b9e1ecbdb8be00e56c3380be633383ae61b6dde23de677f6d6b7127ec`
+- ✅ `obj_plush_pirate_treasure_map` → Art/Objects/obj_plush_pirate_treasure_map.png 900×756 RGBA (subject fills 85% of its box)
+
+**obj_stitched_pirate_hat.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 179,465 bytes, sha256 `c69ec02be76597071348629381f2b927ec5b12d24194be287722dc80a903d7ae`
+- ✅ `obj_stitched_pirate_hat` → Art/Objects/obj_stitched_pirate_hat.png 900×754 RGBA (subject fills 56% of its box)
+
+**obj_plush_sand_star_mould.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 187,430 bytes, sha256 `3834f9e750b75d17de2c895b13da89f8db5d8cec0eafb0247b84f247f6328b01`
+- ✅ `obj_plush_sand_star_mould` → Art/Objects/obj_plush_sand_star_mould.png 900×872 RGBA (subject fills 68% of its box)
+
+**obj_pastel_sand_roller.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 162,629 bytes, sha256 `182dc7d5860d855b0c669ef738707aa623906f0863ab41483d5ddd7e68efe226`
+- ✅ `obj_pastel_sand_roller` → Art/Objects/obj_pastel_sand_roller.png 776×900 RGBA (subject fills 51% of its box)
+
+**obj_plush_astronaut_helmet.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 196,691 bytes, sha256 `c2af72a6b3db1d4c04fa504a0f9ad02f5f85aaff7b15479b25f0265d8d757366`
+- ✅ `obj_plush_astronaut_helmet` → Art/Objects/obj_plush_astronaut_helmet.png 900×839 RGBA (subject fills 71% of its box)
+
+**obj_x_spaceStation_pastel_docking_module.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 207,682 bytes, sha256 `99e763973ab1f0e58c4e159f7d2c552c0e63793f21101e70451c6d8a08361fdb`
+- ✅ `obj_x_spaceStation_pastel_docking_module` → Art/Objects/obj_x_spaceStation_pastel_docking_module.png 883×900 RGBA (subject fills 73% of its box)

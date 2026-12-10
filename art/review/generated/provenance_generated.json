@@ -1082,6 +1082,136 @@
    "for_game": "Magical Beach",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_pastel_sailboat": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Magical Beach)",
+   "sha256": "383e3afe9c2df258ab20a5dc031cfbc40ce2ea9bc7e8adbb21898591c9facd38",
+   "bytes": 188031,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "2c6874fbe683818288376162bf7899910e5e77983ee12bc229abbc2180000b96",
+   "for_game": "Magical Beach",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "puppetTheatre_plush_stage_curtain": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Puppet Theatre)",
+   "sha256": "9c6a9f86e35a84d0f481c76ec430a37fef26915a93bd4e275d8f74e05c5e1d9b",
+   "bytes": 236492,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "3ff88e4822004e28740977b1e8aea69c415e55528b9507f3948d6008d854cb51",
+   "for_game": "Puppet Theatre",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_theatre_star": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Puppet Theatre)",
+   "sha256": "8051144b437917af38aa99b76ce06845ad6785d2538e05f781a084eafc126c91",
+   "bytes": 175184,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "db14f0ce17718835a5eba0e1589aaac68552eb8d7d1ef08622138ff3b6b0f466",
+   "for_game": "Puppet Theatre",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_fashion_beret": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Fashion Studio)",
+   "sha256": "55705efafeb47642a94fc58ed547501e61f7c1f66241ba1e26a04ee65d5ac094",
+   "bytes": 161049,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "c933470e2c902c7968a48ae794fdff1e6858dd6a5072bf162083d1f6e1732524",
+   "for_game": "Animal Fashion Studio",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "animalFashionStudio_stitched_portrait_frame": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Fashion Studio)",
+   "sha256": "29d68cb0f000b813bdd3738a6f10f6af756d3a9c7ff07e9b2f7e6f19e46014f4",
+   "bytes": 210564,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "896f7319002254f599cb615b8b5577ecee28ecaf9453d530fdb12ec6075afea8",
+   "for_game": "Animal Fashion Studio",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_robot_screwdriver": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Robot Workshop)",
+   "sha256": "e4fb08c725e0e002d23dfa8d82f3827f517f238993a854f27b0f07fc4c631af7",
+   "bytes": 97055,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "71c2b4544c3f1c0ac7aa53317404e69f00a8143cd278be6848c5739af6969b5a",
+   "for_game": "Robot Workshop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "robotWorkshop_pastel_diagnostic_panel": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Robot Workshop)",
+   "sha256": "d4fcfff4b4f4e68a413335f5675063c2232ddb880f64e41ccb47c30673b2eb09",
+   "bytes": 217162,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "f6564ee163f8c0dd3e380b297b7fad7c95159ac505e29d7a2cf2c5b8ad0d4bcf",
+   "for_game": "Robot Workshop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_pirate_treasure_map": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Pirate Discovery Island)",
+   "sha256": "bd24cc5b9e1ecbdb8be00e56c3380be633383ae61b6dde23de677f6d6b7127ec",
+   "bytes": 239541,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "db7dd09b606debb1c3f39ea99879979c9fc96311778515b4e87b1e20755dfd74",
+   "for_game": "Pirate Discovery Island",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_pirate_hat": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Pirate Discovery Island)",
+   "sha256": "c69ec02be76597071348629381f2b927ec5b12d24194be287722dc80a903d7ae",
+   "bytes": 179465,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "ac4c04899b77cec72185eb95dbb46b44b205df2a6380255ca1260bb76e4a44e8",
+   "for_game": "Pirate Discovery Island",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_sand_star_mould": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Kinetic Sand Playground)",
+   "sha256": "3834f9e750b75d17de2c895b13da89f8db5d8cec0eafb0247b84f247f6328b01",
+   "bytes": 187430,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "04eeb1439a2197dd855e7a03521a4727e7df4f1a5a23f7a76758caab95ed79d5",
+   "for_game": "Kinetic Sand Playground",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_sand_roller": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Kinetic Sand Playground)",
+   "sha256": "182dc7d5860d855b0c669ef738707aa623906f0863ab41483d5ddd7e68efe226",
+   "bytes": 162629,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "406057e12c14faac6c96b52d56652488f858d9167e8da85abac3dee3953ab1fe",
+   "for_game": "Kinetic Sand Playground",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_astronaut_helmet": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Space Station)",
+   "sha256": "c2af72a6b3db1d4c04fa504a0f9ad02f5f85aaff7b15479b25f0265d8d757366",
+   "bytes": 196691,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "0f91f5608bab57517c450dc10f0c02927f47322c322c3ee763013f28119dc3a2",
+   "for_game": "Space Station",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "spaceStation_pastel_docking_module": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Space Station)",
+   "sha256": "99e763973ab1f0e58c4e159f7d2c552c0e63793f21101e70451c6d8a08361fdb",
+   "bytes": 207682,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "387252f9f1040e01bef4af3bf680d26636e18a56e6495b02e6f9ff7aad14dd46",
+   "for_game": "Space Station",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }
