@@ -31,7 +31,27 @@ enum GameProps {
         "littleBakery": ["obj_plush_bakery_mixing_bowl", "obj_pastel_oven_mitt"],
         "myLittleDragon": ["obj_plush_dragon_food_bowl", "myLittleDragon_stitched_sleeping_blanket"],
         "constructionParadise": ["obj_plush_construction_hard_hat", "obj_stitched_toy_hammer"],
-        "themePark": ["themePark_plush_ferris_wheel_gondola", "obj_pastel_theme_park_ticket"]
+        "themePark": ["themePark_plush_ferris_wheel_gondola", "obj_pastel_theme_park_ticket"],
+        "iceCreamFactory": ["obj_plush_waffle_cone", "obj_pastel_ice_cream_scooper"],
+        "animalSpa": ["obj_plush_spa_brush", "obj_stitched_spa_towel"],
+        "bubbleUniverse": ["obj_plush_bubble_wand", "obj_pastel_bubble_solution_bottle"],
+        "squishyMonsterLand": ["obj_plush_monster_bow_tie", "obj_stitched_monster_gift_box"],
+        "snowWonderland": ["obj_plush_snowman_scarf", "obj_pastel_wooden_sled"],
+        "surpriseEggKingdom": ["obj_plush_surprise_egg_shell_half", "obj_stitched_surprise_egg_crown"],
+        "miniatureAirport": ["miniatureAirport_plush_control_tower", "obj_stitched_airport_luggage_cart"],
+        "interactiveDollhouse": ["interactiveDollhouse_plush_bedside_lamp", "obj_stitched_miniature_teapot"],
+        "magicalBeach": ["obj_plush_sandcastle_bucket", "obj_stitched_pastel_sailboat"],
+        "puppetTheatre": ["puppetTheatre_plush_stage_curtain", "obj_stitched_theatre_star"],
+        "animalFashionStudio": ["obj_plush_fashion_beret", "animalFashionStudio_stitched_portrait_frame"],
+        "robotWorkshop": ["obj_plush_robot_screwdriver", "robotWorkshop_pastel_diagnostic_panel"],
+        "pirateIsland": ["obj_plush_pirate_treasure_map", "obj_stitched_pirate_hat"],
+        "kineticSand": ["obj_plush_sand_star_mould", "obj_pastel_sand_roller"],
+        "spaceStation": ["obj_plush_astronaut_helmet", "spaceStation_pastel_docking_module"],
+        "fantasyCastle": ["fantasyCastle_plush_royal_gateway", "obj_stitched_royal_crown"],
+        "happyFarm": ["obj_plush_farm_feed_sack", "obj_stitched_harvest_basket"],
+        "musicalWaterPark": ["musicalWaterPark_plush_flower_fountain", "obj_pastel_floating_ring"],
+        "toyWorkshop": ["obj_plush_toy_workshop_toolbox", "obj_stitched_stuffing_bundle"],
+        "paintStudio": ["obj_plush_artist_paint_palette", "paintStudio_stitched_gallery_frame"]
     ]
 
     static func props(for gameID: String?) -> [String] { gameID.flatMap { table[$0] } ?? [] }
