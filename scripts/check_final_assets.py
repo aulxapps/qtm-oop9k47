@@ -10,7 +10,7 @@ WIRED = {
     'PoopMachine/Games/MonsterGame.swift': ['m.art(chewing ? "monster_chewing" : "monster_hungry"', 'if !drewArt {', 'Sfx.fx(.gulp, volume: 0.7, minInterval: 0.4)'],
     'PoopMachine/Games/DinoStompGame.swift': ['if !ctx.art("sensory_dino"', 'ctx.emoji("🦖"', 'c.art("obj_letter_block"', 'if effects.allow(time) { Sfx.fx(.dinoStomp'],
     'PoopMachine/Games/PeekabooGame.swift': ['Sfx.fx(.peekabooReveal, volume: 0.6, minInterval: 0.2)'],
-    'PoopMachine/Games/SpaceZoomGame.swift': ['ctx.art("sensory_asteroid", at: p, size: size, rotation: calm ? 0 : t.spin', 'ctx.emoji(t.emoji, at: p, size: size, rotation: t.spin)'],
+    'PoopMachine/Games/SpaceZoomGame.swift': ['ctx.art("sensory_asteroid", at: p, size: size, rotation: calm ? 0 : t.spin', 'ctx.emoji(t.emoji == "asteroid" ? "🪐" : t.emoji, at: p, size: size, rotation: t.spin)'],
     'PoopMachine/Games/SpinningWheelGame.swift': ['if !pc.art("sensory_wheel_pointer"', 'pc.fill(tri,', 'SensoryPolish.wheelPointerBend'],
     'PoopMachine/Games/FlushGame.swift': ['if !lc.art("sensory_flush_handle"', 'lc.fill(Paths.circle(.zero, 9)'],
 }
