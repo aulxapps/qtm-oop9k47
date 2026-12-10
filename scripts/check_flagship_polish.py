@@ -16,6 +16,12 @@ FLAGSHIPS = ['ultimatePoopMachine', 'carWash', 'wonderMachine', 'dinoNursery', '
 SCENES = {r['route_id']: r['scene'] for r in json.load(open(R('art/handoff/route_audio_manifest.json')))['items']}
 
 
+_KIT = open(R('PoopMachine/Wonderverse/Kit/PlayHelpers.swift'), encoding='utf-8').read()
+_STEPS = _KIT[_KIT.index('class StepsGameScene'):]
+KIT_SHOWCASE = 'showcase()' in _STEPS[_STEPS.index('case .allDone:'):_STEPS.index('case .ignored: return')]
+KIT_CALM = 'guard !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }' in _STEPS[_STEPS.index('func showcase()'):]
+
+
 def scene_file(cls):
     for d, _, fs in os.walk(R('PoopMachine/Wonderverse')):
         for x in fs:
@@ -52,7 +58,10 @@ def suite(record, approved, bundled, src_override=None, commit_files=None):
         need(f in files, f'{gid}: commit {sha} does not change {f}')
         need(bool(rec.get('tests')) and bool(rec.get('what')), f'{gid}: record lacks what/tests')
         body = class_body((src_override or {}).get(f) or open(R(f), encoding='utf-8').read(), cls)
-        need('CalmMotion.enabled' in body, f'{gid}: ignores Reduce Motion')
+        kit = re.search(r'class ' + cls + r'\s*:\s*StepsGameScene', (src_override or {}).get(f) or open(R(f), encoding='utf-8').read())
+        need('CalmMotion.enabled' in body or (kit and KIT_CALM), f'{gid}: ignores Reduce Motion')
+        if kit: need(KIT_SHOWCASE and ('override var wowEffect' in body or 'override func showcase' in body or 'override var arrivalSquash' in body),
+                     f'{gid}: a step-kit flagship must set its own wow (wowEffect / showcase / arrivalSquash)')
         for art in set(re.findall(r'PlayArt\.sprite\("(\w+)"', body)):
             need(art in bundled and art in approved, f'{gid}: {art} is not bundled and owner-approved')
     return bad

@@ -42,3 +42,10 @@ extension FlagshipPolishTests {
         XCTAssertLessThanOrEqual(BakeryGame.Polish.glide, 0.5, "ingredients glide in quickly")
     }
 }
+
+extension FlagshipPolishTests {
+    func testAFinishedMakeIsShownOffInsideTheFinishPause() {
+        XCTAssertLessThanOrEqual(StepsGame.showcaseHold, StepsGame.finishPause, "the showcase never delays the next plan")
+        XCTAssertGreaterThanOrEqual(StepsGame.showcaseHold, 1.5, "long enough to enjoy")
+    }
+}

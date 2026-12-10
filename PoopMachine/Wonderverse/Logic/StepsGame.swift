@@ -18,6 +18,8 @@ struct StepsGame: Equatable {
     /// round is enjoyed before the next begins.
     static let reactionPause: Double = 0.5
     static let finishPause: Double = 2.4
+    /// Phase 2: the finished make is shown off for this long, inside the finish pause.
+    static let showcaseHold: Double = 2.0
     enum Result: Equatable { case more, stepDone, allDone, ignored }
 
     let plans: [[MakeStep]]

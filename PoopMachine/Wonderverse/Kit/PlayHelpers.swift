@@ -337,8 +337,26 @@ class StepsGameScene: PlaygroundScene {
     /// stage picture wobble (not under Reduce Motion).
     func reacted(to step: MakeStep, item: String?) {
         if item == nil { routeSound.play() }                    // the game's own sound for each press of the big button
-        guard item == nil, !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }
+        guard !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }
+        if item != nil {                                        // phase 2: a soft squash as something lands on the stage
+            main.run(.sequence([.scaleY(to: 1 - arrivalSquash, duration: 0.08), .scaleY(to: 1, duration: 0.12)]), withKey: "arrive"); return
+        }
         main.run(.sequence([.rotate(toAngle: 0.07, duration: 0.09), .rotate(toAngle: -0.07, duration: 0.16), .rotate(toAngle: 0, duration: 0.09)]))
+    }
+
+    // MARK: Phase 2 (ChatGPT flagship review): the finished make is shown off
+    /// The effect that surrounds the finished make (each game picks its own).
+    var wowEffect: WorldFX.Kind { .stars }
+    /// How much the stage picture squashes when something lands on it (share of its height).
+    var arrivalSquash: CGFloat { 0.04 }
+    /// The wow beat at a finished make, inside the kit's finish pause: the creation swells a little and tilts left and
+    /// right while the game's own effect plays round it. Reduce Motion: the effect's soft tint only.
+    func showcase() {
+        let r = SL.hero
+        WorldFX.play(wowEffect, in: self, band: r.insetBy(dx: -r.width * 0.1, dy: 0), seconds: StepsGame.showcaseHold)
+        guard !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }
+        main.run(.sequence([.group([.scale(to: 1.12, duration: 0.3), .rotate(toAngle: 0.06, duration: 0.3)]), .rotate(toAngle: -0.06, duration: 0.4),
+                            .group([.rotate(toAngle: 0, duration: 0.3), .scale(to: 1, duration: 0.3)])]), withKey: "showcase")
     }
 
     private(set) var game = StepsGame(plans: [[.tap("wait", 1)]])
@@ -415,6 +433,7 @@ class StepsGameScene: PlaygroundScene {
         case .allDone:
             items.clear(in: playground); actionNode.removeAllActions(); actionNode.removeAllChildren(); redraw()
             Sfx.chime(91); Burst.emit(.stars, at: heroCentre, in: self, count: 14)
+            showcase()
             if LearningNarration.enabled { say(doneLine) }
             else { Phonics.shared.play([.line(doneLine), .line(RouteAudio.shared.takeReaction() ?? FeedbackVoice.pick(FeedbackVoice.made))]); lastLine = t }   // the game's line, then the cheer
             MascotEvent.madeSomething.post()
