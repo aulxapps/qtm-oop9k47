@@ -131,7 +131,9 @@ final class PatternRailwayScene: PlaygroundScene {
             let from = o.position
             clearChoices(); slotRing.isHidden = true
             let pic = picture(o.word, side: L.unit * 0.66); pic.position = from; pic.zPosition = 1; train.addChild(pic)
-            pic.run(.move(to: cargoSpot(4), duration: CalmMotion.enabled ? 0 : 0.25))
+            let gid = gameID
+            pic.run(.sequence([.move(to: cargoSpot(4), duration: CalmMotion.enabled ? 0 : 0.25),
+                               .run { pic.phase5React(gid) }]))    // phase 5: the new carriage wiggles and nudges along
             Sfx.chime(79 + game.index * 2); Sfx.fx(.trainWhistle)
             Burst.emit(.sparkles, at: cargoSpot(4), in: self, count: 10)
             say("\(o.word)! Toot toot!")

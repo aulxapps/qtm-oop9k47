@@ -241,7 +241,8 @@ final class AnimalKingdomScene: PlaygroundScene {
             return true
         }
         if let b = bushes.first(where: { $0.contains(p) }) {
-            b.run(.sequence([.rotate(toAngle: 0.1, duration: 0.08), .rotate(toAngle: -0.1, duration: 0.1), .rotate(toAngle: 0, duration: 0.08)]))
+            if Phase5Polish.reactions[gameID ?? ""] != nil { b.phase5React(gameID) }   // phase 5: the bush peeks and tilts
+            else { b.run(.sequence([.rotate(toAngle: 0.1, duration: 0.08), .rotate(toAngle: -0.1, duration: 0.1), .rotate(toAngle: 0, duration: 0.08)])) }
             Sfx.squeak()
             if let art = hiddenAnimals.popLast() {
                 let names = ["🐯": "tiger", "🐻": "bear", "🦊": "fox", "🐨": "koala"]
@@ -440,6 +441,7 @@ final class OceanParadiseScene: PlaygroundScene {
     override func emptyTap(at p: CGPoint) { Burst.emit(.bubbles, at: p, in: self, count: 12); Sfx.fx(.bubbles) }
     /// Saying hello (a tap) to every sea friend is the gentle milestone: one celebration, then free play carries on.
     override func playgroundTapped(_ o: PlayObject) {
+        if PlayMilestone.seaFriends.contains(o.word) { o.phase5React(gameID) }   // phase 5: the sea friend wiggles and blows bubbles
         guard PlayMilestone.seaFriends.contains(o.word), met.insert(o.word).inserted, !celebrated,
               PlayMilestone.everyoneMet(met, of: PlayMilestone.seaFriends) else { return }
         celebrated = true

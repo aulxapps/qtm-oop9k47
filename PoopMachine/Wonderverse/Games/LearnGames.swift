@@ -96,6 +96,7 @@ final class NumberIslandScene: PlaygroundScene {
         Phonics.shared.count(n); lastReplayAt = t
         Sfx.chime(70 + n * 2)
         Burst.emit(.stars, at: o.position, in: playground, count: 8)
+        if n != goal || sailing { boat.phase5React(gameID) }       // phase 5: the boat hiccup-hops for each number aboard
         if n == goal, !sailing { sail() } else if n > goal { Phonics.shared.say("\(n)! That's more than \(goal)!") }
     }
     override func playgroundRemoved(_ o: PlayObject, from target: PlayTarget) { Phonics.shared.count(target.contents.count); lastReplayAt = t }
@@ -226,6 +227,7 @@ final class ColourLabScene: PlaygroundScene {
             if self.poured.count > 3 { self.poured.removeFirst() }
             self.current = self.mixColor()
             self.liquid.fillColor = self.current ?? .clear
+            self.bowl.phase5React(self.gameID)                 // phase 5: a round belly + 3 bubbles (calm: a 250 ms glow)
             Burst.emit(.bubbles, at: self.bowl.position, in: self, count: 10)
             let set = Set(self.poured)
             if set.count >= 2 {
@@ -498,6 +500,7 @@ final class ShapeFactoryScene: PlaygroundScene {
         Phonics.shared.say(o.word + "!"); lastReplayAt = t
         Sfx.click(); Burst.emit(.sparkles, at: o.position, in: playground, count: 8)
         o.physicsBody = nil
+        o.phase5React(gameID)                                  // phase 5: the shape hops into its mould
         if slots.allSatisfy({ $0.isFull }) { comeAlive() }
     }
 

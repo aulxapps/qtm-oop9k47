@@ -221,7 +221,8 @@ class ChoiceGameScene: PlaygroundScene {
             plate(k)?.strokeColor = PlayArt.gold; plate(k)?.lineWidth = 8
             for j in 0..<choiceCount where j != k { card(j)?.removeAllActions(); card(j)?.setScale(1); card(j)?.alpha = 0.4 }
             card(k)?.removeAllActions(); card(k)?.setScale(1)
-            if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.12, duration: 0.14), .scale(to: 1, duration: 0.18)])) }
+            if Phase5Polish.reactions[gameID ?? ""] != nil { card(k)?.phase5React(gameID) }   // phase 5: the game's own reaction
+            else if !CalmMotion.enabled { card(k)?.run(.sequence([.scale(to: 1.12, duration: 0.14), .scale(to: 1, duration: 0.18)])) }
             Sfx.chime(79 + roundIndex * 2); Burst.emit(.sparkles, at: CL.choices[k], in: self, count: 10)
             routeSound.play()                                       // the game's own sound with the shared chime
             MascotEvent.correct.post()
@@ -337,6 +338,9 @@ class StepsGameScene: PlaygroundScene {
     /// stage picture wobble (not under Reduce Motion).
     func reacted(to step: MakeStep, item: String?) {
         if item == nil { routeSound.play() }                    // the game's own sound for each press of the big button
+        if Phase5Polish.reactions[gameID ?? ""] != nil {         // phase 5: the stage reacts with the game's own moment
+            heroNode.childNode(withName: "main")?.phase5React(gameID); return
+        }
         guard !CalmMotion.enabled, let main = heroNode.childNode(withName: "main") else { return }
         if item != nil {                                        // phase 2: a soft squash as something lands on the stage
             main.run(.sequence([.scaleY(to: 1 - arrivalSquash, duration: 0.08), .scaleY(to: 1, duration: 0.12)]), withKey: "arrive"); return

@@ -168,15 +168,20 @@ final class MonsterGame: MiniGame {
 
     override func draw(_ ctx: GraphicsContext) {
         let sw = palette.swatch(furSwatch)
-        let chomp = CGFloat(Anim.bounce(time - chompAt, freq: 22, damping: 7))
-        let tickle = CGFloat(Anim.bounce(time - tickleAt, freq: 18, damping: 4))
-        let breathe = CGFloat(sin(time * 2)) * 0.02
+        let chomp = calm ? 0 : CGFloat(Anim.bounce(time - chompAt, freq: 22, damping: 7))
+        let tickle = calm ? 0 : CGFloat(Anim.bounce(time - tickleAt, freq: 18, damping: 4))
+        let breathe = calm ? 0 : CGFloat(sin(time * 2)) * 0.02
+        // Phase 5 (ChatGPT): a swallowed snack puffs the cheeks to 118 % wide with two 8 % chewing pulses over 500 ms,
+        // and the belly swells 6 %. Calm: a still, satisfied face (no chewing pulses).
+        let tc = time - chompAt
+        let cheeks = calm ? 1 : ClassicArt.squash(tc, sx: 1.18, sy: 1, duration: 0.5).width * ClassicArt.pulse(tc, amount: 0.08, count: 2, duration: 0.5)
+        let belly: CGFloat = calm ? 1 : 1 + 0.06 * CGFloat(tc >= 0 && tc < 0.5 ? sin(tc / 0.5 * .pi) : 0)
         let R = radius
         let c = center
 
         var m = ctx
         m.translateBy(x: c.x, y: c.y + R)
-        m.scaleBy(x: 1 + breathe + chomp * 0.08 + tickle * 0.05, y: 1 - breathe - chomp * 0.1 + tickle * 0.06)
+        m.scaleBy(x: (1 + breathe + chomp * 0.08 + tickle * 0.05) * cheeks, y: 1 - breathe - chomp * 0.1 + tickle * 0.06)
         m.rotate(by: .radians(Double(tickle) * 0.08))
         m.translateBy(x: 0, y: -R)
 
@@ -203,7 +208,7 @@ final class MonsterGame: MiniGame {
         }
         m.fill(Paths.circle(.zero, R), with: .radialGradient(Gradient(colors: [sw.lighter(0.2), sw.color]),
                                                              center: CGPoint(x: -R * 0.3, y: -R * 0.4), startRadius: 0, endRadius: R * 1.3))
-        m.fill(Path(ellipseIn: CGRect(x: -R * 0.55, y: R * 0.05, width: R * 1.1, height: R * 0.8)), with: .color(sw.lighter(0.35).opacity(0.6)))
+        m.fill(Path(ellipseIn: CGRect(x: -R * 0.55 * belly, y: R * 0.05, width: R * 1.1 * belly, height: R * 0.8 * belly)), with: .color(sw.lighter(0.35).opacity(0.6)))
 
         // Googly eyes that follow the finger
         let look = lastTouchPoint ?? CGPoint(x: c.x + CGFloat(sin(time * 0.7)) * 100, y: c.y + 120)
@@ -246,7 +251,9 @@ final class MonsterGame: MiniGame {
         for f in foods {
             let appear = CGFloat(max(0, Anim.spring(time - f.born, freq: 12, damping: 6)))
             let held: CGFloat = f.heldBy != nil ? 1.25 : 1
-            ctx.emoji(f.emoji, at: f.p, size: 64 * appear * held, rotation: f.spit != nil ? time * 10 : sin(time * 2 + f.phase) * 0.1)
+            // calm: food on its way in simply crossfades into the mouth over 150 ms
+            let fade = calm && f.flightFrom != nil ? max(0, 1 - (time - f.flightStart) / 0.15) : 1
+            ctx.emoji(f.emoji, at: f.p, size: 64 * appear * held, rotation: calm ? 0 : (f.spit != nil ? time * 10 : sin(time * 2 + f.phase) * 0.1), opacity: fade)
         }
     }
 }

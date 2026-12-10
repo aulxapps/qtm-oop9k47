@@ -1,0 +1,261 @@
+{
+ "_doc": "Phase 5 (art/review/chatgpt_game_review/phase5_plan.txt): each game reacts on its own success event with ChatGPT's funny/3D numbers; calm = a soft highlight fade. Reuses approved art only.",
+ "games": {
+  "numberIsland": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "colourLab": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "shapeFactory": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "littleSupermarket": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "patternRailway": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "numberConstruction": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "puzzleKingdom": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "shadowTheatre": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "memoryMansion": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "musicalRainbow": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "animalOrchestra": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "buildARobot": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "animalKingdom": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "oceanParadise": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "constructionParadise": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "bubbleUniverse": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "snowWonderland": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "miniatureAirport": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "interactiveDollhouse": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "magicalBeach": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "puppetTheatre": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "animalFashionStudio": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "robotWorkshop": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "pirateIsland": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "spaceStation": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "fantasyCastle": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "happyFarm": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "musicalWaterPark": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "toyWorkshop": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "paintStudio": {
+   "commit": "pending",
+   "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "bath": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  },
+  "monster": {
+   "commit": "pending",
+   "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
+   "tests": [
+    "Phase5PolishTests",
+    "check_phase5_polish.py"
+   ]
+  }
+ }
+}

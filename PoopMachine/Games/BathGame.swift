@@ -18,6 +18,7 @@ final class BathGame: MiniGame {
         var rot: Double
         var born: Double
         var lastHeld: (p: CGPoint, t: Double) = (.zero, 0)
+        var landedAt = -10.0
     }
     private struct Bubble { var p: CGPoint; var r: CGFloat; var phase: Double }
 
@@ -26,6 +27,7 @@ final class BathGame: MiniGame {
     private var toys: [Toy] = []
     private var bubbles: [Bubble] = []
     private var wakes: [Int: CGFloat] = [:]
+    private var popping: [(b: Bubble, at: Double)] = []      // Phase 5: a tapped bubble stretches to 120 % before it pops
     private let toyBox = ["🦆", "🦆", "🐳", "🐙", "⛵️", "🐢", "🐠", "🦆", EmojiArt.poo]
 
     override var wantsBuddies: Bool { false }
@@ -68,7 +70,7 @@ final class BathGame: MiniGame {
     private func splash(_ x: CGFloat, power: CGFloat) {
         disturb(x, 380 * power, spread: 4)
         let y = surface(x)
-        for _ in 0..<Int(10 + 14 * power) {
+        for _ in 0..<(calm ? 0 : Int(10 + 14 * power)) {           // calm: no splashing particles
             particles.add(Particle(kind: .dot, p: CGPoint(x: x + CGFloat.random(in: -20...20), y: y),
                                    v: CGVector(dx: CGFloat.random(in: -200...200) * power, dy: -CGFloat.random(in: 200...520) * power),
                                    life: 0.9, size: .random(in: 7...13), color: Color(hue: 0.53, saturation: 0.45, brightness: 1),
@@ -90,7 +92,7 @@ final class BathGame: MiniGame {
         if let i = bubbles.lastIndex(where: { distance($0.p, p) < $0.r * 1.6 }) {
             let b = bubbles.remove(at: i)
             play(.pop(i))
-            sparkles(at: b.p, count: 6, color: .white, spread: 100)
+            if calm { sparkles(at: b.p, count: 6, color: .white, spread: 100) } else { popping.append((b, time)) }
             return
         }
         if p.y > surface(p.x) {
@@ -177,6 +179,7 @@ final class BathGame: MiniGame {
                     if t.emoji == EmojiArt.poo { shout(["Eww! Poopy in the bath!", "Uh-oh! Stinky!"], at: CGPoint(x: t.x, y: waterY - 60)) }
                     else if t.emoji == "🦆" { play(.voice(.quack), minInterval: 0.3) }
                     t.floating = true
+                    t.landedAt = time                                   // Phase 5: a ticklish wiggle as it lands
                     t.vy = 0
                     t.vx *= 0.4
                 }
@@ -187,7 +190,9 @@ final class BathGame: MiniGame {
         }
 
         // Bubbles rise and pop at the surface
-        for i in bubbles.indices { bubbles[i].p.y -= (40 + bubbles[i].r * 2) * fdt; bubbles[i].p.x += CGFloat(sin(time * 3 + bubbles[i].phase)) * 0.5 }
+        for i in bubbles.indices { bubbles[i].p.y -= (40 + bubbles[i].r * 2) * fdt; if !calm { bubbles[i].p.x += CGFloat(sin(time * 3 + bubbles[i].phase)) * 0.5 } }
+        for pb in popping where time - pb.at >= 0.12 { sparkles(at: pb.b.p, count: 6, color: .white, spread: 100) }
+        popping.removeAll { time - $0.at >= 0.12 }
         let surfaced = bubbles.filter { $0.p.y < surface($0.p.x) + 4 }
         for b in surfaced { sparkles(at: b.p, count: 3, color: .white, spread: 60) }
         bubbles.removeAll { $0.p.y < surface($0.p.x) + 4 }
@@ -217,7 +222,9 @@ final class BathGame: MiniGame {
         // Toys behind the water front so they look half-submerged
         for t in toys where t.heldBy == nil {
             let appear = CGFloat(max(0, Anim.spring(time - t.born, freq: 12, damping: 6)))
-            ctx.emoji(t.emoji, at: CGPoint(x: t.x, y: t.y), size: t.size * appear, rotation: t.rot)
+            // Phase 5 (ChatGPT): a ticklish ±8° wiggle with a 10 % squash as it lands; calm: none
+            let q = Phase5Polish.pose(Phase5Polish.reactions["bath"] ?? .init(), at: calm ? -1 : time - t.landedAt)
+            ctx.emoji(t.emoji, at: CGPoint(x: t.x, y: t.y), size: t.size * appear, rotation: t.rot + q.rot, scaleX: q.sx, scaleY: q.sy)
         }
 
         var water = Path()
@@ -235,6 +242,12 @@ final class BathGame: MiniGame {
         }
         ctx.stroke(foam, with: .color(.white.opacity(0.9)), style: StrokeStyle(lineWidth: 5, lineCap: .round, lineJoin: .round))
 
+        for pb in popping {                                         // stretched to 120 % wide, then pop
+            let k = CGFloat(min(1, (time - pb.at) / 0.12))
+            ctx.stroke(Path(ellipseIn: CGRect(x: pb.b.p.x - pb.b.r * (1 + 0.2 * k), y: pb.b.p.y - pb.b.r * (1 - 0.1 * k),
+                                              width: pb.b.r * 2 * (1 + 0.2 * k), height: pb.b.r * 2 * (1 - 0.1 * k))),
+                       with: .color(.white.opacity(0.85)), lineWidth: 2.5)
+        }
         for b in bubbles {
             ctx.stroke(Paths.circle(b.p, b.r), with: .color(.white.opacity(0.85)), lineWidth: 2.5)
             ctx.fill(Paths.circle(CGPoint(x: b.p.x - b.r * 0.35, y: b.p.y - b.r * 0.35), b.r * 0.25), with: .color(.white.opacity(0.8)))

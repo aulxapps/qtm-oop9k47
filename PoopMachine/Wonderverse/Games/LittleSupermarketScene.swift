@@ -148,6 +148,7 @@ final class LittleSupermarketScene: PlaygroundScene {
             let pic = picture(word, side: L.basket.height * 0.5)
             pic.position = CGPoint(x: (CGFloat(n) - 2.5) * L.basket.width * 0.2, y: L.basket.height * 0.12); inBasket.addChild(pic)
             Sfx.chime(74 + n * 3); Burst.emit(.sparkles, at: basket.position, in: self, count: 8)
+            basket.phase5React(gameID)                        // phase 5: the basket gives a happy little bounce
             refreshStrip()
             if game.stage == .till { enter(); say("\(word)! That's everything. Tap the till!") } else { say(word) }
         case .notOnList:

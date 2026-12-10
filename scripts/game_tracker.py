@@ -29,7 +29,7 @@ _P2 = json.load(open(os.path.join(ROOT, 'art/handoff/phase2_flagships.json'))) i
 WORLD.update({g: f"phase 2 flagship polish done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})" for g, v in _P2['games'].items()})
 WORLD.update({g: 'phase 2 flagship polish: next' for g in _P2.get('pending', []) if g not in WORLD})
 _ld = lambda p: json.load(open(os.path.join(ROOT, p))) if os.path.exists(os.path.join(ROOT, p)) else {}
-for _name, _p in (('phase 3 educational accuracy', 'art/handoff/phase3_accuracy.json'), ('phase 4 sensory polish', 'art/handoff/phase4_sensory.json')):
+for _name, _p in (('phase 3 educational accuracy', 'art/handoff/phase3_accuracy.json'), ('phase 4 sensory polish', 'art/handoff/phase4_sensory.json'), ('phase 5 polish', 'art/handoff/phase5_polish.json')):
     for g, v in _ld(_p).get('games', {}).items():
         WORLD[g] = '; '.join(x for x in (WORLD.get(g), f"{_name} done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})") if x)
 # ClassicArt: approved plush pictures with a gameplay job in the original learning games (art/handoff/classic_art.json)
