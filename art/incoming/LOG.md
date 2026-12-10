@@ -3265,3 +3265,51 @@
 
 **obj_stitched_memory_key.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 98,419 bytes, sha256 `46975e5de303cf1acdfe62a0375d9cff1ada1bae152b0a67d1c48338529139cd`
 - ✅ `obj_stitched_memory_key` → Art/Objects/obj_stitched_memory_key.png 528×900 RGBA (subject fills 48% of its box)
+
+**obj_plush_rainbow_xylophone.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 143,039 bytes, sha256 `9ebd5bd914b7d887abd4063330002424ae6fb50d42cf02c30405ad426a26b319`
+- ✅ `obj_plush_rainbow_xylophone` → Art/Objects/obj_plush_rainbow_xylophone.png 900×853 RGBA (subject fills 62% of its box)
+
+**obj_pastel_musical_bell.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 138,261 bytes, sha256 `a9d6c4412d5e6af8b06e5b3cd7d1bd180de05d4d041657fecfce3943c3e98422`
+- ✅ `obj_pastel_musical_bell` → Art/Objects/obj_pastel_musical_bell.png 667×900 RGBA (subject fills 66% of its box)
+
+**obj_plush_stethoscope.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 115,297 bytes, sha256 `e347909f2c4b144e471c7ba639b4eee02b016f38625912a6ed45c239ac529043`
+- ✅ `obj_plush_stethoscope` → Art/Objects/obj_plush_stethoscope.png 781×900 RGBA (subject fills 37% of its box)
+
+**obj_pastel_medical_bandage.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 115,504 bytes, sha256 `2aa340569a64ad1c80553ce6ced4ce595173015bc882d5e3ea755842cf863910`
+- ✅ `obj_pastel_medical_bandage` → Art/Objects/obj_pastel_medical_bandage.png 900×747 RGBA (subject fills 52% of its box)
+
+**obj_pastel_potty_step_stool.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 158,747 bytes, sha256 `064ff67f19f8fcdcc8b256c1fe87cec3765318490af9a6daa5afe52e34dd8f70`
+- ✅ `obj_pastel_potty_step_stool` → Art/Objects/obj_pastel_potty_step_stool.png 900×751 RGBA (subject fills 74% of its box)
+
+**obj_plush_soap_dispenser.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 144,104 bytes, sha256 `79fff4ddd61636f4ae053d101306e5503f837ddd4ed5e3d6ced672ce2c15579f`
+- ✅ `obj_plush_soap_dispenser` → Art/Objects/obj_plush_soap_dispenser.png 599×900 RGBA (subject fills 71% of its box)
+
+**obj_plush_toothbrush.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 94,087 bytes, sha256 `0db1a83c541b20eed9bbfbc1e53451c3b81dc64441f6ea8e1d84c068ab131f6b`
+- ✅ `obj_plush_toothbrush` → Art/Objects/obj_plush_toothbrush.png 721×900 RGBA (subject fills 29% of its box)
+
+**obj_pastel_healthy_snack_plate.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 166,534 bytes, sha256 `6f2dc2425bd596071e2102751f184f15904ff8b4a65b6de1a6b94f432eec6ad1`
+- ✅ `obj_pastel_healthy_snack_plate` → Art/Objects/obj_pastel_healthy_snack_plate.png 900×827 RGBA (subject fills 73% of its box)
+
+**obj_plush_mini_trumpet.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 130,600 bytes, sha256 `db5d1e480e9fc3fc088b0b9f4796613322d1fa4cfef9d6bd0c53169d8244b1f3`
+- ✅ `obj_plush_mini_trumpet` → Art/Objects/obj_plush_mini_trumpet.png 900×547 RGBA (subject fills 62% of its box)
+
+**obj_stitched_bongo_drums.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 150,648 bytes, sha256 `5393f6a26fd20d45be1678347cf95d46fd68431ca6e3707ac930248899c6eb72`
+- ✅ `obj_stitched_bongo_drums` → Art/Objects/obj_stitched_bongo_drums.png 900×649 RGBA (subject fills 70% of its box)
+
+**obj_plush_robot_power_core.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 164,259 bytes, sha256 `3a2e21f2a9eb7954bf1562c355ea9fa338f3181cf8b62caed3eea8d3e7a4581d`
+- ✅ `obj_plush_robot_power_core` → Art/Objects/obj_plush_robot_power_core.png 817×900 RGBA (subject fills 62% of its box)
+
+**obj_pastel_robot_spanner.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 112,666 bytes, sha256 `7c9f1c06087fb3df2bf5d5bef6756636736a95f305ce09964bc07d7e60619e81`
+- ✅ `obj_pastel_robot_spanner` → Art/Objects/obj_pastel_robot_spanner.png 428×900 RGBA (subject fills 58% of its box)
+
+**obj_stitched_alphabet_balloon.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 128,746 bytes, sha256 `9f055da1ed4f9c8af10733699ae3e93c86cdcc4da58196ca12d99bcfe20c77b6`
+- ✅ `obj_stitched_alphabet_balloon` → Art/Objects/obj_stitched_alphabet_balloon.png 550×900 RGBA (subject fills 55% of its box)
+
+**obj_x_abc_pastel_party_bunting.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 97,041 bytes, sha256 `412a7dced7bffaaf620b4780ac54078427369e7faaf601cef7a1ff2b16cb5515`
+- ✅ `obj_x_abc_pastel_party_bunting` → Art/Objects/obj_x_abc_pastel_party_bunting.png 900×410 RGBA (subject fills 46% of its box)
+
+**obj_plush_magic_pencil.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 119,012 bytes, sha256 `c6b2ad55f29e33cb3fcebcd1c264d312bad620c1e8f7901f23f52ad36c09f0cf`
+- ✅ `obj_plush_magic_pencil` → Art/Objects/obj_plush_magic_pencil.png 643×900 RGBA (subject fills 45% of its box)
+
+**obj_stitched_gold_star.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 131,477 bytes, sha256 `f61d8ab5b4f8b1ac17fe26daef1365736504878c3cda7b86f2d6930094b2eedb`
+- ✅ `obj_stitched_gold_star` → Art/Objects/obj_stitched_gold_star.png 864×834 RGBA (subject fills 62% of its box)

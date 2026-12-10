@@ -452,6 +452,166 @@
    "for_game": "Memory Mansion",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_rainbow_xylophone": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Musical Rainbow)",
+   "sha256": "9ebd5bd914b7d887abd4063330002424ae6fb50d42cf02c30405ad426a26b319",
+   "bytes": 143039,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "b4dfe6b5d36e554e6e576007a7c5224ea3ffe096f016b3c444d31675c0146781",
+   "for_game": "Musical Rainbow",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_musical_bell": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Musical Rainbow)",
+   "sha256": "a9d6c4412d5e6af8b06e5b3cd7d1bd180de05d4d041657fecfce3943c3e98422",
+   "bytes": 138261,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "e1c2f1114abe8a4c99854da055d783918e840e18d92e985b9e06f5641f8fb7b8",
+   "for_game": "Musical Rainbow",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_stethoscope": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Little Animal Doctor)",
+   "sha256": "e347909f2c4b144e471c7ba639b4eee02b016f38625912a6ed45c239ac529043",
+   "bytes": 115297,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "0753f5cb07e9607f492138dd18945b42db32d6db621362e430a67c9c7a0e6ac3",
+   "for_game": "Little Animal Doctor",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_medical_bandage": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Little Animal Doctor)",
+   "sha256": "2aa340569a64ad1c80553ce6ced4ce595173015bc882d5e3ea755842cf863910",
+   "bytes": 115504,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "ca7c7871ea0b7673b063b810647072ba420a11f53afb67f4c6781f086ecadb8e",
+   "for_game": "Little Animal Doctor",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_potty_step_stool": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Potty Training Adventure)",
+   "sha256": "064ff67f19f8fcdcc8b256c1fe87cec3765318490af9a6daa5afe52e34dd8f70",
+   "bytes": 158747,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "526f6d24a87135d19cd19d1711684fb96827926e3b690f7b076460a8ff9dfe8b",
+   "for_game": "Potty Training Adventure",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_soap_dispenser": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Potty Training Adventure)",
+   "sha256": "79fff4ddd61636f4ae053d101306e5503f837ddd4ed5e3d6ced672ce2c15579f",
+   "bytes": 144104,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "9bfc3425fc77b0c8c44f865b583cf6eb8f94284e043bca98a93ab6ac406c5e07",
+   "for_game": "Potty Training Adventure",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_toothbrush": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Happy Healthy Habits)",
+   "sha256": "0db1a83c541b20eed9bbfbc1e53451c3b81dc64441f6ea8e1d84c068ab131f6b",
+   "bytes": 94087,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "2deec3f7a6857354f1132e5ea513a8724d723a610a88dbf44a14412462c01d6b",
+   "for_game": "Happy Healthy Habits",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_healthy_snack_plate": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Happy Healthy Habits)",
+   "sha256": "6f2dc2425bd596071e2102751f184f15904ff8b4a65b6de1a6b94f432eec6ad1",
+   "bytes": 166534,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "be98c9db2a59a145ff167c7389474f3df7ec3e797b1b50e60fa2cbfefc4802e6",
+   "for_game": "Happy Healthy Habits",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_mini_trumpet": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Orchestra)",
+   "sha256": "db5d1e480e9fc3fc088b0b9f4796613322d1fa4cfef9d6bd0c53169d8244b1f3",
+   "bytes": 130600,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "b430ceddad3ccc153097700a9999c8e963bbdda323917be00d2905e93714d7b5",
+   "for_game": "Animal Orchestra",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_bongo_drums": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Animal Orchestra)",
+   "sha256": "5393f6a26fd20d45be1678347cf95d46fd68431ca6e3707ac930248899c6eb72",
+   "bytes": 150648,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "ef1b4fb975684f0d6c51ab24229b940960dc5d3d9dcf66e7c1928b8346baa5bc",
+   "for_game": "Animal Orchestra",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_robot_power_core": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Build a Robot)",
+   "sha256": "3a2e21f2a9eb7954bf1562c355ea9fa338f3181cf8b62caed3eea8d3e7a4581d",
+   "bytes": 164259,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "3b8f6f3c6d324e3664a33f873c2931d69f30990693973a526d1c1cbd57d30c9e",
+   "for_game": "Build a Robot",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_robot_spanner": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Build a Robot)",
+   "sha256": "7c9f1c06087fb3df2bf5d5bef6756636736a95f305ce09964bc07d7e60619e81",
+   "bytes": 112666,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "8f3e0b4d3ff9b0d3b00b3b70f30c10e80caa712941d50f8857808869c95baf1f",
+   "for_game": "Build a Robot",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_alphabet_balloon": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for ABC Party)",
+   "sha256": "9f055da1ed4f9c8af10733699ae3e93c86cdcc4da58196ca12d99bcfe20c77b6",
+   "bytes": 128746,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "51df077cbcdfa83380f651f52d78a30fb04f25e4dab5505ec821e816e85e5c0a",
+   "for_game": "ABC Party",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "abc_pastel_party_bunting": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for ABC Party)",
+   "sha256": "412a7dced7bffaaf620b4780ac54078427369e7faaf601cef7a1ff2b16cb5515",
+   "bytes": 97041,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "75fd7172fe8897b7081690ce4d28d09331f47c2d7a2acbc6e69da0300f07b672",
+   "for_game": "ABC Party",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_magic_pencil": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Letter Tracing)",
+   "sha256": "c6b2ad55f29e33cb3fcebcd1c264d312bad620c1e8f7901f23f52ad36c09f0cf",
+   "bytes": 119012,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "07d46a8fe2137011ba46cfc1e2ce2989909936edbf3cdce3ed1b90152fc65a04",
+   "for_game": "Letter Tracing",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_gold_star": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Letter Tracing)",
+   "sha256": "f61d8ab5b4f8b1ac17fe26daef1365736504878c3cda7b86f2d6930094b2eedb",
+   "bytes": 131477,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "3fc81b58c221783d8b544765fef2f9ddb58e58b0e6d5a1198baa825cf8acd293",
+   "for_game": "Letter Tracing",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }
