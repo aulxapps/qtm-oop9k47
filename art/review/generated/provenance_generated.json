@@ -232,6 +232,96 @@
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "owner approved on delivery (standing approval, 10 Dec 2026); bundled",
    "note": "plain faceless swirl requested so it cannot read as Plop (Plop is never redrawn); owner said \"yes ask gpt\" 10 Dec 2026 12:56"
+  },
+  "obj_seedling_pot": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for From Seed to Flower)",
+   "sha256": "5fadcfbf3f59df02ea981088fa522b641faefa1872397d9893ace7d9ec104b25",
+   "bytes": 142981,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "5558a1fbada7abf843db1c001bf2cf60f789da6b95d70973933bff6e9789fb3a",
+   "for_game": "From Seed to Flower",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_flower_bud": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for From Seed to Flower)",
+   "sha256": "4077ccedc71886f5bc6177ab1f9e2c25b77bde0cb948b46cf798bfd6ce1ba485",
+   "bytes": 105844,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "6bacc061127b76ca08d26e575d73ec3fe6f0de3e01afb89026a2accd4cd6f27e",
+   "for_game": "From Seed to Flower",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "wildlifeDiscovery_eucalyptus_tree": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Australian Wildlife Discovery)",
+   "sha256": "df53fc8c502df75391aeabfef7b2cfc9189900eaf98ddc3621e613cc320ae664",
+   "bytes": 158889,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "2f814c206edc053d9546f3d1f7e4558500d9d139542b35293e4fdd55bdce5f13",
+   "for_game": "Australian Wildlife Discovery",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "wildlifeDiscovery_pastel_outback": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Australian Wildlife Discovery)",
+   "sha256": "36ba94d4421f49ec5eb7a5d653ceeb5a5f036562369ab2c6f93f204bb792657b",
+   "bytes": 151465,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "f58e030f74973c84a86ac90e9b73cd08e4f741be9a4d278f62e4ea4f63c42bab",
+   "for_game": "Australian Wildlife Discovery",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "oceanLab_pastel_coral_reef": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Ocean Discovery Laboratory)",
+   "sha256": "b435d0172fa2134aa4bb0d08ade9e9e8182e1681b0c44c1a118fc7d9b2344365",
+   "bytes": 168105,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "531de1fe991ebabc1dc6cb24c6c25f5b87ce00aa570772755e7824cd3e6e64a9",
+   "for_game": "Ocean Discovery Laboratory",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_seashell": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Ocean Discovery Laboratory)",
+   "sha256": "9af00bcbe8f2e7cc0f66158fe750efd84f3afb3cd8d5314c343761ab7c1bb28d",
+   "bytes": 170451,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "4eb95238b4f068a4c3600f96eec1b1a7d33e017cbaf2b854a8d803acfe66cbed",
+   "for_game": "Ocean Discovery Laboratory",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_comfort_heart": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Feelings Village)",
+   "sha256": "4cd0cbe9a121bf246cbbc847b6210065f46ebfce7907c790ff0ccfd2bae65954",
+   "bytes": 173175,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "22b2d4a475ec462e67884fb7fab193948e09ecdd7fcf4f18d52421b2bee40eae",
+   "for_game": "Feelings Village",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "feelingsVillage_cosy_cushion": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Feelings Village)",
+   "sha256": "76995f478987490c8c7b5be058bfef7f67767366e7b4667976278138dc590f01",
+   "bytes": 152077,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "c8da9d75220d40c205f7947af55f835b4b3b2149b853a0bf9a6a239f0e26d71f",
+   "for_game": "Feelings Village",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_recycling_bin": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Little Recycling Centre)",
+   "sha256": "f04c1f631058c61c6c469c40969204974c22169f9718f45a30c357d0637fe86c",
+   "bytes": 141279,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "78b93420d4fe0528c72c836cb2835ef6618ddb5db9ddae7e9a07d9b263dc26d3",
+   "for_game": "Little Recycling Centre",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }

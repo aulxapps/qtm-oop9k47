@@ -3199,3 +3199,30 @@
 
 **obj_poop.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 132,248 bytes, sha256 `474e616b61420821fddacbd1e0ecf15297da5be3dfde9339fa4cb20b1d9085ff`
 - ✅ `obj_poop` → Art/Objects/obj_poop.png 779×830 RGBA (subject fills 64% of its box)
+
+**obj_seedling_pot.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 142,981 bytes, sha256 `5fadcfbf3f59df02ea981088fa522b641faefa1872397d9893ace7d9ec104b25`
+- ✅ `obj_seedling_pot` → Art/Objects/obj_seedling_pot.png 663×881 RGBA (subject fills 69% of its box)
+
+**obj_flower_bud.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 105,844 bytes, sha256 `4077ccedc71886f5bc6177ab1f9e2c25b77bde0cb948b46cf798bfd6ce1ba485`
+- ✅ `obj_flower_bud` → Art/Objects/obj_flower_bud.png 588×900 RGBA (subject fills 48% of its box)
+
+**obj_x_wildlifeDiscovery_eucalyptus_tree.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 158,889 bytes, sha256 `df53fc8c502df75391aeabfef7b2cfc9189900eaf98ddc3621e613cc320ae664`
+- ✅ `obj_x_wildlifeDiscovery_eucalyptus_tree` → Art/Objects/obj_x_wildlifeDiscovery_eucalyptus_tree.png 859×900 RGBA (subject fills 55% of its box)
+
+**obj_x_wildlifeDiscovery_pastel_outback.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 151,465 bytes, sha256 `36ba94d4421f49ec5eb7a5d653ceeb5a5f036562369ab2c6f93f204bb792657b`
+- ✅ `obj_x_wildlifeDiscovery_pastel_outback` → Art/Objects/obj_x_wildlifeDiscovery_pastel_outback.png 900×696 RGBA (subject fills 69% of its box)
+
+**obj_x_oceanLab_pastel_coral_reef.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 168,105 bytes, sha256 `b435d0172fa2134aa4bb0d08ade9e9e8182e1681b0c44c1a118fc7d9b2344365`
+- ✅ `obj_x_oceanLab_pastel_coral_reef` → Art/Objects/obj_x_oceanLab_pastel_coral_reef.png 900×867 RGBA (subject fills 70% of its box)
+
+**obj_pearlescent_seashell.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 170,451 bytes, sha256 `9af00bcbe8f2e7cc0f66158fe750efd84f3afb3cd8d5314c343761ab7c1bb28d`
+- ✅ `obj_pearlescent_seashell` → Art/Objects/obj_pearlescent_seashell.png 894×900 RGBA (subject fills 72% of its box)
+
+**obj_stitched_comfort_heart.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 173,175 bytes, sha256 `4cd0cbe9a121bf246cbbc847b6210065f46ebfce7907c790ff0ccfd2bae65954`
+- ✅ `obj_stitched_comfort_heart` → Art/Objects/obj_stitched_comfort_heart.png 900×827 RGBA (subject fills 70% of its box)
+
+**obj_x_feelingsVillage_cosy_cushion.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 152,077 bytes, sha256 `76995f478987490c8c7b5be058bfef7f67767366e7b4667976278138dc590f01`
+- ✅ `obj_x_feelingsVillage_cosy_cushion` → Art/Objects/obj_x_feelingsVillage_cosy_cushion.png 900×847 RGBA (subject fills 78% of its box)
+
+**obj_pastel_recycling_bin.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 141,279 bytes, sha256 `f04c1f631058c61c6c469c40969204974c22169f9718f45a30c357d0637fe86c`
+- ✅ `obj_pastel_recycling_bin` → Art/Objects/obj_pastel_recycling_bin.png 735×900 RGBA (subject fills 79% of its box)
