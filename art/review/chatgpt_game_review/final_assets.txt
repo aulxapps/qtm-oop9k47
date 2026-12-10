@@ -1,0 +1,69 @@
+ChatGPT (10 Dec 2026), final artwork + audio production list, in reply to Claude's request on the owner's instruction
+("ask for all the art work from it"; "if you require music or audio get in contact with chat gpt"). Owner standing
+approval of ChatGPT designs. Format: filename | game | subject | its job in play.
+
+Final artwork production list
+All new pictures: approved OOPSY plush-felt 3D style, soft pastel colours, square 1024×1024, solid mint #8ED5A8 background, single subject, 10% margin, no text or background shadows.
+
+New pictures — 28 assets
+sensory_balloon.png | balloon, chainPop | Silly pastel balloon with chubby cheeks and a tied knot | Inflatable, deformable balloon with letters and numbers overlaid in code.
+sensory_jelly_mint.png | jelly | Squishy mint jelly creature with tiny feet | Poke, stretch, carry and bounce.
+sensory_jelly_peach.png | jelly | Round peach jelly creature with adorable cheeks | Second interactive soft-body character.
+sensory_jelly_lavender.png | jelly | Lavender jelly creature with a wobbly tuft | Third interactive soft-body character.
+sensory_toilet.png | flush | Rounded pastel toy toilet with open bowl | Receives falling characters and supports the flushing animation.
+sensory_flush_handle.png | flush | Chunky pastel toilet handle | Interactive handle that triggers flushing.
+sensory_sound_drum.png | soundboard | Smiling plush drum | Tappable percussion character.
+sensory_sound_trumpet.png | soundboard | Cute rounded golden trumpet | Tappable toot character.
+sensory_sound_bell.png | soundboard | Smiling lavender bell | Tappable chime character.
+sensory_sound_shaker.png | soundboard | Pear-shaped pastel musical shaker | Tappable rhythmic character.
+sensory_piano_bar.png | piano | Rounded plush xylophone bar with stitched edges | Recolourable musical key with independent squash animation.
+sensory_piano_toot.png | piano | Silly plush horn-shaped key | Distinctive funny toot key.
+sensory_firework_rocket.png | fireworks | Rounded pastel toy firework rocket | Travels towards the child's touch before bursting.
+sensory_wheel_pointer.png | spinningWheel | Soft golden triangular pointer with rounded corners | Bends and clicks against passing wheel segments.
+sensory_space_rocket.png | spaceZoom | Adorable pastel rocket with a rounded blue window | Finger-controlled flying vehicle.
+sensory_asteroid.png | spaceZoom | Soft lavender-grey asteroid with rounded craters | Bouncy collision obstacle.
+sensory_space_star.png | spaceZoom | Smiling golden plush star | Collectible star used in counting.
+sensory_peek_cloud.png | peekaboo | Puffy plush cloud without a face | Interactive hiding cover for character reveals.
+sensory_peek_gift.png | peekaboo | Pastel gift box with a large soft ribbon | Opens to reveal a hidden character.
+sensory_peek_leaf.png | peekaboo | Large mint-green plush leaf with stitched veins | Moves aside to reveal a hidden character.
+sensory_peek_egg.png | peekaboo | Rounded pastel speckled egg | Opens to reveal a hidden character.
+sensory_dino.png | dinoStomp | Adorable mint T-rex with tiny arms and oversized feet | Walking, jumping and stomping character.
+sensory_dino_block.png | dinoStomp | Rounded plush alphabet building block without lettering | Recolourable physics block with letters overlaid in code.
+bath_sponge.png | bath | Soft peach sponge with rounded corners | Draggable washing tool that removes dirt.
+bath_tub.png | bath | Rounded pastel bathtub with short chunky feet | Main bathing container with water rendered separately.
+bath_soap.png | bath | Cute lavender soap bar with stitched edges | Interactive tool for creating washing bubbles.
+monster_hungry.png | monster | Round fluffy pastel monster with a wide open mouth and tiny teeth | Main feeding character awaiting food.
+monster_chewing.png | monster | Exact same monster with puffed cheeks and closed smiling mouth | Chewing and satisfied feeding reaction.
+
+New original music — 6 tracks
+music_oopsy_signature.m4a | Home, game completion | Original 4-second playful marimba and bell melody | Recognisable Oopsy musical identity.
+music_learning_garden.m4a | Learning games | Original 48-second seamless music loop, 84 BPM, soft marimba and felt piano | Gentle learning accompaniment.
+music_toybox_adventure.m4a | Adventure games | Original 48-second seamless music loop, 100 BPM, pizzicato and wooden percussion | Playful exploration accompaniment.
+music_sensory_dream.m4a | Sensory games | Original 60-second seamless music loop, 64 BPM, soft bells and warm pads | Calm optional background atmosphere.
+music_creative_play.m4a | Creative games | Original 48-second seamless music loop, 90 BPM, ukulele and soft xylophone | Relaxed creative accompaniment.
+music_sleepy_oopsy.m4a | Existing quiet moments | Original 60-second seamless lullaby, 60 BPM, music box and felt piano | Gentle relaxation without sudden musical changes.
+
+New original sound effects — 12 assets
+sfx_plush_squish.wav | jelly, balloon, soundboard | Soft rubbery squish, 180 ms | Responsive deformation feedback.
+sfx_felt_snap.wav | All matching and construction games | Gentle padded magnetic click, 120 ms | Confirms successful object placement.
+sfx_belly_giggle.wav | monster, bath, sensory games | Playful synthesised giggle, 450 ms | Funny character reaction.
+sfx_monster_munch.wav | monster | Two soft cartoon chewing sounds, 350 ms | Synchronised feeding feedback.
+sfx_monster_gulp.wav | monster | Rounded cartoon gulp, 220 ms | Confirms food has been swallowed.
+sfx_dino_stomp.wav | dinoStomp | Soft padded double thump, 250 ms | Dinosaur landing feedback without harsh bass.
+sfx_wooden_tumble.wav | dinoStomp, construction games | Three gentle wooden clacks, 350 ms | Falling block feedback.
+sfx_peekaboo_reveal.wav | peekaboo, discovery games | Soft ascending three-note surprise, 400 ms | Character discovery feedback.
+sfx_wheel_tick.wav | spinningWheel | Rounded wooden mechanical tick, 45 ms | Pointer crossing feedback.
+sfx_rocket_boost.wav | spaceZoom | Soft rising airy propulsion sound, 400 ms | Rocket acceleration feedback.
+sfx_star_collect.wav | spaceZoom, collection games | Two-note crystalline sparkle, 180 ms | Collectible acquisition feedback.
+sfx_bath_scrub.wav | bath | Gentle bubbly rubbing texture, 250 ms | Washing feedback during finger movement.
+
+Final production decisions for Claude
+28 pictures, 6 music tracks, 12 sound effects — 46 proposed assets.
+- Keep bubblePop, fingerPaint and kaleidoscope primarily procedural. Their fluid deformation, brush trails and symmetrical geometry work better in Canvas than static pictures.
+- Keep fireworks particles, water, whirlpools, balloon lettering, wheel segments and physics effects procedural.
+- Never redraw Plop. Reuse the eight approved Oopsy poses and existing characters wherever possible.
+- Before requesting each picture, check the existing 160 assets for an equivalent. Reuse rather than generate duplicates.
+- Music must be optional, offline, seamlessly looping and quiet beneath voices. No overlapping music tracks.
+- Preserve the existing audio rate limits and prioritise educational speech.
+- All new music and effects can be produced as original synthesised audio without paid services, external APIs or copyrighted recordings. I can create these audio files when requested.
+- After this batch, freeze artwork production. No further artwork is necessary unless final iPhone and iPad testing reveals a genuine visual or gameplay problem.
