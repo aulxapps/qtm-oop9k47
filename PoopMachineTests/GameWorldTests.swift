@@ -113,3 +113,23 @@ extension GameWorldTests {
         XCTAssertEqual(NextGame.stripRows(5), 5, "the whole trip's story stays in view")
     }
 }
+
+extension GameWorldTests {
+    func testOppositesActOutOppositeWays() {
+        for r in OppositesGame.rounds {
+            let (a, b) = OppositesGame.acts(r.prompt, r.choices[r.answer])
+            XCTAssertNotEqual(a, b, "\(r.prompt) and \(r.choices[r.answer]) should not act the same")
+            XCTAssertNotNil(OppositesGame.act[r.prompt], r.prompt); XCTAssertNotNil(OppositesGame.act[r.choices[r.answer]], r.choices[r.answer])
+        }
+        XCTAssertEqual(OppositesGame.acts("up", "down").0, .rise); XCTAssertEqual(OppositesGame.acts("up", "down").1, .sink)
+    }
+
+    func testBigThingsGrowAndSmallThingsShrink() {
+        for r in BigSmallGame.rounds {
+            let big = r.ask == .big || r.ask == .biggest
+            XCTAssertEqual(BigSmallGame.demo(r.ask) > 1, big, "\(r.ask): the demonstration shows the size asked for")
+            XCTAssertEqual(BigSmallGame.ladderScale(r.ask) == 1, big)
+        }
+        XCTAssertGreaterThan(BigSmallGame.ladderScale(.big) / BigSmallGame.ladderScale(.small), 1.5, "big and small stay plainly different on the ladder")
+    }
+}

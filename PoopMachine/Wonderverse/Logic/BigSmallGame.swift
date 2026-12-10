@@ -41,3 +41,11 @@ struct BigSmallGame: Equatable {
         return true
     }
 }
+
+extension BigSmallGame {
+    /// The phase 1 size demonstration: the chosen thing grows when it is the big one and shrinks when it is the small one,
+    /// so the size word is shown, not just named. Returns the peak scale of the demonstration.
+    static func demo(_ ask: Ask) -> CGFloat { ask == .big || ask == .biggest ? 1.45 : 0.55 }
+    /// The size a found thing keeps on the trip's ladder (big ones big, small ones small).
+    static func ladderScale(_ ask: Ask) -> CGFloat { ask == .big || ask == .biggest ? 1.0 : 0.5 }
+}
