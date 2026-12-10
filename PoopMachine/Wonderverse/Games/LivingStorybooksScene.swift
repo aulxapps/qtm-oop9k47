@@ -83,6 +83,7 @@ final class LivingStorybooksScene: PlaygroundScene {
         }
         refreshControls()
         read()
+        if page.goal == .theEnd { theEndWow() }
     }
 
     private func read() { Phonics.shared.say(state.current.text); lastRead = t }
@@ -110,6 +111,30 @@ final class LivingStorybooksScene: PlaygroundScene {
     private func goalMet(at p: CGPoint) {
         Sfx.chime(84); Burst.emit(.sparkles, at: p, in: self, count: 14)
         refreshControls()
+        heroCheers()
+    }
+
+    /// Phase 2 (ChatGPT flagship review): the story's hero reacts when the page's action is done (a hop, then a wiggle).
+    /// Reduce Motion: the playground's own calm reaction.
+    private func heroCheers() {
+        guard let hero = cast.first(where: { $0.word == StoryBook.hero && $0.parent != nil }) else { return }
+        for (k, m) in StoryBook.heroReaction.enumerated() {
+            if k == 0 || CalmMotion.enabled { playground.react(hero, m) } else { hero.run(.wait(forDuration: 0.3)) { [weak self] in self?.playground.react(hero, m) } }
+        }
+    }
+
+    /// The End: the friends are together; hearts drift round them and the hero bounces twice. The page stays until the
+    /// child chooses to start again or leave.
+    private func theEndWow() {
+        let index = state.page
+        run(.wait(forDuration: 0.6)) { [weak self] in
+            guard let self, self.state.page == index, self.state.current.goal == .theEnd else { return }
+            let band = CGRect(x: self.L.stage.minX + self.L.stage.width * 0.275, y: self.L.stage.minY, width: self.L.stage.width * 0.45, height: self.L.stage.height)
+            WorldFX.play(.hearts, in: self, band: band, seconds: 2.4)
+            guard !CalmMotion.enabled, let hero = self.cast.first(where: { $0.word == StoryBook.hero && $0.parent != nil }) else { return }
+            let hop = SKAction.sequence([.moveBy(x: 0, y: self.L.actorSize * 0.25, duration: 0.2), .moveBy(x: 0, y: -self.L.actorSize * 0.25, duration: 0.2)])
+            hero.run(.repeat(hop, count: StoryBook.endBounces))
+        }
     }
 
     private func turn(forward: Bool) {
@@ -148,7 +173,12 @@ final class LivingStorybooksScene: PlaygroundScene {
         let couldAdvance = state.canAdvance
         if state.wait(dt) {                                            // a gentle hint, once
             Phonics.shared.say(state.current.hint); lastRead = t
-            if let o = hintObject { playground.react(o, .hop) }
+            if let o = hintObject {
+                playground.react(o, .hop)
+                if !CalmMotion.enabled {                               // phase 2: the needed object pulses twice
+                    o.run(.repeat(.sequence([.scale(to: 1.15, duration: 0.25), .scale(to: 1, duration: 0.25)]), count: StoryBook.hintPulses))
+                }
+            }
         }
         if state.canAdvance != couldAdvance { refreshControls() }      // patience ran out: the arrow arrives anyway
     }

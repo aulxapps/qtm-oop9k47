@@ -60,3 +60,15 @@ extension FlagshipPolishTests {
         XCTAssertEqual(TrainPolish.arrivalHold, 2, accuracy: 0.01)
     }
 }
+
+extension FlagshipPolishTests {
+    func testTheStoryHeroIsOnEveryPageAndTheEndIsCelebrated() {
+        for story in StoryBook.stories {
+            for page in story.pages { XCTAssertTrue(page.cast.contains { $0.word == StoryBook.hero }, "\(story.id): the hero is on every page to react") }
+            XCTAssertEqual(story.pages.last?.goal, .theEnd)
+        }
+        XCTAssertEqual(StoryBook.hintPulses, 2)
+        XCTAssertEqual(StoryBook.endBounces, 2)
+        XCTAssertEqual(StoryBook.heroReaction.first, .hop)
+    }
+}

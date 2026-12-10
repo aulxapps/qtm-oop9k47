@@ -151,3 +151,14 @@ struct StoryLayout {
         return L
     }
 }
+
+extension StoryBook {
+    /// Phase 2 (ChatGPT flagship review): the hero who reacts when a page's action is done, and the end-page wow.
+    static let hero = "ant"
+    /// The hero's happy reaction after a page action (hop, then a wiggle), and the hint's pulses on the needed object.
+    static let heroReaction: [AlphabetLoop.Motion] = [.hop, .wiggle]
+    static let hintPulses = 2
+    /// The End: hearts round the friends, the hero bouncing twice.
+    static let endHearts = 5
+    static let endBounces = 2
+}
