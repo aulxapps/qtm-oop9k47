@@ -294,7 +294,7 @@
    "source": "PoopMachine/Wonderverse/Games/DiscoverUniverseScene.swift",
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Let's fly up to the stars!\"",
    "game_own_speech": true,
-   "effect_trigger": "routeSound .rocket (kit plays it at the main action) + 1 own sound call sites",
+   "effect_trigger": "routeSound .rocket (kit plays it at the main action)",
    "reactions": [
     "Ready for a space adventure?",
     "Look what floats in space!",
@@ -354,7 +354,7 @@
    "source": "PoopMachine/Wonderverse/Games/OceanLabScene.swift",
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Let's explore under the sea!\"",
    "game_own_speech": true,
-   "effect_trigger": "routeSound .bubbles (kit plays it at the main action) + 1 own sound call sites",
+   "effect_trigger": "routeSound .bubbles (kit plays it at the main action)",
    "reactions": [
     "Who's swimming over there?",
     "Hello, little ocean friend!",
@@ -614,7 +614,7 @@
    "source": "PoopMachine/Wonderverse/Games/OppositesAdventureScene.swift",
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Up or down? Let's find opposites!\"",
    "game_own_speech": true,
-   "effect_trigger": "routeSound .boing (kit plays it at the main action) + 4 own sound call sites",
+   "effect_trigger": "routeSound .boing (kit plays it at the main action)",
    "reactions": [
     "These two are opposites!",
     "Up high, then down low!",

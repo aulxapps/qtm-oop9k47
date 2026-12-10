@@ -55,7 +55,7 @@ if dups: fail(f'shared invitations {sorted(dups)}')
 
 SPEECH = r'Phonics\.shared\.\w+\(|FunnyVoice\.shared\.(?:say|teach)\(|Sfx\.say\(|\bshout\(|LearningNarrator\.shared\.\w+\(|\bteachThenAsk\(|\bsay\('
 KITLINES = r'override var (?:welcomeLine|promptLine|doneLine|tripLine)\b|override func line\(for'
-EFFECT = r'Sfx\.(?!say\b)\w+\(|\bplay\(\.\w+|SoundEngine\.shared\.play|\bSfx\.chime\('
+EFFECT = r'Sfx\.(?!say\b)\w+\(|(?<!WorldFX\.)\bplay\(\.\w+|SoundEngine\.shared\.play|\bSfx\.chime\('
 KIT_PLAYS = {'ChoiceGameScene', 'QuizGameScene', 'StepsGameScene'}
 helpers = read('PoopMachine/Wonderverse/Kit/PlayHelpers.swift')
 if 'routeSound.play()                                       // the game\'s own sound with the shared chime' not in helpers or 'if item == nil { routeSound.play() }' not in helpers:
