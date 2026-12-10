@@ -3529,3 +3529,42 @@
 
 **obj_plush_bubble_flower.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 168,790 bytes, sha256 `c83cf1bb9f8c53c89267f05ce92343633dbfe01af898d7eea3ebfc39058dc712`
 - ✅ `obj_plush_bubble_flower` → Art/Objects/obj_plush_bubble_flower.png 900×872 RGBA (subject fills 68% of its box)
+
+**obj_plush_bubble_wand.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 75,318 bytes, sha256 `1390ac013d6df0fb194d075611d25837f806fe84d2a9a71d6af827dd10d77938`
+- ✅ `obj_plush_bubble_wand` → Art/Objects/obj_plush_bubble_wand.png 375×900 RGBA (subject fills 37% of its box)
+
+**obj_x_flush_plush_pastel_toilet_handle.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 109,411 bytes, sha256 `1c1493744b3947518359fcd0c7cb4c055a3ba2bfd4e6f0cc3b8a4988481d7566`
+- ✅ `obj_x_flush_plush_pastel_toilet_handle` → Art/Objects/obj_x_flush_plush_pastel_toilet_handle.png 900×523 RGBA (subject fills 61% of its box)
+
+**obj_x_flush_pearlescent_water_swirl.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 139,375 bytes, sha256 `0b1bf959ce2d75a1aa58420b18ab47d23479a417ab1590d3586cd4a795fe3579`
+- ✅ `obj_x_flush_pearlescent_water_swirl` → Art/Objects/obj_x_flush_pearlescent_water_swirl.png 786×792 RGBA (subject fills 66% of its box)
+
+**obj_plush_bath_rubber_duck.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 139,891 bytes, sha256 `b4883418299d5d6af6f3a16522af7efb45c1651934f9d9284b332057a42ee05d`
+- ✅ `obj_plush_bath_rubber_duck` → Art/Objects/obj_plush_bath_rubber_duck.png 761×886 RGBA (subject fills 65% of its box)
+
+**obj_stitched_bath_sponge.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 135,125 bytes, sha256 `4a0228e2f74bd0da052f2c5736ac051e691e252f65adffa462f640749f3f589c`
+- ✅ `obj_stitched_bath_sponge` → Art/Objects/obj_stitched_bath_sponge.png 720×900 RGBA (subject fills 60% of its box)
+
+**obj_plush_dinosaur_footprint.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 161,037 bytes, sha256 `48984312433051a68a036844a0f0dad203ef603d5c286e7d34fe31b2382a4a83`
+- ✅ `obj_plush_dinosaur_footprint` → Art/Objects/obj_plush_dinosaur_footprint.png 860×900 RGBA (subject fills 60% of its box)
+
+**obj_x_dinoStomp_pastel_fern_cluster.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 180,014 bytes, sha256 `fb060f04b2f5f9a7a71dd93eafed9ea047b1b418f69043d903d4ef6f51770577`
+- ✅ `obj_x_dinoStomp_pastel_fern_cluster` → Art/Objects/obj_x_dinoStomp_pastel_fern_cluster.png 853×900 RGBA (subject fills 56% of its box)
+
+**obj_plush_piano_musical_note.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 142,651 bytes, sha256 `b6b6fee92f52bd749b0f491c2d3bb9a6ee0a8fcd34dedd24183e70c8268a8f8c`
+- ✅ `obj_plush_piano_musical_note` → Art/Objects/obj_plush_piano_musical_note.png 787×822 RGBA (subject fills 58% of its box)
+
+**obj_x_piano_stitched_keyboard_frame.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 191,813 bytes, sha256 `a722e956d6e238bddaf17c31220251fe22f0087a819ede2d0687b15ec50fbfc3`
+- ✅ `obj_x_piano_stitched_keyboard_frame` → Art/Objects/obj_x_piano_stitched_keyboard_frame.png 900×740 RGBA (subject fills 78% of its box)
+
+**obj_plush_silly_sound_horn.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 146,848 bytes, sha256 `7296f97b030bcc4e9cfe20a852a1d5fbe9569b0f7e3315ad7fcbb91f53edec03`
+- ✅ `obj_plush_silly_sound_horn` → Art/Objects/obj_plush_silly_sound_horn.png 900×746 RGBA (subject fills 57% of its box)
+
+**obj_stitched_squeaky_toy.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 134,967 bytes, sha256 `cc01b4128a6809269302baa38f27997b3b7001882e30c09cc05ca60e5910c5d1`
+- ✅ `obj_stitched_squeaky_toy` → Art/Objects/obj_stitched_squeaky_toy.png 900×719 RGBA (subject fills 60% of its box)
+
+**obj_plush_rainbow_crayon.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 115,782 bytes, sha256 `323213ac10ef71034862beda1d9b1043647bbee38288c0aa2d7f9e3ffaa104b5`
+- ✅ `obj_plush_rainbow_crayon` → Art/Objects/obj_plush_rainbow_crayon.png 332×900 RGBA (subject fills 81% of its box)
+
+**obj_stitched_flower_paint_stamp.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 150,638 bytes, sha256 `d658d0d3794abd890f55e113fba8d9ab4d60a5bd398bcfb013acdb0cc67ff964`
+- ✅ `obj_stitched_flower_paint_stamp` → Art/Objects/obj_stitched_flower_paint_stamp.png 553×900 RGBA (subject fills 66% of its box)
