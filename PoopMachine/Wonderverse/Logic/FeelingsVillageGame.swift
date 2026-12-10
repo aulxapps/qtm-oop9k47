@@ -45,3 +45,11 @@ enum FeelingsVillageGame {
         .init("lost", ["sad", "sleepy", "happy"], 0),
     ]
 }
+
+extension FeelingsVillageGame {
+    /// What happens in the phase 1 world once the child names the feeling: a comfort for the hard feelings (a hug and
+    /// hearts for sad), joy for the happy ones (stars), a soft sleepy glow and drifting Zzz for sleepy.
+    static let response: [String: String] = ["happy": "stars", "surprised": "stars", "sad": "hearts", "sleepy": "sun"]
+    /// Feelings that get a comforting hug.
+    static let comforted: Set<String> = ["sad"]
+}
