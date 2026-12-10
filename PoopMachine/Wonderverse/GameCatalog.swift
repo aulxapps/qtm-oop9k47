@@ -65,7 +65,7 @@ enum GameCatalog {
     /// AND every premium asset in art/manifest.json is bundled — never with temporary art.
     static func isChildVisible(_ e: CatalogEntry) -> Bool {
         if case .prototype = e.kind { return false }
-        guard ReleaseScope.contains(e.id) else { return false }       // the first release ships exactly 25 games
+        guard ReleaseScope.contains(e.id) else { return false }       // the release ships all 89 games (owner, 11 Dec 2026)
         if case .premium = e.kind {
             #if OOPSY_INTERNAL
             // Internal TestFlight builds only (Codemagic `oopsy-internal-testflight` sets OOPSY_INTERNAL): every
@@ -76,7 +76,7 @@ enum GameCatalog {
             #endif
         }
         // An original game stays until its approved replacement is visible (free games are never replaced).
-        if let rep = replacedBy[e.id], let r = entry(id: rep), isChildVisible(r) { return false }
+        if ReleaseScope.replacementsHideOriginals, let rep = replacedBy[e.id], let r = entry(id: rep), isChildVisible(r) { return false }
         return true
     }
 

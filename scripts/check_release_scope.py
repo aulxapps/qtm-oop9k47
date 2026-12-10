@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""First release = exactly 25 games (owner, 6 Dec 2026 17:10). Portable static check (no Xcode):
-the allowlist matches the owner's list and real route ids/worlds; nothing else can be discovered, suggested, navigated
+"""Release = all 89 games (owner, 11 Dec 2026: "ship all 89 games in the final internal build"; replaces the 25-game
+first release of 6 Dec 2026). Portable static check (no Xcode): the allowlist is exactly the catalogue (42 LEARN + 47 FUN,
+catalogue order, no duplicate ids), every entry has a routed scene or original engine, originals are not hidden behind
+their successors; nothing else can be discovered, suggested, navigated
 to or opened by a direct route in a Release build; developer switches compile only into DEBUG; all 89 games stay in source."""
 import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = lambda p: os.path.join(ROOT, p)
@@ -8,13 +10,23 @@ read = lambda p: open(R(p), encoding='utf-8').read()
 FAILS = []
 def check(ok, msg):
     if not ok: FAILS.append(msg)
-OWNER_LEARN = ['alphabetVillage', 'phonicsExpress', 'counting', 'colorsShapes', 'colorSort', 'shapeCatcher', 'animalSafari', 'bodyParts',
-               'feelings', 'patternRailway', 'littleSupermarket', 'weatherScientist', 'oceanLab', 'aroundTheWorld', 'roadSafetyTown']
-OWNER_FUN = ['ultimatePoopMachine', 'carWash', 'dinoNursery', 'iceCreamFactory', 'surpriseEggKingdom', 'animalSpa', 'kineticSand',
-             'paintStudio', 'musicalWaterPark', 'littleBakery']
 RS, GC, NAV = read('PoopMachine/Wonderverse/ReleaseScope.swift'), read('PoopMachine/Wonderverse/GameCatalog.swift'), read('PoopMachine/Wonderverse/AppNav.swift')
+_cat = re.findall(r'\.init\(id: "(\w+)", [^\n]*?world: \.(\w+), kind: \.(\w+)(?:\(\.(\w+)\))?', GC)
+OWNER_LEARN = [i for i, w, k, c in _cat if w == 'learn']
+OWNER_FUN = [i for i, w, k, c in _cat if w == 'fun']
+check(len(OWNER_LEARN) == 42 and len(OWNER_FUN) == 47, f'catalogue is {len(OWNER_LEARN)} LEARN + {len(OWNER_FUN)} FUN, not 42 + 47')
 arr = lambda name: re.findall(r'"(\w+)"', re.search(r'static let ' + name + r': \[String\] = \[(.*?)\]', RS, re.S).group(1))
-check(arr('learn') == OWNER_LEARN and arr('fun') == OWNER_FUN, 'ReleaseScope differs from the owner list')
+check(arr('learn') == OWNER_LEARN and arr('fun') == OWNER_FUN, 'ReleaseScope is not exactly the catalogue (all 89, catalogue order)')
+_ids = arr('learn') + arr('fun')
+check(len(_ids) == 89 and len(set(_ids)) == 89, f'release has {len(_ids)} entries, {len(set(_ids))} unique (must be 89 and 89)')
+check('static let replacementsHideOriginals = false' in RS and 'if ReleaseScope.replacementsHideOriginals, let rep = replacedBy[e.id]' in GC, 'originals could be hidden behind their successors')
+_GPV = read('PoopMachine/Wonderverse/Library/GamePlayerView.swift'); _ENG = read('PoopMachine/Engine/ProceduralGameEngine.swift')
+_scenes = dict(re.findall(r'case \.(\w+): s = (\w+)\(size: sz\)', _GPV)); _engine = dict(re.findall(r'case \.(\w+): return (\w+)\(config: c\)', _ENG))
+for i, w, k, c in _cat:
+    if k == 'premium': check(_scenes.get(i), f'{i}: no scene routed in GamePlayerView')
+    elif k == 'classic': check(_engine.get(c), f'{i}: no original engine game for .{c}')
+    else: check(False, f'{i}: kind {k} cannot ship')
+RELEASE_COUNT = len(_ids)
 entries = {m.group(1): m.group(2) for m in re.finditer(r'\.init\(id: "(\w+)", [^\n]*?world: \.(\w+)', GC)}
 check(len(entries) == 89, f'all 89 games must stay in source ({len(entries)})')
 for g in OWNER_LEARN: check(entries.get(g) == 'learn', f'{g}: not a LEARN route ({entries.get(g)})')
@@ -68,5 +80,5 @@ check('accessibilityTraits = .allowsDirectInteraction' in _dt and 'isAccessibili
       'classic release games: the touch canvas must allow VoiceOver direct interaction')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
-    print(f'Release scope (25 games: 15 LEARN + 10 FUN; 89 in source): {len(FAILS)} fails')
+    print(f'Release scope ({RELEASE_COUNT} games: {len(OWNER_LEARN)} LEARN + {len(OWNER_FUN)} FUN, unique ids, every scene routed): {len(FAILS)} fails')
     sys.exit(1 if FAILS else 0)

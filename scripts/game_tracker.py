@@ -35,6 +35,7 @@ for _name, _p in (('phase 3 educational accuracy', 'art/handoff/phase3_accuracy.
 # ClassicArt: approved plush pictures with a gameplay job in the original learning games (art/handoff/classic_art.json)
 CLASSIC_ART = {g['game']: g for g in _ld('art/handoff/classic_art.json').get('games', [])}
 CLASSIC_ART_COMMIT = _ld('art/handoff/classic_art.json').get('commit', '')
+P5 = set(_ld('art/handoff/phase5_polish.json').get('games', {})); P4 = set(_ld('art/handoff/phase4_sensory.json').get('games', {}))
 ROUTE_AUDIO = {r['route_id']: r for r in json.load(open(os.path.join(ROOT, 'art/handoff/route_audio_manifest.json')))['items']}
 R = lambda p: os.path.join(ROOT, p)
 read = lambda p: open(R(p), encoding='utf-8').read()
@@ -154,23 +155,30 @@ for g in games:
     if missing: blockers.append(f'{len(missing)} manifest files missing')
     if unapproved: blockers.append(f'{len(unapproved)} files not approved')
     if em: blockers.append(f'{len(em)} emoji placeholder(s): ' + ' '.join(em))
-    if g['dev']: blockers.append('inDevelopment (hidden in Release)')
-    if gid not in in_scope: blockers.append('outside the current 25-game release list')
+    # inDevelopment is the App Store approval gate only: internal builds (OOPSY_INTERNAL) show every asset-complete game
+    if gid not in in_scope: blockers.append('outside the release list')
     blockers.append('native iPhone/iPad interaction test not run')
     ready = 'build-ready except native test' if blockers == ['native iPhone/iPad interaction test not run'] else 'blocked'
     ca = CLASSIC_ART.get(gid)
     anim = f'{clips} clip reference(s)' if clips else 'procedural motion only'
-    art_in_play = ''
+    if gid in P5: anim += '; Phase 5 success reaction (calm: soft highlight only)'
+    if gid in P4: anim += '; Phase 4 squash and touch feedback (calm path)'
+    direct = sorted(set(re.findall(r'"(\w+)"', '\n'.join(l for l in code.splitlines() if '.art(' in l))) & set(bundle))
+    if g['kind'] == 'premium':
+        art_in_play = f'{len(need)} approved manifest pictures drawn by the scene' + (f' + {len(direct)} direct' if direct else '')
+    else:
+        wired = sorted({e for e in EMOJI.findall(code) if e.replace('\uFE0F', '') in WIRED})
+        art_in_play = f'{len(wired)} emoji drawn with approved art' + (f'; direct: {", ".join(direct)}' if direct else '')
     if ca:
         have = [n for n in ca['art'] if n in bundle and bundle[n] in approved]
         art += f"; {len(have)}/{len(ca['art'])} approved plush picture(s) in play ({', '.join(ca['art'])})"
         if len(have) != len(ca['art']): blockers.insert(0, f"{len(ca['art']) - len(have)} classic play picture(s) not bundled/approved")
         anim += f"; ChatGPT plush motion with a calm path ({ca['calm']})"
-        art_in_play = f"{ca['gameplay_role']} @ {CLASSIC_ART_COMMIT} (tests: {', '.join(os.path.basename(t) for t in ca['tests'])})"
+        art_in_play = art_in_play + '; ' + f"{ca['gameplay_role']} @ {CLASSIC_ART_COMMIT} (tests: {', '.join(os.path.basename(t) for t in ca['tests'])})"
         ready = 'build-ready except native test' if blockers == ['native iPhone/iPad interaction test not run'] else 'blocked'
     rows.append(dict(id=gid, title=g['title'], category=g['world'], kind=g['kind'], gameplay=gameplay, gameplay_checks=checks, production_art=art,
                      art_in_play=art_in_play, placeholders=' '.join(em) or 'none', animation=anim,
-                     voice_sfx=voice, integration=('routed' if f else 'not routed') + (', in release list' if gid in in_scope else ', not in release list') + (', inDevelopment' if g['dev'] else ', visible'),
+                     voice_sfx=voice, integration=('routed' if f else 'not routed') + (', in release list' if gid in in_scope else ', not in release list') + (', internal builds; App Store gate: owner approval (inDevelopment)' if g['dev'] else ', visible in every build'),
                      review=WORLD.get(gid, ''),
                      native_testing='not run (no Mac/Xcode in this workspace)', readiness=ready, blockers='; '.join(blockers)))
 

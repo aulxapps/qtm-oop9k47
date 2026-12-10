@@ -197,7 +197,7 @@ final class FirstWordsScene: PlaygroundScene {
         Burst.emit(.sparkles, at: basket.position, in: self, count: 8)
         guard WordBook.pageComplete(category: c, page: page, inBasket: basketTarget.contents.map(\.word)) else { return }
         advancing = true
-        basket.run(.sequence([.scale(to: 1.12, duration: 0.12), .scale(to: 1, duration: 0.18)]))
+        if !CalmMotion.enabled { basket.run(.sequence([.scale(to: 1.12, duration: 0.12), .scale(to: 1, duration: 0.18)])) }   // Reduce Motion: still
         run(.wait(forDuration: 1.3)) { [weak self] in self?.advance() }
     }
 
@@ -205,7 +205,7 @@ final class FirstWordsScene: PlaygroundScene {
         if category == nil {
             if let i = L.tileIndex(at: p) {
                 Sfx.boing()
-                shelf.children[i].run(.sequence([.scale(to: 1.12, duration: 0.08), .scale(to: 1, duration: 0.12)]))
+                if !CalmMotion.enabled { shelf.children[i].run(.sequence([.scale(to: 1.12, duration: 0.08), .scale(to: 1, duration: 0.12)])) }
                 open(i)
             }
             return true                              // nothing else to touch on the shelf

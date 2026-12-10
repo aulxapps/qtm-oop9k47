@@ -472,6 +472,22 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
 
     override func didChangeSize(_ oldSize: CGSize) { if built { refitForWindowChange() } }
 
+    // MARK: VoiceOver (default for free-play playground games; kit and custom scenes override)
+    /// The things on screen, once each, in a stable order, so VoiceOver can name and play with every one of them.
+    var accessibleObjects: [PlayObject] {
+        var seen = Set<String>()
+        return (playground?.objects ?? []).filter { seen.insert($0.word).inserted }.sorted { $0.word < $1.word }
+    }
+    override var accessibilitySummary: String {
+        let names = accessibleObjects.map(\.word)
+        return names.isEmpty ? "Play area" : "Play area with " + names.joined(separator: ", ") + "."
+    }
+    override var accessibilityActionNames: [String] { accessibleObjects.map { "Play with " + $0.word } }
+    override func performAccessibilityAction(_ name: String) {
+        guard name.hasPrefix("Play with "), let o = accessibleObjects.first(where: { "Play with " + $0.word == name }) else { return }
+        playground.tap(o)                                    // the same reaction as a finger tap (sound, wiggle, game rules)
+    }
+
     private func rebuild() {
         removeAllChildren(); removeAllActions(); physicsWorld.removeAllJoints()
         physicsWorld.gravity = CGVector(dx: 0, dy: -6)

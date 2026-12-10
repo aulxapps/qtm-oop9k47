@@ -1,10 +1,16 @@
 import XCTest
 @testable import PoopMachine
 
-/// The first release ships exactly 25 games (owner, 6 Dec 2026): 15 LEARN + 10 FUN. All 89 stay in source.
+/// The release ships all 89 games (owner, 11 Dec 2026): 42 LEARN + 47 FUN, exactly the catalogue.
 final class ReleaseScopeTests: XCTestCase {
-    func testTwentyFiveGamesFifteenLearnTenFun() {
-        XCTAssertEqual(ReleaseScope.learn.count, 15); XCTAssertEqual(ReleaseScope.fun.count, 10); XCTAssertEqual(ReleaseScope.ids.count, 25)
+    func testAllEightyNineGamesFortyTwoLearnFortySevenFun() {
+        XCTAssertEqual(ReleaseScope.learn.count, 42); XCTAssertEqual(ReleaseScope.fun.count, 47); XCTAssertEqual(ReleaseScope.ids.count, 89)
+        XCTAssertEqual(ReleaseScope.learn + ReleaseScope.fun, GameCatalog.all.map(\.id).filter { ReleaseScope.learn.contains($0) } + GameCatalog.all.map(\.id).filter { ReleaseScope.fun.contains($0) })
+        XCTAssertEqual(ReleaseScope.ids, Set(GameCatalog.all.map(\.id)), "the release is exactly the catalogue")
+    }
+    func testOriginalsAreNeverHiddenBehindTheirSuccessors() {
+        XCTAssertFalse(ReleaseScope.replacementsHideOriginals)
+        for (old, _) in GameCatalog.replacedBy { if let o = GameCatalog.entry(id: old) { XCTAssertTrue(GameCatalog.isChildVisible(o), old) } }
     }
     func testEveryReleaseGameExistsInItsOwnWorld() {
         for id in ReleaseScope.ids {

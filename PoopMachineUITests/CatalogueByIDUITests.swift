@@ -9,13 +9,30 @@ final class CatalogueByIDUITests: XCTestCase {
         ("writingGarden", "learn"), ("first500Words", "learn"), ("livingStorybooks", "learn"), ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"), ("dinoNursery", "fun"),
         ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"), ("myLittleDragon", "fun"), ("bigSmallWorld", "learn"), ("numberConstruction", "learn"), ("constructionParadise", "fun"), ("themePark", "fun"), ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("iceCreamFactory", "fun"), ("discoverUniverse", "learn"), ("animalSpa", "fun"), ("seedToFlower", "learn"), ("bubbleUniverse", "fun"), ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("recyclingCentre", "learn"), ("shadowTheatre", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"), ("aroundTheWorld", "learn"), ("roadSafetyTown", "learn"), ("memoryMansion", "learn"), ("musicalRainbow", "learn"), ("animalDoctor", "learn"), ("pottyAdventure", "learn"), ("healthyHabits", "learn"), ("animalOrchestra", "learn"), ("buildARobot", "learn"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"), ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"), ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"), ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"), ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"), ("spaceStation", "fun"), ("fantasyCastle", "fun"), ("happyFarm", "fun"), ("musicalWaterPark", "fun"), ("toyWorkshop", "fun"), ("paintStudio", "fun"),
     ]
-    /// The first release (owner, 6 Dec 2026): exactly 25 games. Mirrors ReleaseScope.swift (checked by check_release_scope.py).
+    /// The release (owner, 11 Dec 2026): all 89 games. Mirrors ReleaseScope.swift (checked by check_release_scope.py).
     static let release: [(id: String, world: String)] = [
-        ("alphabetVillage", "learn"), ("phonicsExpress", "learn"), ("counting", "learn"), ("colorsShapes", "learn"), ("colorSort", "learn"),
-        ("shapeCatcher", "learn"), ("animalSafari", "learn"), ("bodyParts", "learn"), ("feelings", "learn"), ("patternRailway", "learn"),
-        ("littleSupermarket", "learn"), ("weatherScientist", "learn"), ("oceanLab", "learn"), ("aroundTheWorld", "learn"), ("roadSafetyTown", "learn"),
-        ("ultimatePoopMachine", "fun"), ("carWash", "fun"), ("dinoNursery", "fun"), ("iceCreamFactory", "fun"), ("surpriseEggKingdom", "fun"),
-        ("animalSpa", "fun"), ("kineticSand", "fun"), ("paintStudio", "fun"), ("musicalWaterPark", "fun"), ("littleBakery", "fun"),
+        ("alphabetVillage", "learn"), ("numberIsland", "learn"), ("colourLab", "learn"), ("phonicsExpress", "learn"),
+        ("shapeFactory", "learn"), ("writingGarden", "learn"), ("first500Words", "learn"), ("livingStorybooks", "learn"),
+        ("littleSupermarket", "learn"), ("patternRailway", "learn"), ("bigSmallWorld", "learn"), ("numberConstruction", "learn"),
+        ("puzzleKingdom", "learn"), ("weatherScientist", "learn"), ("discoverUniverse", "learn"), ("seedToFlower", "learn"),
+        ("wildlifeDiscovery", "learn"), ("oceanLab", "learn"), ("feelingsVillage", "learn"), ("recyclingCentre", "learn"),
+        ("shadowTheatre", "learn"), ("whatHappensNext", "learn"), ("oppositesAdventure", "learn"), ("aroundTheWorld", "learn"),
+        ("roadSafetyTown", "learn"), ("memoryMansion", "learn"), ("musicalRainbow", "learn"), ("animalDoctor", "learn"),
+        ("pottyAdventure", "learn"), ("healthyHabits", "learn"), ("animalOrchestra", "learn"), ("buildARobot", "learn"),
+        ("abc", "learn"), ("traceLetters", "learn"), ("counting", "learn"), ("colorsShapes", "learn"), ("colorSort", "learn"),
+        ("shadowMatch", "learn"), ("bodyParts", "learn"), ("feelings", "learn"), ("animalSafari", "learn"),
+        ("shapeCatcher", "learn"), ("carWash", "fun"), ("wonderMachine", "fun"), ("animalKingdom", "fun"),
+        ("dinoNursery", "fun"), ("oceanParadise", "fun"), ("trainJourney", "fun"), ("littleBakery", "fun"),
+        ("myLittleDragon", "fun"), ("constructionParadise", "fun"), ("themePark", "fun"), ("iceCreamFactory", "fun"),
+        ("animalSpa", "fun"), ("bubbleUniverse", "fun"), ("squishyMonsterLand", "fun"), ("snowWonderland", "fun"),
+        ("surpriseEggKingdom", "fun"), ("ultimatePoopMachine", "fun"), ("miniatureAirport", "fun"),
+        ("interactiveDollhouse", "fun"), ("magicalBeach", "fun"), ("puppetTheatre", "fun"), ("animalFashionStudio", "fun"),
+        ("robotWorkshop", "fun"), ("pirateIsland", "fun"), ("kineticSand", "fun"), ("spaceStation", "fun"),
+        ("fantasyCastle", "fun"), ("happyFarm", "fun"), ("musicalWaterPark", "fun"), ("toyWorkshop", "fun"),
+        ("paintStudio", "fun"), ("bubblePop", "fun"), ("flush", "fun"), ("bath", "fun"), ("dinoStomp", "fun"), ("piano", "fun"),
+        ("soundboard", "fun"), ("fingerPaint", "fun"), ("balloon", "fun"), ("fireworks", "fun"), ("monster", "fun"),
+        ("jelly", "fun"), ("peekaboo", "fun"), ("chainPop", "fun"), ("spaceZoom", "fun"), ("spinningWheel", "fun"),
+        ("kaleidoscope", "fun"),
     ]
     /// The original 26 games (all kept in source; only those in `release` are shown in a Release build).
     static let legacy: [(id: String, world: String)] = [

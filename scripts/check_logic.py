@@ -76,13 +76,16 @@ print('Offline/audio: no network APIs; speech + loops stop on exit/pause; rest t
 
 # both libraries: what a child sees vs the developer switch; free games; vehicle data integrity
 ents = re.findall(r'id: "([^"]+)", title: "[^"]+", spokenName: "[^"]*", world: \.(\w+), kind: \.(\w+)\((?:\.(\w+))?.*?\)(.*?)\),\n', cat)
-# First release (owner, 6 Dec 2026): only the 25 games in ReleaseScope are ever shown; release originals show at once,
-# release premium games once their art is approved (or in OOPSY_INTERNAL builds). Shape Catcher moved FUN -> LEARN.
+# ReleaseScope lists all 89 games (owner, 11 Dec 2026); originals show at once, premium games once their art is approved
+# (or in OOPSY_INTERNAL builds). Shape Catcher moved FUN -> LEARN.
 RSL = re.findall(r'"(\w+)"', re.search(r'static let learn: \[String\] = \[(.*?)\]', code[os.path.join(ROOT, 'PoopMachine/Wonderverse/ReleaseScope.swift')], re.S).group(1))
 RSF = re.findall(r'"(\w+)"', re.search(r'static let fun: \[String\] = \[(.*?)\]', code[os.path.join(ROOT, 'PoopMachine/Wonderverse/ReleaseScope.swift')], re.S).group(1))
 lib = {w: [i for i, ww, k, _, rest in ents if ww == w and i in (RSL if w == 'learn' else RSF) and (k == 'classic' or 'inDevelopment: true' not in rest)] for w in ('learn', 'fun')}
 dev = {w: [i for i, ww, *_ in ents if ww == w] for w in ('learn', 'fun')}
-check(len(lib['learn']) == 7 and len(lib['fun']) == 0, f"before art approval a child sees the 7 release originals (LEARN) only, got {len(lib['learn'])} + {len(lib['fun'])}")
+# Release = all 89 (owner, 11 Dec 2026): in an App Store build before premium art approval a child sees all 26 originals
+# (10 LEARN + 16 FUN, none hidden behind a successor); internal builds add every asset-complete premium game.
+check(len(lib['learn']) == 10 and len(lib['fun']) == 16, f"before art approval an App Store build shows the 26 originals (10 LEARN + 16 FUN), got {len(lib['learn'])} + {len(lib['fun'])}")
+check(sorted(RSL + RSF) == sorted(i for i, *_ in ents) and len(set(RSL + RSF)) == 89, 'the release list is not exactly the 89 catalogue games')
 check(len(dev['learn']) == 42 and len(dev['fun']) == 47, 'developer switch (DEBUG) shows all 89: 32 + 10 LEARN, 31 + 16 FUN')
 store = code[os.path.join(ROOT, 'PoopMachine/Support/Store.swift')]
 check('static let freeTemplates: [GameTemplate] = []' in store, 'a free game crept back in (OOPSY Premium hard gate)')

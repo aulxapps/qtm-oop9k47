@@ -107,10 +107,13 @@ final class NumberIslandScene: PlaygroundScene {
         Sfx.tada(); Phonics.shared.say("\(goal)! Hooray, all aboard!"); lastReplayAt = t
         let riders = boatTarget.contents
         riders.forEach { $0.physicsBody?.isDynamic = false }
-        let trip = SKAction.sequence([.moveBy(x: size.width, y: 0, duration: 1.6), .moveBy(x: -size.width * 2, y: 0, duration: 0.01), .moveBy(x: size.width, y: 0, duration: 1.6)])
+        // Reduce Motion: the boat and its passengers fade out and back in where they are instead of sailing across
+        let trip: SKAction = CalmMotion.enabled
+            ? .sequence([.fadeOut(withDuration: 0.4), .wait(forDuration: 2.4), .fadeIn(withDuration: 0.4)])
+            : .sequence([.moveBy(x: size.width, y: 0, duration: 1.6), .moveBy(x: -size.width * 2, y: 0, duration: 0.01), .moveBy(x: size.width, y: 0, duration: 1.6)])
         trip.timingMode = .easeInEaseOut
         boat.run(trip)
-        for r in riders { r.run(.sequence([.moveBy(x: size.width, y: 0, duration: 1.6), .moveBy(x: -size.width * 2, y: 0, duration: 0.01), .moveBy(x: size.width, y: 0, duration: 1.6)])) }
+        for r in riders { r.run(trip) }
         run(.wait(forDuration: 3.4)) { [weak self] in
             guard let self else { return }
             for (k, r) in riders.enumerated() {          // passengers hop back onto the beach
@@ -510,7 +513,7 @@ final class ShapeFactoryScene: PlaygroundScene {
         Sfx.tada()
         run(.wait(forDuration: 0.6)) { [weak self] in
             guard let self else { return }
-            let move: SKAction
+            var move: SKAction
             switch b.name {
             case "car": Phonics.shared.say("Vroom! The car is alive!"); Sfx.fx(.engine); move = .moveBy(x: self.size.width * 1.3, y: 0, duration: 1.5)
             case "rocket": Phonics.shared.say("Three, two, one, blast off!"); Sfx.whoosh(); move = .moveBy(x: 0, y: self.size.height * 1.2, duration: 1.6)
@@ -518,6 +521,7 @@ final class ShapeFactoryScene: PlaygroundScene {
             }
             self.lastReplayAt = self.t
             move.timingMode = .easeIn
+            if CalmMotion.enabled { move = .sequence([.fadeAlpha(to: 0.4, duration: 0.3), .fadeAlpha(to: 1, duration: 0.3)]) }   // Reduce Motion: a soft glow, nothing flies off
             for p in parts { p.run(move) }
             for n in self.slotNodes { n.run(move) }
             Burst.emit(.stars, at: CGPoint(x: 0, y: 0), in: self, count: 26)
