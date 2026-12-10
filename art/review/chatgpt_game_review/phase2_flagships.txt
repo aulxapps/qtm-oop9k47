@@ -1,0 +1,141 @@
+ChatGPT said:
+
+[ultimatePoopMachine]
+
+Lever pulled → rotate lever 30° over 0.25s, depress machine body by 3%, play existing mechanical click; lock input until cycle completes.
+
+Processing starts → play approved wobble/swirl frames for 1.8s, illuminate three pastel indicators sequentially, synchronise existing gurgles with movement.
+
+Output opens → existing Plop sprite emerges along a 0.45s arc, lands at 18% screen width, squashes vertically by 12%, then settles. Preserve its approved colour and appearance.
+Wow: Plop landing → machine gives one final bounce, existing giggle plays, Oopsy reacts. Hold reveal for 1.8s.
+
+[carWash]
+
+Finger scrubs dirty surface → erase dirt mask using a brush 9% screen width; interpolate touch samples and generate foam immediately along the path.
+
+Rinse activated → water follows finger with a stream 6% screen width; progressively remove foam and play existing water sound while moving.
+
+Polishing begins → reveal soft pearl highlights beneath finger; completed sections remain visibly glossy.
+Wow: Final dirty patch disappears → sweep a soft reflection across the entire car over 0.8s, bounce suspension by 3%, play existing horn, hold clean car for 2s.
+
+[wonderMachine]
+
+Object dropped → magnetically guide it into the intake over 0.35s; opening occupies approximately 18% screen width; play existing insertion sound.
+
+Processing starts → animate object through a visible curved path, pulse three indicators sequentially over 1.5s and gently compress machine body by 3%.
+
+Output ready → open existing output area over 0.3s; reveal approved toy from 80% to 100% scale, occupying 22% screen width.
+Wow: Transformation reveal → surround finished toy with six slowly drifting pastel sparkles, play existing magical sound and hold for 2s.
+
+[dinoNursery]
+
+Egg tapped → apply three progressive procedural crack stages using pastel stitched paths; each tap compresses egg by 5% for 0.18s.
+
+Final crack → split existing egg texture into two masked halves; rotate halves outward by 25° over 0.5s while hatchling emerges.
+
+Hatchling tapped → species-specific hop, head tilt or tail movement lasting 0.6s; hatchling occupies approximately 25% screen width.
+Wow: Hatching → baby dinosaur rises, blinks where supported, stretches and plays existing greeting sound. Hold for 2s before enabling another egg.
+
+[myLittleDragon]
+
+Care wish appears → display existing relevant object inside a thought bubble 16% screen width; gently pulse once over 0.6s.
+
+Correct care action completes → dragon reacts with distinct feeding, playing or tidying movement lasting 0.8s; synchronise existing sound.
+
+Nap begins → transition surroundings to pastel lavender over 0.5s; dragon breathes at 2% scale variation throughout existing four-second nap.
+Wow: Final daily care action → dragon performs an affectionate bounce, releases three pastel hearts and settles contentedly. Hold for 2s.
+
+[littleBakery]
+
+Ingredient added → animate it into bowl over 0.35s; ingredient occupies 8% screen width and disappears beneath a clipped mixture layer.
+
+Stirring gesture → rotate mixture texture according to finger direction; progressively blend ingredients and play existing mixing sound only during movement.
+
+Oven closes → baked item grows from 75% to 100% scale during existing four-second bake; add gentle steam near completion.
+Wow: Serving → finished decorated treat moves centre-screen at 35% screen width, performs a 0.4s bounce and plays existing completion sound. Hold for 2s.
+
+[iceCreamFactory]
+
+Churning starts → rotate clipped mixture texture according to touch movement; progressively smooth its surface over the required interaction.
+
+Scoop placed → magnetically align scoop with cone over 0.25s; squash vertically by 8% before settling. Scoop diameter approximately 13% screen width.
+
+Dipping starts → reveal coating progressively from bottom to top using a mask over 0.7s; add a subtle static pearl highlight.
+Wow: Serving → completed ice cream rises to centre-screen at 30% screen width, gently tilts left and right over 0.8s, then plays existing celebration sound.
+
+[animalSpa]
+
+Scrubbing begins → generate small foam clusters along finger path using a brush 8% screen width; cap active foam particles at 35.
+
+Rinsing begins → remove foam beneath a moving water mask; play existing rinse sound only while water is active.
+
+Drying or combing → remove droplets progressively, reveal clean artwork and animate animal body with a gentle 4% fluff expansion over 0.5s.
+Wow: Final grooming action → clean animal occupies 32% screen width, performs a happy stretch and bounce, surrounded by five soft sparkles. Hold for 2s.
+
+[kineticSand]
+
+Finger presses sand → deform an SKWarpGeometryGrid locally within a radius of 8% screen width; preserve indentation after release.
+
+Mould lifted → reveal clipped sand shape over 0.35s with a gentle suction effect; shape occupies approximately 22% screen width.
+
+Slicing gesture → divide sand visually using masked segments; separate pieces by 2% screen width over 0.25s, allowing subsequent squishing.
+Wow: Completed mould reveal → lift mould slowly, expose perfectly formed sand shape and play existing satisfying pop. Leave shape available for continued interaction.
+
+[squishyMonsterLand]
+
+Monster pressed → deform locally using a bounded warp grid; compress by up to 15% around touch and recover over 0.4s after release.
+
+Two-finger stretch → expand monster up to 125% of normal width; smoothly return over 0.5s without changing its identity.
+
+Feeding, dressing or hugging completes → trigger distinct 0.7s reactions using existing artwork, scale changes and existing sounds.
+Wow: Hug or final squish → monster compresses gently, rebounds into a happy pose and emits three floating pastel hearts. Hold for 1.5s.
+
+[surpriseEggKingdom]
+
+Decoration applied → clip decoration to egg silhouette; preserve all selected decorations during subsequent cracking.
+
+Egg knocked → reveal one additional procedural crack segment per valid tap; apply 4% squash for 0.15s and play existing knock.
+
+Final knock → separate masked shell halves by 12% screen width over 0.5s; reveal approved surprise toy at 24% screen width.
+Wow: Egg opening → brief 0.3s anticipation pause, followed by toy emergence, six pastel sparkles and existing reveal sound. Hold for 2s. No rarity or reward pressure.
+
+[alphabetVillage]
+
+House tapped → gently enlarge selected house by 5%, animate door opening using existing layers or a masked doorway over 0.35s.
+
+Object discovered → enlarge object to approximately 25% screen width; play pronunciation first, followed by a unique 0.5s object reaction.
+
+Letter room completed → add an existing flower or decorative sprite beside its house at 5% screen width; preserve completed-room decoration locally.
+Wow: Final object discovered → display completed letter prominently at 22% screen width, animate its objects together and play existing celebration after speech finishes.
+
+[themePark]
+
+Rider placed → snap character into seat over 0.3s; compress seat and rider by 4% before settling.
+
+Ride starts → accelerate over 0.6s, maintain smooth movement for the existing ride duration, then decelerate over 0.8s. Keep camera stationary.
+
+Ride finishes → passengers perform staggered 0.3s happy bounces using existing sprites; play existing reaction sounds without overlap.
+Wow: Final ride moment → frame the complete attraction at approximately 65% screen width, finish with passengers celebrating and a gentle pastel sparkle arc.
+
+[trainJourney]
+
+Track piece approaches valid connection → magnetically snap within 4% screen width tolerance over 0.2s; play existing connection click.
+
+Train starts → follow connected track using SKAction.follow or equivalent path interpolation; rotate existing wheel layers and synchronise chugging with speed.
+
+Engine tapped → release three pastel steam puffs, each approximately 4% screen width, fading over 0.8s; play existing whistle.
+Wow: First completed railway journey → train travels across the finished route, whistles and stops gently at its destination. Hold completed railway view for 2s.
+
+[livingStorybooks]
+
+Page opens → fade in background, foreground and character layers sequentially over 0.45s; maintain readable text and stable interaction positions.
+
+Correct story action occurs → animate the relevant object along a short path,
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Instant

@@ -25,6 +25,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _W = json.load(open(os.path.join(ROOT, 'art/handoff/phase1_worlds.json'))) if os.path.exists(os.path.join(ROOT, 'art/handoff/phase1_worlds.json')) else {'games': {}, 'pending': []}
 WORLD = {g: f"phase 1 world done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})" for g, v in _W['games'].items()}
 WORLD.update({g: 'phase 1 world: next' for g in _W.get('pending', []) if g not in WORLD})
+_P2 = json.load(open(os.path.join(ROOT, 'art/handoff/phase2_flagships.json'))) if os.path.exists(os.path.join(ROOT, 'art/handoff/phase2_flagships.json')) else {'games': {}, 'pending': []}
+WORLD.update({g: f"phase 2 flagship polish done @ {v['commit']} ({v['what']}; tests: {', '.join(v['tests'])})" for g, v in _P2['games'].items()})
+WORLD.update({g: 'phase 2 flagship polish: next' for g in _P2.get('pending', []) if g not in WORLD})
 ROUTE_AUDIO = {r['route_id']: r for r in json.load(open(os.path.join(ROOT, 'art/handoff/route_audio_manifest.json')))['items']}
 R = lambda p: os.path.join(ROOT, p)
 read = lambda p: open(R(p), encoding='utf-8').read()

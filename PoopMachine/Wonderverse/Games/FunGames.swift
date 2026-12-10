@@ -17,6 +17,8 @@ final class WonderMachineScene: PlaygroundScene, SKPhysicsContactDelegate {
     private var bucketLabel = SKLabelNode()
     private var marbles: [SKShapeNode] = []
     private var inBucket = 0
+    private var bucketNode = SKShapeNode()
+    private var lights: [SKShapeNode] = []                                // phase 2: one light per marble caught (10 = party)
     private let marbleCat: UInt32 = 1, bellCat: UInt32 = 2
 
     override func setUp() {
@@ -75,8 +77,17 @@ final class WonderMachineScene: PlaygroundScene, SKPhysicsContactDelegate {
         addChild(bell)
         // bucket
         bucketRect = CGRect(x: -W * 0.2, y: -H * 0.47, width: W * 0.4, height: H * 0.1)
-        let bucket = SKShapeNode(rect: bucketRect, cornerRadius: 20); bucket.fillColor = UIColor.white.withAlphaComponent(0.6); bucket.strokeColor = ink; bucket.lineWidth = 6
-        addChild(bucket)
+        // the bucket is drawn around its own centre so it can bounce and tip without moving off its rim
+        let bucket = SKShapeNode(rect: CGRect(x: -bucketRect.width / 2, y: -bucketRect.height / 2, width: bucketRect.width, height: bucketRect.height), cornerRadius: 20)
+        bucket.fillColor = UIColor.white.withAlphaComponent(0.6); bucket.strokeColor = ink; bucket.lineWidth = 6
+        bucket.position = CGPoint(x: bucketRect.midX, y: bucketRect.midY); addChild(bucket); bucketNode = bucket
+        // ten lights along the rim: each marble caught lights the next one
+        let gap = min(bucketRect.width / 10, 34)
+        for k in 0..<WonderMachineLogic.goal {
+            let l = SKShapeNode(circleOfRadius: gap * 0.3); l.fillColor = UIColor.white.withAlphaComponent(0.7); l.strokeColor = ink.withAlphaComponent(0.35); l.lineWidth = 2
+            l.position = CGPoint(x: bucketRect.midX + (CGFloat(k) - 4.5) * gap, y: bucketRect.maxY + gap * 0.55); l.zPosition = 6
+            addChild(l); lights.append(l)
+        }
         let floorBody = SKNode(); floorBody.physicsBody = SKPhysicsBody(edgeLoopFrom: CGRect(x: -W / 2, y: -H / 2 + 6, width: W, height: H * 2))
         addChild(floorBody)
         bucketLabel = label("0", size: 44, at: CGPoint(x: 0, y: bucketRect.midY))
@@ -116,6 +127,7 @@ final class WonderMachineScene: PlaygroundScene, SKPhysicsContactDelegate {
     private func ring() {
         guard bell.action(forKey: "ring") == nil else { return }
         Sfx.chime(Int.random(in: 80...88))
+        Burst.emit(.sparkles, at: bell.position, in: self, count: 8)        // phase 2: the bell sparkles when it rings
         bell.run(.sequence([.rotate(toAngle: 0.3, duration: 0.06), .rotate(toAngle: -0.3, duration: 0.1), .rotate(toAngle: 0, duration: 0.06)]), withKey: "ring")
     }
 
@@ -127,13 +139,39 @@ final class WonderMachineScene: PlaygroundScene, SKPhysicsContactDelegate {
             inBucket += 1
             bucketLabel.text = "\(inBucket)"
             Phonics.shared.count(min(10, inBucket))
-            if inBucket >= 10 { party() }
+            lightUp(WonderMachineLogic.lit(inBucket))
+            if WonderMachineLogic.isParty(inBucket) { party() }
         }
         marbles.removeAll { m in if m.position.y < -size.height { m.removeFromParent(); return true }; return false }
     }
 
+    /// Phase 2 (ChatGPT flagship review): the next rim light comes on and the bucket gives a little bounce for the marble.
+    private func lightUp(_ n: Int) {
+        for (k, l) in lights.enumerated() { l.fillColor = k < n ? PlayArt.gold : UIColor.white.withAlphaComponent(0.7) }
+        guard !CalmMotion.enabled else { return }
+        if n > 0, n <= lights.count { lights[n - 1].run(.sequence([.scale(to: 1.5, duration: 0.1), .scale(to: 1, duration: 0.15)])) }
+        bucketNode.run(.sequence([.scale(to: 1.03, duration: 0.08), .scale(to: 1, duration: 0.12)]))
+    }
+
+    /// The wow beat: the bucket tips, a present rises out of it (80% -> 100%, about a fifth of the width) with sparkles
+    /// drifting round it for two seconds, then everything resets for the next ten.
+    private func reveal() {
+        let side = min(size.width * WonderMachineLogic.prizeShare, size.height * 0.3)
+        let gift = PlayArt.sprite("obj_present", standIn: "🎁", side: side); gift.zPosition = 40
+        gift.position = CGPoint(x: bucketRect.midX, y: bucketRect.maxY + side * 0.55); addChild(gift)
+        let band = CGRect(x: gift.position.x - side, y: gift.position.y - side * 0.6, width: side * 2, height: side * 1.2)
+        if CalmMotion.enabled {
+            gift.run(.sequence([.wait(forDuration: WonderMachineLogic.revealHold), .fadeOut(withDuration: 0.3), .removeFromParent()])); return
+        }
+        bucketNode.run(.sequence([.rotate(toAngle: 0.22, duration: 0.25), .wait(forDuration: 0.4), .rotate(toAngle: 0, duration: 0.3)]))
+        gift.setScale(0.8); gift.alpha = 0
+        gift.run(.sequence([.group([.fadeIn(withDuration: 0.2), .moveBy(x: 0, y: side * 0.25, duration: 0.5), .scale(to: 1, duration: 0.5)]),
+                            .run { [weak self] in if let self { WorldFX.play(.stars, in: self, band: band, seconds: WonderMachineLogic.revealHold) } },
+                            .wait(forDuration: WonderMachineLogic.revealHold), .fadeOut(withDuration: 0.4), .removeFromParent()]))
+    }
+
     private func party() {
-        inBucket = 0; bucketLabel.text = "0"
+        inBucket = 0; bucketLabel.text = "0"; lightUp(0); reveal()
         Sfx.tada(); Phonics.shared.say("Ten marbles! Hooray!")
         for k in 0..<6 { run(.wait(forDuration: Double(k) * 0.2)) { [weak self] in
             guard let self else { return }
