@@ -3,6 +3,7 @@ import SwiftUI
 /// Tap clouds, gifts, leaves or eggs to reveal a laughing character. Covers drop back after a few
 /// seconds with a new surprise underneath. Uncover everything at once for a celebration.
 final class PeekabooGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     private struct Cell {
         var rect: CGRect
         var hider: String

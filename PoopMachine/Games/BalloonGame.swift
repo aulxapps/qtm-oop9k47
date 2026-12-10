@@ -3,6 +3,7 @@ import SwiftUI
 /// Tap anywhere to pump up a silly balloon with squeaky sounds. When it's full it either zooms
 /// around the screen deflating with a raspberry toot and a trail of 💨, or bursts into confetti.
 final class BalloonGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     private enum Phase { case inflating, flying(since: Double), popped(since: Double) }
 
     private var phase: Phase = .inflating

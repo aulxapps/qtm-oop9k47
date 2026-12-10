@@ -4,6 +4,7 @@ import QuartzCore
 /// A big prize wheel. Drag it around (or just tap it) to spin; it clicks past the pointer and the
 /// winning character pops out with sparkles and its sound. Card swipes only start outside the wheel.
 final class SpinningWheelGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     private var angle: Double = 0
     private var omega: Double = 0
     private var grabID: Int?

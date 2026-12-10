@@ -11,97 +11,97 @@ All audio is offline: device speech (AVSpeechSynthesizer) and in-app synthesised
 - **Replay:** the VoiceOver action "Hear what to do" repeats the invitation (0.8 s guard).
 - **Clean-up:** leaving, pausing, sheets, rest time and backgrounding cancel what is scheduled and stop the device voices. Parent Sound and Voice switches are respected; music stays under OopsyMusic's own switch.
 
-- Routes: **89**; spoken trigger: **89/89**; own effect trigger: **89/89**; with reactions: 10
-- Changed in this pass: 44 games (animalDoctor, animalFashionStudio, animalSpa, aroundTheWorld, balloon, bigSmallWorld, bubblePop, buildARobot, constructionParadise, discoverUniverse, fantasyCastle, feelingsVillage, fingerPaint, happyFarm, healthyHabits, iceCreamFactory, jelly, kaleidoscope, kineticSand, magicalBeach, memoryMansion, numberConstruction, oceanLab, oppositesAdventure, paintStudio, peekaboo, piano, pirateIsland, pottyAdventure, puzzleKingdom, recyclingCentre, roadSafetyTown, robotWorkshop, seedToFlower, shadowTheatre, shapeCatcher, snowWonderland, soundboard, spinningWheel, surpriseEggKingdom, toyWorkshop, weatherScientist, whatHappensNext, wildlifeDiscovery)
+- Routes: **89**; spoken trigger: **89/89**; own effect trigger: **89/89**; with reactions: 89
+- Changed in this pass: 46 games (alphabetVillage, animalDoctor, animalFashionStudio, animalSpa, aroundTheWorld, balloon, bigSmallWorld, bubblePop, buildARobot, carWash, constructionParadise, discoverUniverse, fantasyCastle, feelingsVillage, fingerPaint, happyFarm, healthyHabits, iceCreamFactory, jelly, kaleidoscope, kineticSand, magicalBeach, memoryMansion, numberConstruction, oceanLab, oppositesAdventure, paintStudio, peekaboo, piano, pirateIsland, pottyAdventure, puzzleKingdom, recyclingCentre, roadSafetyTown, robotWorkshop, seedToFlower, shadowTheatre, shapeCatcher, snowWonderland, soundboard, spinningWheel, surpriseEggKingdom, toyWorkshop, weatherScientist, whatHappensNext, wildlifeDiscovery)
 
 | Route | Group | Spoken trigger | Effect trigger | Reactions | Native |
 |---|---|---|---|---|---|
-| `alphabetVillage` | premium | 13 own speech call sites; invitation: "Tap a house to meet a letter!" | 7 own sound call sites | 0 | pending |
-| `phonicsExpress` | premium | 7 own speech call sites; invitation: "All aboard! Let's hear the letter sounds." | 4 own sound call sites | 0 | pending |
-| `first500Words` | premium | 10 own speech call sites; invitation: "Tap a picture to hear its word." | 6 own sound call sites | 0 | pending |
-| `writingGarden` | premium | 4 own speech call sites; invitation: "Follow the dots to draw a letter." | 2 own sound call sites | 0 | pending |
-| `livingStorybooks` | premium | 3 own speech call sites; invitation: "Tap a book and let's read together." | 3 own sound call sites | 0 | pending |
-| `numberIsland` | premium | 8 own speech call sites; invitation: "Let's count on the island!" | 2 own sound call sites | 0 | pending |
-| `littleSupermarket` | premium | 13 own speech call sites; invitation: "Let's go shopping! Check the list." | 8 own sound call sites | 0 | pending |
-| `shapeFactory` | premium | 7 own speech call sites; invitation: "Find the shape that fits!" | 5 own sound call sites | 0 | pending |
-| `patternRailway` | premium | 10 own speech call sites; invitation: "What comes next on the train?" | 5 own sound call sites | 0 | pending |
-| `bigSmallWorld` | premium | kit lines: promptLine, tripLine, welcomeLine; invitation: "Big or small? Let's look!" | routeSound .boing (kit plays it at the main action) | 0 | pending |
-| `numberConstruction` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's build with numbers!" | routeSound .build (kit plays it at the main action) | 0 | pending |
-| `puzzleKingdom` | premium | kit lines: tripLine, welcomeLine; invitation: "Find the piece that fits." | routeSound .click (kit plays it at the main action) | 0 | pending |
-| `colourLab` | premium | 8 own speech call sites; invitation: "Pour two colours and see what happens!" | 5 own sound call sites | 0 | pending |
-| `weatherScientist` | premium | kit lines: tripLine, welcomeLine; invitation: "What's the weather today? Let's look." | routeSound .rain (kit plays it at the main action) | 0 | pending |
-| `discoverUniverse` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's fly up to the stars!" | routeSound .rocket (kit plays it at the main action) | 0 | pending |
-| `seedToFlower` | premium | kit lines: tripLine, welcomeLine; invitation: "Help the little seed grow!" | routeSound .pop (kit plays it at the main action) | 0 | pending |
-| `wildlifeDiscovery` | premium | kit lines: tripLine, welcomeLine; invitation: "Shh! Let's find Australian animals." | routeSound .squeak (kit plays it at the main action) | 0 | pending |
-| `oceanLab` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's explore under the sea!" | routeSound .bubbles (kit plays it at the main action) | 0 | pending |
-| `feelingsVillage` | premium | kit lines: tripLine, welcomeLine; invitation: "How do our friends feel today?" | routeSound .giggle (kit plays it at the main action) | 0 | pending |
-| `animalDoctor` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Who needs a check-up today?" | routeSound .heartbeat (kit plays it at the main action) | 0 | pending |
-| `pottyAdventure` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's practise potty time, step by step." | routeSound .flush (kit plays it at the main action) | 0 | pending |
-| `healthyHabits` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's do healthy habits together!" | routeSound .sparkle (kit plays it at the main action) | 0 | pending |
-| `roadSafetyTown` | premium | kit lines: tripLine, welcomeLine; invitation: "Stop, look and listen!" | routeSound .engine (kit plays it at the main action) | 0 | pending |
-| `recyclingCentre` | premium | kit lines: tripLine, welcomeLine; invitation: "Which bin does it go in?" | routeSound .click (kit plays it at the main action) | 0 | pending |
-| `memoryMansion` | premium | kit lines: tripLine, welcomeLine; invitation: "Remember what you saw!" | routeSound .sparkle (kit plays it at the main action) | 0 | pending |
-| `shadowTheatre` | premium | kit lines: tripLine, welcomeLine; invitation: "Whose shadow is that?" | routeSound .whoosh (kit plays it at the main action) | 0 | pending |
-| `animalOrchestra` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap an animal to play its music!" | 1 own sound call sites | 0 | pending |
-| `musicalRainbow` | premium | kit lines: tripLine, welcomeLine; invitation: "Tap the colours to make music!" | 1 own sound call sites | 0 | pending |
-| `buildARobot` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's build a robot, piece by piece!" | routeSound .robot (kit plays it at the main action) | 0 | pending |
-| `whatHappensNext` | premium | kit lines: tripLine, welcomeLine; invitation: "What happens next? You choose!" | routeSound .pop (kit plays it at the main action) | 0 | pending |
-| `oppositesAdventure` | premium | kit lines: tripLine, welcomeLine; invitation: "Up or down? Let's find opposites!" | routeSound .boing (kit plays it at the main action) | 0 | pending |
-| `aroundTheWorld` | premium | kit lines: tripLine, welcomeLine; invitation: "Pack your bag! Let's travel the world." | routeSound .whoosh (kit plays it at the main action) | 0 | pending |
-| `carWash` | premium | 6 own speech call sites; invitation: "Scrub, rinse and shine the car!" | 17 own sound call sites | 0 | pending |
-| `wonderMachine` | premium | 3 own speech call sites; invitation: "Drop something in the wonder machine!" | 5 own sound call sites | 0 | pending |
-| `oceanParadise` | premium | 3 own speech call sites; invitation: "Splash! Say hello to the sea friends." | 2 own sound call sites | 0 | pending |
-| `dinoNursery` | premium | 5 own speech call sites; invitation: "Tap the eggs to help them hatch!" | 4 own sound call sites | 0 | pending |
-| `trainJourney` | premium | 5 own speech call sites; invitation: "Lay the track and toot the train!" | 5 own sound call sites | 0 | pending |
-| `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 11 own sound call sites | 0 | pending |
-| `myLittleDragon` | premium | 14 own speech call sites; invitation: "Your little dragon wants to play!" | 8 own sound call sites | 0 | pending |
-| `constructionParadise` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Hard hats on! Let's build." | routeSound .build (kit plays it at the main action) | 0 | pending |
-| `themePark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a ride. Whee!" | 2 own sound call sites | 0 | pending |
-| `iceCreamFactory` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's make a yummy ice cream!" | routeSound .iceCream (kit plays it at the main action) | 0 | pending |
-| `animalSpa` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bubbles ready! Let's wash a friend." | routeSound .scrub (kit plays it at the main action) | 0 | pending |
-| `bubbleUniverse` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pop the floating bubbles!" | 1 own sound call sites | 0 | pending |
-| `squishyMonsterLand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish and squeeze the monsters!" | 1 own sound call sites | 0 | pending |
-| `snowWonderland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Brr! Let's play in the snow." | routeSound .whoosh (kit plays it at the main action) | 0 | pending |
-| `surpriseEggKingdom` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Crack an egg. What's inside?" | routeSound .egg (kit plays it at the main action) | 0 | pending |
-| `ultimatePoopMachine` | premium | 9 own speech call sites; invitation: "Pull the lever on the machine!" | 10 own sound call sites | 0 | pending |
-| `miniatureAirport` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Get the plane ready for take-off!" | 1 own sound call sites | 0 | pending |
-| `interactiveDollhouse` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap a room to play in the house." | 1 own sound call sites | 0 | pending |
-| `magicalBeach` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's dig and splash at the beach!" | routeSound .splash (kit plays it at the main action) | 0 | pending |
-| `puppetTheatre` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a puppet and start the show!" | 1 own sound call sites | 0 | pending |
-| `animalFashionStudio` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Dress up a friend in something fun!" | routeSound .sparkle (kit plays it at the main action) | 0 | pending |
-| `robotWorkshop` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bolt it, spin it, beep it!" | routeSound .robot (kit plays it at the main action) | 0 | pending |
-| `pirateIsland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Ahoy! Let's find the treasure." | routeSound .treasure (kit plays it at the main action) | 0 | pending |
-| `kineticSand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish, roll and shape the sand!" | routeSound .sand (kit plays it at the main action) | 0 | pending |
-| `spaceStation` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Three, two, one, blast off!" | 1 own sound call sites | 0 | pending |
-| `fantasyCastle` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Open the castle doors!" | routeSound .magic (kit plays it at the main action) | 0 | pending |
-| `happyFarm` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Good morning, farm! Who's hungry?" | routeSound .moo (kit plays it at the main action) | 0 | pending |
-| `musicalWaterPark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap the fountains to make music!" | 1 own sound call sites | 0 | pending |
-| `animalKingdom` | premium | 6 own speech call sites; invitation: "Who's hiding in the bushes?" | 4 own sound call sites | 0 | pending |
-| `toyWorkshop` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's fix the toys together!" | routeSound .click (kit plays it at the main action) | 0 | pending |
-| `paintStudio` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a colour and paint!" | routeSound .paint (kit plays it at the main action) | 0 | pending |
-| `abc` | original | 4 own speech call sites; invitation: "Tap a letter to hear it!" | 2 own sound call sites | 0 | pending |
-| `traceLetters` | original | 3 own speech call sites; invitation: "Trace along the track with your finger." | 3 own sound call sites | 0 | pending |
-| `counting` | original | 4 own speech call sites; invitation: "Tap each one to count!" | 2 own sound call sites | 0 | pending |
-| `colorsShapes` | original | 2 own speech call sites; invitation: "Find the colour and the shape!" | 2 own sound call sites | 0 | pending |
-| `colorSort` | original | 4 own speech call sites; invitation: "Put each ball in its colour bucket." | 7 own sound call sites | 0 | pending |
-| `shadowMatch` | original | 5 own speech call sites; invitation: "Drag each friend to its shadow." | 5 own sound call sites | 0 | pending |
-| `bodyParts` | original | 5 own speech call sites; invitation: "Touch the face. What's that called?" | 8 own sound call sites | 0 | pending |
-| `feelings` | original | 4 own speech call sites; invitation: "Tap a face to show a feeling." | 1 own sound call sites | 0 | pending |
-| `animalSafari` | original | 5 own speech call sites; invitation: "Tap an animal to meet it!" | 3 own sound call sites | 0 | pending |
+| `alphabetVillage` | premium | 13 own speech call sites; invitation: "Tap a house to meet a letter!" | 7 own sound call sites | 3 | pending |
+| `phonicsExpress` | premium | 7 own speech call sites; invitation: "All aboard! Let's hear the letter sounds." | 4 own sound call sites | 3 | pending |
+| `first500Words` | premium | 10 own speech call sites; invitation: "Tap a picture to hear its word." | 6 own sound call sites | 3 | pending |
+| `writingGarden` | premium | 4 own speech call sites; invitation: "Follow the dots to draw a letter." | 2 own sound call sites | 3 | pending |
+| `livingStorybooks` | premium | 3 own speech call sites; invitation: "Tap a book and let's read together." | 3 own sound call sites | 3 | pending |
+| `numberIsland` | premium | 8 own speech call sites; invitation: "Let's count on the island!" | 2 own sound call sites | 3 | pending |
+| `littleSupermarket` | premium | 13 own speech call sites; invitation: "Let's go shopping! Check the list." | 8 own sound call sites | 3 | pending |
+| `shapeFactory` | premium | 7 own speech call sites; invitation: "Find the shape that fits!" | 5 own sound call sites | 3 | pending |
+| `patternRailway` | premium | 10 own speech call sites; invitation: "What comes next on the train?" | 5 own sound call sites | 3 | pending |
+| `bigSmallWorld` | premium | kit lines: promptLine, tripLine, welcomeLine; invitation: "Big or small? Let's look!" | routeSound .boing (kit plays it at the main action) | 3 | pending |
+| `numberConstruction` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's build with numbers!" | routeSound .build (kit plays it at the main action) | 3 | pending |
+| `puzzleKingdom` | premium | kit lines: tripLine, welcomeLine; invitation: "Find the piece that fits." | routeSound .click (kit plays it at the main action) | 3 | pending |
+| `colourLab` | premium | 8 own speech call sites; invitation: "Pour two colours and see what happens!" | 5 own sound call sites | 3 | pending |
+| `weatherScientist` | premium | kit lines: tripLine, welcomeLine; invitation: "What's the weather today? Let's look." | routeSound .rain (kit plays it at the main action) | 3 | pending |
+| `discoverUniverse` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's fly up to the stars!" | routeSound .rocket (kit plays it at the main action) | 3 | pending |
+| `seedToFlower` | premium | kit lines: tripLine, welcomeLine; invitation: "Help the little seed grow!" | routeSound .pop (kit plays it at the main action) | 3 | pending |
+| `wildlifeDiscovery` | premium | kit lines: tripLine, welcomeLine; invitation: "Shh! Let's find Australian animals." | routeSound .squeak (kit plays it at the main action) | 3 | pending |
+| `oceanLab` | premium | kit lines: tripLine, welcomeLine; invitation: "Let's explore under the sea!" | routeSound .bubbles (kit plays it at the main action) | 3 | pending |
+| `feelingsVillage` | premium | kit lines: tripLine, welcomeLine; invitation: "How do our friends feel today?" | routeSound .giggle (kit plays it at the main action) | 3 | pending |
+| `animalDoctor` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Who needs a check-up today?" | routeSound .heartbeat (kit plays it at the main action) | 3 | pending |
+| `pottyAdventure` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's practise potty time, step by step." | routeSound .flush (kit plays it at the main action) | 3 | pending |
+| `healthyHabits` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's do healthy habits together!" | routeSound .sparkle (kit plays it at the main action) | 3 | pending |
+| `roadSafetyTown` | premium | kit lines: tripLine, welcomeLine; invitation: "Stop, look and listen!" | routeSound .engine (kit plays it at the main action) | 3 | pending |
+| `recyclingCentre` | premium | kit lines: tripLine, welcomeLine; invitation: "Which bin does it go in?" | routeSound .click (kit plays it at the main action) | 3 | pending |
+| `memoryMansion` | premium | kit lines: tripLine, welcomeLine; invitation: "Remember what you saw!" | routeSound .sparkle (kit plays it at the main action) | 3 | pending |
+| `shadowTheatre` | premium | kit lines: tripLine, welcomeLine; invitation: "Whose shadow is that?" | routeSound .whoosh (kit plays it at the main action) | 3 | pending |
+| `animalOrchestra` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap an animal to play its music!" | 1 own sound call sites | 3 | pending |
+| `musicalRainbow` | premium | kit lines: tripLine, welcomeLine; invitation: "Tap the colours to make music!" | 1 own sound call sites | 3 | pending |
+| `buildARobot` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's build a robot, piece by piece!" | routeSound .robot (kit plays it at the main action) | 3 | pending |
+| `whatHappensNext` | premium | kit lines: tripLine, welcomeLine; invitation: "What happens next? You choose!" | routeSound .pop (kit plays it at the main action) | 3 | pending |
+| `oppositesAdventure` | premium | kit lines: tripLine, welcomeLine; invitation: "Up or down? Let's find opposites!" | routeSound .boing (kit plays it at the main action) | 3 | pending |
+| `aroundTheWorld` | premium | kit lines: tripLine, welcomeLine; invitation: "Pack your bag! Let's travel the world." | routeSound .whoosh (kit plays it at the main action) | 3 | pending |
+| `carWash` | premium | 6 own speech call sites; invitation: "Scrub, rinse and shine the car!" | 17 own sound call sites | 3 | pending |
+| `wonderMachine` | premium | 3 own speech call sites; invitation: "Drop something in the wonder machine!" | 5 own sound call sites | 3 | pending |
+| `oceanParadise` | premium | 3 own speech call sites; invitation: "Splash! Say hello to the sea friends." | 2 own sound call sites | 3 | pending |
+| `dinoNursery` | premium | 5 own speech call sites; invitation: "Tap the eggs to help them hatch!" | 4 own sound call sites | 3 | pending |
+| `trainJourney` | premium | 5 own speech call sites; invitation: "Lay the track and toot the train!" | 5 own sound call sites | 3 | pending |
+| `littleBakery` | premium | 15 own speech call sites; invitation: "Let's mix and bake a treat!" | 11 own sound call sites | 3 | pending |
+| `myLittleDragon` | premium | 14 own speech call sites; invitation: "Your little dragon wants to play!" | 8 own sound call sites | 3 | pending |
+| `constructionParadise` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Hard hats on! Let's build." | routeSound .build (kit plays it at the main action) | 3 | pending |
+| `themePark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a ride. Whee!" | 2 own sound call sites | 3 | pending |
+| `iceCreamFactory` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's make a yummy ice cream!" | routeSound .iceCream (kit plays it at the main action) | 3 | pending |
+| `animalSpa` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bubbles ready! Let's wash a friend." | routeSound .scrub (kit plays it at the main action) | 3 | pending |
+| `bubbleUniverse` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pop the floating bubbles!" | 1 own sound call sites | 3 | pending |
+| `squishyMonsterLand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish and squeeze the monsters!" | 1 own sound call sites | 3 | pending |
+| `snowWonderland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Brr! Let's play in the snow." | routeSound .whoosh (kit plays it at the main action) | 3 | pending |
+| `surpriseEggKingdom` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Crack an egg. What's inside?" | routeSound .egg (kit plays it at the main action) | 3 | pending |
+| `ultimatePoopMachine` | premium | 9 own speech call sites; invitation: "Pull the lever on the machine!" | 10 own sound call sites | 3 | pending |
+| `miniatureAirport` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Get the plane ready for take-off!" | 1 own sound call sites | 3 | pending |
+| `interactiveDollhouse` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap a room to play in the house." | 1 own sound call sites | 3 | pending |
+| `magicalBeach` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's dig and splash at the beach!" | routeSound .splash (kit plays it at the main action) | 3 | pending |
+| `puppetTheatre` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a puppet and start the show!" | 1 own sound call sites | 3 | pending |
+| `animalFashionStudio` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Dress up a friend in something fun!" | routeSound .sparkle (kit plays it at the main action) | 3 | pending |
+| `robotWorkshop` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Bolt it, spin it, beep it!" | routeSound .robot (kit plays it at the main action) | 3 | pending |
+| `pirateIsland` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Ahoy! Let's find the treasure." | routeSound .treasure (kit plays it at the main action) | 3 | pending |
+| `kineticSand` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Squish, roll and shape the sand!" | routeSound .sand (kit plays it at the main action) | 3 | pending |
+| `spaceStation` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Three, two, one, blast off!" | 1 own sound call sites | 2 | pending |
+| `fantasyCastle` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Open the castle doors!" | routeSound .magic (kit plays it at the main action) | 3 | pending |
+| `happyFarm` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Good morning, farm! Who's hungry?" | routeSound .moo (kit plays it at the main action) | 3 | pending |
+| `musicalWaterPark` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Tap the fountains to make music!" | 1 own sound call sites | 3 | pending |
+| `animalKingdom` | premium | 6 own speech call sites; invitation: "Who's hiding in the bushes?" | 4 own sound call sites | 3 | pending |
+| `toyWorkshop` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Let's fix the toys together!" | routeSound .click (kit plays it at the main action) | 3 | pending |
+| `paintStudio` | premium | kit lines: doneLine, line, welcomeLine; invitation: "Pick a colour and paint!" | routeSound .paint (kit plays it at the main action) | 3 | pending |
+| `abc` | original | 4 own speech call sites; invitation: "Tap a letter to hear it!" | 2 own sound call sites | 3 | pending |
+| `traceLetters` | original | 3 own speech call sites; invitation: "Trace along the track with your finger." | 3 own sound call sites | 3 | pending |
+| `counting` | original | 4 own speech call sites; invitation: "Tap each one to count!" | 2 own sound call sites | 3 | pending |
+| `colorsShapes` | original | 2 own speech call sites; invitation: "Find the colour and the shape!" | 2 own sound call sites | 3 | pending |
+| `colorSort` | original | 4 own speech call sites; invitation: "Put each ball in its colour bucket." | 7 own sound call sites | 3 | pending |
+| `shadowMatch` | original | 5 own speech call sites; invitation: "Drag each friend to its shadow." | 5 own sound call sites | 3 | pending |
+| `bodyParts` | original | 5 own speech call sites; invitation: "Touch the face. What's that called?" | 8 own sound call sites | 3 | pending |
+| `feelings` | original | 4 own speech call sites; invitation: "Tap a face to show a feeling." | 1 own sound call sites | 3 | pending |
+| `animalSafari` | original | 5 own speech call sites; invitation: "Tap an animal to meet it!" | 3 own sound call sites | 3 | pending |
 | `shapeCatcher` | original | invitation: "Catch the falling shapes!" | 5 own sound call sites | 3 | pending |
 | `bubblePop` | original | invitation: "Pop, pop, pop the bubbles!" | 1 own sound call sites | 3 | pending |
-| `flush` | original | 3 own speech call sites; invitation: "Pull the handle. Flush!" | 7 own sound call sites | 0 | pending |
-| `bath` | original | 2 own speech call sites; invitation: "Splish splash, bath time!" | 6 own sound call sites | 0 | pending |
-| `dinoStomp` | original | 4 own speech call sites; invitation: "Stomp, stomp! Tap the dinosaurs." | 6 own sound call sites | 0 | pending |
+| `flush` | original | 3 own speech call sites; invitation: "Pull the handle. Flush!" | 7 own sound call sites | 3 | pending |
+| `bath` | original | 2 own speech call sites; invitation: "Splish splash, bath time!" | 6 own sound call sites | 3 | pending |
+| `dinoStomp` | original | 4 own speech call sites; invitation: "Stomp, stomp! Tap the dinosaurs." | 6 own sound call sites | 3 | pending |
 | `piano` | original | invitation: "Tap the keys to play a tune!" | 2 own sound call sites | 3 | pending |
 | `soundboard` | original | invitation: "Tap a pad to make a silly sound!" | 2 own sound call sites | 3 | pending |
 | `fingerPaint` | original | invitation: "Draw with your finger!" | 1 own sound call sites | 3 | pending |
 | `balloon` | original | invitation: "Pump the balloon. Bigger, bigger!" | 5 own sound call sites | 3 | pending |
-| `fireworks` | original | 1 own speech call sites; invitation: "Tap the sky for fireworks!" | 2 own sound call sites | 0 | pending |
-| `monster` | original | 4 own speech call sites; invitation: "Feed the hungry monster!" | 6 own sound call sites | 0 | pending |
+| `fireworks` | original | 1 own speech call sites; invitation: "Tap the sky for fireworks!" | 2 own sound call sites | 3 | pending |
+| `monster` | original | 4 own speech call sites; invitation: "Feed the hungry monster!" | 6 own sound call sites | 3 | pending |
 | `jelly` | original | invitation: "Poke the jelly. Wibble wobble!" | 5 own sound call sites | 3 | pending |
 | `peekaboo` | original | invitation: "Who's hiding? Tap to find out!" | 5 own sound call sites | 3 | pending |
-| `chainPop` | original | 3 own speech call sites; invitation: "Pop one and watch them all go!" | 4 own sound call sites | 0 | pending |
-| `spaceZoom` | original | 3 own speech call sites; invitation: "Zoom the rocket through the stars!" | 6 own sound call sites | 0 | pending |
+| `chainPop` | original | 3 own speech call sites; invitation: "Pop one and watch them all go!" | 4 own sound call sites | 3 | pending |
+| `spaceZoom` | original | 3 own speech call sites; invitation: "Zoom the rocket through the stars!" | 6 own sound call sites | 3 | pending |
 | `spinningWheel` | original | invitation: "Spin the wheel. Where will it stop?" | 3 own sound call sites | 3 | pending |
 | `kaleidoscope` | original | invitation: "Draw and watch the pattern grow!" | 2 own sound call sites | 3 | pending |

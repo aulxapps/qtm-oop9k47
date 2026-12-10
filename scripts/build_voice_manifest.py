@@ -109,6 +109,7 @@ def speak_as(e):
     if e['category'] == 'letter name': return AU_LETTERS[e['key'].split('.')[2]]
     t = e['text'].strip()
     return t if t[-1:] in '.!?' else t + '.'          # a full stop gives single words a natural, finished ending
+RECORDED_REACTION_GAMES = {'bubblePop', 'piano', 'soundboard', 'fingerPaint', 'balloon', 'jelly', 'peekaboo', 'shapeCatcher', 'spinningWheel', 'kaleidoscope'}
 FLAGSHIP_LINES = {'ultimatePoopMachine'}   # flagships rebuilt bespoke; their spoken lines are recorded (owner, 17:16)
 LAUNCH_CATS = ['onboarding', 'celebration', 'mascot reaction', 'gentle retry', 'praise', 'feedback', 'route invitation', 'route reaction', 'letter name', 'number', 'shape', 'colour', 'word', 'game line']
 AUDIO_EXT = ('.wav', '.m4a', '.mp3', '.caf', '.aiff', '.aac')
@@ -121,6 +122,9 @@ def launch_ok(e):
     if e['category'] == 'number' and int(e['key'].split('.')[-1]) > 20: return False
     if e['category'] == 'word' and e['key'].split('.')[-1] not in LAUNCH_WORDS: return False
     if e['category'] == 'game line': return e['key'].split('.')[1] in FLAGSHIP_LINES   # bespoke flagships' own lines
+    # Route reactions: only the first ten reaction games keep recording slots (budget planned 6 Dec). The reaction lines
+    # added for the other 79 games (ChatGPT per-game review, 10 Dec) stay device speech so the 500-file cap holds.
+    if e['category'] == 'route reaction': return e['key'].split('.')[1] in RECORDED_REACTION_GAMES
     # Praise: only lines the app can say verbatim today ("Yes!", "Brilliant!"...). Composed praise ("Wow, you did it!")
     # stays device speech, and the effort/round/trip/made bank lines are not spoken by any game yet.
     if e['category'] == 'praise' and not e['key'].startswith('praise.opener.'): return False

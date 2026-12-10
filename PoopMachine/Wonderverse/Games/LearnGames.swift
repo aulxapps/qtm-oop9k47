@@ -604,6 +604,7 @@ final class WritingGardenScene: PlaygroundScene {
     override func handleTap(at p: CGPoint) -> Bool { false }
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        notePlay()                                                // tracing counts towards the run of play
         guard traceTouch == nil, let t0 = touches.first else { return }
         let p = t0.location(in: self)
         if replayBadge.contains(p) { replayPrompt(); return }

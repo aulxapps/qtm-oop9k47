@@ -1,0 +1,206 @@
+ChatGPT said:
+
+[bath]
+
+Polish: Scrubbing creates foam precisely beneath finger movements; tapping the rubber duck makes it bob and squeak; rinsing gradually removes bubbles before the character performs a happy splash.
+
+Art: obj_plush_bath_rubber_duck.png, obj_stitched_bath_sponge.png.
+
+Sound: Scrubbing — bubbly squeaks; duck tapping — gentle rubber squeak; splashing — layered water droplets.
+
+Music: Happy bubbly bath time, 86 BPM, G major, ukulele, marimba, soft shaker.
+
+Lines: "Splish splash, little cutie!" / "Look at those lovely bubbles!" / "All clean and cuddly!"
+
+Animation: bath_oopsy_bubble_hat.png — Oopsy smiling with a pile of foam on its head.
+
+[dinoStomp]
+
+Polish: Each dinosaur performs a distinct stomp animation based on its size; stomping leaves temporary pastel footprints; tapping different dinosaurs creates playful rhythmic combinations without shaking the screen.
+
+Art: obj_plush_dinosaur_footprint.png, dinoStomp_pastel_fern_cluster.png.
+
+Sound: Small dinosaur — light wooden tap; large dinosaur — cushioned bass thump; dinosaur reaction — friendly synthesised chirrup.
+
+Music: Bouncy prehistoric playground, 104 BPM, C major, bass marimba, soft toms, wooden flute.
+
+Lines: "Stomp those little dinosaur feet!" / "Boom! What a big footprint!" / "Let's do the dinosaur dance!"
+
+Animation: dinoStomp_oopsy_stomping.png — Oopsy lifting one foot in an exaggerated playful stomp.
+
+[piano]
+
+Polish: Keys depress visibly and illuminate when touched; support simultaneous notes and finger glides; offer an optional guided melody using slowly glowing keys without timing requirements.
+
+Art: obj_plush_piano_musical_note.png, piano_stitched_keyboard_frame.png.
+
+Sound: Key press — warm tuned piano note; alternate instrument — rounded marimba tone; guided melody completion — gentle resolving chord.
+
+Music: Creative musical playground, 80 BPM, C major, felt piano, kalimba, celesta; stop backing music during free play.
+
+Lines: "Make your own little song!" / "What a beautiful sound!" / "You're a wonderful little musician!"
+
+Animation: piano_oopsy_playing_keys.png — Oopsy sitting with both hands poised over piano keys.
+
+[soundboard]
+
+Polish: Each sound pad squashes and rebounds when tapped; display a matching animated picture during playback; limit overlapping sounds and use gentle volume normalisation to prevent sudden loudness.
+
+Art: obj_plush_silly_sound_horn.png, obj_stitched_squeaky_toy.png.
+
+Sound: Horn pad — rounded two-note honk; spring pad — playful pitch-bending boing; bubble pad — soft bubbling cascade.
+
+Music: Silly sound laboratory, 96 BPM, F major, marimba, rounded synth plucks, woodblocks; duck during sound effects.
+
+Lines: "What silly sound comes next?" / "Boing! That was funny!" / "Let's make another silly noise!"
+
+Animation: soundboard_oopsy_surprised_ears.png — Oopsy smiling with hands beside its ears.
+
+[fingerPaint]
+
+Polish: Interpolate touch points into smooth textured brush strokes; offer chunky brush, rainbow brush and soft stamp modes; preserve artwork locally between sessions with simple undo and clear controls.
+
+Art: obj_plush_rainbow_crayon.png, obj_stitched_flower_paint_stamp.png.
+
+Sound: Drawing — quiet textured swish; colour selection — soft pitched pluck; stamping — cushioned pop.
+
+Music: Calm creative exploration, 66 BPM, C major, felt piano, harp, kalimba.
+
+Lines: "Draw whatever makes you smile!" / "Look at your lovely colours!" / "That's your special creation!"
+
+Animation: fingerPaint_oopsy_painted_finger.png — Oopsy holding up one finger covered in pastel paint.
+
+[balloon]
+
+Polish: Each pump increases balloon size with elastic deformation; balloon gently wobbles as it grows; maximum inflation triggers a soft confetti puff and resets without startling sounds or flashing.
+
+Art: obj_plush_balloon_air_pump.png, obj_pearlescent_pastel_balloon.png.
+
+Sound: Pumping — soft airy whoosh; stretching — gentle rubber squeak; bursting — rounded bubbly pop.
+
+Music: Playful anticipation, 94 BPM, G major, ukulele, celesta, soft marimba.
+
+Lines: "Bigger, bigger, little balloon!" / "Look how round it's getting!" / "Oops! What a funny pop!"
+
+Animation: balloon_oopsy_pumping.png — Oopsy leaning over a pastel balloon pump.
+
+[fireworks]
+
+Polish: Each tap launches a slowly expanding pastel flower-shaped sparkle; offer heart, star and rainbow burst patterns; limit simultaneous effects and use static blooming shapes under Reduce Motion. Avoid flashing and real-world explosive imagery.
+
+Art: obj_plush_firework_star.png, obj_pearlescent_sparkle_flower.png.
+
+Sound: Launch — gentle rising whistle; bloom — soft celesta cluster; fading — delicate shimmering chime.
+
+Music: Magical sky celebration, 76 BPM, D major, harp, celesta, warm synth pads.
+
+Lines: "Make the little sky sparkle!" / "Look at those magical colours!" / "Beautiful stars everywhere!"
+
+Animation: fireworks_oopsy_looking_up.png — Oopsy gazing upwards with delighted eyes.
+
+[monster]
+
+Polish: Monster opens its mouth when food approaches; accepted food triggers gentle chewing and tummy movements; different foods produce playful expressions without labelling foods or children as good or bad.
+
+Art: obj_plush_monster_snack_bowl.png, obj_stitched_pastel_sandwich.png.
+
+Sound: Food pickup — soft pop; chewing — playful cushioned crunch; satisfied reaction — gentle comic burble.
+
+Music: Silly monster picnic, 98 BPM, F major, bass marimba, ukulele, rounded synth bass.
+
+Lines: "Someone's got a rumbly tummy!" / "Nom, nom, nom!" / "That was a lovely snack!"
+
+Animation: monster_monster_happy_full.png — Existing monster smiling contentedly with hands on its tummy.
+
+[jelly]
+
+Polish: Touch creates local jelly deformation followed by damped spring movement; dragging stretches the jelly within safe visual limits; simultaneous touches create interacting ripples without permanent distortion.
+
+Art: obj_pearlescent_pastel_jelly.png, jelly_plush_dessert_plate.png.
+
+Sound: Poking — soft watery pluck; stretching — gentle pitch glide; settling — quiet bubbly wobble.
+
+Music: Relaxing squishy sensory play, 72 BPM, C major, kalimba, rounded sine plucks, soft marimba.
+
+Lines: "Wibble wobble, little jelly!" / "Look how squishy it is!" / "Give it another gentle poke!"
+
+Animation: jelly_oopsy_poking_jelly.png — Oopsy leaning forward with one finger pressing into jelly.
+
+[peekaboo]
+
+Polish: Hidden characters occasionally reveal a tiny ear or hand as a hint; tapping opens the hiding place and triggers a happy character reaction; allow children to close and reopen hiding places freely.
+
+Art: peekaboo_plush_hiding_curtain.png, obj_stitched_peekaboo_blanket.png.
+
+Sound: Hiding — gentle fabric rustle; reveal — playful two-note chime; character greeting — soft synthesised giggle.
+
+Music: Gentle playful anticipation, 78 BPM, G major, pizzicato strings, kalimba, soft flute.
+
+Lines: "Where did our friend go?" / "Peekaboo! I see you!" / "Let's hide and play again!"
+
+Animation: peekaboo_oopsy_covering_eyes.png — Oopsy covering both eyes with its hands.
+
+[chainPop]
+
+Polish: Popping one bubble sends a visible expanding ripple towards neighbouring bubbles; chain reactions progress with short staggered delays; cap simultaneous effects and replenish bubbles gently without scores or streaks.
+
+Art: obj_pearlescent_chain_bubble.png, obj_pastel_ripple_ring.png.
+
+Sound: Initial pop — rounded pluck; chain reaction — ascending pentatonic cascade; final bubble — warm resolving bell.
+
+Music: Bouncy sensory discovery, 88 BPM, D major pentatonic, marimba, celesta, soft sine plucks.
+
+Lines: "One little pop starts everything!" / "Pop, pop, pop, pop!" / "Look at that lovely ripple!"
+
+Animation: chainPop_oopsy_excited_clap.png — Oopsy clapping excitedly while watching bubbles.
+
+[spaceZoom]
+
+Polish: Rocket follows finger movement with gentle acceleration and smoothing; passing stars produces short colourful trails; planets trigger friendly discovery animations without collisions, damage or failure states.
+
+Art: obj_plush_pastel_space_comet.png, spaceZoom_pearlescent_ringed_planet.png.
+
+Sound: Rocket movement — soft continuous synth hum; star collection — delicate bell; planet discovery — dreamy ascending chord.
+
+Music: Dreamy cosmic adventure, 90 BPM, C major, warm synth pads, celesta, soft arpeggiator.
+
+Lines: "Zoom through the little stars!" / "Hello, beautiful space planet!" / "What a magical space journey!"
+
+Animation: spaceZoom_oopsy_rocket_riding.png — Oopsy seated happily inside a pastel rocket cockpit.
+
+[spinningWheel]
+
+Polish: Swipe strength controls bounded wheel speed; smooth deceleration ends with a gentle pointer bounce; every segment reveals an equally delightful character reaction. Avoid prizes, rarity, near-miss manipulation and reward pressure.
+
+Art: spinningWheel_plush_flower_pointer.png, spinningWheel_stitched_wheel_centre.png.
+
+Sound: Spinning — soft rhythmic wooden ticks; slowing — gradually spaced plucks; stopping — warm two-note chime.
+
+Music: Cheerful discovery carousel, 92 BPM, F major, music box, ukulele, marimba.
+
+Lines: "Round and round it goes!" / "Who will we meet today?" / "Hello, lovely little friend!"
+
+Animation: spinningWheel_oopsy_wheel_spin.png — Oopsy reaching forward with one hand in a spinning gesture.
+
+[kaleidoscope]
+
+Polish: Mirror each finger stroke across six symmetrical axes using a shared render texture; offer flower, star and circular symmetry modes; allow gentle colour blending and locally preserve the latest creation. Avoid rapid rotation or flashing.
+
+Art: obj_pearlescent_kaleidoscope_gem.png, obj_plush_symmetry_flower.png.
+
+Sound: Drawing — delicate shimmering texture; symmetry change — soft harp pluck; colour change — tuned celesta note.
+
+Music: Dreamy artistic relaxation, 60 BPM, G major, harp, celesta, warm ambient pads.
+
+Lines: "Watch your little pattern grow!" / "So many beautiful shapes!" / "You made something magical!"
+
+Animation: kaleidoscope_oopsy_amazed.png — Oopsy gazing at a colourful symmetrical pattern with hands clasped.
+
+Do you like this personality?
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Instant

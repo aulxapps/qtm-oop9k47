@@ -1,5 +1,5 @@
 route_id,group,title,world,Phonics_calls,FunnyVoice_calls,LearningNarrator_calls,RouteAudio_calls,distinct_written_lines,speaks,character_voices
-alphabetVillage,premium,Magical Alphabet Village,learn,13,0,0,0,7,yes,none (all characters share the device voices)
+alphabetVillage,premium,Magical Alphabet Village,learn,13,0,0,1,7,yes,none (all characters share the device voices)
 phonicsExpress,premium,Phonics Express,learn,6,0,1,0,1,yes,none (all characters share the device voices)
 first500Words,premium,My First 500 Words,learn,7,0,3,0,2,yes,none (all characters share the device voices)
 writingGarden,premium,Magic Writing Garden,learn,3,0,1,0,0,yes,none (all characters share the device voices)
@@ -31,7 +31,7 @@ buildARobot,premium,Build a Robot,learn,3,0,1,0,0,yes,none (all characters share
 whatHappensNext,premium,What Happens Next?,learn,3,0,7,0,0,yes,none (all characters share the device voices)
 oppositesAdventure,premium,Opposites Adventure,learn,3,0,7,0,0,yes,none (all characters share the device voices)
 aroundTheWorld,premium,Around the World,learn,3,0,7,0,0,yes,none (all characters share the device voices)
-carWash,premium,Ultimate Car Wash,fun,0,6,0,0,4,yes,none (all characters share the device voices)
+carWash,premium,Ultimate Car Wash,fun,0,6,0,1,4,yes,none (all characters share the device voices)
 wonderMachine,premium,The Wonder Machine,fun,3,0,0,0,2,yes,none (all characters share the device voices)
 oceanParadise,premium,Ocean Paradise,fun,3,0,0,0,3,yes,none (all characters share the device voices)
 dinoNursery,premium,Dinosaur Nursery,fun,5,0,0,0,5,yes,none (all characters share the device voices)

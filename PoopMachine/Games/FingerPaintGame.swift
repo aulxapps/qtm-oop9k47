@@ -4,6 +4,7 @@ import SwiftUI
 /// gentle chimes that rise in pitch toward the top. Brushes: rainbow, neon, sparkle, emoji stamps.
 /// Because painting is all dragging, card swipes only start from the edge strips (shown as chevrons).
 final class FingerPaintGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
     private var strokesSinceLine = 0
     private struct Segment { var a: CGPoint; var b: CGPoint; var color: Color; var width: CGFloat; var born: Double }

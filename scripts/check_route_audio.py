@@ -64,6 +64,13 @@ if not re.search(r'var routeSound: RouteSound \{ \.none \}', read('PoopMachine/W
     fail('PlaygroundScene.routeSound default missing')
 QUIZ_OK = 'class QuizGameScene: ChoiceGameScene' in ''.join(SRC.values())
 
+# the Choice/Quiz kit speaks the game's reaction at a finished trip and the Steps kit at a finished make, in place of
+# the generic cheer (one sequence, so it never overlaps the kit's own speech)
+KIT_TAKES = ('celebration = RouteAudio.shared.takeReaction() ?? FeedbackVoice.pick(FeedbackVoice.trip)' in helpers and
+             '.line(RouteAudio.shared.takeReaction() ?? FeedbackVoice.pick(FeedbackVoice.made))' in helpers)
+# the shared bases: after a run of 12 touches, once the child pauses 2.5 s, RouteAudio may say a rare reaction
+QUIET_MINI = 'if reactsOnQuietPlay, playsSinceLine >= 12, time - lastTouchTime > 2.5 { playsSinceLine = 0; RouteAudio.shared.react() }' in read('PoopMachine/Engine/MiniGame.swift')
+QUIET_PLAY = 'if reactsOnQuietPlay, playsSinceLine >= 12, CACurrentMediaTime() - lastPlayAt > 2.5 { playsSinceLine = 0; RouteAudio.shared.react() }' in read('PoopMachine/Wonderverse/Kit/Playground.swift')
 GUARD = re.compile(r'SinceLine >= \d+|play\(\.tada\)|winner = |play\(\.pop\(4\)\)')   # a counted run of play, a completion fanfare, a result, a burst
 manifest, changed = [], []
 for group, gid, title, world, cls in routes:
@@ -85,7 +92,11 @@ for group, gid, title, world, cls in routes:
     react_sites = [m.start() for m in re.finditer(r'RouteAudio\.shared\.react\(\)', body)]
     inv, reacts = LINES.get(gid, ('', []))
     if react_sites and not reacts: fail(f'{gid}: calls react() but has no reaction lines')
-    if reacts and not react_sites: fail(f'{gid}: has reaction lines but no react() hook in {cls}')
+    kit_hook = bool(set(chain) & {'ChoiceGameScene', 'StepsGameScene'}) and KIT_TAKES
+    off = 'override var reactsOnQuietPlay: Bool { false }' in body
+    base_hook = not kit_hook and not off and (('MiniGame' in chain and QUIET_MINI) or ('PlaygroundScene' in chain and QUIET_PLAY))
+    if reacts and not react_sites and not kit_hook and not base_hook: fail(f'{gid}: has reaction lines but no react() hook in {cls}')
+    if react_sites and base_hook: fail(f'{gid}: reacts at its own moments but leaves the quiet-play reaction on (lines could double up)')
     for p in react_sites:
         ctx = body[max(0, body.rfind('\n', 0, max(0, p - 400))): body.find('\n', p)]
         tail = '\n'.join(ctx.split('\n')[-4:])

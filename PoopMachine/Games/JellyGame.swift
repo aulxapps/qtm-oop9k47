@@ -4,6 +4,7 @@ import SwiftUI
 /// (big jellies sing low, small ones high), tap to make it jump, grab to carry it, fling it to bounce
 /// off the walls and squish into its friends. Their eyes follow your finger.
 final class JellyGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
     private var pokesSinceLine = 0
     private static let n = 28

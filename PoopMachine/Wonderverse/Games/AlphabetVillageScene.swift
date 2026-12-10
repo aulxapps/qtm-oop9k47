@@ -9,6 +9,8 @@ import UIKit
 /// GUIDED mode is optional (Panda button): Panda suggests a letter; finding it fills the star jar.
 /// Nothing ever blocks exploring.
 final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
+    private var playsSinceLine = 0                       // RouteAudio: a run of play, then quiet, may earn a rare reaction
+    private var lastPlayAt: TimeInterval = 0
     struct Thing { let word: String; let art: String; let behaviour: PlayBehaviour }
     struct Letter { let letter: Character; let things: [Thing] }
 
@@ -502,6 +504,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     // MARK: Frame
 
     override func tick(_ dt: TimeInterval) {
+        if playsSinceLine >= 12, CACurrentMediaTime() - lastPlayAt > 2.5 { playsSinceLine = 0; RouteAudio.shared.react() }   // a run of play, then quiet
         guard built, !houses.isEmpty else { return }
         roomPlay?.update(dt)
         if CalmMotion.enabled { velocity = 0 }          // Reduce Motion: the street stops where the finger lets go
@@ -524,6 +527,7 @@ final class AlphabetVillageScene: WonderScene, PlaygroundDelegate {
     // MARK: Touch
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        playsSinceLine += touches.count; lastPlayAt = CACurrentMediaTime()
         for touch in touches {
             if let r = room, let pg = roomPlay {
                 // hit radius measured on screen (50 pt) whatever the room / camera scale

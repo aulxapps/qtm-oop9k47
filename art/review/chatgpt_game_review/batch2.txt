@@ -1,0 +1,219 @@
+ChatGPT said:
+
+[seedToFlower]
+
+Polish: Correct answers advance a visible plant through seed, sprout, leaves, bud and flower; watering droplets disappear into soil; completed flowers gently sway during the existing celebration.
+
+Art: obj_seedling_pot.png, obj_flower_bud.png.
+
+Sound: Watering — delicate droplets; sprouting — rising wooden pluck; blooming — soft harp flourish.
+
+Music: Peaceful garden, 72 BPM, G major, kalimba, harp, bamboo flute.
+
+Lines: "Our little seed is growing!" / "Plants need water and sunshine." / "Look at your beautiful flower!"
+
+Animation: seedToFlower_oopsy_watering.png — Oopsy leaning forward with a watering can.
+
+[wildlifeDiscovery]
+
+Polish: Correct animals perform species-specific movements using existing sprites; display their natural habitat behind them; collect five animal footprints during each trip. Keep animal encounters observational.
+
+Art: wildlifeDiscovery_eucalyptus_tree.png, wildlifeDiscovery_pastel_outback.png.
+
+Sound: Discovery — soft bell; kangaroo hopping — cushioned boing; habitat reveal — gentle leaf rustling.
+
+Music: Australian nature adventure, 78 BPM, D major, acoustic guitar, wooden flute, soft percussion.
+
+Lines: "Look who's hiding there!" / "Let's watch from far away." / "Wonderful wildlife discovery!"
+
+Animation: wildlifeDiscovery_oopsy_binoculars.png — Oopsy looking through pastel binoculars.
+
+[oceanLab]
+
+Polish: Correct sea creatures gently swim into an observation window; release three tappable bubbles after each correct answer; gradually reveal a colourful coral reef across five rounds.
+
+Art: oceanLab_pastel_coral_reef.png, obj_pearlescent_seashell.png.
+
+Sound: Bubble popping — rounded water pop; swimming — soft watery sweep; discovery — underwater bell.
+
+Music: Dreamy underwater exploration, 66 BPM, F major, harp, celesta, warm sine pads.
+
+Lines: "Who's swimming over there?" / "Hello, little ocean friend!" / "The ocean is full of wonders!"
+
+Animation: oceanLab_oopsy_diving.png — Oopsy wearing a pastel diving mask.
+
+[feelingsVillage]
+
+Polish: Correct answers reveal a gentle facial reaction matching the emotion; present supportive responses to sadness and anger; complete each trip by gathering five pastel heart tokens, regardless of emotions explored.
+
+Art: obj_stitched_comfort_heart.png, feelingsVillage_cosy_cushion.png.
+
+Sound: Emotion discovery — warm piano note; comforting — soft fabric rustle; completion — gentle two-note chime.
+
+Music: Reassuring and affectionate, 60 BPM, C major, felt piano, harp, warm pads.
+
+Lines: "All feelings are okay." / "Sometimes we need a cuddle." / "Thank you for being kind."
+
+Animation: feelingsVillage_oopsy_open_arms.png — Oopsy offering a comforting hug.
+
+[recyclingCentre]
+
+Polish: Correct items drop into their matching bins with cushioned motion; incorrect items return gently; each correct answer adds a flower to a community garden. Keep sorting rules consistent with the selected region.
+
+Art: obj_pastel_recycling_bin.png, obj_recycled_paper_bundle.png.
+
+Sound: Bin opening — soft hinge click; item dropping — padded thunk; garden growth — bright marimba pluck.
+
+Music: Cheerful community workshop, 90 BPM, G major, ukulele, woodblocks, marimba.
+
+Lines: "Where does this belong?" / "You're helping our planet!" / "Wonderful sorting, little helper!"
+
+Animation: recyclingCentre_oopsy_sorting.png — Oopsy holding a recyclable paper carton.
+
+[shadowTheatre]
+
+Polish: Generate silhouettes from existing sprite alpha masks using muted lavender; correct objects glide over matching silhouettes; reveal their full colours with a soft curtain-opening transition.
+
+Art: shadowTheatre_pastel_stage_curtain.png, obj_plush_theatre_lamp.png.
+
+Sound: Curtain opening — fabric swish; matching — soft wooden click; reveal — magical celesta chord.
+
+Music: Gentle theatrical mystery, 74 BPM, D major, pizzicato strings, celesta, bass marimba.
+
+Lines: "Who's hiding in the shadow?" / "Look at its shape." / "Surprise! You found it!"
+
+Animation: shadowTheatre_oopsy_peeking.png — Oopsy playfully peeking around a curtain.
+
+[whatHappensNext]
+
+Polish: Display the starting event as a short two-second animation; correct choices complete the cause-and-effect sequence; offer a replay button showing both events together.
+
+Art: obj_pastel_domino_block.png, obj_tipped_watering_can.png.
+
+Sound: Starting event — curious pluck; correct outcome — gentle rising sweep; sequence completion — resolving piano chord.
+
+Music: Curious storytelling, 80 BPM, C major, pizzicato strings, kalimba, soft flute.
+
+Lines: "What might happen next?" / "Let's see what happens!" / "You worked it out!"
+
+Animation: whatHappensNext_oopsy_thinking.png — Oopsy touching its chin thoughtfully.
+
+[oppositesAdventure]
+
+Polish: Demonstrate each opposite pair side by side after correct answers; animate spatial opposites using actual movement; allow children to tap either example to repeat its spoken word.
+
+Art: obj_open_plush_box.png, obj_closed_plush_box.png.
+
+Sound: Upward movement — rising glissando; downward movement — falling glissando; correct pair — complementary two-note chime.
+
+Music: Playful contrasts, 84 BPM, F major, high celesta, low marimba, pizzicato strings.
+
+Lines: "These two are opposites!" / "Up high, then down low!" / "You found the opposite!"
+
+Animation: oppositesAdventure_oopsy_reaching_up.png — Oopsy stretching both arms upwards.
+
+[aroundTheWorld]
+
+Polish: Correct answers reveal a landmark with gentle foreground movement; add one illustrated stamp to a pretend passport per round; move a toy aeroplane between destinations without timed interaction.
+
+Art: obj_pastel_travel_suitcase.png, obj_stitched_travel_passport.png.
+
+Sound: Passport stamp — cushioned thunk; flight — gentle airy sweep; destination arrival — warm bell chord.
+
+Music: Welcoming world adventure, 82 BPM, G major, acoustic guitar, flute, marimba.
+
+Lines: "Where shall we travel next?" / "Hello, beautiful new place!" / "What a wonderful world!"
+
+Animation: aroundTheWorld_oopsy_traveller.png — Oopsy holding a small pastel suitcase.
+
+[roadSafetyTown]
+
+Polish: Correct safety choices demonstrate stopping, looking, listening and crossing with a grown-up; vehicles remain stationary during demonstrations; use labelled symbols alongside colours for traffic signals.
+
+Art: roadSafetyTown_zebra_crossing.png, obj_pastel_traffic_signal.png — peach stop lens with STOP label added in code.
+
+Sound: Stopping — soft wooden tap; safe crossing — gentle footsteps; correct decision — warm bell.
+
+Music: Calm neighbourhood, 72 BPM, C major, ukulele, felt piano, soft woodblocks.
+
+Lines: "Always cross with a grown-up." / "Stop, look and listen." / "That was a safe choice!"
+
+Animation: roadSafetyTown_oopsy_stop_gesture.png — Oopsy holding one palm forward.
+
+[memoryMansion]
+
+Polish: Reveal objects with a gentle sequential bounce; cover them using stitched fabric panels; provide unlimited preview replay without penalties, especially for younger children.
+
+Art: memoryMansion_plush_window_shutter.png, obj_stitched_memory_key.png.
+
+Sound: Object reveal — individual kalimba plucks; panel closing — fabric swish; correct recall — soft bell chord.
+
+Music: Cosy curiosity, 68 BPM, D major, kalimba, felt piano, pizzicato strings; mute during memorisation.
+
+Lines: "Take your time remembering." / "Want another little look?" / "You remembered it!"
+
+Animation: memoryMansion_oopsy_remembering.png — Oopsy smiling with one finger beside its temple.
+
+[musicalRainbow]
+
+Polish: Assign consistent musical notes to each rainbow colour; correct choices illuminate matching arches; completing five rounds plays an original melody using the collected notes.
+
+Art: obj_plush_rainbow_xylophone.png, obj_pastel_musical_bell.png.
+
+Sound: Colour tap — tuned marimba note; correct match — harmonious two-note interval; completion — original five-note melody.
+
+Music: Playful musical discovery, 84 BPM, C major pentatonic, kalimba, celesta, xylophone; pause backing music during note challenges.
+
+Lines: "Every colour has a sound!" / "Listen to your lovely music!" / "You're a little musician!"
+
+Animation: musicalRainbow_oopsy_conducting.png — Oopsy conducting with a pastel baton.
+
+[animalDoctor]
+
+Polish: Stethoscope placement reveals a gently pulsing heart; bandages wrap progressively around the appropriate area; completed patients relax and smile during the existing 2.4-second celebration.
+
+Art: obj_plush_stethoscope.png, obj_pastel_medical_bandage.png.
+
+Sound: Heartbeat — soft double thump; bandaging — fabric rustle; recovery — comforting harp chord.
+
+Music: Caring and reassuring, 62 BPM, F major, felt piano, harp, soft flute.
+
+Lines: "Let's help our little friend." / "Such gentle, caring hands!" / "Our friend feels better now."
+
+Animation: animalDoctor_oopsy_stethoscope.png — Oopsy wearing a pastel stethoscope.
+
+[pottyAdventure]
+
+Polish: Highlight each routine step with a gentle outline; reuse existing approved Plop artwork for the potty event; handwashing shows bubbles gradually clearing during a 20-second guided scrub. No pressure, failure sounds or timed potty performance.
+
+Art: obj_pastel_potty_step_stool.png, obj_plush_soap_dispenser.png.
+
+Sound: Potty event — soft plop; flushing — gentle water swirl; handwashing — bubbly pops.
+
+Music: Comforting and playful, 76 BPM, C major, ukulele, kalimba, soft marimba.
+
+Lines: "It's okay to take your time." / "Now let's wash our hands." / "Wonderful practising, little one!"
+
+Animation: pottyAdventure_oopsy_handwashing.png — Oopsy rubbing soapy hands together.
+
+[healthyHabits]
+
+Polish: Toothbrushing gradually clears illustrated tooth surfaces, with a two-minute real-life brushing reminder; handwashing uses a 20-second bubble countdown and includes rinsing before drying; healthy snacks trigger gentle chewing reactions.
+
+Art: obj_plush_toothbrush.png, obj_pastel_healthy_snack_plate.png.
+
+Sound: Brushing — soft rhythmic swishes; scrubbing — gentle bubbles; munching — quiet crunchy taps.
+
+Music: Fresh morning happiness, 86 BPM, G major, ukulele, xylophone, soft shaker.
+
+Lines: "Brush every little tooth." / "Rinse those bubbles away!" / "Happy, healthy little habits!"
+
+Animation: healthyHabits_oopsy_brushing_teeth.png — Oopsy holding a toothbrush beside its smiling mouth.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Instant

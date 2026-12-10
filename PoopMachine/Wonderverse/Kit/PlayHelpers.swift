@@ -78,6 +78,7 @@ final class HomingItems {
 /// (ChoicePacing), a hint after two wrong choices, progress dots, a star for finished trips, VoiceOver actions.
 /// Subclasses supply the rounds and the pictures.
 class ChoiceGameScene: PlaygroundScene {
+    override var reactsOnQuietPlay: Bool { false }   // the kit speaks the game's reaction at a finished trip / make
     // What a subclass provides
     var choiceCount: Int { 3 }
     var promptShare: CGFloat { 0.5 }
@@ -258,7 +259,7 @@ class ChoiceGameScene: PlaygroundScene {
         if advanceRound() {
             if !tripsKey.isEmpty { let d = UserDefaults.standard; d.set(d.integer(forKey: tripsKey) + 1, forKey: tripsKey) }
             Sfx.chime(91); Burst.emit(.stars, at: .zero, in: self, count: 16)
-            prefix = tripLine; celebration = FeedbackVoice.pick(FeedbackVoice.trip)
+            prefix = tripLine; celebration = RouteAudio.shared.takeReaction() ?? FeedbackVoice.pick(FeedbackVoice.trip)   // the game's own reaction when it may speak one
             MascotEvent.tripComplete.post()                          // Oopsy celebrates the finished trip
         }
         moving = true
@@ -282,6 +283,7 @@ class ChoiceGameScene: PlaygroundScene {
 /// things to carry (tap them or carry them up) or one big button to press. Subclasses supply the plans, the words
 /// and how the stage looks after each step.
 class StepsGameScene: PlaygroundScene {
+    override var reactsOnQuietPlay: Bool { false }   // the kit speaks the game's reaction at a finished trip / make
     // What a subclass provides
     var plans: [[MakeStep]] { [] }
     var standIns: [String: String] { [:] }
@@ -388,7 +390,7 @@ class StepsGameScene: PlaygroundScene {
             items.clear(in: playground); actionNode.removeAllActions(); actionNode.removeAllChildren(); redraw()
             Sfx.chime(91); Burst.emit(.stars, at: heroCentre, in: self, count: 14)
             if LearningNarration.enabled { say(doneLine) }
-            else { Phonics.shared.play([.line(doneLine), .line(FeedbackVoice.pick(FeedbackVoice.made))]); lastLine = t }   // the game's line, then the cheer
+            else { Phonics.shared.play([.line(doneLine), .line(RouteAudio.shared.takeReaction() ?? FeedbackVoice.pick(FeedbackVoice.made))]); lastLine = t }   // the game's line, then the cheer
             MascotEvent.madeSomething.post()
         case .ignored: return
         }

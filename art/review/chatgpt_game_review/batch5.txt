@@ -1,0 +1,219 @@
+ChatGPT said:
+
+[interactiveDollhouse]
+
+Polish: Room selection opens miniature doors with gentle depth animation; furniture responds to taps with individual movements; bedtime gradually dims the room to pastel lavender while characters settle into bed.
+
+Art: interactiveDollhouse_plush_bedside_lamp.png, obj_stitched_miniature_teapot.png.
+
+Sound: Door opening — soft wooden creak; cooking — gentle bubbling; bedtime — delicate music-box chime.
+
+Music: Cosy miniature home, 68 BPM, F major, felt piano, music box, acoustic guitar.
+
+Lines: "Which room shall we visit?" / "Dinner is ready, little friends!" / "Night-night, sleepy little house."
+
+Animation: interactiveDollhouse_oopsy_tucked_in.png — Oopsy tucked comfortably beneath a pastel blanket.
+
+[magicalBeach]
+
+Polish: Digging progressively reveals buried objects beneath a sand mask; sandcastle sections snap together with cushioned movement; toy boats gently rock on animated waves following finger gestures.
+
+Art: obj_plush_sandcastle_bucket.png, obj_stitched_pastel_sailboat.png.
+
+Sound: Digging — soft sandy crunch; castle patting — padded thump; sailing — gentle shoreline waves.
+
+Music: Sunny seaside holiday, 88 BPM, G major, ukulele, marimba, soft shaker.
+
+Lines: "Dig a little deeper!" / "What a beautiful sandcastle!" / "Look what the beach was hiding!"
+
+Animation: magicalBeach_oopsy_digging.png — Oopsy kneeling with a pastel beach shovel.
+
+[puppetTheatre]
+
+Polish: Curtains open smoothly after puppet selection; puppets perform individual dances synchronised with musical beats; the finale includes a gentle bow and softly appearing pastel stars.
+
+Art: puppetTheatre_plush_stage_curtain.png, obj_stitched_theatre_star.png.
+
+Sound: Curtain opening — fabric swish; puppet dancing — rhythmic wooden taps; final bow — gentle synthesised applause.
+
+Music: Whimsical miniature theatre, 92 BPM, C major, pizzicato strings, celesta, accordion synth.
+
+Lines: "The little show is starting!" / "Dance, dance, little puppet!" / "Take a beautiful bow!"
+
+Animation: puppetTheatre_oopsy_bowing.png — Oopsy performing a theatrical bow.
+
+[animalFashionStudio]
+
+Polish: Clothing layers snap onto character-specific attachment points; outfits move with gentle twirling animations; the photo step creates an illustrated in-game portrait with a decorative frame, without accessing the camera or photo library.
+
+Art: obj_plush_fashion_beret.png, animalFashionStudio_stitched_portrait_frame.png.
+
+Sound: Outfit placement — fabric flutter; twirling — sparkling sweep; pretend photo — soft camera-like click.
+
+Music: Playful fashion boutique, 100 BPM, F major, vibraphone, ukulele, soft funk bass.
+
+Lines: "Pick something you really love!" / "Twirl, little fashion star!" / "What a wonderful outfit!"
+
+Animation: animalFashionStudio_oopsy_runway_pose.png — Oopsy wearing a pastel scarf in a playful runway pose.
+
+[robotWorkshop]
+
+Polish: Screws visibly rotate and settle during tightening; polishing reveals moving pearl highlights; activation triggers sequential indicator lights followed by a short robot dance using existing sprites.
+
+Art: obj_plush_robot_screwdriver.png, robotWorkshop_pastel_diagnostic_panel.png.
+
+Sound: Screw tightening — rhythmic mechanical clicks; activation — ascending electronic chirps; dancing — playful synthesised boops.
+
+Music: Silly robotic workshop, 106 BPM, D major, rounded synth plucks, marimba, soft electronic percussion.
+
+Lines: "Twist that little screw!" / "Beep-boop! Our robot is ready!" / "Let's do the robot dance!"
+
+Animation: robotWorkshop_oopsy_robot_dance.png — Oopsy with bent elbows in a playful robotic pose.
+
+[pirateIsland]
+
+Polish: Sailing responds to gentle swipes across the water; digging reveals a treasure chest through progressively removed sand; opening the chest reveals pastel jewels and familiar toys without rarity tiers.
+
+Art: obj_plush_pirate_treasure_map.png, obj_stitched_pirate_hat.png.
+
+Sound: Sailing — gentle water lapping; digging — sandy wooden scrape; treasure opening — sparkling harp arpeggio.
+
+Music: Friendly island adventure, 94 BPM, G major, accordion synth, acoustic guitar, marimba.
+
+Lines: "Ahoy, little treasure hunter!" / "Dig, dig! Something's hiding!" / "We found the treasure together!"
+
+Animation: pirateIsland_oopsy_treasure_map.png — Oopsy wearing a pastel pirate hat and holding a map.
+
+[kineticSand]
+
+Polish: Finger pressure creates local indentations using a bounded deformation grid; moulds reveal clean stitched shapes when lifted; slicing separates sand into soft segments that children can squish back together.
+
+Art: obj_plush_sand_star_mould.png, obj_pastel_sand_roller.png.
+
+Sound: Squishing — soft granular compression; slicing — gentle sandy swish; mould release — cushioned suction pop.
+
+Music: Relaxing sensory playground, 64 BPM, C major, kalimba, felt piano, soft ambient pads.
+
+Lines: "Squish it however you like!" / "Look at your lovely shape!" / "Let's make something different!"
+
+Animation: kineticSand_oopsy_pressing_sand.png — Oopsy pressing both hands into a pastel sand mound.
+
+[spaceStation]
+
+Polish: Launch countdown illuminates three large indicators sequentially; docking uses generous magnetic alignment; floating objects respond to gentle taps with slow drifting motion. Planet hopping uses low-gravity arcs without camera shaking.
+
+Art: obj_plush_astronaut_helmet.png, spaceStation_pastel_docking_module.png.
+
+Sound: Countdown — three ascending tones; launch — soft rising engine rumble; docking — cushioned electronic click.
+
+Music: Magical space adventure, 78 BPM, D major, celesta, warm synth pads, soft arpeggiator.
+
+Lines: "Ready, little space explorer?" / "Three, two, one, blast off!" / "We're floating among the stars!"
+
+Animation: spaceStation_oopsy_zero_gravity.png — Oopsy wearing a pastel spacesuit with floating limbs.
+
+[fantasyCastle]
+
+Polish: Castle gates swing open with gentle layered depth; flags unfurl individually after placement; watering magical plants produces slowly blooming flowers and softly glowing pastel sparkles.
+
+Art: fantasyCastle_plush_royal_gateway.png, obj_stitched_royal_crown.png.
+
+Sound: Gate opening — soft wooden rumble; royal arrival — gentle trumpet-like flourish; magical blooming — harp glissando.
+
+Music: Enchanted royal adventure, 82 BPM, F major, harp, celesta, soft French horn synth.
+
+Lines: "Welcome to our magical castle!" / "Let the royal dancing begin!" / "Look at that garden sparkle!"
+
+Animation: fantasyCastle_oopsy_royal_wave.png — Oopsy wearing a pastel crown and waving.
+
+[happyFarm]
+
+Polish: Animals approach their feeding bowls and react happily; collecting eggs fills visible basket compartments; planted seeds progress through growing stages before harvest, with no waiting timers beyond short animations.
+
+Art: obj_plush_farm_feed_sack.png, obj_stitched_harvest_basket.png.
+
+Sound: Feeding — soft munching; egg collection — cushioned wooden pop; harvesting — gentle leafy rustle.
+
+Music: Sunny countryside morning, 90 BPM, G major, acoustic guitar, ukulele, wooden flute.
+
+Lines: "Breakfast time, little farm friends!" / "Look at those lovely eggs!" / "Our little garden is growing!"
+
+Animation: happyFarm_oopsy_farmer.png — Oopsy wearing a pastel straw hat and holding a carrot.
+
+[musicalWaterPark]
+
+Polish: Assign each fountain a consistent pentatonic note; fountain height responds to touch duration; completed slides trigger soft splash rings that expand and fade without covering interactive controls.
+
+Art: musicalWaterPark_plush_flower_fountain.png, obj_pastel_floating_ring.png.
+
+Sound: Fountain tapping — tuned watery pluck; sliding — gentle descending glissando; landing — bubbly splash chord.
+
+Music: Splashy musical playground, 100 BPM, C major pentatonic, marimba, steel-drum synth, ukulele; pause backing music during fountain play.
+
+Lines: "Make the fountains sing!" / "Whee! Here comes a splash!" / "That's your wonderful water music!"
+
+Animation: musicalWaterPark_oopsy_splashing.png — Oopsy sitting with both hands splashing water.
+
+[toyWorkshop]
+
+Polish: Broken toy components snap together with generous alignment tolerance; sanding and painting progressively reveal finished surfaces; stuffing visibly expands plush toys before a gentle hugging celebration.
+
+Art: obj_plush_toy_workshop_toolbox.png, obj_stitched_stuffing_bundle.png.
+
+Sound: Hammering — padded wooden taps; sanding — soft textured swish; finished toy — warm music-box flourish.
+
+Music: Cosy creative workshop, 86 BPM, D major, marimba, acoustic guitar, pizzicato strings.
+
+Lines: "Let's fix our little toy!" / "A little more soft stuffing!" / "Ready for a big cuddle!"
+
+Animation: toyWorkshop_oopsy_hugging_teddy.png — Oopsy affectionately hugging an approved teddy character.
+
+[paintStudio]
+
+Polish: Brush strokes use soft textured edges and interpolate between touch points; provide undo and clear controls with confirmation for clearing; completed artwork appears inside a stitched gallery frame for a gentle celebration.
+
+Art: obj_plush_artist_paint_palette.png, paintStudio_stitched_gallery_frame.png.
+
+Sound: Painting — gentle brush swish; colour selection — soft pitched pop; artwork hanging — warm celesta chord.
+
+Music: Peaceful artistic creativity, 72 BPM, F major, felt piano, harp, soft acoustic guitar.
+
+Lines: "Paint whatever makes you happy!" / "Such lovely little colours!" / "Your masterpiece is ready!"
+
+Animation: paintStudio_oopsy_artist.png — Oopsy wearing a pastel artist beret and holding a paintbrush.
+
+[bubblePop]
+
+Polish: Bubbles drift at varied gentle speeds and sizes; each touch creates a brief expanding ring and soft pastel droplets; occasionally introduce a larger bubble containing a familiar illustrated object. No timers, penalties or streak pressure.
+
+Art: obj_pearlescent_rainbow_bubble.png, obj_plush_bubble_flower.png.
+
+Sound: Small pop — high rounded pluck; large pop — warm low bubbly note; surprise reveal — delicate bell.
+
+Music: Light sensory happiness, 84 BPM, G major, kalimba, celesta, soft sine plucks.
+
+Lines: "Pop those little bubbles!" / "Here comes a big one!" / "Bubbly, wobbly, pop!"
+
+Animation: bubblePop_oopsy_reaching_bubble.png — Oopsy reaching upwards towards a floating bubble.
+
+[flush]
+
+Polish: Handle movement starts one complete flush cycle; animate a gentle spiral using layered water sprites and existing approved Plop artwork; finish with clean water, a soft sparkle and a handwashing reminder. Disable repeated activation until the cycle completes.
+
+Art: flush_plush_pastel_toilet_handle.png, flush_pearlescent_water_swirl.png.
+
+Sound: Handle pulling — cushioned mechanical click; flushing — playful descending water swirl; completion — gentle bubbly chime.
+
+Music: Silly bathroom fun, 96 BPM, C major, bass marimba, ukulele, rounded synth plucks.
+
+Lines: "Ready, steady, flush!" / "Bye-bye, little Plop!" / "Now remember to wash your hands!"
+
+Animation: flush_oopsy_waving_goodbye.png — Oopsy smiling and waving goodbye.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Instant

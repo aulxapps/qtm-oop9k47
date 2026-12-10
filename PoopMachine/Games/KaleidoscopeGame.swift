@@ -4,6 +4,7 @@ import SwiftUI
 /// into a glowing, slowly spinning snowflake, with notes that rise toward the middle.
 /// Taps bloom into flowers with a character in the middle. Everything gently fades.
 final class KaleidoscopeGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
     private var drawingsSinceLine = 0
     private struct Seg { var a: CGPoint; var b: CGPoint; var hue: Double; var born: Double }

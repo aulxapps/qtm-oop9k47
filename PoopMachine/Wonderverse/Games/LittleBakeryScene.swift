@@ -225,6 +225,7 @@ final class LittleBakeryScene: PlaygroundScene {
     // MARK: Stirring (a finger moving inside the bowl)
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        if touches.contains(where: { L.bowl.insetBy(dx: -20, dy: -20).contains($0.location(in: self)) }) { notePlay() }   // stirring counts too
         if game.stage == .mix, stirTouch == nil, let touch = touches.first(where: { L.bowl.insetBy(dx: -20, dy: -20).contains($0.location(in: self)) }) {
             stirTouch = touch; spoon.position = touch.location(in: self); spoon.alpha = 1; Sfx.fx(.stir, minInterval: 1.5)
             SoundEngine.shared.startLoop(.scrub, volume: 0.6)

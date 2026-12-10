@@ -496,13 +496,25 @@ class PlaygroundScene: WonderScene, PlaygroundDelegate {
     func playgroundFed(_ food: PlayObject, to eater: PlayObject) {}
     func playgroundHatched(_ o: PlayObject) {}
 
-    override func tick(_ dt: TimeInterval) { playground?.update(dt); step(dt) }
+    override func tick(_ dt: TimeInterval) {
+        playground?.update(dt); step(dt)
+        if reactsOnQuietPlay, playsSinceLine >= 12, CACurrentMediaTime() - lastPlayAt > 2.5 { playsSinceLine = 0; RouteAudio.shared.react() }   // a run of play, then quiet
+    }
+    /// RouteAudio: after a good run of play (12 touches), once the child pauses, the game may say one of its own rare
+    /// reaction lines (RouteAudio decides: cap, spacing, never over another voice). The Choice/Steps kits turn this off
+    /// and speak the game's reaction at a finished trip / finished make instead.
+    var reactsOnQuietPlay: Bool { true }
+    private var playsSinceLine = 0
+    private var lastPlayAt: TimeInterval = 0
+    /// Counts touches a scene handles itself (without passing them to super.touchesBegan) towards the run of play.
+    final func notePlay(_ n: Int = 1) { playsSinceLine += n; lastPlayAt = CACurrentMediaTime() }
     func step(_ dt: TimeInterval) {}
 
     /// Subclasses may claim a touch first (buttons, tools); return true to stop it reaching objects.
     func handleTap(at p: CGPoint) -> Bool { false }
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        notePlay(touches.count)
         for touch in touches {
             let sp = touch.location(in: self)
             if handleTap(at: sp) { continue }

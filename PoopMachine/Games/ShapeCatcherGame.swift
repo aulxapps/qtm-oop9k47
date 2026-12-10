@@ -3,6 +3,7 @@ import SwiftUI
 /// Smiling shapes bounce slowly around. Tap one and it hops in an arc into the basket with a
 /// rising note. Fill the basket for a confetti party, then it empties and the game starts again.
 final class ShapeCatcherGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     private enum ShapeKind: CaseIterable { case circle, star, heart, triangle, square, diamond }
 
     private struct Flight { var from: CGPoint; var start: Double; var duration: Double; var landX: CGFloat }

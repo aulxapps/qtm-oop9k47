@@ -1,0 +1,1159 @@
+{
+ "alphabetVillage": {
+  "polish": "House doors gently swing open when tapped; objects perform individual 0.5-second reactions after pronunciation; completing a letter room grows a stitched flower beside its house.",
+  "art": "Pastel alphabet postbox; plush flower with embroidered petals.",
+  "sound": "Door opening — wooden creak; object discovery — soft marimba pluck; room completion — C5–E5–G5 chimes.",
+  "music": "Magical village, 76 BPM, C major, kalimba, soft flute, pizzicato strings.",
+  "lines": "\"Who's hiding inside?\" / \"Look what you found!\" / \"Another letter learned!\"",
+  "animation": "",
+  "lines_list": [
+   "Who's hiding inside?",
+   "Look what you found!",
+   "Another letter learned!"
+  ]
+ },
+ "numberIsland": {
+  "polish": "Each counted object gently bounces once and displays its number; completed groups arrange into neat rows; a treasure chest opens after completing each round.",
+  "art": "Plush pastel treasure chest; stitched seashell.",
+  "sound": "Counting — ascending wooden plucks; chest opening — soft click; completion — sparkling bell arpeggio.",
+  "music": "Tropical adventure, 88 BPM, G major, ukulele, marimba, soft shaker.",
+  "lines": "\"Let's count them together!\" / \"One more, little explorer!\" / \"You found the treasure!\"",
+  "animation": "",
+  "lines_list": [
+   "Let's count them together!",
+   "One more, little explorer!",
+   "You found the treasure!"
+  ]
+ },
+ "colourLab": {
+  "polish": "Animate coloured liquid following the tilted container; swirl both colours together over 0.8 seconds before revealing the accurate mixture; create a matching felt bubble that children can pop.",
+  "art": "Plush laboratory flask; pastel mixing cauldron.",
+  "sound": "Pouring — gentle bubbling; mixing — watery swirl; discovery — ascending celesta notes.",
+  "music": "Curious and magical, 80 BPM, F major, celesta, pizzicato strings, soft woodblocks.",
+  "lines": "\"What colour will we make?\" / \"Look, a brand-new colour!\" / \"You're a little scientist!\"",
+  "animation": "",
+  "lines_list": [
+   "What colour will we make?",
+   "Look, a brand-new colour!",
+   "You're a little scientist!"
+  ]
+ },
+ "phonicsExpress": {
+  "polish": "Engine gently rocks while introducing each sound; matching objects hop into carriages; completed trains travel across the screen with softly rotating wheels. Use validated phoneme pronunciations, not ordinary letter-name TTS.",
+  "art": "Plush mint locomotive; stitched lavender railway signal.",
+  "sound": "Correct match — carriage coupling click; departure — gentle two-note whistle; movement — rhythmic soft chugging.",
+  "music": "Cheerful railway journey, 92 BPM, D major, xylophone, ukulele, brushed percussion; duck during phonemes.",
+  "lines": "\"Listen to this sound.\" / \"That's the matching sound!\" / \"All aboard, little learner!\"",
+  "animation": "",
+  "lines_list": [
+   "Listen to this sound.",
+   "That's the matching sound!",
+   "All aboard, little learner!"
+  ]
+ },
+ "shapeFactory": {
+  "polish": "Correct shapes magnetically snap into slots; incorrect shapes gently return without shaking; completed assemblies move along a short conveyor and reveal a finished toy.",
+  "art": "Plush pastel robot; stitched toy conveyor belt.",
+  "sound": "Shape placement — cushioned click; conveyor — soft rhythmic ticks; finished toy — three-note celebration.",
+  "music": "Playful workshop, 94 BPM, C major, marimba, woodblocks, pizzicato strings.",
+  "lines": "\"Which shape fits here?\" / \"A perfect little fit!\" / \"Look what you built!\"",
+  "animation": "",
+  "lines_list": [
+   "Which shape fits here?",
+   "A perfect little fit!",
+   "Look what you built!"
+  ]
+ },
+ "writingGarden": {
+  "polish": "Highlight the next tracing dot with a gentle pulse; grow tiny flowers along correctly traced segments; completed letters bloom into colourful stitched lettering. Allow generous tracing tolerance.",
+  "art": "Plush watering can; pastel felt daisy.",
+  "sound": "Tracing — soft granular sparkle; flower growing — gentle pluck; letter completion — warm harp glissando.",
+  "music": "Peaceful garden, 68 BPM, G major, harp, bamboo flute, soft piano.",
+  "lines": "\"Follow the little dots.\" / \"Your letter is growing!\" / \"Beautiful writing, little gardener!\"",
+  "animation": "",
+  "lines_list": [
+   "Follow the little dots.",
+   "Your letter is growing!",
+   "Beautiful writing, little gardener!"
+  ]
+ },
+ "first500Words": {
+  "polish": "Selected pictures enlarge 8% while their word plays; add a replay button for the selected word; completing all 20 words fills a five-petal flower, one petal per page.",
+  "art": "Plush vocabulary flower; embroidered picture book.",
+  "sound": "Picture selection — soft pop; page turning — felt-like rustle; group completion — gentle celesta flourish.",
+  "music": "Calm discovery, 64 BPM, C major, soft piano, kalimba; mute during vocabulary speech.",
+  "lines": "\"Can you say it too?\" / \"Let's discover another word.\" / \"So many wonderful words!\"",
+  "animation": "",
+  "lines_list": [
+   "Can you say it too?",
+   "Let's discover another word.",
+   "So many wonderful words!"
+  ]
+ },
+ "livingStorybooks": {
+  "polish": "Add subtle foreground/background parallax during page transitions; animate only the relevant story object during the existing hint; completed actions trigger a short character reaction before enabling page advancement.",
+  "art": "Plush pastel storybook bookmark.",
+  "sound": "Page turning — soft paper flutter; ant movement — tiny wooden taps; story completion — gentle harp flourish.",
+  "music": "Warm storytelling, 62 BPM, F major, felt piano, harp, soft flute; duck during narration.",
+  "lines": "\"What happens next?\" / \"You helped our little ant!\" / \"What a lovely adventure!\"",
+  "animation": "",
+  "lines_list": [
+   "What happens next?",
+   "You helped our little ant!",
+   "What a lovely adventure!"
+  ]
+ },
+ "littleSupermarket": {
+  "polish": "Add visual checkmarks beside collected list items; groceries settle into basket positions with soft squash animation; scanning each item prints one matching picture onto a pretend receipt.",
+  "art": "Plush pastel checkout scanner; stitched shopping basket.",
+  "sound": "Basket placement — cushioned plop; scanning — friendly two-note beep; receipt printing — soft flutter.",
+  "music": "Happy neighbourhood shop, 88 BPM, G major, ukulele, marimba, brushed drums.",
+  "lines": "\"What's on our shopping list?\" / \"Beep! That's scanned!\" / \"Shopping all finished!\"",
+  "animation": "",
+  "lines_list": [
+   "What's on our shopping list?",
+   "Beep! That's scanned!",
+   "Shopping all finished!"
+  ]
+ },
+ "patternRailway": {
+  "polish": "Reveal existing pattern elements sequentially at round start; after two mistakes, pulse the repeating unit in sequence; correct answers couple onto the train before departure.",
+  "art": "Plush lavender railway carriage; pastel railway crossing sign.",
+  "sound": "Pattern reveal — alternating pitched plucks; correct coupling — wooden click; departure — gentle whistle.",
+  "music": "Bouncy and predictable, 86 BPM, D major, xylophone, pizzicato strings, soft shaker.",
+  "lines": "\"Look at the repeating pattern.\" / \"What comes next?\" / \"Your train is ready!\"",
+  "animation": "",
+  "lines_list": [
+   "Look at the repeating pattern.",
+   "What comes next?",
+   "Your train is ready!"
+  ]
+ },
+ "bigSmallWorld": {
+  "polish": "Display comparable objects on the same baseline; correct selections briefly enlarge or shrink to reinforce relative size; after two mistakes, gently outline both objects to highlight their size difference.",
+  "art": "Plush measuring ruler; pastel nesting doll.",
+  "sound": "Big selection — warm low marimba note; small selection — high celesta note; completion — paired octave chime.",
+  "music": "Gentle curiosity, 74 BPM, C major, bass marimba, celesta, soft flute.",
+  "lines": "\"Which one is bigger?\" / \"Look how tiny it is!\" / \"You spotted the difference!\"",
+  "animation": "",
+  "lines_list": [
+   "Which one is bigger?",
+   "Look how tiny it is!",
+   "You spotted the difference!"
+  ]
+ },
+ "numberConstruction": {
+  "polish": "Each correctly selected number delivers one building component; a crane lowers components into position while counting aloud; completed rounds reveal a colourful finished structure.",
+  "art": "Plush pastel construction crane; stitched building block.",
+  "sound": "Crane movement — gentle mechanical hum; block placement — soft wooden thunk; completion — playful trumpet-like synth flourish.",
+  "music": "Happy little builders, 96 BPM, D major, marimba, woodblocks, muted brass synth.",
+  "lines": "\"Let's build it together!\" / \"Another piece in place!\" / \"Amazing work, little builder!\"",
+  "animation": "",
+  "lines_list": [
+   "Let's build it together!",
+   "Another piece in place!",
+   "Amazing work, little builder!"
+  ]
+ },
+ "puzzleKingdom": {
+  "polish": "Correct pieces glide into position and reveal stitched seams; incorrect pieces return gently to their original positions; completed pictures perform a small celebratory bounce before the next round.",
+  "art": "Plush pastel puzzle-piece crown; stitched castle tower.",
+  "sound": "Piece fitting — soft magnetic click; picture completion — celesta sparkle; trip completion — gentle harp chord.",
+  "music": "Enchanted kingdom, 72 BPM, F major, harp, celesta, pizzicato strings.",
+  "lines": "\"Where does this piece belong?\" / \"It fits perfectly!\" / \"You solved the puzzle!\"",
+  "animation": "",
+  "lines_list": [
+   "Where does this piece belong?",
+   "It fits perfectly!",
+   "You solved the puzzle!"
+  ]
+ },
+ "weatherScientist": {
+  "polish": "Correct weather selections trigger matching gentle effects: drifting clouds, falling droplets, sunshine rays or snowflakes; animate a matching environmental reaction; keep effects behind interactive choices.",
+  "art": "Plush smiling sunshine; pastel umbrella with stitched panels.",
+  "sound": "Rain — soft droplet taps; sunshine — warm ascending chimes; wind — quiet filtered airy noise.",
+  "music": "Relaxed outdoor discovery, 70 BPM, G major, soft piano, flute, rainstick synth.",
+  "lines": "\"Look up at the sky!\" / \"Here comes the sunshine!\" / \"You're a little weather expert!\"",
+  "animation": "",
+  "lines_list": [
+   "Look up at the sky!",
+   "Here comes the sunshine!",
+   "You're a little weather expert!"
+  ]
+ },
+ "discoverUniverse": {
+  "polish": "Correct celestial objects gently rotate after selection; a small rocket advances along a five-stop journey after each correct answer; completing the trip reveals a stitched constellation with softly appearing stars.",
+  "art": "Plush lavender space rocket; pastel Saturn with embroidered rings.",
+  "sound": "Rocket movement — soft rising synth; discovery — glassy bell pluck; constellation completion — C5–E5–G5–C6 arpeggio.",
+  "music": "Dreamy space exploration, 66 BPM, C major, celesta, warm sine pads, soft harp.",
+  "lines": "\"Ready for a space adventure?\" / \"Look what floats in space!\" / \"You're a little space explorer!\"\n\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nInstant",
+  "animation": "",
+  "lines_list": [
+   "Ready for a space adventure?",
+   "Look what floats in space!",
+   "You're a little space explorer!"
+  ]
+ },
+ "seedToFlower": {
+  "polish": "Correct answers advance a visible plant through seed, sprout, leaves, bud and flower; watering droplets disappear into soil; completed flowers gently sway during the existing celebration.",
+  "art": "obj_seedling_pot.png, obj_flower_bud.png.",
+  "sound": "Watering — delicate droplets; sprouting — rising wooden pluck; blooming — soft harp flourish.",
+  "music": "Peaceful garden, 72 BPM, G major, kalimba, harp, bamboo flute.",
+  "lines": "\"Our little seed is growing!\" / \"Plants need water and sunshine.\" / \"Look at your beautiful flower!\"",
+  "animation": "seedToFlower_oopsy_watering.png — Oopsy leaning forward with a watering can.",
+  "lines_list": [
+   "Our little seed is growing!",
+   "Plants need water and sunshine.",
+   "Look at your beautiful flower!"
+  ]
+ },
+ "wildlifeDiscovery": {
+  "polish": "Correct animals perform species-specific movements using existing sprites; display their natural habitat behind them; collect five animal footprints during each trip. Keep animal encounters observational.",
+  "art": "wildlifeDiscovery_eucalyptus_tree.png, wildlifeDiscovery_pastel_outback.png.",
+  "sound": "Discovery — soft bell; kangaroo hopping — cushioned boing; habitat reveal — gentle leaf rustling.",
+  "music": "Australian nature adventure, 78 BPM, D major, acoustic guitar, wooden flute, soft percussion.",
+  "lines": "\"Look who's hiding there!\" / \"Let's watch from far away.\" / \"Wonderful wildlife discovery!\"",
+  "animation": "wildlifeDiscovery_oopsy_binoculars.png — Oopsy looking through pastel binoculars.",
+  "lines_list": [
+   "Look who's hiding there!",
+   "Let's watch from far away.",
+   "Wonderful wildlife discovery!"
+  ]
+ },
+ "oceanLab": {
+  "polish": "Correct sea creatures gently swim into an observation window; release three tappable bubbles after each correct answer; gradually reveal a colourful coral reef across five rounds.",
+  "art": "oceanLab_pastel_coral_reef.png, obj_pearlescent_seashell.png.",
+  "sound": "Bubble popping — rounded water pop; swimming — soft watery sweep; discovery — underwater bell.",
+  "music": "Dreamy underwater exploration, 66 BPM, F major, harp, celesta, warm sine pads.",
+  "lines": "\"Who's swimming over there?\" / \"Hello, little ocean friend!\" / \"The ocean is full of wonders!\"",
+  "animation": "oceanLab_oopsy_diving.png — Oopsy wearing a pastel diving mask.",
+  "lines_list": [
+   "Who's swimming over there?",
+   "Hello, little ocean friend!",
+   "The ocean is full of wonders!"
+  ]
+ },
+ "feelingsVillage": {
+  "polish": "Correct answers reveal a gentle facial reaction matching the emotion; present supportive responses to sadness and anger; complete each trip by gathering five pastel heart tokens, regardless of emotions explored.",
+  "art": "obj_stitched_comfort_heart.png, feelingsVillage_cosy_cushion.png.",
+  "sound": "Emotion discovery — warm piano note; comforting — soft fabric rustle; completion — gentle two-note chime.",
+  "music": "Reassuring and affectionate, 60 BPM, C major, felt piano, harp, warm pads.",
+  "lines": "\"All feelings are okay.\" / \"Sometimes we need a cuddle.\" / \"Thank you for being kind.\"",
+  "animation": "feelingsVillage_oopsy_open_arms.png — Oopsy offering a comforting hug.",
+  "lines_list": [
+   "All feelings are okay.",
+   "Sometimes we need a cuddle.",
+   "Thank you for being kind."
+  ]
+ },
+ "recyclingCentre": {
+  "polish": "Correct items drop into their matching bins with cushioned motion; incorrect items return gently; each correct answer adds a flower to a community garden. Keep sorting rules consistent with the selected region.",
+  "art": "obj_pastel_recycling_bin.png, obj_recycled_paper_bundle.png.",
+  "sound": "Bin opening — soft hinge click; item dropping — padded thunk; garden growth — bright marimba pluck.",
+  "music": "Cheerful community workshop, 90 BPM, G major, ukulele, woodblocks, marimba.",
+  "lines": "\"Where does this belong?\" / \"You're helping our planet!\" / \"Wonderful sorting, little helper!\"",
+  "animation": "recyclingCentre_oopsy_sorting.png — Oopsy holding a recyclable paper carton.",
+  "lines_list": [
+   "Where does this belong?",
+   "You're helping our planet!",
+   "Wonderful sorting, little helper!"
+  ]
+ },
+ "shadowTheatre": {
+  "polish": "Generate silhouettes from existing sprite alpha masks using muted lavender; correct objects glide over matching silhouettes; reveal their full colours with a soft curtain-opening transition.",
+  "art": "shadowTheatre_pastel_stage_curtain.png, obj_plush_theatre_lamp.png.",
+  "sound": "Curtain opening — fabric swish; matching — soft wooden click; reveal — magical celesta chord.",
+  "music": "Gentle theatrical mystery, 74 BPM, D major, pizzicato strings, celesta, bass marimba.",
+  "lines": "\"Who's hiding in the shadow?\" / \"Look at its shape.\" / \"Surprise! You found it!\"",
+  "animation": "shadowTheatre_oopsy_peeking.png — Oopsy playfully peeking around a curtain.",
+  "lines_list": [
+   "Who's hiding in the shadow?",
+   "Look at its shape.",
+   "Surprise! You found it!"
+  ]
+ },
+ "whatHappensNext": {
+  "polish": "Display the starting event as a short two-second animation; correct choices complete the cause-and-effect sequence; offer a replay button showing both events together.",
+  "art": "obj_pastel_domino_block.png, obj_tipped_watering_can.png.",
+  "sound": "Starting event — curious pluck; correct outcome — gentle rising sweep; sequence completion — resolving piano chord.",
+  "music": "Curious storytelling, 80 BPM, C major, pizzicato strings, kalimba, soft flute.",
+  "lines": "\"What might happen next?\" / \"Let's see what happens!\" / \"You worked it out!\"",
+  "animation": "whatHappensNext_oopsy_thinking.png — Oopsy touching its chin thoughtfully.",
+  "lines_list": [
+   "What might happen next?",
+   "Let's see what happens!",
+   "You worked it out!"
+  ]
+ },
+ "oppositesAdventure": {
+  "polish": "Demonstrate each opposite pair side by side after correct answers; animate spatial opposites using actual movement; allow children to tap either example to repeat its spoken word.",
+  "art": "obj_open_plush_box.png, obj_closed_plush_box.png.",
+  "sound": "Upward movement — rising glissando; downward movement — falling glissando; correct pair — complementary two-note chime.",
+  "music": "Playful contrasts, 84 BPM, F major, high celesta, low marimba, pizzicato strings.",
+  "lines": "\"These two are opposites!\" / \"Up high, then down low!\" / \"You found the opposite!\"",
+  "animation": "oppositesAdventure_oopsy_reaching_up.png — Oopsy stretching both arms upwards.",
+  "lines_list": [
+   "These two are opposites!",
+   "Up high, then down low!",
+   "You found the opposite!"
+  ]
+ },
+ "aroundTheWorld": {
+  "polish": "Correct answers reveal a landmark with gentle foreground movement; add one illustrated stamp to a pretend passport per round; move a toy aeroplane between destinations without timed interaction.",
+  "art": "obj_pastel_travel_suitcase.png, obj_stitched_travel_passport.png.",
+  "sound": "Passport stamp — cushioned thunk; flight — gentle airy sweep; destination arrival — warm bell chord.",
+  "music": "Welcoming world adventure, 82 BPM, G major, acoustic guitar, flute, marimba.",
+  "lines": "\"Where shall we travel next?\" / \"Hello, beautiful new place!\" / \"What a wonderful world!\"",
+  "animation": "aroundTheWorld_oopsy_traveller.png — Oopsy holding a small pastel suitcase.",
+  "lines_list": [
+   "Where shall we travel next?",
+   "Hello, beautiful new place!",
+   "What a wonderful world!"
+  ]
+ },
+ "roadSafetyTown": {
+  "polish": "Correct safety choices demonstrate stopping, looking, listening and crossing with a grown-up; vehicles remain stationary during demonstrations; use labelled symbols alongside colours for traffic signals.",
+  "art": "roadSafetyTown_zebra_crossing.png, obj_pastel_traffic_signal.png — peach stop lens with STOP label added in code.",
+  "sound": "Stopping — soft wooden tap; safe crossing — gentle footsteps; correct decision — warm bell.",
+  "music": "Calm neighbourhood, 72 BPM, C major, ukulele, felt piano, soft woodblocks.",
+  "lines": "\"Always cross with a grown-up.\" / \"Stop, look and listen.\" / \"That was a safe choice!\"",
+  "animation": "roadSafetyTown_oopsy_stop_gesture.png — Oopsy holding one palm forward.",
+  "lines_list": [
+   "Always cross with a grown-up.",
+   "Stop, look and listen.",
+   "That was a safe choice!"
+  ]
+ },
+ "memoryMansion": {
+  "polish": "Reveal objects with a gentle sequential bounce; cover them using stitched fabric panels; provide unlimited preview replay without penalties, especially for younger children.",
+  "art": "memoryMansion_plush_window_shutter.png, obj_stitched_memory_key.png.",
+  "sound": "Object reveal — individual kalimba plucks; panel closing — fabric swish; correct recall — soft bell chord.",
+  "music": "Cosy curiosity, 68 BPM, D major, kalimba, felt piano, pizzicato strings; mute during memorisation.",
+  "lines": "\"Take your time remembering.\" / \"Want another little look?\" / \"You remembered it!\"",
+  "animation": "memoryMansion_oopsy_remembering.png — Oopsy smiling with one finger beside its temple.",
+  "lines_list": [
+   "Take your time remembering.",
+   "Want another little look?",
+   "You remembered it!"
+  ]
+ },
+ "musicalRainbow": {
+  "polish": "Assign consistent musical notes to each rainbow colour; correct choices illuminate matching arches; completing five rounds plays an original melody using the collected notes.",
+  "art": "obj_plush_rainbow_xylophone.png, obj_pastel_musical_bell.png.",
+  "sound": "Colour tap — tuned marimba note; correct match — harmonious two-note interval; completion — original five-note melody.",
+  "music": "Playful musical discovery, 84 BPM, C major pentatonic, kalimba, celesta, xylophone; pause backing music during note challenges.",
+  "lines": "\"Every colour has a sound!\" / \"Listen to your lovely music!\" / \"You're a little musician!\"",
+  "animation": "musicalRainbow_oopsy_conducting.png — Oopsy conducting with a pastel baton.",
+  "lines_list": [
+   "Every colour has a sound!",
+   "Listen to your lovely music!",
+   "You're a little musician!"
+  ]
+ },
+ "animalDoctor": {
+  "polish": "Stethoscope placement reveals a gently pulsing heart; bandages wrap progressively around the appropriate area; completed patients relax and smile during the existing 2.4-second celebration.",
+  "art": "obj_plush_stethoscope.png, obj_pastel_medical_bandage.png.",
+  "sound": "Heartbeat — soft double thump; bandaging — fabric rustle; recovery — comforting harp chord.",
+  "music": "Caring and reassuring, 62 BPM, F major, felt piano, harp, soft flute.",
+  "lines": "\"Let's help our little friend.\" / \"Such gentle, caring hands!\" / \"Our friend feels better now.\"",
+  "animation": "animalDoctor_oopsy_stethoscope.png — Oopsy wearing a pastel stethoscope.",
+  "lines_list": [
+   "Let's help our little friend.",
+   "Such gentle, caring hands!",
+   "Our friend feels better now."
+  ]
+ },
+ "pottyAdventure": {
+  "polish": "Highlight each routine step with a gentle outline; reuse existing approved Plop artwork for the potty event; handwashing shows bubbles gradually clearing during a 20-second guided scrub. No pressure, failure sounds or timed potty performance.",
+  "art": "obj_pastel_potty_step_stool.png, obj_plush_soap_dispenser.png.",
+  "sound": "Potty event — soft plop; flushing — gentle water swirl; handwashing — bubbly pops.",
+  "music": "Comforting and playful, 76 BPM, C major, ukulele, kalimba, soft marimba.",
+  "lines": "\"It's okay to take your time.\" / \"Now let's wash our hands.\" / \"Wonderful practising, little one!\"",
+  "animation": "pottyAdventure_oopsy_handwashing.png — Oopsy rubbing soapy hands together.",
+  "lines_list": [
+   "It's okay to take your time.",
+   "Now let's wash our hands.",
+   "Wonderful practising, little one!"
+  ]
+ },
+ "healthyHabits": {
+  "polish": "Toothbrushing gradually clears illustrated tooth surfaces, with a two-minute real-life brushing reminder; handwashing uses a 20-second bubble countdown and includes rinsing before drying; healthy snacks trigger gentle chewing reactions.",
+  "art": "obj_plush_toothbrush.png, obj_pastel_healthy_snack_plate.png.",
+  "sound": "Brushing — soft rhythmic swishes; scrubbing — gentle bubbles; munching — quiet crunchy taps.",
+  "music": "Fresh morning happiness, 86 BPM, G major, ukulele, xylophone, soft shaker.",
+  "lines": "\"Brush every little tooth.\" / \"Rinse those bubbles away!\" / \"Happy, healthy little habits!\"",
+  "animation": "healthyHabits_oopsy_brushing_teeth.png — Oopsy holding a toothbrush beside its smiling mouth.\n\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nInstant",
+  "lines_list": [
+   "Brush every little tooth.",
+   "Rinse those bubbles away!",
+   "Happy, healthy little habits!"
+  ]
+ },
+ "animalOrchestra": {
+  "polish": "Each animal plays a distinct instrument with synchronised sprite movements; selected musicians gently sway while waiting; completed bands perform an original four-bar melody together.",
+  "art": "obj_plush_mini_trumpet.png, obj_stitched_bongo_drums.png.",
+  "sound": "Musician selection — instrument-specific note; tuning — ascending three-note scale; finale — layered miniature orchestra.",
+  "music": "Joyful woodland concert, 92 BPM, C major, marimba, flute, pizzicato strings, bongos; pause backing music during performances.",
+  "lines": "\"Who's joining our little band?\" / \"Let's make music together!\" / \"What a wonderful concert!\"",
+  "animation": "animalOrchestra_oopsy_conductor.png — Oopsy conducting with both arms raised.",
+  "lines_list": [
+   "Who's joining our little band?",
+   "Let's make music together!",
+   "What a wonderful concert!"
+  ]
+ },
+ "buildARobot": {
+  "polish": "Robot components magnetically snap into position; bolts rotate with each successful interaction; powering on triggers glowing pastel eyes, a friendly wave and a miniature robot dance.",
+  "art": "obj_plush_robot_power_core.png, obj_pastel_robot_spanner.png.",
+  "sound": "Component attachment — cushioned click; bolt tightening — three mechanical ticks; activation — friendly ascending electronic chirps.",
+  "music": "Friendly futuristic workshop, 94 BPM, D major, rounded synth plucks, marimba, soft electronic percussion.",
+  "lines": "\"Let's connect the pieces!\" / \"Time to wake our robot!\" / \"Hello, little robot friend!\"",
+  "animation": "buildARobot_oopsy_mechanic.png — Oopsy holding a pastel spanner.",
+  "lines_list": [
+   "Let's connect the pieces!",
+   "Time to wake our robot!",
+   "Hello, little robot friend!"
+  ]
+ },
+ "abc": {
+  "polish": "Tapped letters bounce gently while their names play; reveal a matching picture beside each letter; visiting all 26 letters completes a colourful alphabet party with slowly floating balloons.",
+  "art": "obj_stitched_alphabet_balloon.png, abc_pastel_party_bunting.png.",
+  "sound": "Letter selection — soft pop; picture reveal — wooden pluck; alphabet completion — cheerful bell arpeggio.",
+  "music": "Happy alphabet celebration, 100 BPM, C major, ukulele, xylophone, soft claps; duck during speech.",
+  "lines": "\"Pick your favourite letter!\" / \"Can you say it too?\" / \"It's an alphabet party!\"",
+  "animation": "abc_oopsy_party_clap.png — Oopsy happily clapping.",
+  "lines_list": [
+   "Pick your favourite letter!",
+   "Can you say it too?",
+   "It's an alphabet party!"
+  ]
+ },
+ "traceLetters": {
+  "polish": "Show stroke direction using a slowly moving guide dot; leave a colourful stitched trail beneath the finger; preserve completed strokes when children lift their fingers. Use generous touch tolerance.",
+  "art": "obj_plush_magic_pencil.png, obj_stitched_gold_star.png.",
+  "sound": "Tracing — gentle textured sparkle; stroke completion — soft kalimba note; letter completion — ascending harp notes.",
+  "music": "Calm concentration, 64 BPM, F major, felt piano, harp, soft celesta.",
+  "lines": "\"Follow the little moving dot.\" / \"Take your time, little learner.\" / \"You made a lovely letter!\"",
+  "animation": "traceLetters_oopsy_pencil_pose.png — Oopsy proudly holding an oversized pastel pencil.",
+  "lines_list": [
+   "Follow the little moving dot.",
+   "Take your time, little learner.",
+   "You made a lovely letter!"
+  ]
+ },
+ "counting": {
+  "polish": "Each object displays its sequential number when tapped; counted objects remain visibly marked and cannot increment twice; completed groups arrange into rows while the total is spoken.",
+  "art": "obj_plush_counting_bead.png, obj_pastel_abacus.png.",
+  "sound": "Counting — ascending pentatonic plucks; final object — warm bell; group completion — soft three-note chord.",
+  "music": "Gentle numerical rhythm, 82 BPM, G major, marimba, ukulele, soft woodblocks.",
+  "lines": "\"Let's count every little one!\" / \"How many did we find?\" / \"Wonderful counting, little superstar!\"",
+  "animation": "counting_oopsy_counting_fingers.png — Oopsy holding up three fingers.",
+  "lines_list": [
+   "Let's count every little one!",
+   "How many did we find?",
+   "Wonderful counting, little superstar!"
+  ]
+ },
+ "colorsShapes": {
+  "polish": "Correct selections briefly display their colour and shape names together; animate shapes rotating slowly to demonstrate consistent identity; incorrect selections remain available without penalties.",
+  "art": "obj_plush_lavender_hexagon.png, obj_stitched_peach_oval.png.",
+  "sound": "Selection — soft marimba pluck; correct match — two-note chime; completion — gentle sparkling flourish.",
+  "music": "Bright geometric discovery, 88 BPM, D major, xylophone, kalimba, pizzicato strings.",
+  "lines": "\"Look at its colour and shape.\" / \"You found the matching one!\" / \"Shapes are everywhere!\"",
+  "animation": "colorsShapes_oopsy_holding_triangle.png — Oopsy holding a pastel felt triangle.",
+  "lines_list": [
+   "Look at its colour and shape.",
+   "You found the matching one!",
+   "Shapes are everywhere!"
+  ]
+ },
+ "colorSort": {
+  "polish": "Balls gently squash when picked up; matching buckets open their lids as balls approach; incorrect balls float back. Offer an optional matching-symbol aid for children with colour-vision differences.",
+  "art": "obj_plush_sorting_bucket.png, obj_stitched_pastel_ball.png.",
+  "sound": "Ball pickup — soft pop; bucket placement — padded plop; completed sorting — ascending bell notes.",
+  "music": "Bouncy sorting fun, 96 BPM, G major, marimba, ukulele, soft shaker.",
+  "lines": "\"Find its matching colour!\" / \"Pop! Into the right bucket!\" / \"Everything has found its home!\"",
+  "animation": "colorSort_oopsy_holding_ball.png — Oopsy holding a large pastel ball.",
+  "lines_list": [
+   "Find its matching colour!",
+   "Pop! Into the right bucket!",
+   "Everything has found its home!"
+  ]
+ },
+ "shadowMatch": {
+  "polish": "Generate muted lavender silhouettes from existing character sprites; matching silhouettes gently illuminate when approached; correct characters settle into place and perform a happy bounce. Allow tap-to-select as an alternative to dragging.",
+  "art": "shadowMatch_plush_display_platform.png.",
+  "sound": "Character pickup — soft suction pop; matching — magnetic click; completed board — warm celesta chord.",
+  "music": "Gentle discovery, 76 BPM, F major, kalimba, pizzicato strings, soft flute.",
+  "lines": "\"Where does our friend belong?\" / \"Look carefully at the shape.\" / \"You found its shadow!\"",
+  "animation": "shadowMatch_oopsy_pointing.png — Oopsy pointing towards a matching silhouette.",
+  "lines_list": [
+   "Where does our friend belong?",
+   "Look carefully at the shape.",
+   "You found its shadow!"
+  ]
+ },
+ "bodyParts": {
+  "polish": "Highlight the selected body part with a soft outline; animate relevant reactions such as blinking or smiling; add an optional spoken challenge asking children to locate a named body part.",
+  "art": "obj_plush_hand.png, obj_plush_foot.png.",
+  "sound": "Body-part selection — gentle wooden pluck; blinking — soft tick; correct identification — warm bell.",
+  "music": "Friendly self-discovery, 78 BPM, C major, ukulele, felt piano, kalimba; duck during speech.",
+  "lines": "\"Can you find your nose?\" / \"These are your little hands!\" / \"Your body is wonderful!\"",
+  "animation": "bodyParts_oopsy_touching_nose.png — Oopsy gently pointing towards its nose.",
+  "lines_list": [
+   "Can you find your nose?",
+   "These are your little hands!",
+   "Your body is wonderful!"
+  ]
+ },
+ "feelings": {
+  "polish": "Selected faces smoothly transition into their matching expressions; speak the emotion without judging it; provide a comforting response for difficult feelings, such as a gentle breathing demonstration.",
+  "art": "obj_plush_comfort_cloud.png, obj_stitched_feelings_heart.png.",
+  "sound": "Expression selection — warm piano note; breathing — soft airy sweep; comforting moment — gentle harp chord.",
+  "music": "Emotionally reassuring, 60 BPM, G major, felt piano, harp, warm sine pads.",
+  "lines": "\"How are you feeling today?\" / \"Every feeling is okay.\" / \"Let's take a gentle breath.\"",
+  "animation": "feelings_oopsy_self_hug.png — Oopsy gently hugging itself.",
+  "lines_list": [
+   "How are you feeling today?",
+   "Every feeling is okay.",
+   "Let's take a gentle breath."
+  ]
+ },
+ "animalSafari": {
+  "polish": "Animals emerge from habitat-specific hiding places; tapping reveals their names and species-appropriate movements; visited animals leave illustrated footprints in a safari journal.",
+  "art": "animalSafari_plush_acacia_tree.png, obj_stitched_safari_hat.png.",
+  "sound": "Bush movement — gentle rustle; animal discovery — wooden chime; animal reaction — soft synthesised species-inspired call.",
+  "music": "Playful nature expedition, 86 BPM, D major, marimba, wooden flute, soft hand drums.",
+  "lines": "\"Who's hiding behind the leaves?\" / \"Hello, little animal friend!\" / \"Let's meet another animal!\"",
+  "animation": "animalSafari_oopsy_explorer.png — Oopsy wearing a pastel safari hat.",
+  "lines_list": [
+   "Who's hiding behind the leaves?",
+   "Hello, little animal friend!",
+   "Let's meet another animal!"
+  ]
+ },
+ "shapeCatcher": {
+  "polish": "Falling shapes move slowly with no increasing difficulty for toddlers; allow tapping shapes directly instead of requiring basket movement; missed shapes gently float away without losing points or ending play.",
+  "art": "obj_plush_shape_catching_basket.png, shapeCatcher_pastel_cloud.png.",
+  "sound": "Shape falling — descending soft whistle; successful catch — cushioned pop; completed collection — cheerful marimba flourish.",
+  "music": "Floating playground fun, 94 BPM, C major, xylophone, ukulele, soft percussion.",
+  "lines": "\"Catch a little floating shape!\" / \"Here comes another one!\" / \"What a lovely collection!\"",
+  "animation": "shapeCatcher_oopsy_catching.png — Oopsy holding a basket with arms extended.",
+  "lines_list": [
+   "Catch a little floating shape!",
+   "Here comes another one!",
+   "What a lovely collection!"
+  ]
+ },
+ "carWash": {
+  "polish": "Use an erasable dirt mask responding precisely to scrubbing; rinsing clears foam along the water stream; polishing reveals moving pearl highlights before the clean car gently honks and rolls forward.",
+  "art": "obj_plush_carwash_sponge.png, obj_pastel_polishing_buffer.png.",
+  "sound": "Scrubbing — rhythmic foam squeaks; rinsing — gentle water spray; finished car — friendly two-note horn.",
+  "music": "Bubbly carwash party, 104 BPM, G major, ukulele, marimba, soft funk bass, brushed percussion.",
+  "lines": "\"Scrub those little muddy spots!\" / \"Bye-bye, bubbly foam!\" / \"Wow! Super shiny car!\"",
+  "animation": "carWash_oopsy_scrubbing.png — Oopsy leaning forward with a large sponge.",
+  "lines_list": [
+   "Scrub those little muddy spots!",
+   "Bye-bye, bubbly foam!",
+   "Wow! Super shiny car!"
+  ]
+ },
+ "wonderMachine": {
+  "polish": "Dropped objects travel through a visible pastel tube; machine gently wobbles and illuminates its buttons during processing; reveal an unexpected original toy with a short curtain-opening animation. Keep every result friendly and replayable.",
+  "art": "wonderMachine_plush_control_panel.png, wonderMachine_pastel_output_capsule.png.",
+  "sound": "Object insertion — hollow plop; processing — playful mechanical burbles; surprise reveal — ascending magical arpeggio.",
+  "music": "Whimsical invention laboratory, 98 BPM, C major, celesta, rounded synth bass, marimba, pizzicato strings.",
+  "lines": "\"What will our machine make?\" / \"Something wonderful is coming!\" / \"Wow! What a surprise!\"",
+  "animation": "wonderMachine_oopsy_surprised.png — Oopsy with wide eyes and excited raised hands.",
+  "lines_list": [
+   "What will our machine make?",
+   "Something wonderful is coming!",
+   "Wow! What a surprise!"
+  ]
+ },
+ "animalKingdom": {
+  "polish": "Bushes gently rustle before animals peek out; discovered animals perform individual playful reactions; each discovery adds a friend to a shared enchanted clearing where children can revisit them.",
+  "art": "animalKingdom_plush_flowering_bush.png, animalKingdom_pastel_magic_tree.png.",
+  "sound": "Bush tapping — soft leafy rustle; animal reveal — sparkling bell; animal interaction — gentle species-inspired chirp or coo.",
+  "music": "Enchanted woodland playground, 82 BPM, F major, harp, wooden flute, celesta, soft pizzicato strings.",
+  "lines": "\"Someone's hiding in there!\" / \"Peekaboo, little animal friend!\" / \"Our magical forest is growing!\"",
+  "animation": "animalKingdom_oopsy_peekaboo.png — Oopsy playfully covering one eye.\n\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nInstant",
+  "lines_list": [
+   "Someone's hiding in there!",
+   "Peekaboo, little animal friend!",
+   "Our magical forest is growing!"
+  ]
+ },
+ "dinoNursery": {
+  "polish": "Each egg develops progressive cracks across three gentle taps; hatchlings emerge with blinking eyes and tiny stretches; hatched dinosaurs gather in a nursery where tapping triggers playful reactions.",
+  "art": "obj_plush_speckled_dino_egg.png, dinoNursery_felt_nesting_basket.png.",
+  "sound": "Egg tapping — hollow wooden knock; hatching — delicate shell crackle; dinosaur greeting — cute synthesised chirrup.",
+  "music": "Magical prehistoric nursery, 76 BPM, G major, marimba, bamboo flute, soft harp.",
+  "lines": "\"Someone's waking up inside!\" / \"Hello, tiny baby dinosaur!\" / \"Welcome to our little nursery!\"",
+  "animation": "dinoNursery_oopsy_cradling_egg.png — Oopsy gently cuddling a dinosaur egg.",
+  "lines_list": [
+   "Someone's waking up inside!",
+   "Hello, tiny baby dinosaur!",
+   "Welcome to our little nursery!"
+  ]
+ },
+ "oceanParadise": {
+  "polish": "Sea creatures follow gentle curved swimming paths; tapping triggers species-specific reactions and bubbles; dragging a finger creates a temporary sparkling water trail that nearby fish follow.",
+  "art": "oceanParadise_plush_seaweed_cluster.png, obj_pastel_underwater_treasure_chest.png.",
+  "sound": "Water interaction — soft splash; creature greeting — bubbly chirp; treasure discovery — shimmering celesta chord.",
+  "music": "Relaxing underwater playground, 72 BPM, F major, harp, kalimba, warm sine pads.",
+  "lines": "\"Splash! Hello, little fish!\" / \"Look at those dancing bubbles!\" / \"Let's swim with our friends!\"",
+  "animation": "oceanParadise_oopsy_swimming.png — Oopsy floating horizontally with outstretched arms.",
+  "lines_list": [
+   "Splash! Hello, little fish!",
+   "Look at those dancing bubbles!",
+   "Let's swim with our friends!"
+  ]
+ },
+ "trainJourney": {
+  "polish": "Track pieces automatically snap together near valid connections; completed tracks support continuous train movement; tapping the moving engine activates its whistle and releases soft pastel steam puffs.",
+  "art": "trainJourney_plush_railway_bridge.png, trainJourney_pastel_tunnel.png.",
+  "sound": "Track connection — wooden click; train movement — rhythmic cushioned chugging; whistle — gentle two-note toot.",
+  "music": "Happy countryside journey, 96 BPM, D major, ukulele, xylophone, brushed percussion.",
+  "lines": "\"Connect our little railway!\" / \"Choo-choo! Here we go!\" / \"What a wonderful train journey!\"",
+  "animation": "trainJourney_oopsy_train_driver.png — Oopsy wearing a pastel conductor hat and waving.",
+  "lines_list": [
+   "Connect our little railway!",
+   "Choo-choo! Here we go!",
+   "What a wonderful train journey!"
+  ]
+ },
+ "littleBakery": {
+  "polish": "Ingredients visibly accumulate inside the mixing bowl; stirring progressively blends their textures; during the existing four-second bake, show the treat rising before revealing a warm finished surface. Toppings settle with gentle squash.",
+  "art": "obj_plush_bakery_mixing_bowl.png, obj_pastel_oven_mitt.png.",
+  "sound": "Mixing — creamy rhythmic swish; baking completion — gentle oven ding; topping placement — tiny cushioned pop.",
+  "music": "Cosy bakery happiness, 88 BPM, C major, acoustic guitar, felt piano, marimba.",
+  "lines": "\"Mix it round and round!\" / \"Something yummy is baking!\" / \"Made with lots of love!\"",
+  "animation": "littleBakery_oopsy_chef_stirring.png — Oopsy wearing a chef hat and holding a whisk.",
+  "lines_list": [
+   "Mix it round and round!",
+   "Something yummy is baking!",
+   "Made with lots of love!"
+  ]
+ },
+ "myLittleDragon": {
+  "polish": "Display the dragon's current wish inside a softly floating thought bubble; successful care triggers affectionate reactions; during the four-second nap, animate slow breathing and gently dim the surroundings using pastel lavender.",
+  "art": "obj_plush_dragon_food_bowl.png, myLittleDragon_stitched_sleeping_blanket.png.",
+  "sound": "Feeding — soft munching; playing — cheerful dragon chirrup; sleeping — gentle rhythmic breathing.",
+  "music": "Affectionate magical companionship, 64 BPM, G major, harp, felt piano, celesta.",
+  "lines": "\"What does our dragon need?\" / \"Such a happy little dragon!\" / \"Sweet dreams, little dragon.\"",
+  "animation": "myLittleDragon_dragon_sleeping_curled.png — Existing dragon curled comfortably with closed eyes.",
+  "lines_list": [
+   "What does our dragon need?",
+   "Such a happy little dragon!",
+   "Sweet dreams, little dragon."
+  ]
+ },
+ "constructionParadise": {
+  "polish": "Crane loads swing gently before snapping into position; hammer taps progressively secure building pieces; painting reveals the chosen pastel colour beneath each stroke, followed by a completed structure reveal.",
+  "art": "obj_plush_construction_hard_hat.png, obj_stitched_toy_hammer.png.",
+  "sound": "Crane lifting — soft mechanical hum; hammering — padded wooden taps; construction completion — cheerful muted brass flourish.",
+  "music": "Busy little builders, 100 BPM, D major, marimba, woodblocks, ukulele, rounded brass synth.",
+  "lines": "\"Lift it up, little builder!\" / \"Tap, tap! Looking good!\" / \"Look what we built together!\"",
+  "animation": "constructionParadise_oopsy_hard_hat.png — Oopsy wearing a pastel hard hat and giving a thumbs-up.",
+  "lines_list": [
+   "Lift it up, little builder!",
+   "Tap, tap! Looking good!",
+   "Look what we built together!"
+  ]
+ },
+ "themePark": {
+  "polish": "Riders settle into seats with gentle bounces; ride movement accelerates and slows smoothly without abrupt camera motion; completed rides finish with passengers waving. Provide stationary celebrations under Reduce Motion.",
+  "art": "themePark_plush_ferris_wheel_gondola.png, obj_pastel_theme_park_ticket.png.",
+  "sound": "Boarding — cushioned click; ride movement — gentle mechanical rhythm; ride completion — cheerful bell flourish.",
+  "music": "Magical carnival, 104 BPM, F major, celesta, accordion synth, pizzicato strings, soft percussion.",
+  "lines": "\"Ready for a little ride?\" / \"Whee! Round and round!\" / \"That was so much fun!\"",
+  "animation": "themePark_oopsy_ride_excited.png — Oopsy sitting with both arms raised happily.",
+  "lines_list": [
+   "Ready for a little ride?",
+   "Whee! Round and round!",
+   "That was so much fun!"
+  ]
+ },
+ "iceCreamFactory": {
+  "polish": "Churning progressively transforms ingredients into creamy ice cream; scoops stack with soft squash and stable positioning; dipping reveals a smooth coating that hardens into a pastel shell.",
+  "art": "obj_plush_waffle_cone.png, obj_pastel_ice_cream_scooper.png.",
+  "sound": "Churning — creamy bubbling; scoop placement — soft plop; serving — sparkling three-note chime.",
+  "music": "Sweet summer happiness, 94 BPM, C major, ukulele, vibraphone, marimba, soft shaker.",
+  "lines": "\"Scoop another little scoop!\" / \"Swirly, twirly ice cream!\" / \"What a yummy creation!\"",
+  "animation": "iceCreamFactory_oopsy_serving_cone.png — Oopsy proudly presenting a colourful ice cream cone.",
+  "lines_list": [
+   "Scoop another little scoop!",
+   "Swirly, twirly ice cream!",
+   "What a yummy creation!"
+  ]
+ },
+ "animalSpa": {
+  "polish": "Foam accumulates precisely beneath scrubbing gestures; rinsing removes foam and reveals clean fur; combing progressively smooths fur before the animal performs a relaxed, happy stretch.",
+  "art": "obj_plush_spa_brush.png, obj_stitched_spa_towel.png.",
+  "sound": "Lathering — bubbly squeaks; rinsing — gentle water stream; brushing — soft fabric swishes.",
+  "music": "Cosy pampering, 68 BPM, F major, felt piano, harp, soft bamboo flute.",
+  "lines": "\"Let's make our friend comfy.\" / \"Bye-bye, little bubbles!\" / \"So fluffy and lovely!\"",
+  "animation": "animalSpa_oopsy_towel_ready.png — Oopsy holding an unfolded pastel towel.",
+  "lines_list": [
+   "Let's make our friend comfy.",
+   "Bye-bye, little bubbles!",
+   "So fluffy and lovely!"
+  ]
+ },
+ "bubbleUniverse": {
+  "polish": "Bubble size responds to how long children hold the blower; giant bubbles contain gently floating familiar objects; popping creates small pastel droplets that fade quickly. Cap simultaneous bubbles for smooth performance.",
+  "art": "obj_plush_bubble_wand.png, obj_pastel_bubble_solution_bottle.png.",
+  "sound": "Bubble inflation — rising rounded synth; small pop — soft pitched pluck; giant burst — gentle bubbly cascade.",
+  "music": "Airy sensory playground, 90 BPM, G major, celesta, kalimba, soft sine plucks.",
+  "lines": "\"Make a great big bubble!\" / \"Pop, pop, pop!\" / \"Look what's floating inside!\"",
+  "animation": "bubbleUniverse_oopsy_blowing_bubbles.png — Oopsy gently blowing through a bubble wand.",
+  "lines_list": [
+   "Make a great big bubble!",
+   "Pop, pop, pop!",
+   "Look what's floating inside!"
+  ]
+ },
+ "squishyMonsterLand": {
+  "polish": "Monsters deform smoothly under touch and spring back gently; stretching uses bounded deformation to preserve their appearance; dressing and feeding trigger personalised giggles and happy reactions without scoring.",
+  "art": "obj_plush_monster_bow_tie.png, obj_stitched_monster_gift_box.png.",
+  "sound": "Squishing — rounded rubbery squeak; stretching — playful pitch glide; hugging — soft affectionate coo.",
+  "music": "Silly and cuddly, 98 BPM, C major, marimba, rounded synth bass, pizzicato strings.",
+  "lines": "\"Squishy, squishy little monster!\" / \"That tickles, little friend!\" / \"Time for a monster cuddle!\"",
+  "animation": "squishyMonsterLand_oopsy_giggling.png — Oopsy laughing with hands resting on its tummy.",
+  "lines_list": [
+   "Squishy, squishy little monster!",
+   "That tickles, little friend!",
+   "Time for a monster cuddle!"
+  ]
+ },
+ "snowWonderland": {
+  "polish": "Rolling snowballs gradually increases their size; snowman accessories snap onto matching positions; sled rides follow gentle downhill curves and finish with happy waves. Keep snow particles sparse and pastel.",
+  "art": "obj_plush_snowman_scarf.png, obj_pastel_wooden_sled.png.",
+  "sound": "Snow rolling — soft granular crunch; accessory placement — gentle click; sled movement — airy snowy swish.",
+  "music": "Magical winter playground, 78 BPM, D major, celesta, sleigh bells, harp, felt piano.",
+  "lines": "\"Roll a little snowball!\" / \"Let's keep our snowman cosy.\" / \"Whee! Snowy little adventure!\"",
+  "animation": "snowWonderland_oopsy_snowball_push.png — Oopsy wearing a pastel scarf and pushing a snowball.",
+  "lines_list": [
+   "Roll a little snowball!",
+   "Let's keep our snowman cosy.",
+   "Whee! Snowy little adventure!"
+  ]
+ },
+ "surpriseEggKingdom": {
+  "polish": "Egg decorations remain visible throughout hatching; each knock creates a progressive stitched crack; the final crack opens both shell halves and reveals a friendly collectible toy. No rarity tiers or reward pressure.",
+  "art": "obj_plush_surprise_egg_shell_half.png, obj_stitched_surprise_egg_crown.png.",
+  "sound": "Egg knocking — hollow cushioned tap; cracking — delicate crackle; surprise reveal — warm ascending celesta notes.",
+  "music": "Gentle anticipation and wonder, 84 BPM, G major, pizzicato strings, harp, celesta.",
+  "lines": "\"Knock, knock! Anybody inside?\" / \"It's almost ready to open!\" / \"Hello, lovely little surprise!\"",
+  "animation": "surpriseEggKingdom_oopsy_anticipation.png — Oopsy leaning forward with hands clasped excitedly.",
+  "lines_list": [
+   "Knock, knock! Anybody inside?",
+   "It's almost ready to open!",
+   "Hello, lovely little surprise!"
+  ]
+ },
+ "ultimatePoopMachine": {
+  "polish": "Lever movement triggers a complete processing cycle; synchronise existing machine wobble and swirl animations with pastel indicator lights; reveal the existing approved Plop artwork with a cushioned landing. Preserve colour variants and prevent overlapping cycles.",
+  "art": "none — reuse approved machine and Plop assets.",
+  "sound": "Lever pull — mechanical clunk; processing — playful bubbly gurgles; output — soft comic plop followed by a gentle giggle.",
+  "music": "Silly invention workshop, 102 BPM, C major, bass marimba, rounded synth, woodblocks, playful pizzicato strings.",
+  "lines": "\"Pull the magical little lever!\" / \"Something silly is coming!\" / \"Oops! Here comes Plop!\"",
+  "animation": "ultimatePoopMachine_oopsy_belly_laugh.png — Oopsy laughing with both hands on its tummy.",
+  "lines_list": [
+   "Pull the magical little lever!",
+   "Something silly is coming!",
+   "Oops! Here comes Plop!"
+  ]
+ },
+ "miniatureAirport": {
+  "polish": "Luggage travels along a moving conveyor into the aircraft; passengers board individually with gentle waving reactions; takeoff and landing follow smooth curved paths with rotating wheels and no abrupt camera movement.",
+  "art": "miniatureAirport_plush_control_tower.png, obj_stitched_airport_luggage_cart.png.",
+  "sound": "Luggage loading — padded thunk; boarding — friendly two-note chime; takeoff — soft rising engine hum.",
+  "music": "Exciting little journeys, 92 BPM, D major, acoustic guitar, marimba, soft flute, brushed percussion.",
+  "lines": "\"All bags safely aboard!\" / \"Ready for take-off, little pilot?\" / \"Welcome to our next adventure!\"",
+  "animation": "miniatureAirport_oopsy_pilot_wave.png — Oopsy wearing a pastel pilot hat and waving goodbye.\n\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nInstant",
+  "lines_list": [
+   "All bags safely aboard!",
+   "Ready for take-off, little pilot?",
+   "Welcome to our next adventure!"
+  ]
+ },
+ "interactiveDollhouse": {
+  "polish": "Room selection opens miniature doors with gentle depth animation; furniture responds to taps with individual movements; bedtime gradually dims the room to pastel lavender while characters settle into bed.",
+  "art": "interactiveDollhouse_plush_bedside_lamp.png, obj_stitched_miniature_teapot.png.",
+  "sound": "Door opening — soft wooden creak; cooking — gentle bubbling; bedtime — delicate music-box chime.",
+  "music": "Cosy miniature home, 68 BPM, F major, felt piano, music box, acoustic guitar.",
+  "lines": "\"Which room shall we visit?\" / \"Dinner is ready, little friends!\" / \"Night-night, sleepy little house.\"",
+  "animation": "interactiveDollhouse_oopsy_tucked_in.png — Oopsy tucked comfortably beneath a pastel blanket.",
+  "lines_list": [
+   "Which room shall we visit?",
+   "Dinner is ready, little friends!",
+   "Night-night, sleepy little house."
+  ]
+ },
+ "magicalBeach": {
+  "polish": "Digging progressively reveals buried objects beneath a sand mask; sandcastle sections snap together with cushioned movement; toy boats gently rock on animated waves following finger gestures.",
+  "art": "obj_plush_sandcastle_bucket.png, obj_stitched_pastel_sailboat.png.",
+  "sound": "Digging — soft sandy crunch; castle patting — padded thump; sailing — gentle shoreline waves.",
+  "music": "Sunny seaside holiday, 88 BPM, G major, ukulele, marimba, soft shaker.",
+  "lines": "\"Dig a little deeper!\" / \"What a beautiful sandcastle!\" / \"Look what the beach was hiding!\"",
+  "animation": "magicalBeach_oopsy_digging.png — Oopsy kneeling with a pastel beach shovel.",
+  "lines_list": [
+   "Dig a little deeper!",
+   "What a beautiful sandcastle!",
+   "Look what the beach was hiding!"
+  ]
+ },
+ "puppetTheatre": {
+  "polish": "Curtains open smoothly after puppet selection; puppets perform individual dances synchronised with musical beats; the finale includes a gentle bow and softly appearing pastel stars.",
+  "art": "puppetTheatre_plush_stage_curtain.png, obj_stitched_theatre_star.png.",
+  "sound": "Curtain opening — fabric swish; puppet dancing — rhythmic wooden taps; final bow — gentle synthesised applause.",
+  "music": "Whimsical miniature theatre, 92 BPM, C major, pizzicato strings, celesta, accordion synth.",
+  "lines": "\"The little show is starting!\" / \"Dance, dance, little puppet!\" / \"Take a beautiful bow!\"",
+  "animation": "puppetTheatre_oopsy_bowing.png — Oopsy performing a theatrical bow.",
+  "lines_list": [
+   "The little show is starting!",
+   "Dance, dance, little puppet!",
+   "Take a beautiful bow!"
+  ]
+ },
+ "animalFashionStudio": {
+  "polish": "Clothing layers snap onto character-specific attachment points; outfits move with gentle twirling animations; the photo step creates an illustrated in-game portrait with a decorative frame, without accessing the camera or photo library.",
+  "art": "obj_plush_fashion_beret.png, animalFashionStudio_stitched_portrait_frame.png.",
+  "sound": "Outfit placement — fabric flutter; twirling — sparkling sweep; pretend photo — soft camera-like click.",
+  "music": "Playful fashion boutique, 100 BPM, F major, vibraphone, ukulele, soft funk bass.",
+  "lines": "\"Pick something you really love!\" / \"Twirl, little fashion star!\" / \"What a wonderful outfit!\"",
+  "animation": "animalFashionStudio_oopsy_runway_pose.png — Oopsy wearing a pastel scarf in a playful runway pose.",
+  "lines_list": [
+   "Pick something you really love!",
+   "Twirl, little fashion star!",
+   "What a wonderful outfit!"
+  ]
+ },
+ "robotWorkshop": {
+  "polish": "Screws visibly rotate and settle during tightening; polishing reveals moving pearl highlights; activation triggers sequential indicator lights followed by a short robot dance using existing sprites.",
+  "art": "obj_plush_robot_screwdriver.png, robotWorkshop_pastel_diagnostic_panel.png.",
+  "sound": "Screw tightening — rhythmic mechanical clicks; activation — ascending electronic chirps; dancing — playful synthesised boops.",
+  "music": "Silly robotic workshop, 106 BPM, D major, rounded synth plucks, marimba, soft electronic percussion.",
+  "lines": "\"Twist that little screw!\" / \"Beep-boop! Our robot is ready!\" / \"Let's do the robot dance!\"",
+  "animation": "robotWorkshop_oopsy_robot_dance.png — Oopsy with bent elbows in a playful robotic pose.",
+  "lines_list": [
+   "Twist that little screw!",
+   "Beep-boop! Our robot is ready!",
+   "Let's do the robot dance!"
+  ]
+ },
+ "pirateIsland": {
+  "polish": "Sailing responds to gentle swipes across the water; digging reveals a treasure chest through progressively removed sand; opening the chest reveals pastel jewels and familiar toys without rarity tiers.",
+  "art": "obj_plush_pirate_treasure_map.png, obj_stitched_pirate_hat.png.",
+  "sound": "Sailing — gentle water lapping; digging — sandy wooden scrape; treasure opening — sparkling harp arpeggio.",
+  "music": "Friendly island adventure, 94 BPM, G major, accordion synth, acoustic guitar, marimba.",
+  "lines": "\"Ahoy, little treasure hunter!\" / \"Dig, dig! Something's hiding!\" / \"We found the treasure together!\"",
+  "animation": "pirateIsland_oopsy_treasure_map.png — Oopsy wearing a pastel pirate hat and holding a map.",
+  "lines_list": [
+   "Ahoy, little treasure hunter!",
+   "Dig, dig! Something's hiding!",
+   "We found the treasure together!"
+  ]
+ },
+ "kineticSand": {
+  "polish": "Finger pressure creates local indentations using a bounded deformation grid; moulds reveal clean stitched shapes when lifted; slicing separates sand into soft segments that children can squish back together.",
+  "art": "obj_plush_sand_star_mould.png, obj_pastel_sand_roller.png.",
+  "sound": "Squishing — soft granular compression; slicing — gentle sandy swish; mould release — cushioned suction pop.",
+  "music": "Relaxing sensory playground, 64 BPM, C major, kalimba, felt piano, soft ambient pads.",
+  "lines": "\"Squish it however you like!\" / \"Look at your lovely shape!\" / \"Let's make something different!\"",
+  "animation": "kineticSand_oopsy_pressing_sand.png — Oopsy pressing both hands into a pastel sand mound.",
+  "lines_list": [
+   "Squish it however you like!",
+   "Look at your lovely shape!",
+   "Let's make something different!"
+  ]
+ },
+ "spaceStation": {
+  "polish": "Launch countdown illuminates three large indicators sequentially; docking uses generous magnetic alignment; floating objects respond to gentle taps with slow drifting motion. Planet hopping uses low-gravity arcs without camera shaking.",
+  "art": "obj_plush_astronaut_helmet.png, spaceStation_pastel_docking_module.png.",
+  "sound": "Countdown — three ascending tones; launch — soft rising engine rumble; docking — cushioned electronic click.",
+  "music": "Magical space adventure, 78 BPM, D major, celesta, warm synth pads, soft arpeggiator.",
+  "lines": "\"Ready, little space explorer?\" / \"Three, two, one, blast off!\" / \"We're floating among the stars!\"",
+  "animation": "spaceStation_oopsy_zero_gravity.png — Oopsy wearing a pastel spacesuit with floating limbs.",
+  "lines_list": [
+   "Ready, little space explorer?",
+   "Three, two, one, blast off!",
+   "We're floating among the stars!"
+  ]
+ },
+ "fantasyCastle": {
+  "polish": "Castle gates swing open with gentle layered depth; flags unfurl individually after placement; watering magical plants produces slowly blooming flowers and softly glowing pastel sparkles.",
+  "art": "fantasyCastle_plush_royal_gateway.png, obj_stitched_royal_crown.png.",
+  "sound": "Gate opening — soft wooden rumble; royal arrival — gentle trumpet-like flourish; magical blooming — harp glissando.",
+  "music": "Enchanted royal adventure, 82 BPM, F major, harp, celesta, soft French horn synth.",
+  "lines": "\"Welcome to our magical castle!\" / \"Let the royal dancing begin!\" / \"Look at that garden sparkle!\"",
+  "animation": "fantasyCastle_oopsy_royal_wave.png — Oopsy wearing a pastel crown and waving.",
+  "lines_list": [
+   "Welcome to our magical castle!",
+   "Let the royal dancing begin!",
+   "Look at that garden sparkle!"
+  ]
+ },
+ "happyFarm": {
+  "polish": "Animals approach their feeding bowls and react happily; collecting eggs fills visible basket compartments; planted seeds progress through growing stages before harvest, with no waiting timers beyond short animations.",
+  "art": "obj_plush_farm_feed_sack.png, obj_stitched_harvest_basket.png.",
+  "sound": "Feeding — soft munching; egg collection — cushioned wooden pop; harvesting — gentle leafy rustle.",
+  "music": "Sunny countryside morning, 90 BPM, G major, acoustic guitar, ukulele, wooden flute.",
+  "lines": "\"Breakfast time, little farm friends!\" / \"Look at those lovely eggs!\" / \"Our little garden is growing!\"",
+  "animation": "happyFarm_oopsy_farmer.png — Oopsy wearing a pastel straw hat and holding a carrot.",
+  "lines_list": [
+   "Breakfast time, little farm friends!",
+   "Look at those lovely eggs!",
+   "Our little garden is growing!"
+  ]
+ },
+ "musicalWaterPark": {
+  "polish": "Assign each fountain a consistent pentatonic note; fountain height responds to touch duration; completed slides trigger soft splash rings that expand and fade without covering interactive controls.",
+  "art": "musicalWaterPark_plush_flower_fountain.png, obj_pastel_floating_ring.png.",
+  "sound": "Fountain tapping — tuned watery pluck; sliding — gentle descending glissando; landing — bubbly splash chord.",
+  "music": "Splashy musical playground, 100 BPM, C major pentatonic, marimba, steel-drum synth, ukulele; pause backing music during fountain play.",
+  "lines": "\"Make the fountains sing!\" / \"Whee! Here comes a splash!\" / \"That's your wonderful water music!\"",
+  "animation": "musicalWaterPark_oopsy_splashing.png — Oopsy sitting with both hands splashing water.",
+  "lines_list": [
+   "Make the fountains sing!",
+   "Whee! Here comes a splash!",
+   "That's your wonderful water music!"
+  ]
+ },
+ "toyWorkshop": {
+  "polish": "Broken toy components snap together with generous alignment tolerance; sanding and painting progressively reveal finished surfaces; stuffing visibly expands plush toys before a gentle hugging celebration.",
+  "art": "obj_plush_toy_workshop_toolbox.png, obj_stitched_stuffing_bundle.png.",
+  "sound": "Hammering — padded wooden taps; sanding — soft textured swish; finished toy — warm music-box flourish.",
+  "music": "Cosy creative workshop, 86 BPM, D major, marimba, acoustic guitar, pizzicato strings.",
+  "lines": "\"Let's fix our little toy!\" / \"A little more soft stuffing!\" / \"Ready for a big cuddle!\"",
+  "animation": "toyWorkshop_oopsy_hugging_teddy.png — Oopsy affectionately hugging an approved teddy character.",
+  "lines_list": [
+   "Let's fix our little toy!",
+   "A little more soft stuffing!",
+   "Ready for a big cuddle!"
+  ]
+ },
+ "paintStudio": {
+  "polish": "Brush strokes use soft textured edges and interpolate between touch points; provide undo and clear controls with confirmation for clearing; completed artwork appears inside a stitched gallery frame for a gentle celebration.",
+  "art": "obj_plush_artist_paint_palette.png, paintStudio_stitched_gallery_frame.png.",
+  "sound": "Painting — gentle brush swish; colour selection — soft pitched pop; artwork hanging — warm celesta chord.",
+  "music": "Peaceful artistic creativity, 72 BPM, F major, felt piano, harp, soft acoustic guitar.",
+  "lines": "\"Paint whatever makes you happy!\" / \"Such lovely little colours!\" / \"Your masterpiece is ready!\"",
+  "animation": "paintStudio_oopsy_artist.png — Oopsy wearing a pastel artist beret and holding a paintbrush.",
+  "lines_list": [
+   "Paint whatever makes you happy!",
+   "Such lovely little colours!",
+   "Your masterpiece is ready!"
+  ]
+ },
+ "bubblePop": {
+  "polish": "Bubbles drift at varied gentle speeds and sizes; each touch creates a brief expanding ring and soft pastel droplets; occasionally introduce a larger bubble containing a familiar illustrated object. No timers, penalties or streak pressure.",
+  "art": "obj_pearlescent_rainbow_bubble.png, obj_plush_bubble_flower.png.",
+  "sound": "Small pop — high rounded pluck; large pop — warm low bubbly note; surprise reveal — delicate bell.",
+  "music": "Light sensory happiness, 84 BPM, G major, kalimba, celesta, soft sine plucks.",
+  "lines": "\"Pop those little bubbles!\" / \"Here comes a big one!\" / \"Bubbly, wobbly, pop!\"",
+  "animation": "bubblePop_oopsy_reaching_bubble.png — Oopsy reaching upwards towards a floating bubble.",
+  "lines_list": [
+   "Pop those little bubbles!",
+   "Here comes a big one!",
+   "Bubbly, wobbly, pop!"
+  ]
+ },
+ "flush": {
+  "polish": "Handle movement starts one complete flush cycle; animate a gentle spiral using layered water sprites and existing approved Plop artwork; finish with clean water, a soft sparkle and a handwashing reminder. Disable repeated activation until the cycle completes.",
+  "art": "flush_plush_pastel_toilet_handle.png, flush_pearlescent_water_swirl.png.",
+  "sound": "Handle pulling — cushioned mechanical click; flushing — playful descending water swirl; completion — gentle bubbly chime.",
+  "music": "Silly bathroom fun, 96 BPM, C major, bass marimba, ukulele, rounded synth plucks.",
+  "lines": "\"Ready, steady, flush!\" / \"Bye-bye, little Plop!\" / \"Now remember to wash your hands!\"",
+  "animation": "flush_oopsy_waving_goodbye.png — Oopsy smiling and waving goodbye.\n\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nInstant",
+  "lines_list": [
+   "Ready, steady, flush!",
+   "Bye-bye, little Plop!",
+   "Now remember to wash your hands!"
+  ]
+ },
+ "bath": {
+  "polish": "Scrubbing creates foam precisely beneath finger movements; tapping the rubber duck makes it bob and squeak; rinsing gradually removes bubbles before the character performs a happy splash.",
+  "art": "obj_plush_bath_rubber_duck.png, obj_stitched_bath_sponge.png.",
+  "sound": "Scrubbing — bubbly squeaks; duck tapping — gentle rubber squeak; splashing — layered water droplets.",
+  "music": "Happy bubbly bath time, 86 BPM, G major, ukulele, marimba, soft shaker.",
+  "lines": "\"Splish splash, little cutie!\" / \"Look at those lovely bubbles!\" / \"All clean and cuddly!\"",
+  "animation": "bath_oopsy_bubble_hat.png — Oopsy smiling with a pile of foam on its head.",
+  "lines_list": [
+   "Splish splash, little cutie!",
+   "Look at those lovely bubbles!",
+   "All clean and cuddly!"
+  ]
+ },
+ "dinoStomp": {
+  "polish": "Each dinosaur performs a distinct stomp animation based on its size; stomping leaves temporary pastel footprints; tapping different dinosaurs creates playful rhythmic combinations without shaking the screen.",
+  "art": "obj_plush_dinosaur_footprint.png, dinoStomp_pastel_fern_cluster.png.",
+  "sound": "Small dinosaur — light wooden tap; large dinosaur — cushioned bass thump; dinosaur reaction — friendly synthesised chirrup.",
+  "music": "Bouncy prehistoric playground, 104 BPM, C major, bass marimba, soft toms, wooden flute.",
+  "lines": "\"Stomp those little dinosaur feet!\" / \"Boom! What a big footprint!\" / \"Let's do the dinosaur dance!\"",
+  "animation": "dinoStomp_oopsy_stomping.png — Oopsy lifting one foot in an exaggerated playful stomp.",
+  "lines_list": [
+   "Stomp those little dinosaur feet!",
+   "Boom! What a big footprint!",
+   "Let's do the dinosaur dance!"
+  ]
+ },
+ "piano": {
+  "polish": "Keys depress visibly and illuminate when touched; support simultaneous notes and finger glides; offer an optional guided melody using slowly glowing keys without timing requirements.",
+  "art": "obj_plush_piano_musical_note.png, piano_stitched_keyboard_frame.png.",
+  "sound": "Key press — warm tuned piano note; alternate instrument — rounded marimba tone; guided melody completion — gentle resolving chord.",
+  "music": "Creative musical playground, 80 BPM, C major, felt piano, kalimba, celesta; stop backing music during free play.",
+  "lines": "\"Make your own little song!\" / \"What a beautiful sound!\" / \"You're a wonderful little musician!\"",
+  "animation": "piano_oopsy_playing_keys.png — Oopsy sitting with both hands poised over piano keys.",
+  "lines_list": [
+   "Make your own little song!",
+   "What a beautiful sound!",
+   "You're a wonderful little musician!"
+  ]
+ },
+ "soundboard": {
+  "polish": "Each sound pad squashes and rebounds when tapped; display a matching animated picture during playback; limit overlapping sounds and use gentle volume normalisation to prevent sudden loudness.",
+  "art": "obj_plush_silly_sound_horn.png, obj_stitched_squeaky_toy.png.",
+  "sound": "Horn pad — rounded two-note honk; spring pad — playful pitch-bending boing; bubble pad — soft bubbling cascade.",
+  "music": "Silly sound laboratory, 96 BPM, F major, marimba, rounded synth plucks, woodblocks; duck during sound effects.",
+  "lines": "\"What silly sound comes next?\" / \"Boing! That was funny!\" / \"Let's make another silly noise!\"",
+  "animation": "soundboard_oopsy_surprised_ears.png — Oopsy smiling with hands beside its ears.",
+  "lines_list": [
+   "What silly sound comes next?",
+   "Boing! That was funny!",
+   "Let's make another silly noise!"
+  ]
+ },
+ "fingerPaint": {
+  "polish": "Interpolate touch points into smooth textured brush strokes; offer chunky brush, rainbow brush and soft stamp modes; preserve artwork locally between sessions with simple undo and clear controls.",
+  "art": "obj_plush_rainbow_crayon.png, obj_stitched_flower_paint_stamp.png.",
+  "sound": "Drawing — quiet textured swish; colour selection — soft pitched pluck; stamping — cushioned pop.",
+  "music": "Calm creative exploration, 66 BPM, C major, felt piano, harp, kalimba.",
+  "lines": "\"Draw whatever makes you smile!\" / \"Look at your lovely colours!\" / \"That's your special creation!\"",
+  "animation": "fingerPaint_oopsy_painted_finger.png — Oopsy holding up one finger covered in pastel paint.",
+  "lines_list": [
+   "Draw whatever makes you smile!",
+   "Look at your lovely colours!",
+   "That's your special creation!"
+  ]
+ },
+ "balloon": {
+  "polish": "Each pump increases balloon size with elastic deformation; balloon gently wobbles as it grows; maximum inflation triggers a soft confetti puff and resets without startling sounds or flashing.",
+  "art": "obj_plush_balloon_air_pump.png, obj_pearlescent_pastel_balloon.png.",
+  "sound": "Pumping — soft airy whoosh; stretching — gentle rubber squeak; bursting — rounded bubbly pop.",
+  "music": "Playful anticipation, 94 BPM, G major, ukulele, celesta, soft marimba.",
+  "lines": "\"Bigger, bigger, little balloon!\" / \"Look how round it's getting!\" / \"Oops! What a funny pop!\"",
+  "animation": "balloon_oopsy_pumping.png — Oopsy leaning over a pastel balloon pump.",
+  "lines_list": [
+   "Bigger, bigger, little balloon!",
+   "Look how round it's getting!",
+   "Oops! What a funny pop!"
+  ]
+ },
+ "fireworks": {
+  "polish": "Each tap launches a slowly expanding pastel flower-shaped sparkle; offer heart, star and rainbow burst patterns; limit simultaneous effects and use static blooming shapes under Reduce Motion. Avoid flashing and real-world explosive imagery.",
+  "art": "obj_plush_firework_star.png, obj_pearlescent_sparkle_flower.png.",
+  "sound": "Launch — gentle rising whistle; bloom — soft celesta cluster; fading — delicate shimmering chime.",
+  "music": "Magical sky celebration, 76 BPM, D major, harp, celesta, warm synth pads.",
+  "lines": "\"Make the little sky sparkle!\" / \"Look at those magical colours!\" / \"Beautiful stars everywhere!\"",
+  "animation": "fireworks_oopsy_looking_up.png — Oopsy gazing upwards with delighted eyes.",
+  "lines_list": [
+   "Make the little sky sparkle!",
+   "Look at those magical colours!",
+   "Beautiful stars everywhere!"
+  ]
+ },
+ "monster": {
+  "polish": "Monster opens its mouth when food approaches; accepted food triggers gentle chewing and tummy movements; different foods produce playful expressions without labelling foods or children as good or bad.",
+  "art": "obj_plush_monster_snack_bowl.png, obj_stitched_pastel_sandwich.png.",
+  "sound": "Food pickup — soft pop; chewing — playful cushioned crunch; satisfied reaction — gentle comic burble.",
+  "music": "Silly monster picnic, 98 BPM, F major, bass marimba, ukulele, rounded synth bass.",
+  "lines": "\"Someone's got a rumbly tummy!\" / \"Nom, nom, nom!\" / \"That was a lovely snack!\"",
+  "animation": "monster_monster_happy_full.png — Existing monster smiling contentedly with hands on its tummy.",
+  "lines_list": [
+   "Someone's got a rumbly tummy!",
+   "Nom, nom, nom!",
+   "That was a lovely snack!"
+  ]
+ },
+ "jelly": {
+  "polish": "Touch creates local jelly deformation followed by damped spring movement; dragging stretches the jelly within safe visual limits; simultaneous touches create interacting ripples without permanent distortion.",
+  "art": "obj_pearlescent_pastel_jelly.png, jelly_plush_dessert_plate.png.",
+  "sound": "Poking — soft watery pluck; stretching — gentle pitch glide; settling — quiet bubbly wobble.",
+  "music": "Relaxing squishy sensory play, 72 BPM, C major, kalimba, rounded sine plucks, soft marimba.",
+  "lines": "\"Wibble wobble, little jelly!\" / \"Look how squishy it is!\" / \"Give it another gentle poke!\"",
+  "animation": "jelly_oopsy_poking_jelly.png — Oopsy leaning forward with one finger pressing into jelly.",
+  "lines_list": [
+   "Wibble wobble, little jelly!",
+   "Look how squishy it is!",
+   "Give it another gentle poke!"
+  ]
+ },
+ "peekaboo": {
+  "polish": "Hidden characters occasionally reveal a tiny ear or hand as a hint; tapping opens the hiding place and triggers a happy character reaction; allow children to close and reopen hiding places freely.",
+  "art": "peekaboo_plush_hiding_curtain.png, obj_stitched_peekaboo_blanket.png.",
+  "sound": "Hiding — gentle fabric rustle; reveal — playful two-note chime; character greeting — soft synthesised giggle.",
+  "music": "Gentle playful anticipation, 78 BPM, G major, pizzicato strings, kalimba, soft flute.",
+  "lines": "\"Where did our friend go?\" / \"Peekaboo! I see you!\" / \"Let's hide and play again!\"",
+  "animation": "peekaboo_oopsy_covering_eyes.png — Oopsy covering both eyes with its hands.",
+  "lines_list": [
+   "Where did our friend go?",
+   "Peekaboo! I see you!",
+   "Let's hide and play again!"
+  ]
+ },
+ "chainPop": {
+  "polish": "Popping one bubble sends a visible expanding ripple towards neighbouring bubbles; chain reactions progress with short staggered delays; cap simultaneous effects and replenish bubbles gently without scores or streaks.",
+  "art": "obj_pearlescent_chain_bubble.png, obj_pastel_ripple_ring.png.",
+  "sound": "Initial pop — rounded pluck; chain reaction — ascending pentatonic cascade; final bubble — warm resolving bell.",
+  "music": "Bouncy sensory discovery, 88 BPM, D major pentatonic, marimba, celesta, soft sine plucks.",
+  "lines": "\"One little pop starts everything!\" / \"Pop, pop, pop, pop!\" / \"Look at that lovely ripple!\"",
+  "animation": "chainPop_oopsy_excited_clap.png — Oopsy clapping excitedly while watching bubbles.",
+  "lines_list": [
+   "One little pop starts everything!",
+   "Pop, pop, pop, pop!",
+   "Look at that lovely ripple!"
+  ]
+ },
+ "spaceZoom": {
+  "polish": "Rocket follows finger movement with gentle acceleration and smoothing; passing stars produces short colourful trails; planets trigger friendly discovery animations without collisions, damage or failure states.",
+  "art": "obj_plush_pastel_space_comet.png, spaceZoom_pearlescent_ringed_planet.png.",
+  "sound": "Rocket movement — soft continuous synth hum; star collection — delicate bell; planet discovery — dreamy ascending chord.",
+  "music": "Dreamy cosmic adventure, 90 BPM, C major, warm synth pads, celesta, soft arpeggiator.",
+  "lines": "\"Zoom through the little stars!\" / \"Hello, beautiful space planet!\" / \"What a magical space journey!\"",
+  "animation": "spaceZoom_oopsy_rocket_riding.png — Oopsy seated happily inside a pastel rocket cockpit.",
+  "lines_list": [
+   "Zoom through the little stars!",
+   "Hello, beautiful space planet!",
+   "What a magical space journey!"
+  ]
+ },
+ "spinningWheel": {
+  "polish": "Swipe strength controls bounded wheel speed; smooth deceleration ends with a gentle pointer bounce; every segment reveals an equally delightful character reaction. Avoid prizes, rarity, near-miss manipulation and reward pressure.",
+  "art": "spinningWheel_plush_flower_pointer.png, spinningWheel_stitched_wheel_centre.png.",
+  "sound": "Spinning — soft rhythmic wooden ticks; slowing — gradually spaced plucks; stopping — warm two-note chime.",
+  "music": "Cheerful discovery carousel, 92 BPM, F major, music box, ukulele, marimba.",
+  "lines": "\"Round and round it goes!\" / \"Who will we meet today?\" / \"Hello, lovely little friend!\"",
+  "animation": "spinningWheel_oopsy_wheel_spin.png — Oopsy reaching forward with one hand in a spinning gesture.",
+  "lines_list": [
+   "Round and round it goes!",
+   "Who will we meet today?",
+   "Hello, lovely little friend!"
+  ]
+ },
+ "kaleidoscope": {
+  "polish": "Mirror each finger stroke across six symmetrical axes using a shared render texture; offer flower, star and circular symmetry modes; allow gentle colour blending and locally preserve the latest creation. Avoid rapid rotation or flashing.",
+  "art": "obj_pearlescent_kaleidoscope_gem.png, obj_plush_symmetry_flower.png.",
+  "sound": "Drawing — delicate shimmering texture; symmetry change — soft harp pluck; colour change — tuned celesta note.",
+  "music": "Dreamy artistic relaxation, 60 BPM, G major, harp, celesta, warm ambient pads.",
+  "lines": "\"Watch your little pattern grow!\" / \"So many beautiful shapes!\" / \"You made something magical!\"",
+  "animation": "kaleidoscope_oopsy_amazed.png — Oopsy gazing at a colourful symmetrical pattern with hands clasped.\n\nDo you like this personality?\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nInstant",
+  "lines_list": [
+   "Watch your little pattern grow!",
+   "So many beautiful shapes!",
+   "You made something magical!"
+  ]
+ }
+}

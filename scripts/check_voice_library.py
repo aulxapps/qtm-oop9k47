@@ -116,7 +116,7 @@ check('FeedbackVoice.correctLine' in corr and 'FeedbackVoice' not in retr.replac
 check(KIT.count('FeedbackVoice.correctLine') == 1 and KIT.count('FeedbackVoice.retry') == 1 and KIT.count('FeedbackVoice.trip') == 1
       and KIT.count('FeedbackVoice.stepDone') == 1 and KIT.count('FeedbackVoice.made') == 1, 'each feedback list is used from exactly one event')
 check(all(l in KIT for l in ['Phonics.shared.play([.line(praise(k)), .line(FeedbackVoice.correctLine', 'Phonics.shared.play([.line(cheer), .line(line)])',
-                             'Phonics.shared.play([.line(cheer), .line(full)])', 'Phonics.shared.play([.line(doneLine), .line(FeedbackVoice.pick(FeedbackVoice.made))])']),
+                             'Phonics.shared.play([.line(cheer), .line(full)])', 'Phonics.shared.play([.line(doneLine), .line(RouteAudio.shared.takeReaction() ?? FeedbackVoice.pick(FeedbackVoice.made))])']),
       'feedback must play in one ordered sequence with the game line (no overlap)')
 LEG = ''.join(read(f) for f in ['PoopMachine/Games/LearningGames.swift', 'PoopMachine/Games/AdvancedLearningGames.swift'])
 check(LEG.count('FeedbackVoice.legacyWin(') == 5 and LEG.count('legacyWin("All sorted! Great job!", finished: true)') == 1, 'original learning games: wins only at their 5 success moments')

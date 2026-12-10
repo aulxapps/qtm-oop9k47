@@ -85,6 +85,11 @@ class MiniGame {
 
     func layout(first: Bool) {}
     func update(_ dt: Double) {}
+    /// RouteAudio: after a good run of play (12 touches), once the child pauses, the game may say one of its own rare
+    /// reaction lines (RouteAudio decides: cap, spacing, never over another voice). Games that call react() at their own
+    /// moments turn this off.
+    var reactsOnQuietPlay: Bool { true }
+    private var playsSinceLine = 0
     func draw(_ ctx: GraphicsContext) {}
     func touchBegan(id: Int, at p: CGPoint) {}
     func touchMoved(id: Int, to p: CGPoint) {}
@@ -141,6 +146,7 @@ class MiniGame {
         updateBokeh(dt)
         updateBuddies(dt)
         update(dt)
+        if reactsOnQuietPlay, playsSinceLine >= 12, time - lastTouchTime > 2.5 { playsSinceLine = 0; RouteAudio.shared.react() }   // a run of play, then quiet
         updateJuice(dt)
         particles.update(dt)
     }
@@ -177,6 +183,7 @@ class MiniGame {
         lastTouchPoint = p
         activeTouchCount += 1
         tapCount += 1
+        playsSinceLine += 1
         excitement += 1
         touchTrails[id] = (p, 0, 0)
         if wantsBuddies { pokeBuddies(near: p) }

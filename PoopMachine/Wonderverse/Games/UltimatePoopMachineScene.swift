@@ -243,6 +243,7 @@ final class UltimatePoopMachineScene: PlaygroundScene {
                 handleTouch = t; Haptics.tap()
             } else { rest.insert(t) }
         }
+        notePlay(touches.count - rest.count)                      // machine taps count towards the run of play (rest count in super)
         if !rest.isEmpty { super.touchesBegan(rest, with: event) }
     }
 

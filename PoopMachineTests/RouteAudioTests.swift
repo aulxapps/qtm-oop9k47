@@ -95,3 +95,25 @@ extension RouteAudioTests {
         XCTAssertEqual(RouteAudio.welcome("Pop the bubbles!", name: nil, alreadyGreeted: false), "Pop the bubbles!")
     }
 }
+
+// Reactions for all 89 games (ChatGPT per-game review, 10 Dec 2026): the kits speak the game's line in place of their
+// generic cheer; other games react after a run of play once the child pauses.
+extension RouteAudioTests {
+    func testEveryGameHasItsOwnReactions() {
+        XCTAssertEqual(RouteAudio.lines.count, 89)
+        for (id, l) in RouteAudio.lines {
+            XCTAssertGreaterThanOrEqual(l.reactions.count, 2, id)
+            XCTAssertEqual(Set(l.reactions).count, l.reactions.count, "\(id): repeated reaction")
+            XCTAssertFalse(l.reactions.contains(l.invite), "\(id): a reaction repeats the invitation")
+            for r in l.reactions { XCTAssertLessThanOrEqual(r.split(separator: " ").count, 8, "\(id): \(r)") }
+        }
+    }
+
+    func testTheKitTakesAReactionOnlyWithinTheCapAndSpacing() {
+        XCTAssertTrue(RouteAudio.shouldTake(now: 100, lastReaction: -1000, count: 0, allowed: true, paused: false))
+        XCTAssertFalse(RouteAudio.shouldTake(now: 100, lastReaction: 90, count: 1, allowed: true, paused: false), "too soon after the last one")
+        XCTAssertFalse(RouteAudio.shouldTake(now: 100, lastReaction: -1000, count: RouteAudio.maxReactions, allowed: true, paused: false), "cap")
+        XCTAssertFalse(RouteAudio.shouldTake(now: 100, lastReaction: -1000, count: 0, allowed: false, paused: false), "voice off")
+        XCTAssertFalse(RouteAudio.shouldTake(now: 100, lastReaction: -1000, count: 0, allowed: true, paused: true), "paused")
+    }
+}

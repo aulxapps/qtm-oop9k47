@@ -3,6 +3,7 @@ import SwiftUI
 /// Giant xylophone bars stacked full-width (low notes at the bottom). Every finger plays its own
 /// note; sliding a finger up or down glides across the bars. One bar may be a silly "toot" key.
 final class PianoGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
     private var notesSinceLine = 0
     private var lastNoteAt = -100.0

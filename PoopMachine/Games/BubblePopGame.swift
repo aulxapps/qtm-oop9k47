@@ -3,6 +3,7 @@ import SwiftUI
 /// Tap (or smear a finger across) floating bubbles to pop them with confetti.
 /// Variants: bubbles rise, drift & bounce, or gently sink like snow.
 final class BubblePopGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
     private var popsSinceLine = 0
     private struct Bubble {

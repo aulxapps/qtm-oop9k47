@@ -1,90 +1,90 @@
 game,title,world,invitation_key,invitation_voice,reaction_keys,recordable_words,words_recorded_now,recorded_now,device_speech_lines,fallback
-alphabetVillage,Magical Alphabet Village,learn,route.alphabetVillage.invite,teacher,,68,29,1,5,device speech (en-AU) for every line without an approved recording
-phonicsExpress,Phonics Express,learn,route.phonicsExpress.invite,teacher,,0,0,1,0,device speech (en-AU) for every line without an approved recording
-first500Words,My First 500 Words,learn,route.first500Words.invite,teacher,,166,44,1,2,device speech (en-AU) for every line without an approved recording
-writingGarden,Magic Writing Garden,learn,route.writingGarden.invite,teacher,,2,1,1,1,device speech (en-AU) for every line without an approved recording
-livingStorybooks,Living Storybooks,learn,route.livingStorybooks.invite,teacher,,0,0,1,1,device speech (en-AU) for every line without an approved recording
-numberIsland,Number Adventure Island,learn,route.numberIsland.invite,teacher,,10,8,1,2,device speech (en-AU) for every line without an approved recording
-littleSupermarket,Little Supermarket,learn,route.littleSupermarket.invite,mascot,,10,6,1,5,device speech (en-AU) for every line without an approved recording
-shapeFactory,Shape Engineering Factory,learn,route.shapeFactory.invite,teacher,,0,0,1,3,device speech (en-AU) for every line without an approved recording
-patternRailway,Pattern Railway,learn,route.patternRailway.invite,teacher,,0,0,1,3,device speech (en-AU) for every line without an approved recording
-bigSmallWorld,Big and Small World,learn,route.bigSmallWorld.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-numberConstruction,Number Construction Site,learn,route.numberConstruction.invite,teacher,,0,0,1,3,device speech (en-AU) for every line without an approved recording
-puzzleKingdom,Puzzle Kingdom,learn,route.puzzleKingdom.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-colourLab,Magical Colour Laboratory,learn,route.colourLab.invite,teacher,,0,0,1,4,device speech (en-AU) for every line without an approved recording
-weatherScientist,Little Weather Scientist,learn,route.weatherScientist.invite,teacher,,2,0,1,2,device speech (en-AU) for every line without an approved recording
-discoverUniverse,Discover the Universe,learn,route.discoverUniverse.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-seedToFlower,From Seed to Flower,learn,route.seedToFlower.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-wildlifeDiscovery,Australian Wildlife Discovery,learn,route.wildlifeDiscovery.invite,mascot,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-oceanLab,Ocean Discovery Laboratory,learn,route.oceanLab.invite,mascot,,7,2,1,2,device speech (en-AU) for every line without an approved recording
-feelingsVillage,Feelings Village,learn,route.feelingsVillage.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-animalDoctor,Little Animal Doctor,learn,route.animalDoctor.invite,mascot,,1,1,1,2,device speech (en-AU) for every line without an approved recording
-pottyAdventure,Potty Training Adventure,learn,route.pottyAdventure.invite,mascot,,2,0,1,2,device speech (en-AU) for every line without an approved recording
-healthyHabits,Happy Healthy Habits,learn,route.healthyHabits.invite,teacher,,5,1,1,2,device speech (en-AU) for every line without an approved recording
-roadSafetyTown,Little Road Safety Town,learn,route.roadSafetyTown.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-recyclingCentre,Little Recycling Centre,learn,route.recyclingCentre.invite,teacher,,1,0,1,2,device speech (en-AU) for every line without an approved recording
-memoryMansion,Memory Mansion,learn,route.memoryMansion.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-shadowTheatre,Shadow Theatre,learn,route.shadowTheatre.invite,teacher,,0,0,0,2,device speech (en-AU) for every line without an approved recording
-animalOrchestra,Animal Orchestra,learn,route.animalOrchestra.invite,mascot,,5,0,1,2,device speech (en-AU) for every line without an approved recording
-musicalRainbow,Musical Rainbow,learn,route.musicalRainbow.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-buildARobot,Build a Robot,learn,route.buildARobot.invite,mascot,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-whatHappensNext,What Happens Next?,learn,route.whatHappensNext.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-oppositesAdventure,Opposites Adventure,learn,route.oppositesAdventure.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-aroundTheWorld,Around the World,learn,route.aroundTheWorld.invite,mascot,,8,6,1,2,device speech (en-AU) for every line without an approved recording
-carWash,Ultimate Car Wash,fun,route.carWash.invite,mascot,,1,0,1,14,device speech (en-AU) for every line without an approved recording
-wonderMachine,The Wonder Machine,fun,route.wonderMachine.invite,mascot,,2,0,1,2,device speech (en-AU) for every line without an approved recording
-oceanParadise,Ocean Paradise,fun,route.oceanParadise.invite,mascot,,5,2,1,2,device speech (en-AU) for every line without an approved recording
-dinoNursery,Dinosaur Nursery,fun,route.dinoNursery.invite,mascot,,1,1,1,4,device speech (en-AU) for every line without an approved recording
-trainJourney,Magical Train Journey,fun,route.trainJourney.invite,mascot,,3,3,1,7,device speech (en-AU) for every line without an approved recording
-littleBakery,Little Bakery,fun,route.littleBakery.invite,mascot,,7,4,1,11,device speech (en-AU) for every line without an approved recording
-myLittleDragon,My Little Dragon,fun,route.myLittleDragon.invite,mascot,,4,4,1,14,device speech (en-AU) for every line without an approved recording
-constructionParadise,Construction Paradise,fun,route.constructionParadise.invite,mascot,,3,0,1,2,device speech (en-AU) for every line without an approved recording
-themePark,Magical Theme Park,fun,route.themePark.invite,mascot,,3,2,1,2,device speech (en-AU) for every line without an approved recording
-iceCreamFactory,Ice Cream Factory,fun,route.iceCreamFactory.invite,mascot,,5,4,1,2,device speech (en-AU) for every line without an approved recording
-animalSpa,Animal Spa,fun,route.animalSpa.invite,mascot,,3,0,1,2,device speech (en-AU) for every line without an approved recording
-bubbleUniverse,Bubble Universe,fun,route.bubbleUniverse.invite,mascot,,2,1,1,2,device speech (en-AU) for every line without an approved recording
-squishyMonsterLand,Squishy Monster Land,fun,route.squishyMonsterLand.invite,mascot,,2,1,1,2,device speech (en-AU) for every line without an approved recording
-snowWonderland,Snow Wonderland,fun,route.snowWonderland.invite,mascot,,5,2,1,2,device speech (en-AU) for every line without an approved recording
-surpriseEggKingdom,Surprise Egg Kingdom,fun,route.surpriseEggKingdom.invite,mascot,,1,0,1,2,device speech (en-AU) for every line without an approved recording
-ultimatePoopMachine,Ultimate Poop Machine,fun,route.ultimatePoopMachine.invite,mascot,,5,2,1,8,device speech (en-AU) for every line without an approved recording
-miniatureAirport,Miniature Airport,fun,route.miniatureAirport.invite,mascot,,3,2,1,2,device speech (en-AU) for every line without an approved recording
-interactiveDollhouse,Interactive Dollhouse,fun,route.interactiveDollhouse.invite,mascot,,8,2,1,2,device speech (en-AU) for every line without an approved recording
-magicalBeach,Magical Beach,fun,route.magicalBeach.invite,mascot,,5,1,1,2,device speech (en-AU) for every line without an approved recording
-puppetTheatre,Puppet Theatre,fun,route.puppetTheatre.invite,mascot,,4,1,1,2,device speech (en-AU) for every line without an approved recording
-animalFashionStudio,Animal Fashion Studio,fun,route.animalFashionStudio.invite,mascot,,3,0,1,2,device speech (en-AU) for every line without an approved recording
-robotWorkshop,Robot Workshop,fun,route.robotWorkshop.invite,mascot,,1,0,1,2,device speech (en-AU) for every line without an approved recording
-pirateIsland,Pirate Discovery Island,fun,route.pirateIsland.invite,mascot,,1,0,1,2,device speech (en-AU) for every line without an approved recording
-kineticSand,Kinetic Sand Playground,fun,route.kineticSand.invite,mascot,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-spaceStation,Space Station,fun,route.spaceStation.invite,mascot,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-fantasyCastle,Fantasy Castle,fun,route.fantasyCastle.invite,mascot,,4,1,1,2,device speech (en-AU) for every line without an approved recording
-happyFarm,Happy Little Farm,fun,route.happyFarm.invite,mascot,,4,2,1,2,device speech (en-AU) for every line without an approved recording
-musicalWaterPark,Musical Water Park,fun,route.musicalWaterPark.invite,mascot,,3,2,1,2,device speech (en-AU) for every line without an approved recording
-animalKingdom,Enchanted Animal Kingdom,fun,route.animalKingdom.invite,mascot,,8,5,1,4,device speech (en-AU) for every line without an approved recording
-toyWorkshop,Interactive Toy Workshop,fun,route.toyWorkshop.invite,mascot,,1,0,1,2,device speech (en-AU) for every line without an approved recording
-paintStudio,Magical Paint Studio,fun,route.paintStudio.invite,mascot,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-abc,ABC Party,learn,route.abc.invite,teacher,,0,0,1,3,device speech (en-AU) for every line without an approved recording
-traceLetters,Letter Tracing,learn,route.traceLetters.invite,teacher,,0,0,1,12,device speech (en-AU) for every line without an approved recording
-counting,Counting Fun,learn,route.counting.invite,teacher,,0,0,1,2,device speech (en-AU) for every line without an approved recording
-colorsShapes,Colours & Shapes,learn,route.colorsShapes.invite,teacher,,0,0,1,0,device speech (en-AU) for every line without an approved recording
-colorSort,Colour Sort,learn,route.colorSort.invite,teacher,,0,0,1,4,device speech (en-AU) for every line without an approved recording
-shadowMatch,Shadow Match,learn,route.shadowMatch.invite,teacher,,0,0,1,6,device speech (en-AU) for every line without an approved recording
-bodyParts,My Body,learn,route.bodyParts.invite,teacher,,0,0,1,3,device speech (en-AU) for every line without an approved recording
-feelings,Feelings Faces,learn,route.feelings.invite,teacher,,0,0,1,7,device speech (en-AU) for every line without an approved recording
-animalSafari,Animal Safari,learn,route.animalSafari.invite,mascot,,0,0,1,14,device speech (en-AU) for every line without an approved recording
+alphabetVillage,Magical Alphabet Village,learn,route.alphabetVillage.invite,teacher,route.alphabetVillage.reaction.0 route.alphabetVillage.reaction.1 route.alphabetVillage.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording
+phonicsExpress,Phonics Express,learn,route.phonicsExpress.invite,teacher,route.phonicsExpress.reaction.0 route.phonicsExpress.reaction.1 route.phonicsExpress.reaction.2,0,0,1,0,device speech (en-AU) for every line without an approved recording
+first500Words,My First 500 Words,learn,route.first500Words.invite,teacher,route.first500Words.reaction.0 route.first500Words.reaction.1 route.first500Words.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+writingGarden,Magic Writing Garden,learn,route.writingGarden.invite,teacher,route.writingGarden.reaction.0 route.writingGarden.reaction.1 route.writingGarden.reaction.2,0,0,1,1,device speech (en-AU) for every line without an approved recording
+livingStorybooks,Living Storybooks,learn,route.livingStorybooks.invite,teacher,route.livingStorybooks.reaction.0 route.livingStorybooks.reaction.1 route.livingStorybooks.reaction.2,0,0,1,1,device speech (en-AU) for every line without an approved recording
+numberIsland,Number Adventure Island,learn,route.numberIsland.invite,teacher,route.numberIsland.reaction.0 route.numberIsland.reaction.1 route.numberIsland.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+littleSupermarket,Little Supermarket,learn,route.littleSupermarket.invite,mascot,route.littleSupermarket.reaction.0 route.littleSupermarket.reaction.1 route.littleSupermarket.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording
+shapeFactory,Shape Engineering Factory,learn,route.shapeFactory.invite,teacher,route.shapeFactory.reaction.0 route.shapeFactory.reaction.1 route.shapeFactory.reaction.2,0,0,1,3,device speech (en-AU) for every line without an approved recording
+patternRailway,Pattern Railway,learn,route.patternRailway.invite,teacher,route.patternRailway.reaction.0 route.patternRailway.reaction.1 route.patternRailway.reaction.2,0,0,1,3,device speech (en-AU) for every line without an approved recording
+bigSmallWorld,Big and Small World,learn,route.bigSmallWorld.invite,teacher,route.bigSmallWorld.reaction.0 route.bigSmallWorld.reaction.1 route.bigSmallWorld.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+numberConstruction,Number Construction Site,learn,route.numberConstruction.invite,teacher,route.numberConstruction.reaction.0 route.numberConstruction.reaction.1 route.numberConstruction.reaction.2,0,0,1,3,device speech (en-AU) for every line without an approved recording
+puzzleKingdom,Puzzle Kingdom,learn,route.puzzleKingdom.invite,teacher,route.puzzleKingdom.reaction.0 route.puzzleKingdom.reaction.1 route.puzzleKingdom.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+colourLab,Magical Colour Laboratory,learn,route.colourLab.invite,teacher,route.colourLab.reaction.0 route.colourLab.reaction.1 route.colourLab.reaction.2,0,0,1,4,device speech (en-AU) for every line without an approved recording
+weatherScientist,Little Weather Scientist,learn,route.weatherScientist.invite,teacher,route.weatherScientist.reaction.0 route.weatherScientist.reaction.1 route.weatherScientist.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+discoverUniverse,Discover the Universe,learn,route.discoverUniverse.invite,teacher,route.discoverUniverse.reaction.0 route.discoverUniverse.reaction.1 route.discoverUniverse.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+seedToFlower,From Seed to Flower,learn,route.seedToFlower.invite,teacher,route.seedToFlower.reaction.0 route.seedToFlower.reaction.1 route.seedToFlower.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+wildlifeDiscovery,Australian Wildlife Discovery,learn,route.wildlifeDiscovery.invite,mascot,route.wildlifeDiscovery.reaction.0 route.wildlifeDiscovery.reaction.1 route.wildlifeDiscovery.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+oceanLab,Ocean Discovery Laboratory,learn,route.oceanLab.invite,mascot,route.oceanLab.reaction.0 route.oceanLab.reaction.1 route.oceanLab.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+feelingsVillage,Feelings Village,learn,route.feelingsVillage.invite,teacher,route.feelingsVillage.reaction.0 route.feelingsVillage.reaction.1 route.feelingsVillage.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+animalDoctor,Little Animal Doctor,learn,route.animalDoctor.invite,mascot,route.animalDoctor.reaction.0 route.animalDoctor.reaction.1 route.animalDoctor.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+pottyAdventure,Potty Training Adventure,learn,route.pottyAdventure.invite,mascot,route.pottyAdventure.reaction.0 route.pottyAdventure.reaction.1 route.pottyAdventure.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+healthyHabits,Happy Healthy Habits,learn,route.healthyHabits.invite,teacher,route.healthyHabits.reaction.0 route.healthyHabits.reaction.1 route.healthyHabits.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+roadSafetyTown,Little Road Safety Town,learn,route.roadSafetyTown.invite,teacher,route.roadSafetyTown.reaction.0 route.roadSafetyTown.reaction.1 route.roadSafetyTown.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+recyclingCentre,Little Recycling Centre,learn,route.recyclingCentre.invite,teacher,route.recyclingCentre.reaction.0 route.recyclingCentre.reaction.1 route.recyclingCentre.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+memoryMansion,Memory Mansion,learn,route.memoryMansion.invite,teacher,route.memoryMansion.reaction.0 route.memoryMansion.reaction.1 route.memoryMansion.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+shadowTheatre,Shadow Theatre,learn,route.shadowTheatre.invite,teacher,route.shadowTheatre.reaction.0 route.shadowTheatre.reaction.1 route.shadowTheatre.reaction.2,0,0,0,2,device speech (en-AU) for every line without an approved recording
+animalOrchestra,Animal Orchestra,learn,route.animalOrchestra.invite,mascot,route.animalOrchestra.reaction.0 route.animalOrchestra.reaction.1 route.animalOrchestra.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+musicalRainbow,Musical Rainbow,learn,route.musicalRainbow.invite,teacher,route.musicalRainbow.reaction.0 route.musicalRainbow.reaction.1 route.musicalRainbow.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+buildARobot,Build a Robot,learn,route.buildARobot.invite,mascot,route.buildARobot.reaction.0 route.buildARobot.reaction.1 route.buildARobot.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+whatHappensNext,What Happens Next?,learn,route.whatHappensNext.invite,teacher,route.whatHappensNext.reaction.0 route.whatHappensNext.reaction.1 route.whatHappensNext.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+oppositesAdventure,Opposites Adventure,learn,route.oppositesAdventure.invite,teacher,route.oppositesAdventure.reaction.0 route.oppositesAdventure.reaction.1 route.oppositesAdventure.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+aroundTheWorld,Around the World,learn,route.aroundTheWorld.invite,mascot,route.aroundTheWorld.reaction.0 route.aroundTheWorld.reaction.1 route.aroundTheWorld.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+carWash,Ultimate Car Wash,fun,route.carWash.invite,mascot,route.carWash.reaction.0 route.carWash.reaction.1 route.carWash.reaction.2,0,0,1,14,device speech (en-AU) for every line without an approved recording
+wonderMachine,The Wonder Machine,fun,route.wonderMachine.invite,mascot,route.wonderMachine.reaction.0 route.wonderMachine.reaction.1 route.wonderMachine.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+oceanParadise,Ocean Paradise,fun,route.oceanParadise.invite,mascot,route.oceanParadise.reaction.0 route.oceanParadise.reaction.1 route.oceanParadise.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+dinoNursery,Dinosaur Nursery,fun,route.dinoNursery.invite,mascot,route.dinoNursery.reaction.0 route.dinoNursery.reaction.1 route.dinoNursery.reaction.2,0,0,1,6,device speech (en-AU) for every line without an approved recording
+trainJourney,Magical Train Journey,fun,route.trainJourney.invite,mascot,route.trainJourney.reaction.0 route.trainJourney.reaction.1 route.trainJourney.reaction.2,0,0,1,7,device speech (en-AU) for every line without an approved recording
+littleBakery,Little Bakery,fun,route.littleBakery.invite,mascot,route.littleBakery.reaction.0 route.littleBakery.reaction.1 route.littleBakery.reaction.2,0,0,1,11,device speech (en-AU) for every line without an approved recording
+myLittleDragon,My Little Dragon,fun,route.myLittleDragon.invite,mascot,route.myLittleDragon.reaction.0 route.myLittleDragon.reaction.1 route.myLittleDragon.reaction.2,0,0,1,14,device speech (en-AU) for every line without an approved recording
+constructionParadise,Construction Paradise,fun,route.constructionParadise.invite,mascot,route.constructionParadise.reaction.0 route.constructionParadise.reaction.1 route.constructionParadise.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+themePark,Magical Theme Park,fun,route.themePark.invite,mascot,route.themePark.reaction.0 route.themePark.reaction.1 route.themePark.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+iceCreamFactory,Ice Cream Factory,fun,route.iceCreamFactory.invite,mascot,route.iceCreamFactory.reaction.0 route.iceCreamFactory.reaction.1 route.iceCreamFactory.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+animalSpa,Animal Spa,fun,route.animalSpa.invite,mascot,route.animalSpa.reaction.0 route.animalSpa.reaction.1 route.animalSpa.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+bubbleUniverse,Bubble Universe,fun,route.bubbleUniverse.invite,mascot,route.bubbleUniverse.reaction.0 route.bubbleUniverse.reaction.1 route.bubbleUniverse.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+squishyMonsterLand,Squishy Monster Land,fun,route.squishyMonsterLand.invite,mascot,route.squishyMonsterLand.reaction.0 route.squishyMonsterLand.reaction.1 route.squishyMonsterLand.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+snowWonderland,Snow Wonderland,fun,route.snowWonderland.invite,mascot,route.snowWonderland.reaction.0 route.snowWonderland.reaction.1 route.snowWonderland.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+surpriseEggKingdom,Surprise Egg Kingdom,fun,route.surpriseEggKingdom.invite,mascot,route.surpriseEggKingdom.reaction.0 route.surpriseEggKingdom.reaction.1 route.surpriseEggKingdom.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+ultimatePoopMachine,Ultimate Poop Machine,fun,route.ultimatePoopMachine.invite,mascot,route.ultimatePoopMachine.reaction.0 route.ultimatePoopMachine.reaction.1 route.ultimatePoopMachine.reaction.2,0,0,1,8,device speech (en-AU) for every line without an approved recording
+miniatureAirport,Miniature Airport,fun,route.miniatureAirport.invite,mascot,route.miniatureAirport.reaction.0 route.miniatureAirport.reaction.1 route.miniatureAirport.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+interactiveDollhouse,Interactive Dollhouse,fun,route.interactiveDollhouse.invite,mascot,route.interactiveDollhouse.reaction.0 route.interactiveDollhouse.reaction.1 route.interactiveDollhouse.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+magicalBeach,Magical Beach,fun,route.magicalBeach.invite,mascot,route.magicalBeach.reaction.0 route.magicalBeach.reaction.1 route.magicalBeach.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+puppetTheatre,Puppet Theatre,fun,route.puppetTheatre.invite,mascot,route.puppetTheatre.reaction.0 route.puppetTheatre.reaction.1 route.puppetTheatre.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+animalFashionStudio,Animal Fashion Studio,fun,route.animalFashionStudio.invite,mascot,route.animalFashionStudio.reaction.0 route.animalFashionStudio.reaction.1 route.animalFashionStudio.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+robotWorkshop,Robot Workshop,fun,route.robotWorkshop.invite,mascot,route.robotWorkshop.reaction.0 route.robotWorkshop.reaction.1 route.robotWorkshop.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+pirateIsland,Pirate Discovery Island,fun,route.pirateIsland.invite,mascot,route.pirateIsland.reaction.0 route.pirateIsland.reaction.1 route.pirateIsland.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+kineticSand,Kinetic Sand Playground,fun,route.kineticSand.invite,mascot,route.kineticSand.reaction.0 route.kineticSand.reaction.1 route.kineticSand.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+spaceStation,Space Station,fun,route.spaceStation.invite,mascot,route.spaceStation.reaction.0 route.spaceStation.reaction.1,0,0,1,2,device speech (en-AU) for every line without an approved recording
+fantasyCastle,Fantasy Castle,fun,route.fantasyCastle.invite,mascot,route.fantasyCastle.reaction.0 route.fantasyCastle.reaction.1 route.fantasyCastle.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+happyFarm,Happy Little Farm,fun,route.happyFarm.invite,mascot,route.happyFarm.reaction.0 route.happyFarm.reaction.1 route.happyFarm.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+musicalWaterPark,Musical Water Park,fun,route.musicalWaterPark.invite,mascot,route.musicalWaterPark.reaction.0 route.musicalWaterPark.reaction.1 route.musicalWaterPark.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+animalKingdom,Enchanted Animal Kingdom,fun,route.animalKingdom.invite,mascot,route.animalKingdom.reaction.0 route.animalKingdom.reaction.1 route.animalKingdom.reaction.2,0,0,1,4,device speech (en-AU) for every line without an approved recording
+toyWorkshop,Interactive Toy Workshop,fun,route.toyWorkshop.invite,mascot,route.toyWorkshop.reaction.0 route.toyWorkshop.reaction.1 route.toyWorkshop.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+paintStudio,Magical Paint Studio,fun,route.paintStudio.invite,mascot,route.paintStudio.reaction.0 route.paintStudio.reaction.1 route.paintStudio.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+abc,ABC Party,learn,route.abc.invite,teacher,route.abc.reaction.0 route.abc.reaction.1 route.abc.reaction.2,0,0,1,3,device speech (en-AU) for every line without an approved recording
+traceLetters,Letter Tracing,learn,route.traceLetters.invite,teacher,route.traceLetters.reaction.0 route.traceLetters.reaction.1 route.traceLetters.reaction.2,0,0,1,12,device speech (en-AU) for every line without an approved recording
+counting,Counting Fun,learn,route.counting.invite,teacher,route.counting.reaction.0 route.counting.reaction.1 route.counting.reaction.2,0,0,1,2,device speech (en-AU) for every line without an approved recording
+colorsShapes,Colours & Shapes,learn,route.colorsShapes.invite,teacher,route.colorsShapes.reaction.0 route.colorsShapes.reaction.1 route.colorsShapes.reaction.2,0,0,1,0,device speech (en-AU) for every line without an approved recording
+colorSort,Colour Sort,learn,route.colorSort.invite,teacher,route.colorSort.reaction.0 route.colorSort.reaction.1 route.colorSort.reaction.2,0,0,1,4,device speech (en-AU) for every line without an approved recording
+shadowMatch,Shadow Match,learn,route.shadowMatch.invite,teacher,route.shadowMatch.reaction.0 route.shadowMatch.reaction.1 route.shadowMatch.reaction.2,0,0,1,6,device speech (en-AU) for every line without an approved recording
+bodyParts,My Body,learn,route.bodyParts.invite,teacher,route.bodyParts.reaction.0 route.bodyParts.reaction.1 route.bodyParts.reaction.2,0,0,1,3,device speech (en-AU) for every line without an approved recording
+feelings,Feelings Faces,learn,route.feelings.invite,teacher,route.feelings.reaction.0 route.feelings.reaction.1 route.feelings.reaction.2,0,0,1,7,device speech (en-AU) for every line without an approved recording
+animalSafari,Animal Safari,learn,route.animalSafari.invite,mascot,route.animalSafari.reaction.0 route.animalSafari.reaction.1 route.animalSafari.reaction.2,0,0,1,14,device speech (en-AU) for every line without an approved recording
 shapeCatcher,Shape Catcher,learn,route.shapeCatcher.invite,mascot,route.shapeCatcher.reaction.0 route.shapeCatcher.reaction.1 route.shapeCatcher.reaction.2,0,0,1,4,device speech (en-AU) for every line without an approved recording
 bubblePop,Bubble Pop,fun,route.bubblePop.invite,mascot,route.bubblePop.reaction.0 route.bubblePop.reaction.1 route.bubblePop.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording
-flush,Flush!,fun,route.flush.invite,mascot,,0,0,1,21,device speech (en-AU) for every line without an approved recording
-bath,Bath Time,fun,route.bath.invite,mascot,,0,0,1,10,device speech (en-AU) for every line without an approved recording
-dinoStomp,Dino Stomp,fun,route.dinoStomp.invite,mascot,,0,0,1,8,device speech (en-AU) for every line without an approved recording
+flush,Flush!,fun,route.flush.invite,mascot,route.flush.reaction.0 route.flush.reaction.1 route.flush.reaction.2,0,0,1,21,device speech (en-AU) for every line without an approved recording
+bath,Bath Time,fun,route.bath.invite,mascot,route.bath.reaction.0 route.bath.reaction.1 route.bath.reaction.2,0,0,1,10,device speech (en-AU) for every line without an approved recording
+dinoStomp,Dino Stomp,fun,route.dinoStomp.invite,mascot,route.dinoStomp.reaction.0 route.dinoStomp.reaction.1 route.dinoStomp.reaction.2,0,0,1,8,device speech (en-AU) for every line without an approved recording
 piano,Silly Piano,fun,route.piano.invite,mascot,route.piano.reaction.0 route.piano.reaction.1 route.piano.reaction.2,0,0,1,4,device speech (en-AU) for every line without an approved recording
 soundboard,Silly Sounds,fun,route.soundboard.invite,mascot,route.soundboard.reaction.0 route.soundboard.reaction.1 route.soundboard.reaction.2,0,0,1,6,device speech (en-AU) for every line without an approved recording
 fingerPaint,Finger Paint,fun,route.fingerPaint.invite,mascot,route.fingerPaint.reaction.0 route.fingerPaint.reaction.1 route.fingerPaint.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording
 balloon,Balloon Blast,fun,route.balloon.invite,mascot,route.balloon.reaction.0 route.balloon.reaction.1 route.balloon.reaction.2,0,0,1,3,device speech (en-AU) for every line without an approved recording
-fireworks,Fireworks,fun,route.fireworks.invite,mascot,,0,0,1,7,device speech (en-AU) for every line without an approved recording
-monster,Monster Munch,fun,route.monster.invite,mascot,,0,0,1,16,device speech (en-AU) for every line without an approved recording
+fireworks,Fireworks,fun,route.fireworks.invite,mascot,route.fireworks.reaction.0 route.fireworks.reaction.1 route.fireworks.reaction.2,0,0,1,7,device speech (en-AU) for every line without an approved recording
+monster,Monster Munch,fun,route.monster.invite,mascot,route.monster.reaction.0 route.monster.reaction.1 route.monster.reaction.2,0,0,1,16,device speech (en-AU) for every line without an approved recording
 jelly,Wobbly Jelly,fun,route.jelly.invite,mascot,route.jelly.reaction.0 route.jelly.reaction.1 route.jelly.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording
 peekaboo,Peekaboo,fun,route.peekaboo.invite,mascot,route.peekaboo.reaction.0 route.peekaboo.reaction.1 route.peekaboo.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording
-chainPop,Chain Pop,fun,route.chainPop.invite,mascot,,0,0,1,6,device speech (en-AU) for every line without an approved recording
-spaceZoom,Space Zoom,fun,route.spaceZoom.invite,mascot,,0,0,1,10,device speech (en-AU) for every line without an approved recording
+chainPop,Chain Pop,fun,route.chainPop.invite,mascot,route.chainPop.reaction.0 route.chainPop.reaction.1 route.chainPop.reaction.2,0,0,1,6,device speech (en-AU) for every line without an approved recording
+spaceZoom,Space Zoom,fun,route.spaceZoom.invite,mascot,route.spaceZoom.reaction.0 route.spaceZoom.reaction.1 route.spaceZoom.reaction.2,0,0,1,10,device speech (en-AU) for every line without an approved recording
 spinningWheel,Spin the Wheel,fun,route.spinningWheel.invite,mascot,route.spinningWheel.reaction.0 route.spinningWheel.reaction.1 route.spinningWheel.reaction.2,0,0,1,4,device speech (en-AU) for every line without an approved recording
 kaleidoscope,Kaleidoscope,fun,route.kaleidoscope.invite,mascot,route.kaleidoscope.reaction.0 route.kaleidoscope.reaction.1 route.kaleidoscope.reaction.2,0,0,1,5,device speech (en-AU) for every line without an approved recording

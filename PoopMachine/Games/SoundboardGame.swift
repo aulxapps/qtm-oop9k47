@@ -4,6 +4,7 @@ import SwiftUI
 /// squashes, leaps, and makes its sound (moo, quack, toot, honk...). When they bump each other they
 /// sing a note. Fling them with a drag. Every finger works independently.
 final class SoundboardGame: MiniGame {
+    override var reactsOnQuietPlay: Bool { false }   // reacts at its own counted moments (react() below)
     // RouteAudio: counts real gameplay moments so a rare spoken reaction follows play, never every tap
     private var padsSinceLine = 0
     private var lastPadAt = -100.0

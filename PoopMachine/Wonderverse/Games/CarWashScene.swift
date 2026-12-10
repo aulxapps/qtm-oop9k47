@@ -9,6 +9,8 @@ import CoreImage
 ///   Paint → choose a new colour, tap to add star stickers · Honk & drive away → next vehicle.
 /// Every tool really changes the car's state; the car bounces on its suspension as you scrub.
 final class CarWashScene: WonderScene {
+    private var playsSinceLine = 0                       // RouteAudio: a run of play, then quiet, may earn a rare reaction
+    private var lastPlayAt: TimeInterval = 0
     enum Tool: Int, CaseIterable { case soap, brush, water, dryer, polish, paint
         var icon: String { ["bubbles.and.sparkles.fill", "paintbrush.pointed.fill", "drop.fill", "wind", "sparkles", "paintpalette.fill"][rawValue] }
         var spoken: String { ["Soap!", "Scrub scrub!", "Water!", "Dry it!", "Polish!", "Paint!"][rawValue] }
@@ -598,6 +600,7 @@ final class CarWashScene: WonderScene {
     // MARK: Frame
 
     override func tick(_ dt: TimeInterval) {
+        if playsSinceLine >= 12, CACurrentMediaTime() - lastPlayAt > 2.5 { playsSinceLine = 0; RouteAudio.shared.react() }   // a run of play, then quiet
         guard built else { return }
         let d = CGFloat(dt)
         // Re-read every finger each frame: a still finger stays on the same spot of the car through live resizes
@@ -666,6 +669,7 @@ final class CarWashScene: WonderScene {
     // MARK: Touch
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        playsSinceLine += touches.count; lastPlayAt = CACurrentMediaTime()
         for touch in touches {
             let p = touch.location(in: self)
             if let i = toolButtons.firstIndex(where: { hypot($0.position.x - p.x, $0.position.y - p.y) < toolHitRadius }) {

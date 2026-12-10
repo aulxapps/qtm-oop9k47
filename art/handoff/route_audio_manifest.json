@@ -2,7 +2,7 @@
  "routes": 89,
  "with_spoken_trigger": 89,
  "with_effect_trigger": 89,
- "with_reactions": 10,
+ "with_reactions": 89,
  "native_status": "pending",
  "items": [
   {
@@ -15,8 +15,12 @@
    "spoken_trigger": "13 own speech call sites; invitation: \"Tap a house to meet a letter!\"",
    "game_own_speech": true,
    "effect_trigger": "7 own sound call sites",
-   "reactions": [],
-   "reaction_hooks": 0,
+   "reactions": [
+    "Who's hiding inside?",
+    "Look what you found!",
+    "Another letter learned!"
+   ],
+   "reaction_hooks": 1,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
    "native": "pending (not run: no Mac/simulator; device TTS)"
@@ -31,7 +35,11 @@
    "spoken_trigger": "7 own speech call sites; invitation: \"All aboard! Let's hear the letter sounds.\"",
    "game_own_speech": true,
    "effect_trigger": "4 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Listen to this sound.",
+    "That's the matching sound!",
+    "All aboard, little learner!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -47,7 +55,11 @@
    "spoken_trigger": "10 own speech call sites; invitation: \"Tap a picture to hear its word.\"",
    "game_own_speech": true,
    "effect_trigger": "6 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Can you say it too?",
+    "Let's discover another word.",
+    "So many wonderful words!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -63,7 +75,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Follow the dots to draw a letter.\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Follow the little dots.",
+    "Your letter is growing!",
+    "Beautiful writing, little gardener!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -79,7 +95,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Tap a book and let's read together.\"",
    "game_own_speech": true,
    "effect_trigger": "3 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "What happens next?",
+    "You helped our little ant!",
+    "What a lovely adventure!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -95,7 +115,11 @@
    "spoken_trigger": "8 own speech call sites; invitation: \"Let's count on the island!\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Let's count them together!",
+    "One more, little explorer!",
+    "You found the treasure!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -111,7 +135,11 @@
    "spoken_trigger": "13 own speech call sites; invitation: \"Let's go shopping! Check the list.\"",
    "game_own_speech": true,
    "effect_trigger": "8 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "What's on our shopping list?",
+    "Beep! That's scanned!",
+    "Shopping all finished!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -127,7 +155,11 @@
    "spoken_trigger": "7 own speech call sites; invitation: \"Find the shape that fits!\"",
    "game_own_speech": true,
    "effect_trigger": "5 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Which shape fits here?",
+    "A perfect little fit!",
+    "Look what you built!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -143,7 +175,11 @@
    "spoken_trigger": "10 own speech call sites; invitation: \"What comes next on the train?\"",
    "game_own_speech": true,
    "effect_trigger": "5 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Look at the repeating pattern.",
+    "What comes next?",
+    "Your train is ready!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -159,7 +195,11 @@
    "spoken_trigger": "kit lines: promptLine, tripLine, welcomeLine; invitation: \"Big or small? Let's look!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .boing (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Which one is bigger?",
+    "Look how tiny it is!",
+    "You spotted the difference!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -175,7 +215,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Let's build with numbers!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .build (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Let's build it together!",
+    "Another piece in place!",
+    "Amazing work, little builder!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -191,7 +235,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Find the piece that fits.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .click (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Where does this piece belong?",
+    "It fits perfectly!",
+    "You solved the puzzle!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -207,7 +255,11 @@
    "spoken_trigger": "8 own speech call sites; invitation: \"Pour two colours and see what happens!\"",
    "game_own_speech": true,
    "effect_trigger": "5 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "What colour will we make?",
+    "Look, a brand-new colour!",
+    "You're a little scientist!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -223,7 +275,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"What's the weather today? Let's look.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .rain (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Look up at the sky!",
+    "Here comes the sunshine!",
+    "You're a little weather expert!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -239,7 +295,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Let's fly up to the stars!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .rocket (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Ready for a space adventure?",
+    "Look what floats in space!",
+    "You're a little space explorer!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -255,7 +315,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Help the little seed grow!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .pop (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Our little seed is growing!",
+    "Plants need water and sunshine.",
+    "Look at your beautiful flower!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -271,7 +335,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Shh! Let's find Australian animals.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .squeak (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Look who's hiding there!",
+    "Let's watch from far away.",
+    "Wonderful wildlife discovery!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -287,7 +355,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Let's explore under the sea!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .bubbles (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Who's swimming over there?",
+    "Hello, little ocean friend!",
+    "The ocean is full of wonders!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -303,7 +375,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"How do our friends feel today?\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .giggle (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "All feelings are okay.",
+    "Sometimes we need a cuddle.",
+    "Thank you for being kind."
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -319,7 +395,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Who needs a check-up today?\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .heartbeat (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Let's help our little friend.",
+    "Such gentle, caring hands!",
+    "Our friend feels better now."
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -335,7 +415,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Let's practise potty time, step by step.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .flush (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "It's okay to take your time.",
+    "Now let's wash our hands.",
+    "Wonderful practising, little one!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -351,7 +435,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Let's do healthy habits together!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .sparkle (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Brush every little tooth.",
+    "Rinse those bubbles away!",
+    "Happy, healthy little habits!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -367,7 +455,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Stop, look and listen!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .engine (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Always cross with a grown-up.",
+    "Stop, look and listen.",
+    "That was a safe choice!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -383,7 +475,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Which bin does it go in?\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .click (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Where does this belong?",
+    "You're helping our planet!",
+    "Wonderful sorting, little helper!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -399,7 +495,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Remember what you saw!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .sparkle (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Take your time remembering.",
+    "Want another little look?",
+    "You remembered it!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -415,7 +515,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Whose shadow is that?\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .whoosh (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Who's hiding in the shadow?",
+    "Look at its shape.",
+    "Surprise! You found it!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -431,7 +535,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Tap an animal to play its music!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Who's joining our little band?",
+    "Let's make music together!",
+    "What a wonderful concert!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -447,7 +555,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Tap the colours to make music!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Every colour has a sound!",
+    "Listen to your lovely music!",
+    "You're a little musician!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -463,7 +575,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Let's build a robot, piece by piece!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .robot (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Let's connect the pieces!",
+    "Time to wake our robot!",
+    "Hello, little robot friend!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -479,7 +595,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"What happens next? You choose!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .pop (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "What might happen next?",
+    "Let's see what happens!",
+    "You worked it out!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -495,7 +615,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Up or down? Let's find opposites!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .boing (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "These two are opposites!",
+    "Up high, then down low!",
+    "You found the opposite!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -511,7 +635,11 @@
    "spoken_trigger": "kit lines: tripLine, welcomeLine; invitation: \"Pack your bag! Let's travel the world.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .whoosh (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Where shall we travel next?",
+    "Hello, beautiful new place!",
+    "What a wonderful world!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -527,8 +655,12 @@
    "spoken_trigger": "6 own speech call sites; invitation: \"Scrub, rinse and shine the car!\"",
    "game_own_speech": true,
    "effect_trigger": "17 own sound call sites",
-   "reactions": [],
-   "reaction_hooks": 0,
+   "reactions": [
+    "Scrub those little muddy spots!",
+    "Bye-bye, bubbly foam!",
+    "Wow! Super shiny car!"
+   ],
+   "reaction_hooks": 1,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
    "native": "pending (not run: no Mac/simulator; device TTS)"
@@ -543,7 +675,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Drop something in the wonder machine!\"",
    "game_own_speech": true,
    "effect_trigger": "5 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "What will our machine make?",
+    "Something wonderful is coming!",
+    "Wow! What a surprise!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -559,7 +695,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Splash! Say hello to the sea friends.\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Splash! Hello, little fish!",
+    "Look at those dancing bubbles!",
+    "Let's swim with our friends!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -575,7 +715,11 @@
    "spoken_trigger": "5 own speech call sites; invitation: \"Tap the eggs to help them hatch!\"",
    "game_own_speech": true,
    "effect_trigger": "4 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Someone's waking up inside!",
+    "Hello, tiny baby dinosaur!",
+    "Welcome to our little nursery!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -591,7 +735,11 @@
    "spoken_trigger": "5 own speech call sites; invitation: \"Lay the track and toot the train!\"",
    "game_own_speech": true,
    "effect_trigger": "5 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Connect our little railway!",
+    "Choo-choo! Here we go!",
+    "What a wonderful train journey!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -607,7 +755,11 @@
    "spoken_trigger": "15 own speech call sites; invitation: \"Let's mix and bake a treat!\"",
    "game_own_speech": true,
    "effect_trigger": "11 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Mix it round and round!",
+    "Something yummy is baking!",
+    "Made with lots of love!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -623,7 +775,11 @@
    "spoken_trigger": "14 own speech call sites; invitation: \"Your little dragon wants to play!\"",
    "game_own_speech": true,
    "effect_trigger": "8 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "What does our dragon need?",
+    "Such a happy little dragon!",
+    "Sweet dreams, little dragon."
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -639,7 +795,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Hard hats on! Let's build.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .build (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Lift it up, little builder!",
+    "Tap, tap! Looking good!",
+    "Look what we built together!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -655,7 +815,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Pick a ride. Whee!\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Ready for a little ride?",
+    "Whee! Round and round!",
+    "That was so much fun!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -671,7 +835,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Let's make a yummy ice cream!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .iceCream (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Scoop another little scoop!",
+    "Swirly, twirly ice cream!",
+    "What a yummy creation!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -687,7 +855,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Bubbles ready! Let's wash a friend.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .scrub (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Let's make our friend comfy.",
+    "Bye-bye, little bubbles!",
+    "So fluffy and lovely!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -703,7 +875,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Pop the floating bubbles!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Make a great big bubble!",
+    "Pop, pop, pop!",
+    "Look what's floating inside!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -719,7 +895,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Squish and squeeze the monsters!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Squishy, squishy little monster!",
+    "That tickles, little friend!",
+    "Time for a monster cuddle!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -735,7 +915,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Brr! Let's play in the snow.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .whoosh (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Roll a little snowball!",
+    "Let's keep our snowman cosy.",
+    "Whee! Snowy little adventure!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -751,7 +935,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Crack an egg. What's inside?\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .egg (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Knock, knock! Anybody inside?",
+    "It's almost ready to open!",
+    "Hello, lovely little surprise!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -767,7 +955,11 @@
    "spoken_trigger": "9 own speech call sites; invitation: \"Pull the lever on the machine!\"",
    "game_own_speech": true,
    "effect_trigger": "10 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Pull the magical little lever!",
+    "Something silly is coming!",
+    "Oops! Here comes Plop!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -783,7 +975,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Get the plane ready for take-off!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "All bags safely aboard!",
+    "Ready for take-off, little pilot?",
+    "Welcome to our next adventure!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -799,7 +995,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Tap a room to play in the house.\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Which room shall we visit?",
+    "Dinner is ready, little friends!",
+    "Night-night, sleepy little house."
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -815,7 +1015,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Let's dig and splash at the beach!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .splash (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Dig a little deeper!",
+    "What a beautiful sandcastle!",
+    "Look what the beach was hiding!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -831,7 +1035,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Pick a puppet and start the show!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "The little show is starting!",
+    "Dance, dance, little puppet!",
+    "Take a beautiful bow!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -847,7 +1055,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Dress up a friend in something fun!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .sparkle (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Pick something you really love!",
+    "Twirl, little fashion star!",
+    "What a wonderful outfit!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -863,7 +1075,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Bolt it, spin it, beep it!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .robot (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Twist that little screw!",
+    "Beep-boop! Our robot is ready!",
+    "Let's do the robot dance!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -879,7 +1095,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Ahoy! Let's find the treasure.\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .treasure (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Ahoy, little treasure hunter!",
+    "Dig, dig! Something's hiding!",
+    "We found the treasure together!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -895,7 +1115,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Squish, roll and shape the sand!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .sand (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Squish it however you like!",
+    "Look at your lovely shape!",
+    "Let's make something different!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -911,7 +1135,10 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Three, two, one, blast off!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Ready, little space explorer?",
+    "We're floating among the stars!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -927,7 +1154,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Open the castle doors!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .magic (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Welcome to our magical castle!",
+    "Let the royal dancing begin!",
+    "Look at that garden sparkle!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -943,7 +1174,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Good morning, farm! Who's hungry?\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .moo (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Breakfast time, little farm friends!",
+    "Look at those lovely eggs!",
+    "Our little garden is growing!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -959,7 +1194,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Tap the fountains to make music!\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Make the fountains sing!",
+    "Whee! Here comes a splash!",
+    "That's your wonderful water music!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -975,7 +1214,11 @@
    "spoken_trigger": "6 own speech call sites; invitation: \"Who's hiding in the bushes?\"",
    "game_own_speech": true,
    "effect_trigger": "4 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Someone's hiding in there!",
+    "Peekaboo, little animal friend!",
+    "Our magical forest is growing!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -991,7 +1234,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Let's fix the toys together!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .click (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Let's fix our little toy!",
+    "A little more soft stuffing!",
+    "Ready for a big cuddle!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1007,7 +1254,11 @@
    "spoken_trigger": "kit lines: doneLine, line, welcomeLine; invitation: \"Pick a colour and paint!\"",
    "game_own_speech": true,
    "effect_trigger": "routeSound .paint (kit plays it at the main action)",
-   "reactions": [],
+   "reactions": [
+    "Paint whatever makes you happy!",
+    "Such lovely little colours!",
+    "Your masterpiece is ready!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1023,7 +1274,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Tap a letter to hear it!\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Pick your favourite letter!",
+    "Can you say it too?",
+    "It's an alphabet party!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1039,7 +1294,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Trace along the track with your finger.\"",
    "game_own_speech": true,
    "effect_trigger": "3 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Follow the little moving dot.",
+    "Take your time, little learner.",
+    "You made a lovely letter!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1055,7 +1314,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Tap each one to count!\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Let's count every little one!",
+    "How many did we find?",
+    "Wonderful counting, little superstar!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1071,7 +1334,11 @@
    "spoken_trigger": "2 own speech call sites; invitation: \"Find the colour and the shape!\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Look at its colour and shape.",
+    "You found the matching one!",
+    "Shapes are everywhere!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1087,7 +1354,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Put each ball in its colour bucket.\"",
    "game_own_speech": true,
    "effect_trigger": "7 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Find its matching colour!",
+    "Pop! Into the right bucket!",
+    "Everything has found its home!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1103,7 +1374,11 @@
    "spoken_trigger": "5 own speech call sites; invitation: \"Drag each friend to its shadow.\"",
    "game_own_speech": true,
    "effect_trigger": "5 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Where does our friend belong?",
+    "Look carefully at the shape.",
+    "You found its shadow!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1119,7 +1394,11 @@
    "spoken_trigger": "5 own speech call sites; invitation: \"Touch the face. What's that called?\"",
    "game_own_speech": true,
    "effect_trigger": "8 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Can you find your nose?",
+    "These are your little hands!",
+    "Your body is wonderful!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1135,7 +1414,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Tap a face to show a feeling.\"",
    "game_own_speech": true,
    "effect_trigger": "1 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "How are you feeling today?",
+    "Every feeling is okay.",
+    "Let's take a gentle breath."
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1151,7 +1434,11 @@
    "spoken_trigger": "5 own speech call sites; invitation: \"Tap an animal to meet it!\"",
    "game_own_speech": true,
    "effect_trigger": "3 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Who's hiding behind the leaves?",
+    "Hello, little animal friend!",
+    "Let's meet another animal!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1207,7 +1494,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Pull the handle. Flush!\"",
    "game_own_speech": true,
    "effect_trigger": "7 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Ready, steady, flush!",
+    "Bye-bye, little Plop!",
+    "Now remember to wash your hands!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1223,7 +1514,11 @@
    "spoken_trigger": "2 own speech call sites; invitation: \"Splish splash, bath time!\"",
    "game_own_speech": true,
    "effect_trigger": "6 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Splish splash, little cutie!",
+    "Look at those lovely bubbles!",
+    "All clean and cuddly!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1239,7 +1534,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Stomp, stomp! Tap the dinosaurs.\"",
    "game_own_speech": true,
    "effect_trigger": "6 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Stomp those little dinosaur feet!",
+    "Boom! What a big footprint!",
+    "Let's do the dinosaur dance!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1335,7 +1634,11 @@
    "spoken_trigger": "1 own speech call sites; invitation: \"Tap the sky for fireworks!\"",
    "game_own_speech": true,
    "effect_trigger": "2 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Make the little sky sparkle!",
+    "Look at those magical colours!",
+    "Beautiful stars everywhere!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1351,7 +1654,11 @@
    "spoken_trigger": "4 own speech call sites; invitation: \"Feed the hungry monster!\"",
    "game_own_speech": true,
    "effect_trigger": "6 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Someone's got a rumbly tummy!",
+    "Nom, nom, nom!",
+    "That was a lovely snack!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1407,7 +1714,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Pop one and watch them all go!\"",
    "game_own_speech": true,
    "effect_trigger": "4 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "One little pop starts everything!",
+    "Pop, pop, pop, pop!",
+    "Look at that lovely ripple!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
@@ -1423,7 +1734,11 @@
    "spoken_trigger": "3 own speech call sites; invitation: \"Zoom the rocket through the stars!\"",
    "game_own_speech": true,
    "effect_trigger": "6 own sound call sites",
-   "reactions": [],
+   "reactions": [
+    "Zoom through the little stars!",
+    "Hello, beautiful space planet!",
+    "What a magical space journey!"
+   ],
    "reaction_hooks": 0,
    "mute_cleanup": "GamePlayerView: RouteAudio.enter/leave/setPaused (exit, sheets, background, rest time); Sound+Voice switches; FunnyVoice/Phonics/LearningNarrator stop",
    "tests": "RouteAudioTests (89 IDs, unique invites, rules, hand-over); scripts/check_route_audio.py",
