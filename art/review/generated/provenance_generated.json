@@ -902,6 +902,26 @@
    "for_game": "Construction Paradise",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "themePark_plush_ferris_wheel_gondola": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Magical Theme Park)",
+   "sha256": "82c8c7aab0a8cbdeabc2d1653db3d2dec11480d1abda4440e0f2525ed1f35384",
+   "bytes": 167739,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "facadc1c9581c4c325b8f1368a848d5c3a23da35d7fa22f0c764a032c53d500d",
+   "for_game": "Magical Theme Park",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_theme_park_ticket": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Magical Theme Park)",
+   "sha256": "c41e802110cf3147546f1c9c611261bbab3e7c82a01aaaff3fadc0d365a383d9",
+   "bytes": 175479,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "0fb1d81a3bb2bd38f4c6c687d8928cbd2020e419e6f2247e52eeb5ff2732cf02",
+   "for_game": "Magical Theme Park",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }

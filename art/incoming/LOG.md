@@ -3400,3 +3400,9 @@
 
 **obj_stitched_toy_hammer.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 143,994 bytes, sha256 `842ca13d0d060ae9b527202d9194a139b378cd4e903f61940057eeaf05e4c178`
 - ✅ `obj_stitched_toy_hammer` → Art/Objects/obj_stitched_toy_hammer.png 712×900 RGBA (subject fills 52% of its box)
+
+**obj_x_themePark_plush_ferris_wheel_gondola.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 167,739 bytes, sha256 `82c8c7aab0a8cbdeabc2d1653db3d2dec11480d1abda4440e0f2525ed1f35384`
+- ✅ `obj_x_themePark_plush_ferris_wheel_gondola` → Art/Objects/obj_x_themePark_plush_ferris_wheel_gondola.png 900×846 RGBA (subject fills 51% of its box)
+
+**obj_pastel_theme_park_ticket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 175,479 bytes, sha256 `c41e802110cf3147546f1c9c611261bbab3e7c82a01aaaff3fadc0d365a383d9`
+- ✅ `obj_pastel_theme_park_ticket` → Art/Objects/obj_pastel_theme_park_ticket.png 900×540 RGBA (subject fills 88% of its box)
