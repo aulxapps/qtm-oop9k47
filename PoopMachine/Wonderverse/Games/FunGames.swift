@@ -443,6 +443,7 @@ final class TrainJourneyScene: PlaygroundScene {
     private var waiting: [SKSpriteNode] = []
     private var lever = SKNode()
     private var dropped = 0
+    private var lastPuff: TimeInterval = 0                         // phase 2: steam while the train runs
 
     override func setUp() {
         backdrop("train_bg", top: UIColor(red: 0.82, green: 0.93, blue: 1, alpha: 1), bottom: UIColor(red: 0.84, green: 0.95, blue: 0.82, alpha: 1))
@@ -505,6 +506,20 @@ final class TrainJourneyScene: PlaygroundScene {
             c.xScale = 1; c.yScale = cos(c.zRotation) < 0 ? -1 : 1
         }
         for (w, list) in riders.enumerated() { for (j, r) in list.enumerated() { r.position = CGPoint(x: cars[w + 1].position.x + CGFloat(j) * 12 - 6, y: cars[w + 1].position.y + 30) } }
+        // phase 2: the engine chuffs steam while it runs, more often the faster it goes
+        let now = CACurrentMediaTime()
+        if let every = TrainPolish.puffInterval(speed: trainSpeed), now - lastPuff > every, !CalmMotion.enabled { lastPuff = now; puff(delay: 0) }
+    }
+
+    /// One soft steam puff from the engine's chimney (white, about 4% of the width), fading over 0.8 s.
+    private func puff(delay: TimeInterval) {
+        guard let engine = cars.first else { return }
+        let r = size.width * TrainPolish.puffShare / 2
+        let p = SKShapeNode(circleOfRadius: r); p.fillColor = UIColor(white: 1, alpha: 0.85); p.strokeColor = .clear; p.zPosition = 30
+        p.position = CGPoint(x: engine.position.x, y: engine.position.y + engine.size.height * 0.55); p.alpha = 0; addChild(p)
+        p.run(.sequence([.wait(forDuration: delay), .fadeAlpha(to: 0.85, duration: 0.05),
+                         .group([.moveBy(x: .random(in: -8...8), y: r * 4, duration: TrainPolish.puffFade), .scale(to: 1.6, duration: TrainPolish.puffFade),
+                                 .fadeOut(withDuration: TrainPolish.puffFade)]), .removeFromParent()]))
     }
 
     private var atBottom: Bool { !running && trainSpeed < 0.15 && abs(sin(theta) + 1) < 0.08 }
@@ -513,6 +528,7 @@ final class TrainJourneyScene: PlaygroundScene {
     override func handleTap(at p: CGPoint) -> Bool {
         if cars[0].contains(p) {
             running.toggle(); Sfx.fx(.trainWhistle)
+            if !CalmMotion.enabled { for k in 0..<TrainPolish.tapPuffs { puff(delay: Double(k) * 0.15) } }   // phase 2: three puffs with the whistle
             Phonics.shared.say(running ? "Choo choo! Off we go!" : "Stop!")
             return true
         }
@@ -534,6 +550,14 @@ final class TrainJourneyScene: PlaygroundScene {
             for (k, r) in off.enumerated() { r.run(.move(to: CGPoint(x: -60 + CGFloat(dropped % 6 + k) * 44, y: outer.b + 110), duration: 0.4)) }
             dropped += off.count
             Sfx.tada(); Phonics.shared.say("Welcome to the farm!")
+            // phase 2 wow: the passengers bounce one after another and a sparkle arc is held over the farm for 2 s
+            let farm = CGRect(x: -120, y: outer.b + 60, width: 300, height: 140)
+            WorldFX.play(.stars, in: self, band: farm, seconds: TrainPolish.arrivalHold)
+            if !CalmMotion.enabled {
+                for (k, r) in off.enumerated() {
+                    r.run(.sequence([.wait(forDuration: 0.4 + Double(k) * TrainPolish.bounceStagger), .moveBy(x: 0, y: 18, duration: 0.15), .moveBy(x: 0, y: -18, duration: 0.15)]))
+                }
+            }
             if waiting.isEmpty { run(.wait(forDuration: 3)) { [weak self] in self?.resetAnimals(off) } }
             return true
         }

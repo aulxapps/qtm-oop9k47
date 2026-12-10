@@ -49,3 +49,14 @@ extension FlagshipPolishTests {
         XCTAssertGreaterThanOrEqual(StepsGame.showcaseHold, 1.5, "long enough to enjoy")
     }
 }
+
+extension FlagshipPolishTests {
+    func testTheTrainPuffsFasterWhenItGoesFasterAndNeverWhenStopped() {
+        XCTAssertNil(TrainPolish.puffInterval(speed: 0), "no steam from a stopped train")
+        let slow = TrainPolish.puffInterval(speed: 0.4)!, fast = TrainPolish.puffInterval(speed: 1.1)!
+        XCTAssertGreaterThan(slow, fast, "a faster train chuffs more often")
+        XCTAssertGreaterThanOrEqual(fast, 0.4, "never a flood of steam")
+        XCTAssertEqual(TrainPolish.tapPuffs, 3)
+        XCTAssertEqual(TrainPolish.arrivalHold, 2, accuracy: 0.01)
+    }
+}
