@@ -53,4 +53,14 @@ final class Phase5PolishTests: XCTestCase {
         XCTAssertLessThan(Phase5Polish.pose(r, at: r.duration * 0.12).dy, 0)
         XCTAssertGreaterThan(Phase5Polish.pose(r, at: r.duration * 0.6).dy, 0)
     }
+
+    func testOopsyCompanionUsesThePosesAtMostOnceEveryEightSecondsForUpTo800ms() {
+        XCTAssertEqual(MascotState.poses.count, 8)
+        XCTAssertEqual(MascotState.clap.pose, "oopsy_pose_claps")
+        XCTAssertEqual(MascotState.encourage.pose, "oopsy_pose_big_hug")
+        XCTAssertNil(MascotState.idle.pose)
+        XCTAssertFalse(MascotCompanion.allows(now: 10, last: 5))
+        XCTAssertTrue(MascotCompanion.allows(now: 13, last: 5))
+        for s in MascotState.allCases where s != .idle { XCTAssertLessThanOrEqual(MascotCompanion.showFor(s), 0.8) }
+    }
 }

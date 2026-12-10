@@ -1011,6 +1011,70 @@
    "sha256": "bd317000da76124e90b02c475142802b8ebe2c1bce8628acc228c56c45327344",
    "for_game": "shapeCatcher",
    "use": "classic learning game play (art/review/chatgpt_game_review/classic_art_plan.txt); owner approved adding, 10 Dec 2026 22:34"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_happy_dance.png": {
+   "name": "oopsy_pose_happy_dance",
+   "source": "oopsy_pose_happy_dance",
+   "source_sha256": "e0a1b4e531e4f1c5eb06878dac7721c74236bd8bbd5360a56e9ebbd6c82c020f",
+   "sha256": "d0eb1b8e1001e1330a06780a21e6e800d44d8fb4ffda756db9548c7f90ab88e3",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_claps.png": {
+   "name": "oopsy_pose_claps",
+   "source": "oopsy_pose_claps",
+   "source_sha256": "084b0dcb16afb10df9e5f559b3d6d07fabfa27ab95c3e3372d65ad1b92509658",
+   "sha256": "c3bef6f694fd498cf213ad484f63933a3094ae4aaaab86594fff707518e29e2a",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_big_hug.png": {
+   "name": "oopsy_pose_big_hug",
+   "source": "oopsy_pose_big_hug",
+   "source_sha256": "dc2a6118cc63f7296a57c33c2ac04932c6c7935f06e9d98e5c80a8d7ba858750",
+   "sha256": "1c8c93419735f5f13d2da55410ecffb43629aba62f2c12dfc2d5b59d0353c321",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_peekaboo.png": {
+   "name": "oopsy_pose_peekaboo",
+   "source": "oopsy_pose_peekaboo",
+   "source_sha256": "1be9cd834d7eacf862dee7ba50a700fef8884965f0501c70a4638de3e2e4714f",
+   "sha256": "1b8ee33241ff6deeace152246431f03170fbab2a78e1ded8f476b45333df7a65",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_curious.png": {
+   "name": "oopsy_pose_curious",
+   "source": "oopsy_pose_curious",
+   "source_sha256": "08dcf17248eacaa0bd0d223756af2be271905452c6b8a87cc2ec0afcf2d4a776",
+   "sha256": "98ba0bf02bb7ba228043e56ec14dfe21e36d0310cab9be53012648beb0dd6f81",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_giggling.png": {
+   "name": "oopsy_pose_giggling",
+   "source": "oopsy_pose_giggling",
+   "source_sha256": "afc0c6b9da745fb222bc9880cea097319c35dd0da20e031ea37a896ae9e7c244",
+   "sha256": "20dfbc4a3c23fc1b0742f0f842ba4fc5352e2d13e5dfb2a61edce2f19efdfc66",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_super_proud.png": {
+   "name": "oopsy_pose_super_proud",
+   "source": "oopsy_pose_super_proud",
+   "source_sha256": "d6673813f29fcd42f3cf7055f3566bb8305f4b25e7a5282d50a02ccccfa017f5",
+   "sha256": "9b1c67ea91850813902a7738d8c9016502803c10d0c298041e2d73aa8121e26b",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
+  },
+  "PoopMachine/Art/Oopsy/oopsy_pose_sleepy.png": {
+   "name": "oopsy_pose_sleepy",
+   "source": "oopsy_pose_sleepy",
+   "source_sha256": "b064c5867437071fc9a20ddc3490b25e06f865a6516fed8455300f00ffce67ba",
+   "sha256": "d0571a9be9bb34ea1ddacc36b3395c092afbbd2015a6fd5f3fd069930ddcbc54",
+   "for_game": "Oopsy reactions (all games)",
+   "use": "Phase 5 Oopsy pose (art/review/chatgpt_game_review/phase5_plan.txt); ChatGPT design, owner standing approval 10 Dec 2026"
   }
  },
  "standing": "Owner, 10 Dec 2026 09:57-09:58 Adelaide, in chat: \"i approve every design chat gpt makes - i like them 100%\" and \"u dont have to ask me to sign off again for designing chat gpt is the boss\". Art generated in the owner's ChatGPT for OOPSY is owner-approved on delivery once it passes intake (scripts/ingest_generated.py --inspect + art/tools/process_incoming.py) and is recorded here with its hash. Plop is still never redrawn."

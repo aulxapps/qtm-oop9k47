@@ -1278,5 +1278,13 @@
  "PoopMachine/Art/Objects/animalSafari_plush_acacia_tree.png": "70ceecd7745b2466e26d526a6c6c7ab8d1aafece089ffc61f7bd6d1f9364a4a5",
  "PoopMachine/Art/Objects/obj_stitched_safari_hat.png": "19e05558bae8975bd258688750bb87355665271d5274a99a1f13cbb78ee01a62",
  "PoopMachine/Art/Objects/obj_plush_shape_catching_basket.png": "f26e02da8dc26e476df725db3437092def6c2f6b0e0bec6549ef25f66261f69a",
- "PoopMachine/Art/Objects/shapeCatcher_pastel_cloud.png": "bd317000da76124e90b02c475142802b8ebe2c1bce8628acc228c56c45327344"
+ "PoopMachine/Art/Objects/shapeCatcher_pastel_cloud.png": "bd317000da76124e90b02c475142802b8ebe2c1bce8628acc228c56c45327344",
+ "PoopMachine/Art/Oopsy/oopsy_pose_happy_dance.png": "d0eb1b8e1001e1330a06780a21e6e800d44d8fb4ffda756db9548c7f90ab88e3",
+ "PoopMachine/Art/Oopsy/oopsy_pose_claps.png": "c3bef6f694fd498cf213ad484f63933a3094ae4aaaab86594fff707518e29e2a",
+ "PoopMachine/Art/Oopsy/oopsy_pose_big_hug.png": "1c8c93419735f5f13d2da55410ecffb43629aba62f2c12dfc2d5b59d0353c321",
+ "PoopMachine/Art/Oopsy/oopsy_pose_peekaboo.png": "1b8ee33241ff6deeace152246431f03170fbab2a78e1ded8f476b45333df7a65",
+ "PoopMachine/Art/Oopsy/oopsy_pose_curious.png": "98ba0bf02bb7ba228043e56ec14dfe21e36d0310cab9be53012648beb0dd6f81",
+ "PoopMachine/Art/Oopsy/oopsy_pose_giggling.png": "20dfbc4a3c23fc1b0742f0f842ba4fc5352e2d13e5dfb2a61edce2f19efdfc66",
+ "PoopMachine/Art/Oopsy/oopsy_pose_super_proud.png": "9b1c67ea91850813902a7738d8c9016502803c10d0c298041e2d73aa8121e26b",
+ "PoopMachine/Art/Oopsy/oopsy_pose_sleepy.png": "d0571a9be9bb34ea1ddacc36b3395c092afbbd2015a6fd5f3fd069930ddcbc54"
 }

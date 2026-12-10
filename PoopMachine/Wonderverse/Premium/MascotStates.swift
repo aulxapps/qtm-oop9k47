@@ -20,6 +20,22 @@ enum MascotState: String, CaseIterable {
         }
     }
     var blinks: Bool { [.idle, .jump, .dance, .thinking, .bounce].contains(self) }
+    /// Phase 5 (ChatGPT): the 8 full-body Oopsy poses (PoopMachine/Art/Oopsy/oopsy_pose_*), used by the in-game companion.
+    /// nil = keep the frame above. Sleepy is bundled for quiet moments.
+    var pose: String? {
+        switch self {
+        case .clap: return "oopsy_pose_claps"
+        case .encourage: return "oopsy_pose_big_hug"
+        case .celebrate, .dance: return "oopsy_pose_happy_dance"
+        case .giggle, .bellyLaugh: return "oopsy_pose_giggling"
+        case .thinking: return "oopsy_pose_curious"
+        case .surprise: return "oopsy_pose_peekaboo"
+        case .jump: return "oopsy_pose_super_proud"
+        case .idle, .blink, .wave, .bounce, .tapped: return nil
+        }
+    }
+    static let poses = ["oopsy_pose_happy_dance", "oopsy_pose_claps", "oopsy_pose_big_hug", "oopsy_pose_peekaboo",
+                        "oopsy_pose_curious", "oopsy_pose_giggling", "oopsy_pose_super_proud", "oopsy_pose_sleepy"]
     /// How long the state plays before returning to idle (seconds); idle loops.
     var duration: Double {
         switch self {
@@ -127,6 +143,9 @@ enum MascotEvent: String, CaseIterable {
 struct MascotStateView: View {
     let state: MascotState
     var startedAt: Date = Date()
+    /// Use the full-body Phase 5 poses where a state has one (the in-game companion); Home and onboarding keep their frames.
+    var usePoses = false
+    private func art(_ s: MascotState) -> String { usePoses ? (s.pose.flatMap { ArtLoader.exists($0) ? $0 : nil } ?? s.frame) : s.frame }
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     // the state being left, blended out over MascotState.blendDuration (pose eased, frame cross-faded)
     @State private var previous: MascotState?
@@ -142,12 +161,13 @@ struct MascotStateView: View {
             let u = calm ? 1 : min(1, now.timeIntervalSince(switchedAt) / MascotState.blendDuration)
             let current = state.pose(at: now.timeIntervalSince(startedAt), calm: calm)
             let p = (previous != nil && u < 1) ? MascotState.blend(previous!.pose(at: now.timeIntervalSince(previousStartedAt), calm: calm), current, u) : current
-            let blink = state.blinks && !calm && MascotState.isBlinking(at: now.timeIntervalSinceReferenceDate)
+            let posed = art(state) != state.frame
+            let blink = state.blinks && !posed && !calm && MascotState.isBlinking(at: now.timeIntervalSinceReferenceDate)
             ZStack {
-                if let prev = previous, u < 1, let img = ArtLoader.image(prev.frame) {
+                if let prev = previous, u < 1, let img = ArtLoader.image(art(prev)) {
                     Image(uiImage: img).resizable().scaledToFit().opacity(1 - u)
                 }
-                if let img = ArtLoader.image(blink ? "onb_oopsy_peek_blink" : state.frame) {
+                if let img = ArtLoader.image(blink ? "onb_oopsy_peek_blink" : art(state)) {
                     Image(uiImage: img).resizable().scaledToFit().opacity(previous == nil ? 1 : u)
                 }
             }
@@ -165,13 +185,19 @@ struct MascotStateView: View {
 }
 
 /// A small Oopsy that pops up in the corner of a game for a moment when something happens, then slips away. It never
-/// takes touches, never covers the game for long (under 2.5 s), stays still under Reduce Motion and is hidden from
+/// takes touches, never covers the game for long (800 ms, at most once every 8 s — ChatGPT's Phase 5 rule), stays still under Reduce Motion and is hidden from
 /// VoiceOver (the game's own spoken feedback carries the meaning).
 struct MascotCompanion: View {
     @State private var state: MascotState = .idle
     @State private var since = Date()
     @State private var visible = false
     @State private var token = 0
+    @State private var lastShown: CFTimeInterval = -100
+
+    /// ChatGPT's Phase 5 rule: an Oopsy reaction at most once every 8 s and never longer than 800 ms (extra events are
+    /// dropped, never queued), so he never hides the game.
+    static func allows(now: CFTimeInterval, last: CFTimeInterval) -> Bool { now - last >= Phase5Polish.oopsyGap }
+    static func showFor(_ s: MascotState) -> Double { min(s.duration, Phase5Polish.oopsyMaxLength) }
 
     var body: some View {
         GeometryReader { g in
@@ -179,7 +205,7 @@ struct MascotCompanion: View {
             ZStack(alignment: .bottomLeading) {
                 Color.clear
                 if visible {
-                    MascotStateView(state: state, startedAt: since)
+                    MascotStateView(state: state, startedAt: since, usePoses: true)
                         .frame(width: side, height: side * 1.1)
                         .padding(.leading, 8).padding(.bottom, max(8, g.safeAreaInsets.bottom))
                         .transition(.move(edge: .bottom).combined(with: .opacity))
@@ -196,10 +222,13 @@ struct MascotCompanion: View {
     }
 
     private func show(_ s: MascotState) {
+        let now = CACurrentMediaTime()
+        guard Self.allows(now: now, last: lastShown) else { return }
+        lastShown = now
         token += 1; let mine = token
         state = s; since = Date()
         withAnimation(.spring(response: 0.35, dampingFraction: 0.75)) { visible = true }
-        DispatchQueue.main.asyncAfter(deadline: .now() + min(s.duration, 2.4)) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + Self.showFor(s)) {
             guard mine == token else { return }                 // a newer event is showing
             withAnimation(.easeIn(duration: 0.25)) { visible = false }
         }

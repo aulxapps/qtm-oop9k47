@@ -122,7 +122,7 @@ LEG = ''.join(read(f) for f in ['PoopMachine/Games/LearningGames.swift', 'PoopMa
 check(LEG.count('FeedbackVoice.legacyWin(') == 5 and LEG.count('legacyWin("All sorted! Great job!", finished: true)') == 1, 'original learning games: wins only at their 5 success moments')
 check('FunnyVoice.shared.stop()' in FVs and 'holdChatter' in FVs, 'legacy cheers could overlap the silly voice')
 check(not re.search(r"wrong|bad|no!|incorrect|fail", ' '.join(t for _, t in re.findall(r'\("(feedback\.retry\.\d+)", "([^"]+)"\)', FVs)), re.I), 'retries must never shame')
-check('.allowsHitTesting(false)' in MS and 'min(s.duration, 2.4)' in MS, 'companion could block touches or stay too long')
+check('.allowsHitTesting(false)' in MS and 'min(s.duration, Phase5Polish.oopsyMaxLength)' in MS and 'guard Self.allows(now: now, last: lastShown)' in MS, 'companion could block touches, stay longer than 800 ms or show more than once every 8 s')
 for t in ['testRecordingOnlyWhenApprovedLicensedAndBundled', 'testManifestCoversEveryRouteLine', 'testEveryStateHasABundledFrameAndIsBrief', 'testReduceMotionMeansStill']:
     check(t in read('PoopMachineTests/MascotAndVoiceLibraryTests.swift'), f'test {t} missing')
 if __name__ == '__main__':
