@@ -59,7 +59,7 @@ final class SpaceZoomGame: MiniGame {
             nextThing = time + Double(0.55 / max(0.6, speed))
             let roll = rng.double()
             let kind = roll < 0.62 ? 0 : (roll < 0.85 ? 1 : 2)
-            let emoji = kind == 0 ? "⭐️" : (kind == 1 ? "💩" : rng.pick(["🪐", "🌎", "🌙", "👽", "🛸"]))
+            let emoji = kind == 0 ? "⭐️" : (kind == 1 ? EmojiArt.poo : rng.pick(["🪐", "🌎", "🌙", "👽", "🛸"]))
             things.append(Thing(x: rng.cg(-1.3, 1.3), y: rng.cg(-0.6, 1.6), z: 8, kind: kind, emoji: emoji,
                                 spin: rng.range(-2, 2), hit: false, vx: 0, vy: 0))
         }

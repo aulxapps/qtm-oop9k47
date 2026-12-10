@@ -20,7 +20,7 @@ def table(src):
     return {''.join(chr(int(h, 16)) for h in re.findall(r'\\u\{([0-9A-F]+)\}', k)): v for k, v in re.findall(r'^\s*"((?:\\u\{[0-9A-F]+\})+)": "(\w+)",', src, re.M)}
 
 
-def suite(art, draw, kit, library, welcome, balloon=None):
+def suite(art, draw, kit, library, welcome, balloon=None, games=None):
     bad = []
     def need(c, m):
         if not c: bad.append(m)
@@ -45,15 +45,21 @@ def suite(art, draw, kit, library, welcome, balloon=None):
     unwired = [r['replaces_emoji'] for r in rows if r['replaces_emoji'].replace('\ufe0f', '') not in t and r['replaces_emoji'] not in ('💩',)
                and not (r['replaces_emoji'] == '💨' and balloon_puff)]
     need(not unwired, f'reusable emoji not wired: {unwired}')
+    need(balloon_puff, 'the balloon puff trail does not draw EmojiArt.balloonPuff (approved puff art)')
+    need('💩\u200d' in t and 'static let poo = "\\u{1F4A9}\\u{200D}"' in art, 'the games\' poop key (EmojiArt.poo -> approved plain poop) is missing')
+    for f, src in (games or {}).items():
+        need('"💩"' not in src, f'{f} still draws a plain 💩 instead of EmojiArt.poo')
     return bad, t
 
 
 SRC = [open(R(p), encoding='utf-8').read() for p in ('PoopMachine/Engine/EmojiArt.swift', 'PoopMachine/Engine/DrawingKit.swift',
                                                     'PoopMachine/Wonderverse/Kit/WonderKit.swift', 'PoopMachine/Wonderverse/Library/LibraryView.swift',
                                                     'PoopMachine/Feed/WelcomeView.swift', 'PoopMachine/Games/BalloonGame.swift')]
-bad, T = suite(*SRC)
+bad, T = suite(*SRC, games={f: open(R(f), encoding='utf-8').read() for f in ['PoopMachine/Games/' + g + '.swift' for g in 'PianoGame FlushGame PeekabooGame BalloonGame SpinningWheelGame BathGame LearningGames SpaceZoomGame'.split()] + ['PoopMachine/Engine/ProceduralGameEngine.swift']})
 FAILS += ['emoji art: ' + b for b in bad]
 art, draw, kit, lib, wel, bal = SRC
+GAMES = {f: open(R(f), encoding='utf-8').read() for f in ['PoopMachine/Games/' + g + '.swift' for g in
+         'PianoGame FlushGame PeekabooGame BalloonGame SpinningWheelGame BathGame LearningGames SpaceZoomGame'.split()] + ['PoopMachine/Engine/ProceduralGameEngine.swift']}
 TAMP = {
     'poo mapped': (art.replace('    ]\n\n    /// Approved file name', '        "\\u{1F4A9}": "obj_apple",\n    ]\n\n    /// Approved file name'), draw, kit, lib, wel, bal),
     'dash mapped everywhere': (art.replace('"\\u{1F4A8}\\u{200D}": "obj_puff",', '"\\u{1F4A8}": "obj_puff",'), draw, kit, lib, wel, bal),
@@ -64,7 +70,9 @@ TAMP = {
     'texture hook removed': (art, draw, kit.replace('if let n = EmojiArt.name(for: key), let t = ArtLoader.texture(n) { return t }', ''), lib, wel, bal),
     'covers routed through the hook': (art, draw, kit, lib.replace('if !Cartoon.draw(e.hero', 'if !EmojiArt.draw(e.hero, in: c, size: sz.width * 0.9), !Cartoon.draw(e.hero'), wel, bal),
 }
-caught = {k: bool(suite(*v)[0]) for k, v in TAMP.items()}
+TAMP['game draws plain poo'] = (art, draw, kit, lib, wel, bal, {**GAMES, 'PoopMachine/Games/BathGame.swift': GAMES['PoopMachine/Games/BathGame.swift'].replace('EmojiArt.poo]', '"💩"]')})
+TAMP['poo key removed'] = (art.replace('"\\u{1F4A9}\\u{200D}": "obj_poop",', ''), draw, kit, lib, wel, bal, GAMES)
+caught = {k: bool(suite(*(v if len(v) == 7 else (*v, GAMES)))[0]) for k, v in TAMP.items()}
 for k, v in caught.items():
     if not v: FAILS.append(f'emoji art: tamper not caught: {k}')
 print(f'Emoji art: {len(T)} emoji drawn with owner-approved OOPSY files (hash-checked) through GraphicsContext.emoji and FXTexture.cartoon; '

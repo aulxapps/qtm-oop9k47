@@ -155,7 +155,7 @@ final class CountingGame: MiniGame {
 
     private static let things: [(emoji: String, plural: String)] = [
         ("🍎", "apples"), ("🦆", "ducks"), ("⭐️", "stars"), ("🐶", "puppies"), ("🍓", "strawberries"), ("🚗", "cars"),
-        ("🐸", "frogs"), ("🎈", "balloons"), ("🍌", "bananas"), ("🐱", "kitties"), ("💩", "poops"), ("🐟", "fish"),
+        ("🐸", "frogs"), ("🎈", "balloons"), ("🍌", "bananas"), ("🐱", "kitties"), (EmojiArt.poo, "poops"), ("🐟", "fish"),
     ]
     private static let words = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"]
 

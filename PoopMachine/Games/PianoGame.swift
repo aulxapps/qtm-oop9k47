@@ -46,7 +46,7 @@ final class PianoGame: MiniGame {
             let rect = CGRect(x: area.midX - w / 2, y: y + 5, width: w, height: rowHeight - 10)
             let silly = i == sillyKey
             return Key(rect: rect, midi: config.scale.midi(i), swatch: i,
-                       emoji: silly ? "💩" : character(i), silly: silly)
+                       emoji: silly ? EmojiArt.poo : character(i), silly: silly)
         }
     }
 

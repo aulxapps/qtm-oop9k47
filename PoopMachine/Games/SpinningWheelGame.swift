@@ -148,7 +148,7 @@ final class SpinningWheelGame: MiniGame {
 
             let mid = a0 + segmentAngle / 2
             let p = CGPoint(x: c.x + R * 0.68 * CGFloat(cos(mid)), y: c.y + R * 0.68 * CGFloat(sin(mid)))
-            let emoji = items.isEmpty ? "💩" : items[i % items.count]
+            let emoji = items.isEmpty ? EmojiArt.poo : items[i % items.count]
             ctx.emoji(emoji, at: p, size: R * (segments > 8 ? 0.22 : 0.28), rotation: mid + .pi / 2)
         }
 
@@ -162,7 +162,7 @@ final class SpinningWheelGame: MiniGame {
         }
 
         ctx.fill(Paths.circle(c, R * 0.18), with: .color(.white))
-        ctx.emoji("💩", at: c, size: R * 0.22)
+        ctx.emoji(EmojiArt.poo, at: c, size: R * 0.22)
 
         // Pointer at the top, flicking as segments pass.
         var pc = ctx

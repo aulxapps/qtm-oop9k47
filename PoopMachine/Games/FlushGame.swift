@@ -48,7 +48,7 @@ final class FlushGame: MiniGame {
     }
 
     private func addItem(at p: CGPoint, inBowl: Bool) {
-        let emoji = rng.chance(0.7) ? "💩" : randomCharacter()
+        let emoji = rng.chance(0.7) ? EmojiArt.poo : randomCharacter()
         items.append(Item(p: p, v: CGVector(dx: rng.cg(-60, 60), dy: -rng.cg(40, 160)), emoji: emoji,
                           rot: rng.range(-0.4, 0.4), spin: rng.range(-3, 3), size: rng.cg(58, 74),
                           inBowl: inBowl, phase: rng.range(0, 6.28)))

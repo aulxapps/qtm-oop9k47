@@ -37,7 +37,7 @@ enum Cartoon {
         "🐠": clownfish, "🐙": octopus, "🦀": crab, "🐢": turtle, "🦜": parrot, "🐝": bee, "🐞": ladybug,
         "🦋": butterfly, "🐌": snail, "🐛": caterpillar,
         "🍎": apple, "🍌": banana, "🍓": strawberry, "🍒": cherries, "🍉": watermelon, "🍊": orange,
-        "🍍": pineapple, "🍇": grapes, "🥝": kiwi, "🍐": pear, "💩": poop,
+        "🍍": pineapple, "🍇": grapes, "🥝": kiwi, "🍐": pear, "💩": poop, "\u{1F4A9}\u{200D}": poop,
     ]
 }
 

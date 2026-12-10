@@ -109,7 +109,9 @@ enum EmojiArt {
         "\u{1F331}": "obj_seedling",   // 🌱
         "\u{1F6BF}": "obj_shower",
         // the balloon's puff trail only (balloonPuff below); a plain 💨 stays unmapped for the approved welcome screen
-        "\u{1F4A8}\u{200D}": "obj_puff",   // 🚿
+        "\u{1F4A8}\u{200D}": "obj_puff",
+        // the games' poop only (poo below); a plain 💩 stays unmapped for the approved welcome screen
+        "\u{1F4A9}\u{200D}": "obj_poop",   // 🚿
         "\u{1F4A4}": "obj_sleeping_symbol",   // 💤
         "\u{1F337}": "obj_tulip",   // 🌷
         "\u{1F33E}": "obj_wheat",   // 🌾
@@ -120,6 +122,10 @@ enum EmojiArt {
     /// 💨 as drawn by the balloon game: shows the approved puff art (falls back to the 💨 glyph) without touching the
     /// welcome screen, which draws a plain 💨.
     static let balloonPuff = "\u{1F4A8}\u{200D}"
+
+    /// 💩 as drawn by the games and the procedural engine: shows the approved plain poop art (falls back to the drawn
+    /// poop) while the welcome screen keeps its plain 💩.
+    static let poo = "\u{1F4A9}\u{200D}"
 
     static func name(for emoji: String) -> String? { table[emoji.replacingOccurrences(of: "\u{FE0F}", with: "")] }
 

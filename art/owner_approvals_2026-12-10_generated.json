@@ -132,6 +132,13 @@
    "source": "obj_yo_yo",
    "source_sha256": "bc2c5baaac8e27a4ba4e8b972805edf6e41e29685b95e558fae115342830e34d",
    "sha256": "f5de3caa398a172aa32a99bb28f11b259004e2da66117c08e8aeb918cd3b9b82"
+  },
+  "PoopMachine/Art/Objects/obj_poop.png": {
+   "name": "obj_poop",
+   "source": "obj_poop",
+   "source_sha256": "474e616b61420821fddacbd1e0ecf15297da5be3dfde9339fa4cb20b1d9085ff",
+   "sha256": "4e2b8ee2a7780c0d58959fe19f5377b22926a61987f814b825a95f9c0afeb0ca",
+   "approval": "standing"
   }
  },
  "standing": "Owner, 10 Dec 2026 09:57-09:58 Adelaide, in chat: \"i approve every design chat gpt makes - i like them 100%\" and \"u dont have to ask me to sign off again for designing chat gpt is the boss\". Art generated in the owner's ChatGPT for OOPSY is owner-approved on delivery once it passes intake (scripts/ingest_generated.py --inspect + art/tools/process_incoming.py) and is recorded here with its hash. Plop is still never redrawn."

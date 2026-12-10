@@ -26,7 +26,7 @@ final class BathGame: MiniGame {
     private var toys: [Toy] = []
     private var bubbles: [Bubble] = []
     private var wakes: [Int: CGFloat] = [:]
-    private let toyBox = ["🦆", "🦆", "🐳", "🐙", "⛵️", "🐢", "🐠", "🦆", "💩"]
+    private let toyBox = ["🦆", "🦆", "🐳", "🐙", "⛵️", "🐢", "🐠", "🦆", EmojiArt.poo]
 
     override var wantsBuddies: Bool { false }
     override var wantsTapNotes: Bool { false }
@@ -174,7 +174,7 @@ final class BathGame: MiniGame {
                     let power = min(2.2, max(0.3, t.vy / 700))
                     splash(t.x, power: power)
                     if power > 1.2 { shake(0.3); shout(["SPLASH!", "Ka-sploosh!", "Whoa!"], at: CGPoint(x: t.x, y: waterY - 60)) }
-                    if t.emoji == "💩" { shout(["Eww! Poopy in the bath!", "Uh-oh! Stinky!"], at: CGPoint(x: t.x, y: waterY - 60)) }
+                    if t.emoji == EmojiArt.poo { shout(["Eww! Poopy in the bath!", "Uh-oh! Stinky!"], at: CGPoint(x: t.x, y: waterY - 60)) }
                     else if t.emoji == "🦆" { play(.voice(.quack), minInterval: 0.3) }
                     t.floating = true
                     t.vy = 0

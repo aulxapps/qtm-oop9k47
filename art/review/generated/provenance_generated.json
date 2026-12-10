@@ -221,6 +221,17 @@
    "for_game": "abc (replaces the 🪀 emoji)",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "owner approved 10 Dec 2026; bundled"
+  },
+  "obj_poop": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (request 23)",
+   "sha256": "474e616b61420821fddacbd1e0ecf15297da5be3dfde9339fa4cb20b1d9085ff",
+   "bytes": 132248,
+   "size": "1024x1024 JPEG q95, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "404e98a8a9e25bf296407831de79e4dc7be8e160913b0cdc075493f80fb9023a",
+   "for_game": "original games (replaces the 💩 emoji)",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "owner approved on delivery (standing approval, 10 Dec 2026); bundled",
+   "note": "plain faceless swirl requested so it cannot read as Plop (Plop is never redrawn); owner said \"yes ask gpt\" 10 Dec 2026 12:56"
   }
  }
 }

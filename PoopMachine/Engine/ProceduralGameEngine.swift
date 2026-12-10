@@ -127,7 +127,7 @@ enum CharacterTheme: CaseIterable {
 
     var emojis: [String] {
         switch self {
-        case .poopParty: return ["💩", "😂", "🤪", "🦄", "🌈", "⭐️", "🎈"]
+        case .poopParty: return [EmojiArt.poo, "😂", "🤪", "🦄", "🌈", "⭐️", "🎈"]
         case .farm: return ["🐮", "🐷", "🐑", "🐔", "🐴", "🦆", "🐸"]
         case .pets: return ["🐶", "🐱", "🐰", "🐹", "🐦", "🐢"]
         case .ocean: return ["🐳", "🐬", "🐙", "🐠", "🦀", "🐢"]
@@ -210,8 +210,8 @@ enum ProceduralGameEngine {
         let theme = rng.pick(CharacterTheme.allCases)
         var characters = theme.emojis.shuffled(using: &rng)
         // The poop mascot is the star of the show and is always in the cast.
-        if !characters.contains("💩") {
-            characters.insert("💩", at: rng.int(0..<min(3, characters.count + 1)))
+        if !characters.contains(EmojiArt.poo) {
+            characters.insert(EmojiArt.poo, at: rng.int(0..<min(3, characters.count + 1)))
         }
         let silliness = rng.range(0.25, 1.0)
         let scales: [[Int]] = [[0, 2, 4, 7, 9], [0, 2, 4, 5, 7, 9, 11], [0, 3, 5, 7, 10]]
@@ -262,7 +262,7 @@ enum ProceduralGameEngine {
         case "🚗", "🚌", "🚜", "🚂": return .voice(.honk)
         case "🚒", "🚁": return .voice(.siren)
         case "🐵", "😂", "🤪", "😜", "😆", "😝": return .giggle(variant)
-        case "💩": return variant % 2 == 0 ? .toot(variant) : .giggle(variant)
+        case EmojiArt.poo: return variant % 2 == 0 ? .toot(variant) : .giggle(variant)
         default:
             let options: [Sound] = [.boing, .sparkle, .giggle(variant), .pop(variant), .toot(variant)]
             return options[abs(variant) % options.count]

@@ -16,7 +16,7 @@ final class BalloonGame: MiniGame {
     private var vel: CGVector = .zero
     private var heading: Double = -.pi / 2
     private var swatch = 0
-    private var face = "💩"
+    private var face = EmojiArt.poo
     private var lastPuff = 0.0
     private var bornAt = 0.0
 

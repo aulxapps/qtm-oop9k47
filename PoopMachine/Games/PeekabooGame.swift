@@ -89,7 +89,7 @@ final class PeekabooGame: MiniGame {
             cells[i].openedAt = time
             play(.whoosh)
             play(voice(for: cells[i].hider, salt: i))
-            if cells[i].hider == "💩" || rng.chance(config.silliness * 0.4) { play(.giggle(i)) }
+            if cells[i].hider == EmojiArt.poo || rng.chance(config.silliness * 0.4) { play(.giggle(i)) }
             confetti(at: center, count: 20)
         } else {
             cells[i].openedAt = time      // keep it open a bit longer

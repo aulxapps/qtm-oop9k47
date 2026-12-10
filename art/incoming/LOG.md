@@ -3196,3 +3196,6 @@
 
 **obj_yo_yo.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 155,818 bytes, sha256 `bc2c5baaac8e27a4ba4e8b972805edf6e41e29685b95e558fae115342830e34d`
 - ✅ `obj_yo_yo` → Art/Objects/obj_yo_yo.png 813×783 RGBA (subject fills 62% of its box)
+
+**obj_poop.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 132,248 bytes, sha256 `474e616b61420821fddacbd1e0ecf15297da5be3dfde9339fa4cb20b1d9085ff`
+- ✅ `obj_poop` → Art/Objects/obj_poop.png 779×830 RGBA (subject fills 64% of its box)
