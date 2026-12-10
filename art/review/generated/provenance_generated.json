@@ -1212,6 +1212,126 @@
    "for_game": "Space Station",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "fantasyCastle_plush_royal_gateway": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Fantasy Castle)",
+   "sha256": "857272765b269ef2828c04041d9488ac3dacb655aac18f27978f10eb6a996c1d",
+   "bytes": 237571,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "bd7e85f31e934d94d622a5d688ba2786e7faccee779405d7669117c33aa974b3",
+   "for_game": "Fantasy Castle",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_royal_crown": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Fantasy Castle)",
+   "sha256": "cfab6181da4ba93799746e946e2a0faf74d646b7e122033e474a726a9af9c54e",
+   "bytes": 182606,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "eea39172364ffa5574e2a4085f9db2377e987ab68b4d35557e56f58e9895d4fd",
+   "for_game": "Fantasy Castle",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_farm_feed_sack": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Happy Little Farm)",
+   "sha256": "07f0479c3112bb63155e156230c3a51cc8b36da75b7399a075c9c1f73389a7a1",
+   "bytes": 210532,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "44d722a1c56eef0c0667a2fb0ac01f3296be7eaaaf65b046648900c65a880d14",
+   "for_game": "Happy Little Farm",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_harvest_basket": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Happy Little Farm)",
+   "sha256": "d5463d97fe779df67c687454e8f778186302521a3a8d6aa80ac0693d096f3e60",
+   "bytes": 235393,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "5a2eda05fb4f813381638044879bed47e599c47e2b27acc64a319d43bbb56957",
+   "for_game": "Happy Little Farm",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "musicalWaterPark_plush_flower_fountain": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Musical Water Park)",
+   "sha256": "ed4ccc50af358f428c32001a8358f0dc3f9b02ecf69742633a7fa3e0ff36d7ec",
+   "bytes": 209071,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "857f9555b915f184e10f26a6b3ba26d468f16c3281f6bfbbdc4810fd5568429e",
+   "for_game": "Musical Water Park",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_floating_ring": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Musical Water Park)",
+   "sha256": "cd9fa4d38efff57a9705541126d0a4f8577a084e5d6e634dd7f55d2ea93800de",
+   "bytes": 186013,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "2187812dc776baa22cfe4898e45296574938df77ffd91fee470a2b8461899904",
+   "for_game": "Musical Water Park",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_toy_workshop_toolbox": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Interactive Toy Workshop)",
+   "sha256": "8dc0a5d713c75f24ec7f2b0b92848e471bca4ccadc7422de99071753c15c50c7",
+   "bytes": 238425,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "4599da56684510daa01713371e981793bf86d38fc77b4274ededab3bc6e1e641",
+   "for_game": "Interactive Toy Workshop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_stuffing_bundle": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Interactive Toy Workshop)",
+   "sha256": "a3686a45d9b489aee1d15e111b0b02912ae2f013fd0b3ea72b19f4d1f4c27cd3",
+   "bytes": 199533,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "b30e7ba3122a1b0afb5e7117c1f8fe6c0be4d69eee9b5dddaf2048131f4ede8e",
+   "for_game": "Interactive Toy Workshop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_artist_paint_palette": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Magical Paint Studio)",
+   "sha256": "2d95a8fb21e5479cd62923a36e8dc52ecd450b794d9420872b87be528e129add",
+   "bytes": 216868,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "60c367b32906c3f60cef7fbebb287d70c72a519c4e21aa2f0f21e408fe6b9d42",
+   "for_game": "Magical Paint Studio",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "paintStudio_stitched_gallery_frame": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Magical Paint Studio)",
+   "sha256": "fef8e4c99e367a574a572d5973b50f09e3464c5b5096df752638881ad71bc939",
+   "bytes": 228235,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "7688d56e966318f9cb774b9e5cd349e1e7f9e5928075a4d252cfeef974a09cd4",
+   "for_game": "Magical Paint Studio",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pearlescent_rainbow_bubble": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Bubble Pop)",
+   "sha256": "ac8c0f5142d5acce2fe76bad9f351d43ea02230ca1277f05443ab1baa41f9756",
+   "bytes": 167608,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "1c4816c66500dc523859cf558a6dd9b67a9128006ddc5235d5fcdcd25247bb90",
+   "for_game": "Bubble Pop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_bubble_flower": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Bubble Pop)",
+   "sha256": "c83cf1bb9f8c53c89267f05ce92343633dbfe01af898d7eea3ebfc39058dc712",
+   "bytes": 168790,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "75f22ac740f86d663c4d17a9837c2f75b46823461d4f3b0c3e6604834a77abff",
+   "for_game": "Bubble Pop",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }

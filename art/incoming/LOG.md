@@ -3493,3 +3493,39 @@
 
 **obj_x_spaceStation_pastel_docking_module.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 207,682 bytes, sha256 `99e763973ab1f0e58c4e159f7d2c552c0e63793f21101e70451c6d8a08361fdb`
 - ✅ `obj_x_spaceStation_pastel_docking_module` → Art/Objects/obj_x_spaceStation_pastel_docking_module.png 883×900 RGBA (subject fills 73% of its box)
+
+**obj_x_fantasyCastle_plush_royal_gateway.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 237,571 bytes, sha256 `857272765b269ef2828c04041d9488ac3dacb655aac18f27978f10eb6a996c1d`
+- ✅ `obj_x_fantasyCastle_plush_royal_gateway` → Art/Objects/obj_x_fantasyCastle_plush_royal_gateway.png 900×881 RGBA (subject fills 75% of its box)
+
+**obj_stitched_royal_crown.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 182,606 bytes, sha256 `cfab6181da4ba93799746e946e2a0faf74d646b7e122033e474a726a9af9c54e`
+- ✅ `obj_stitched_royal_crown` → Art/Objects/obj_stitched_royal_crown.png 900×822 RGBA (subject fills 65% of its box)
+
+**obj_plush_farm_feed_sack.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 210,532 bytes, sha256 `07f0479c3112bb63155e156230c3a51cc8b36da75b7399a075c9c1f73389a7a1`
+- ✅ `obj_plush_farm_feed_sack` → Art/Objects/obj_plush_farm_feed_sack.png 805×900 RGBA (subject fills 76% of its box)
+
+**obj_stitched_harvest_basket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 235,393 bytes, sha256 `d5463d97fe779df67c687454e8f778186302521a3a8d6aa80ac0693d096f3e60`
+- ✅ `obj_stitched_harvest_basket` → Art/Objects/obj_stitched_harvest_basket.png 811×900 RGBA (subject fills 72% of its box)
+
+**obj_x_musicalWaterPark_plush_flower_fountain.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 209,071 bytes, sha256 `ed4ccc50af358f428c32001a8358f0dc3f9b02ecf69742633a7fa3e0ff36d7ec`
+- ✅ `obj_x_musicalWaterPark_plush_flower_fountain` → Art/Objects/obj_x_musicalWaterPark_plush_flower_fountain.png 847×900 RGBA (subject fills 60% of its box)
+
+**obj_pastel_floating_ring.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 186,013 bytes, sha256 `cd9fa4d38efff57a9705541126d0a4f8577a084e5d6e634dd7f55d2ea93800de`
+- ✅ `obj_pastel_floating_ring` → Art/Objects/obj_pastel_floating_ring.png 801×900 RGBA (subject fills 55% of its box)
+
+**obj_plush_toy_workshop_toolbox.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 238,425 bytes, sha256 `8dc0a5d713c75f24ec7f2b0b92848e471bca4ccadc7422de99071753c15c50c7`
+- ✅ `obj_plush_toy_workshop_toolbox` → Art/Objects/obj_plush_toy_workshop_toolbox.png 900×898 RGBA (subject fills 77% of its box)
+
+**obj_stitched_stuffing_bundle.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 199,533 bytes, sha256 `a3686a45d9b489aee1d15e111b0b02912ae2f013fd0b3ea72b19f4d1f4c27cd3`
+- ✅ `obj_stitched_stuffing_bundle` → Art/Objects/obj_stitched_stuffing_bundle.png 816×900 RGBA (subject fills 75% of its box)
+
+**obj_plush_artist_paint_palette.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 216,868 bytes, sha256 `2d95a8fb21e5479cd62923a36e8dc52ecd450b794d9420872b87be528e129add`
+- ✅ `obj_plush_artist_paint_palette` → Art/Objects/obj_plush_artist_paint_palette.png 900×897 RGBA (subject fills 73% of its box)
+
+**obj_x_paintStudio_stitched_gallery_frame.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 228,235 bytes, sha256 `fef8e4c99e367a574a572d5973b50f09e3464c5b5096df752638881ad71bc939`
+- ✅ `obj_x_paintStudio_stitched_gallery_frame` → Art/Objects/obj_x_paintStudio_stitched_gallery_frame.png 845×900 RGBA (subject fills 81% of its box)
+
+**obj_pearlescent_rainbow_bubble.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 167,608 bytes, sha256 `ac8c0f5142d5acce2fe76bad9f351d43ea02230ca1277f05443ab1baa41f9756`
+- ✅ `obj_pearlescent_rainbow_bubble` → Art/Objects/obj_pearlescent_rainbow_bubble.png 886×881 RGBA (subject fills 76% of its box)
+
+**obj_plush_bubble_flower.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 168,790 bytes, sha256 `c83cf1bb9f8c53c89267f05ce92343633dbfe01af898d7eea3ebfc39058dc712`
+- ✅ `obj_plush_bubble_flower` → Art/Objects/obj_plush_bubble_flower.png 900×872 RGBA (subject fills 68% of its box)
