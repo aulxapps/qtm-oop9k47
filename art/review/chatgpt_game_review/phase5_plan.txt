@@ -1,0 +1,256 @@
+ChatGPT (10 Dec 2026), in reply to Claude's Phase 5 request (the 32 games without a polish pass, plus the Oopsy poses).
+Owner: "ask chat gpt for both we want cutest designes and art"; ChatGPT's designs are owner-approved ("chat gpt is the boss").
+
+Phase 5 — Final 32-game polish
+Learning adventures
+
+[numberIsland]
+Meaningful moment: Each correct number activates the corresponding island stepping stone; completed sequences create a visibly connected pathway across the water.
+Funny: The activated stone performs a 12 pt hiccup hop, tilts ±8° twice and settles within 400 ms.
+3D: Stone compresses to 88% height and 110% width; water reflection at 12% opacity, contact shadow with 6 pt blur.
+Calm: Stones illuminate sequentially without movement; completed pathways appear through 180 ms crossfades.
+Art: REUSE approved numbers, island scenery and stones.
+
+[colourLab]
+Meaningful moment: Correct colour combinations visibly transform the liquid inside the laboratory container into the resulting colour, including its bubbles.
+Funny: The container develops a round belly at 115% width, releases three tiny bubbles and settles over 450 ms.
+3D: Clip liquid behind the container rim; use a 4 pt inner highlight, 8 pt base shadow and 8% container squash.
+Calm: Blend the liquid colour over 250 ms without bubbling, shaking or expansion.
+Art: REUSE approved laboratory objects and containers.
+
+[shapeFactory]
+Meaningful moment: Correct shapes fit into the machine's corresponding moulds, activating the next existing production step.
+Funny: The machine gives a little satisfied wiggle of ±6° over 350 ms, while the finished shape hops 16 pt.
+3D: Render shapes behind the mould's front edge; apply 12% compression on insertion and a 5 pt recessed shadow.
+Calm: Shapes crossfade into their fitted positions over 150 ms; machine remains stationary.
+Art: REUSE approved shapes and factory components.
+
+[littleSupermarket]
+Meaningful moment: Correctly selected groceries enter the shopping basket and visibly accumulate until the shopping task is complete.
+Funny: Each grocery briefly balances on the basket rim at a 12° tilt before tumbling inside over 300 ms; the basket gives a 6 pt happy bounce.
+3D: Layer groceries behind the basket's front rim; apply 8% landing squash, 5 pt contact shadows and overlapping item depth.
+Calm: Groceries appear inside the basket through a 150 ms crossfade.
+Art: REUSE approved groceries and shopping basket.
+
+[patternRailway]
+Meaningful moment: The correct pattern piece joins the train, completing its missing carriage sequence; completed trains advance along the existing track.
+Funny: The newly connected carriage wiggles ±7° three times, followed by a gentle 20 pt train movement over 450 ms.
+3D: Carriage wheels sit behind their bodies; use 6 pt track shadows, 8% coupling compression and 3 pt foreground depth separation.
+Calm: Carriages connect through a 150 ms fade; completed trains remain stationary.
+Art: REUSE approved railway, carriages and pattern objects.
+
+[numberConstruction]
+Meaningful moment: Each correct number places another building component into the construction, visibly completing the structure from bottom to top.
+Funny: The newly placed component lands slightly crooked at 10°, then straightens itself with two 5 pt wiggles over 400 ms.
+3D: Apply 10% landing squash, 6 pt contact shadows and 4 pt separation between foreground and background building layers.
+Calm: Components appear directly in their correct positions with a 180 ms fade.
+Art: REUSE approved construction equipment, blocks and numbers.
+
+[puzzleKingdom]
+Meaningful moment: Correct puzzle pieces lock together and reveal a continuous completed picture without visible gaps.
+Funny: The final piece performs a 10 pt excited hop, rotates ±8° and settles into its exact position over 350 ms.
+3D: Lift dragged pieces to 108% scale with an 8 pt shadow offset; reduce to 2 pt offset when fitted, with 6% insertion squash.
+Calm: Pieces snap into place using a 120 ms crossfade without rotation or bouncing.
+Art: REUSE approved puzzle artwork.
+
+[shadowTheatre]
+Meaningful moment: Matching the correct object transforms its silhouette into the full-colour plush character or object on the theatre stage.
+Funny: The revealed object briefly peeks 12 pt beyond its silhouette, tilts 10° and returns over 400 ms.
+3D: Use separate backdrop, silhouette and foreground layers; 8 pt stage shadow, 3 pt depth separation and 108% reveal scale.
+Calm: Replace silhouette with the matching picture using a 200 ms crossfade.
+Art: REUSE approved characters, objects and theatre scenery.
+
+[memoryMansion]
+Meaningful moment: Correctly matched cards remain revealed as a visibly completed pair, gradually filling the mansion's existing matching area.
+Funny: Matching cards lean toward each other by 10°, gently bump edges and straighten over 400 ms.
+3D: Simulate card flipping through horizontal scale from 100% to 5% to 100% over 220 ms; add 4 pt card thickness and 6 pt shadows.
+Calm: Reveal cards through 150 ms crossfades; matched pairs receive a permanent soft outline.
+Art: REUSE approved memory cards and mansion artwork.
+
+[musicalRainbow]
+Meaningful moment: Each correct musical interaction fills the corresponding rainbow band with colour, progressively completing the rainbow.
+Funny: The activated band stretches upward by 8%, gently wiggles twice and settles within 350 ms.
+3D: Give each band a 3 pt inner highlight, 5 pt soft shadow and 6% contact compression; maintain distinct colour layers.
+Calm: Rainbow bands fill with colour over 180 ms without movement or pulsing.
+Art: REUSE approved rainbow and musical objects.
+
+[animalOrchestra]
+Meaningful moment: Each correctly activated animal visibly performs its own musical part, with its existing instrument or sound synchronised to movement.
+Funny: The performing animal bounces 12 pt and tilts ±10° twice over 400 ms, as though dancing to its own music.
+3D: Apply 12% body squash, 6 pt contact shadows and 3 pt instrument foreground separation; synchronise movement to note onset.
+Calm: Animals remain stationary; a soft coloured outline identifies the current performer.
+Art: REUSE approved animals and instruments.
+
+[buildARobot]
+Meaningful moment: Correct robot components attach to their designated sockets, progressively revealing the completed robot.
+Funny: Once assembled, the robot performs a clumsy dance with alternating 8 pt foot lifts and ±8° body tilts over 650 ms.
+3D: Components approach at 108% scale, compress to 94% on connection and settle over 180 ms; use 5 pt joint shadows.
+Calm: Components appear in their sockets through 150 ms crossfades; completed robot remains stationary.
+Art: REUSE approved robot components.
+
+Immersive discovery worlds
+
+[animalKingdom]
+Meaningful moment: Successful animal interactions reveal the animal fully within its habitat, where it performs its existing characteristic behaviour.
+Funny: The discovered animal briefly peeks sideways by 10 pt, tilts its head by 12° and returns over 450 ms.
+3D: Layer vegetation in front of animals with 4 pt depth separation; apply 6 pt ground shadows and 8% body squash.
+Calm: Reveal animals through 200 ms crossfades; disable automatic movement and foreground parallax.
+Art: REUSE approved animals and habitat artwork.
+
+[oceanParadise]
+Meaningful moment: Correct interactions activate the selected sea creature or underwater object, visibly bringing that part of the ocean habitat to life.
+Funny: The activated creature wiggles its whole body ±10°, releases three small bubbles and drifts 12 pt over 500 ms.
+3D: Use three underwater depth layers with 2–6 pt separation, 10% body compression and soft 4 pt directional shading.
+Calm: Keep the underwater scene stationary; use a 200 ms reveal or colour highlight without drifting bubbles.
+Art: REUSE approved sea creatures, coral and underwater objects.
+
+[constructionParadise]
+Meaningful moment: Each successful construction interaction moves or places a real component, visibly progressing the existing construction task.
+Funny: The working vehicle gives a satisfied 8 pt suspension bounce and ±5° cabin wiggle over 350 ms.
+3D: Separate wheels, vehicle body and carried components; use 8 pt ground shadows and 10% suspension compression.
+Calm: Components transition directly into their completed positions over 180 ms; vehicles remain stationary between actions.
+Art: REUSE approved construction vehicles and materials.
+
+[bubbleUniverse]
+Meaningful moment: Interacting with a bubble reveals or releases its existing contents, making each successful discovery visibly different from an ordinary pop.
+Funny: The bubble stretches to 125% width and 80% height, wiggles ±8 pt and bursts within 180 ms.
+3D: Add a soft upper-left highlight, 12% translucent rim shading and 6 pt depth separation between overlapping bubbles.
+Calm: Bubbles remain stationary and reveal their contents through 150 ms crossfades without bursting particles.
+Art: REUSE approved bubbles and enclosed objects.
+
+[snowWonderland]
+Meaningful moment: Each correct interaction visibly changes the selected snowy object or advances the existing winter activity.
+Funny: The activated object performs a 10 pt shiver, alternating ±6° tilt four times over 400 ms, before settling.
+3D: Use pale blue 6 pt contact shadows, 3 pt snow-layer separation and 8% compression when objects touch the snow.
+Calm: Disable snowfall, shivering and drifting; show completed interactions through 180 ms fades.
+Art: REUSE approved snow, winter objects and characters.
+
+[miniatureAirport]
+Meaningful moment: Successful aircraft interactions complete their current airport task, such as reaching the assigned position or finishing the existing flight sequence.
+Funny: The aircraft gives a tiny 8 pt nose-up bounce and ±6° wing wiggle over 400 ms.
+3D: Aircraft shadow offset increases from 3 pt on the ground to 12 pt during flight; use 8% landing compression and 4 pt foreground separation.
+Calm: Aircraft move at a steady speed capped at 100 pt/sec; remove take-off zoom, banking and landing bounce.
+Art: REUSE approved aircraft, runway and airport objects.
+
+[interactiveDollhouse]
+Meaningful moment: Each successful household interaction visibly changes the room or places its object in the intended location, retaining that state during the activity.
+Funny: The activated household object gives two tiny 6 pt hops, tilts ±8° and settles over 350 ms.
+3D: Separate room walls, furniture and foreground objects; use 5 pt contact shadows, 3 pt occlusion separation and 8% interaction squash.
+Calm: Household objects change state through 180 ms crossfades without bouncing or camera movement.
+Art: REUSE approved furniture and dollhouse objects.
+
+[magicalBeach]
+Meaningful moment: Successful interactions visibly affect the sand, water or selected beach object, leaving the existing activity's result on screen.
+Funny: The activated beach object briefly sinks 5 pt into the sand, pops back up 12 pt and wiggles over 400 ms.
+3D: Add 6 pt sand-contact shadows, 3 pt foreground occlusion and 10% landing squash; keep water behind shoreline objects.
+Calm: Remove moving waves and bouncing; reveal the interaction result using a 200 ms fade.
+Art: REUSE approved beach objects, sand and water artwork.
+
+[puppetTheatre]
+Meaningful moment: The selected puppet performs its existing action on stage, with the other stage elements responding only where appropriate to the activity.
+Funny: The puppet bows forward by 15°, rises 10 pt and performs two small sideways wiggles over 500 ms.
+3D: Layer curtains in front of puppets; apply 8 pt stage shadows, 4 pt depth separation and 10% body squash.
+Calm: Puppets remain stationary while their expressions or existing action states change through 180 ms fades.
+Art: REUSE approved puppets and theatre scenery.
+
+[animalFashionStudio]
+Meaningful moment: Correctly selected clothing or accessories visibly attach to the animal and remain fitted until replaced.
+Funny: The dressed animal performs a tiny fashion-show pose, tilting 12° left and right with a 10 pt hop over 500 ms.
+3D: Use separate clothing, body and foreground accessory layers; apply 3 pt accessory shadows and 8% dressing squash.
+Calm: Accessories appear through 150 ms crossfades; animal remains stationary.
+Art: REUSE approved animals and clothing accessories.
+
+[robotWorkshop]
+Meaningful moment: Each successful workshop interaction visibly repairs, activates or completes the selected robot component according to the existing task.
+Funny: The activated component gives a little mechanical hiccup, rotating ±10° and bouncing 8 pt over 350 ms.
+3D: Components have 4 pt recessed socket shadows, 6 pt lifted shadows and 8% connection compression; preserve layered joints.
+Calm: Components change directly to their completed state with a 180 ms fade; disable mechanical shaking.
+Art: REUSE approved robots and workshop tools.
+
+[pirateIsland]
+Meaningful moment: Correct discoveries visibly reveal the selected treasure or advance the existing island exploration task.
+Funny: A discovered treasure hops 18 pt, tilts ±12° and lands with a tiny 10% squash over 450 ms.
+3D: Render treasure behind foreground container edges where applicable; add 6 pt ground shadows and 4 pt depth separation.
+Calm: Reveal treasure through a 200 ms crossfade without jumping, spinning or flashing.
+Art: REUSE approved treasure, island scenery and pirate objects.
+
+[spaceStation]
+Meaningful moment: Successful station interactions visibly activate the selected equipment, docking position or existing mission component.
+Funny: The activated equipment gives a tiny zero-gravity wobble of ±8° and floats 10 pt before returning over 500 ms.
+3D: Separate foreground equipment from the station backdrop by 4 pt; apply 5 pt directional shadows and 8% docking compression.
+Calm: Equipment remains stationary; indicate activation through a steady colour change over 180 ms.
+Art: REUSE approved space equipment, rockets and station objects.
+
+[fantasyCastle]
+Meaningful moment: Correct interactions visibly unlock, reveal or complete the corresponding part of the castle's existing magical activity.
+Funny: The activated castle object stretches to 110% height, tilts ±8° and settles with a 6 pt bounce over 450 ms.
+3D: Layer castle foreground, characters and background with 3–6 pt separation; use 7 pt soft shadows and 8% squash.
+Calm: Reveal completed magical states through 200 ms crossfades without camera zoom, sparkles or bouncing.
+Art: REUSE approved castle, fantasy characters and magical objects.
+
+[happyFarm]
+Meaningful moment: Successful farm interactions visibly complete the relevant feeding, harvesting, animal-care or existing farm task.
+Funny: The satisfied animal performs two tiny 10 pt hops with ±8° body tilts over 450 ms.
+3D: Layer grass and farm objects in front of animal feet; apply 6 pt ground shadows, 12% landing squash and 3 pt foreground separation.
+Calm: Show the animal's completed state using a 180 ms crossfade; remove idle bouncing and environmental movement.
+Art: REUSE approved farm animals, crops and equipment.
+
+Creative and sensory worlds
+
+[musicalWaterPark]
+Meaningful moment: Each successful musical interaction activates the corresponding water feature, with its visible water response synchronised to the existing note.
+Funny: The activated water feature produces three rounded droplets that rise 18 pt and fall back over 400 ms.
+3D: Layer droplets behind foreground rims; use 10% droplet stretch, 5 pt water-contact shadows and 3 pt translucent edge highlights.
+Calm: Replace moving water jets with stationary coloured water shapes that fade over 200 ms.
+Art: REUSE approved water features and musical objects.
+
+[toyWorkshop]
+Meaningful moment: Correct workshop interactions visibly attach or finish the selected toy component, preserving the child's completed work.
+Funny: The completed toy gives a little wake-up wiggle, alternating ±10° tilt with a 12 pt hop over 500 ms.
+3D: Apply 8% connection squash, 5 pt joint shadows and 8 pt lifted-object shadows during manipulation.
+Calm: Components appear in their completed positions through 150 ms crossfades; toys remain stationary.
+Art: REUSE approved toys and workshop equipment.
+
+[paintStudio]
+Meaningful moment: Each painting action visibly adds colour to the child's artwork; completed strokes remain intact and contribute to the existing picture or gallery display.
+Funny: On completion, the paintbrush or existing painting tool performs a tiny bow of 15° and an 8 pt wiggle over 400 ms, without disturbing the artwork.
+3D: Apply 2 pt soft edge shading to paint marks, 5 pt tool shadows and 8% tool-tip compression on contact; layer artwork behind its frame.
+Calm: Use stationary paint strokes with no animated sparkle, brush wobble or gallery movement.
+Art: REUSE approved painting tools, artwork and gallery frame.
+
+[bath]
+Meaningful moment: Each successful washing action visibly removes dirt from the character's body, revealing clean areas progressively rather than changing everything at once.
+Funny: The character gives a little ticklish wiggle of ±8° over 400 ms; a nearby soap bubble stretches to 120% width before popping.
+3D: Layer bubbles and water in front of the character's lower body; apply 6 pt soft shadows, 10% body squash and 3 pt water-edge highlights.
+Calm: Dirt fades locally over 180 ms; remove character shaking, drifting bubbles and splashing particles.
+Art: REUSE approved bath objects and characters; preserve Plop exactly wherever already used.
+
+[monster]
+Meaningful moment: Correct food enters the monster's mouth, disappears behind its lips and produces a visible chewing and swallowing response.
+Funny: The monster's cheeks expand to 118% width, perform two 8% chewing pulses and return to normal over 500 ms; its belly briefly expands by 6%.
+3D: Clip food behind the mouth's foreground layer; apply 5 pt mouth-interior shading, 8 pt ground shadows and 12% cheek squash during chewing.
+Calm: Food crossfades into the mouth over 150 ms; show a stationary satisfied expression without chewing pulses or bouncing.
+Art: REUSE approved monster and food artwork; no character redesign.
+
+OOPSY POSES
+
+Generate these eight poses using the approved Oopsy character as the exact visual reference. Preserve its proportions, facial features, colours, plush-felt texture and identity. Each pose should be a separate reusable image with the established mint background for cutout processing.
+
+01 — Oopsy's Happy Dance. Use: Game completion and major achievements. One foot lifted, arms spread wide, delighted open-mouth smile and a slightly tilted body.
+02 — Oopsy Claps. Use: Correct answers and small achievements. Hands together near the chest, rounded cheeks, joyful eyes and a proud little smile.
+03 — Oopsy's Big Hug. Use: Gentle encouragement after unsuccessful attempts. Both arms reaching forward for a cuddle, soft reassuring eyes and a warm smile.
+04 — Peekaboo Oopsy. Use: Discovery games and existing reveal moments. Both hands covering the cheeks, one eye playfully peeking through, with a mischievous smile.
+05 — Curious Oopsy. Use: Existing hints and learning instructions. One finger resting against the cheek, head tilted gently, eyebrows raised and eyes looking toward the activity.
+06 — Giggling Oopsy. Use: Funny sensory reactions and playful surprises. Both hands holding the belly, eyes gently closed with laughter, body leaning slightly backwards.
+07 — Super Proud Oopsy. Use: Completed learning sequences and finished creations. Hands on hips, chest slightly forward, chin lifted and an irresistibly proud little grin.
+08 — Sleepy Oopsy. Use: Existing quiet, relaxation and bedtime moments. Sitting comfortably with hands tucked beneath one cheek, gently closed eyes and a peaceful smile.
+
+Shared implementation requirements for Claude: Treat the timings and measurements above as initial tuning targets. The exact mechanics of some discovery games were not supplied, so attach these reactions to their existing successful-action events rather than introducing new objectives.
+- Touch feedback within 33 ms where possible; animations never block subsequent touches.
+- Maximum 4 sound effects/sec globally, 3 simultaneous effects and one voice at a time. Duck effects during speech; discard excess effects rather than queueing them.
+- Oopsy reactions: maximum once every 8 seconds, lasting no more than 800 ms, never obscuring interactive objects.
+- Scale measurements relative to the playable area, not the entire screen. In iPhone Duo layouts, keep visual reactions inside their respective player areas.
+- Preserve 60 fps, offline operation, existing gameplay, Home, pricing and branding.
+- Reuse approved artwork throughout all 32 games. Only the eight Oopsy poses require new artwork.
+- No forced camera shake, rapid flashing, negative failure reactions or compulsory celebration delays.
+- Never redraw Plop. Never modify Oopsy's approved character identity.
