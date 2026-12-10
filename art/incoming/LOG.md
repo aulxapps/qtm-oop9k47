@@ -3355,3 +3355,48 @@
 
 **obj_plush_shape_catching_basket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 176,687 bytes, sha256 `27667082ff99b2967e2dad7fde1bd0b38694cbc9ab1ad3139bf3c212185f475c`
 - ✅ `obj_plush_shape_catching_basket` → Art/Objects/obj_plush_shape_catching_basket.png 779×900 RGBA (subject fills 63% of its box)
+
+**obj_x_shapeCatcher_pastel_cloud.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 113,772 bytes, sha256 `088a1c210720197e6e5bef725b30f5098b2f4cb0e96761dc9c4c3e14ee65fde3`
+- ✅ `obj_x_shapeCatcher_pastel_cloud` → Art/Objects/obj_x_shapeCatcher_pastel_cloud.png 900×644 RGBA (subject fills 67% of its box)
+
+**obj_x_wonderMachine_plush_control_panel.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 173,097 bytes, sha256 `16cb494b3da1381c3e62eccc519162b38f2312be6e91568364aff6d670bfaca2`
+- ✅ `obj_x_wonderMachine_plush_control_panel` → Art/Objects/obj_x_wonderMachine_plush_control_panel.png 900×849 RGBA (subject fills 74% of its box)
+
+**obj_x_wonderMachine_pastel_output_capsule.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 139,358 bytes, sha256 `120f33d1defee2a7ea93034e5bf5bbc2a3b0917bb2f2778add3c013d544bf8d3`
+- ✅ `obj_x_wonderMachine_pastel_output_capsule` → Art/Objects/obj_x_wonderMachine_pastel_output_capsule.png 730×900 RGBA (subject fills 74% of its box)
+
+**obj_x_animalKingdom_plush_flowering_bush.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 141,373 bytes, sha256 `e697f13098c0942bd6914dcdbc0f15e74deba81b57a2b7c489882723bd535811`
+- ✅ `obj_x_animalKingdom_plush_flowering_bush` → Art/Objects/obj_x_animalKingdom_plush_flowering_bush.png 900×780 RGBA (subject fills 70% of its box)
+
+**obj_x_animalKingdom_pastel_magic_tree.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 166,056 bytes, sha256 `75879b09d805ceeaee7e6cfd2b5e72de457ca4b5ffa7998969034b1e0d6245dd`
+- ✅ `obj_x_animalKingdom_pastel_magic_tree` → Art/Objects/obj_x_animalKingdom_pastel_magic_tree.png 875×900 RGBA (subject fills 64% of its box)
+
+**obj_x_oceanParadise_plush_seaweed_cluster.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 157,014 bytes, sha256 `6ec24ed989fa57d85c41b922aabcf3a7d57975d22c2356901b7bec3525ed9236`
+- ✅ `obj_x_oceanParadise_plush_seaweed_cluster` → Art/Objects/obj_x_oceanParadise_plush_seaweed_cluster.png 702×900 RGBA (subject fills 61% of its box)
+
+**obj_pastel_underwater_treasure_chest.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 162,042 bytes, sha256 `1627105c2e961f1988173ebab5d3ba9dadf42d3c54c3000c48b26ce006cd50a4`
+- ✅ `obj_pastel_underwater_treasure_chest` → Art/Objects/obj_pastel_underwater_treasure_chest.png 900×763 RGBA (subject fills 77% of its box)
+
+**obj_x_trainJourney_plush_railway_bridge.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 149,669 bytes, sha256 `18728d55be98b56033c64ff5e3af6aa2ad7d94eeb4521066795ff9fb828efb75`
+- ✅ `obj_x_trainJourney_plush_railway_bridge` → Art/Objects/obj_x_trainJourney_plush_railway_bridge.png 900×667 RGBA (subject fills 69% of its box)
+
+**obj_x_trainJourney_pastel_tunnel.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 163,164 bytes, sha256 `c47f55b4d272f8b92fae3d04a26892db7e883fbbe89651709a0d29570529f209`
+- ✅ `obj_x_trainJourney_pastel_tunnel` → Art/Objects/obj_x_trainJourney_pastel_tunnel.png 900×804 RGBA (subject fills 74% of its box)
+
+**obj_plush_bakery_mixing_bowl.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 162,039 bytes, sha256 `0a524b62e1ab1b2a47a1aa2925b92e4e2cf5cf6d2a579df45deff400fc838b79`
+- ✅ `obj_plush_bakery_mixing_bowl` → Art/Objects/obj_plush_bakery_mixing_bowl.png 772×900 RGBA (subject fills 59% of its box)
+
+**obj_pastel_oven_mitt.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 150,568 bytes, sha256 `e10b74beee2633da3d95cd8f3e4142e143c69687d8c06e0abf26522c24358923`
+- ✅ `obj_pastel_oven_mitt` → Art/Objects/obj_pastel_oven_mitt.png 789×900 RGBA (subject fills 68% of its box)
+
+**obj_plush_dragon_food_bowl.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 171,768 bytes, sha256 `ccea3aecccf6b7c42535d67b8f6ea5aebb2e0d21534c7f7dbf4c2a069c0bcee6`
+- ✅ `obj_plush_dragon_food_bowl` → Art/Objects/obj_plush_dragon_food_bowl.png 900×700 RGBA (subject fills 74% of its box)
+
+**obj_x_myLittleDragon_stitched_sleeping_blanket.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 162,271 bytes, sha256 `c63da35874baea58f18e4aed93e24772603519204a50faf169557df1a2836a37`
+- ✅ `obj_x_myLittleDragon_stitched_sleeping_blanket` → Art/Objects/obj_x_myLittleDragon_stitched_sleeping_blanket.png 900×794 RGBA (subject fills 85% of its box)
+
+**obj_plush_construction_hard_hat.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 174,168 bytes, sha256 `118219479fea8ae2e5a7a99c410a4075b05bdfa4f2c83514f4d942267f11efa0`
+- ✅ `obj_plush_construction_hard_hat` → Art/Objects/obj_plush_construction_hard_hat.png 900×753 RGBA (subject fills 70% of its box)
+
+**obj_stitched_toy_hammer.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 143,994 bytes, sha256 `842ca13d0d060ae9b527202d9194a139b378cd4e903f61940057eeaf05e4c178`
+- ✅ `obj_stitched_toy_hammer` → Art/Objects/obj_stitched_toy_hammer.png 712×900 RGBA (subject fills 52% of its box)
