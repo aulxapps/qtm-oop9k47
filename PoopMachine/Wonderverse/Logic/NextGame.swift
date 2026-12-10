@@ -56,3 +56,8 @@ enum NextGame {
         .init("sunset", ["blownout", "night", "melted"], 1),
     ]
 }
+
+extension NextGame {
+    /// The phase 1 story strip keeps at most this many before → after pairs in view (the whole trip).
+    static func stripRows(_ total: Int) -> Int { max(1, total) }
+}
