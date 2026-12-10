@@ -2,7 +2,7 @@
  "_doc": "Phase 5 (art/review/chatgpt_game_review/phase5_plan.txt): each game reacts on its own success event with ChatGPT's funny/3D numbers; calm = a soft highlight fade. Reuses approved art only.",
  "games": {
   "numberIsland": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -10,7 +10,7 @@
    ]
   },
   "colourLab": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -18,7 +18,7 @@
    ]
   },
   "shapeFactory": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -26,7 +26,7 @@
    ]
   },
   "littleSupermarket": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -34,7 +34,7 @@
    ]
   },
   "patternRailway": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -42,7 +42,7 @@
    ]
   },
   "numberConstruction": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -50,7 +50,7 @@
    ]
   },
   "puzzleKingdom": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -58,7 +58,7 @@
    ]
   },
   "shadowTheatre": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -66,7 +66,7 @@
    ]
   },
   "memoryMansion": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -74,7 +74,7 @@
    ]
   },
   "musicalRainbow": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -82,7 +82,7 @@
    ]
   },
   "animalOrchestra": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -90,7 +90,7 @@
    ]
   },
   "buildARobot": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -98,7 +98,7 @@
    ]
   },
   "animalKingdom": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -106,7 +106,7 @@
    ]
   },
   "oceanParadise": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -114,7 +114,7 @@
    ]
   },
   "constructionParadise": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -122,7 +122,7 @@
    ]
   },
   "bubbleUniverse": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -130,7 +130,7 @@
    ]
   },
   "snowWonderland": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -138,7 +138,7 @@
    ]
   },
   "miniatureAirport": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -146,7 +146,7 @@
    ]
   },
   "interactiveDollhouse": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -154,7 +154,7 @@
    ]
   },
   "magicalBeach": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -162,7 +162,7 @@
    ]
   },
   "puppetTheatre": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -170,7 +170,7 @@
    ]
   },
   "animalFashionStudio": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -178,7 +178,7 @@
    ]
   },
   "robotWorkshop": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -186,7 +186,7 @@
    ]
   },
   "pirateIsland": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -194,7 +194,7 @@
    ]
   },
   "spaceStation": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -202,7 +202,7 @@
    ]
   },
   "fantasyCastle": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -210,7 +210,7 @@
    ]
   },
   "happyFarm": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -218,7 +218,7 @@
    ]
   },
   "musicalWaterPark": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -226,7 +226,7 @@
    ]
   },
   "toyWorkshop": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -234,7 +234,7 @@
    ]
   },
   "paintStudio": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "kit success event (Steps stage / Choice card): ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -242,7 +242,7 @@
    ]
   },
   "bath": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
@@ -250,7 +250,7 @@
    ]
   },
   "monster": {
-   "commit": "pending",
+   "commit": "0f6d8e8",
    "what": "own success event in the scene: ChatGPT's reaction + calm highlight",
    "tests": [
     "Phase5PolishTests",
