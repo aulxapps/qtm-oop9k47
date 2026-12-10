@@ -22,6 +22,14 @@ final class JellyGame: MiniGame {
         var touchStart: (p: CGPoint, t: Double) = (.zero, 0)
         var lastHeld: (p: CGPoint, t: Double) = (.zero, 0)
         var fingerV: CGVector = .zero
+        var lastBoing: Double = -10
+    }
+    private var boings = SensoryPolish.Gate(perSecond: 4)          // Phase 4: at most 4 boings a second
+    /// One boing for jelly i: never twice within 180 ms for the same jelly; pitch follows size (big = low).
+    private func boing(_ i: Int, step: Int = 0, volume: Float = 1) {
+        guard time - blobs[i].lastBoing >= 0.18, boings.allow(time) else { return }
+        blobs[i].lastBoing = time
+        play(.wobble(pitch(blobs[i]) + step), volume: volume, minInterval: 0)
     }
 
     private var blobs: [Blob] = []
@@ -45,6 +53,7 @@ final class JellyGame: MiniGame {
     private func pitch(_ b: Blob) -> Int { max(0, 6 - Int((b.r - 50) / 9)) }
 
     private func dent(_ i: Int, angle phi: Double, amount: CGFloat) {
+        let amount = calm ? min(amount, SensoryPolish.jellyCalmDent) : min(amount, blobs[i].r * 0.25)   // up to 25 % (calm 8 pt)
         for k in 0..<Self.n {
             let theta = Double(k) / Double(Self.n) * 2 * .pi
             let d = cos(theta - phi)
@@ -64,16 +73,16 @@ final class JellyGame: MiniGame {
             blobs[i].lastHeld = (p, time)
             blobs[i].fingerV = .zero
             dent(i, angle: atan2(Double(p.y - blobs[i].c.y), Double(p.x - blobs[i].c.x)), amount: blobs[i].r * 0.3)
-            play(.wobble(pitch(blobs[i])))
+            boing(i)
             maybeShout(funnyWords, at: p, chance: 0.25)
             Haptics.tap()
-        } else if let i = blobs.indices.min(by: { distance(blobs[$0].c, p) < distance(blobs[$1].c, p) }) {
+        } else if !calm, let i = blobs.indices.min(by: { distance(blobs[$0].c, p) < distance(blobs[$1].c, p) }) {   // calm: no hopping
             // Tap empty space: the nearest jelly hops toward your finger.
             let dx = p.x - blobs[i].c.x
             blobs[i].v = CGVector(dx: max(-500, min(500, dx * 1.5)), dy: -650)
             blobs[i].pokedAt = time
             dent(i, angle: .pi / 2, amount: blobs[i].r * 0.25)
-            play(.wobble(pitch(blobs[i])), volume: 0.7)
+            boing(i, volume: 0.7)
         }
     }
 
@@ -92,11 +101,12 @@ final class JellyGame: MiniGame {
         if pokesSinceLine >= 12 { pokesSinceLine = 0; RouteAudio.shared.react() }
         let moved = distance(p, blobs[i].touchStart.p)
         if moved < 20 {
-            blobs[i].v = CGVector(dx: rng.cg(-160, 160), dy: -780)
+            if !calm { blobs[i].v = CGVector(dx: rng.cg(-160, 160), dy: -780) }          // calm: no jump
             dent(i, angle: .pi / 2, amount: blobs[i].r * 0.35)
-            play(.wobble(pitch(blobs[i]) + 1))
+            boing(i, step: 1)
         } else {
-            blobs[i].v = CGVector(dx: max(-1600, min(1600, blobs[i].fingerV.dx)), dy: max(-1600, min(1600, blobs[i].fingerV.dy)))
+            let cap: CGFloat = calm ? 300 : 900                                          // fling capped at 900 pt/s
+            blobs[i].v = CGVector(dx: max(-cap, min(cap, blobs[i].fingerV.dx)), dy: max(-cap, min(cap, blobs[i].fingerV.dy)))
         }
     }
 
@@ -135,7 +145,7 @@ final class JellyGame: MiniGame {
                 blobs[i] = b
                 for (angle, speed) in impacts where speed > 120 {
                     dent(i, angle: angle, amount: min(b.r * 0.35, speed * 0.02))
-                    play(.wobble(pitch(b)), volume: Float(min(1, speed / 1200)), minInterval: 0.08)
+                    boing(i, volume: Float(min(1, speed / 1200)))
                 }
 
                 // Soft-body ring: springs back to round, neighbours smooth each other.
@@ -144,7 +154,8 @@ final class JellyGame: MiniGame {
                     let l = blobs[i].offs[(k + n - 1) % n]
                     let r = blobs[i].offs[(k + 1) % n]
                     let o = blobs[i].offs[k]
-                    let acc = -170 * o + 90 * (l + r - 2 * o) - 7 * blobs[i].vel[k]
+                    let acc = calm ? -900 * o + 90 * (l + r - 2 * o) - 60 * blobs[i].vel[k]   // calm: settles in ~150 ms, no wobble
+                                   : -170 * o + 90 * (l + r - 2 * o) - 7 * blobs[i].vel[k]
                     blobs[i].vel[k] += acc * fh
                 }
                 for k in 0..<n {
@@ -171,7 +182,7 @@ final class JellyGame: MiniGame {
                         let a = atan2(Double(ny), Double(nx))
                         dent(i, angle: a, amount: min(20, imp * 0.03))
                         dent(j, angle: a + .pi, amount: min(20, imp * 0.03))
-                        if imp > 200 { play(.wobble(pitch(blobs[j])), volume: 0.5, minInterval: 0.1) }
+                        if imp > 200 { boing(j, volume: 0.5) }
                     }
                 }
             }

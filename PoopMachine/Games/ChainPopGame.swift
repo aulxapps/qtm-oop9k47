@@ -14,6 +14,7 @@ final class ChainPopGame: MiniGame {
     private var combo = 0
     private var comboEndsAt = 0.0
     private let mode: Int   // 0 letters, 1 numbers, 2 mixed
+    private var popSounds = SensoryPolish.Gate(perSecond: 5)        // Phase 4: at most 5 pop sounds a second
 
     override init(config: GameConfig) {
         mode = config.variant % 3
@@ -43,7 +44,7 @@ final class ChainPopGame: MiniGame {
             spoken = letter
         }
         let r = rng.cg(40, 56)
-        balloons.append(Balloon(p: CGPoint(x: rng.cg(r, width - r), y: y ?? height + r + 10), vy: -rng.cg(70, 150) * CGFloat(config.speed),
+        balloons.append(Balloon(p: CGPoint(x: rng.cg(r, width - r), y: y ?? height + r + 10), vy: -rng.cg(70, 150) * CGFloat(config.speed) * (calm ? 0.4 : 1),
                                 r: r, hue: rng.double(), label: label, spoken: spoken, born: time, phase: rng.range(0, 6), popped: nil))
     }
 
@@ -67,12 +68,14 @@ final class ChainPopGame: MiniGame {
         balloons[i].popped = time
         let b = balloons[i]
         blasts.append(Blast(p: b.p, born: time, maxR: b.r * 2.6, chain: chain, hue: b.hue))
-        confetti(at: b.p, count: 14, colors: [Color(hue: b.hue, saturation: 0.8, brightness: 1), .white, .yellow], power: 0.9)
-        play(.pop(chain), volume: 0.8, minInterval: 0.015)
-        play(.note(config.scale.midi(min(chain, 9)) + 12, .xylophone), volume: 0.5, minInterval: 0.015)
+        if !calm { confetti(at: b.p, count: 14, colors: [Color(hue: b.hue, saturation: 0.8, brightness: 1), .white, .yellow], power: 0.9) }
+        if popSounds.allow(time) {                                   // rising pentatonic notes C4…C5 as the chain grows
+            play(.pop(chain), volume: 0.8, minInterval: 0)
+            play(.note(SensoryPolish.note(Double(min(chain, 5)) / 5, upTo: 523), .xylophone), volume: 0.5, minInterval: 0)
+        }
         if chain == 0 { FunnyVoice.shared.teach(b.spoken + "!") }
         combo += 1
-        comboEndsAt = time + 0.6
+        comboEndsAt = time + 0.9                                     // combo resets after 900 ms; touches never wait
         Haptics.tap()
     }
 
@@ -86,12 +89,12 @@ final class ChainPopGame: MiniGame {
         }
         for i in balloons.indices where balloons[i].popped == nil {
             balloons[i].p.y += balloons[i].vy * fdt
-            balloons[i].p.x += CGFloat(sin(time * 1.4 + balloons[i].phase)) * 22 * fdt
+            if !calm { balloons[i].p.x += CGFloat(sin(time * 1.4 + balloons[i].phase)) * 22 * fdt }
         }
         // Blasts pop whatever they touch → chain reactions
         for blast in blasts {
             let age = time - blast.born
-            guard age < 0.3 else { continue }
+            guard age < 0.3, age >= SensoryPolish.chainStagger, !calm else { continue }   // neighbours pop 65 ms later; calm: no chain blast
             let radius = blast.maxR * CGFloat(Anim.easeOut(age / 0.25))
             for i in balloons.indices where balloons[i].popped == nil && distance(balloons[i].p, blast.p) < radius + balloons[i].r * 0.6 {
                 pop(i, chain: blast.chain + 1)
@@ -99,7 +102,7 @@ final class ChainPopGame: MiniGame {
         }
         blasts.removeAll { time - $0.born > 0.45 }
         balloons.removeAll { b in
-            if let t = b.popped { return time - t > 0.15 }
+            if let t = b.popped { return time - t > SensoryPolish.chainSquash.total + 0.06 }
             return b.p.y < -b.r * 2
         }
         if combo > 0, time > comboEndsAt {
@@ -126,7 +129,13 @@ final class ChainPopGame: MiniGame {
         for b in balloons {
             var scale: CGFloat = 1
             var alpha = 1.0
-            if let t = b.popped { let u = (time - t) / 0.15; scale = 1 + CGFloat(u) * 0.5; alpha = max(0, 1 - u) }
+            if let t = b.popped {                                   // inflate to 115 %, squash to 75 %, then gone
+                let sq = SensoryPolish.chainSquash, a = time - t
+                if calm { alpha = max(0, 1 - a / (sq.total + 0.06)) }
+                else if a < sq.down { scale = 1 + 0.15 * CGFloat(a / sq.down) }
+                else if a < sq.total { scale = 1.15 - 0.4 * CGFloat((a - sq.down) / sq.up) }
+                else { scale = 0.75; alpha = max(0, 1 - (a - sq.total) / 0.06) }
+            }
             let r = b.r * scale
             let col = Color(hue: b.hue, saturation: 0.75, brightness: 1)
             var c = ctx
@@ -141,6 +150,7 @@ final class ChainPopGame: MiniGame {
             c.fill(body, with: .radialGradient(Gradient(colors: [Color(hue: b.hue, saturation: 0.35, brightness: 1), col, Color(hue: b.hue, saturation: 0.85, brightness: 0.75)]),
                                                center: CGPoint(x: b.p.x - r * 0.35, y: b.p.y - r * 0.5), startRadius: 0, endRadius: r * 1.8))
             c.fill(Path(ellipseIn: CGRect(x: b.p.x - r * 0.6, y: b.p.y - r * 0.85, width: r * 0.35, height: r * 0.5)), with: .color(.white.opacity(0.45)))
+            if b.popped != nil { c.stroke(body, with: .color(.white.opacity(0.9)), lineWidth: 5) }     // touched: a 5 pt glow outline at once
             c.bubbleText(b.label, at: CGPoint(x: b.p.x, y: b.p.y - r * 0.05), size: r * 1.05, color: .white)
         }
     }

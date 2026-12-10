@@ -15,7 +15,8 @@ final class KaleidoscopeGame: MiniGame {
     private var blooms: [Bloom] = []
     private var pens: [Int: Pen] = [:]
     private let folds: Int
-    private let lifetime = 7.0
+    private let lifetime = 7.0                                      // marks fade over 7,000 ms
+    private var chimes = SensoryPolish.Gate(perSecond: 3)          // Phase 4: ≤ 3 notes a second, however many mirrors
 
     override init(config: GameConfig) {
         folds = [6, 8, 12][config.variant % 3]
@@ -32,7 +33,7 @@ final class KaleidoscopeGame: MiniGame {
 
     private var center: CGPoint { CGPoint(x: width / 2, y: height / 2) }
     private func rel(_ p: CGPoint) -> CGPoint { CGPoint(x: p.x - center.x, y: p.y - center.y) }
-    private var spin: Double { time * 0.12 }
+    private var spin: Double { calm ? 0 : time * 0.12 }             // calm: the pattern stays still
     /// Convert a screen point into the slowly spinning pattern's frame.
     private func patternPoint(_ p: CGPoint) -> CGPoint {
         let r = rel(p)
@@ -58,7 +59,8 @@ final class KaleidoscopeGame: MiniGame {
 
     private func note(at p: CGPoint) {
         let r = distance(p, center) / max(1, min(width, height) / 2)
-        play(.chime(config.scale.midi(Int((1 - min(1, r)) * 9)) + 12), volume: 0.7, minInterval: 0.04)
+        guard chimes.allow(time) else { return }                     // five-note pentatonic 262–659 Hz, higher toward the middle
+        play(.chime(SensoryPolish.note(Double(1 - min(1, r)), upTo: 659)), volume: 0.7, minInterval: 0)
     }
 
     override func touchBegan(id: Int, at p: CGPoint) {
@@ -142,12 +144,13 @@ final class KaleidoscopeGame: MiniGame {
                 }
                 for b in blooms {
                     let age = time - b.born
-                    let s = CGFloat(max(0, Anim.spring(age, freq: 10, damping: 5)))
+                    // petals open from 85 % to 110 % in 100 ms and settle at 100 % by 280 ms (calm: just there)
+                    let s: CGFloat = calm ? 1 : age < 0.1 ? 0.85 + 0.25 * CGFloat(age / 0.1) : age < 0.28 ? 1.1 - 0.1 * CGFloat((age - 0.1) / 0.18) : 1
                     let alpha = age < lifetime - 1.5 ? 1 : max(0, (lifetime - age) / 1.5)
                     var bc = c
                     bc.opacity = alpha
                     for petal in 0..<6 {
-                        let a = Double(petal) / 6 * 2 * .pi + age
+                        let a = Double(petal) / 6 * 2 * .pi + (calm ? 0 : age)
                         let pc = CGPoint(x: b.p.x + CGFloat(cos(a)) * 22 * s, y: b.p.y + CGFloat(sin(a)) * 22 * s)
                         bc.fill(Paths.circle(pc, 13 * s), with: .color(Color(hue: b.hue, saturation: 0.7, brightness: 1).opacity(0.75)))
                     }
@@ -155,6 +158,6 @@ final class KaleidoscopeGame: MiniGame {
                 }
             }
         }
-        ctx.fill(Paths.circle(center, 10 + CGFloat(sin(time * 3)) * 3), with: .color(.white.opacity(0.8)))
+        ctx.fill(Paths.circle(center, 10 + (calm ? 0 : CGFloat(sin(time * 3)) * 3)), with: .color(.white.opacity(0.8)))
     }
 }

@@ -15,7 +15,8 @@ final class FingerPaintGame: MiniGame {
     private var stamps: [Stamp] = []
     private var strokes: [Int: Stroke] = [:]
     private let brush: Int
-    private let lifetime = 5.5
+    private let lifetime = 5.0                                      // strokes fade over 5,000 ms (Phase 4)
+    private var chimes = SensoryPolish.Gate(perSecond: 4, minGap: 0.18)   // ≤ 4 a second, ≥ 180 ms apart
     private let maxSegments = 1000
 
     override init(config: GameConfig) {
@@ -54,9 +55,9 @@ final class FingerPaintGame: MiniGame {
         if segments.count > maxSegments { segments.removeFirst(segments.count - maxSegments) }
 
         s.travelled += d
-        if s.travelled > 85 { s.travelled = 0; chime(at: p) }
+        if s.travelled > 35, chime(at: p) { s.travelled = 0 }          // after 35 pt of movement (and the gate's 180 ms)
 
-        if brush == 2, rng.chance(0.5) {
+        if brush == 2, !calm, rng.chance(0.5) {
             sparkles(at: p, count: 1, color: rng.chance(0.5) ? .white : palette.swatch(s.swatch).lighter(0.3), spread: 60)
         }
         if brush == 3 {
@@ -88,9 +89,12 @@ final class FingerPaintGame: MiniGame {
         }
     }
 
-    private func chime(at p: CGPoint) {
-        let degree = Int((1 - p.y / max(height, 1)) * 10)
-        play(.chime(config.scale.midi(degree) + 12), minInterval: 0.05)
+    /// Pentatonic 262–784 Hz by height (higher on screen = higher note). Returns whether it rang.
+    @discardableResult
+    private func chime(at p: CGPoint) -> Bool {
+        guard chimes.allow(time) else { return false }
+        play(.chime(SensoryPolish.note(Double(1 - p.y / max(height, 1)), upTo: 784)), minInterval: 0)
+        return true
     }
 
     override func layout(first: Bool) {
@@ -139,8 +143,9 @@ final class FingerPaintGame: MiniGame {
             var path = Path()
             path.move(to: seg.a)
             path.addLine(to: seg.b)
-            ctx.stroke(path, with: .color(seg.color.opacity(0.22 * alpha)), style: StrokeStyle(lineWidth: seg.width * 2.4, lineCap: .round))
-            ctx.stroke(path, with: .color(seg.color.opacity(alpha)), style: StrokeStyle(lineWidth: seg.width, lineCap: .round))
+            let w = seg.width * (calm ? 1 : SensoryPolish.paintSquash.scale(at: age).width)   // a fresh mark swells to 115 % and settles
+            if !calm { ctx.stroke(path, with: .color(seg.color.opacity(0.22 * alpha)), style: StrokeStyle(lineWidth: w * 2.4, lineCap: .round)) }
+            ctx.stroke(path, with: .color(seg.color.opacity(alpha)), style: StrokeStyle(lineWidth: w, lineCap: .round))
             if brush == 1 {
                 ctx.stroke(path, with: .color(.white.opacity(0.7 * alpha)), style: StrokeStyle(lineWidth: seg.width * 0.35, lineCap: .round))
             }
@@ -149,7 +154,7 @@ final class FingerPaintGame: MiniGame {
         for s in stamps {
             let age = time - s.born
             let alpha = age < lifetime - 1.5 ? 1 : max(0, (lifetime - age) / 1.5)
-            let scale = CGFloat(max(0, Anim.spring(age, freq: 14, damping: 6)))
+            let scale = calm ? 1 : CGFloat(max(0, Anim.spring(age, freq: 14, damping: 6)))
             ctx.emoji(s.emoji, at: s.p, size: 46, rotation: s.rot, scaleX: scale, scaleY: scale, opacity: alpha)
         }
     }

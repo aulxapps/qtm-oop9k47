@@ -20,6 +20,7 @@ final class BalloonGame: MiniGame {
     private var face = EmojiArt.poo
     private var lastPuff = 0.0
     private var bornAt = 0.0
+    private var pumpAt = -10.0                                    // Phase 4: stretch-and-settle on every pump
 
     override init(config: GameConfig) {
         pumpsNeeded = 5 + config.variant % 5
@@ -63,7 +64,10 @@ final class BalloonGame: MiniGame {
 
         switch phase {
         case .inflating:
-            pos = CGPoint(x: anchor.x + CGFloat(sin(time * 1.3)) * 6, y: anchor.y + CGFloat(sin(time * 2.1)) * 5)
+            pos = calm ? anchor : CGPoint(x: anchor.x + CGFloat(sin(time * 1.3)) * 6, y: anchor.y + CGFloat(sin(time * 2.1)) * 5)
+        case .flying(let since) where calm:                       // calm: shrinks where it is over 600 ms, no zooming
+            targetRadius = max(0, maxR * CGFloat(1 - (time - since) / 0.6))
+            if time - since > 0.6 + 0.35 { newBalloon() }
         case .flying(let since):
             let t = time - since
             heading += sin(time * 7) * 4 * dt + (rng.double() - 0.5) * 6 * dt
@@ -86,7 +90,7 @@ final class BalloonGame: MiniGame {
             }
             if t > 2.3 { newBalloon() }
         case .popped(let since):
-            if time - since > 1.0 { newBalloon() }
+            if time - since > 0.35 { newBalloon() }                // a fresh balloon within 350 ms
         }
     }
 
@@ -99,7 +103,8 @@ final class BalloonGame: MiniGame {
         pumps += 1
         targetRadius = minR + (maxR - minR) * CGFloat(pumps) / CGFloat(pumpsNeeded)
         radiusVel += 260
-        play(.squeak(pumps))
+        pumpAt = time
+        play(.squeak(pumps), minInterval: 0.16)                   // squeak rises with the pumps; never closer than 160 ms
         Haptics.tap()
         if pumps >= pumpsNeeded { release() }
     }
@@ -107,7 +112,7 @@ final class BalloonGame: MiniGame {
     private func release() {
         if popEnding {
             phase = .popped(since: time)
-            confetti(at: pos, count: 70, colors: [palette.color(swatch), palette.swatch(swatch).lighter(0.3), .white], power: 1.4)
+            confetti(at: pos, count: calm ? 4 : 70, colors: [palette.color(swatch), palette.swatch(swatch).lighter(0.3), .white], power: 1.4)
             floatEmoji(face, at: pos, size: maxR, rise: 220)
             play(.pop(4))
             play(.giggle(config.variant))
@@ -119,7 +124,7 @@ final class BalloonGame: MiniGame {
         } else {
             phase = .flying(since: time)
             heading = -.pi / 2 + rng.range(-0.6, 0.6)
-            play(.deflate)
+            play(calm ? .toot(0) : .deflate)
             Haptics.thump()
         }
     }
@@ -146,8 +151,9 @@ final class BalloonGame: MiniGame {
         var c = ctx
         c.translateBy(x: pos.x, y: pos.y)
         c.rotate(by: .radians(flying ? heading + .pi / 2 : sin(time * 1.4) * 0.06))
-        let rx = r * CGFloat(1 + 0.03 * sin(time * 4))
-        let ry = r * 1.15
+        let sq = flying ? CGSize(width: 1, height: 1) : SensoryPolish.balloonSquash.scale(at: time - pumpAt)
+        let rx = r * CGFloat(1 + (calm ? 0 : 0.03 * sin(time * 4))) * sq.width
+        let ry = r * 1.15 * sq.height
         let body = Path(ellipseIn: CGRect(x: -rx, y: -ry, width: 2 * rx, height: 2 * ry))
         c.fill(body, with: .radialGradient(Gradient(colors: [sw.lighter(0.35), sw.color, sw.darker(0.2)]),
                                            center: CGPoint(x: -rx * 0.35, y: -ry * 0.4), startRadius: 0, endRadius: r * 1.7))

@@ -16,12 +16,16 @@ final class FlushGame: MiniGame {
         var grabbedAt: Double = 0
         var phase: Double
         var flushFrom: (angle: Double, radius: CGFloat)?
+        var landedAt: Double = -10                                  // Phase 4: squash on landing
     }
 
     private var items: [Item] = []
     private var flushStart: Double?
     private var fullWarned = false
     private var heldHistory: [Int: (p: CGPoint, t: Double)] = [:]
+    private var splashes = SensoryPolish.Gate(perSecond: 3)        // Phase 4: at most 3 splashes a second
+    private var handlePressedAt = -10.0
+    private static let whirl: Double = 1.2                          // the whirlpool finishes in 1,200 ms
 
     override var wantsBuddies: Bool { false }
     override var funnyWords: [String] { ["Plop!", "Poopy!", "Uh-oh!", "Stinky!", "Eww!", "Toot toot!", "Splat!"] }
@@ -50,7 +54,7 @@ final class FlushGame: MiniGame {
     private func addItem(at p: CGPoint, inBowl: Bool) {
         let emoji = rng.chance(0.7) ? EmojiArt.poo : randomCharacter()
         items.append(Item(p: p, v: CGVector(dx: rng.cg(-60, 60), dy: -rng.cg(40, 160)), emoji: emoji,
-                          rot: rng.range(-0.4, 0.4), spin: rng.range(-3, 3), size: rng.cg(58, 74),
+                          rot: rng.range(-0.4, 0.4), spin: calm ? 0 : rng.range(-3, 3), size: rng.cg(58, 74),
                           inBowl: inBowl, phase: rng.range(0, 6.28)))
         if items.count > 14, let i = items.firstIndex(where: { !$0.inBowl && $0.heldBy == nil }) { items.remove(at: i) }
     }
@@ -59,6 +63,7 @@ final class FlushGame: MiniGame {
 
     override func touchBegan(id: Int, at p: CGPoint) {
         if distance(p, handle) < 60 || tankRect.insetBy(dx: -10, dy: -10).contains(p) {
+            handlePressedAt = time                                  // the handle dips 6 pt at once
             flush()
             return
         }
@@ -94,7 +99,7 @@ final class FlushGame: MiniGame {
         items[i].heldBy = nil
         items[i].v.dx = max(-1400, min(1400, items[i].v.dx))
         items[i].v.dy = max(-1400, min(1400, items[i].v.dy))
-        items[i].spin = Double(items[i].v.dx) / 120
+        items[i].spin = calm ? 0 : Double(items[i].v.dx) / 120
     }
 
     private func flush() {
@@ -121,11 +126,11 @@ final class FlushGame: MiniGame {
         for i in items.indices {
             if items[i].heldBy != nil { items[i].rot += (0 - items[i].rot) * 0.2; continue }
             if let from = items[i].flushFrom, let start = flushStart {
-                let u = min(1, (time - start) / 1.6)
-                let a = from.angle + u * 14
+                let u = min(1, (time - start) / Self.whirl)
+                let a = from.angle + (calm ? 0 : u * 14)                 // calm: no swirl, it just fades away
                 let r = from.radius * CGFloat(1 - u)
                 items[i].p = CGPoint(x: bowlCenter.x + CGFloat(cos(a)) * r, y: bowlCenter.y + CGFloat(sin(a)) * r * bowlRY / bowlRX)
-                items[i].rot += 12 * dt
+                if !calm { items[i].rot += 12 * dt }
                 continue
             }
             if items[i].inBowl {
@@ -154,6 +159,7 @@ final class FlushGame: MiniGame {
                 it.inBowl = true
                 it.p.y = bowlCenter.y
                 it.v = .zero
+                it.landedAt = time
                 splash(at: CGPoint(x: it.p.x, y: bowlCenter.y))
                 items[i] = it
                 continue
@@ -170,7 +176,7 @@ final class FlushGame: MiniGame {
             }
             if it.p.y > floorY - half {
                 it.p.y = floorY - half
-                if it.v.dy > 250 { bonk(it.p) }
+                if it.v.dy > 250 { bonk(it.p); it.landedAt = time }
                 it.v.dy = -abs(it.v.dy) * 0.45
                 it.v.dx *= 0.85
                 it.spin *= 0.7
@@ -178,7 +184,7 @@ final class FlushGame: MiniGame {
             items[i] = it
         }
 
-        if let start = flushStart, time - start > 1.7 {
+        if let start = flushStart, time - start > Self.whirl + 0.1 {
             let flushedAny = items.contains { $0.flushFrom != nil }
             items.removeAll { $0.flushFrom != nil }
             flushStart = nil
@@ -203,9 +209,8 @@ final class FlushGame: MiniGame {
     }
 
     private func splash(at p: CGPoint) {
-        play(.plop(rng.int(0..<5)))
-        play(.splash(rng.int(0..<4)), volume: 0.6)
-        for _ in 0..<14 {
+        if splashes.allow(time) { play(.plop(rng.int(0..<5))); play(.splash(rng.int(0..<4)), volume: 0.6, minInterval: 0) }
+        for _ in 0..<(calm ? 0 : 14) {                              // calm: no flying droplets
             particles.add(Particle(kind: .dot, p: p, v: CGVector(dx: .random(in: -180...180), dy: .random(in: -420 ... -160)),
                                    life: 0.7, size: .random(in: 7...12), color: Color(hue: 0.55, saturation: 0.6, brightness: 1),
                                    rotation: 0, spin: 0, gravity: 1100))
@@ -236,7 +241,7 @@ final class FlushGame: MiniGame {
         let b = bowlCenter
         let porcelain = Color(white: 0.98)
         let shadeC = Color(white: 0.84)
-        let flushU = flushStart.map { min(1, (time - $0) / 1.6) }
+        let flushU = flushStart.map { min(1, (time - $0) / Self.whirl) }
         let wobble = flushU.map { CGFloat(sin($0 * 40)) * 3 * CGFloat(1 - $0) } ?? 0
 
         var c = ctx
@@ -251,9 +256,10 @@ final class FlushGame: MiniGame {
                    blink: (time.truncatingRemainder(dividingBy: 4.1)) < 0.12)
         // Handle lever
         let h = handle
-        let leverAngle = flushU.map { -0.6 * sin(Double.pi * min(1, $0 * 3)) } ?? 0
+        let leverAngle = calm ? 0 : (flushU.map { -0.6 * sin(Double.pi * min(1, $0 * 3)) } ?? 0)
+        let dip = time - handlePressedAt < 0.15 ? 6 * CGFloat(1 - (time - handlePressedAt) / 0.15) : 0   // 6 pt dip, back in 150 ms
         var lc = c
-        lc.translateBy(x: h.x, y: h.y)
+        lc.translateBy(x: h.x, y: h.y + dip)
         lc.rotate(by: .radians(leverAngle))
         lc.fill(Path(roundedRect: CGRect(x: -34, y: -6, width: 40, height: 12), cornerRadius: 6), with: .color(Color(white: 0.7)))
         lc.fill(Paths.circle(.zero, 9), with: .color(Color(white: 0.6)))
@@ -278,7 +284,7 @@ final class FlushGame: MiniGame {
         let water = Path(ellipseIn: CGRect(x: b.x - bowlRX * 0.86, y: b.y - bowlRY * 0.8, width: bowlRX * 1.72, height: bowlRY * 1.6))
         c.fill(water, with: .radialGradient(Gradient(colors: [Color(hue: 0.55, saturation: 0.7, brightness: flushing ? 0.6 : 0.85), Color(hue: 0.56, saturation: 0.5, brightness: 1)]),
                                             center: b, startRadius: 0, endRadius: bowlRX))
-        if let u = flushU {
+        if let u = flushU, !calm {                                   // calm: the water simply goes darker for a moment
             var wc = c
             wc.clip(to: water)
             for k in 0..<4 {
@@ -296,8 +302,9 @@ final class FlushGame: MiniGame {
 
         // Items (in-bowl ones first so falling ones are in front)
         for it in items where it.inBowl || it.flushFrom != nil {
-            let shrink = it.flushFrom != nil ? CGFloat(1 - min(1, (time - (flushStart ?? time)) / 1.6)) : 1
-            c.emoji(it.emoji, at: it.p, size: it.size * 0.8 * shrink, rotation: it.rot)
+            let shrink = it.flushFrom != nil ? CGFloat(1 - min(1, (time - (flushStart ?? time)) / Self.whirl)) : 1
+            let land = SensoryPolish.flushLand.scale(at: time - it.landedAt)
+            c.emoji(it.emoji, at: it.p, size: it.size * 0.8 * shrink, rotation: it.rot, scaleX: land.width, scaleY: land.height)
         }
         for it in items where !it.inBowl && it.flushFrom == nil {
             if it.heldBy == nil {
@@ -305,7 +312,8 @@ final class FlushGame: MiniGame {
                          with: .color(.black.opacity(0.1)))
             }
             let squash: CGFloat = it.heldBy != nil ? 1.12 : 1
-            ctx.emoji(it.emoji, at: it.p, size: it.size, rotation: it.rot, scaleX: squash, scaleY: squash)
+            let land = calm ? CGSize(width: 1, height: 1) : SensoryPolish.flushLand.scale(at: time - it.landedAt)   // 125 % × 70 % on landing
+            ctx.emoji(it.emoji, at: it.p, size: it.size, rotation: it.rot, scaleX: squash * land.width, scaleY: squash * land.height)
         }
     }
 }

@@ -19,7 +19,9 @@ final class SoundboardGame: MiniGame {
         var heldBy: Int?
         var held: (p: CGPoint, t: Double) = (.zero, 0)
         var spin: Double = 0
+        var lastSound: Double = -10
     }
+    private var voices = SensoryPolish.Gate(perSecond: 6)          // Phase 4: a few voices at once, never a din
 
     private var pads: [Pad] = []
     private let count: Int
@@ -62,10 +64,10 @@ final class SoundboardGame: MiniGame {
         pads[i].heldBy = id
         pads[i].held = (p, time)
         let pad = pads[i]
-        play(pad.sound, minInterval: 0.12)
+        if time - pads[i].lastSound >= 0.25, voices.allow(time) { pads[i].lastSound = time; play(pad.sound, minInterval: 0) }   // ≥ 250 ms per character
         padsSinceLine += 1; lastPadAt = time
         ring(at: pad.center, color: palette.swatch(pad.swatch).lighter(0.3), size: pad.radius)
-        sparkles(at: pad.center, count: 10, color: .white, spread: 260)
+        if !calm { sparkles(at: pad.center, count: 10, color: .white, spread: 260) }
         Haptics.tap()
     }
 
@@ -83,6 +85,7 @@ final class SoundboardGame: MiniGame {
     private func release(_ id: Int) {
         guard let i = pads.firstIndex(where: { $0.heldBy == id }) else { return }
         pads[i].heldBy = nil
+        if calm { pads[i].v = .zero; return }                        // calm: it stays where it was put
         if hypot(pads[i].v.dx, pads[i].v.dy) < 60 {
             // A plain tap = a big happy jump.
             pads[i].v = CGVector(dx: rng.cg(-260, 260), dy: -rng.cg(500, 750))
@@ -97,12 +100,13 @@ final class SoundboardGame: MiniGame {
         let top = playRect.minY, bottom = height - 40
         for i in pads.indices where pads[i].heldBy == nil {
             var p = pads[i]
-            p.v.dy += gravity * fdt
+            if calm { p.v = CGVector(dx: p.v.dx * 0.85, dy: p.v.dy * 0.85) }   // calm: no automatic bouncing or drifting
+            p.v.dy += (calm ? 0 : gravity) * fdt
             p.v.dx *= 0.995
             p.v.dy *= 0.995
             // Keep a gentle minimum drift so the band never stops dancing.
             let speed = hypot(p.v.dx, p.v.dy)
-            if gravity == 0, speed < 90 { p.v.dx *= 1.02; p.v.dy *= 1.02; if speed < 5 { p.v = CGVector(dx: 60, dy: 40) } }
+            if gravity == 0, speed < 90, !calm { p.v.dx *= 1.02; p.v.dy *= 1.02; if speed < 5 { p.v = CGVector(dx: 60, dy: 40) } }
             p.center.x += p.v.dx * fdt
             p.center.y += p.v.dy * fdt
             p.spin += Double(p.v.dx) / Double(p.radius) * dt
@@ -148,7 +152,8 @@ final class SoundboardGame: MiniGame {
     override func draw(_ ctx: GraphicsContext) {
         for pad in pads {
             let t = time - pad.pressedAt
-            let squash = CGFloat(Anim.bounce(t, freq: 18, damping: 6))
+            // ChatGPT: 78 % × 118 % in 65 ms, rebound to 108 %, settled by 280 ms (calm: a 5 % pulse for 150 ms)
+            let sq = calm ? CGSize(width: t < 0.15 ? 1.05 : 1, height: t < 0.15 ? 1.05 : 1) : SensoryPolish.soundboardSquash.scale(at: t)
             let r = pad.radius
             let sw = palette.swatch(pad.swatch)
             let center = pad.center
@@ -161,14 +166,15 @@ final class SoundboardGame: MiniGame {
             var c = ctx
             c.translateBy(x: center.x, y: center.y)
             c.rotate(by: .radians(angle))
-            c.scaleBy(x: 1 + stretch + 0.18 * squash, y: 1 - stretch - 0.18 * squash)
+            c.scaleBy(x: (1 + stretch) * sq.width, y: (1 - stretch) * sq.height)
             c.rotate(by: .radians(-angle))
             let disc = Paths.circle(.zero, r)
             c.fill(disc, with: .radialGradient(Gradient(colors: [sw.lighter(0.3), sw.color, sw.darker(0.1)]),
                                                center: CGPoint(x: -r * 0.3, y: -r * 0.3), startRadius: 0, endRadius: r * 1.4))
             c.stroke(disc, with: .color(.white.opacity(0.9)), lineWidth: 5)
+            if pad.heldBy != nil { c.stroke(Paths.circle(.zero, r + 6), with: .color(sw.lighter(0.4)), lineWidth: 4) }   // 4 pt halo while touched
             c.fill(Path(ellipseIn: CGRect(x: -r * 0.55, y: -r * 0.7, width: r * 0.45, height: r * 0.25)), with: .color(.white.opacity(0.45)))
-            let shake = t < 1.5 ? sin(time * 20) * 0.25 * exp(-t * 3) : 0
+            let shake = t < 1.5 && !calm ? sin(time * 20) * 0.25 * exp(-t * 3) : 0
             c.emoji(pad.emoji, at: .zero, size: r * 1.1, rotation: shake + sin(pad.spin) * 0.25)
         }
     }

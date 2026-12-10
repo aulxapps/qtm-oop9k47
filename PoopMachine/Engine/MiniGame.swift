@@ -190,9 +190,9 @@ class MiniGame {
 
         ring(at: p, color: palette.foreground, size: 26)
         let themed = palette.swatch(tapCount)
-        for _ in 0..<7 {
+        for _ in 0..<(calm ? 3 : 7) {
             let a = Double.random(in: 0..<(2 * .pi))
-            let s = CGFloat.random(in: 120...300)
+            let s = CGFloat.random(in: 120...300) * (calm ? 0.3 : 1)
             particles.add(Particle(kind: Bool.random() ? .spark : .glow, p: p,
                                    v: CGVector(dx: CGFloat(cos(a)) * s, dy: CGFloat(sin(a)) * s),
                                    life: .random(in: 0.4...0.8), size: .random(in: 6...11),
@@ -282,7 +282,14 @@ class MiniGame {
         if rng.chance(chance) { shout(options, at: p) }
     }
 
-    func shake(_ seconds: Double = 0.35) { shakeUntil = max(shakeUntil, time + seconds) }
+    /// System Reduce Motion (or the in-app calm setting): no screen shake, few slow particles, no spinning.
+    /// Sound, haptics and the game itself are unchanged (Phase 4: every classic game respects it).
+    var calm: Bool { CalmMotion.enabled }
+
+    func shake(_ seconds: Double = 0.35) {
+        guard !calm else { return }
+        shakeUntil = max(shakeUntil, time + seconds)
+    }
 
     // MARK: Juice update & overlay
 
@@ -359,6 +366,7 @@ class MiniGame {
 
     func confetti(at p: CGPoint, count: Int = 24, colors: [Color]? = nil, power: CGFloat = 1) {
         let cols = colors ?? (0..<6).map { palette.color($0) }
+        let count = calm ? min(count, 4) : count, power = calm ? power * 0.25 : power, spinK: Double = calm ? 0 : 1
         for _ in 0..<count {
             let a = Double.random(in: 0..<(2 * .pi))
             let s = CGFloat.random(in: 160...420) * power
@@ -366,17 +374,18 @@ class MiniGame {
                                    v: CGVector(dx: CGFloat(cos(a)) * s, dy: CGFloat(sin(a)) * s - 120 * power),
                                    life: .random(in: 0.7...1.3), size: .random(in: 9...16),
                                    color: cols.randomElement() ?? .white, rotation: .random(in: 0...6),
-                                   spin: .random(in: -10...10), gravity: 520))
+                                   spin: .random(in: -10...10) * spinK, gravity: calm ? 60 : 520))
         }
     }
 
     func sparkles(at p: CGPoint, count: Int = 10, color: Color = .white, spread: CGFloat = 220) {
+        let count = calm ? min(count, 4) : count, spread = calm ? max(41, spread * 0.3) : spread
         for _ in 0..<count {
             let a = Double.random(in: 0..<(2 * .pi))
             let s = CGFloat.random(in: 40...spread)
             particles.add(Particle(kind: .spark, p: p, v: CGVector(dx: CGFloat(cos(a)) * s, dy: CGFloat(sin(a)) * s),
                                    life: .random(in: 0.4...0.9), size: .random(in: 7...14), color: color,
-                                   rotation: .random(in: 0...6), spin: .random(in: -4...4), gravity: 0))
+                                   rotation: .random(in: 0...6), spin: calm ? 0 : .random(in: -4...4), gravity: 0))
         }
     }
 

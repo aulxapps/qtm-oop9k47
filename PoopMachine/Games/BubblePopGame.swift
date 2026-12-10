@@ -18,6 +18,10 @@ final class BubblePopGame: MiniGame {
     }
 
     private var bubbles: [Bubble] = []
+    // Phase 4 (SensoryPolish): smears are swept so nothing is skipped; pops and haptics are rate-limited
+    private var lastPoint: [Int: CGPoint] = [:]
+    private var popSounds = SensoryPolish.Gate(perSecond: 6)
+    private var popHaptics = SensoryPolish.Gate(perSecond: 7, minGap: 0.15)
     private let motion: Int
     private let targetCount: Int
 
@@ -53,6 +57,8 @@ final class BubblePopGame: MiniGame {
             p = CGPoint(x: x, y: initial ? rng.cg(playRect.minY, height * 0.7) : -r - rng.cg(0, 120))
             v = CGVector(dx: 0, dy: rng.cg(35, 65) * sp)
         }
+        if !initial, let t = lastTouchPoint, hypot(p.x - t.x, p.y - t.y) < r + 90 { p.x = t.x < width / 2 ? min(width - r - 10, t.x + r + 120) : max(r + 10, t.x - r - 120) }   // never under the finger
+        if calm { v = CGVector(dx: v.dx * 0.35, dy: v.dy * 0.35) }                     // calm: slow, no sway
         let emoji: String? = rng.chance(0.55) ? randomCharacter() : nil
         bubbles.append(Bubble(p: p, v: v, r: r, swatch: rng.int(0..<8), emoji: emoji,
                               phase: rng.range(0, 6.28), born: time, poppedAt: nil))
@@ -62,7 +68,7 @@ final class BubblePopGame: MiniGame {
         let fdt = CGFloat(dt)
         for i in bubbles.indices where bubbles[i].poppedAt == nil {
             var b = bubbles[i]
-            b.p.x += b.v.dx * fdt + CGFloat(sin(time * 1.6 + b.phase) * 18 * dt)
+            b.p.x += b.v.dx * fdt + (calm ? 0 : CGFloat(sin(time * 1.6 + b.phase) * 18 * dt))
             b.p.y += b.v.dy * fdt
             if motion == 1 {
                 if b.p.x < b.r { b.v.dx = abs(b.v.dx) }
@@ -73,7 +79,7 @@ final class BubblePopGame: MiniGame {
             bubbles[i] = b
         }
         bubbles.removeAll { b in
-            if let t = b.poppedAt { return time - t > 0.18 }
+            if let t = b.poppedAt { return time - t > (calm ? SensoryPolish.bubbleCalmFade : SensoryPolish.bubbleBurst) }
             if motion == 0 { return b.p.y < -b.r - 10 }
             if motion == 2 { return b.p.y > height + b.r + 10 }
             return false
@@ -82,27 +88,33 @@ final class BubblePopGame: MiniGame {
     }
 
     override func touchBegan(id: Int, at p: CGPoint) {
+        lastPoint[id] = p
         if !popBubble(at: p) { tapFeedback(at: p) }
     }
 
     override func touchMoved(id: Int, to p: CGPoint) {
-        popBubble(at: p)
+        let from = lastPoint[id] ?? p
+        lastPoint[id] = p
+        for q in SensoryPolish.sweep(from: from, to: p, step: 20) { popBubble(at: q) }   // a fast smear never skips a bubble
     }
+    override func touchEnded(id: Int, at p: CGPoint) { lastPoint[id] = nil }
+    override func touchCancelled(id: Int) { lastPoint[id] = nil }
 
     @discardableResult
     private func popBubble(at p: CGPoint) -> Bool {
         guard let i = bubbles.lastIndex(where: { $0.poppedAt == nil && distance($0.p, p) < $0.r * 1.2 }) else { return false }
         bubbles[i].poppedAt = time
         let b = bubbles[i]
-        confetti(at: b.p, count: 22, colors: [palette.color(b.swatch), palette.color(b.swatch + 2), .white])
-        play(.pop(rng.int(0..<5)))
+        if !calm { confetti(at: b.p, count: 7, colors: [palette.color(b.swatch), palette.color(b.swatch + 2), .white]) }   // 6–8 bits
+        // pitch follows size: big bubbles pop low, small ones high (pop variants 0 = lowest … 4 = highest)
+        if popSounds.allow(time) { play(.pop(min(4, max(0, Int((1 - (b.r - 46) / 38) * 4.99)))), minInterval: 0) }
         popsSinceLine += 1
         if popsSinceLine >= 20 { popsSinceLine = 0; RouteAudio.shared.react() }   // now and then a cheer for lots of pops
         if let e = b.emoji {
             floatEmoji(e, at: b.p, size: b.r * 1.1)
             play(voice(for: e, salt: rng.int(0..<4)))
         }
-        Haptics.tap()
+        if popHaptics.allow(time) { Haptics.tap() }
         return true
     }
 
@@ -110,18 +122,20 @@ final class BubblePopGame: MiniGame {
         for b in bubbles {
             var scale = max(0, Anim.spring(time - b.born, freq: 10, damping: 5))
             var alpha = 1.0
+            var squash = CGSize(width: 1, height: 1)
             if let t = b.poppedAt {
-                let u = (time - t) / 0.18
-                scale = 1 + 0.5 * u
-                alpha = max(0, 1 - u)
+                let sq = SensoryPolish.bubblePopSquash
+                if calm { scale = 1; alpha = max(0, 1 - (time - t) / SensoryPolish.bubbleCalmFade) }   // calm: a soft fade
+                else if time - t < sq.down { squash = sq.scale(at: time - t) }                        // squash first …
+                else { let u = (time - t - sq.down) / (SensoryPolish.bubbleBurst - sq.down); scale = 1 + 0.4 * u; alpha = max(0, 1 - u) }   // … then burst
             }
             let r = b.r * CGFloat(scale)
             guard r > 1 else { continue }
             let sw = palette.swatch(b.swatch)
             var c = ctx
             c.opacity = alpha
-            let wob = CGFloat(1 + 0.04 * sin(time * 3 + b.phase))
-            let rect = CGRect(x: b.p.x - r * wob, y: b.p.y - r / wob, width: 2 * r * wob, height: 2 * r / wob)
+            let wob = calm ? 1 : CGFloat(1 + 0.04 * sin(time * 3 + b.phase))
+            let rect = CGRect(x: b.p.x - r * wob * squash.width, y: b.p.y - r / wob * squash.height, width: 2 * r * wob * squash.width, height: 2 * r / wob * squash.height)
             let path = Path(ellipseIn: rect)
             c.fill(path, with: .radialGradient(Gradient(colors: [sw.color.opacity(0.12), sw.color.opacity(0.6)]),
                                                 center: b.p, startRadius: 0, endRadius: r))

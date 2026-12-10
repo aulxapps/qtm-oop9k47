@@ -4,7 +4,7 @@ import SwiftUI
 /// is, and it bursts into a pattern: sphere, ring, heart, smiley face, star or a shower of characters.
 /// Dragging fires a continuous stream; several fingers = a finale. Idle sky launches its own.
 final class FireworksGame: MiniGame {
-    private struct Rocket { var from: CGPoint; var to: CGPoint; var start: Double; var duration: Double; var hue: Double; var pattern: Int }
+    private struct Rocket { var from: CGPoint; var to: CGPoint; var start: Double; var duration: Double; var hue: Double; var pattern: Int; var silent = false }
     private struct Star { var p: CGPoint; var r: CGFloat; var phase: Double }
     private struct Building { var rect: CGRect; var windows: [CGPoint] }
 
@@ -46,28 +46,45 @@ final class FireworksGame: MiniGame {
         }
     }
 
-    private func launch(to p: CGPoint) {
+    // Phase 4 (SensoryPolish): bursts at most 3 a second, idle fireworks are silent, whistles never overlap
+    private var bursts = SensoryPolish.Gate(perSecond: 3)
+    private var streamAt: [Int: CGPoint] = [:]
+
+    private func launch(to p: CGPoint, silent: Bool = false) {
         let target = CGPoint(x: p.x, y: min(p.y, height * 0.72))
+        let hue = rng.double()
+        if !silent {                                                    // a 14 pt coloured bloom under the finger at once
+            particles.add(Particle(kind: .glow, p: p, v: .zero, life: 0.3, size: 14, color: Color(hue: hue, saturation: 0.6, brightness: 1),
+                                   rotation: 0, spin: 0, gravity: 0))
+        }
+        if calm {                                                       // calm: a gentle bloom right there, no rocket
+            explode(Rocket(from: target, to: target, start: time, duration: 0, hue: hue, pattern: 0), silent: silent)
+            return
+        }
         let from = CGPoint(x: target.x + rng.cg(-50, 50), y: height + 10)
         rockets.append(Rocket(from: from, to: target, start: time, duration: rng.range(0.55, 0.8),
-                              hue: rng.double(), pattern: rng.int(0..<6)))
-        play(.whistle(rng.int(0..<5)), volume: 0.7, minInterval: 0.05)
+                              hue: hue, pattern: rng.int(0..<6), silent: silent))
+        if !silent { play(.whistle(rng.int(0..<5)), volume: 0.7, minInterval: 0.3) }
     }
 
     override func touchBegan(id: Int, at p: CGPoint) {
         launch(to: p)
         lastStream[id] = time
+        streamAt[id] = p
     }
 
     override func touchMoved(id: Int, to p: CGPoint) {
-        if time - (lastStream[id] ?? 0) > 0.2 {
+        // dragging: another rocket every 180 ms AND 45 pt of movement
+        if time - (lastStream[id] ?? 0) >= SensoryPolish.fireworksDragGap,
+           distance(streamAt[id] ?? .zero, p) >= SensoryPolish.fireworksDragDistance {
             launch(to: p)
             lastStream[id] = time
+            streamAt[id] = p
         }
     }
 
-    override func touchEnded(id: Int, at p: CGPoint) { lastStream[id] = nil }
-    override func touchCancelled(id: Int) { lastStream[id] = nil }
+    override func touchEnded(id: Int, at p: CGPoint) { lastStream[id] = nil; streamAt[id] = nil }
+    override func touchCancelled(id: Int) { lastStream[id] = nil; streamAt[id] = nil }
 
     private func position(_ r: Rocket, _ u: Double) -> CGPoint {
         let e = CGFloat(Anim.easeOut(u))
@@ -87,18 +104,22 @@ final class FireworksGame: MiniGame {
         }
         for i in done.reversed() { explode(rockets.remove(at: i)) }
 
-        if time - lastTouchTime > 2.5, time - lastAuto > 1.4 {
+        if !calm, time - lastTouchTime > 2.5, time - lastAuto > 1.4 {   // idle sky: silent; none at all when calm
             lastAuto = time
-            launch(to: CGPoint(x: rng.cg(width * 0.15, width * 0.85), y: rng.cg(height * 0.18, height * 0.45)))
+            launch(to: CGPoint(x: rng.cg(width * 0.15, width * 0.85), y: rng.cg(height * 0.18, height * 0.45)), silent: true)
         }
     }
 
-    private func spark(_ p: CGPoint, _ v: CGVector, _ color: Color, size: CGFloat = 6.5, life: Double = 1.6) {
-        particles.add(Particle(kind: .glow, p: p, v: v, life: life * Double.random(in: 0.85...1.15), size: size, color: color,
+    private func spark(_ p: CGPoint, _ v: CGVector, _ color: Color, size: CGFloat = 6.5, life: Double = 0.78) {
+        if calm, Int.random(in: 0..<6) != 0 { return }                 // calm: a few slow sparks only
+        let v = calm ? CGVector(dx: v.dx * 0.15, dy: v.dy * 0.15) : v
+        // sparks fade by ~650 ms and are recycled by 900 ms (ChatGPT), calm blooms by 350 ms
+        particles.add(Particle(kind: .glow, p: p, v: v, life: min(0.9, (calm ? 0.35 : life) * Double.random(in: 0.85...1.15)), size: size, color: color,
                                rotation: 0, spin: 0, gravity: 70, drag: 1.15))
     }
 
-    private func explode(_ r: Rocket) {
+    private func explode(_ r: Rocket, silent: Bool = false) {
+        let silent = silent || r.silent
         let c = r.to
         let color = Color(hue: r.hue, saturation: 0.85, brightness: 1)
         let color2 = Color(hue: (r.hue + 0.45).truncatingRemainder(dividingBy: 1), saturation: 0.8, brightness: 1)
@@ -154,10 +175,9 @@ final class FireworksGame: MiniGame {
             }
         }
         burstCount += 1
-        flashUntil = time + 0.18
+        if !calm { flashUntil = time + 0.18 }                          // calm: no flash
         flashHue = r.hue
-        play(.boom(burstCount), volume: 0.85, minInterval: 0.05)
-        Haptics.thump()
+        if !silent, bursts.allow(time) { play(.boom(burstCount), volume: 0.85, minInterval: 0); Haptics.thump() }
         if burstCount % 5 == 0 { shout(funnyWords, at: c) }
     }
 
@@ -180,8 +200,11 @@ final class FireworksGame: MiniGame {
         for r in rockets {
             let u = (time - r.start) / r.duration
             let p = position(r, u)
-            ctx.fill(Paths.circle(p, 10), with: .color(Color(hue: r.hue, saturation: 0.5, brightness: 1).opacity(0.35)))
-            ctx.fill(Paths.circle(p, 4.5), with: .color(.white))
+            // the head swells to 135 % (60 ms) then squashes to 85 % (40 ms) as it arrives
+            let left = (1 - u) * r.duration
+            let k: CGFloat = left > 0.1 ? 1 : left > 0.04 ? 1 + 0.35 * CGFloat((0.1 - left) / 0.06) : 1.35 - 0.5 * CGFloat((0.04 - left) / 0.04)
+            ctx.fill(Paths.circle(p, 10 * k), with: .color(Color(hue: r.hue, saturation: 0.5, brightness: 1).opacity(0.35)))
+            ctx.fill(Paths.circle(p, 4.5 * k), with: .color(.white))
         }
         // City skyline in front of the sparks' fall.
         for b in buildings {

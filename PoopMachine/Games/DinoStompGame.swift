@@ -35,6 +35,10 @@ final class DinoStompGame: MiniGame {
     private var wordIndex = 0
     private var rebuildFrom: [Int: [(CGPoint, Double)]] = [:]
     private var flicked: [Int: Int] = [:]
+    // Phase 4 (SensoryPolish)
+    private var effects = SensoryPolish.Gate(perSecond: 3)         // ≤ 3 thumps/boings a second
+    private var markAt = -10.0, markX: CGFloat = 0                  // footprint where the dino is heading
+    private var tappedAt = -10.0, crouchAt = -10.0, landedAt = -10.0
 
     override var funnyWords: [String] { [] }
     override var idleHintPoint: CGPoint { CGPoint(x: dinoX, y: dinoY - 120) }
@@ -73,6 +77,7 @@ final class DinoStompGame: MiniGame {
     override func touchBegan(id: Int, at p: CGPoint) {
         let dinoRect = CGRect(x: dinoX - 90, y: dinoY - 170, width: 180, height: 180)
         if dinoRect.contains(p) {
+            tappedAt = time
             jump()
             return
         }
@@ -82,10 +87,19 @@ final class DinoStompGame: MiniGame {
             return
         }
         targetX = p.x
+        markAt = time; markX = max(70, min(width - 70, p.x))         // a 20 pt footprint at the destination at once
         if p.y < ground - 260, !airborne { jump() }
     }
 
     private func jump() {
+        guard !airborne, time - crouchAt > 0.1 else { return }
+        crouchAt = time                                               // crouch to 85 % for 80 ms, then up
+        if calm { Sfx.fx(.dinoRoar, volume: 0.6) }                    // calm: a crouch and a stomp, no leap
+        pendingLeap = true                                           // update() leaps (or calm-stomps) once the 80 ms crouch is done
+    }
+    private var pendingLeap = false
+
+    private func leap() {
         guard !airborne else { return }
         airborne = true
         dinoVY = -900
@@ -95,25 +109,27 @@ final class DinoStompGame: MiniGame {
 
     private func knock(_ i: Int, from p: CGPoint, power: CGFloat) {
         let dir: CGFloat = blocks[i].p.x >= p.x ? 1 : -1
+        let fly: CGFloat = calm ? 0 : 1                              // calm: blocks don't fly, the tower just swaps
         blocks[i].dynamic = true
-        blocks[i].v = CGVector(dx: dir * rng.cg(200, 420) * power, dy: -rng.cg(380, 700) * power)
-        blocks[i].spin = Double(dir) * rng.range(3, 8)
+        blocks[i].v = CGVector(dx: dir * rng.cg(200, 420) * power * fly, dy: -rng.cg(380, 700) * power * fly)
+        blocks[i].spin = Double(dir) * rng.range(3, 8) * Double(fly)
         let t = blocks[i].tower
         if towers[t].knockedAt == nil { towers[t].knockedAt = time }
         // Blocks above a knocked block lose their support too
         for j in blocks.indices where blocks[j].tower == t && blocks[j].slot < blocks[i].slot && !blocks[j].dynamic {
             blocks[j].dynamic = true
-            blocks[j].v = CGVector(dx: dir * rng.cg(60, 200), dy: -rng.cg(80, 260))
-            blocks[j].spin = Double(dir) * rng.range(1, 4)
+            blocks[j].v = CGVector(dx: dir * rng.cg(60, 200) * fly, dy: -rng.cg(80, 260) * fly)
+            blocks[j].spin = Double(dir) * rng.range(1, 4) * Double(fly)
         }
-        play(.boom(i), volume: 0.35, minInterval: 0.1)
+        if effects.allow(time) { play(.boom(i), volume: 0.35, minInterval: 0) }
     }
 
     private func stomp() {
         shake(0.5)
-        play(.boom(7), volume: 0.9)
-        Haptics.thump()
-        for _ in 0..<26 {
+        landedAt = time                                              // 75 % × 120 % on landing, back by 300 ms
+        if effects.allow(time) { play(.boom(7), volume: 0.9, minInterval: 0) }
+        Haptics.thump()                                              // one thump per stomp
+        for _ in 0..<(calm ? 0 : 26) {
             particles.add(Particle(kind: .dot, p: CGPoint(x: dinoX + CGFloat.random(in: -70...70), y: ground),
                                    v: CGVector(dx: .random(in: -260...260), dy: .random(in: -320 ... -80)),
                                    life: 0.8, size: .random(in: 8...16), color: Color(hue: 0.08, saturation: 0.4, brightness: 0.7),
@@ -131,6 +147,7 @@ final class DinoStompGame: MiniGame {
 
     override func update(_ dt: Double) {
         let fdt = CGFloat(dt)
+        if pendingLeap, time - crouchAt >= 0.08 { pendingLeap = false; if calm { stomp() } else { leap() } }
         // Dino walk
         let dx = targetX - dinoX
         if abs(dx) > 8 {
@@ -164,7 +181,7 @@ final class DinoStompGame: MiniGame {
             let half = blockSize / 2
             if b.p.y > ground - half {
                 b.p.y = ground - half
-                if b.v.dy > 250 { play(.boing, volume: 0.25, minInterval: 0.08) }
+                if b.v.dy > 250, effects.allow(time) { play(.boing, volume: 0.25, minInterval: 0) }
                 b.v.dy = -abs(b.v.dy) * 0.35
                 b.v.dx *= 0.75
                 b.spin *= 0.6
@@ -178,7 +195,7 @@ final class DinoStompGame: MiniGame {
 
         // Rebuild fallen towers and spell the new word
         for t in towers.indices {
-            if let k = towers[t].knockedAt, rebuildFrom[t] == nil, time - k > 3.0 {
+            if let k = towers[t].knockedAt, rebuildFrom[t] == nil, time - k > 0.5 {   // rebuild starts 500 ms after the fall
                 towers[t].knockedAt = nil
                 let newWord = Self.words[wordIndex % Self.words.count]
                 wordIndex += 1
@@ -197,13 +214,13 @@ final class DinoStompGame: MiniGame {
                 play(.whoosh)
             }
             if let start = towers[t].rebuildAt, let from = rebuildFrom[t] {
-                let u = min(1, (time - start) / 0.9)
-                let e = CGFloat(Anim.easeOut(u))
+                let u = min(1, (time - start) / (calm ? 0.2 : 0.9))          // done within 1,000 ms (calm: a 200 ms swap)
+                let e = CGFloat(calm ? 1 : Anim.easeOut(u))
                 for i in blocks.indices where blocks[i].tower == t {
                     let s = blocks[i].slot
                     guard s < from.count else { continue }
                     let h = home(tower: t, slot: s)
-                    let arc = CGFloat(sin(u * .pi)) * 120
+                    let arc = calm ? 0 : CGFloat(sin(u * .pi)) * 120
                     blocks[i].p = CGPoint(x: from[s].0.x + (h.x - from[s].0.x) * e, y: from[s].0.y + (h.y - from[s].0.y) * e - arc)
                     blocks[i].rot = from[s].1 * Double(1 - e)
                     blocks[i].v = .zero
@@ -265,11 +282,20 @@ final class DinoStompGame: MiniGame {
 
         // The dino (with a bouncy walk). The 🦖 emoji faces left, so flip it to face right.
         let walking = abs(targetX - dinoX) > 8 && !airborne
-        let bob = walking ? CGFloat(abs(sin(time * 10))) * 10 : 0
+        let bob = walking && !calm ? CGFloat(abs(sin(time * 10))) * 10 : 0
+        if time - markAt < 1.2, abs(targetX - dinoX) > 8 {           // footprint at the destination
+            ctx.emoji("🐾", at: CGPoint(x: markX, y: ground + 14), size: 20, opacity: 0.8)
+        }
+        if time - tappedAt < 0.3 {                                   // a 5 pt highlight around the tapped dino
+            ctx.stroke(Path(ellipseIn: CGRect(x: dinoX - 95, y: dinoY - 175, width: 190, height: 190)), with: .color(.white.opacity(0.8)), lineWidth: 5)
+        }
+        // crouch 85 % (calm 94 %) before the leap; land at 75 % × 120 % and recover over 300 ms
+        let crouch = time - crouchAt < 0.08 ? (calm ? 0.94 : 0.85) : 1
+        let land = calm ? CGSize(width: 1, height: 1) : SensoryPolish.dinoLand.scale(at: time - landedAt)
         let squash: CGFloat = airborne ? 1.05 : 1
         ctx.fill(Path(ellipseIn: CGRect(x: dinoX - 70, y: ground - 10, width: 140, height: 20)), with: .color(.black.opacity(0.2)))
         ctx.emoji("🦖", at: CGPoint(x: dinoX, y: dinoY - 80 - bob), size: 170,
                   rotation: walking ? sin(time * 10) * 0.06 : 0,
-                  scaleX: (facingRight ? -1 : 1) * squash, scaleY: 1 / squash)
+                  scaleX: (facingRight ? -1 : 1) * squash * land.width, scaleY: 1 / squash * CGFloat(crouch) * land.height)
     }
 }

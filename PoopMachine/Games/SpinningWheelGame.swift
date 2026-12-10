@@ -17,6 +17,13 @@ final class SpinningWheelGame: MiniGame {
     private var winner: (emoji: String, segment: Int, at: Double)?
     private let segments: Int
     private var items: [String] = []
+    // Phase 4 (SensoryPolish)
+    private var clicks = SensoryPolish.Gate(perSecond: 6)          // ≤ 6 clicks a second
+    private var decel: Double = 0                                   // every spin settles in ~2.2 s (1.8–2.6 s)
+    private var pressedAt = -10.0
+    private var touchedSegment: Int?
+    private var calmSpin: (start: Double, from: Int, steps: Int)?    // calm: a highlight steps round instead of spinning
+    private var calmLit: Int?
 
     override init(config: GameConfig) {
         segments = [6, 8, 6, 10][config.variant % 4]
@@ -55,6 +62,9 @@ final class SpinningWheelGame: MiniGame {
             return
         }
         grabID = id
+        pressedAt = time
+        calmSpin = nil; calmLit = nil
+        touchedSegment = Int(normalized(touchAngle(p) - angle) / segmentAngle) % segments   // light the touched segment at once
         lastTouchAngle = touchAngle(p)
         grabMoveTime = CACurrentMediaTime()
         grabTravel = 0
@@ -91,29 +101,43 @@ final class SpinningWheelGame: MiniGame {
             if abs(omega) < 6 { omega = omega < 0 ? -6 : 6 }
         }
         spinning = true
+        touchedSegment = nil
         play(.whoosh)
+        if calm {                                                   // calm: no spinning, a highlight steps round every 250 ms
+            omega = 0
+            calmSpin = (time, segmentAtPointer(), rng.int(2..<6))
+            return
+        }
+        decel = max(1, abs(omega) / 2.2)
     }
 
     override func touchCancelled(id: Int) {
-        if id == grabID { grabID = nil }
+        if id == grabID { grabID = nil; touchedSegment = nil }
     }
 
     override func update(_ dt: Double) {
+        if let cs = calmSpin {
+            let k = min(cs.steps, Int((time - cs.start) / 0.25))
+            let lit = (cs.from + k) % segments
+            if lit != calmLit { calmLit = lit; if clicks.allow(time) { play(.pop(2), volume: 0.7, minInterval: 0) } }
+            if k >= cs.steps { calmSpin = nil; spinning = false; announceWinner(segment: lit) }
+            return
+        }
         if grabID == nil {
             angle += omega * dt
-            omega *= exp(-0.55 * dt)
-            if abs(omega) < 1.2 { omega *= exp(-2.2 * dt) }
+            let slow = decel * dt                                   // steady braking: stops in ~2.2 s
+            omega = abs(omega) <= slow ? 0 : omega - (omega > 0 ? slow : -slow)
             if spinning, abs(omega) < 0.12 {
                 omega = 0
                 spinning = false
                 announceWinner()
             }
         }
-        pointerKick *= exp(-10 * dt)
+        pointerKick *= exp(-25 * dt)                               // the pointer springs back in ~90 ms
         let seg = segmentAtPointer()
         if seg != lastSegment {
-            if lastSegment >= 0 {
-                play(.click, minInterval: 0.025)
+            if lastSegment >= 0, clicks.allow(time) {
+                play(.pop(min(4, Int(abs(omega) / 6))), volume: 0.6, minInterval: 0)   // a short pop, higher when faster
                 pointerKick = 1
                 if abs(omega) < 10 { Haptics.tap() }
             }
@@ -121,21 +145,22 @@ final class SpinningWheelGame: MiniGame {
         }
     }
 
-    private func announceWinner() {
+    private func announceWinner(segment: Int? = nil) {
         guard !items.isEmpty else { return }
-        let seg = segmentAtPointer()
+        let seg = segment ?? segmentAtPointer()
         let emoji = items[seg % items.count]
         winner = (emoji, seg, time)
         RouteAudio.shared.react()                                // the wheel has stopped
         play(voice(for: emoji, salt: seg))
         play(.sparkle)
-        confetti(at: CGPoint(x: center.x, y: center.y - radius), count: 30)
+        if !calm { confetti(at: CGPoint(x: center.x, y: center.y - radius), count: 30) }
         Haptics.success()
     }
 
     override func draw(_ ctx: GraphicsContext) {
         let c = center
-        let R = radius
+        let press = time - pressedAt < 0.06 ? 1 - 0.03 * CGFloat((time - pressedAt) / 0.06) : grabID != nil ? SensoryPolish.wheelPress : 1
+        let R = radius * (calm ? 1 : press)                        // the wheel dips to 97 % on contact
         ctx.fill(Paths.circle(CGPoint(x: c.x, y: c.y + 10), R + 6), with: .color(.black.opacity(0.25)))
 
         for i in 0..<segments {
@@ -144,7 +169,8 @@ final class SpinningWheelGame: MiniGame {
             let wedge = Paths.wedge(c, R, from: a0, to: a1)
             let sw = palette.swatch(i)
             let isWinner = winner?.segment == i && time - (winner?.at ?? 0) < 2.5
-            ctx.fill(wedge, with: .color(isWinner ? sw.lighter(0.25 + 0.15 * sin(time * 12)) : sw.color))
+            let lit = touchedSegment == i || calmLit == i
+            ctx.fill(wedge, with: .color(isWinner ? sw.lighter(0.25 + (calm ? 0 : 0.15 * sin(time * 12))) : lit ? sw.lighter(0.3) : sw.color))
             ctx.stroke(wedge, with: .color(.white.opacity(0.9)), lineWidth: 3)
 
             let mid = a0 + segmentAngle / 2
@@ -157,7 +183,7 @@ final class SpinningWheelGame: MiniGame {
         let bulbs = segments * 2
         for k in 0..<bulbs {
             let a = Double(k) * 2 * .pi / Double(bulbs) + angle
-            let on = (Int(time * 6) + k) % 2 == 0
+            let on = calm ? k % 2 == 0 : (Int(time * 6) + k) % 2 == 0
             ctx.fill(Paths.circle(CGPoint(x: c.x + R * CGFloat(cos(a)), y: c.y + R * CGFloat(sin(a))), 5),
                      with: .color(on ? Color.yellow : Color.white.opacity(0.6)))
         }
@@ -168,7 +194,7 @@ final class SpinningWheelGame: MiniGame {
         // Pointer at the top, flicking as segments pass.
         var pc = ctx
         pc.translateBy(x: c.x, y: c.y - R - 24)
-        pc.rotate(by: .radians(pointerKick * 0.45 * (omega >= 0 ? -1 : 1)))
+        pc.rotate(by: .radians(pointerKick * SensoryPolish.wheelPointerBend * (omega >= 0 ? -1 : 1)))   // bends 12° at each click
         var tri = Path()
         tri.move(to: CGPoint(x: -22, y: -4))
         tri.addLine(to: CGPoint(x: 22, y: -4))
@@ -185,7 +211,7 @@ final class SpinningWheelGame: MiniGame {
                 var wc = ctx
                 wc.opacity = alpha
                 wc.fill(Paths.circle(c, R * 0.42 * s), with: .color(.white.opacity(0.9)))
-                wc.emoji(w.emoji, at: c, size: R * 0.55 * s, rotation: sin(time * 10) * 0.15)
+                wc.emoji(w.emoji, at: c, size: R * 0.55 * (calm ? 1 : s), rotation: calm ? 0 : sin(time * 10) * 0.15)
             }
         }
     }

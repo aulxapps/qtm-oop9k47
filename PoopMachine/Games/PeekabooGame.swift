@@ -17,13 +17,20 @@ final class PeekabooGame: MiniGame {
     private let cols: Int
     private let rows: Int
     private let cover: String
-    private let stayOpen = 3.2
+    private let stayOpen = SensoryPolish.peekReveal                 // friends stay out 2.5 s (Phase 4)
+    private var lastGiggle = -10.0
+    /// Giggles never closer than 500 ms, anywhere in the game.
+    private func giggle(_ k: Int, volume: Float = 1) {
+        guard time - lastGiggle >= SensoryPolish.peekGiggleGap else { return }
+        lastGiggle = time
+        play(.giggle(k), volume: volume, minInterval: 0)
+    }
     private var celebratedAt = -10.0
     private var peek: (cell: Int, at: Double)?
     private var nextPeek = 2.0
 
     private func sway(_ i: Int) -> CGVector {
-        CGVector(dx: CGFloat(sin(time * 1.3 + Double(i) * 1.7)) * 9, dy: CGFloat(cos(time * 1.7 + Double(i))) * 7)
+        calm ? .zero : CGVector(dx: CGFloat(sin(time * 1.3 + Double(i) * 1.7)) * 9, dy: CGFloat(cos(time * 1.7 + Double(i))) * 7)
     }
 
     override init(config: GameConfig) {
@@ -68,9 +75,9 @@ final class PeekabooGame: MiniGame {
         if time > nextPeek {
             nextPeek = time + rng.range(2.2, 3.6)
             let covered = cells.indices.filter { cells[$0].openedAt == nil }
-            if let i = covered.randomElement() {
+            if !calm, let i = covered.randomElement() {               // calm: no sneaky peeks
                 peek = (i, time)
-                play(.giggle(i), volume: 0.45, minInterval: 0.5)
+                giggle(i, volume: 0.45)
             }
         }
         if let pk = peek, time - pk.at > 1.0 { peek = nil }
@@ -78,7 +85,7 @@ final class PeekabooGame: MiniGame {
             celebratedAt = time
             play(.tada)
             RouteAudio.shared.react()                            // everyone found
-            for c in cells { confetti(at: CGPoint(x: c.rect.midX, y: c.rect.midY), count: 18) }
+            if !calm { for c in cells { confetti(at: CGPoint(x: c.rect.midX, y: c.rect.midY), count: 18) } }
             Haptics.success()
         }
     }
@@ -90,8 +97,8 @@ final class PeekabooGame: MiniGame {
             cells[i].openedAt = time
             play(.whoosh)
             play(voice(for: cells[i].hider, salt: i))
-            if cells[i].hider == EmojiArt.poo || rng.chance(config.silliness * 0.4) { play(.giggle(i)) }
-            confetti(at: center, count: 20)
+            if cells[i].hider == EmojiArt.poo || rng.chance(config.silliness * 0.4) { giggle(i) }
+            if !calm { confetti(at: center, count: 20) }
         } else {
             cells[i].openedAt = time      // keep it open a bit longer
             cells[i].pokedAt = time
@@ -123,33 +130,49 @@ final class PeekabooGame: MiniGame {
 
             if let opened = c.openedAt {
                 let t = time - opened
-                let s = max(0, Anim.spring(t, freq: 13, damping: 5))
+                if calm {                                             // calm: a 180 ms crossfade, nobody moves
+                    let f = min(1, t / 0.18)
+                    var fc = ctx; fc.opacity = f
+                    fc.emoji(c.hider, at: center, size: side * 0.62)
+                    if f < 1 { var cc = ctx; cc.opacity = 1 - f; cc.fill(Path(roundedRect: rect, cornerRadius: corner), with: .color(sw.color)); cc.emoji(cover, at: center, size: side * 0.62) }
+                    continue
+                }
+                let sq = SensoryPolish.peekCover                       // the cover squashes to 85 % (60 ms), then lifts away over 180 ms
+                // the friend pops from 90 % to 108 % and settles at 100 % by 200 ms after the cover starts lifting
+                let a = t - sq.down
+                let s = a < 0 ? 0 : a < 0.1 ? 0.9 + 0.18 * a / 0.1 : a < 0.2 ? 1.08 - 0.08 * (a - 0.1) / 0.1 : 1
                 let poke = Anim.bounce(time - c.pokedAt, freq: 16, damping: 5)
                 let wiggle = sin(time * 14) * 0.18 * exp(-t * 1.2) + poke * 0.3
                 let hop = CGFloat(abs(sin(time * 9))) * 8 * CGFloat(exp(-t * 0.8))
                 ctx.emoji(c.hider, at: CGPoint(x: center.x, y: center.y - hop), size: side * 0.62 * CGFloat(s), rotation: wiggle)
 
-                // Cover flies up and away.
-                let u = Anim.easeOut(t / 0.45)
-                if u < 1 {
-                    var cc = ctx
-                    cc.opacity = 1 - u
-                    cc.fill(Path(roundedRect: rect.offsetBy(dx: 0, dy: -CGFloat(u) * rect.height * 0.9), cornerRadius: corner), with: .color(sw.color))
-                    cc.emoji(cover, at: CGPoint(x: center.x, y: center.y - CGFloat(u) * rect.height * 0.9),
-                             size: side * 0.75 * CGFloat(1 + 0.3 * u))
+                if t < sq.down {
+                    let k = 1 - 0.15 * CGFloat(t / sq.down)
+                    let r2 = CGRect(x: rect.minX, y: rect.maxY - rect.height * k, width: rect.width, height: rect.height * k)
+                    ctx.fill(Path(roundedRect: r2, cornerRadius: corner), with: .color(sw.lighter(0.15)))   // brightened 15 % under the finger
+                    ctx.emoji(cover, at: CGPoint(x: r2.midX, y: r2.midY), size: side * 0.62, scaleX: 1.05, scaleY: k)
+                } else {
+                    let u = Anim.easeOut((t - sq.down) / sq.up)
+                    if u < 1 {
+                        var cc = ctx
+                        cc.opacity = 1 - u
+                        cc.fill(Path(roundedRect: rect.offsetBy(dx: 0, dy: -CGFloat(u) * rect.height * 0.9), cornerRadius: corner), with: .color(sw.color))
+                        cc.emoji(cover, at: CGPoint(x: center.x, y: center.y - CGFloat(u) * rect.height * 0.9),
+                                 size: side * 0.75 * CGFloat(1 + 0.3 * u))
+                    }
                 }
             } else {
-                // Cover drops back in with a bounce.
-                let s = max(0, Anim.spring(time - c.coveredAt, freq: 14, damping: 6))
-                let drop = CGFloat(1 - min(1, s)) * rect.height * 0.4
-                let bob = CGFloat(sin(time * 2 + Double(i))) * 4
+                // Cover drops back in with a bounce (closed in ~250 ms; calm: fades in)
+                let s = calm ? min(1, (time - c.coveredAt) / 0.18) : max(0, Anim.spring(time - c.coveredAt, freq: 16, damping: 7))
+                let drop = calm ? 0 : CGFloat(1 - min(1, s)) * rect.height * 0.4
+                let bob = calm ? 0 : CGFloat(sin(time * 2 + Double(i))) * 4
                 var cc = ctx
                 cc.opacity = min(1, s * 1.5)
                 cc.fill(Path(roundedRect: rect.offsetBy(dx: 0, dy: -drop), cornerRadius: corner),
                         with: .linearGradient(Gradient(colors: [sw.lighter(0.15), sw.color]),
                                               startPoint: CGPoint(x: rect.midX, y: rect.minY), endPoint: CGPoint(x: rect.midX, y: rect.maxY)))
                 cc.emoji(cover, at: CGPoint(x: center.x, y: center.y - drop + bob), size: side * 0.62,
-                         rotation: sin(time * 1.5 + Double(i)) * 0.06)
+                         rotation: calm ? 0 : sin(time * 1.5 + Double(i)) * 0.06)
             }
         }
     }

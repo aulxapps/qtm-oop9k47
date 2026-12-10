@@ -1,0 +1,99 @@
+ChatGPT (owner's account, chat "Sensory Game Polish", 10 Dec 2026): Phase 4 spec for the 14 sensory games.
+
+[bubblePop]
+Touch: Within 16–33 ms, show a 12 pt pearlescent ripple at the contact point; use swept-path collision detection during smearing.
+Squish: Compress bubble to 80% height and 120% width over 50 ms, then burst into 6–8 particles fading over 220 ms.
+Sound: Pop, pitch 0.85–1.20× according to bubble size; maximum 6 sounds/sec and one tap haptic per 150 ms.
+Replay: Replace each popped bubble within 350 ms outside the immediate touch area; maintain a constant playable population.
+Calm: Disable drifting and flying confetti; replace bursting with a 120 ms opacity fade.
+
+[chainPop]
+Touch: Within 33 ms, highlight the touched balloon with a 5 pt glowing outline and initiate the chain reaction.
+Squish: Inflate to 115% over 50 ms, compress to 75% over 40 ms, then pop; stagger neighbouring pops by 65 ms.
+Sound: Pop with ascending pentatonic notes (262–523 Hz); maximum 5 pops/sec, one voice at a time, duck effects during speech.
+Replay: Refill empty spaces within 400 ms; reset the combo after 900 ms without blocking new touches.
+Calm: Replace travelling explosions with stationary colour fades; preserve letter recognition and voice feedback.
+
+[balloon]
+Touch: Within 33 ms, expand the balloon by 6% and show a soft 10 pt pressure highlight beneath the finger.
+Squish: Stretch to 112% height and 92% width over 80 ms, settle over 180 ms; increase resting size by 8% per pump.
+Sound: Squeak rising from 0.85–1.25× pitch with inflation; minimum 160 ms between squeaks, one toot per deflation.
+Replay: Spawn a fresh balloon within 350 ms of bursting or deflation; accept pumping immediately.
+Calm: Replace zooming flight with a stationary 600 ms shrink and gentle toot; disable screen movement.
+
+[jelly]
+Touch: Within 16–33 ms, create a local 14 pt indentation and direct the character's eyes toward the finger.
+Squish: Deform the contacted mesh by up to 25% of its radius; recover using a damped 4 Hz spring settling within 450 ms.
+Sound: Boing at 0.85–1.15× pitch based on impact strength; minimum 180 ms between sounds per character, maximum 4/sec globally.
+Replay: Keep every jelly interactive during recovery; return escaped characters within 300 ms and cap fling speed at 900 pt/sec.
+Calm: Limit indentation to 8 pt, remove oscillation and jumping, and restore shape over 150 ms.
+
+[flush]
+Touch: Within 33 ms, show a 12 pt water ripple or depress the handle by 6 pt, depending on the touched object.
+Squish: Landing characters compress to 70% height and 125% width over 80 ms, then recover over 220 ms; handle rebounds over 150 ms.
+Sound: Splash at 0.9–1.1× pitch; flush at normal pitch once per cycle; maximum 3 splashes/sec with no overlapping flush sounds.
+Replay: Complete the whirlpool within 1,200 ms, refill over 350 ms and keep character spawning available throughout.
+Calm: Replace rotating whirlpool with a 400 ms water-level fade; remove flying droplets and character spinning.
+
+[soundboard]
+Touch: Within 16–33 ms, illuminate the contacted character with a 4 pt halo and begin its squash response.
+Squish: Compress to 78% height and 118% width over 65 ms, rebound to 108% height, settle within 280 ms.
+Sound: Preserve each character's existing signature sound with ±5% pitch variation; minimum 250 ms per character, maximum 3 simultaneous voices.
+Replay: Characters remain touchable during bouncing; resolve overlaps continuously and return off-screen characters within 250 ms.
+Calm: Disable automatic bouncing and collision movement; use a 5% scale pulse lasting 150 ms.
+
+[piano]
+Touch: Within 16–33 ms, depress the contacted bar by 4 pt and illuminate its entire surface at 125% normal brightness without flashing.
+Squish: Compress bar height by 8% over 45 ms; rebound smoothly over 110 ms after release.
+Sound: Fixed C-major pentatonic notes from 262–1,047 Hz; toot at fixed pitch; retrigger per finger only on bar change or after 120 ms, maximum 6 simultaneous notes.
+Replay: Release each bar independently; maintain continuous multi-touch and glissando without cooldown screens.
+Calm: Replace bar movement with a static colour highlight lasting 150 ms; disable decorative particles.
+
+[fingerPaint]
+Touch: Within 16–33 ms, render a 22 pt soft brush mark exactly beneath each finger; interpolate stroke samples every 4 pt.
+Squish: Expand each fresh mark to 115% width over 60 ms, settle over 140 ms; maintain continuous rounded stroke edges.
+Sound: Chime using pentatonic notes from 262–784 Hz mapped to vertical position; trigger only after 35 pt movement and 180 ms, maximum 4 notes/sec globally.
+Replay: Fade strokes gradually over 5,000 ms; recycle old particles without clearing active strokes or interrupting drawing.
+Calm: Use solid pastel strokes with no pulsing, sparkling or animated width; retain a gentle 5,000 ms fade.
+
+[fireworks]
+Touch: Within 33 ms, display a 14 pt coloured ignition bloom directly beneath the finger while the rocket begins travelling.
+Squish: At arrival, expand the rocket head to 135% over 60 ms, compress to 85% over 40 ms, then release particles fading over 650 ms.
+Sound: Whoosh followed by soft pop or sparkle at 0.9–1.1× pitch; maximum 3 bursts/sec, idle fireworks silent, no overlapping whooshes.
+Replay: Recycle particles after 900 ms; during dragging, launch another rocket every 180 ms or 45 pt of movement, whichever occurs later.
+Calm: Replace travelling rockets with stationary pastel blooms fading over 350 ms; disable idle launches, flashes and screen shake.
+
+[kaleidoscope]
+Touch: Within 16–33 ms, render a 16 pt brush mark and all mirrored copies simultaneously at their exact transformed positions.
+Squish: Flower petals expand from 85% to 110% over 100 ms, then settle to 100% over 180 ms.
+Sound: Chime from a five-note pentatonic scale, 262–659 Hz, based on distance from centre; maximum 3 notes/sec regardless of mirror count.
+Replay: Fade older marks over 7,000 ms while preserving active strokes; recycle geometry without resetting the canvas.
+Calm: Stop automatic rotation and petal expansion; preserve stationary symmetrical drawing with gentle opacity fades.
+
+[spinningWheel]
+Touch: Within 33 ms, highlight the touched wheel segment and begin following the finger's angular movement without a dead zone.
+Squish: Compress the wheel to 97% scale over 60 ms on contact; bend the pointer by 12° at segment crossings, recovering over 90 ms.
+Sound: Short pop at 0.8–1.1× pitch based on wheel speed; maximum 6 clicks/sec, one winner chime and success haptic per spin.
+Replay: Decelerate within 1,800–2,600 ms; display the winner for 700 ms, but allow another spin immediately on touch.
+Calm: Replace continuous spinning with a stationary segment highlight advancing every 250 ms, stopping within 1,250 ms.
+
+[spaceZoom]
+Touch: Within 33 ms, show an 18 pt navigation glow beneath the finger and orient the rocket toward it.
+Squish: Stretch rocket length to 115% during boost; compress to 85% on asteroid contact and recover over 220 ms.
+Sound: Whoosh on boost, chime ascending from 262–784 Hz on collection, soft boing on collision; maximum 4 effects/sec, prioritise counting voice.
+Replay: Spawn replacement stars within 300 ms; complete hyperspace within 900 ms while retaining steering, then restart the collection count.
+Calm: Disable starfield zoom, camera shake and hyperspace streaks; use a stationary background and gentle rocket movement capped at 150 pt/sec.
+
+[peekaboo]
+Touch: Within 33 ms, brighten the touched cover by 15% and reveal the first 6 pt of the hidden character.
+Squish: Compress the cover to 85% height over 60 ms, open over 180 ms; character expands from 90% to 108%, settling over 200 ms.
+Sound: Giggle or character sound at 0.95–1.05× pitch; minimum 500 ms between giggles globally, one celebration chime per completed set.
+Replay: Keep characters revealed for 2,500 ms, close covers over 250 ms and allow immediate reopening; never lock interaction during celebration.
+Calm: Replace bouncing and sliding covers with a 180 ms crossfade; keep revealed characters stationary.
+
+[dinoStomp]
+Touch: Within 33 ms, show a 20 pt footprint marker at the destination or a 5 pt highlight around the tapped dinosaur.
+Squish: Crouch to 85% height over 80 ms, jump up to 40 pt, compress to 75% height and 120% width on landing, recover over 300 ms.
+Sound: Drum on landing at 0.85–1.05× pitch, soft boing for falling blocks; maximum 3 effects/sec, one success haptic per stomp, no effects competing with spelling voice.
+Replay: Begin rebuilding fallen towers after 500 ms and finish within 1,000 ms; dinosaur movement and touch remain active throughout.
+Calm: Replace jumping with a 6% crouch, disable ground shake and flying blocks, and dissolve/rebuild towers using 200 ms crossfades.

@@ -14,7 +14,10 @@ final class PianoGame: MiniGame {
         var emoji: String
         var silly: Bool
         var pressedAt: Double = -10
+        var releasedAt: Double = -10
     }
+    private var notes = SensoryPolish.Gate(perSecond: 12)          // Phase 4: never more than ~6 notes ringing at once
+    private static let scale = SensoryPolish.pentatonic(upTo: 1047) // C-major pentatonic, 262–1,047 Hz
 
     private struct Flyer { var emoji: String; var from: CGPoint; var born: Double; var drift: CGFloat; var swatch: Int }
     private var keys: [Key] = []
@@ -46,7 +49,7 @@ final class PianoGame: MiniGame {
             let w = area.width * widthFactor
             let rect = CGRect(x: area.midX - w / 2, y: y + 5, width: w, height: rowHeight - 10)
             let silly = i == sillyKey
-            return Key(rect: rect, midi: config.scale.midi(i), swatch: i,
+            return Key(rect: rect, midi: Self.scale[min(i, Self.scale.count - 1)], swatch: i,
                        emoji: silly ? EmojiArt.poo : character(i), silly: silly)
         }
     }
@@ -56,16 +59,22 @@ final class PianoGame: MiniGame {
         return min(max(i, 0), keyCount - 1)
     }
 
+    private var held: Set<Int> { Set(touchKey.values) }
+
     private func press(_ i: Int) {
         guard keys.indices.contains(i) else { return }
+        let again = time - keys[i].pressedAt < 0.12                  // the same bar within 120 ms: no retrigger
         keys[i].pressedAt = time
+        guard !again, notes.allow(time) else { return }
         let k = keys[i]
         notesSinceLine += 1; lastNoteAt = time
         if k.silly {
-            play(.toot(i + config.variant), minInterval: 0.08)
+            play(.toot(config.variant), minInterval: 0)                // the toot key always toots at one pitch
         } else {
-            play(.note(k.midi, config.instrument), minInterval: 0.04)
+            play(.note(k.midi, config.instrument), minInterval: 0)
         }
+        Haptics.tap()
+        guard !calm else { return }                                   // calm: just the bar lighting up
         floatEmoji(Bool.random() ? "🎵" : "🎶", at: CGPoint(x: k.rect.maxX - 30, y: k.rect.midY), size: 30, rise: 140)
         flyers.append(Flyer(emoji: k.emoji, from: CGPoint(x: k.rect.minX + 70, y: k.rect.midY), born: time,
                             drift: rng.cg(-1, 1), swatch: k.swatch))
@@ -73,7 +82,6 @@ final class PianoGame: MiniGame {
         waves.append((i, time))
         if waves.count > 12 { waves.removeFirst() }
         sparkles(at: CGPoint(x: k.rect.midX, y: k.rect.midY), count: 6, color: palette.swatch(k.swatch).lighter(0.3))
-        Haptics.tap()
     }
 
     override func touchBegan(id: Int, at p: CGPoint) {
@@ -85,13 +93,14 @@ final class PianoGame: MiniGame {
     override func touchMoved(id: Int, to p: CGPoint) {
         let i = keyIndex(at: p)
         if touchKey[id] != i {
+            if let old = touchKey[id] { keys[old].releasedAt = time }
             touchKey[id] = i
             press(i)
         }
     }
 
-    override func touchEnded(id: Int, at p: CGPoint) { touchKey[id] = nil }
-    override func touchCancelled(id: Int) { touchKey[id] = nil }
+    override func touchEnded(id: Int, at p: CGPoint) { if let i = touchKey.removeValue(forKey: id) { keys[i].releasedAt = time } }
+    override func touchCancelled(id: Int) { if let i = touchKey.removeValue(forKey: id) { keys[i].releasedAt = time } }
 
     override func update(_ dt: Double) {
         if notesSinceLine >= 16, time - lastNoteAt > 4 { notesSinceLine = 0; RouteAudio.shared.react() }   // a tune finished: praise it, never over the notes
@@ -112,9 +121,12 @@ final class PianoGame: MiniGame {
     override func draw(_ ctx: GraphicsContext) {
         for (index, k) in keys.enumerated() {
             let t = time - k.pressedAt
-            let press = max(0, exp(-t * 7), waveGlow(index) * 0.6)
+            // ChatGPT: a held bar dips 4 pt and squashes 8 % (in 45 ms), springing back over 110 ms after release
+            let down = held.contains(index) ? min(1, t / 0.045) : max(0, 1 - (time - k.releasedAt) / SensoryPolish.pianoRelease)
+            let press = calm ? (t < 0.15 ? 1 : 0) : max(down, waveGlow(index) * 0.6)
             let sw = palette.swatch(k.swatch)
-            let r = k.rect.insetBy(dx: k.rect.width * 0.015 * CGFloat(press), dy: k.rect.height * 0.06 * CGFloat(press))
+            let dip = calm ? 0 : SensoryPolish.pianoPress * CGFloat(down)
+            let r = k.rect.insetBy(dx: 0, dy: k.rect.height * SensoryPolish.pianoSquash / 2 * CGFloat(calm ? 0 : down)).offsetBy(dx: 0, dy: dip)
             let corner = min(22, r.height * 0.35)
 
             ctx.fill(Path(roundedRect: r.offsetBy(dx: 0, dy: 6), cornerRadius: corner), with: .color(.black.opacity(0.22)))
@@ -128,8 +140,8 @@ final class PianoGame: MiniGame {
                 ctx.fill(Paths.circle(CGPoint(x: x, y: r.midY), 6), with: .color(.white.opacity(0.6)))
             }
             let emojiSize = min(r.height * 0.7, 64)
-            let jump = CGFloat(max(0, Anim.bounce(t, freq: 12, damping: 5))) * 14
-            let dance = CGFloat(sin(time * 4 + Double(index) * 0.8)) * 6
+            let jump = calm ? 0 : CGFloat(max(0, Anim.bounce(t, freq: 12, damping: 5))) * 14
+            let dance = calm ? 0 : CGFloat(sin(time * 4 + Double(index) * 0.8)) * 6
             ctx.emoji(k.emoji, at: CGPoint(x: r.minX + 40 + emojiSize / 2, y: r.midY - jump + dance),
                       size: emojiSize, rotation: sin(time * 3 + Double(k.swatch)) * 0.15,
                       scaleX: CGFloat(1 + 0.35 * press), scaleY: CGFloat(1 + 0.35 * press))
