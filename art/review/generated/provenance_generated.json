@@ -322,6 +322,136 @@
    "for_game": "Little Recycling Centre",
    "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
    "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_recycled_paper_bundle": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Little Recycling Centre)",
+   "sha256": "b6fd3d7f8a7ececf1589ad17671f77f3ca3d6e06ba1482a6cdd6793be450e7c6",
+   "bytes": 141170,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "64ca9a5252e0e9c55b370227a7801a9acf9aceab888694f709861f8e8e826ba3",
+   "for_game": "Little Recycling Centre",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "shadowTheatre_pastel_stage_curtain": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Shadow Theatre)",
+   "sha256": "9f7db7c30ae934dbc816f75c507f3af4bdd29ced20b5f540530aece84bf0540b",
+   "bytes": 158689,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "79185cc17f5a1f836cd92934d84c0f6fe0763258ccec275c8688b7c996a31346",
+   "for_game": "Shadow Theatre",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_plush_theatre_lamp": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Shadow Theatre)",
+   "sha256": "d72b5c9628c3b21a61e06d5c14ee2f2a6aeee325d6813406edecd7f467e96ef7",
+   "bytes": 136776,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "5a668f0cd55e8d911d6b121fc6311ea9b507b331c83fc63492009e9b806a6346",
+   "for_game": "Shadow Theatre",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_domino_block": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for What Happens Next?)",
+   "sha256": "066748e5713927e707b45bfb5d8276707bf0d217cde00d5d98dfabdaa3c414a0",
+   "bytes": 149664,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "76a16d284dada2565fa60478ab48b55bca4663334cd2bc63ff3189c805c7c2b5",
+   "for_game": "What Happens Next?",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_tipped_watering_can": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for What Happens Next?)",
+   "sha256": "7f6ff95adb596d16ef477121f4104ee0c1d950c5c85edf71a0729d87d6e28770",
+   "bytes": 146900,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "319d5080f2c30b85f76982ade58ca98d10a551a809f15da47707b54f0b218f55",
+   "for_game": "What Happens Next?",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_open_plush_box": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Opposites Adventure)",
+   "sha256": "8a9436dba819f47c1d5d55f2c8e385c1ab4bffc649bee4f27accc80ddb7864f3",
+   "bytes": 158084,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "91460e5c84e1987c25fda2fa0b60cbed75a9bbc109e8117e5df5727701a5c607",
+   "for_game": "Opposites Adventure",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_closed_plush_box": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Opposites Adventure)",
+   "sha256": "945f1bc263f1419cd0840017e4749a71fe9736f2a777448236d2092699b95321",
+   "bytes": 172186,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "37f267c116112e96ef6b7b93f61481717d380d5b79120af168415986b13a785c",
+   "for_game": "Opposites Adventure",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_travel_suitcase": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Around the World)",
+   "sha256": "b770add97b4a6f916c023545333de6022b357d00dce47c2d2d1f97b54250c54c",
+   "bytes": 149518,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "feaa43c6fdd6fc545e16dee28bf5164db62bcba5345f7612080c0157e40cb8e7",
+   "for_game": "Around the World",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_travel_passport": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Around the World)",
+   "sha256": "ec35f410b5faa02896b2252fce115c6593bec92bf2f4f75565e45b32f74c84fd",
+   "bytes": 152113,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "268339e6cfa7d626b7777d77d380cae026044f033ad669c0f0850b398cdcd8e5",
+   "for_game": "Around the World",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "roadSafetyTown_zebra_crossing": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Little Road Safety Town)",
+   "sha256": "1dec7170c50ccf125714df0cf0b80a9936fc86c3ad0e75e45e76ca4f9ec3ce01",
+   "bytes": 112390,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "2e5235685c5ba6da91d13c5712ffd97763d59fcedc2da6c24ec13288c91b4971",
+   "for_game": "Little Road Safety Town",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_pastel_traffic_signal": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Little Road Safety Town)",
+   "sha256": "a312ff56b611ea72e113e78ca88003c9e8c8d15dec11ad9dd7e79150cccaa129",
+   "bytes": 123732,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "b193c48fe3aefeb48818a146b884eea99c1c5c28c3af4235b183de0ad528135a",
+   "for_game": "Little Road Safety Town",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "memoryMansion_plush_window_shutter": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Memory Mansion)",
+   "sha256": "177bb5236616553adbf41f969b1cc66efc6298f0328d0faadf08a02497646b41",
+   "bytes": 142353,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "ce7a02513b4d60ff4760c23e3d33445fbaf1d154cb0051f90ea3b425e8336619",
+   "for_game": "Memory Mansion",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
+  },
+  "obj_stitched_memory_key": {
+   "source": "ChatGPT image generation in the owner's account, chat \"Create Ear Image\", 10 Dec 2026 (ChatGPT per-game review art for Memory Mansion)",
+   "sha256": "46975e5de303cf1acdfe62a0375d9cff1ada1bae152b0a67d1c48338529139cd",
+   "bytes": 98419,
+   "size": "1024x1024 JPEG, downscaled in-browser from the 1254x1254 PNG",
+   "original_png_sha256": "981e15055141c18bfb6e8d089a9d4894496c2366b8a5b9efee3fe420ee5caf80",
+   "for_game": "Memory Mansion",
+   "style_reference": "approved OOPSY object art (PoopMachine/Art/Objects)",
+   "status": "candidate: cut out to art/review/generated/cutouts; owner standing approval for ChatGPT designs; not bundled until wired into its game"
   }
  }
 }

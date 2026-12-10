@@ -3226,3 +3226,42 @@
 
 **obj_pastel_recycling_bin.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 141,279 bytes, sha256 `f04c1f631058c61c6c469c40969204974c22169f9718f45a30c357d0637fe86c`
 - ✅ `obj_pastel_recycling_bin` → Art/Objects/obj_pastel_recycling_bin.png 735×900 RGBA (subject fills 79% of its box)
+
+**obj_recycled_paper_bundle.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 141,170 bytes, sha256 `b6fd3d7f8a7ececf1589ad17671f77f3ca3d6e06ba1482a6cdd6793be450e7c6`
+- ✅ `obj_recycled_paper_bundle` → Art/Objects/obj_recycled_paper_bundle.png 900×869 RGBA (subject fills 82% of its box)
+
+**obj_x_shadowTheatre_pastel_stage_curtain.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 158,689 bytes, sha256 `9f7db7c30ae934dbc816f75c507f3af4bdd29ced20b5f540530aece84bf0540b`
+- ✅ `obj_x_shadowTheatre_pastel_stage_curtain` → Art/Objects/obj_x_shadowTheatre_pastel_stage_curtain.png 860×900 RGBA (subject fills 82% of its box)
+
+**obj_plush_theatre_lamp.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 136,776 bytes, sha256 `d72b5c9628c3b21a61e06d5c14ee2f2a6aeee325d6813406edecd7f467e96ef7`
+- ✅ `obj_plush_theatre_lamp` → Art/Objects/obj_plush_theatre_lamp.png 597×900 RGBA (subject fills 59% of its box)
+
+**obj_pastel_domino_block.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 149,664 bytes, sha256 `066748e5713927e707b45bfb5d8276707bf0d217cde00d5d98dfabdaa3c414a0`
+- ✅ `obj_pastel_domino_block` → Art/Objects/obj_pastel_domino_block.png 548×900 RGBA (subject fills 92% of its box)
+
+**obj_tipped_watering_can.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 146,900 bytes, sha256 `7f6ff95adb596d16ef477121f4104ee0c1d950c5c85edf71a0729d87d6e28770`
+- ✅ `obj_tipped_watering_can` → Art/Objects/obj_tipped_watering_can.png 900×788 RGBA (subject fills 51% of its box)
+
+**obj_open_plush_box.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 158,084 bytes, sha256 `8a9436dba819f47c1d5d55f2c8e385c1ab4bffc649bee4f27accc80ddb7864f3`
+- ✅ `obj_open_plush_box` → Art/Objects/obj_open_plush_box.png 900×740 RGBA (subject fills 73% of its box)
+
+**obj_closed_plush_box.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 172,186 bytes, sha256 `945f1bc263f1419cd0840017e4749a71fe9736f2a777448236d2092699b95321`
+- ✅ `obj_closed_plush_box` → Art/Objects/obj_closed_plush_box.png 799×848 RGBA (subject fills 80% of its box)
+
+**obj_pastel_travel_suitcase.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 149,518 bytes, sha256 `b770add97b4a6f916c023545333de6022b357d00dce47c2d2d1f97b54250c54c`
+- ✅ `obj_pastel_travel_suitcase` → Art/Objects/obj_pastel_travel_suitcase.png 777×900 RGBA (subject fills 73% of its box)
+
+**obj_stitched_travel_passport.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 152,113 bytes, sha256 `ec35f410b5faa02896b2252fce115c6593bec92bf2f4f75565e45b32f74c84fd`
+- ✅ `obj_stitched_travel_passport` → Art/Objects/obj_stitched_travel_passport.png 647×900 RGBA (subject fills 91% of its box)
+
+**obj_x_roadSafetyTown_zebra_crossing.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 112,390 bytes, sha256 `1dec7170c50ccf125714df0cf0b80a9936fc86c3ad0e75e45e76ca4f9ec3ce01`
+- ✅ `obj_x_roadSafetyTown_zebra_crossing` → Art/Objects/obj_x_roadSafetyTown_zebra_crossing.png 900×442 RGBA (subject fills 72% of its box)
+
+**obj_pastel_traffic_signal.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 123,732 bytes, sha256 `a312ff56b611ea72e113e78ca88003c9e8c8d15dec11ad9dd7e79150cccaa129`
+- ✅ `obj_pastel_traffic_signal` → Art/Objects/obj_pastel_traffic_signal.png 456×900 RGBA (subject fills 63% of its box)
+
+**obj_x_memoryMansion_plush_window_shutter.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 142,353 bytes, sha256 `177bb5236616553adbf41f969b1cc66efc6298f0328d0faadf08a02497646b41`
+- ✅ `obj_x_memoryMansion_plush_window_shutter` → Art/Objects/obj_x_memoryMansion_plush_window_shutter.png 900×829 RGBA (subject fills 76% of its box)
+
+**obj_stitched_memory_key.jpg** (2026-12-10): JPEG 1024×1024 RGB no alpha, 98,419 bytes, sha256 `46975e5de303cf1acdfe62a0375d9cff1ada1bae152b0a67d1c48338529139cd`
+- ✅ `obj_stitched_memory_key` → Art/Objects/obj_stitched_memory_key.png 528×900 RGBA (subject fills 48% of its box)
