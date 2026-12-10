@@ -1,0 +1,117 @@
+{
+ "_doc": "Phase 4 of the ChatGPT per-game review: the 14 sensory games follow ChatGPT's spec (art/review/chatgpt_game_review/phase4_sensory.txt); scripts/check_phase4_sensory.py enforces it.",
+ "games": {
+  "bubblePop": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "chainPop": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "balloon": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "jelly": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "flush": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "soundboard": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "piano": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "fingerPaint": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "fireworks": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "kaleidoscope": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "spinningWheel": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "spaceZoom": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "peekaboo": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  },
+  "dinoStomp": {
+   "commit": "22d81d3",
+   "what": "touch feedback, squash, rate-limited sounds with pitch rules, replay timing and a calm version per ChatGPT's spec",
+   "tests": [
+    "SensoryPolishTests",
+    "check_phase4_sensory.py"
+   ]
+  }
+ }
+}
