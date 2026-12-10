@@ -33,4 +33,46 @@ final class DiscoverUniverseScene: QuizGameScene {
     override func drawChoice(_ choice: String, side: CGFloat) -> SKNode {
         pic(choice, side: side)
     }
+
+    // MARK: World (phase 1): a rocket climbs one stop of its journey up the dotted path for every right answer, each
+    // find joins the shelf on the other side, and a finished trip fills the sky with stars.
+    private var found: [String] = []
+    override var worldPicture: CGFloat { min(CL.prompt.height * 0.8, CL.prompt.width * 0.36, 260) * 2.3 }   // telescope + lens
+
+    private func stops(_ w: WorldSides, _ total: Int) -> [CGPoint] { WorldFX.shelfSlots(in: w.left, count: total + 1) }
+
+    override func buildWorld(_ node: SKNode, in w: WorldSides, steps: Int, of total: Int) {
+        if steps == 0 { found = [] }
+        let side = WorldFX.shelfSide(in: w.left, count: total + 1); guard side >= 22 else { return }
+        let path = stops(w, total)
+        for (k, p) in path.enumerated() {
+            let dot = SKShapeNode(circleOfRadius: k == path.count - 1 ? 7 : 5)
+            dot.fillColor = k <= steps ? PlayArt.gold : UIColor.white.withAlphaComponent(0.6); dot.strokeColor = .clear
+            dot.position = p; dot.name = "stop\(k)"; node.addChild(dot)
+        }
+        let rocket = PlayArt.sprite("universe_rocket", standIn: "🚀", side: side); rocket.name = "rocket"; rocket.zPosition = 2
+        rocket.position = path[min(steps, path.count - 1)]; node.addChild(rocket)
+        let shelf = WorldFX.shelfSlots(in: w.right, count: total), shelfSide = WorldFX.shelfSide(in: w.right, count: total)
+        if shelfSide >= 22 { for (k, key) in found.enumerated() where k < shelf.count { let it = pic(key, side: shelfSide); it.position = shelf[k]; node.addChild(it) } }
+    }
+
+    override func advanceWorld(_ node: SKNode, in w: WorldSides, to steps: Int, of total: Int) {
+        let s = shown, key = s.choices[s.answer]
+        let path = stops(w, total), shelf = WorldFX.shelfSlots(in: w.right, count: total), shelfSide = WorldFX.shelfSide(in: w.right, count: total)
+        let k = found.count; found.append(key)
+        (node.childNode(withName: "stop\(min(steps, path.count - 1))") as? SKShapeNode)?.fillColor = PlayArt.gold
+        if let rocket = node.childNode(withName: "rocket"), steps < path.count {
+            if CalmMotion.enabled { rocket.position = path[steps] }
+            else { rocket.run(.sequence([.moveBy(x: 0, y: -4, duration: 0.1), .move(to: path[steps], duration: 0.55), .scale(to: 1.1, duration: 0.1), .scale(to: 1, duration: 0.12)])) }
+        }
+        if shelfSide >= 22, k < shelf.count {
+            let it = pic(key, side: shelfSide); node.addChild(it)
+            if CalmMotion.enabled { it.position = shelf[k] }
+            else {
+                it.position = CL.choices.indices.contains(s.answer) ? CL.choices[s.answer] : shelf[k]; it.zPosition = 30; it.setScale(1.5)
+                it.run(.sequence([.wait(forDuration: 0.3), .group([.move(to: shelf[k], duration: 0.6), .scale(to: 1, duration: 0.6)]), .run { it.zPosition = 0 }]))
+            }
+        }
+        if steps >= total { WorldFX.play(.stars, in: node, band: w.band, seconds: 2) }   // the whole sky lights up for a finished trip
+    }
 }

@@ -58,3 +58,16 @@ extension GameWorldTests {
         }
     }
 }
+
+extension GameWorldTests {
+    func testTheRocketPathHasAStopForEveryAnswer() {
+        let r = CGRect(x: 0, y: 0, width: 90, height: 320)
+        for total in [4, 5] {
+            let path = WorldFX.shelfSlots(in: r, count: total + 1)
+            XCTAssertEqual(path.count, total + 1, "a start plus one stop per right answer")
+            XCTAssertEqual(Set(path.map(\.y)).count, path.count, "every answer moves the rocket")
+            XCTAssertTrue(zip(path, path.dropFirst()).allSatisfy { $0.y < $1.y }, "the rocket only climbs")
+        }
+        XCTAssertEqual(Set(UniverseGame.rounds.map { $0.choices[$0.answer] }).subtracting(UniverseGame.arts.keys), [], "every find has its own art")
+    }
+}
