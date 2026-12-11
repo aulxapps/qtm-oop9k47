@@ -1,6 +1,6 @@
 {
  "group": "oopsy",
- "note": "Owner homepage direction, 5 Dec 2026. Shown only with -devGames YES -devOopsyHome YES.",
+ "note": "Owner homepage direction, 5 Dec 2026. The Oopsy home is the home for every child since the owner’s decision of 11 Dec 2026 (old playroom home only with -devGames YES -devClassicHome YES).",
  "files": {
   "oopsy_home_plate": {
    "source": "art/review/oopsy/source/oopsy_home_plate.png",
@@ -9,7 +9,7 @@
    "bundled_sha256": "a62b34f580badf51b671f13c9cf15b1a9464a697a1076cf1d3a9d87764aa9a85",
    "bundled_bytes": 518726,
    "made_from": "re-encoded as JPEG quality 92, same pixels size",
-   "status": "pending owner approval; developer-only (Oopsy preview)"
+   "status": "approved by the owner 11 Dec 2026 (the Oopsy home is the home for every child)"
   },
   "oopsy_doorway_fun": {
    "source": "art/review/oopsy/source/oopsy_doorway_fun.png",
@@ -18,7 +18,7 @@
    "bundled_sha256": "f5857867ffb009bc0fe46eeb3db9a6b881e12ef5bde0de00c9978933bef1c525",
    "bundled_bytes": 3718248,
    "made_from": "same PNG, losslessly re-compressed",
-   "status": "pending owner approval; developer-only (Oopsy preview)"
+   "status": "approved by the owner 11 Dec 2026 (the Oopsy home is the home for every child)"
   },
   "oopsy_doorway_learning": {
    "source": "art/review/oopsy/source/oopsy_doorway_learning.png",
@@ -27,7 +27,7 @@
    "bundled_sha256": "51a9aee41b30e15863aa2341af3707a2e3543275aa36f2d62bb0438c34289ddf",
    "bundled_bytes": 4081204,
    "made_from": "same PNG, losslessly re-compressed",
-   "status": "pending owner approval; developer-only (Oopsy preview)"
+   "status": "approved by the owner 11 Dec 2026 (the Oopsy home is the home for every child)"
   },
   "oopsy_library_fun_bg": {
    "source": "art/review/oopsy/source/oopsy_library_fun_bg.png",
@@ -36,7 +36,7 @@
    "bundled_sha256": "d364b9a195e14df22ec97f87a61979d04251327dc6fba809746e72410e3a9747",
    "bundled_bytes": 790508,
    "made_from": "re-encoded as JPEG quality 88, same pixels size",
-   "status": "pending owner approval; developer-only (Oopsy preview)"
+   "status": "approved by the owner 11 Dec 2026 (the Oopsy home is the home for every child)"
   },
   "oopsy_library_learning_bg": {
    "source": "art/review/oopsy/source/oopsy_library_learning_bg.png",
@@ -45,7 +45,7 @@
    "bundled_sha256": "a159375b31040598fcf4002e2a909975d4e8283d8438e69a670fd5172cd1f9d2",
    "bundled_bytes": 895304,
    "made_from": "re-encoded as JPEG quality 88, same pixels size",
-   "status": "pending owner approval; developer-only (Oopsy preview)"
+   "status": "approved by the owner 11 Dec 2026 (the Oopsy home is the home for every child)"
   },
   "oopsy_home_bg": {
    "source": "art/review/oopsy/source/oopsy_home_bg.png",
@@ -53,8 +53,8 @@
    "bundled": "PoopMachine/Art/Oopsy/oopsy_home_bg.jpg",
    "bundled_sha256": "e291ccb6c4d4fc9acf9208b0d7c3b237be1586cba4b9fdec6016cb035eb12241",
    "bundled_bytes": 325789,
-   "made_from": "resized 2732\u21921536 (Lanczos) and re-encoded as JPEG quality 86: it is only shown softly blurred around the plate",
-   "status": "pending owner approval; developer-only (Oopsy preview)"
+   "made_from": "resized 2732→1536 (Lanczos) and re-encoded as JPEG quality 86: it is only shown softly blurred around the plate",
+   "status": "approved by the owner 11 Dec 2026 (the Oopsy home is the home for every child)"
   }
  }
 }

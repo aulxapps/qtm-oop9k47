@@ -23,7 +23,7 @@ check('MascotState.blend(' in MS and 'MascotState.isBlinking(' in MS and 'opacit
 check('GrownUpUnlockPill' in NAV and 'PremiumFlow(startAtGate: true)' in NAV, 'grown-up gate route changed')
 check('accessibilityLabel("Home")' in LIB and 'accessibilityLabel("Go to \\(target.title)")' in LIB, 'library navigation labels changed')
 check('No purchase prompts for children' in LIB, 'locked covers must not prompt children to buy')
-check(re.search(r'if OopsyBrand\.showsOopsyHome \{\s*OopsyHomeView\(\)', NAV) and 'HomeView()' in NAV, 'the approved Home must stay the default')
+check(re.search(r'if OopsyBrand\.showsOopsyHome \{\s*OopsyHomeView\(\)', NAV) and 'HomeView()' in NAV, 'the Oopsy home must be the home, with the old home kept for developers')
 if __name__ == '__main__':
     for f in FAILS: print('FAIL', f)
     print(f'Worlds + living Oopsy: {len(FAILS)} fails')

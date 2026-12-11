@@ -20,9 +20,10 @@ final class WonderverseUITests: XCTestCase {
 
     func testHomeOffersLearnAndFunToVoiceOver() {
         let app = launch([])
-        XCTAssertTrue(app.otherElements["home"].waitForExistence(timeout: 10) || app.descendants(matching: .any)["home"].exists)
-        XCTAssertTrue(app.descendants(matching: .any)["home.learn"].exists)
-        XCTAssertTrue(app.descendants(matching: .any)["home.fun"].exists)
+        // The Oopsy home (owner approval 11 Dec 2026): LEARNING and FUN doors, Oopsy and the two gated corners.
+        XCTAssertTrue(app.descendants(matching: .any)["oopsy.door.learning"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.descendants(matching: .any)["oopsy.door.fun"].exists)
+        XCTAssertTrue(app.descendants(matching: .any)["oopsy.mascot"].exists)
         snap(app, "home")
     }
 

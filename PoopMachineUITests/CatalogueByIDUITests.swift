@@ -195,7 +195,7 @@ final class CatalogueByIDUITests: XCTestCase {
         // a planned id is not a route: asking for it lands on the homepage (nothing to check while nothing is planned)
         guard let firstPlanned = Self.planned.first else { return }
         let app = launch(["-devGames", "YES", "-startScreen", "game:\(firstPlanned.id)"])
-        XCTAssertTrue(el(app, "home").waitForExistence(timeout: 10))
+        XCTAssertTrue(el(app, "oopsy.door.learning").waitForExistence(timeout: 10))   // the Oopsy home
         XCTAssertFalse(el(app, "back").exists)
     }
 }

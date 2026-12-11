@@ -65,10 +65,10 @@ struct WonderverseRootView: View {
             switch nav.screen {
             case .home:
                 if OopsyBrand.showsOopsyHome {
-                    OopsyHomeView()                   // developer-only Oopsy home, pending the owner's review
+                    OopsyHomeView()                   // the home (owner approval 11 Dec 2026)
                         .transition(.opacity)
                 } else {
-                    HomeView()
+                    HomeView()                        // old playroom home: developers only (-devClassicHome)
                         .transition(.opacity)
                 }
             case .library(let world):

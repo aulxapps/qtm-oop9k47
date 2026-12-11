@@ -1,8 +1,11 @@
-"""Developer-only Oopsy home (owner direction, 5 Dec 2026): mirrors OopsyHomeLayout across the 14 window shapes and
+"""The Oopsy home (owner direction 5 Dec 2026; the home for every child since 11 Dec 2026): mirrors OopsyHomeLayout across the 14 window shapes and
 checks the wiring that keeps it safe. Exports FAILS for scripts/check_logic.py.
 - both doors fully inside the safe area, at least 96 pt wide, never under the corner buttons or the title;
 - Oopsy peeks in a gap of at least 40 pt between the doors; corner buttons are 60 pt and inside the safe area;
-- the Oopsy home shows only with -devGames AND -devOopsyHome; the approved HomeView stays the default;
+- the Oopsy home is the home for everyone; the old playroom home only with -devGames AND -devClassicHome; the unapproved
+  preview sounds only with -devGames AND -devOopsyHome;
+- every composition (approved square plate, portrait and landscape redesigns) keeps its key content inside the safe area
+  on all 14 windows, with doors at least 88 pt wide, corner touch areas at least 48 pt, and soft joins only on inner edges;
 - doors open the existing LEARN / FUN libraries through AppNav (same catalogue, stable IDs); taps are blocked while a
   door opens; the entrance lasts 1.2-1.8 s (a short fade under Reduce Motion); the welcome banner never takes touches;
 - the corner buttons use the existing 3-second hold and parental gate; speech goes through Phonics (sound controls);
@@ -42,8 +45,9 @@ for name, (W, H, (t, b, l, r)) in G.windows().items():
     check(not G.inter(box(L['grownUps']), box(L['settings'])), f'{name}: the corner buttons overlap')
     widths.append(L['fun'][2])
 # switch, routing, transition and safety needles
-check('GameCatalog.showsInDevelopment && UserDefaults.standard.bool(forKey: "devOopsyHome")' in brand, 'the Oopsy home is not behind both developer switches')
-check(re.search(r'if OopsyBrand\.showsOopsyHome \{\s*OopsyHomeView\(\).*?\} else \{\s*HomeView\(\)', nav, re.S) is not None, 'the approved HomeView is not the default home')
+check('!(GameCatalog.showsInDevelopment && UserDefaults.standard.bool(forKey: "devClassicHome"))' in brand, 'the Oopsy home is not the home for everyone (old home only behind -devGames + -devClassicHome)')
+check('static var showsDevPreview: Bool {\n        GameCatalog.showsInDevelopment && UserDefaults.standard.bool(forKey: "devOopsyHome")' in brand, 'the preview-sound switch is not behind both developer switches')
+check(re.search(r'if OopsyBrand\.showsOopsyHome \{\s*OopsyHomeView\(\).*?\} else \{\s*HomeView\(\)', nav, re.S) is not None, 'the Oopsy home is not chosen first in AppNav')
 check('AppNav.shared.open(d.world)' in home and 'var world: World { self == .fun ? .fun : .learn }' in brand, 'doors do not open the existing libraries')
 check('guard opening == nil else { return }' in home and '.disabled(opening != nil)' in home, 'double taps are not blocked while a door opens')
 secs = lambda n: float(re.search(rf'{n} = ([\d.]+)', home).group(1))
@@ -92,18 +96,18 @@ for name, (W, H, (t, b, l, r)) in G.windows().items():
         check(abs((x0 + dd / 2) - cx) <= dd / 2 and abs((y0 + dd / 2) - cy) <= dd / 2, f'{name}: a corner touch area no longer covers its painted button')
     pdoor.append(min(fd[2], ld[2]) * k)
 check('if let plate = OopsyPlate.image { OopsyPlateHome(plate: plate) } else { OopsyDrawnHome() }' in home, 'the Oopsy home does not use the owner\'s plate first')
-check('OopsyPlate.leaf(d)' in plate and 'cg.cropping(to:' in plate, 'the opening door is not cut from the plate (it would not match the scene at rest)')
+check('static func leaf(_ d: OopsyDoor) -> UIImage? { OopsyHomeComposition.square.leaf(d) }' in plate and 'cg.cropping(to:' in R('PoopMachine/Wonderverse/Oopsy/OopsyHomeArt.swift'), 'the opening door is not cut from the plate (it would not match the scene at rest)')
 check(plate.count('.disabled(opening != nil)') == 1 and plate.count('guard opening == nil else { return }') == 2, 'plate: double taps not blocked')
 check('paused: CalmMotion.enabled' in plate and 'CalmMotion.enabled ? 0.45' in plate and 'if !CalmMotion.enabled { withAnimation(.easeInOut(duration: 2.4).repeatForever' in plate, 'plate: glow or stars move under Reduce Motion')
 check('accessibilityIdentifier("oopsy.door.\\(d.rawValue)")' in plate and 'OopsyGateButton(symbol: "person.2.fill", label: "Grown-ups", id: "oopsy.grownups", painted: true)' in plate, 'plate: doors or corner buttons lack their accessible touch areas')
 lib = R('PoopMachine/Wonderverse/Library/LibraryView.swift')
-check('if OopsyBrand.showsOopsyHome, let img = ArtLoader.image(world == .fun ? "oopsy_library_fun_bg" : "oopsy_library_learning_bg")' in lib, 'the Oopsy library scenes are not behind the developer switch')
+check('if OopsyBrand.showsOopsyHome, let img = ArtLoader.image(world == .fun ? "oopsy_library_fun_bg" : "oopsy_library_learning_bg")' in lib, 'the Oopsy library scenes do not follow the Oopsy home')
 import hashlib
 prov = json.load(open(os.path.join(ROOT, 'art/review/oopsy/provenance.json')))['files']
 for n, v in prov.items():
     check(os.path.exists(os.path.join(ROOT, v['bundled'])) and hashlib.sha256(open(os.path.join(ROOT, v['bundled']), 'rb').read()).hexdigest() == v['bundled_sha256'], f'{n}: bundled file differs from its record')
     check(hashlib.sha256(open(os.path.join(ROOT, v['source']), 'rb').read()).hexdigest() == v['source_sha256'], f'{n}: kept original differs from its record')
-    check('pending' in v['status'], f'{n} is marked approved')
+    check('pending' in v['status'] or 'approved by the owner 11 Dec 2026' in v['status'], f'{n}: status is neither pending nor the owner\'s 11 Dec approval')
 check(not any(f.startswith('oopsy') for d in ('Home', 'Characters') for f in os.listdir(os.path.join(ROOT, 'PoopMachine/Art', d))), 'an Oopsy file sits in the approved Home or character folders')
 # nothing outside the brief changed: bundle IDs, purchase product IDs, release workflow
 # Store.swift: the owner approved OOPSY Premium subscriptions (6 Dec 2026); its identifiers are guarded by check_premium_gate.py
@@ -111,8 +115,69 @@ diff = subprocess.run(['git', 'diff', 'HEAD', '--', 'project.yml', '.github/work
 _changed = [l for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) and 'CFBundleDisplayName' not in l and 'poopmachine' not in l and 'bundleIdPrefix' not in l and 'DEVELOPMENT_TEAM: J9D6X4NNFA' not in l and 'shared: true' not in l and 'target schemes are shared by default' not in l]   # owner-approved: display name, and the placeholder replaced by the real App Store bundle ID (6 Dec 2026)   # the owner-approved display-name rename is the one allowed edit
 check(not _changed, 'project settings, store identifiers or workflows changed with the Oopsy work')
 check(re.search(r'PRODUCT_BUNDLE_IDENTIFIER: com\.deepaul\.poopmachine\s', open(os.path.join(ROOT, 'project.yml')).read()) is not None, 'bundle identifier must stay com.deepaul.poopmachine (App Store app 6841932192)')
+# ---- orientation-specific compositions (OopsyHomeArt.swift): hit-box contract, safe-area fit, soft joins ----
+artsrc = R('PoopMachine/Wonderverse/Oopsy/OopsyHomeArt.swift')
+def _comp(name):
+    blk = artsrc.split(f'static let {name} = OopsyHomeComposition(')[1].split('measured:')[0]
+    R4 = lambda k: tuple(float(v) for v in re.search(rf'\b{k}: CGRect\(x: ([\d.]+), y: ([\d.]+), width: ([\d.]+), height: ([\d.]+)\)', blk).groups())
+    P2 = lambda k: tuple(float(v) for v in re.search(rf'\b{k}: CGPoint\(x: ([\d.]+), y: ([\d.]+)\)', blk).groups())
+    F1 = lambda k: float(re.search(rf'\b{k}: ([\d.]+)', blk).group(1))
+    px = tuple(float(v) for v in re.search(r'pixels: CGSize\(width: ([\d.]+), height: ([\d.]+)\)', blk).groups())
+    art = re.search(r'art: "(\w+)"', blk).group(1)
+    return dict(art=art, px=px, keep=R4('keep'), fun=R4('funDoor'), learn=R4('learnDoor'), funPlay=P2('funPlay'), learnPlay=P2('learnPlay'),
+                pr=F1('playRadius'), gu=P2('grownUps'), st=P2('settings'), cr=F1('cornerRadius'), oopsy=R4('oopsy'))
+_sq = dict(art='oopsy_home_plate', px=(PS, PS), keep=(0, 0, PS, PS), fun=fd, learn=ld, funPlay=pt('funPlay'), learnPlay=pt('learnPlay'), pr=pr,
+           gu=pt('grownUps'), st=pt('settings'), cr=cr, oopsy=om)
+check('static let square = OopsyHomeComposition(' in artsrc and 'funDoor: OopsyPlate.funDoor' in artsrc and 'measured: true)' in artsrc, 'the square composition does not reuse the measured plate numbers')
+for nm, want in (('portrait', ('oopsy_home_portrait', (1024.0, 1536.0))), ('landscape', ('oopsy_home_landscape', (1536.0, 1024.0)))):
+    c = _comp(nm); check((c['art'], c['px']) == want, f'{nm}: asset name or size differs from the contract {want}')
+def _place(kmin, klen, alen, smin, slen, wlen, k):
+    v = smin + slen / 2 - (kmin + klen / 2) * k; lo, hi = smin - kmin * k, smin + slen - (kmin + klen) * k
+    v = min(max(v, lo), hi)
+    if alen >= wlen - .5:
+        clo, chi = max(lo, wlen - alen), min(hi, 0)
+        if clo <= chi: v = min(max(v, clo), chi)
+    return v
+def layout(c, W, H, t, b, l, r):
+    sx, sy, sw, sh = l, t, W - l - r, H - t - b
+    k = max(0, min(max(W / c['px'][0], H / c['px'][1]), min(sw / c['keep'][2], sh / c['keep'][3])))
+    aw, ah = c['px'][0] * k, c['px'][1] * k
+    ox = _place(c['keep'][0], c['keep'][2], aw, sx, sw, W, k); oy = _place(c['keep'][1], c['keep'][3], ah, sy, sh, H, k)
+    return ox, oy, aw, ah, k
+for wn, (W, H, (t, b, l, r)) in G.windows().items():
+    ox, oy, aw, ah, k = layout(_sq, W, H, t, b, l, r); sw, sh = W - l - r, H - t - b; side = min(sw, sh)
+    check(abs(aw - side) < .01 and abs(ox - (l + (sw - side) / 2)) < .01 and abs(oy - (t + (sh - side) / 2)) < .01, f'{wn}: the approved square plate is no longer fitted and centred as before')
+_rows = []
+for nm, c in (('square', _sq), ('portrait', _comp('portrait')), ('landscape', _comp('landscape'))):
+    K = c['keep']; KB = (K[0], K[1], K[0] + K[2], K[1] + K[3])
+    for d, pl in (('fun', 'funPlay'), ('learn', 'learnPlay')):
+        D = c[d]; check(G.inside((D[0], D[1], D[0] + D[2], D[1] + D[3]), KB), f'{nm}: {d} door outside the keep region')
+        check(D[0] + c['pr'] <= c[pl][0] <= D[0] + D[2] - c['pr'] and D[1] <= c[pl][1] <= D[1] + D[3], f'{nm}: {d} play button outside its door')
+        O = c['oopsy']; check(not G.inter((O[0], O[1], O[0] + O[2], O[1] + O[3]), (D[0], D[1], D[0] + D[2], D[1] + D[3])), f'{nm}: Oopsy overlaps the {d} door')
+    dmin = 1e9; covered = 0
+    n_win = 0
+    for wn, (W, H, (t, b, l, r)) in G.windows().items():
+        if (nm == 'portrait' and W > H) or (nm == 'landscape' and H >= W): continue   # each redesign is only used in its own orientation
+        n_win += 1
+        ox, oy, aw, ah, k = layout(c, W, H, t, b, l, r); S = (l, t, W - r, H - b)
+        kb = (ox + K[0] * k, oy + K[1] * k, ox + (K[0] + K[2]) * k, oy + (K[1] + K[3]) * k)
+        check(G.inside(kb, S), f'{nm} on {wn}: key content (wordmark, Oopsy, doors, buttons) leaves the safe area')
+        for d in ('fun', 'learn'): dmin = min(dmin, c[d][2] * k); check(c[d][2] * k >= 88, f'{nm} on {wn}: {d} door only {c[d][2] * k:.0f} pt wide')
+        bx = (max(ox, l), max(oy, t), min(ox + aw, W - r), min(oy + ah, H - b))
+        for p in (c['gu'], c['st']):
+            dd = max(48, c['cr'] * 2 * k); cx, cy = ox + p[0] * k, oy + p[1] * k
+            x0 = min(max(cx - dd / 2, bx[0]), bx[2] - dd); y0 = min(max(cy - dd / 2, bx[1]), bx[3] - dd)
+            check(G.inside((x0, y0, x0 + dd, y0 + dd), S), f'{nm} on {wn}: a corner touch area leaves the safe area')
+            check(x0 - .5 <= cx <= x0 + dd + .5 and y0 - .5 <= cy <= y0 + dd + .5, f'{nm} on {wn}: a corner touch area misses its painted button')
+        covered += ox <= .5 and oy <= .5 and ox + aw >= W - .5 and oy + ah >= H - .5
+    _rows.append(f'{nm} on {n_win} windows: doors >= {dmin:.0f} pt, fills the screen on {covered}')
+check('.modifier(OopsyFeather(layout: L))' in plate and 'origin.x > 1, origin.x + size.width < window.width - 1' in artsrc, 'the soft join is missing or not limited to inner edges')
+check('OopsyHomeComposition.pick(width: geo.size.width, height: geo.size.height)' in plate and 'let preferred = height >= width ? portrait : landscape' in artsrc
+      and 'return has(preferred.art) ? preferred : square' in artsrc, 'the home does not pick the orientation picture (with the approved plate as fallback)')
+check('L.composition.leaf(d)' in plate and 'let C = L.composition, rim = L.rect(C.rim(d))' in plate, 'door leaf or glow does not follow the chosen composition')
+print('Oopsy compositions: ' + '; '.join(_rows))
 print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch areas {min(pdoor):.0f}-{max(pdoor):.0f} pt wide), leaves cut from the plate, glow and stars still under Reduce Motion, {len(prov)} pending files match their records; drawn stand-in: layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
-      f'never under the corner buttons or title), behind -devGames + -devOopsyHome with the approved home as default, '
+      f'never under the corner buttons or title), the home for every child (old home only with -devGames + -devClassicHome), '
       f'doors open the existing libraries, entrance {total:.2f} s (fade under Reduce Motion), double taps blocked, '
       f'welcome spoken via Phonics and announced, banner never takes touches, gate via the 3-second hold')
 
@@ -164,7 +229,7 @@ if True:
             if _f in _vn: FAILS.append(f'voice auditions: {_f} is bundled before the owner chose it and its rights were cleared')
 if len(_man['files']) != 14 or not _man['status'].startswith('awaiting'): FAILS.append('oopsy preview sounds: expected 14 pending files')
 _aud = R('PoopMachine/Wonderverse/Oopsy/OopsyAudio.swift')
-if 'static var enabled: Bool { OopsyBrand.showsOopsyHome }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')
+if 'static var enabled: Bool { OopsyBrand.showsDevPreview }' not in _aud: FAILS.append('oopsy preview sounds are not behind the developer preview switch')
 if re.search(r'case \.(homeGreeting|welcomeFun|welcomeLearning|mascotGiggle|signatureLaugh): return \[\(', _aud): FAILS.append('oopsy preview sounds stand in for a voice cue')
 if 'musicEnds > Date()' not in _aud or 'maxEffects' not in _aud: FAILS.append('oopsy preview: narration could overlap the jingle or effects could pile up')
 for _d, _, _fs in os.walk(os.path.join(ROOT, 'PoopMachine')):

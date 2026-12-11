@@ -1,7 +1,7 @@
 import Foundation
 import CoreGraphics
 
-/// The owner's brand direction of 5 Dec 2026. It is used only by the developer-only Oopsy home until Deep approves it.
+/// The owner's brand direction of 5 Dec 2026; the Oopsy home is the home for everyone since the owner's approval on 11 Dec 2026.
 /// Deliberately NOT changed here: the bundle display name, bundle IDs, App Store name, purchase identifiers and release
 /// settings (those change only with the owner's explicit approval, together with App Store Connect).
 enum OopsyBrand {
@@ -12,8 +12,14 @@ enum OopsyBrand {
     static let tagline = "Oops! I’m Learning!"
     static let signature = "Oopsy! Let’s try again!"
 
-    /// Developer switch: `-devGames YES` AND `-devOopsyHome YES`. Children never see the Oopsy home before approval.
+    /// The Oopsy home (owner's own picture: OOPSY title, Oopsy between the FUN and LEARNING doors) is the home every
+    /// child sees (owner, 11 Dec 2026: only the OOPSY name and Oopsy on the home). The old playroom home stays in
+    /// the source only for developers: `-devGames YES -devClassicHome YES`.
     static var showsOopsyHome: Bool {
+        !(GameCatalog.showsInDevelopment && UserDefaults.standard.bool(forKey: "devClassicHome"))
+    }
+    /// Developer switch for the unapproved Oopsy preview sounds: `-devGames YES` AND `-devOopsyHome YES`. Off for children.
+    static var showsDevPreview: Bool {
         GameCatalog.showsInDevelopment && UserDefaults.standard.bool(forKey: "devOopsyHome")
     }
 }

@@ -1,10 +1,10 @@
 import SwiftUI
 import UIKit
 
-/// Developer-only Oopsy home (owner direction, 5 Dec 2026): a bright garden, Oopsy peeking between two big arched doors.
+/// The Oopsy home (owner direction 5 Dec 2026, made the home for everyone 11 Dec 2026): a bright garden, Oopsy peeking between two big arched doors.
 /// Tapping a door swings its leaf open on the hinge, then the view moves forward through the doorway (about 1.4 s,
 /// gentle easing; under Reduce Motion a short cross-fade instead), says the welcome and opens that world's library.
-/// Shown only with `-devGames YES -devOopsyHome YES`; the approved home stays the default.
+/// The home for every child; the old playroom home is shown only with `-devGames YES -devClassicHome YES`.
 struct OopsyHomeView: View {
     static let leafSeconds = 0.6, moveDelay = 0.45, moveSeconds = 0.9, calmSeconds = 0.35
     static var totalSeconds: Double { CalmMotion.enabled ? calmSeconds + 0.05 : moveDelay + moveSeconds + 0.05 }

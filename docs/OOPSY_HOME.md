@@ -1,4 +1,4 @@
-# OOPSY — Oops! I’m Learning!: developer preview (Oopsy home)
+# OOPSY — Oops! I’m Learning!: the Oopsy home
 
 This follows Deep's owner direction of 5 Dec 2026:
 - **Name:** OOPSY — Oops! I’m Learning! (renamed 5 Dec 2026 from “Oopsy’s Fun & Learning World”; app icon label “OOPSY”)
@@ -12,6 +12,46 @@ Everything here is **developer-only and pending Deep's review**.
 - The bundle display name, bundle IDs, App Store name and release settings are unchanged. Renaming the shipped app is a separate step for Deep, together with App Store Connect.
 
 **Turn it on:** `-devGames YES -devOopsyHome YES` (with `-skipWelcome YES` for quick checks).
+
+## Owner decision (11 Dec 2026): the Oopsy home is the home
+
+- The Oopsy home is the home every child sees. The old playroom home ("Poop Machine" title, Plop on a cloud) stays in the source for developers only: `-devGames YES -devClassicHome YES`.
+- The 14 unapproved preview sounds stay developer-only behind their own switch: `-devGames YES -devOopsyHome YES` (`OopsyBrand.showsDevPreview`).
+- The libraries use `oopsy_library_fun_bg` / `oopsy_library_learning_bg` behind the covers, matching the doors.
+
+### iPhone and iPad redesign: asset names and hit-box contract
+
+**Approved original (image-to-image reference):** `PoopMachine/Art/Oopsy/oopsy_home_plate.jpg`, 1254 × 1254. The kept original is `art/review/oopsy/source/oopsy_home_plate.png`. The garden without doors or Oopsy is `PoopMachine/Art/Oopsy/oopsy_home_bg.jpg`, 1536 × 1536.
+
+**Target assets.** Bundle them in `PoopMachine/Art/Oopsy/`. Without them the approved square plate is used everywhere.
+
+| Asset | Pixels | Used for | Must always stay visible (`keep`, art pixels) |
+|---|---|---|---|
+| `oopsy_home_portrait.png` (or .jpg) | 1024 × 1536 | Every portrait window. iPhone crops the sides; iPad shows it whole. | x 194–830, y 100–1340 (centre 62 % of the width; 7 % sky above) |
+| `oopsy_home_landscape.png` (or .jpg) | 1536 × 1024 | Every landscape window. iPhone crops the top and bottom. | x 230–1306, y 174–850 (centre 70 % × 66 %) |
+
+**Choosing a picture.** The window's own shape decides: height ≥ width means portrait, otherwise landscape. Device type is never used. If a picture is missing, the approved plate is used instead.
+
+**Placement.** One rule applies to every window (`OopsyPlateLayout.compute`):
+1. The `keep` region is always wholly inside the safe area. That clears the status bar, Dynamic Island, notch, home indicator and the iPhone Duo hinge side.
+2. Within that limit, the picture is as large as possible, up to filling the window. The scenery outside `keep` may be cropped.
+3. Where it cannot fill the window, the garden shows around it: sky above, lawn below and garden at the sides. Only the picture's inner edges fade into it, over 7 % of its shorter side.
+
+**Hit boxes.** All values are in the art's own pixels (top-left origin) in `OopsyHomeComposition`, and are mapped to points with `L.rect` and `L.point`:
+- the FUN and LEARNING door leaves (touch area; the leaf that swings open is cut from exactly this rectangle);
+- the glowing rims;
+- the play-button centres and radius (each must lie inside its door);
+- the Grown-ups and Settings centres and radius (touch area at least 48 pt, kept inside both the picture and the safe area);
+- Oopsy's rectangle (must not overlap a door);
+- up to 8 star points in open sky.
+
+The portrait and landscape numbers are **placeholders from the brief** (`measured: false`). When the pictures arrive, measure every value on the delivered art the same way as the plate (1254 px), set `measured: true`, and run `scripts/check_oopsy.py`.
+
+**Checks.**
+- `scripts/check_oopsy.py` mirrors the layout on all 14 window shapes. Each redesign is checked only in its own orientation; the plate is checked everywhere.
+- It checks that key content stays inside the safe area, that doors are at least 88 pt wide, and that corner touch areas are at least 48 pt and cover their painted buttons.
+- It checks that the plate's fit is unchanged.
+- `PoopMachineTests/OopsyHomeTests.swift` holds the same contract as unit tests (12 windows, including iPhone Duo in both orientations).
 
 ## Owner correction (5 Dec 2026): the full homepage plate
 

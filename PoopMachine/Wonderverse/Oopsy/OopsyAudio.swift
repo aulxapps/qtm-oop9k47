@@ -67,8 +67,8 @@ enum OopsyPreviewSound: String, CaseIterable {
 }
 
 enum OopsyPreviewAudio {
-    /// Developer-only: the same switch as the Oopsy home preview (-devGames plus -devOopsyHome). Off for every child.
-    static var enabled: Bool { OopsyBrand.showsOopsyHome }
+    /// Developer-only (-devGames plus -devOopsyHome). Off for every child, even though the Oopsy home is now the home.
+    static var enabled: Bool { OopsyBrand.showsDevPreview }
     /// Gentler than approved cues: preview files are drafts and have not had device listening QA.
     static let gain: Float = 0.55
     /// At most this many effects at once, so funny sounds never pile up.

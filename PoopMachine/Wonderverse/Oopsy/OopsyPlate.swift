@@ -24,35 +24,8 @@ enum OopsyPlate {
     static func hingeLeading(_ d: OopsyDoor) -> Bool { d == .fun }
 
     static var image: UIImage? { ArtLoader.image(art) }
-    private static var crops: [OopsyDoor: UIImage] = [:]
-    /// The painted leaf cut out of the plate itself, so the opening door is pixel-identical to the scene at rest.
-    static func leaf(_ d: OopsyDoor) -> UIImage? {
-        if let c = crops[d] { return c }
-        guard let img = image, let cg = img.cgImage else { return nil }
-        let k = CGFloat(cg.width) / size, r = door(d)
-        guard let cut = cg.cropping(to: CGRect(x: r.minX * k, y: r.minY * k, width: r.width * k, height: r.height * k)) else { return nil }
-        let u = UIImage(cgImage: cut); crops[d] = u; return u
-    }
-}
-
-/// Fits the square plate inside the safe area, centred, never stretched or cropped. Outside the square the plate is
-/// extended by a soft blurred copy, so no key content is lost in portrait or landscape.
-struct OopsyPlateLayout: Equatable {
-    var side: CGFloat
-    var origin: CGPoint
-    static func compute(width: CGFloat, height: CGFloat, top: CGFloat, bottom: CGFloat, leading: CGFloat, trailing: CGFloat) -> OopsyPlateLayout {
-        let w = max(0, width - leading - trailing), h = max(0, height - top - bottom), side = min(w, h)
-        return OopsyPlateLayout(side: side, origin: CGPoint(x: leading + (w - side) / 2, y: top + (h - side) / 2))
-    }
-    var k: CGFloat { side / OopsyPlate.size }
-    func rect(_ r: CGRect) -> CGRect { CGRect(x: origin.x + r.minX * k, y: origin.y + r.minY * k, width: r.width * k, height: r.height * k) }
-    func point(_ p: CGPoint) -> CGPoint { CGPoint(x: origin.x + p.x * k, y: origin.y + p.y * k) }
-    /// A round corner button's touch area: the painted circle, but never smaller than 48 pt.
-    func corner(_ p: CGPoint) -> CGRect {
-        let c = point(p), d = max(48, OopsyPlate.cornerRadius * 2 * k)
-        let x = min(max(c.x - d / 2, origin.x), origin.x + side - d), y = min(max(c.y - d / 2, origin.y), origin.y + side - d)   // kept inside the plate
-        return CGRect(x: x, y: y, width: d, height: d)
-    }
+    /// The painted leaf cut out of the plate itself (see OopsyHomeComposition.leaf).
+    static func leaf(_ d: OopsyDoor) -> UIImage? { OopsyHomeComposition.square.leaf(d) }
 }
 
 /// The plate home: the painted scene at rest, gentle breathing glow on the door rims and play buttons, a few slow
@@ -71,30 +44,33 @@ struct OopsyPlateHome: View {
 
     var body: some View {
         GeometryReader { geo in
+            let C = OopsyHomeComposition.pick(width: geo.size.width, height: geo.size.height)
             let L = OopsyPlateLayout.compute(width: geo.size.width, height: geo.size.height,
-                                             top: SafeArea.top, bottom: SafeArea.bottom, leading: SafeArea.leading, trailing: SafeArea.trailing)
-            let anchor = opening.map { d -> UnitPoint in let r = L.rect(OopsyPlate.door(d)); return UnitPoint(x: r.midX / max(1, geo.size.width), y: r.midY / max(1, geo.size.height)) } ?? .center
+                                             top: SafeArea.top, bottom: SafeArea.bottom, leading: SafeArea.leading, trailing: SafeArea.trailing,
+                                             composition: C)
+            let art = C.image ?? plate
+            let anchor = opening.map { d -> UnitPoint in let r = L.rect(C.door(d)); return UnitPoint(x: r.midX / max(1, geo.size.width), y: r.midY / max(1, geo.size.height)) } ?? .center
             ZStack(alignment: .topLeading) {
                 ZStack(alignment: .topLeading) {
-                    // The plate extended softly to every window shape (no stretching, no cropping of the square): mirrored,
-                    // blurred copies of its own edges continue the sky above, the flowers below and the garden at the sides.
-                    OopsyPlateExtension(plate: plate, layout: L)
+                    // The matching garden wherever the picture does not cover the window (sky above, lawn below, garden at the sides).
+                    OopsyPlateExtension(plate: art, layout: L)
                         .frame(width: geo.size.width, height: geo.size.height).clipped()
                         .accessibilityHidden(true)
-                    Image(uiImage: plate).resizable()
-                        .frame(width: L.side, height: L.side)
-                        .position(x: L.origin.x + L.side / 2, y: L.origin.y + L.side / 2)
+                    Image(uiImage: art).resizable()
+                        .frame(width: L.size.width, height: L.size.height)
+                        .modifier(OopsyFeather(layout: L))                                    // soft join with the garden
+                        .position(x: L.frame.midX, y: L.frame.midY)
                         .accessibilityHidden(true)
                     ForEach(OopsyDoor.allCases) { d in glow(d, L) }
                     OopsyTwinkles(layout: L).allowsHitTesting(false).accessibilityHidden(true)
                     ForEach(OopsyDoor.allCases) { d in doorway(d, L) }
                     if let p = moment?.prop {
-                        let r = L.rect(OopsyPlate.oopsy)
+                        let r = L.rect(C.oopsy)
                         Text(p).font(.system(size: r.width * 0.3)).position(x: r.midX, y: r.minY + r.height * 0.08)
                             .allowsHitTesting(false).accessibilityHidden(true)
                     }
                     // Oopsy: a transparent touch area over the painted mascot.
-                    let o = L.rect(OopsyPlate.oopsy)
+                    let o = L.rect(C.oopsy)
                     Color.clear.contentShape(Rectangle())
                         .frame(width: o.width, height: o.height).position(x: o.midX, y: o.midY)
                         .onTapGesture { react() }
@@ -103,7 +79,7 @@ struct OopsyPlateHome: View {
                         .accessibilityIdentifier("oopsy.mascot")
                     // The two doors: transparent arch-shaped touch areas exactly over the painted doors.
                     ForEach(OopsyDoor.allCases) { d in
-                        let r = L.rect(OopsyPlate.door(d))
+                        let r = L.rect(C.door(d))
                         Button { enter(d) } label: { Color.clear.contentShape(OopsyArch()) }
                             .buttonStyle(.plain)
                             .frame(width: r.width, height: r.height).position(x: r.midX, y: r.midY)
@@ -114,7 +90,7 @@ struct OopsyPlateHome: View {
                 }
                 .scaleEffect(zoom, anchor: anchor)
                 // The painted corner buttons stay put: transparent 3-second-hold areas, then the existing parental gate.
-                let g = L.corner(OopsyPlate.grownUps), s = L.corner(OopsyPlate.settings)
+                let g = L.corner(C.grownUps), s = L.corner(C.settings)
                 OopsyGateButton(symbol: "person.2.fill", label: "Grown-ups", id: "oopsy.grownups", painted: true)
                     .frame(width: g.width, height: g.height).position(x: g.midX, y: g.midY)
                 OopsyGateButton(symbol: "gearshape.fill", label: "Settings", id: "oopsy.settings", painted: true)
@@ -138,7 +114,7 @@ struct OopsyPlateHome: View {
 
     /// Gentle steady breathing glow on the door rim and a white neon halo on the play button (no flashing).
     private func glow(_ d: OopsyDoor, _ L: OopsyPlateLayout) -> some View {
-        let rim = L.rect(OopsyPlate.rim(d)), p = L.point(OopsyPlate.play(d)), pr = OopsyPlate.playRadius * L.k
+        let C = L.composition, rim = L.rect(C.rim(d)), p = L.point(C.play(d)), pr = C.playRadius * L.k
         let colour = d == .fun ? Color(red: 1.0, green: 0.78, blue: 0.25) : Color(red: 0.35, green: 0.90, blue: 1.0)
         let level = CalmMotion.enabled ? 0.45 : (breathe ? 0.65 : 0.3)
         return ZStack {
@@ -155,8 +131,8 @@ struct OopsyPlateHome: View {
 
     /// While a door opens: the warm doorway behind it, and the painted leaf (cut from the plate) swinging on its hinge.
     @ViewBuilder private func doorway(_ d: OopsyDoor, _ L: OopsyPlateLayout) -> some View {
-        if opening == d, let cut = OopsyPlate.leaf(d) {
-            let r = L.rect(OopsyPlate.door(d))
+        if opening == d, let cut = L.composition.leaf(d) {
+            let r = L.rect(L.composition.door(d))
             ZStack {
                 if let inside = ArtLoader.image(d.interiorArt) {
                     Image(uiImage: inside).resizable().scaledToFill().frame(width: r.width, height: r.height).clipShape(OopsyArch())
@@ -208,7 +184,7 @@ struct OopsyTwinkles: View {
         TimelineView(.animation(minimumInterval: 1.0 / 15, paused: CalmMotion.enabled)) { tl in
             let t = CalmMotion.enabled ? 0 : tl.date.timeIntervalSinceReferenceDate
             ZStack(alignment: .topLeading) {
-                ForEach(Array(OopsyPlate.stars.enumerated()), id: \.offset) { i, s in
+                ForEach(Array(layout.composition.stars.enumerated()), id: \.offset) { i, s in
                     let p = layout.point(s), period = 3.0 + Double(i % 3), phase = Double(i) * 1.3
                     let level = CalmMotion.enabled ? 0.55 : 0.25 + 0.6 * (0.5 + 0.5 * sin((t + phase) * 2 * .pi / period))
                     Image(systemName: "sparkle")
@@ -222,28 +198,45 @@ struct OopsyTwinkles: View {
     }
 }
 
-/// Mirrored, softly blurred copies of the plate around the square, so the scene simply continues past its edges.
+/// The matching garden around the picture wherever it does not cover the window: open sky and clouds above, lawn
+/// and stepping stones below, the garden at the sides. Without the garden picture, blurred copies of the plate itself.
 struct OopsyPlateExtension: View {
     let plate: UIImage
     let layout: OopsyPlateLayout
     var body: some View {
-        let L = layout, cx = L.origin.x + L.side / 2, cy = L.origin.y + L.side / 2
+        let L = layout, W = L.window.width, H = L.window.height, F = L.frame
         ZStack(alignment: .topLeading) {
             if let garden = ArtLoader.image("oopsy_home_bg") {
-                // The matching garden (sky, grass, flowers; no doors or Oopsy) continues the scene around the square.
-                Image(uiImage: garden).resizable().scaledToFill().blur(radius: 6)
+                Image(uiImage: garden).resizable().scaledToFill().frame(width: W, height: H).clipped().blur(radius: 6)
+                if F.minY > 1, let sky = OopsyGardenCrop.sky(garden) {
+                    Image(uiImage: sky).resizable().scaledToFill().frame(width: W, height: F.minY + L.featherWidth).clipped()
+                }
+                if F.maxY < H - 1, let lawn = OopsyGardenCrop.lawn(garden) {
+                    let h = H - F.maxY + L.featherWidth
+                    Image(uiImage: lawn).resizable().scaledToFill().frame(width: W, height: h, alignment: .bottom).clipped()
+                        .offset(y: H - h)
+                }
             } else {
-            Image(uiImage: plate).resizable().scaledToFill().blur(radius: 40)                       // far corners only
-            ForEach(0..<4, id: \.self) { i in
-                let dx: CGFloat = i == 0 ? -1 : (i == 1 ? 1 : 0), dy: CGFloat = i == 2 ? -1 : (i == 3 ? 1 : 0)
-                Image(uiImage: plate).resizable()
-                    .frame(width: L.side, height: L.side)
-                    .scaleEffect(x: dx == 0 ? 1 : -1, y: dy == 0 ? 1 : -1)
-                    .position(x: cx + dx * L.side, y: cy + dy * L.side)
-            }
-            .blur(radius: 16)
+                Image(uiImage: plate).resizable().scaledToFill().frame(width: W, height: H).clipped().blur(radius: 40)
             }
             Color.white.opacity(0.10)
         }
+        .frame(width: W, height: H, alignment: .topLeading)
+    }
+}
+
+/// Fixed regions of the garden picture (fractions of its size): open sky without the tree house or rainbow, and the lawn.
+enum OopsyGardenCrop {
+    static let skyRegion = CGRect(x: 0.28, y: 0, width: 0.44, height: 0.30)
+    static let lawnRegion = CGRect(x: 0, y: 0.66, width: 1, height: 0.34)
+    private static var cache: [String: UIImage] = [:]
+    static func sky(_ g: UIImage) -> UIImage? { crop(g, skyRegion, "sky") }
+    static func lawn(_ g: UIImage) -> UIImage? { crop(g, lawnRegion, "lawn") }
+    private static func crop(_ g: UIImage, _ r: CGRect, _ key: String) -> UIImage? {
+        if let c = cache[key] { return c }
+        guard let cg = g.cgImage else { return nil }
+        let w = CGFloat(cg.width), h = CGFloat(cg.height)
+        guard let cut = cg.cropping(to: CGRect(x: r.minX * w, y: r.minY * h, width: r.width * w, height: r.height * h)) else { return nil }
+        let u = UIImage(cgImage: cut); cache[key] = u; return u
     }
 }
