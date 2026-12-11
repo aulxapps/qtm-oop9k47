@@ -27,8 +27,14 @@ Everything here is **developer-only and pending Deep's review**.
 
 | Asset | Pixels | Used for | Must always stay visible (`keep`, art pixels) |
 |---|---|---|---|
-| `oopsy_home_portrait.png` (or .jpg) | 1024 × 1536 | Every portrait window. iPhone crops the sides; iPad shows it whole. | x 194–830, y 100–1340 (centre 62 % of the width; 7 % sky above) |
-| `oopsy_home_landscape.png` (or .jpg) | 1536 × 1024 | Every landscape window. iPhone crops the top and bottom. | x 230–1306, y 174–850 (centre 70 % × 66 %) |
+| `oopsy_home_portrait.png` | 1024 × 1536 | Every portrait window. iPhone shows it whole in width, with sky above and lawn below; iPad fills the screen. | x 130–895, y 255–1150 (Grown-ups button to Settings button, wordmark to door bottoms) |
+| `oopsy_home_landscape.png` | 1536 × 1024 | Every landscape window. iPhone shows it whole in height, with garden at the sides; iPad fills the screen. | x 270–1265, y 40–835 (wordmark to door bottoms) |
+
+**Review candidates (11 Dec 2026).** ChatGPT made both from the approved plate. They are staged in `art/review/oopsy/candidates/` with hashes in `provenance.json`. They are **not bundled**, so the app still shows the approved plate.
+
+The hit boxes in `OopsyHomeComposition` are measured on these files (`measured: true`). The brief's 62 % and 66 % crop would have cut through the corner buttons (portrait) and the wordmark (landscape). Instead, `keep` is widened to cover them, and the adaptive layout fills the leftover space with soft matching scenery. Nothing important is cropped.
+
+To use a candidate, copy it unchanged into `PoopMachine/Art/Oopsy/`. To go back, delete the copy.
 
 **Choosing a picture.** The window's own shape decides: height ≥ width means portrait, otherwise landscape. Device type is never used. If a picture is missing, the approved plate is used instead.
 
@@ -45,7 +51,7 @@ Everything here is **developer-only and pending Deep's review**.
 - Oopsy's rectangle (must not overlap a door);
 - up to 8 star points in open sky.
 
-The portrait and landscape numbers are **placeholders from the brief** (`measured: false`). When the pictures arrive, measure every value on the delivered art the same way as the plate (1254 px), set `measured: true`, and run `scripts/check_oopsy.py`.
+If the pictures are replaced, re-measure every value on the new art and run `scripts/check_oopsy.py`.
 
 **Checks.**
 - `scripts/check_oopsy.py` mirrors the layout on all 14 window shapes. Each redesign is checked only in its own orientation; the plate is checked everywhere.

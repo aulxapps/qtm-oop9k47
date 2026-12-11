@@ -208,10 +208,13 @@ struct OopsyPlateExtension: View {
         ZStack(alignment: .topLeading) {
             if let garden = ArtLoader.image("oopsy_home_bg") {
                 Image(uiImage: garden).resizable().scaledToFill().frame(width: W, height: H).clipped().blur(radius: 6)
-                if F.minY > 1, let sky = OopsyGardenCrop.sky(garden) {
+                // Sky and lawn bands only where the picture spans the full width (tall windows); wide windows keep the
+                // blurred garden at the sides, so no band ever crosses the margins.
+                let spansWidth = F.minX <= 1 && F.maxX >= W - 1
+                if spansWidth, F.minY > 1, let sky = OopsyGardenCrop.sky(garden) {
                     Image(uiImage: sky).resizable().scaledToFill().frame(width: W, height: F.minY + L.featherWidth).clipped()
                 }
-                if F.maxY < H - 1, let lawn = OopsyGardenCrop.lawn(garden) {
+                if spansWidth, F.maxY < H - 1, let lawn = OopsyGardenCrop.lawn(garden) {
                     let h = H - F.maxY + L.featherWidth
                     Image(uiImage: lawn).resizable().scaledToFill().frame(width: W, height: h, alignment: .bottom).clipped()
                         .offset(y: H - h)

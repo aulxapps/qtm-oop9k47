@@ -7,8 +7,8 @@ import UIKit
 ///   picture for the window's orientation is not bundled;
 /// - `portrait`: `oopsy_home_portrait` (1024 × 1536) for portrait windows; iPhone crops its sides, iPad shows it whole;
 /// - `landscape`: `oopsy_home_landscape` (1536 × 1024) for landscape windows; iPhone crops top and bottom.
-/// The portrait and landscape numbers are PLACEHOLDERS taken from the redesign brief (`measured == false`) until the
-/// pictures arrive; they must then be re-measured on the delivered art (see docs/OOPSY_HOME.md, "Hit-box contract").
+/// The portrait and landscape numbers are measured on ChatGPT's review candidates (art/review/oopsy/candidates/). Those
+/// pictures are NOT bundled: until one is copied into PoopMachine/Art/Oopsy, `pick` falls back to the approved plate.
 struct OopsyHomeComposition: Equatable {
     enum Kind: String { case square, portrait, landscape }
     let kind: Kind
@@ -36,31 +36,35 @@ struct OopsyHomeComposition: Equatable {
         grownUps: OopsyPlate.grownUps, settings: OopsyPlate.settings, cornerRadius: OopsyPlate.cornerRadius,
         oopsy: OopsyPlate.oopsy, stars: OopsyPlate.stars, measured: true)
 
-    /// Placeholder (brief): key content inside the centre 62 % of the width (x 194–830), 7 % clear sky at the top.
+    /// Measured on ChatGPT's review candidate (art/review/oopsy/candidates/oopsy_home_portrait.png, 11 Dec 2026). Its corner
+    /// buttons sit wider than the brief's 62 % centre, so `keep` runs from the Grown-ups to the Settings button (75 %);
+    /// on iPhone the picture then sits whole across the width with matching sky and lawn above and below.
     static let portrait = OopsyHomeComposition(
         kind: .portrait, art: "oopsy_home_portrait", pixels: CGSize(width: 1024, height: 1536),
-        keep: CGRect(x: 194, y: 100, width: 636, height: 1240),
-        funDoor: CGRect(x: 215, y: 860, width: 285, height: 430), learnDoor: CGRect(x: 524, y: 860, width: 285, height: 430),
-        funRim: CGRect(x: 200, y: 835, width: 315, height: 470), learnRim: CGRect(x: 509, y: 835, width: 315, height: 470),
-        funPlay: CGPoint(x: 357, y: 1215), learnPlay: CGPoint(x: 666, y: 1215), playRadius: 48,
-        grownUps: CGPoint(x: 250, y: 170), settings: CGPoint(x: 774, y: 170), cornerRadius: 50,
-        oopsy: CGRect(x: 372, y: 540, width: 280, height: 300),
-        stars: [CGPoint(x: 120, y: 160), CGPoint(x: 900, y: 230), CGPoint(x: 90, y: 620), CGPoint(x: 930, y: 600),
-                CGPoint(x: 300, y: 470), CGPoint(x: 730, y: 470), CGPoint(x: 80, y: 1440), CGPoint(x: 950, y: 1420)],
-        measured: false)
+        keep: CGRect(x: 130, y: 255, width: 765, height: 895),
+        funDoor: CGRect(x: 172, y: 765, width: 300, height: 380), learnDoor: CGRect(x: 558, y: 765, width: 305, height: 380),
+        funRim: CGRect(x: 150, y: 730, width: 345, height: 425), learnRim: CGRect(x: 535, y: 730, width: 350, height: 425),
+        funPlay: CGPoint(x: 320, y: 1065), learnPlay: CGPoint(x: 725, y: 1060), playRadius: 50,
+        grownUps: CGPoint(x: 185, y: 308), settings: CGPoint(x: 838, y: 308), cornerRadius: 48,
+        oopsy: CGRect(x: 330, y: 450, width: 360, height: 290),
+        stars: [CGPoint(x: 228, y: 382), CGPoint(x: 733, y: 272), CGPoint(x: 298, y: 518), CGPoint(x: 682, y: 492),
+                CGPoint(x: 560, y: 250), CGPoint(x: 640, y: 1190), CGPoint(x: 240, y: 1255), CGPoint(x: 780, y: 1180)],
+        measured: true)
 
-    /// Placeholder (brief): key content inside the centre 70 % of the width (x 230–1306) and 66 % of the height (y 174–850).
+    /// Measured on ChatGPT's review candidate (art/review/oopsy/candidates/oopsy_home_landscape.png, 11 Dec 2026). Its
+    /// wordmark starts near the top edge, so `keep` covers y 40–835 (78 %) rather than the brief's 66 %; on a wide iPhone
+    /// the picture then sits whole in height with matching garden at the sides.
     static let landscape = OopsyHomeComposition(
         kind: .landscape, art: "oopsy_home_landscape", pixels: CGSize(width: 1536, height: 1024),
-        keep: CGRect(x: 230, y: 174, width: 1076, height: 676),
-        funDoor: CGRect(x: 420, y: 480, width: 300, height: 350), learnDoor: CGRect(x: 816, y: 480, width: 300, height: 350),
-        funRim: CGRect(x: 400, y: 455, width: 340, height: 390), learnRim: CGRect(x: 796, y: 455, width: 340, height: 390),
-        funPlay: CGPoint(x: 570, y: 770), learnPlay: CGPoint(x: 966, y: 770), playRadius: 44,
-        grownUps: CGPoint(x: 290, y: 232), settings: CGPoint(x: 1246, y: 232), cornerRadius: 48,
-        oopsy: CGRect(x: 628, y: 280, width: 280, height: 190),
-        stars: [CGPoint(x: 120, y: 140), CGPoint(x: 1420, y: 160), CGPoint(x: 160, y: 520), CGPoint(x: 1380, y: 520),
-                CGPoint(x: 360, y: 380), CGPoint(x: 1180, y: 380), CGPoint(x: 100, y: 940), CGPoint(x: 1440, y: 930)],
-        measured: false)
+        keep: CGRect(x: 270, y: 40, width: 995, height: 795),
+        funDoor: CGRect(x: 405, y: 465, width: 310, height: 360), learnDoor: CGRect(x: 820, y: 465, width: 310, height: 360),
+        funRim: CGRect(x: 385, y: 440, width: 350, height: 400), learnRim: CGRect(x: 800, y: 440, width: 350, height: 400),
+        funPlay: CGPoint(x: 555, y: 755), learnPlay: CGPoint(x: 970, y: 755), playRadius: 50,
+        grownUps: CGPoint(x: 330, y: 157), settings: CGPoint(x: 1207, y: 157), cornerRadius: 50,
+        oopsy: CGRect(x: 585, y: 215, width: 370, height: 215),
+        stars: [CGPoint(x: 455, y: 125), CGPoint(x: 1105, y: 155), CGPoint(x: 1050, y: 60), CGPoint(x: 470, y: 300),
+                CGPoint(x: 1005, y: 335), CGPoint(x: 1300, y: 260), CGPoint(x: 430, y: 900), CGPoint(x: 1120, y: 880)],
+        measured: true)
 
     /// Portrait windows use the portrait picture and landscape windows the landscape one, when bundled; otherwise the
     /// approved square picture. Decided by the window's own shape, never by device type.

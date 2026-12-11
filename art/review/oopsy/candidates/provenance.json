@@ -1,0 +1,32 @@
+{
+ "group": "oopsy home redesign candidates",
+ "note": "To use one: copy it to PoopMachine/Art/Oopsy/ under the same name; OopsyHomeComposition.pick then selects it for windows of its orientation. Removing the file restores the approved plate.",
+ "files": {
+  "oopsy_home_portrait": {
+   "file": "art/review/oopsy/candidates/oopsy_home_portrait.png",
+   "source_name": "exec-d4a894d9-a93e-43d4-97b1-74efc5b755c4.png",
+   "pixels": [
+    1024,
+    1536
+   ],
+   "mode": "RGB",
+   "sha256": "0654d882d8e0cfd33779e92d5003117a4da6117bc8633c705d07a76327bf1749",
+   "status": "review candidate only, NOT bundled (11 Dec 2026); the approved oopsy_home_plate stays the home picture until the owner chooses",
+   "made_by": "ChatGPT (owner\u2019s account), image-to-image from the approved PoopMachine/Art/Oopsy/oopsy_home_plate.jpg",
+   "hit_boxes": "measured on this file: OopsyHomeComposition.portrait"
+  },
+  "oopsy_home_landscape": {
+   "file": "art/review/oopsy/candidates/oopsy_home_landscape.png",
+   "source_name": "exec-61df34d0-307b-4c95-94eb-f1b3839db4c6.png",
+   "pixels": [
+    1536,
+    1024
+   ],
+   "mode": "RGB",
+   "sha256": "7cbf6f3999edda81416e6857766bec432c4236eeaac187058a65bfcaf9b1081e",
+   "status": "review candidate only, NOT bundled (11 Dec 2026); the approved oopsy_home_plate stays the home picture until the owner chooses",
+   "made_by": "ChatGPT (owner\u2019s account), image-to-image from the approved PoopMachine/Art/Oopsy/oopsy_home_plate.jpg",
+   "hit_boxes": "measured on this file: OopsyHomeComposition.landscape"
+  }
+ }
+}

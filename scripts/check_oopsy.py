@@ -171,10 +171,17 @@ for nm, c in (('square', _sq), ('portrait', _comp('portrait')), ('landscape', _c
             check(x0 - .5 <= cx <= x0 + dd + .5 and y0 - .5 <= cy <= y0 + dd + .5, f'{nm} on {wn}: a corner touch area misses its painted button')
         covered += ox <= .5 and oy <= .5 and ox + aw >= W - .5 and oy + ah >= H - .5
     _rows.append(f'{nm} on {n_win} windows: doors >= {dmin:.0f} pt, fills the screen on {covered}')
+check('let spansWidth = F.minX <= 1 && F.maxX >= W - 1' in plate, 'sky/lawn bands could cross side margins')
 check('.modifier(OopsyFeather(layout: L))' in plate and 'origin.x > 1, origin.x + size.width < window.width - 1' in artsrc, 'the soft join is missing or not limited to inner edges')
 check('OopsyHomeComposition.pick(width: geo.size.width, height: geo.size.height)' in plate and 'let preferred = height >= width ? portrait : landscape' in artsrc
       and 'return has(preferred.art) ? preferred : square' in artsrc, 'the home does not pick the orientation picture (with the approved plate as fallback)')
 check('L.composition.leaf(d)' in plate and 'let C = L.composition, rim = L.rect(C.rim(d))' in plate, 'door leaf or glow does not follow the chosen composition')
+_cp = json.load(open(os.path.join(ROOT, 'art/review/oopsy/candidates/provenance.json')))['files']
+for n, v in _cp.items():
+    check(hashlib.sha256(open(os.path.join(ROOT, v['file']), 'rb').read()).hexdigest() == v['sha256'], f'{n}: candidate differs from its record')
+    check(f'art: "{n}"' in artsrc and 'NOT bundled' in v['status'], f'{n}: candidate not wired to its composition or not marked as review-only')
+    bundled = [f for _, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for f in fs if os.path.splitext(f)[0] == n]
+    check(not bundled or 'NOT bundled' not in v['status'], f'{n} is bundled while its record says review-only')
 print('Oopsy compositions: ' + '; '.join(_rows))
 print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch areas {min(pdoor):.0f}-{max(pdoor):.0f} pt wide), leaves cut from the plate, glow and stars still under Reduce Motion, {len(prov)} pending files match their records; drawn stand-in: layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
       f'never under the corner buttons or title), the home for every child (old home only with -devGames + -devClassicHome), '
