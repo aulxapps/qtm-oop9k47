@@ -1,6 +1,6 @@
 {
  "group": "oopsy home redesign candidates",
- "note": "To use one: copy it to PoopMachine/Art/Oopsy/ under the same name; OopsyHomeComposition.pick then selects it for windows of its orientation. Removing the file restores the approved plate.",
+ "note": "Activated locally (owner review of the comparison sheets, 11 Dec 2026). The approved square plate stays bundled as the fallback for any orientation whose picture is missing.",
  "files": {
   "oopsy_home_portrait": {
    "file": "art/review/oopsy/candidates/oopsy_home_portrait.png",
@@ -11,9 +11,10 @@
    ],
    "mode": "RGB",
    "sha256": "0654d882d8e0cfd33779e92d5003117a4da6117bc8633c705d07a76327bf1749",
-   "status": "review candidate only, NOT bundled (11 Dec 2026); the approved oopsy_home_plate stays the home picture until the owner chooses",
+   "status": "ACTIVE LOCAL CANDIDATE (11 Dec 2026): bundled byte-identical as PoopMachine/Art/Oopsy/oopsy_home_portrait.png on local branch candidate/oopsy-home-art-active; pending native visual/interaction gate; not final. Delete the bundled copy to fall back to the approved oopsy_home_plate.",
    "made_by": "ChatGPT (owner\u2019s account), image-to-image from the approved PoopMachine/Art/Oopsy/oopsy_home_plate.jpg",
-   "hit_boxes": "measured on this file: OopsyHomeComposition.portrait"
+   "hit_boxes": "measured on this file: OopsyHomeComposition.portrait",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_home_portrait.png"
   },
   "oopsy_home_landscape": {
    "file": "art/review/oopsy/candidates/oopsy_home_landscape.png",
@@ -24,9 +25,10 @@
    ],
    "mode": "RGB",
    "sha256": "7cbf6f3999edda81416e6857766bec432c4236eeaac187058a65bfcaf9b1081e",
-   "status": "review candidate only, NOT bundled (11 Dec 2026); the approved oopsy_home_plate stays the home picture until the owner chooses",
+   "status": "ACTIVE LOCAL CANDIDATE (11 Dec 2026): bundled byte-identical as PoopMachine/Art/Oopsy/oopsy_home_landscape.png on local branch candidate/oopsy-home-art-active; pending native visual/interaction gate; not final. Delete the bundled copy to fall back to the approved oopsy_home_plate.",
    "made_by": "ChatGPT (owner\u2019s account), image-to-image from the approved PoopMachine/Art/Oopsy/oopsy_home_plate.jpg",
-   "hit_boxes": "measured on this file: OopsyHomeComposition.landscape"
+   "hit_boxes": "measured on this file: OopsyHomeComposition.landscape",
+   "bundled": "PoopMachine/Art/Oopsy/oopsy_home_landscape.png"
   }
  }
 }

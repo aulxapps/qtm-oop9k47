@@ -179,10 +179,26 @@ check('L.composition.leaf(d)' in plate and 'let C = L.composition, rim = L.rect(
 _cp = json.load(open(os.path.join(ROOT, 'art/review/oopsy/candidates/provenance.json')))['files']
 for n, v in _cp.items():
     check(hashlib.sha256(open(os.path.join(ROOT, v['file']), 'rb').read()).hexdigest() == v['sha256'], f'{n}: candidate differs from its record')
-    check(f'art: "{n}"' in artsrc and 'NOT bundled' in v['status'], f'{n}: candidate not wired to its composition or not marked as review-only')
-    bundled = [f for _, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for f in fs if os.path.splitext(f)[0] == n]
-    check(not bundled or 'NOT bundled' not in v['status'], f'{n} is bundled while its record says review-only')
+    check(f'art: "{n}"' in artsrc and ('NOT bundled' in v['status'] or 'ACTIVE LOCAL CANDIDATE' in v['status']), f'{n}: candidate not wired to its composition or its status is unclear')
+    bundled = [os.path.join(d_, f) for d_, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for f in fs if os.path.splitext(f)[0] == n]
+    if 'NOT bundled' in v['status']: check(not bundled, f'{n} is bundled while its record says review-only')
+    else:
+        check(len(bundled) == 1 and os.path.relpath(bundled[0], ROOT) == v.get('bundled'), f'{n}: active candidate not bundled exactly once at its recorded path')
+        check(bundled and hashlib.sha256(open(bundled[0], 'rb').read()).hexdigest() == v['sha256'], f'{n}: bundled copy is not byte-identical to the staged candidate')
+        check('pending native visual/interaction gate' in v['status'], f'{n}: active candidate is not marked pending the native gate')
+# fallback proof: mirror of OopsyHomeComposition.pick on every window, with the bundle as it is and with each picture removed
+_have = {os.path.splitext(f)[0] for _, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine/Art')) for f in fs}
+check('oopsy_home_plate' in _have, 'the approved square plate (fallback) is not bundled')
+def _pick(W, H, have): pref = 'oopsy_home_portrait' if H >= W else 'oopsy_home_landscape'; return pref if pref in have else 'oopsy_home_plate'
+_fb = {'as bundled': set(), 'portrait removed': set(), 'landscape removed': set(), 'both removed': set()}
+for wn, (W, H, _) in G.windows().items():
+    for case, have in (('as bundled', _have), ('portrait removed', _have - {'oopsy_home_portrait'}),
+                       ('landscape removed', _have - {'oopsy_home_landscape'}), ('both removed', _have - {'oopsy_home_portrait', 'oopsy_home_landscape'})):
+        _fb[case].add(_pick(W, H, have))
+check(_fb['both removed'] == {'oopsy_home_plate'}, 'removing both pictures does not fall back to the approved plate everywhere')
+FALLBACK = {k: sorted(v) for k, v in _fb.items()}
 print('Oopsy compositions: ' + '; '.join(_rows))
+print('Oopsy home picture per window: ' + '; '.join(f'{k}: {", ".join(v)}' for k, v in FALLBACK.items()))
 print(f'Oopsy plate home: owner\'s scene fitted square on 14 windows (door touch areas {min(pdoor):.0f}-{max(pdoor):.0f} pt wide), leaves cut from the plate, glow and stars still under Reduce Motion, {len(prov)} pending files match their records; drawn stand-in: layout proved on {len(widths)} windows (doors {min(widths):.0f}-{max(widths):.0f} pt wide, '
       f'never under the corner buttons or title), the home for every child (old home only with -devGames + -devClassicHome), '
       f'doors open the existing libraries, entrance {total:.2f} s (fade under Reduce Motion), double taps blocked, '
