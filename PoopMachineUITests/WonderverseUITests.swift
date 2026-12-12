@@ -33,16 +33,18 @@ final class WonderverseUITests: XCTestCase {
         XCTAssertTrue(counting.waitForExistence(timeout: 10))
         XCTAssertTrue(counting.isHittable)
         XCTAssertFalse(app.descendants(matching: .any)["game.alphabetVillage"].exists, "unfinished premium game visible to a child")
-        XCTAssertFalse(app.descendants(matching: .any)["game.abc"].exists, "a game outside the 25-game release is visible")
+        XCTAssertTrue(app.descendants(matching: .any)["library.learn"].exists)
         snap(app, "learn-child")
     }
 
-    /// FUN shows only release games, and only approved ones: Bubble Pop and Flush are outside the 25-game release,
-    /// and the FUN release games are premium games still waiting for the owner's art approval.
+    /// FUN shows release games a child may see (the originals; all 89 are in the release since 11 Dec 2026) and never
+    /// premium games still waiting for the owner's App Store approval.
     func testFunLibraryShowsOnlyReleaseGames() {
         let app = launch(["-startScreen", "fun"])
         XCTAssertTrue(app.buttons["Home"].waitForExistence(timeout: 10), "FUN library opened")
-        for id in ["bubblePop", "flush", "carWash", "ultimatePoopMachine"] {
+        XCTAssertTrue(app.descendants(matching: .any)["library.fun"].exists)
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'game.'")).firstMatch.waitForExistence(timeout: 5))
+        for id in ["carWash", "ultimatePoopMachine"] {
             XCTAssertFalse(app.descendants(matching: .any)["game.\(id)"].exists, id)
         }
     }
@@ -52,8 +54,8 @@ final class WonderverseUITests: XCTestCase {
         let back = app.descendants(matching: .any)["back"]
         XCTAssertTrue(back.waitForExistence(timeout: 10))
         back.press(forDuration: 1.2)
-        XCTAssertTrue(app.descendants(matching: .any)["game.carWash"].waitForExistence(timeout: 5), "did not land in FUN")
-        XCTAssertFalse(app.descendants(matching: .any)["game.alphabetVillage"].exists, "landed in the wrong world")
+        XCTAssertTrue(app.descendants(matching: .any)["library.fun"].waitForExistence(timeout: 5), "did not land in FUN")
+        XCTAssertFalse(app.descendants(matching: .any)["library.learn"].exists, "landed in the wrong world")
     }
 
     /// Live resize: the game keeps running through a rotation (scenes refit instead of rebuilding).
@@ -75,10 +77,11 @@ final class WonderverseUITests: XCTestCase {
 
     func testLibraryReflowsAndStaysReachable() {
         let app = launch(["-devGames", "YES", "-startScreen", "learn"])
-        let card = app.descendants(matching: .any)["game.abc"]
-        XCTAssertTrue(card.waitForExistence(timeout: 10))
+        let library = app.descendants(matching: .any)["library.learn"]
+        XCTAssertTrue(library.waitForExistence(timeout: 10))
         for o in [UIDeviceOrientation.landscapeLeft, .portrait] {
             XCUIDevice.shared.orientation = o
+            XCTAssertTrue(library.waitForExistence(timeout: 3))
             XCTAssertTrue(app.buttons["Home"].waitForExistence(timeout: 3))
             XCTAssertTrue(app.buttons["Home"].isHittable)
             snap(app, "learn-\(o.rawValue)")

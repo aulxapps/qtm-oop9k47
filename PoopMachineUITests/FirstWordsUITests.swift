@@ -21,7 +21,7 @@ final class FirstWordsUITests: XCTestCase {
         snap(app, "words-page")                                    // reviewer: four things, basket, dots, arrow
         let back = app.descendants(matching: .any)["back"]
         back.press(forDuration: 1.2)
-        XCTAssertTrue(app.descendants(matching: .any)["game.first500Words"].waitForExistence(timeout: 5), "did not return to LEARN")
+        XCTAssertTrue(app.descendants(matching: .any)["library.learn"].waitForExistence(timeout: 5), "did not return to LEARN")
         XCTAssertFalse(app.descendants(matching: .any)["game.bubblePop"].exists)
     }
 

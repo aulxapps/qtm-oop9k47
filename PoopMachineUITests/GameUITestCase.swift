@@ -85,8 +85,8 @@ class GameUITestCase: XCTestCase {
         XCTAssertTrue(back.isHittable); snap("landscape")
         XCUIDevice.shared.orientation = .portrait; sleep(1)
         back.press(forDuration: 1.2)
-        XCTAssertTrue(app.descendants(matching: .any)["game.\(gameID)"].waitForExistence(timeout: 5))
-        XCTAssertFalse(app.descendants(matching: .any)[world == "learn" ? "game.bubblePop" : "game.abc"].exists, "landed in the other library")
+        XCTAssertTrue(app.descendants(matching: .any)["library.\(world)"].waitForExistence(timeout: 5), "did not return to the \(world) library")
+        XCTAssertFalse(app.descendants(matching: .any)["library.\(world == "learn" ? "fun" : "learn")"].exists, "landed in the other library")
     }
 }
 

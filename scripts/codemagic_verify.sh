@@ -93,9 +93,10 @@ PY
 )
 SK_ID=${SK_ID:-$OOPSY_IPHONE_ID}; echo "-- StoreKit fixture tests on simulator $SK_ID"
 run storekit_fixture_tests $XB test-without-building -destination "id=$SK_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
-# iPhone UI scope: the shell (Home, catalogue, premium/paywall, narration, audits) plus every RELEASE game that has a
-# UI test (ReleaseScope, 25 games). The other 64 games are not in the build testers get; their tests run only with
-# OOPSY_UI_SCOPE=full (the full suite needs more than the free-tier build time).
+# iPhone UI scope (default): the shell (Oopsy home, both libraries, catalogue, premium/paywall, narration, audits) plus the
+# dedicated game UI tests below. OOPSY_UI_SCOPE=full runs every UI test, including the two whole-catalogue tests that open
+# all 89 games one after another (up to 30 min each, allowance 1800 s); start it as its own build, it needs most of the
+# 120-minute limit.
 UI_ONLY=""
 if [ "${OOPSY_UI_SCOPE:-release}" != full ]; then
   for c in PremiumReleaseUITests CatalogueByIDUITests WonderverseUITests OopsyHomeUITests LearningNarrationUITests \
@@ -104,13 +105,12 @@ if [ "${OOPSY_UI_SCOPE:-release}" != full ]; then
            LittleSupermarketUITests WeatherScientistUITests OceanLabUITests AroundTheWorldUITests RoadSafetyTownUITests; do
     UI_ONLY="$UI_ONLY -only-testing:PoopMachineUITests/$c"
   done
-  # These two open ALL 89 games one after another (63 premium + 26 originals, mostly NOT in the release): tens of
-  # minutes per device. The 25 release games are covered by their own tests above; full scope keeps these two.
+  # These two open ALL 89 games one after another: tens of minutes per device. Full scope keeps them.
   UI_SKIP="-skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary -skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryLegacyGameStillOpensPlaysAndReturns"
   UI_ONLY="$UI_ONLY $UI_SKIP"
 else UI_ONLY="-only-testing:PoopMachineUITests"; UI_SKIP=""; fi
-run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 300 -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
-run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 300 -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
+run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
+run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -only-testing:PoopMachineUITests/OopsyHomeUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
 if [ -n "$OOPSY_DUO_ID" ]; then
   run ui_tests_iphone_duo $XB test-without-building -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath "$OUT/ui-duo.xcresult" CODE_SIGNING_ALLOWED=NO
 else

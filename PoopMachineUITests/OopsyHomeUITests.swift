@@ -21,11 +21,12 @@ final class OopsyHomeUITests: XCTestCase {
             XCTAssertTrue(app.descendants(matching: .any)["oopsy.grownups"].exists)
             XCTAssertTrue(app.descendants(matching: .any)["oopsy.settings"].exists)
             snap(app, "oopsy-home")
-            d.tap()
-            d.tap()                                             // a second tap during the entrance is ignored
+            XCTAssertTrue(d.isHittable)
+            d.doubleTap()                                       // the second tap during the entrance is ignored
+            XCTAssertTrue(app.descendants(matching: .any)["oopsy.welcome"].waitForExistence(timeout: 5))
             let tile = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'game.'")).firstMatch
             XCTAssertTrue(tile.waitForExistence(timeout: 6), "\(door) door did not open its library")
-            XCTAssertTrue(app.descendants(matching: .any)["oopsy.welcome"].exists)
+            XCTAssertTrue(app.descendants(matching: .any)["library.\(door == "fun" ? "fun" : "learn")"].exists)
             snap(app, "oopsy-\(door)-library")
             app.terminate()
         }

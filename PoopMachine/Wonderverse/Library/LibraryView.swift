@@ -183,6 +183,7 @@ struct LibraryHeader: View {
             .padding(.horizontal, 22).padding(.vertical, 8)
             .background(EnamelSlab(shape: Capsule(), face: world.enamel, depth: 6))     // the world's own enamel plaque
             .accessibilityElement(children: .combine)
+            .accessibilityIdentifier("library.\(world.rawValue)")                         // which library is open (UI tests)
             Spacer(minLength: 70)          // room for the parent lock in the corner
         }
         .padding(.horizontal, 16)
@@ -261,6 +262,7 @@ struct LibraryBackdrop: View {
             .allowsHitTesting(false)
         }
         .ignoresSafeArea()
+        .accessibilityHidden(true)          // decorative: scenery, motifs and sparkles carry no meaning for VoiceOver
     }
 }
 

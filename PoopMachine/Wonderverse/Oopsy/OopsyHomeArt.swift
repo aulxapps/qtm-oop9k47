@@ -133,8 +133,10 @@ struct OopsyPlateLayout: Equatable {
     func point(_ p: CGPoint) -> CGPoint { CGPoint(x: origin.x + p.x * k, y: origin.y + p.y * k) }
     /// A round corner button's touch area: the painted circle, never smaller than 48 pt, kept inside the safe area and the picture.
     func corner(_ p: CGPoint) -> CGRect {
-        let c = point(p), d = max(48, composition.cornerRadius * 2 * k)
-        let bounds = frame.intersection(safe)
+        let c = point(p), bounds = frame.intersection(safe)
+        // Transient zero-size layout passes (live resizing): never hand SwiftUI non-finite or negative geometry.
+        guard !bounds.isNull, !bounds.isEmpty, bounds.width.isFinite, bounds.height.isFinite else { return .zero }
+        let d = min(max(48, composition.cornerRadius * 2 * k), bounds.width, bounds.height)
         let x = min(max(c.x - d / 2, bounds.minX), bounds.maxX - d), y = min(max(c.y - d / 2, bounds.minY), bounds.maxY - d)
         return CGRect(x: x, y: y, width: d, height: d)
     }

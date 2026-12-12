@@ -15,8 +15,9 @@ workflows:
     instance_type: mac_mini_m2
     max_build_duration: 120
     environment:
-      xcode: latest
+      xcode: "26.1"                     # pinned for verification: Xcode 26.1.1 with iOS 26.0/26.1 simulators (StoreKit fixture works without a runtime download)
       vars:
+        # OOPSY_UI_SCOPE: "full"        # set when starting the build for the whole-catalogue run (all 89 games on iPhone and iPad)
         XCODE_PROJECT: PoopMachine.xcodeproj
         XCODE_SCHEME: PoopMachine
     triggering:

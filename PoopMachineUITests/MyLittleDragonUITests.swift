@@ -50,7 +50,7 @@ final class MyLittleDragonUITests: XCTestCase {
         XCTAssertTrue(back.isHittable); snap("dragon-landscape")
         XCUIDevice.shared.orientation = .portrait; sleep(1)
         back.press(forDuration: 1.2)
-        XCTAssertTrue(app.descendants(matching: .any)["game.myLittleDragon"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any)["library.fun"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.descendants(matching: .any)["game.abc"].exists, "landed in LEARN")
     }
 }

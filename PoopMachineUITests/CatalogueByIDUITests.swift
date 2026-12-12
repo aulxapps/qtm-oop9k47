@@ -47,7 +47,14 @@ final class CatalogueByIDUITests: XCTestCase {
     static let planned: [(id: String, world: String)] = [
     ]
 
-    override func setUp() { continueAfterFailure = true }
+    override func setUp() {
+        continueAfterFailure = true
+        // The whole-catalogue tests visit every game: far longer than an ordinary test's allowance.
+        if name.contains("testManyVisitsInOneSessionStayStable") || name.contains("testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary")
+            || name.contains("testEveryLegacyGameStillOpensPlaysAndReturns") {
+            executionTimeAllowance = 1800
+        }
+    }
 
     private func launch(_ args: [String]) -> XCUIApplication {
         let app = XCUIApplication.oopsy()
@@ -59,10 +66,15 @@ final class CatalogueByIDUITests: XCTestCase {
     private func snap(_ app: XCUIApplication, _ name: String) {
         let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a)
     }
-    /// Library grids are lazy: scroll until the tile exists (or give up after a few screens).
-    private func find(_ app: XCUIApplication, _ id: String, swipes: Int = 14) -> Bool {
-        for _ in 0..<swipes { if el(app, id).exists { return true }; app.swipeUp() }
-        return el(app, id).exists
+    /// Library grids are lazy (up to 47 tiles): scroll down, then back up, until the tile is on screen and tappable.
+    private func find(_ app: XCUIApplication, _ id: String, swipes: Int = 28) -> Bool {
+        let tile = el(app, id)
+        let scroll = app.scrollViews.firstMatch
+        guard scroll.waitForExistence(timeout: 5) else { return tile.exists && tile.isHittable }
+        if tile.exists && tile.isHittable { return true }
+        for _ in 0..<swipes { scroll.swipeUp(); if tile.exists && tile.isHittable { return true } }
+        for _ in 0..<swipes { scroll.swipeDown(); if tile.exists && tile.isHittable { return true } }
+        return false
     }
 
     /// Open each game by id, play a touch, hold Back, and land in ITS OWN library.
@@ -85,12 +97,11 @@ final class CatalogueByIDUITests: XCTestCase {
             XCUIDevice.shared.orientation = .portrait; sleep(1)
             XCTAssertTrue(back.waitForExistence(timeout: 5), "\(g.id): exit control lost after rotation")
             back.press(forDuration: 1.2)
-            // own library: its free anchor game is there, the other world's is not
-            let own = g.world == "learn" ? "game.abc" : "game.bubblePop", other = g.world == "learn" ? "game.bubblePop" : "game.abc"
-            XCTAssertTrue(find(app, own, swipes: 4), "\(g.id): did not return to the \(g.world) library")
-            XCTAssertFalse(el(app, other).exists, "\(g.id): returned to the wrong library")
+            // own library, not the other one
+            XCTAssertTrue(el(app, "library.\(g.world)").waitForExistence(timeout: 5), "\(g.id): did not return to the \(g.world) library")
+            XCTAssertFalse(el(app, "library.\(g.world == "learn" ? "fun" : "learn")").exists, "\(g.id): returned to the wrong library")
             // reopen from its own library tile (second entry exercises the audio/lifecycle reset)
-            if find(app, "game.\(g.id)", swipes: 10) {
+            if find(app, "game.\(g.id)") {
                 el(app, "game.\(g.id)").tap()
                 XCTAssertTrue(back.waitForExistence(timeout: 10), "\(g.id): did not reopen from its tile")
                 XCTAssertEqual(app.state, .runningForeground, "\(g.id): crashed on reopen")
@@ -105,13 +116,13 @@ final class CatalogueByIDUITests: XCTestCase {
     /// One long session: open and exit many games back-to-back from the library without relaunching, the way a
     /// child would. Catches leaks of scenes, audio or timers that only show up after many visits.
     func testManyVisitsInOneSessionStayStable() {
-        let games = (Self.legacy + Self.builtPremium)
+        let games = Self.release                                   // catalogue order, all 89
         for world in ["learn", "fun"] {
             let app = launch(["-devGames", "YES", "-startScreen", world])
             let back = el(app, "back")
             var visits = 0
             for g in games where g.world == world {
-                guard find(app, "game.\(g.id)", swipes: 10) else { XCTFail("\(g.id): tile missing"); continue }
+                guard find(app, "game.\(g.id)") else { XCTFail("\(g.id): tile missing"); continue }
                 el(app, "game.\(g.id)").tap()
                 guard back.waitForExistence(timeout: 10) else { XCTFail("\(g.id): did not open"); continue }
                 app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6)).tap()
@@ -155,9 +166,10 @@ final class CatalogueByIDUITests: XCTestCase {
         }
     }
 
-    /// A direct route to a game outside the release never opens it.
+    /// A direct route to something a child may not open never opens it: an unknown id, and a premium game still waiting
+    /// for the owner's App Store approval (all 26 originals are release games since 11 Dec 2026, so they do open).
     func testDirectRouteOutsideTheReleaseNeverOpens() {
-        for id in ["bubblePop", "abc", "numberIsland"] {
+        for id in ["notAGame", "numberIsland", "alphabetVillage"] {
             let app = launch(["-unlockAll", "YES", "-startScreen", "game:\(id)"])
             XCTAssertFalse(el(app, "back").waitForExistence(timeout: 4), "\(id) opened outside the release")
             app.terminate()

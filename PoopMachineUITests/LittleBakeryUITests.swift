@@ -54,7 +54,7 @@ final class LittleBakeryUITests: XCTestCase {
 
     func testReturnsToTheFunLibrary() {
         app.descendants(matching: .any)["back"].press(forDuration: 1.2)
-        XCTAssertTrue(app.descendants(matching: .any)["game.littleBakery"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any)["library.fun"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.descendants(matching: .any)["game.abc"].exists, "landed in LEARN")
     }
 }

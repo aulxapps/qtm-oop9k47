@@ -103,7 +103,7 @@ struct BabyProofContainerView<Content: View>: View {
                 case "guide": sheet = .firstRunGuide; return
                 default: break
                 }
-                if !hasSeenGuide {
+                if !hasSeenGuide && !CalmMotion.uiTesting {         // UI tests: no unrelated sheet over the screen under test
                     Task { @MainActor in
                         try? await Task.sleep(for: .milliseconds(600))
                         sheet = .firstRunGuide

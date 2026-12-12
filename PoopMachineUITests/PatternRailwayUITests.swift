@@ -44,7 +44,7 @@ final class PatternRailwayUITests: XCTestCase {
         XCTAssertTrue(back.isHittable); snap("railway-landscape")
         XCUIDevice.shared.orientation = .portrait; sleep(1)
         back.press(forDuration: 1.2)
-        XCTAssertTrue(app.descendants(matching: .any)["game.patternRailway"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any)["library.learn"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.descendants(matching: .any)["game.bubblePop"].exists, "landed in FUN")
     }
 }
