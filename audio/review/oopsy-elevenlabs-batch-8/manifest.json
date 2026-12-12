@@ -1,0 +1,46 @@
+{
+ "service": "ElevenLabs",
+ "plan": "Starter paid commercial plan",
+ "speech_model": "Eleven v4",
+ "date": "2026-12-11",
+ "licence_evidence": [
+  "https://elevenlabs.io/pricing",
+  "https://elevenlabs.io/creative-terms"
+ ],
+ "note": "The three teacher words held back from batch 7. Added on the owner's instruction of 12 Dec 2026 to finish everything before the final combined test (the owner had the clips to listen to since 11 Dec). Generated in the owner's signed-in ElevenLabs web UI with existing credits.",
+ "records": [
+  {
+   "key": "teach.word.comb",
+   "role": "teacher",
+   "manifest_phrase": "Comb.",
+   "generation_text": "Comb.",
+   "voice_id": "zMK1eWY5DTw3Jjb8efU8",
+   "take": "third",
+   "file": "teacher/oopsy_vo_teach_word_comb.mp3",
+   "sha256": "7fd2ae029c1d0a1bf7666fbbfcdc0c38877bf05debe4b17a709632f9889d1d0e",
+   "duration_seconds": 0.914
+  },
+  {
+   "key": "teach.word.owl",
+   "role": "teacher",
+   "manifest_phrase": "Owl.",
+   "generation_text": "Owl.",
+   "voice_id": "zMK1eWY5DTw3Jjb8efU8",
+   "take": "third",
+   "file": "teacher/oopsy_vo_teach_word_owl.mp3",
+   "sha256": "e4e2e82ceede6aa5564998915de20990a7a5e347e3be5beded18dcad8e613737",
+   "duration_seconds": 0.836
+  },
+  {
+   "key": "teach.word.sun",
+   "role": "teacher",
+   "manifest_phrase": "Sun.",
+   "generation_text": "Sun.",
+   "voice_id": "zMK1eWY5DTw3Jjb8efU8",
+   "take": "third",
+   "file": "teacher/oopsy_vo_teach_word_sun.mp3",
+   "sha256": "997c6f1e8c08e9c13cc4f63ffd71b30c879ecf8154f7e3073d28524f5c32f396",
+   "duration_seconds": 0.993
+  }
+ ]
+}

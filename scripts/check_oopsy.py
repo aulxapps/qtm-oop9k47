@@ -179,7 +179,7 @@ check('L.composition.leaf(d)' in plate and 'let C = L.composition, rim = L.rect(
 _cp = json.load(open(os.path.join(ROOT, 'art/review/oopsy/candidates/provenance.json')))['files']
 for n, v in _cp.items():
     check(hashlib.sha256(open(os.path.join(ROOT, v['file']), 'rb').read()).hexdigest() == v['sha256'], f'{n}: candidate differs from its record')
-    check(f'art: "{n}"' in artsrc and ('NOT bundled' in v['status'] or 'ACTIVE LOCAL CANDIDATE' in v['status']), f'{n}: candidate not wired to its composition or its status is unclear')
+    check(f'art: "{n}"' in artsrc and ('NOT bundled' in v['status'] or v['status'].startswith('ACTIVE')), f'{n}: candidate not wired to its composition or its status is unclear')
     bundled = [os.path.join(d_, f) for d_, _, fs in os.walk(os.path.join(ROOT, 'PoopMachine')) for f in fs if os.path.splitext(f)[0] == n]
     if 'NOT bundled' in v['status']: check(not bundled, f'{n} is bundled while its record says review-only')
     else:

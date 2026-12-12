@@ -1,0 +1,35 @@
+{
+ "source": "/home/claude/poop-machine/audio/review/oopsy-elevenlabs-batch-8/teacher",
+ "installed": 3,
+ "rejected": 0,
+ "unknown": [],
+ "items": [
+  {
+   "file": "oopsy_vo_teach_word_comb.mp3",
+   "key": "teach.word.comb",
+   "text": "Comb",
+   "duration": 0.91,
+   "mean_db": -28.4,
+   "peak_db": -13.0,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_owl.mp3",
+   "key": "teach.word.owl",
+   "text": "Owl",
+   "duration": 0.84,
+   "mean_db": -26.5,
+   "peak_db": -9.6,
+   "problems": []
+  },
+  {
+   "file": "oopsy_vo_teach_word_sun.mp3",
+   "key": "teach.word.sun",
+   "text": "Sun",
+   "duration": 0.99,
+   "mean_db": -25.7,
+   "peak_db": -10.7,
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "method": "Same offline check as batch 7 (pocketsphinx closed-set grammar + voice identity).",
+ "results": {
+  "recorded": 3,
+  "content": "not machine-confirmed: the recogniser heard the near-miss neighbours \"cone\", \"towel\" and \"sunset\" in all three takes of each word; human listening is part of the final native test"
+ },
+ "raw": {
+  "second_pass": {
+   "oopsy_vo_teach_word_comb": {
+    "1": {
+     "heard": "cone",
+     "ok": false,
+     "pitch": 222
+    },
+    "2": {
+     "heard": "cone",
+     "ok": false,
+     "pitch": 239
+    }
+   },
+   "oopsy_vo_teach_word_owl": {
+    "1": {
+     "heard": "towel",
+     "ok": false,
+     "pitch": 229
+    },
+    "2": {
+     "heard": "towel",
+     "ok": false,
+     "pitch": 222
+    }
+   },
+   "oopsy_vo_teach_word_sun": {
+    "1": {
+     "heard": "sunset",
+     "ok": false,
+     "pitch": 229
+    },
+    "2": {
+     "heard": "sunset",
+     "ok": false,
+     "pitch": 232
+    }
+   }
+  },
+  "third_pass": {
+   "oopsy_vo_teach_word_comb": {
+    "heard": "cone",
+    "ok": false,
+    "pitch": 224
+   },
+   "oopsy_vo_teach_word_owl": {
+    "heard": "towel",
+    "ok": false,
+    "pitch": 225
+   },
+   "oopsy_vo_teach_word_sun": {
+    "heard": "sunset",
+    "ok": false,
+    "pitch": 225
+   }
+  }
+ }
+}

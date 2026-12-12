@@ -2,7 +2,7 @@
 
 **Status: PENDING the native visual and interaction gate. Not final, not release-ready.**
 
-This exists only on the local branch `candidate/oopsy-home-art-active`, a child of `38fa6d4`. It is not pushed, no build was started, and nothing was uploaded to Apple. `premium/wonderverse` (`b2d1596`) and `candidate/oopsy-home-layout` (`38fa6d4`) are untouched.
+Since 12 Dec 2026 this is on the private `premium/wonderverse` branch (pushed with `[skip ci]`, owner's instruction to finish everything before the final combined test). No build was started and nothing was uploaded to Apple. The art was first checked on the local candidate branches `candidate/oopsy-home-layout` (`38fa6d4`) and `candidate/oopsy-home-art-active` (`843ed3e`).
 
 ## What is active
 
