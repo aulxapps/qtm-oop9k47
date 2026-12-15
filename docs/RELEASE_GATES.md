@@ -11,16 +11,19 @@ Runs on the exact commit chosen in Codemagic and records every result (it does n
 | release_internal_build | Release build for the iOS Simulator with `OOPSY_INTERNAL` (the exact flag the TestFlight archive uses), no signing | yes |
 | unit_tests | `PoopMachineTests` (entitlement rules, catalogue, route audio, voices, play rules…) | yes |
 | storekit_fixture_tests | `StoreKitFixtureTests` with the local `OOPSYPremium.storekit` (test IDs only): prices, trial eligibility, 57 % saving, trial → expiry locks, refund locks, Ask to Buy pending unlocks nothing, earlier unlock keeps playing | yes |
-| ui_tests_iphone | all `PoopMachineUITests` on the newest iPhone simulator | yes |
-| ui_tests_ipad | `PremiumReleaseUITests`, `CatalogueByIDUITests`, `WonderverseUITests` on the newest iPad simulator | yes |
-| ui_tests_iphone_duo | `PremiumReleaseUITests` on an iPhone Duo / foldable simulator **only if the installed SDK has one**; otherwise recorded `not_available` | when available |
+| ui_tests_iphone | full scope: all `PoopMachineUITests` on the newest iPhone simulator (quick scope: the shell and the dedicated game tests) | yes |
+| ui_tests_ipad | `PremiumReleaseUITests`, `CatalogueByIDUITests`, `WonderverseUITests`, `OopsyHomeUITests` on the newest iPad simulator | yes |
+| catalogue_tests_iphone / catalogue_tests_ipad | both whole-catalogue tests (`testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary`, `testEveryLegacyGameStillOpensPlaysAndReturns`) read from that device's xcresult data: present and **Passed** (Skipped, Failed or missing = failed). Quick scope records `skipped_quick_scope` | yes (full scope) |
+| ui_tests_iphone_duo | `PremiumReleaseUITests` on an iPhone Duo / foldable simulator. When `pick_simulators.py` finds one (`duo_availability=present`) it **must pass**; only when the installed SDK has none is it `not_available` with `duo_availability=no_supported_simulator` | when available (then yes) |
 | accessibility_audits | `performAccessibilityAudit` (element descriptions, hit regions) on first launch and both libraries; must pass on iPhone AND iPad | yes |
 | screenshots | genuine simulator captures exported from the .xcresult attachments (`release-*`), hashed in the record | yes |
 | entitlement at the UI | `testDeepLinkWithoutPlanIsLocked`: a `game:` deep link with no plan shows "This game is locked" | part of UI tests |
 **Fail-fast and diagnostics:** the steps run from `scripts/codemagic_verify.sh`. If `build` or `release_internal_build` fails, every later check is recorded `skipped_build_failed` (not passed) instead of spending minutes on tests that cannot run. Each step keeps a full log (`logs/<step>.log`) and the extracted compiler/test errors (`diagnostics/<step>.txt`, also printed in the step log), all saved as artifacts.
 
-Output: `release/verification.json` (artifact) with the verified commit, tree, Xcode, devices, every check and the
-screenshot hashes. The build is red unless every required check passed.
+**Two scopes.** The default **quick** run (no `OOPSY_UI_SCOPE`) is a *diagnostic*: it skips the two whole-catalogue tests, records `ui_scope=quick` and, if its own checks passed, result `diagnostic_passed` (green build, but **never** accepted by the TestFlight gate). The **final** verification is the **full** run: start the build with `OOPSY_UI_SCOPE=full` on the exact final commit; only that can record result `passed`.
+
+Output: `release/verification.json` (artifact) with the verified commit, tree, Xcode, devices, `ui_scope`, `duo_availability`, every check and the
+screenshot hashes. The build is red if any check of its scope failed.
 
 ## 2. Recording the result (owner or Claude, after a green verification)
 Commit the downloaded `release/verification.json` as the **only** change on top of the verified commit.
@@ -28,8 +31,9 @@ Commit the downloaded `release/verification.json` as the **only** change on top 
 ## 3. `oopsy-internal-testflight` — first step `scripts/release_gate.py --commit "$CM_COMMIT"`
 The build **stops before signing, archiving or uploading** if any of these is true:
 1. the commit being built is not the checked-out HEAD, or the tree is not clean;
-2. there is no `release/verification.json`, its result is not `passed`, a required check is not `passed`, there are no
-   screenshots, its verified commit is not an ancestor of HEAD, or HEAD differs from the verified commit by anything other
+2. there is no `release/verification.json`, its result is not `passed`, its `ui_scope` is not `full`, a required check
+   (including `catalogue_tests_iphone` and `catalogue_tests_ipad`) is not `passed`, the iPhone Duo run is not `passed`
+   (unless recorded `not_available` with `duo_availability=no_supported_simulator`), there are no screenshots, its verified commit is not an ancestor of HEAD, or HEAD differs from the verified commit by anything other
    than `release/verification.json` (so the shipped tree is byte-for-byte the verified tree);
 3. the installed `AppIcon-1024.png` is not 1024×1024, has transparency, is the legacy Poop Machine logo
    (`2bf3ce34…a828`), or does not match the owner-approved sha256 recorded in `release/gates.json`;

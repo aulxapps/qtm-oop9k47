@@ -45,7 +45,7 @@ workflows:
           cat /tmp/oopsy_sims.env >> $CM_ENV
       - name: Build, test, audit, capture (fail-fast on compile errors; never signs or uploads)
         script: bash scripts/codemagic_verify.sh
-      - name: Verification record (fails the build unless every required check passed)
+      - name: Verification record (quick scope = diagnostic only; only OOPSY_UI_SCOPE=full can record "passed" for the TestFlight gate)
         script: |
           python3 scripts/write_verification_record.py $CM_BUILD_DIR/oopsy_results.txt $CM_BUILD_DIR/screenshots
     artifacts:

@@ -2,7 +2,9 @@
 """Fail-closed gate for the internal TestFlight workflow. Offline, no credentials, no network. Exit 0 only if ALL of:
   1. the commit being built is exactly the checked-out HEAD, and the working tree is clean;
   2. release/verification.json records a PASSED build-only native verification whose verified commit is an ancestor of
-     HEAD and differs from HEAD only by release/verification.json itself (so the verified tree IS the shipped tree);
+     HEAD and differs from HEAD only by release/verification.json itself (so the verified tree IS the shipped tree); the
+     run was FULL scope with both whole-catalogue tests passed on iPhone and iPad, and the iPhone Duo run passed (or no
+     supported Duo simulator existed, recorded explicitly). A quick diagnostic record never passes;
   3. the installed AppIcon-1024.png is 1024x1024, has no transparency, is not the legacy icon, and matches the
      owner-approved sha256 in release/gates.json;
   4. every required gate in release/gates.json is 'done' with evidence;
@@ -31,8 +33,13 @@ else:
         diff = [f for f in git('diff', '--name-only', vc, 'HEAD').stdout.split() if f]
         if any(f != 'release/verification.json' for f in diff): stop(f'HEAD differs from the verified commit beyond the record: {diff[:8]}')
         if v.get('verified_tree') != git('rev-parse', f'{vc}^{{tree}}').stdout.strip(): stop('verification record tree does not match the verified commit')
-    for k in ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits', 'screenshots']:
+    for k in ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits', 'screenshots',
+              'catalogue_tests_iphone', 'catalogue_tests_ipad']:
         if v.get('checks', {}).get(k) != 'passed': stop(f"verification check {k} is {v.get('checks', {}).get(k)!r}")
+    if v.get('ui_scope') != 'full': stop(f"verification scope is {v.get('ui_scope')!r}: only the FULL run (OOPSY_UI_SCOPE=full, both whole-catalogue tests) counts")
+    duo = v.get('checks', {}).get('ui_tests_iphone_duo')
+    if not (duo == 'passed' or (duo == 'not_available' and v.get('duo_availability') == 'no_supported_simulator')):
+        stop(f"iPhone Duo verification is {duo!r} (availability {v.get('duo_availability')!r}): a supported Duo simulator must pass")
     if not v.get('screenshot_count'): stop('no genuine screenshots captured')
 # 3 approved icon
 g = json.load(open(R('release/gates.json')))

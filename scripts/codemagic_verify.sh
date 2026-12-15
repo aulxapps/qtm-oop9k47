@@ -10,6 +10,10 @@ ROOT=${CM_BUILD_DIR:-$(pwd)}
 RES=$ROOT/oopsy_results.txt; OUT=$ROOT/xcresults; LOGS=$ROOT/logs; DIAG=$ROOT/diagnostics
 : > "$RES"; mkdir -p "$OUT" "$LOGS" "$DIAG" "$ROOT/screenshots"
 echo "devices=${OOPSY_IPHONE_NAME:-?} | ${OOPSY_IPAD_NAME:-?} | ${OOPSY_DUO_NAME:-none}" >> "$RES"
+# Scope: "quick" (default) is a DIAGNOSTIC run: it skips the two whole-catalogue tests and can never produce a record the
+# TestFlight gate accepts. "full" (OOPSY_UI_SCOPE=full) is the final verification.
+if [ "${OOPSY_UI_SCOPE:-release}" = full ]; then UI_SCOPE=full; else UI_SCOPE=quick; fi
+echo "ui_scope=$UI_SCOPE" >> "$RES"
 BLOCKED=""
 record() { echo "$1=$2" >> "$RES"; echo "== $1: $2"; }
 errors() {   # compiler / test / linker errors from a log, de-duplicated, first 80
@@ -98,7 +102,7 @@ run storekit_fixture_tests $XB test-without-building -destination "id=$SK_ID" -o
 # all 89 games one after another (up to 30 min each, allowance 1800 s); start it as its own build, it needs most of the
 # 120-minute limit.
 UI_ONLY=""
-if [ "${OOPSY_UI_SCOPE:-release}" != full ]; then
+if [ "$UI_SCOPE" != full ]; then
   for c in PremiumReleaseUITests CatalogueByIDUITests WonderverseUITests OopsyHomeUITests LearningNarrationUITests \
            UltimatePoopMachineUITests CarWashUITests AlphabetRoomUITests IceCreamFactoryUITests SurpriseEggKingdomUITests AnimalSpaUITests \
            KineticSandUITests PaintStudioUITests MusicalWaterParkUITests LittleBakeryUITests PatternRailwayUITests \
@@ -111,9 +115,14 @@ if [ "${OOPSY_UI_SCOPE:-release}" != full ]; then
 else UI_ONLY="-only-testing:PoopMachineUITests"; UI_SKIP=""; fi
 run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
 run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -only-testing:PoopMachineUITests/OopsyHomeUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
+# iPhone Duo: when pick_simulators.py found a supported Duo/Fold simulator, its run must PASS (a failure or a build-blocked
+# skip is never "not available"). Only when this Xcode has no such simulator is it recorded as not_available, with the
+# explicit reason duo_availability=no_supported_simulator.
 if [ -n "$OOPSY_DUO_ID" ]; then
+  echo "duo_availability=present" >> "$RES"
   run ui_tests_iphone_duo $XB test-without-building -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath "$OUT/ui-duo.xcresult" CODE_SIGNING_ALLOWED=NO
 else
+  echo "duo_availability=no_supported_simulator" >> "$RES"
   record ui_tests_iphone_duo not_available
 fi
 # Accessibility audits live inside PremiumReleaseUITests; they count only if they PASSED on iPhone AND iPad.
@@ -126,6 +135,19 @@ else
   python3 scripts/audit_result.py "$OUT/ui-iphone-tests.json" "$OUT/ui-ipad-tests.json" > "$DIAG/accessibility.txt" 2>&1 || A=failed
   cat "$DIAG/accessibility.txt"; record accessibility_audits $A
 fi
+# Whole-catalogue evidence, per device, from the xcresult data itself (not from the exit code): both catalogue tests must
+# be present and PASSED. Quick scope never runs them, so it records skipped_quick_scope (which is NOT passed).
+CATALOGUE_TESTS=testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary,testEveryLegacyGameStillOpensPlaysAndReturns
+for dev in iphone ipad; do
+  if [ -n "$BLOCKED" ]; then record catalogue_tests_$dev skipped_build_failed
+  elif [ "$UI_SCOPE" != full ]; then record catalogue_tests_$dev skipped_quick_scope
+  else
+    C=passed
+    [ -s "$OUT/ui-$dev-tests.json" ] || C=failed
+    python3 scripts/audit_result.py --need "$CATALOGUE_TESTS" "$OUT/ui-$dev-tests.json" > "$DIAG/catalogue-$dev.txt" 2>&1 || C=failed
+    cat "$DIAG/catalogue-$dev.txt"; record catalogue_tests_$dev $C
+  fi
+done
 # Failing tests by name (only when tests ran)
 for x in "$OUT"/*.xcresult; do
   [ -d "$x" ] || continue

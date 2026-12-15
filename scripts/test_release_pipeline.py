@@ -2,7 +2,12 @@
 """Offline regressions for the release pipeline (no Xcode, no network):
 - codemagic_verify.sh with stub xcodebuild/xcrun: a compile failure fails fast (later checks skipped_build_failed, errors
   extracted to diagnostics), a Release OOPSY_INTERNAL failure also blocks, and a clean run records every check passed;
-- write_verification_record.py: any skipped/failed/missing check → result failed, exit 1;
+- codemagic_verify.sh scope/evidence: quick scope records ui_scope=quick and catalogue_tests_* skipped_quick_scope; full
+  scope reads both whole-catalogue tests from each device's xcresult JSON (Skipped or missing → failed); a present Duo
+  simulator that fails is recorded failed, an absent one as not_available + duo_availability=no_supported_simulator;
+- write_verification_record.py: any skipped/failed/missing check → result failed, exit 1; a quick run is only
+  'diagnostic_passed'; 'passed' needs full scope, both catalogue checks and a passing (or explicitly absent) Duo;
+- release_gate.py also refuses quick, catalogue-less, failed-Duo and forged records;
 - release_gate.py in throwaway git repos: passes ONLY for the verified tree + its record with the owner gates done and
   an approved icon; stops for a source change, a failed/missing check (incl. release_internal_build), the legacy icon,
   an open gate, and does not require (or allow) a separate native_verification gate entry.
@@ -14,20 +19,25 @@ from PIL import Image
 STUB_XB = """#!/bin/bash
 args="$*"
 case "$args" in
+  *ui-duo*) [ "$STUB_FAIL" = duo ] && { echo "Testing failed: PremiumReleaseUITests.testFirstLaunchScreensAndAudit"; echo "** TEST FAILED **"; exit 65; } ;;
   *build-for-testing*) [ "$STUB_FAIL" = build ] && { echo "/src/Foo.swift:12:5: error: cannot find 'Bar' in scope"; echo "** TEST BUILD FAILED **"; exit 65; } ;;
   *OOPSY_INTERNAL*) [ "$STUB_FAIL" = internal ] && { echo "/src/Store.swift:70:13: error: value of type 'X' has no member 'y'"; exit 65; } ;;
 esac
 echo "ok $args"; exit 0
 """
 STUB_XCRUN = """#!/bin/bash
+# STUB_CATALOGUE: Passed (default) | Skipped | Failed | missing  — result of the two whole-catalogue tests in the xcresult
 if [ "$1 $2 $3" = "xcresulttool get test-results" ]; then
-  echo '{"testNodes":[{"nodeType":"Test Case","name":"testFirstLaunchScreensAndAudit()","result":"Passed"},{"nodeType":"Test Case","name":"testLibrariesRenderAndAudit()","result":"Passed"}]}'
+  C=${STUB_CATALOGUE:-Passed}
+  CAT=""
+  [ "$C" != missing ] && CAT=',{"nodeType":"Test Suite","name":"CatalogueByIDUITests","children":[{"nodeType":"Test Case","name":"testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary()","result":"'$C'"},{"nodeType":"Test Case","name":"testEveryLegacyGameStillOpensPlaysAndReturns()","result":"Passed"}]}'
+  echo '{"testNodes":[{"nodeType":"Test Case","name":"testFirstLaunchScreensAndAudit()","result":"Passed"},{"nodeType":"Test Case","name":"testLibrariesRenderAndAudit()","result":"Passed"}'"$CAT"']}'
 fi
 exit 0
 """
 
 class VerifyScript(unittest.TestCase):
-    def run_verify(self, fail=None):
+    def run_verify(self, fail=None, scope=None, duo=False, catalogue='Passed'):
         d = tempfile.mkdtemp(); bin_ = os.path.join(d, 'bin'); os.makedirs(bin_)
         for n, body in (('xcodebuild', STUB_XB), ('xcrun', STUB_XCRUN)):
             p = os.path.join(bin_, n)
@@ -36,8 +46,10 @@ class VerifyScript(unittest.TestCase):
         work = os.path.join(d, 'work'); os.makedirs(os.path.join(work, 'scripts'))
         shutil.copy(os.path.join(ROOT, 'scripts/audit_result.py'), os.path.join(work, 'scripts'))
         env = dict(os.environ, PATH=bin_ + ':' + os.environ['PATH'], CM_BUILD_DIR=work, XCODE_PROJECT='P.xcodeproj', XCODE_SCHEME='P',
-                   OOPSY_IPHONE_ID='I', OOPSY_IPAD_ID='A', STUB_FAIL=fail or '')
-        env.pop('OOPSY_DUO_ID', None)
+                   OOPSY_IPHONE_ID='I', OOPSY_IPAD_ID='A', STUB_FAIL=fail or '', STUB_CATALOGUE=catalogue)
+        env.pop('OOPSY_DUO_ID', None); env.pop('OOPSY_UI_SCOPE', None)
+        if scope: env['OOPSY_UI_SCOPE'] = scope
+        if duo: env.update(OOPSY_DUO_ID='D', OOPSY_DUO_NAME='iPhone Duo')
         r = subprocess.run(['bash', os.path.join(ROOT, 'scripts/codemagic_verify.sh')], cwd=work, env=env, capture_output=True, text=True)
         res = dict(l.split('=', 1) for l in open(os.path.join(work, 'oopsy_results.txt')).read().split('\n') if '=' in l)
         return r, res, work
@@ -46,7 +58,8 @@ class VerifyScript(unittest.TestCase):
         r, res, work = self.run_verify('build')
         self.assertEqual(r.returncode, 0)
         self.assertEqual(res['build'], 'failed')
-        for k in ['release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits']:
+        for k in ['release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits',
+                  'catalogue_tests_iphone', 'catalogue_tests_ipad']:
             self.assertEqual(res[k], 'skipped_build_failed', k)
         self.assertIn("error: cannot find 'Bar' in scope", open(os.path.join(work, 'diagnostics/build.txt')).read())
         self.assertIn("error: cannot find 'Bar' in scope", r.stdout, 'the error is visible in the console log')
@@ -63,6 +76,28 @@ class VerifyScript(unittest.TestCase):
         for k in ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits']:
             self.assertEqual(res[k], 'passed', k)
         self.assertEqual(res['ui_tests_iphone_duo'], 'not_available')
+        self.assertEqual(res['duo_availability'], 'no_supported_simulator')
+
+    def test_quick_scope_is_recorded_and_skips_catalogue_evidence(self):
+        r, res, work = self.run_verify(None)
+        self.assertEqual(res['ui_scope'], 'quick')
+        self.assertEqual((res['catalogue_tests_iphone'], res['catalogue_tests_ipad']), ('skipped_quick_scope', 'skipped_quick_scope'))
+        self.assertIn('-skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryLegacyGameStillOpensPlaysAndReturns', open(os.path.join(work, 'logs/ui_tests_iphone.log')).read())
+
+    def test_full_scope_reads_catalogue_tests_from_xcresult(self):
+        r, res, work = self.run_verify(None, scope='full')
+        self.assertEqual(res['ui_scope'], 'full')
+        self.assertEqual((res['catalogue_tests_iphone'], res['catalogue_tests_ipad']), ('passed', 'passed'))
+        self.assertNotIn('-skip-testing', open(os.path.join(work, 'logs/ui_tests_ipad.log')).read())
+
+    def test_full_scope_with_skipped_or_missing_catalogue_test_fails(self):
+        for c in ('Skipped', 'Failed', 'missing'):
+            r, res, work = self.run_verify(None, scope='full', catalogue=c)
+            self.assertEqual((res['catalogue_tests_iphone'], res['catalogue_tests_ipad']), ('failed', 'failed'), c)
+
+    def test_present_duo_that_fails_is_recorded_failed(self):
+        r, res, work = self.run_verify('duo', scope='full', duo=True)
+        self.assertEqual((res['duo_availability'], res['ui_tests_iphone_duo']), ('present', 'failed'))
 
 class Record(unittest.TestCase):
     def write(self, lines, shots=True):
@@ -76,16 +111,43 @@ class Record(unittest.TestCase):
 
     ALL = ['build=passed', 'release_internal_build=passed', 'unit_tests=passed', 'storekit_fixture_tests=passed', 'ui_tests_iphone=passed',
            'ui_tests_ipad=passed', 'accessibility_audits=passed']
+    NO_DUO = ['ui_tests_iphone_duo=not_available', 'duo_availability=no_supported_simulator']
+    FULL = ALL + ['ui_scope=full', 'catalogue_tests_iphone=passed', 'catalogue_tests_ipad=passed'] + NO_DUO       # passing full fixture
+    QUICK = ALL + ['ui_scope=quick', 'catalogue_tests_iphone=skipped_quick_scope', 'catalogue_tests_ipad=skipped_quick_scope'] + NO_DUO
+    def swap(self, lines, k, v): return [l for l in lines if not l.startswith(k + '=')] + ([f'{k}={v}'] if v is not None else [])
     def test_all_passed(self):
-        rc, rec = self.write(self.ALL); self.assertEqual((rc, rec['result']), (0, 'passed'))
+        rc, rec = self.write(self.FULL); self.assertEqual((rc, rec['result'], rec['ui_scope']), (0, 'passed', 'full'))
+    def test_full_with_passing_duo_passes(self):
+        rc, rec = self.write(self.swap(self.swap(self.FULL, 'ui_tests_iphone_duo', 'passed'), 'duo_availability', 'present'))
+        self.assertEqual((rc, rec['result']), (0, 'passed'))
+    def test_quick_run_is_only_diagnostic(self):
+        rc, rec = self.write(self.QUICK)
+        self.assertEqual((rc, rec['result']), (0, 'diagnostic_passed'))
+        for k in ('catalogue_tests_iphone', 'catalogue_tests_ipad', 'ui_scope'): self.assertIn(k, rec['not_passed'])
+    def test_quick_run_with_a_failure_is_failed(self):
+        rc, rec = self.write(self.swap(self.QUICK, 'unit_tests', 'failed')); self.assertEqual((rc, rec['result']), (1, 'failed'))
+    def test_missing_scope_or_catalogue_evidence_fails(self):
+        for k in ('ui_scope', 'catalogue_tests_iphone', 'catalogue_tests_ipad'):
+            rc, rec = self.write(self.swap(self.FULL, k, None)); self.assertEqual((rc, rec['result']), (1, 'failed'), k); self.assertIn(k, rec['not_passed'])
+    def test_skipped_catalogue_in_full_scope_fails(self):
+        for v in ('skipped_quick_scope', 'failed', 'skipped_build_failed'):
+            rc, rec = self.write(self.swap(self.FULL, 'catalogue_tests_ipad', v)); self.assertEqual((rc, rec['result']), (1, 'failed'), v)
+    def test_failed_duo_fails_full_and_quick(self):
+        for base in (self.FULL, self.QUICK):
+            lines = self.swap(self.swap(base, 'ui_tests_iphone_duo', 'failed'), 'duo_availability', 'present')
+            rc, rec = self.write(lines); self.assertEqual((rc, rec['result']), (1, 'failed')); self.assertIn('ui_tests_iphone_duo', rec['not_passed'])
+    def test_duo_not_available_needs_the_explicit_reason(self):
+        for avail in (None, 'present'):
+            rc, rec = self.write(self.swap(self.FULL, 'duo_availability', avail)); self.assertEqual(rec['result'], 'failed', avail)
+        rc, rec = self.write(self.swap(self.FULL, 'ui_tests_iphone_duo', 'skipped_build_failed')); self.assertEqual(rec['result'], 'failed')
     def test_skipped_is_not_passed(self):
         rc, rec = self.write(['build=failed'] + [l.split('=')[0] + '=skipped_build_failed' for l in self.ALL[1:]])
         self.assertEqual((rc, rec['result']), (1, 'failed')); self.assertIn('unit_tests', rec['not_passed'])
     def test_missing_internal_build_is_not_passed(self):
-        rc, rec = self.write([l for l in self.ALL if not l.startswith('release_internal_build')])
+        rc, rec = self.write([l for l in self.FULL if not l.startswith('release_internal_build')])
         self.assertEqual(rec['result'], 'failed'); self.assertIn('release_internal_build', rec['not_passed'])
     def test_no_screenshots_is_not_passed(self):
-        rc, rec = self.write(self.ALL, shots=False); self.assertEqual(rec['result'], 'failed')
+        rc, rec = self.write(self.FULL, shots=False); self.assertEqual(rec['result'], 'failed')
 
 class Gate(unittest.TestCase):
     """Throwaway repos with only the files the gate reads. TEST approvals/icon exist only inside these temp repos."""
@@ -114,7 +176,7 @@ class Gate(unittest.TestCase):
         g('add', '-A'); g('commit', '-qm', 'final')
         return d, g
 
-    def record(self, d, g, lines=Record.ALL):
+    def record(self, d, g, lines=Record.FULL):
         sh = tempfile.mkdtemp(); Image.new('RGB', (4, 4)).save(os.path.join(sh, 's.png'))
         res = os.path.join(tempfile.mkdtemp(), 'r.txt'); open(res, 'w').write('\n'.join(lines) + '\n')
         subprocess.run([sys.executable, 'scripts/write_verification_record.py', res, sh], cwd=d, capture_output=True)
@@ -137,8 +199,29 @@ class Gate(unittest.TestCase):
         rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('differs from the verified commit', out)
 
     def test_failed_internal_compile_stops(self):
-        d, g = self.repo(); self.record(d, g, [l for l in Record.ALL if not l.startswith('release_internal_build')] + ['release_internal_build=failed'])
+        d, g = self.repo(); self.record(d, g, [l for l in Record.FULL if not l.startswith('release_internal_build')] + ['release_internal_build=failed'])
         rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('release_internal_build', out)
+
+    def test_quick_diagnostic_record_stops(self):
+        d, g = self.repo(); self.record(d, g, Record.QUICK)
+        rc, out = self.gate(d); self.assertEqual(rc, 1)
+        for s_ in ("result is 'diagnostic_passed'", "scope is 'quick'", "catalogue_tests_iphone is 'skipped_quick_scope'", "catalogue_tests_ipad is 'skipped_quick_scope'"):
+            self.assertIn(s_, out)
+
+    def test_failed_duo_stops(self):
+        d, g = self.repo(); self.record(d, g, Record().swap(Record().swap(Record.FULL, 'ui_tests_iphone_duo', 'failed'), 'duo_availability', 'present'))
+        rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('iPhone Duo verification is', out)
+
+    def test_forged_passed_record_without_catalogue_evidence_stops(self):
+        # the gate checks the evidence itself, not only the writer's verdict
+        d, g = self.repo(); self.record(d, g)
+        p = os.path.join(d, 'release/verification.json'); v = json.load(open(p))
+        for k in ('catalogue_tests_iphone', 'catalogue_tests_ipad'): v['checks'].pop(k)
+        v.pop('ui_scope'); v['checks']['ui_tests_iphone_duo'] = 'not_available'; v.pop('duo_availability')
+        json.dump(v, open(p, 'w')); g('commit', '-qam', 'forged')
+        rc, out = self.gate(d); self.assertEqual(rc, 1)
+        for s_ in ('catalogue_tests_iphone is None', 'catalogue_tests_ipad is None', 'verification scope is None', 'iPhone Duo verification'):
+            self.assertIn(s_, out)
 
     def test_open_owner_gates_and_legacy_icon_stop(self):
         d, g = self.repo(approve=False); self.record(d, g)
