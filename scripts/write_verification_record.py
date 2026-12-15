@@ -14,7 +14,8 @@ def sh(*a):
     except FileNotFoundError: return 'unavailable'
 results = dict(l.strip().split('=', 1) for l in open(sys.argv[1]) if '=' in l)
 shots = sorted(glob.glob(os.path.join(sys.argv[2], '**', '*.png'), recursive=True))
-required = ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits']
+required = ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits',
+            'release_smoke_iphone', 'release_smoke_ipad']   # the Release + OOPSY_INTERNAL product, launched (ReleaseSmokeUITests)
 catalogue = ['catalogue_tests_iphone', 'catalogue_tests_ipad']      # both whole-catalogue tests PASSED in each xcresult
 checks = {k: results.get(k, 'missing') for k in required + catalogue + ['ui_tests_iphone_duo']}
 checks['screenshots'] = 'passed' if shots else 'failed'

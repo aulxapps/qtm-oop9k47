@@ -34,7 +34,7 @@ else:
         if any(f != 'release/verification.json' for f in diff): stop(f'HEAD differs from the verified commit beyond the record: {diff[:8]}')
         if v.get('verified_tree') != git('rev-parse', f'{vc}^{{tree}}').stdout.strip(): stop('verification record tree does not match the verified commit')
     for k in ['build', 'release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits', 'screenshots',
-              'catalogue_tests_iphone', 'catalogue_tests_ipad']:
+              'catalogue_tests_iphone', 'catalogue_tests_ipad', 'release_smoke_iphone', 'release_smoke_ipad']:
         if v.get('checks', {}).get(k) != 'passed': stop(f"verification check {k} is {v.get('checks', {}).get(k)!r}")
     if v.get('ui_scope') != 'full': stop(f"verification scope is {v.get('ui_scope')!r}: only the FULL run (OOPSY_UI_SCOPE=full, both whole-catalogue tests) counts")
     duo = v.get('checks', {}).get('ui_tests_iphone_duo')

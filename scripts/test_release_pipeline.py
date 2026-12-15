@@ -20,8 +20,12 @@ STUB_XB = """#!/bin/bash
 args="$*"
 case "$args" in
   *ui-duo*) [ "$STUB_FAIL" = duo ] && { echo "Testing failed: PremiumReleaseUITests.testFirstLaunchScreensAndAudit"; echo "** TEST FAILED **"; exit 65; } ;;
+  *only-testing:PoopMachineUITests/ReleaseSmokeUITests*)
+    echo "smoke-runner-env=${TEST_RUNNER_OOPSY_RELEASE_SMOKE:-unset}"
+    [ "$STUB_FAIL" = smoke ] && { echo "Testing failed: ReleaseSmokeUITests.testCatalogueIs42LearnAnd47Fun"; echo "** TEST FAILED **"; exit 65; } ;;
+  *OOPSY_INTERNAL*) [ "$STUB_FAIL" = internal ] && { echo "/src/Store.swift:70:13: error: value of type 'X' has no member 'y'"; exit 65; }
+                    [ "$STUB_FAIL" = build ] && { echo "** TEST BUILD FAILED **"; exit 65; } ;;
   *build-for-testing*) [ "$STUB_FAIL" = build ] && { echo "/src/Foo.swift:12:5: error: cannot find 'Bar' in scope"; echo "** TEST BUILD FAILED **"; exit 65; } ;;
-  *OOPSY_INTERNAL*) [ "$STUB_FAIL" = internal ] && { echo "/src/Store.swift:70:13: error: value of type 'X' has no member 'y'"; exit 65; } ;;
 esac
 echo "ok $args"; exit 0
 """
@@ -31,13 +35,17 @@ if [ "$1 $2 $3" = "xcresulttool get test-results" ]; then
   C=${STUB_CATALOGUE:-Passed}
   CAT=""
   [ "$C" != missing ] && CAT=',{"nodeType":"Test Suite","name":"CatalogueByIDUITests","children":[{"nodeType":"Test Case","name":"testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary()","result":"'$C'"},{"nodeType":"Test Case","name":"testEveryLegacyGameStillOpensPlaysAndReturns()","result":"Passed"}]}'
-  echo '{"testNodes":[{"nodeType":"Test Case","name":"testFirstLaunchScreensAndAudit()","result":"Passed"},{"nodeType":"Test Case","name":"testLibrariesRenderAndAudit()","result":"Passed"}'"$CAT"']}'
+  # STUB_SMOKE: Passed (default) | Skipped | missing — the three Release smoke tests in the release-smoke xcresult
+  M=${STUB_SMOKE:-Passed}
+  SMOKE=""
+  [ "$M" != missing ] && SMOKE=',{"nodeType":"Test Suite","name":"ReleaseSmokeUITests","children":[{"nodeType":"Test Case","name":"testApprovedHomeIsTheDefault()","result":"'$M'"},{"nodeType":"Test Case","name":"testLockedByDefaultAndDebugSwitchesHaveNoEffect()","result":"Passed"},{"nodeType":"Test Case","name":"testCatalogueIs42LearnAnd47Fun()","result":"Passed"}]}'
+  echo '{"testNodes":[{"nodeType":"Test Case","name":"testFirstLaunchScreensAndAudit()","result":"Passed"},{"nodeType":"Test Case","name":"testLibrariesRenderAndAudit()","result":"Passed"}'"$CAT$SMOKE"']}'
 fi
 exit 0
 """
 
 class VerifyScript(unittest.TestCase):
-    def run_verify(self, fail=None, scope=None, duo=False, catalogue='Passed'):
+    def run_verify(self, fail=None, scope=None, duo=False, catalogue='Passed', smoke='Passed'):
         d = tempfile.mkdtemp(); bin_ = os.path.join(d, 'bin'); os.makedirs(bin_)
         for n, body in (('xcodebuild', STUB_XB), ('xcrun', STUB_XCRUN)):
             p = os.path.join(bin_, n)
@@ -46,7 +54,7 @@ class VerifyScript(unittest.TestCase):
         work = os.path.join(d, 'work'); os.makedirs(os.path.join(work, 'scripts'))
         shutil.copy(os.path.join(ROOT, 'scripts/audit_result.py'), os.path.join(work, 'scripts'))
         env = dict(os.environ, PATH=bin_ + ':' + os.environ['PATH'], CM_BUILD_DIR=work, XCODE_PROJECT='P.xcodeproj', XCODE_SCHEME='P',
-                   OOPSY_IPHONE_ID='I', OOPSY_IPAD_ID='A', STUB_FAIL=fail or '', STUB_CATALOGUE=catalogue)
+                   OOPSY_IPHONE_ID='I', OOPSY_IPAD_ID='A', STUB_FAIL=fail or '', STUB_CATALOGUE=catalogue, STUB_SMOKE=smoke)
         env.pop('OOPSY_DUO_ID', None); env.pop('OOPSY_UI_SCOPE', None)
         if scope: env['OOPSY_UI_SCOPE'] = scope
         if duo: env.update(OOPSY_DUO_ID='D', OOPSY_DUO_NAME='iPhone Duo')
@@ -59,7 +67,7 @@ class VerifyScript(unittest.TestCase):
         self.assertEqual(r.returncode, 0)
         self.assertEqual(res['build'], 'failed')
         for k in ['release_internal_build', 'unit_tests', 'storekit_fixture_tests', 'ui_tests_iphone', 'ui_tests_ipad', 'accessibility_audits',
-                  'catalogue_tests_iphone', 'catalogue_tests_ipad']:
+                  'catalogue_tests_iphone', 'catalogue_tests_ipad', 'release_smoke_iphone', 'release_smoke_ipad']:
             self.assertEqual(res[k], 'skipped_build_failed', k)
         self.assertIn("error: cannot find 'Bar' in scope", open(os.path.join(work, 'diagnostics/build.txt')).read())
         self.assertIn("error: cannot find 'Bar' in scope", r.stdout, 'the error is visible in the console log')
@@ -69,7 +77,30 @@ class VerifyScript(unittest.TestCase):
         r, res, work = self.run_verify('internal')
         self.assertEqual(res['build'], 'passed'); self.assertEqual(res['release_internal_build'], 'failed')
         self.assertEqual(res['unit_tests'], 'skipped_build_failed')
+        self.assertEqual((res['release_smoke_iphone'], res['release_smoke_ipad']), ('skipped_build_failed', 'skipped_build_failed'))
         self.assertIn("has no member 'y'", open(os.path.join(work, 'diagnostics/release_internal_build.txt')).read())
+
+    def test_release_smoke_builds_and_launches_the_release_internal_product(self):
+        r, res, work = self.run_verify(None)
+        rel = open(os.path.join(work, 'logs/release_internal_build.log')).read()
+        for need in ('-scheme PoopMachineReleaseSmoke', 'build-for-testing', '-configuration Release', 'OOPSY_INTERNAL', 'DerivedData-release'):
+            self.assertIn(need, rel, need)
+        for dev, sim in (('iphone', 'id=I'), ('ipad', 'id=A')):
+            log = open(os.path.join(work, f'logs/release_smoke_{dev}_run.log')).read()
+            for need in ('-scheme PoopMachineReleaseSmoke', 'test-without-building', '-configuration Release', 'DerivedData-release', sim,
+                         '-only-testing:PoopMachineUITests/ReleaseSmokeUITests', 'smoke-runner-env=1'):
+                self.assertIn(need, log, f'{dev}: {need}')
+            self.assertEqual(res[f'release_smoke_{dev}'], 'passed')
+        for dbg in ('ui_tests_iphone', 'ui_tests_ipad'):           # Debug runs never run (or stand in for) the smoke test
+            self.assertIn('-skip-testing:PoopMachineUITests/ReleaseSmokeUITests', open(os.path.join(work, f'logs/{dbg}.log')).read())
+        self.assertNotIn('smoke-runner-env', open(os.path.join(work, 'logs/ui_tests_iphone.log')).read())
+
+    def test_release_smoke_failure_or_skip_is_recorded_failed(self):
+        r, res, work = self.run_verify('smoke')
+        self.assertEqual((res['release_smoke_iphone'], res['release_smoke_ipad']), ('failed', 'failed'))
+        for m in ('Skipped', 'missing'):            # exit 0 but the xcresult shows the tests did not PASS
+            r, res, work = self.run_verify(None, smoke=m)
+            self.assertEqual((res['release_smoke_iphone'], res['release_smoke_ipad']), ('failed', 'failed'), m)
 
     def test_clean_run_records_every_check(self):
         r, res, work = self.run_verify(None)
@@ -88,7 +119,7 @@ class VerifyScript(unittest.TestCase):
         r, res, work = self.run_verify(None, scope='full')
         self.assertEqual(res['ui_scope'], 'full')
         self.assertEqual((res['catalogue_tests_iphone'], res['catalogue_tests_ipad']), ('passed', 'passed'))
-        self.assertNotIn('-skip-testing', open(os.path.join(work, 'logs/ui_tests_ipad.log')).read())
+        self.assertNotIn('-skip-testing:PoopMachineUITests/CatalogueByIDUITests', open(os.path.join(work, 'logs/ui_tests_ipad.log')).read())
 
     def test_full_scope_with_skipped_or_missing_catalogue_test_fails(self):
         for c in ('Skipped', 'Failed', 'missing'):
@@ -110,7 +141,7 @@ class Record(unittest.TestCase):
         return r.returncode, json.load(open(os.path.join(repo, 'release/verification.json')))
 
     ALL = ['build=passed', 'release_internal_build=passed', 'unit_tests=passed', 'storekit_fixture_tests=passed', 'ui_tests_iphone=passed',
-           'ui_tests_ipad=passed', 'accessibility_audits=passed']
+           'ui_tests_ipad=passed', 'accessibility_audits=passed', 'release_smoke_iphone=passed', 'release_smoke_ipad=passed']
     NO_DUO = ['ui_tests_iphone_duo=not_available', 'duo_availability=no_supported_simulator']
     FULL = ALL + ['ui_scope=full', 'catalogue_tests_iphone=passed', 'catalogue_tests_ipad=passed'] + NO_DUO       # passing full fixture
     QUICK = ALL + ['ui_scope=quick', 'catalogue_tests_iphone=skipped_quick_scope', 'catalogue_tests_ipad=skipped_quick_scope'] + NO_DUO
@@ -136,6 +167,11 @@ class Record(unittest.TestCase):
         for base in (self.FULL, self.QUICK):
             lines = self.swap(self.swap(base, 'ui_tests_iphone_duo', 'failed'), 'duo_availability', 'present')
             rc, rec = self.write(lines); self.assertEqual((rc, rec['result']), (1, 'failed')); self.assertIn('ui_tests_iphone_duo', rec['not_passed'])
+    def test_release_smoke_is_required_in_quick_and_full(self):
+        for base in (self.FULL, self.QUICK):
+            for k in ('release_smoke_iphone', 'release_smoke_ipad'):
+                for v in (None, 'failed', 'skipped_build_failed'):
+                    rc, rec = self.write(self.swap(base, k, v)); self.assertEqual((rc, rec['result']), (1, 'failed'), (k, v)); self.assertIn(k, rec['not_passed'])
     def test_duo_not_available_needs_the_explicit_reason(self):
         for avail in (None, 'present'):
             rc, rec = self.write(self.swap(self.FULL, 'duo_availability', avail)); self.assertEqual(rec['result'], 'failed', avail)
@@ -211,6 +247,12 @@ class Gate(unittest.TestCase):
     def test_failed_duo_stops(self):
         d, g = self.repo(); self.record(d, g, Record().swap(Record().swap(Record.FULL, 'ui_tests_iphone_duo', 'failed'), 'duo_availability', 'present'))
         rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('iPhone Duo verification is', out)
+
+    def test_forged_passed_record_without_release_smoke_stops(self):
+        d, g = self.repo(); self.record(d, g)
+        p = os.path.join(d, 'release/verification.json'); v = json.load(open(p))
+        v['checks'].pop('release_smoke_ipad'); json.dump(v, open(p, 'w')); g('commit', '-qam', 'forged')
+        rc, out = self.gate(d); self.assertEqual(rc, 1); self.assertIn('release_smoke_ipad is None', out)
 
     def test_forged_passed_record_without_catalogue_evidence_stops(self):
         # the gate checks the evidence itself, not only the writer's verdict

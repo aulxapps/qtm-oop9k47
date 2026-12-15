@@ -8,7 +8,8 @@ Runs on the exact commit chosen in Codemagic and records every result (it does n
 | Check | How | Required |
 |---|---|---|
 | build | `xcodebuild build-for-testing` for iPhone + iPad simulators, `CODE_SIGNING_ALLOWED=NO` | yes |
-| release_internal_build | Release build for the iOS Simulator with `OOPSY_INTERNAL` (the exact flag the TestFlight archive uses), no signing | yes |
+| release_internal_build | Release build for the iOS Simulator with `OOPSY_INTERNAL` (the exact flag the TestFlight archive uses), no signing; built with the `PoopMachineReleaseSmoke` scheme (`build-for-testing`: the app plus only the UI-test runner, own DerivedData) so the same product can be launched | yes |
+| release_smoke_iphone / release_smoke_ipad | `ReleaseSmokeUITests` launches **that Release + OOPSY_INTERNAL product** (no DEBUG switches): approved Oopsy home by default; locked by default (`-unlockAll`/`-devGames` have no effect); catalogue exactly 42 LEARN + 47 FUN by identifier. Counted only if all three tests **Passed** in that run's xcresult. The Debug UI runs skip this test. The unlocked path is a native TestFlight check (`docs/native-qa/RELEASE_SMOKE.md`) | yes (quick and full) |
 | unit_tests | `PoopMachineTests` (entitlement rules, catalogue, route audio, voices, play rules…) | yes |
 | storekit_fixture_tests | `StoreKitFixtureTests` with the local `OOPSYPremium.storekit` (test IDs only): prices, trial eligibility, 57 % saving, trial → expiry locks, refund locks, Ask to Buy pending unlocks nothing, earlier unlock keeps playing | yes |
 | ui_tests_iphone | full scope: all `PoopMachineUITests` on the newest iPhone simulator (quick scope: the shell and the dedicated game tests) | yes |

@@ -90,3 +90,19 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         TEST_TARGET_NAME: PoopMachine
         TARGETED_DEVICE_FAMILY: "1,2"
+schemes:
+  # Release smoke (scripts/codemagic_verify.sh, step release_internal_build): builds the app in the Release configuration
+  # (the internal TestFlight compile flag is passed only on that command line, never stored here) plus ONLY the UI-test
+  # runner (no @testable unit tests, so the app is not built for testability), then launches that product in
+  # ReleaseSmokeUITests. Never signs or archives.
+  PoopMachineReleaseSmoke:
+    build:
+      targets:
+        PoopMachine: all
+        PoopMachineUITests: [test]
+    run:
+      config: Release
+    test:
+      config: Release
+      targets:
+        - PoopMachineUITests

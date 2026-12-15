@@ -66,7 +66,12 @@ run() {      # run NAME command...  → full log, errors to $DIAG/NAME.txt and t
 }
 XB="xcodebuild -project $XCODE_PROJECT -scheme $XCODE_SCHEME"
 run build $XB build-for-testing -destination "id=$OOPSY_IPHONE_ID" -destination "id=$OOPSY_IPAD_ID" -resultBundlePath "$OUT/build.xcresult" CODE_SIGNING_ALLOWED=NO || BLOCKED=build
-run release_internal_build $XB build -configuration Release -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) OOPSY_INTERNAL' || BLOCKED=${BLOCKED:-release_internal_build}
+# The internal product itself: Release + OOPSY_INTERNAL (the internal TestFlight build's flags), no signing. Built with the
+# PoopMachineReleaseSmoke scheme (app + UI-test runner only, in its own DerivedData) so the SAME product is launched by
+# ReleaseSmokeUITests below; the Debug runs above/below never use these products.
+RDD="$OUT/DerivedData-release"
+XR="xcodebuild -project $XCODE_PROJECT -scheme PoopMachineReleaseSmoke"
+run release_internal_build $XR build-for-testing -configuration Release -destination "generic/platform=iOS Simulator" -derivedDataPath "$RDD" CODE_SIGNING_ALLOWED=NO 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) OOPSY_INTERNAL' || BLOCKED=${BLOCKED:-release_internal_build}
 [ -n "$BLOCKED" ] && echo "FAIL-FAST: $BLOCKED failed; every later check is recorded as skipped_build_failed (not passed)."
 run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/unit.xcresult" CODE_SIGNING_ALLOWED=NO
 # StoreKit fixture: Apple's xcodebuild CLI stopped syncing .storekit files to storekitd on newer simulator runtimes
@@ -113,6 +118,9 @@ if [ "$UI_SCOPE" != full ]; then
   UI_SKIP="-skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryBuiltPremiumGameOpensPlaysAndReturnsToItsOwnLibrary -skip-testing:PoopMachineUITests/CatalogueByIDUITests/testEveryLegacyGameStillOpensPlaysAndReturns"
   UI_ONLY="$UI_ONLY $UI_SKIP"
 else UI_ONLY="-only-testing:PoopMachineUITests"; UI_SKIP=""; fi
+# The Release smoke test belongs to the Release product only (it also skips itself without OOPSY_RELEASE_SMOKE=1).
+SMOKE_SKIP="-skip-testing:PoopMachineUITests/ReleaseSmokeUITests"
+UI_ONLY="$UI_ONLY $SMOKE_SKIP"; UI_SKIP="$UI_SKIP $SMOKE_SKIP"
 run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
 run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -only-testing:PoopMachineUITests/OopsyHomeUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
 # iPhone Duo: when pick_simulators.py found a supported Duo/Fold simulator, its run must PASS (a failure or a build-blocked
@@ -125,6 +133,21 @@ else
   echo "duo_availability=no_supported_simulator" >> "$RES"
   record ui_tests_iphone_duo not_available
 fi
+# Release smoke, iPhone and iPad: the Release + OOPSY_INTERNAL product built by release_internal_build, launched with no
+# DEBUG switch: approved Oopsy home by default, LOCKED by default (DEBUG unlock compiled out), catalogue exactly 42 LEARN +
+# 47 FUN by identifier. Counted only if all three tests PASSED in that run's xcresult (a skip is not a pass).
+SMOKE_TESTS=testApprovedHomeIsTheDefault,testLockedByDefaultAndDebugSwitchesHaveNoEffect,testCatalogueIs42LearnAnd47Fun
+for dev in iphone ipad; do
+  if [ -n "$BLOCKED" ]; then record release_smoke_$dev skipped_build_failed; continue; fi
+  [ $dev = iphone ] && DID=$OOPSY_IPHONE_ID || DID=$OOPSY_IPAD_ID
+  export TEST_RUNNER_OOPSY_RELEASE_SMOKE=1                # xcodebuild hands TEST_RUNNER_* to the test runner (without the prefix)
+  S=passed
+  run release_smoke_${dev}_run $XR test-without-building -configuration Release -derivedDataPath "$RDD" -test-timeouts-enabled YES -default-test-execution-time-allowance 600 -maximum-test-execution-time-allowance 900 -destination "id=$DID" -only-testing:PoopMachineUITests/ReleaseSmokeUITests -resultBundlePath "$OUT/release-smoke-$dev.xcresult" CODE_SIGNING_ALLOWED=NO || S=failed
+  unset TEST_RUNNER_OOPSY_RELEASE_SMOKE
+  xcrun xcresulttool get test-results tests --path "$OUT/release-smoke-$dev.xcresult" > "$OUT/release-smoke-$dev-tests.json" 2>"$LOGS/release-smoke-$dev-results.err" || S=failed
+  python3 scripts/audit_result.py --need "$SMOKE_TESTS" "$OUT/release-smoke-$dev-tests.json" > "$DIAG/release-smoke-$dev.txt" 2>&1 || S=failed
+  cat "$DIAG/release-smoke-$dev.txt"; record release_smoke_$dev $S
+done
 # Accessibility audits live inside PremiumReleaseUITests; they count only if they PASSED on iPhone AND iPad.
 if [ -n "$BLOCKED" ]; then record accessibility_audits skipped_build_failed
 else
