@@ -31,6 +31,8 @@ jobs:
       OOPSY_UI_SCOPE: ${{ inputs.ui_scope }}
       CM_BUILD_DIR: ${{ github.workspace }}
       CM_BUILD_ID: gha-${{ github.run_id }}-${{ github.run_attempt }}
+      # StoreKit fixture tests only: Xcode 26.1.1 + iOS 26.1 simulator (the .storekit file does not load on 26.4+ here)
+      OOPSY_STOREKIT_XCODE: /Applications/Xcode_26.1.1.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
       - name: "Xcode (runner default Xcode 26, whose simulator runtimes are installed)"

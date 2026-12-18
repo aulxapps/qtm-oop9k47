@@ -75,21 +75,31 @@ run release_internal_build $XR build-for-testing -configuration Release -destina
 [ -n "$BLOCKED" ] && echo "FAIL-FAST: $BLOCKED failed; every later check is recorded as skipped_build_failed (not passed)."
 run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/unit.xcresult" CODE_SIGNING_ALLOWED=NO
 # StoreKit fixture: Apple's xcodebuild CLI stopped syncing .storekit files to storekitd on newer simulator runtimes
-# (FB22237318, iOS 26.5+; iOS 26.1 and earlier work). Run these tests on the OLDEST installed iOS runtime that is
-# >= the deployment target (17), creating an iPhone there if needed; fall back to the main iPhone. Still must PASS.
+# (FB22237318, iOS 26.5+; iOS 26.1 and earlier work). Run these tests on the newest installed iOS runtime that is
+# >= the deployment target (17) and below the affected range, creating an iPhone there if needed; fall back to the main
+# iPhone. Still must PASS.
 # Codemagic's Xcode 27 image ships only iOS 27.x runtimes (build 6b15802d), all affected. Download iOS 26.1 (the last
-# runtime reported unaffected, Apple forums thread 826971) when no pre-26.5 runtime is installed; capped at 20 min.
-if ! xcrun simctl list runtimes ios 2>/dev/null | grep -Eq 'iOS (1[7-9]|2[0-5])\.|iOS 26\.[0-4]'; then
-  echo "-- no pre-26.5 iOS runtime: downloading iOS ${OOPSY_STOREKIT_RUNTIME:-26.1} for the StoreKit fixture tests"
-  perl -e 'alarm shift; exec @ARGV' 1200 xcodebuild -downloadPlatform iOS -buildVersion "${OOPSY_STOREKIT_RUNTIME:-26.1}" > "$LOGS/runtime_download.log" 2>&1 \
+# runtime reported unaffected, Apple forums thread 826971) when no unaffected runtime is installed; capped at 20 min.
+# GitHub-hosted macos-26 (Xcode 26.6, run 50218380157): the products were missing on iOS 26.4 too. There the workflow sets
+# OOPSY_STOREKIT_XCODE to Xcode 26.1.1's Developer folder: this step then builds and runs the fixture tests with that
+# Xcode on an iOS 26.1 simulator (the combination that passes on Codemagic), and only runtimes up to 26.1 qualify.
+SKX=""; SK_MAX="26.5"
+if [ -n "${OOPSY_STOREKIT_XCODE:-}" ] && [ -d "$OOPSY_STOREKIT_XCODE" ]; then
+  SKX="env DEVELOPER_DIR=$OOPSY_STOREKIT_XCODE"; SK_MAX="26.2"
+  echo "-- StoreKit fixture tests use $($SKX xcodebuild -version | head -1) ($OOPSY_STOREKIT_XCODE), runtimes below iOS $SK_MAX"
+fi
+if ! xcrun simctl list runtimes ios 2>/dev/null | grep -Eq "iOS (1[7-9]|2[0-5])\.|iOS 26\.$( [ "$SK_MAX" = 26.2 ] && echo '[0-1]' || echo '[0-4]')"; then
+  echo "-- no unaffected iOS runtime: downloading iOS ${OOPSY_STOREKIT_RUNTIME:-26.1} for the StoreKit fixture tests"
+  perl -e 'alarm shift; exec @ARGV' 1200 $SKX xcodebuild -downloadPlatform iOS -buildVersion "${OOPSY_STOREKIT_RUNTIME:-26.1}" > "$LOGS/runtime_download.log" 2>&1 \
     || { echo "-- runtime download did not finish:"; tail -15 "$LOGS/runtime_download.log"; }
 fi
 echo "-- installed iOS simulator runtimes:"; xcrun simctl list runtimes ios 2>/dev/null | grep -i ios
-SK_ID=$(python3 - <<'PY' 2>/dev/null
-import json, subprocess
+SK_ID=$(SK_MAX="$SK_MAX" python3 - <<'PY' 2>/dev/null
+import json, os, subprocess
+mx = tuple(map(int, os.environ['SK_MAX'].split('.')))
 rt = json.loads(subprocess.run(['xcrun', 'simctl', 'list', '-j', 'runtimes'], capture_output=True, text=True).stdout)['runtimes']
 ok = [r for r in rt if r.get('platform', 'iOS') == 'iOS' and r.get('isAvailable') and tuple(map(int, r['version'].split('.')[:2])) >= (17, 0)
-      and tuple(map(int, r['version'].split('.')[:2])) < (26, 5)]
+      and tuple(map(int, r['version'].split('.')[:2])) < mx]
 if ok:
     r = sorted(ok, key=lambda r: tuple(map(int, r['version'].split('.'))))[-1]   # newest runtime BEFORE the regression
     devs = json.loads(subprocess.run(['xcrun', 'simctl', 'list', '-j', 'devices'], capture_output=True, text=True).stdout)['devices'].get(r['identifier'], [])
@@ -101,7 +111,11 @@ if ok:
 PY
 )
 SK_ID=${SK_ID:-$OOPSY_IPHONE_ID}; echo "-- StoreKit fixture tests on simulator $SK_ID"
-run storekit_fixture_tests $XB test-without-building -destination "id=$SK_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
+if [ -n "$SKX" ]; then
+  run storekit_fixture_tests $SKX $XB test -destination "id=$SK_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -derivedDataPath "$OUT/DerivedData-storekit" -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
+else
+  run storekit_fixture_tests $XB test-without-building -destination "id=$SK_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
+fi
 # iPhone UI scope (default): the shell (Oopsy home, both libraries, catalogue, premium/paywall, narration, audits) plus the
 # dedicated game UI tests below. OOPSY_UI_SCOPE=full runs every UI test, including the two whole-catalogue tests that open
 # all 89 games one after another (up to 30 min each, allowance 1800 s); start it as its own build, it needs most of the
