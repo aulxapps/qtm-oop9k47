@@ -14,6 +14,15 @@ echo "devices=${OOPSY_IPHONE_NAME:-?} | ${OOPSY_IPAD_NAME:-?} | ${OOPSY_DUO_NAME
 # TestFlight gate accepts. "full" (OOPSY_UI_SCOPE=full) is the final verification.
 if [ "${OOPSY_UI_SCOPE:-release}" = full ]; then UI_SCOPE=full; else UI_SCOPE=quick; fi
 echo "ui_scope=$UI_SCOPE" >> "$RES"
+# Part (GitHub-hosted runs split the work into parallel jobs, scripts/ui_shards.py): unset/"all" = everything in one job
+# (Codemagic, unchanged). "core" = builds, unit, StoreKit, Duo and Release smoke; a UI part (iphone-1, ipad-main,
+# iphone-catalogue-premium, ...) = the build plus its share of the UI tests. merge_verification_parts.py then requires
+# every part, on the same commit, before anything counts as passed.
+PART=${OOPSY_PART:-all}
+echo "part=$PART" >> "$RES"; echo "commit=$(git -C "$ROOT" rev-parse HEAD 2>/dev/null)" >> "$RES"
+echo "xcode=$(xcodebuild -version 2>/dev/null | tr '\n' ' ')" >> "$RES"
+in_core() { [ "$PART" = all ] || [ "$PART" = core ]; }
+UI_PART_DEV=""; if ! in_core; then UI_PART_DEV=$(python3 "$ROOT/scripts/ui_shards.py" device "$PART"); fi
 BLOCKED=""
 record() { echo "$1=$2" >> "$RES"; echo "== $1: $2"; }
 errors() {   # compiler / test / linker errors from a log, de-duplicated, first 80
@@ -71,9 +80,10 @@ run build $XB build-for-testing -destination "id=$OOPSY_IPHONE_ID" -destination 
 # ReleaseSmokeUITests below; the Debug runs above/below never use these products.
 RDD="$OUT/DerivedData-release"
 XR="xcodebuild -project $XCODE_PROJECT -scheme PoopMachineReleaseSmoke"
-run release_internal_build $XR build-for-testing -configuration Release -destination "generic/platform=iOS Simulator" -derivedDataPath "$RDD" CODE_SIGNING_ALLOWED=NO 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) OOPSY_INTERNAL' || BLOCKED=${BLOCKED:-release_internal_build}
+if in_core; then run release_internal_build $XR build-for-testing -configuration Release -destination "generic/platform=iOS Simulator" -derivedDataPath "$RDD" CODE_SIGNING_ALLOWED=NO 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) OOPSY_INTERNAL' || BLOCKED=${BLOCKED:-release_internal_build}; fi
 [ -n "$BLOCKED" ] && echo "FAIL-FAST: $BLOCKED failed; every later check is recorded as skipped_build_failed (not passed)."
-run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/unit.xcresult" CODE_SIGNING_ALLOWED=NO
+in_core && run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -only-testing:PoopMachineTests -skip-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/unit.xcresult" CODE_SIGNING_ALLOWED=NO
+if in_core; then
 # StoreKit fixture: Apple's xcodebuild CLI stopped syncing .storekit files to storekitd on newer simulator runtimes
 # (FB22237318, iOS 26.5+; iOS 26.1 and earlier work). Run these tests on the newest installed iOS runtime that is
 # >= the deployment target (17) and below the affected range, creating an iPhone there if needed; fall back to the main
@@ -123,6 +133,7 @@ if [ -n "$SKX" ]; then
 else
   run storekit_fixture_tests $XB test-without-building -destination "id=$SK_ID" -only-testing:PoopMachineTests/StoreKitFixtureTests -resultBundlePath "$OUT/storekit.xcresult" CODE_SIGNING_ALLOWED=NO
 fi
+fi
 # iPhone UI scope (default): the shell (Oopsy home, both libraries, catalogue, premium/paywall, narration, audits) plus the
 # dedicated game UI tests below. OOPSY_UI_SCOPE=full runs every UI test, including the two whole-catalogue tests that open
 # all 89 games one after another (up to 30 min each, allowance 1800 s); start it as its own build, it needs most of the
@@ -146,11 +157,19 @@ UI_ONLY="$UI_ONLY $SMOKE_SKIP"; UI_SKIP="$UI_SKIP $SMOKE_SKIP"
 # on slower hosts (GitHub macos-26-intel sets 3: its simulator took over 3 min for game tests that pass in ~1 min on arm64).
 UI_SCALE=${OOPSY_UI_TIME_SCALE:-1}; UI_ALLOW=$((180 * UI_SCALE)); UI_ALLOW_MAX=$((1800 * UI_SCALE))
 echo "-- UI test time allowance ${UI_ALLOW}s (max ${UI_ALLOW_MAX}s)"
+if [ "$PART" = all ]; then
 run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance $UI_ALLOW -maximum-test-execution-time-allowance $UI_ALLOW_MAX -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
 run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance $UI_ALLOW -maximum-test-execution-time-allowance $UI_ALLOW_MAX -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -only-testing:PoopMachineUITests/OopsyHomeUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
+elif [ -n "$UI_PART_DEV" ]; then
+  [ "$UI_PART_DEV" = iphone ] && PDID=$OOPSY_IPHONE_ID || PDID=$OOPSY_IPAD_ID
+  PFLAGS=$(python3 "$ROOT/scripts/ui_shards.py" flags "$PART")
+  run ui_part_$PART $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance $UI_ALLOW -maximum-test-execution-time-allowance $UI_ALLOW_MAX -destination "id=$PDID" $PFLAGS -resultBundlePath "$OUT/ui-$PART.xcresult" CODE_SIGNING_ALLOWED=NO
+  xcrun xcresulttool get test-results tests --path "$OUT/ui-$PART.xcresult" > "$OUT/ui-$PART-tests.json" 2>"$LOGS/ui-$PART-results.err" || true
+fi
 # iPhone Duo: when pick_simulators.py found a supported Duo/Fold simulator, its run must PASS (a failure or a build-blocked
 # skip is never "not available"). Only when this Xcode has no such simulator is it recorded as not_available, with the
 # explicit reason duo_availability=no_supported_simulator.
+if in_core; then
 if [ -n "$OOPSY_DUO_ID" ]; then
   echo "duo_availability=present" >> "$RES"
   run ui_tests_iphone_duo $XB test-without-building -destination "id=$OOPSY_DUO_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -resultBundlePath "$OUT/ui-duo.xcresult" CODE_SIGNING_ALLOWED=NO
@@ -173,6 +192,8 @@ for dev in iphone ipad; do
   python3 scripts/audit_result.py --need "$SMOKE_TESTS" "$OUT/release-smoke-$dev-tests.json" > "$DIAG/release-smoke-$dev.txt" 2>&1 || S=failed
   cat "$DIAG/release-smoke-$dev.txt"; record release_smoke_$dev $S
 done
+fi
+if [ "$PART" = all ]; then
 # Accessibility audits live inside PremiumReleaseUITests; they count only if they PASSED on iPhone AND iPad.
 if [ -n "$BLOCKED" ]; then record accessibility_audits skipped_build_failed
 else
@@ -196,6 +217,7 @@ for dev in iphone ipad; do
     cat "$DIAG/catalogue-$dev.txt"; record catalogue_tests_$dev $C
   fi
 done
+fi
 # Failing tests by name (only when tests ran)
 for x in "$OUT"/*.xcresult; do
   [ -d "$x" ] || continue

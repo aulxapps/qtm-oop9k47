@@ -32,7 +32,7 @@ failed = final
 diag_dir = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), 'diagnostics')
 diagnostics = sorted(os.listdir(diag_dir)) if os.path.isdir(diag_dir) else []
 rec = dict(verified_commit=sh('git', 'rev-parse', 'HEAD'), verified_tree=sh('git', 'rev-parse', 'HEAD^{tree}'),
-           result=result, ui_scope=scope, duo_availability=duo_availability, checks=checks, xcode=sh('xcodebuild', '-version').replace('\n', ' '),
+           result=result, ui_scope=scope, duo_availability=duo_availability, checks=checks, xcode=(results.get('xcode') or sh('xcodebuild', '-version').replace('\n', ' ')).strip(),
            devices=results.get('devices', ''), codemagic_build_id=os.environ.get('CM_BUILD_ID'),
            finished_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
            screenshot_count=len(shots), not_passed=failed, diagnostics=diagnostics, screenshots={os.path.relpath(p, sys.argv[2]): hashlib.sha256(open(p, 'rb').read()).hexdigest() for p in shots})

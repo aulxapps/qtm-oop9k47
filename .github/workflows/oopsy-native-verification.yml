@@ -1,7 +1,9 @@
-# OOPSY native verification on GitHub-hosted macOS (build-only). Same steps and scripts as codemagic.yaml →
-# oopsy-native-verification: compile, unit + StoreKit fixture tests, UI tests on iPhone and iPad (and iPhone Duo when
-# the SDK has one), accessibility audits, the Release + OOPSY_INTERNAL smoke, screenshots, release/verification.json.
-# Never signs, never uses Apple credentials, never uploads. Manual start only.
+# OOPSY native verification on GitHub-hosted macOS (build-only). Same scripts as codemagic.yaml → oopsy-native-verification,
+# split into parallel parts (scripts/ui_shards.py) so each job fits GitHub's limits on the free runners: "core" (both
+# compiles incl. Release + OOPSY_INTERNAL, unit, StoreKit fixture, Duo rule, Release smoke on iPhone and iPad) and UI parts
+# (every UI test class on iPhone; the iPad set; each whole-catalogue test in its own part per device). The "record" job
+# merges the parts (scripts/merge_verification_parts.py: all parts, same commit, every class ran) and writes
+# release/verification.json. Never signs, never uses Apple credentials, never uploads. Manual start only.
 name: OOPSY native verification (build-only)
 on:
   workflow_dispatch:
@@ -12,23 +14,38 @@ on:
         options: [full, release]
         default: full
       runner:
-        description: "GitHub-hosted macOS image (macos-26-intel or macos-15 when macos-26 arm64 machines are at capacity; the newest Xcode 26 is selected)"
+        description: "GitHub-hosted macOS image (macos-26-intel is usually available; arm64 machines are often at capacity)"
         type: choice
-        options: [macos-26, macos-26-intel, macos-15]
-        default: macos-26
+        options: [macos-26-intel, macos-26, macos-15]
+        default: macos-26-intel
 permissions:
   contents: read
 concurrency:
   group: oopsy-native-verification-${{ inputs.runner }}
   cancel-in-progress: false
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "parts=$(python3 scripts/ui_shards.py parts)" >> "$GITHUB_OUTPUT"
+
   verify:
+    needs: plan
     runs-on: ${{ inputs.runner }}
     timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
     env:
       XCODE_PROJECT: PoopMachine.xcodeproj
       XCODE_SCHEME: PoopMachine
       OOPSY_UI_SCOPE: ${{ inputs.ui_scope }}
+      OOPSY_PART: ${{ matrix.part }}
       CM_BUILD_DIR: ${{ github.workspace }}
       CM_BUILD_ID: gha-${{ github.run_id }}-${{ github.run_attempt }}
       # StoreKit fixture tests only: Xcode 26.2 + the installed iOS 26.2 simulator (the .storekit products were missing on
@@ -41,7 +58,6 @@ jobs:
       - uses: actions/checkout@v4
       - name: "Xcode (runner default Xcode 26, whose simulator runtimes are installed)"
         run: |
-          ls -d /Applications/Xcode*.app || true
           if ! xcodebuild -version | grep -q '^Xcode 26'; then
             X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
             [ -n "$X" ] && sudo xcode-select -s "$X" || { echo "no Xcode 26 on this image"; exit 1; }
@@ -60,32 +76,53 @@ jobs:
           python3 scripts/check_swift_pitfalls.py
           python3 scripts/test_pick_simulators.py
           python3 scripts/test_release_pipeline.py
+          python3 scripts/test_merge_verification_parts.py
       - name: Generate project and pick simulators
         run: |
           set -e
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           xcodegen generate
-          xcrun simctl list runtimes available || true
           python3 scripts/pick_simulators.py > /tmp/oopsy_sims.env
           cat /tmp/oopsy_sims.env
           cat /tmp/oopsy_sims.env >> "$GITHUB_ENV"
-      - name: Build, test, audit, capture (never signs or uploads)
+      - name: Build and test this part (never signs or uploads)
         run: bash scripts/codemagic_verify.sh
       - name: What each failed or timed-out test was doing (from the full logs)
         if: always()
         run: python3 scripts/print_test_context.py logs 30 || true
-      - name: Verification record (only ui_scope=full can record "passed" for the TestFlight gate)
-        run: python3 scripts/write_verification_record.py "$CM_BUILD_DIR/oopsy_results.txt" "$CM_BUILD_DIR/screenshots"
-      - name: Keep the evidence
+      - name: Keep this part's results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          retention-days: 30
+          path: |
+            oopsy_results.txt
+            xcresults/*-tests.json
+            logs/
+            diagnostics/
+            screenshots/
+
+  record:
+    needs: verify
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+      - name: Merge the parts (all parts, same commit, every UI class ran)
+        run: python3 scripts/merge_verification_parts.py parts merged/oopsy_results.txt merged/screenshots
+      - name: Verification record (only ui_scope=full with every check passed records "passed" for the TestFlight gate)
+        run: python3 scripts/write_verification_record.py merged/oopsy_results.txt merged/screenshots
+      - name: Keep the record
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: oopsy-verification-${{ github.run_id }}
-          retention-days: 30
+          retention-days: 90
           path: |
             release/verification.json
-            oopsy_results.txt
-            logs/
-            diagnostics/
-            screenshots/
-            xcresults/*.xcresult
+            merged/
