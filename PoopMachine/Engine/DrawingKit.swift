@@ -175,7 +175,6 @@ extension GraphicsContext {
     /// shadow below it (ClassicArt: the 3D feel). Returns false when the picture is not bundled, so callers keep their
     /// drawn fallback.
     @discardableResult
-    @discardableResult
     func art(_ name: String, at p: CGPoint, size: CGFloat, rotation: Double = 0, scaleX: CGFloat = 1, scaleY: CGFloat = 1,
              opacity: Double = 1, tint: Color? = nil, shadow: ClassicArt.Shadow? = nil) -> Bool {
         guard size > 1, let img = ArtImageCache.image(name), img.size.width > 0, img.size.height > 0 else { return false }

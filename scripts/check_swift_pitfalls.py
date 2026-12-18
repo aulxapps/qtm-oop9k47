@@ -3,7 +3,8 @@
 - syntax: every .swift file parses (tree-sitter Swift grammar; skipped with a note if the parser is not installed);
 - `await` inside an XCTest autoclosure (XCTUnwrap/XCTAssert*(… await …)) — "async call in an autoclosure" error;
 - SwiftUI/Foundation names that collide with newer SDK API above our iOS 17 target (`Color.mix(with:by:)` is iOS 18);
-- a test that indexes an empty static list (crash at run time).
+- a test that indexes an empty static list (crash at run time);
+- the same attribute written twice in a row on one declaration (`@discardableResult` twice: "duplicate attribute").
 Usage: python3 scripts/check_swift_pitfalls.py"""
 import os, re, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -15,6 +16,10 @@ for f, s in files.items():
         if re.search(r'XCT(Unwrap|Assert\w*)\([^)]*\bawait\b', line): FAILS.append(f'swift: {f}:{i}: await inside an XCTest autoclosure (assign to a local first)')
         if re.search(r'\.mix\(with:', line) or re.search(r'func mix\(with', line): FAILS.append(f'swift: {f}:{i}: Color.mix(with:) is iOS 18 SwiftUI API; use blend(with:by:)')
         if re.search(r'Self\.planned\[0\]', line): FAILS.append(f'swift: {f}:{i}: indexes a list that may be empty')
+    lines = s.splitlines()
+    for i in range(1, len(lines)):
+        a, b = lines[i - 1].strip(), lines[i].strip()
+        if a == b and re.fullmatch(r'@\w+(\(.*\))?', a): FAILS.append(f'swift: {f}:{i + 1}: duplicate attribute {a}')
 def _swift_parser():
     """A tree-sitter Swift parser from whichever package/API version is installed, or None (Codemagic build 6b15611a:
     the latest tree-sitter-language-pack dropped get_parser, and an AttributeError there stopped the whole preflight)."""
