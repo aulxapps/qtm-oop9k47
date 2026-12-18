@@ -54,7 +54,10 @@ final class StoreKitFixtureTests: XCTestCase {
         guard case .subscribed(let id, _, let trial) = during else { return XCTFail("not subscribed: \(during)") }
         XCTAssertEqual(id, q); XCTAssertTrue(trial, "first 3-month purchase starts the free trial")
         try session.expireSubscription(productIdentifier: q)
-        let after = await access(); XCTAssertEqual(after, .locked)
+        // StoreKit delivers expiration asynchronously, just like revocation. Require the same locked state.
+        var after = await access()
+        for _ in 0..<40 where after != .locked { try await Task.sleep(nanoseconds: 250_000_000); after = await access() }
+        XCTAssertEqual(after, .locked)
     }
 
     func testRefundLocks() async throws {
