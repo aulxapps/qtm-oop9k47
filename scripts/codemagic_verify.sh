@@ -142,8 +142,12 @@ else UI_ONLY="-only-testing:PoopMachineUITests"; UI_SKIP=""; fi
 # The Release smoke test belongs to the Release product only (it also skips itself without OOPSY_RELEASE_SMOKE=1).
 SMOKE_SKIP="-skip-testing:PoopMachineUITests/ReleaseSmokeUITests"
 UI_ONLY="$UI_ONLY $SMOKE_SKIP"; UI_SKIP="$UI_SKIP $SMOKE_SKIP"
-run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
-run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 1800 -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -only-testing:PoopMachineUITests/OopsyHomeUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
+# Per-test time limits: 180 s (whole-catalogue tests 1800 s) on Apple-silicon Macs. OOPSY_UI_TIME_SCALE multiplies both
+# on slower hosts (GitHub macos-26-intel sets 3: its simulator took over 3 min for game tests that pass in ~1 min on arm64).
+UI_SCALE=${OOPSY_UI_TIME_SCALE:-1}; UI_ALLOW=$((180 * UI_SCALE)); UI_ALLOW_MAX=$((1800 * UI_SCALE))
+echo "-- UI test time allowance ${UI_ALLOW}s (max ${UI_ALLOW_MAX}s)"
+run ui_tests_iphone $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance $UI_ALLOW -maximum-test-execution-time-allowance $UI_ALLOW_MAX -destination "id=$OOPSY_IPHONE_ID" $UI_ONLY -resultBundlePath "$OUT/ui-iphone.xcresult" CODE_SIGNING_ALLOWED=NO
+run ui_tests_ipad $XB test-without-building -test-timeouts-enabled YES -default-test-execution-time-allowance $UI_ALLOW -maximum-test-execution-time-allowance $UI_ALLOW_MAX -destination "id=$OOPSY_IPAD_ID" -only-testing:PoopMachineUITests/PremiumReleaseUITests -only-testing:PoopMachineUITests/CatalogueByIDUITests -only-testing:PoopMachineUITests/WonderverseUITests -only-testing:PoopMachineUITests/OopsyHomeUITests $UI_SKIP -resultBundlePath "$OUT/ui-ipad.xcresult" CODE_SIGNING_ALLOWED=NO
 # iPhone Duo: when pick_simulators.py found a supported Duo/Fold simulator, its run must PASS (a failure or a build-blocked
 # skip is never "not available"). Only when this Xcode has no such simulator is it recorded as not_available, with the
 # explicit reason duo_availability=no_supported_simulator.

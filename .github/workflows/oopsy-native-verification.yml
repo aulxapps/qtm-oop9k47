@@ -35,6 +35,8 @@ jobs:
       # iOS 26.4 with Xcode 26.6; iOS 26.1 is no longer downloadable)
       OOPSY_STOREKIT_XCODE: /Applications/Xcode_26.2.app/Contents/Developer
       OOPSY_STOREKIT_MAX_RUNTIME: "26.3"
+      # Intel simulators are about 3x slower: same tests, longer per-test time limits
+      OOPSY_UI_TIME_SCALE: ${{ inputs.runner == 'macos-26-intel' && '3' || '1' }}
     steps:
       - uses: actions/checkout@v4
       - name: "Xcode (runner default Xcode 26, whose simulator runtimes are installed)"
