@@ -28,12 +28,12 @@ jobs:
       CM_BUILD_ID: gha-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
-      - name: "Select Xcode 26 (26.1 when installed, so the StoreKit fixture works without a runtime download)"
+      - name: "Xcode (runner default Xcode 26, whose simulator runtimes are installed)"
         run: |
-          set -e
-          X=$(ls -d /Applications/Xcode_26.1*.app 2>/dev/null | sort -V | tail -1 || true)
-          [ -n "$X" ] && sudo xcode-select -s "$X"
+          ls -d /Applications/Xcode*.app || true
+          xcode-select -p
           xcodebuild -version
+          xcrun simctl list runtimes ios
       - name: Static checks
         run: |
           set -e
