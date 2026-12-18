@@ -81,14 +81,21 @@ run unit_tests $XB test-without-building -destination "id=$OOPSY_IPHONE_ID" -onl
 # Codemagic's Xcode 27 image ships only iOS 27.x runtimes (build 6b15802d), all affected. Download iOS 26.1 (the last
 # runtime reported unaffected, Apple forums thread 826971) when no unaffected runtime is installed; capped at 20 min.
 # GitHub-hosted macos-26 (Xcode 26.6, run 50218380157): the products were missing on iOS 26.4 too. There the workflow sets
-# OOPSY_STOREKIT_XCODE to Xcode 26.1.1's Developer folder: this step then builds and runs the fixture tests with that
-# Xcode on an iOS 26.1 simulator (the combination that passes on Codemagic), and only runtimes up to 26.1 qualify.
+# OOPSY_STOREKIT_XCODE (an older Xcode's Developer folder) and OOPSY_STOREKIT_MAX_RUNTIME (runtimes BELOW it qualify):
+# this step then builds and runs the fixture tests with that Xcode on such a simulator. iOS 26.1 is no longer offered
+# by xcodebuild -downloadPlatform (run 50228649828), so the workflow uses Xcode 26.2 with the installed iOS 26.2.
 SKX=""; SK_MAX="26.5"
 if [ -n "${OOPSY_STOREKIT_XCODE:-}" ] && [ -d "$OOPSY_STOREKIT_XCODE" ]; then
-  SKX="env DEVELOPER_DIR=$OOPSY_STOREKIT_XCODE"; SK_MAX="26.2"
-  echo "-- StoreKit fixture tests use $($SKX xcodebuild -version | head -1) ($OOPSY_STOREKIT_XCODE), runtimes below iOS $SK_MAX"
+  SKX="env DEVELOPER_DIR=$OOPSY_STOREKIT_XCODE"; SK_MAX="${OOPSY_STOREKIT_MAX_RUNTIME:-26.2}"
+  echo "-- StoreKit fixture tests use $($SKX xcodebuild -version 2>/dev/null | sed -n 1p) ($OOPSY_STOREKIT_XCODE), runtimes below iOS $SK_MAX"
 fi
-if ! xcrun simctl list runtimes ios 2>/dev/null | grep -Eq "iOS (1[7-9]|2[0-5])\.|iOS 26\.$( [ "$SK_MAX" = 26.2 ] && echo '[0-1]' || echo '[0-4]')"; then
+SK_HAVE=$(SK_MAX="$SK_MAX" python3 -c "
+import json, os, subprocess
+mx = tuple(map(int, os.environ['SK_MAX'].split('.')))
+rt = json.loads(subprocess.run(['xcrun', 'simctl', 'list', '-j', 'runtimes'], capture_output=True, text=True).stdout)['runtimes']
+print(sum(1 for r in rt if r.get('platform', 'iOS') == 'iOS' and r.get('isAvailable') and (17, 0) <= tuple(map(int, r['version'].split('.')[:2])) < mx))
+" 2>/dev/null || echo 0)
+if [ "${SK_HAVE:-0}" = 0 ]; then
   echo "-- no unaffected iOS runtime: downloading iOS ${OOPSY_STOREKIT_RUNTIME:-26.1} for the StoreKit fixture tests"
   perl -e 'alarm shift; exec @ARGV' 1200 $SKX xcodebuild -downloadPlatform iOS -buildVersion "${OOPSY_STOREKIT_RUNTIME:-26.1}" > "$LOGS/runtime_download.log" 2>&1 \
     || { echo "-- runtime download did not finish:"; tail -15 "$LOGS/runtime_download.log"; }
