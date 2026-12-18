@@ -11,14 +11,19 @@ on:
         type: choice
         options: [full, release]
         default: full
+      runner:
+        description: "GitHub-hosted macOS image (macos-15 when macos-26 machines are busy; the newest Xcode 26 is selected)"
+        type: choice
+        options: [macos-26, macos-15]
+        default: macos-26
 permissions:
   contents: read
 concurrency:
-  group: oopsy-native-verification
+  group: oopsy-native-verification-${{ inputs.runner }}
   cancel-in-progress: false
 jobs:
   verify:
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 330
     env:
       XCODE_PROJECT: PoopMachine.xcodeproj
@@ -31,6 +36,10 @@ jobs:
       - name: "Xcode (runner default Xcode 26, whose simulator runtimes are installed)"
         run: |
           ls -d /Applications/Xcode*.app || true
+          if ! xcodebuild -version | grep -q '^Xcode 26'; then
+            X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+            [ -n "$X" ] && sudo xcode-select -s "$X" || { echo "no Xcode 26 on this image"; exit 1; }
+          fi
           xcode-select -p
           xcodebuild -version
           xcrun simctl list runtimes ios
