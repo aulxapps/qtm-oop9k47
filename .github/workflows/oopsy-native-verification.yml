@@ -1,0 +1,73 @@
+# OOPSY native verification on GitHub-hosted macOS (build-only). Same steps and scripts as codemagic.yaml →
+# oopsy-native-verification: compile, unit + StoreKit fixture tests, UI tests on iPhone and iPad (and iPhone Duo when
+# the SDK has one), accessibility audits, the Release + OOPSY_INTERNAL smoke, screenshots, release/verification.json.
+# Never signs, never uses Apple credentials, never uploads. Manual start only.
+name: OOPSY native verification (build-only)
+on:
+  workflow_dispatch:
+    inputs:
+      ui_scope:
+        description: "full = final verification (all 89 games, required for TestFlight); release = quick diagnostic"
+        type: choice
+        options: [full, release]
+        default: full
+permissions:
+  contents: read
+concurrency:
+  group: oopsy-native-verification
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: macos-26
+    timeout-minutes: 330
+    env:
+      XCODE_PROJECT: PoopMachine.xcodeproj
+      XCODE_SCHEME: PoopMachine
+      OOPSY_UI_SCOPE: ${{ inputs.ui_scope }}
+      CM_BUILD_DIR: ${{ github.workspace }}
+      CM_BUILD_ID: gha-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: "Select Xcode 26 (26.1 when installed, so the StoreKit fixture works without a runtime download)"
+        run: |
+          set -e
+          X=$(ls -d /Applications/Xcode_26.1*.app 2>/dev/null | sort -V | tail -1 || true)
+          [ -n "$X" ] && sudo xcode-select -s "$X"
+          xcodebuild -version
+      - name: Static checks
+        run: |
+          set -e
+          python3 -m pip install --quiet --break-system-packages pillow pyyaml tree-sitter tree-sitter-language-pack
+          python3 scripts/rc_preflight.py
+          python3 scripts/check_premium_gate.py
+          python3 scripts/check_release_workflow.py
+          python3 scripts/check_release_smoke.py
+          python3 scripts/check_swift_pitfalls.py
+          python3 scripts/test_pick_simulators.py
+          python3 scripts/test_release_pipeline.py
+      - name: Generate project and pick simulators
+        run: |
+          set -e
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+          xcrun simctl list runtimes available || true
+          python3 scripts/pick_simulators.py > /tmp/oopsy_sims.env
+          cat /tmp/oopsy_sims.env
+          cat /tmp/oopsy_sims.env >> "$GITHUB_ENV"
+      - name: Build, test, audit, capture (never signs or uploads)
+        run: bash scripts/codemagic_verify.sh
+      - name: Verification record (only ui_scope=full can record "passed" for the TestFlight gate)
+        run: python3 scripts/write_verification_record.py "$CM_BUILD_DIR/oopsy_results.txt" "$CM_BUILD_DIR/screenshots"
+      - name: Keep the evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: oopsy-verification-${{ github.run_id }}
+          retention-days: 30
+          path: |
+            release/verification.json
+            oopsy_results.txt
+            logs/
+            diagnostics/
+            screenshots/
+            xcresults/*.xcresult
