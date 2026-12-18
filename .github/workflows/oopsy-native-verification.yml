@@ -67,6 +67,9 @@ jobs:
           cat /tmp/oopsy_sims.env >> "$GITHUB_ENV"
       - name: Build, test, audit, capture (never signs or uploads)
         run: bash scripts/codemagic_verify.sh
+      - name: What each failed or timed-out test was doing (from the full logs)
+        if: always()
+        run: python3 scripts/print_test_context.py logs 30 || true
       - name: Verification record (only ui_scope=full can record "passed" for the TestFlight gate)
         run: python3 scripts/write_verification_record.py "$CM_BUILD_DIR/oopsy_results.txt" "$CM_BUILD_DIR/screenshots"
       - name: Keep the evidence
