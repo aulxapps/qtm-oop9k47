@@ -91,6 +91,16 @@ class GameUITestCase: XCTestCase {
 }
 
 extension XCUIApplication {
+    /// Accessibility audit that fails exactly like performAccessibilityAudit(for:), but first prints every issue with
+    /// its element (type, identifier, label, frame) so a CI log says WHICH element is too small or undescribed.
+    func auditPrintingIssues(_ types: XCUIAccessibilityAuditType, _ where_: String) throws {
+        try performAccessibilityAudit(for: types) { issue in
+            let e = issue.element
+            print("ACCESSIBILITY AUDIT [\(where_)]: \(issue.compactDescription) | \(issue.detailedDescription) | element: "
+                  + "\(e.map { "\($0.elementType.rawValue) id='\($0.identifier)' label='\($0.label)' frame=\($0.frame)" } ?? "none")")
+            return false                                          // never ignored: the audit still fails on it
+        }
+    }
     /// Every UI test launches the app through this: OOPSY_SILENT_AUDIO=1 keeps the synth/loop audio engines off,
     /// because on Codemagic's headless simulators the app aborted at launch inside AVAudioEngine.mainMixerNode
     /// (build 6b157436). The app is otherwise unchanged; voices, speech and visuals still run.

@@ -72,8 +72,11 @@ final class CatalogueByIDUITests: XCTestCase {
         let scroll = app.scrollViews.firstMatch
         guard scroll.waitForExistence(timeout: 5) else { return tile.exists && tile.isHittable }
         if tile.exists && tile.isHittable { return true }
-        for _ in 0..<swipes { scroll.swipeUp(); if tile.exists && tile.isHittable { return true } }
-        for _ in 0..<swipes { scroll.swipeDown(); if tile.exists && tile.isHittable { return true } }
+        // After a swipe the grid is still gliding: a tap then only stops the scroll and the game does not open
+        // ("jelly: did not reopen from its tile", native run 50228649828). Let it settle before saying it is found.
+        func settled() -> Bool { guard tile.exists && tile.isHittable else { return false }; sleep(1); return tile.exists && tile.isHittable }
+        for _ in 0..<swipes { scroll.swipeUp(); if settled() { return true } }
+        for _ in 0..<swipes { scroll.swipeDown(); if settled() { return true } }
         return false
     }
 

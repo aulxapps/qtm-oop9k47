@@ -294,8 +294,11 @@ final class DinoNurseryScene: PlaygroundScene {
     private var eggsRestUntil: TimeInterval = 0                 // DinoNurseryPolish.hold: the hatch is enjoyed first
 
     // VoiceOver: every finger action has a named action (tap an egg, feed, bath, ball), and the summary says how far along.
-    private var eggs: [PlayObject] { playground.objects.filter { if case .egg = $0.behaviour { return true }; return false } }
-    private var babies: [PlayObject] { playground.objects.filter { if case .eater = $0.behaviour { return true }; return false } }
+    // SwiftUI reads the summary and action names when the host first draws, BEFORE didMove(to:) builds the playground,
+    // so these must not unwrap it (native run 50228649828: Dino Nursery crashed on opening, in Release too).
+    private var objects: [PlayObject] { playground?.objects ?? [] }
+    private var eggs: [PlayObject] { objects.filter { if case .egg = $0.behaviour { return true }; return false } }
+    private var babies: [PlayObject] { objects.filter { if case .eater = $0.behaviour { return true }; return false } }
     override var accessibilitySummary: String {
         let left = eggs.count
         return "Dinosaur Nursery. \(hatched) of 3 babies hatched" + (left > 0 ? ", \(left) \(left == 1 ? "egg" : "eggs") still to tap." : ". Feed them and give them a bath.")
@@ -304,7 +307,7 @@ final class DinoNurseryScene: PlaygroundScene {
         var names: [String] = []
         if !eggs.isEmpty { names.append("Tap an egg") }
         if !babies.isEmpty {
-            if playground.objects.contains(where: \.isFood) { names.append("Feed a baby") }
+            if objects.contains(where: \.isFood) { names.append("Feed a baby") }
             if babies.contains(where: { $0.inTarget !== bath }) { names.append("Bath time") }
         }
         names.append("Bounce the ball")

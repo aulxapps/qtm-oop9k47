@@ -17,6 +17,6 @@ for path in sorted(glob.glob(os.path.join(d, '*.log'))):
         buf.append(line)
         if end.search(line):
             if 'passed' in line and 'exceeded' not in line or 'skipped' in line: cur = None; continue
-            keep = [l for l in buf if re.search(r'\bt = |error:|XCT|idle|Unable|Failed|failed', l)]
+            keep = [l for l in buf if re.search(r'\bt = |error:|XCT|idle|Unable|Failed|failed|ACCESSIBILITY AUDIT', l)]
             print(f'\n===== {os.path.basename(path)} :: {cur}'); print('\n'.join(x[:240] for x in keep[-n:]))
             if 'exceeded' not in line: cur = None

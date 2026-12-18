@@ -53,7 +53,7 @@ run() {      # run NAME command...  → full log, errors to $DIAG/NAME.txt and t
   if [ -n "$BLOCKED" ]; then record "$name" skipped_build_failed; return; fi
   echo "### $name: $*"
   # Full log to a file; test results also stream to the console so a long UI run shows its progress live.
-  "$@" 2>&1 | tee "$LOGS/$name.log" | grep --line-buffered -E "^Test Case .*(passed|failed|skipped)|Restarting after unexpected exit|exceeded execution time" ; local rc=${PIPESTATUS[0]}
+  "$@" 2>&1 | tee "$LOGS/$name.log" | grep --line-buffered -E "^Test Case .*(passed|failed|skipped)|Restarting after unexpected exit|exceeded execution time|ACCESSIBILITY AUDIT" ; local rc=${PIPESTATUS[0]}
   if [ $rc -eq 0 ]; then record "$name" passed
   else
     record "$name" failed

@@ -27,7 +27,7 @@ final class PremiumReleaseUITests: XCTestCase {
         let app = launch(["-resetOnboarding", "YES"])
         XCTAssertTrue(app.staticTexts["Next"].waitForExistence(timeout: 10) || app.buttons["Next"].waitForExistence(timeout: 2))
         shot(app, "welcome-1")
-        try app.performAccessibilityAudit(for: [.sufficientElementDescription, .hitRegion])
+        try app.auditPrintingIssues([.sufficientElementDescription, .hitRegion], "welcome-1")
         app.buttons["Next"].tap(); sleep(1); shot(app, "welcome-2")
         app.buttons["Next"].tap(); sleep(1); shot(app, "welcome-3")
         app.buttons["Let's set up"].tap(); sleep(1); shot(app, "question-age")
@@ -40,7 +40,7 @@ final class PremiumReleaseUITests: XCTestCase {
         for world in ["learn", "fun"] {
             let app = launch(["-skipWelcome", "YES", "-unlockAll", "YES", "-startScreen", world])
             sleep(2); shot(app, "library-\(world)")
-            try app.performAccessibilityAudit(for: [.sufficientElementDescription, .hitRegion])
+            try app.auditPrintingIssues([.sufficientElementDescription, .hitRegion], "library-\(world)")
             XCUIDevice.shared.orientation = .landscapeLeft; sleep(1); shot(app, "library-\(world)-landscape")
             XCUIDevice.shared.orientation = .portrait
             app.terminate()
