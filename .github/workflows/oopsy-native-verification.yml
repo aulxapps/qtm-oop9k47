@@ -20,9 +20,6 @@ on:
         default: macos-26-intel
 permissions:
   contents: read
-concurrency:
-  group: oopsy-native-verification-${{ inputs.runner }}
-  cancel-in-progress: false
 jobs:
   plan:
     runs-on: ubuntu-latest
