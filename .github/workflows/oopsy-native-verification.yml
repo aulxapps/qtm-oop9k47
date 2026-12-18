@@ -12,9 +12,9 @@ on:
         options: [full, release]
         default: full
       runner:
-        description: "GitHub-hosted macOS image (macos-15 when macos-26 machines are busy; the newest Xcode 26 is selected)"
+        description: "GitHub-hosted macOS image (macos-26-intel or macos-15 when macos-26 arm64 machines are at capacity; the newest Xcode 26 is selected)"
         type: choice
-        options: [macos-26, macos-15]
+        options: [macos-26, macos-26-intel, macos-15]
         default: macos-26
 permissions:
   contents: read
